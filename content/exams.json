@@ -4259,7 +4259,8 @@
   "photo_kind": "upload",
   "portal": "NAPS / NATS portal",
   "posts": 3047,
-  "slug": "ongc-apprentice"
+  "slug": "ongc-apprentice",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification RRC/CR/AA/2026",
@@ -8691,7 +8692,8 @@
   "photo_kind": "upload",
   "portal": "aees.onlineregistrationforms.com",
   "posts": 254,
-  "slug": "aees-teacher-recruitment"
+  "slug": "aees-teacher-recruitment",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement for Engagement of Apprentices 2026-27",
@@ -27905,7 +27907,8 @@
   "photo_kind": "upload",
   "portal": "ibpsreg.ibps.in",
   "posts": 49,
-  "slug": "bpcl-pwbd-special-drive-2026"
+  "slug": "bpcl-pwbd-special-drive-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Employment Notice No. 06/CHK/HC/2026",
@@ -28999,7 +29002,8 @@
   "photo_kind": "upload",
   "portal": "htet2026.org",
   "posts": null,
-  "slug": "htet-december-2026"
+  "slug": "htet-december-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 10/2026",

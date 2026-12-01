@@ -1428,39 +1428,19 @@ def exam_detail(e, lang):
         body.append('<h2>%s</h2><ul>%s</ul>' % (
             'दस्तावेज़ जो लगेंगे' if hi else 'Documents you will need',
             ''.join('<li>%s</li>' % esc(x) for x in c['documents'])))
-    if e.get('papers'):
-        pcards = []
-        for p in e['papers']:
-            pcards.append('<div class="kitcard"><h3>%s</h3><p>%s</p><a class="btn primary" href="/papers/%s" download>%s</a></div>' % (
-                esc(p['title_' + lang]), esc(p['meta_' + lang]), p['file'],
-                'PDF Download करो — बिल्कुल Free' if hi else 'Download PDF — Free'))
-        body.append('<h2>%s</h2><div class="kit">%s</div><p>%s</p>' % (
-            'Practice Papers — पिछला Paper बिल्कुल Free' if hi else 'Practice papers — previous year paper, free',
-            ''.join(pcards),
-            'ये paper exam board का official print है; सही जवाब हरे ✓ निशान के साथ उसी में दिए हैं। Paper पर हक़ board का है — यहाँ सिर्फ़ पढ़ाई के लिए free रखा है।' if hi else
-            'This is the exam board\u2019s official print; the correct answers are marked with a green \u2713 inside it. The paper belongs to the board — it is kept here free, for study only.'))
-    # PYQ (mock) and Model (model) tests are two separate options on an exam
-    # page (Yogesh, 1 Dec 2026): each gets its own clearly-labelled card, and
-    # an exam can carry both.
-    for _tf in ('mock', 'model'):
-        if not (e.get(_tf) and e[_tf] in MOCK_BY_SLUG):
-            continue
+    # Exam pages carry NO paper downloads and NO test option cards (Yogesh,
+    # 2 Dec 2026): the tests live in the Mock Tests section. An exam page gets
+    # only one slim button that opens that exam's own test page directly,
+    # ready to start — the PYQ test when the exam has one, otherwise its
+    # Sample (Model) test. Both options remain on the /mock-tests/ hub.
+    _tf = 'mock' if (e.get('mock') and e['mock'] in MOCK_BY_SLUG) else \
+        ('model' if (e.get('model') and e['model'] in MOCK_BY_SLUG) else None)
+    if _tf:
         _mt = MOCK_BY_SLUG[e[_tf]]
-        _mt_nq = len(load_json(_mt['data'][:-5]))
-        if _tf == 'model':
-            _h2 = 'Online Mock Test — Sample Practice Paper (Model)' if not hi else 'Online Mock Test — Sample Practice Paper (Model)'
-            _stats = ('%d सवाल · %d मिनट · negative −%s · Submit करते ही instant result + topic-wise feedback. Free, कोई sign-up नहीं। Ye official pattern par bana model (sample) paper hai — board ke asal previous-year questions nahi hain।' % (_mt_nq, _mt['minutes'], _mt['neg'])) if hi else \
-                ('%d questions · %d minutes · negative −%s · Instant result + topic-wise feedback the moment you submit. Free, no sign-up. This is a model (sample) paper built on the official exam pattern — not the board\'s real previous-year questions.' % (_mt_nq, _mt['minutes'], _mt['neg']))
-        else:
-            _h2 = 'Online Mock Test — यही Paper Timer के साथ दो' if hi else 'Online Mock Test — take this paper with a timer'
-            _stats = ('%d सवाल · %d मिनट · negative −%s · Submit करते ही instant result + topic-wise feedback. Free, कोई sign-up नहीं।' % (_mt_nq, _mt['minutes'], _mt['neg'])) if hi else \
-                ('%d questions · %d minutes · negative −%s · Instant result + topic-wise feedback the moment you submit. Free, no sign-up.' % (_mt_nq, _mt['minutes'], _mt['neg']))
-        body.append('<h2>%s</h2><div class="kit"><div class="kitcard"><h3>%s</h3><p>%s</p><a class="btn primary" href="/mock-tests/%s/">%s</a></div></div>' % (
-            _h2,
-            esc(_mt['title_' + lang]),
-            _stats,
-            _mt['slug'],
-            'Mock Test शुरू करो — Free' if hi else 'Start the Mock Test — Free'))
+        _lab = ('PYQ Mock Test' if _tf == 'mock' else 'Sample Mock Test')
+        body.append('<p class="mt-examlink"><a class="btn primary" href="/mock-tests/%s/">🎯 %s — %s</a></p>' % (
+            _mt['slug'], _lab,
+            'शुरू करो · Free' if hi else 'Start · Free'))
     if _stage == 'open':
         # The Form Kit, mistake list and apply steps only make sense while
         # the form can still be filled; a closed exam's page must not

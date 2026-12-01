@@ -122,6 +122,9 @@ def site_head():
     bsv = SITE.get('bing_site_verification', '').strip()
     if bsv:
         lines.insert(0, '<meta name="msvalidate.01" content="%s">' % esc(bsv))
+    psv = SITE.get('pinterest_site_verification', '').strip()
+    if psv:
+        lines.insert(0, '<meta name="p:domain_verify" content="%s">' % esc(psv))
     # Third-party scripts (AdSense + GA4) load LATE — on the first user
     # interaction, or 3s after window load, or an 8s fallback, whichever
     # comes first (PageSpeed fix, Yogesh 25 Nov 2026: Google's own scripts

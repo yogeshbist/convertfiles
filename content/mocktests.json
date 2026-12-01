@@ -96,5 +96,53 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne MPSC Group-C Combined Prelims ke <b>official pattern</b> (Commission ke official syllabus, दिनांक ९ ऑक्टोबर २०२४: ek hi paper 'सामान्य क्षमता चाचणी' — इतिहास, भूगोल, अर्थव्यवस्था, चालू घडामोडी, राज्यशास्त्र, सामान्य विज्ञान, अंकगणित व बुद्धिमापन चाचणी; kul 100 questions, 100 marks, 60 minute; galat jawab par १/४ (25%) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — MPSC ke asal papers scanned hote hain aur unse verified test abhi taiyaar nahi ho paya hai. Asal paper ki tarah sawal Marathi ke saath English me bhi diye gaye hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "uppsc-pcs-gs1-model-1",
+  "exam_slug": "uppsc-pcs-prelims",
+  "kind": "model",
+  "title_en": "UPPSC PCS Prelims GS Paper-I — Model Paper (Sample Test)",
+  "title_hi": "UPPSC PCS Prelims GS Paper-I — मॉडल Paper (Sample Test)",
+  "crumb_en": "UPPSC PCS Prelims GS-I",
+  "paper_en": "Model paper (sample test) on the official PCS Prelims pattern · General Studies Paper-I · History, Geography, Polity, Economy, General Science, Environment, Current Affairs & Uttar Pradesh Special · 150 questions · 120 minutes",
+  "paper_hi": "Official PCS Prelims pattern par bana model paper (sample test) · General Studies Paper-I · इतिहास, भूगोल, राज्यव्यवस्था, अर्थव्यवस्था, सामान्य विज्ञान, पर्यावरण, चालू घडामोडी व उत्तर प्रदेश विशेष · 150 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/uppsc-pcs-gs1-model-1.json",
+  "sections": [
+   [
+    "Indian History",
+    29
+   ],
+   [
+    "Geography",
+    21
+   ],
+   [
+    "Indian Polity",
+    22
+   ],
+   [
+    "Indian Economy",
+    18
+   ],
+   [
+    "General Science",
+    16
+   ],
+   [
+    "Environment & Ecology",
+    12
+   ],
+   [
+    "Current Affairs",
+    12
+   ],
+   [
+    "Uttar Pradesh Special",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC PCS Prelims GS Paper-I ke <b>official pattern</b> (asal booklet par chhapa pattern: kul 150 questions, 200 marks, 2 ghante; galat jawab par us sawal ke ank ka one-third (1/3) negative, khaali sawal par koi penalty nahi) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — UPPSC ke asal papers scanned hote hain aur unki official answer key ki uplabdhata ki samay-seema beet chuki hai, isliye verified PYQ test abhi taiyaar nahi ho paya hai. Dhyaan dein: asal paper me vishayon ka koi pakka bantwara board ki taraf se ghoshit nahi hota — is test ka vishay-bantwara (History 29, Geography 21, Polity 22, Economy 18, General Science 16, Environment 12, Current Affairs 12, UP Special 20) hamara apna model bantwara hai. Is practice test me har sawal 1 mark ka mana gaya hai (kul 150 marks) aur galat jawab par −1/3 katega — asal paper ke negative ka wahi anupaat. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

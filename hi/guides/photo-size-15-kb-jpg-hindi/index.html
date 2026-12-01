@@ -29,7 +29,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/app.css?v=ccf227e5">
+<link rel="preload" href="/css/app.css?v=7e7c8135" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=7e7c8135"></noscript>
 <!-- site:head -->
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
 <script>window.SITE = {"domain": "https://convertfiles.in", "contact": "support@convertfiles.in", "api": "https://convertfiles-api.convertfiles.workers.dev", "ads": {"client": "ca-pub-3081346168059285", "slots": {"result": "8055560270", "home": "4307886954", "article": "3651168992"}}};</script>
@@ -78,12 +78,12 @@
 </svg>
 
 <!-- masthead:band -->
-<div class="brand-masthead"><img class="brand-masthead-logo" src="/assets/logo.png" alt="" width="480" height="480"><span class="brand-masthead-name">Convert Files</span></div>
+<div class="brand-masthead"><img class="brand-masthead-logo" src="/assets/logo.png" alt="" width="192" height="192"><span class="brand-masthead-name">Convert Files</span></div>
 <!-- /masthead:band -->
 
 <header class="nav">
   <div class="nav-in">
-    <a class="brand" href="/" id="brand" aria-label="Convert Files home"><img class="brand-logo" src="/assets/logo.png" alt="convertfiles.in" width="480" height="480"></a>
+    <a class="brand" href="/" id="brand" aria-label="Convert Files home"><img class="brand-logo" src="/assets/logo.png" alt="convertfiles.in" width="192" height="192"></a>
     <nav class="tabs" aria-label="Sections">
       <a class="tab" id="nav-convert" href="/">Convert</a>
       <button class="tab" id="nav-files">My files <span class="pill" id="files-count"></span></button>
@@ -247,7 +247,7 @@
 <h2>अगर फॉर्म को कोई और साइज़ चाहिए</h2>
 <p>यही टूल कोई भी target लेता है — 20 KB, 50 KB और 100 KB के बटन तैयार हैं, और फॉर्म जो भी नंबर मांगे वो आप खुद लिख सकते हैं। अगर फॉर्म आकार (dimensions) भी तय करता है, तो passport photo टूल पहले exact आकार में काटता है और ऊपर से साइज़ target लग जाता है। एक आदत बना लें: compress करने के बाद फाइल एक बार खोलकर zoom करके देख लें। दस सेकंड की जांच, रिजेक्ट हुए फॉर्म से कहीं सस्ती है।</p></div>
 <h2>आम सवाल</h2><dl class="faq-list"><dt>फोटो को JPG में ठीक 15 KB कैसे बनाऊं?</dt><dd>यहां इमेज कंप्रेसर खोलें, अपनी फोटो डालें, लक्ष्य 15 KB सेट करें और डाउनलोड करें। कंप्रेसर JPG को तब तक फिर से एनकोड करता है जब तक वह आपके तय साइज़ पर न आ जाए, और डाउनलोड से पहले आपको अंतिम साइज़ दिखाता है, ताकि आपको अंदाज़ा न लगाना पड़े कि पोर्टल स्वीकार करेगा या नहीं।</dd><dt>पोर्टल इतनी छोटी फोटो, जैसे 15 KB, क्यों मांगते हैं?</dt><dd>क्योंकि उनके डेटाबेस में ऐसी लाखों फोटो रखी जाती हैं। 15 KB की पासपोर्ट फोटो आम JPG क्वालिटी पर मोटे तौर पर 350 × 440 पिक्सल होती है — स्क्रीन पर छोटी, लेकिन एडमिट कार्ड के थंबनेल और निरीक्षक की जांच के लिए काफी, और पोर्टल उसका करता भी बस यही है।</dd><dt>पहले फोटो का आकार बदलूं या पहले कंप्रेस करूं?</dt><dd>पहले आकार बदलें, फिर कंप्रेस करें। आकार बदलना तेज़ और ठीक-ठीक होता है — फॉर्म जो पिक्सल माप मांगे वह सेट करें, या कोई माप न दिया हो तो पासपोर्ट अनुपात — और फिर जो बचे उसे KB सीमा में कंप्रेस करें। उल्टा करने का मतलब है उस डिटेल को कंप्रेस करना जिसे आप फेंकने वाले हैं।</dd><dt>मेरी फोटो PNG स्क्रीनशॉट है। क्या वह 15 KB JPG बन सकती है?</dt><dd>हां। पहले PNG को JPG में बदलें — स्क्रीनशॉट में वह lossless डिटेल होती है जिसकी फोटो को ज़रूरत नहीं — और फिर 15 KB का लक्ष्य सेट करें। चेहरा और बैकग्राउंड ठीक रहते हैं; जो गायब होता है वह फाइल का वज़न है, पहचान नहीं। सब कुछ आपके ब्राउज़र में चलता है, इसलिए फोटो कभी अपलोड नहीं होती।</dd></dl>
-<div class="try"><span class="t">अपनी फोटो को 15 KB JPG अभी बनाएं</span><a class="btn primary" href="/compress-image/">Compress image to a size</a></div></article>
+<div class="try"><span class="t">अपनी फोटो को 15 KB JPG अभी बनाएं</span><a class="btn primary" href="/compress-image-to-15kb/">Compress Image to 15 KB</a></div></article>
   </section>
 
 </main>
@@ -279,14 +279,14 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=ccf227e5"></script>
-<script defer src="/js/encoders.js?v=ccf227e5"></script>
-<script defer src="/js/docmodel.js?v=ccf227e5"></script>
-<script defer src="/js/convert.js?v=ccf227e5"></script>
-<script defer src="/js/db.js?v=ccf227e5"></script>
-<script defer src="/js/lang.js?v=ccf227e5"></script>
-<script defer src="/js/content.js?v=ccf227e5"></script>
-<script defer src="/js/app.js?v=ccf227e5"></script>
-<script defer src="/js/theme.js?v=ccf227e5"></script>
+<script defer src="/js/formats.js?v=7e7c8135"></script>
+<script defer src="/js/encoders.js?v=7e7c8135"></script>
+<script defer src="/js/docmodel.js?v=7e7c8135"></script>
+<script defer src="/js/convert.js?v=7e7c8135"></script>
+<script defer src="/js/db.js?v=7e7c8135"></script>
+<script defer src="/js/lang.js?v=7e7c8135"></script>
+<script defer src="/js/content.js?v=7e7c8135"></script>
+<script defer src="/js/app.js?v=7e7c8135"></script>
+<script defer src="/js/theme.js?v=7e7c8135"></script>
 </body>
 </html>

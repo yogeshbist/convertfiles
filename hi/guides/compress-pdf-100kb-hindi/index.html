@@ -29,7 +29,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/app.css?v=ccf227e5">
+<link rel="preload" href="/css/app.css?v=7e7c8135" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=7e7c8135"></noscript>
 <!-- site:head -->
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
 <script>window.SITE = {"domain": "https://convertfiles.in", "contact": "support@convertfiles.in", "api": "https://convertfiles-api.convertfiles.workers.dev", "ads": {"client": "ca-pub-3081346168059285", "slots": {"result": "8055560270", "home": "4307886954", "article": "3651168992"}}};</script>
@@ -78,12 +78,12 @@
 </svg>
 
 <!-- masthead:band -->
-<div class="brand-masthead"><img class="brand-masthead-logo" src="/assets/logo.png" alt="" width="480" height="480"><span class="brand-masthead-name">Convert Files</span></div>
+<div class="brand-masthead"><img class="brand-masthead-logo" src="/assets/logo.png" alt="" width="192" height="192"><span class="brand-masthead-name">Convert Files</span></div>
 <!-- /masthead:band -->
 
 <header class="nav">
   <div class="nav-in">
-    <a class="brand" href="/" id="brand" aria-label="Convert Files home"><img class="brand-logo" src="/assets/logo.png" alt="convertfiles.in" width="480" height="480"></a>
+    <a class="brand" href="/" id="brand" aria-label="Convert Files home"><img class="brand-logo" src="/assets/logo.png" alt="convertfiles.in" width="192" height="192"></a>
     <nav class="tabs" aria-label="Sections">
       <a class="tab" id="nav-convert" href="/">Convert</a>
       <button class="tab" id="nav-files">My files <span class="pill" id="files-count"></span></button>
@@ -247,7 +247,7 @@
 <h2>अगर पोर्टल को कोई और साइज़ चाहिए</h2>
 <p>यही टूल कोई भी target लेता है — 200 KB और 500 KB के बटन तैयार हैं, और फॉर्म जो भी नंबर मांगे वो आप खुद लिख सकते हैं। फोटो और हस्ताक्षर के लिए साथ वाला टूल तस्वीरों को 20 KB या 50 KB जैसे exact साइज़ में compress करता है। एक आदत बना लें: compress करने के बाद फाइल एक बार खोलकर zoom करके देख लें। दस सेकंड की जांच, रिजेक्ट हुए फॉर्म से कहीं सस्ती है।</p></div>
 <h2>आम सवाल</h2><dl class="faq-list"><dt>PDF को 100 KB या उससे कम में कैसे कंप्रेस करूं?</dt><dd>यहां PDF कंप्रेसर खोलें, अपनी PDF डालें, लक्ष्य 100 KB सेट करें और नतीजा डाउनलोड करें। कंप्रेसर किसी धुंधले क्वालिटी स्तर के बजाय ठीक आपके तय किए साइज़ का लक्ष्य रखता है, इसलिए फाइल 100 KB पर या उससे नीचे आती है — यही साइज़ भारतीय दाखिला और सरकारी पोर्टलों पर सबसे ज़्यादा मांगा जाता है।</dd><dt>सबसे कम क्वालिटी पर भी मेरी PDF बड़ी क्यों रहती है?</dt><dd>क्योंकि वज़न आपकी और आपके परिवार की फोटो में है, कंप्रेशन सेटिंग में नहीं। फोन की एक फोटो आम तौर पर 2 से 5 MB की होती है — टेक्स्ट के बीस A4 पन्नों के बराबर — और स्कैन की हुई मार्कशीट असल में लिखावट की एक तस्वीर होती है। अंदर की तस्वीरों को फिर से कंप्रेस करना ही नंबर घटाता है; इसीलिए पहले फोटो कंप्रेस करना इतना आम है।</dd><dt>क्या 100 KB तक कंप्रेस करने से मेरा दस्तावेज़ पढ़ने लायक नहीं रहेगा?</dt><dd>यह पन्नों की संख्या पर निर्भर करता है। एक या दो पन्नों का दस्तावेज़ 100 KB पर हल्के नरम किनारों वाला टेक्स्ट रहता है, और पोर्टलों को सिर्फ़ पढ़ने लायक चाहिए। 40 पन्नों की घनी फाइल 100 KB पर धब्बा बन जाती है। काम के हिसाब से क्वालिटी और साइज़ संतुलित करें: स्कैन प्रमाण पत्र 150 से 200 DPI पर ठीक पढ़े जाते हैं, और पोर्टल शायद ही ज़्यादा मांगते हैं।</dd><dt>क्या मेरी PDF किसी सर्वर पर अपलोड होती है?</dt><dd>नहीं। कंप्रेसन पूरी तरह आपके ब्राउज़र में, आपके अपने डिवाइस पर चलता है, और फाइल उसे कभी नहीं छोड़ती। आप कंप्रेस करते समय अपने ब्राउज़र के Network टैब में इसकी जांच कर सकते हैं, या पेज लोड करके wi-fi बंद कर दें और ऑफ़लाइन कंप्रेस करें — यह फिर भी काम करता है।</dd></dl>
-<div class="try"><span class="t">अपनी PDF को 100 KB तक अभी छोटा करें</span><a class="btn primary" href="/compress-pdf/">Compress PDF to a size</a></div></article>
+<div class="try"><span class="t">अपनी PDF को 100 KB तक अभी छोटा करें</span><a class="btn primary" href="/compress-pdf-to-100kb/">Compress PDF to 100 KB</a></div></article>
   </section>
 
 </main>
@@ -279,14 +279,14 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=ccf227e5"></script>
-<script defer src="/js/encoders.js?v=ccf227e5"></script>
-<script defer src="/js/docmodel.js?v=ccf227e5"></script>
-<script defer src="/js/convert.js?v=ccf227e5"></script>
-<script defer src="/js/db.js?v=ccf227e5"></script>
-<script defer src="/js/lang.js?v=ccf227e5"></script>
-<script defer src="/js/content.js?v=ccf227e5"></script>
-<script defer src="/js/app.js?v=ccf227e5"></script>
-<script defer src="/js/theme.js?v=ccf227e5"></script>
+<script defer src="/js/formats.js?v=7e7c8135"></script>
+<script defer src="/js/encoders.js?v=7e7c8135"></script>
+<script defer src="/js/docmodel.js?v=7e7c8135"></script>
+<script defer src="/js/convert.js?v=7e7c8135"></script>
+<script defer src="/js/db.js?v=7e7c8135"></script>
+<script defer src="/js/lang.js?v=7e7c8135"></script>
+<script defer src="/js/content.js?v=7e7c8135"></script>
+<script defer src="/js/app.js?v=7e7c8135"></script>
+<script defer src="/js/theme.js?v=7e7c8135"></script>
 </body>
 </html>

@@ -619,6 +619,62 @@ SEO_PAIRS = SEO.seo_pairs(GRAPH)
 # shared by the tool pages, the guides and the hubs
 TOOL_BY_SLUG = {t['slug']: t for t in TOOLPAGES.all_pages()}
 LANDING_SLUGS = set('%s-to-%s' % p for p in SEO_PAIRS)
+
+
+def tool_btn_label(slug):
+    """Button label for a link to a tool: a fixed-size page (a child) is
+    named from its title ('Compress PDF to 300 KB'), a plain tool by its
+    name."""
+    t = TOOL_BY_SLUG.get(slug)
+    if not t:
+        return slug
+    if t.get('parent'):
+        lab = t['title'].split(' — ')[0].split(' Online')[0]
+        return re.sub(r'(\d)(KB|MB)\b', r'\1 \2', lab)
+    return t['name']
+
+
+def kit_tool_slug(tool, title, text):
+    """Form Kit cards that name an exact size target link to that size's
+    own page instead of the generic tool (1 Dec 2026 GSC fix: the size
+    pages had almost no internal links — some 500 kit buttons pointed at
+    the two generic tools). Conservative: remap only on a 'target N'
+    phrase, a range that contains a size page, a single exact size, or an
+    'under N' cap with a size page at or below it."""
+    sizes = TOOLPAGES.KB_PAGES.get(tool)
+    if not sizes:
+        return tool
+    blob = '%s %s' % (title, text)
+
+    def num(m):
+        return int(float(m.group(1)) * (1024 if m.group(2).upper() == 'MB' else 1))
+
+    tm = re.search(r'(?:target|set to|preset)[^0-9]{0,24}?(\d+(?:\.\d+)?)\s*(KB|MB)', blob, re.I)
+    if tm:
+        n = num(tm)
+        if n in sizes:
+            return '%s-to-%s' % (tool, TOOLPAGES.kb_slug(n))
+        if n <= 2048 and re.search(r'(under|below|within|up to|max|से कम)', blob, re.I):
+            under = [s for s in sizes if s <= n]
+            if under:
+                return '%s-to-%s' % (tool, TOOLPAGES.kb_slug(under[-1]))
+    vals = [num(m) for m in re.finditer(r'(\d+(?:\.\d+)?)\s*(KB|MB)', blob, re.I)]
+    for m in re.finditer(r'(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)\s*(KB|MB)', blob, re.I):
+        f = 1024 if m.group(3).upper() == 'MB' else 1
+        vals += [int(float(m.group(1)) * f), int(float(m.group(2)) * f)]
+    if len(vals) >= 2:
+        inside = [s for s in sizes if min(vals) <= s <= max(vals)]
+        if inside:
+            return '%s-to-%s' % (tool, TOOLPAGES.kb_slug(inside[len(inside) // 2]))
+    elif len(vals) == 1:
+        n = vals[0]
+        if n in sizes:
+            return '%s-to-%s' % (tool, TOOLPAGES.kb_slug(n))
+        if n <= 2048 and re.search(r'(under|below|within|up to|max|से कम)', blob, re.I):
+            under = [s for s in sizes if s <= n]
+            if under:
+                return '%s-to-%s' % (tool, TOOLPAGES.kb_slug(under[-1]))
+    return tool
 HERO_P = '<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>'
 
 
@@ -806,7 +862,7 @@ for gd in CONTENT['GUIDES']:
             ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in gd['faq'])))
     if gd.get('tryTool'):
         article.append('<div class="try"><span class="t">%s</span><a class="btn primary" href="/%s/">%s</a></div>'
-                       % (esc(gd.get('tryLabel') or 'Try it — free, in your browser.'), gd['tryTool'], esc(TOOL_BY_SLUG[gd['tryTool']]['name'] if gd['tryTool'] in TOOL_BY_SLUG else gd['tryTool'])))
+                       % (esc(gd.get('tryLabel') or 'Try it — free, in your browser.'), gd['tryTool'], esc(tool_btn_label(gd['tryTool']))))
     elif gd.get('tryFrom'):
         article.append('<div class="try"><span class="t">%s</span><a class="btn primary" href="/%s-to-%s/">Convert .%s to .%s</a></div>'
                        % (esc(gd.get('tryLabel') or ('Try it: convert a .%s to .%s — free, in your browser.' % (gd['tryFrom'], gd['tryTo']))), gd['tryFrom'], gd['tryTo'], gd['tryFrom'], gd['tryTo']))
@@ -1357,8 +1413,8 @@ def exam_detail(e, lang):
         for k in c['kit']:
             btn = ''
             if k.get('tool'):
-                tname = TOOL_BY_SLUG[k['tool']]['name'] if k['tool'] in TOOL_BY_SLUG else k['tool']
-                btn = '<a class="btn primary" href="/%s/">%s</a>' % (k['tool'], esc(tname))
+                _slug = kit_tool_slug(k['tool'], k['title'], k['text'])
+                btn = '<a class="btn primary" href="/%s/">%s</a>' % (_slug, esc(tool_btn_label(_slug)))
             kit.append('<div class="kitcard"><h3>%s</h3><p>%s</p>%s</div>' % (esc(k['title']), esc(k['text']), btn))
         body.append('<h2>%s</h2><div class="kit">%s</div><p>%s</p>' % (
             'Form Kit — फाइलें यहीं तैयार करो (फ्री)' if hi else 'Form Kit — prepare every file here, free',
@@ -1687,8 +1743,12 @@ for t in TOOLPAGES.all_pages():
               'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'INR'}, 'description': t['desc']}
     body = ['<section class="tool" id="tool" aria-label="%s"></section>' % esc(t['h1']),
             '<section class="seo">', crumb_html,
-            '<p class="lead">%s</p>' % esc(t['intro']),
-            '<h2>How to use it</h2><ol class="howto">' + ''.join('<li><b>%s</b>%s</li>' % (esc(s[0]), (' ' + esc(s[1])) if s[1] else '') for s in steps) + '</ol>',
+            '<p class="lead">%s</p>' % esc(t['intro'])]
+    if t.get('uses'):
+        body.append('<h2>%s</h2><dl class="faq-list">%s</dl>' % (
+            esc(t.get('uses_h', 'Where you need it')),
+            ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(u[0]), esc(u[1])) for u in t['uses'])))
+    body += ['<h2>How to use it</h2><ol class="howto">' + ''.join('<li><b>%s</b>%s</li>' % (esc(s[0]), (' ' + esc(s[1])) if s[1] else '') for s in steps) + '</ol>',
             '<h2>Questions</h2><dl class="faq-list">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in t['faq']) + '</dl>',
             '<h2>Related tools</h2><div class="rel">%s</div>' % related_links(t.get('related', [])),
             '<p class="seo-more"><a href="/tools/">All tools</a> &middot; <a href="/formats/">All %d conversions</a></p>' % len(SEO_PAIRS),

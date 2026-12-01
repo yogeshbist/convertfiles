@@ -627,7 +627,7 @@
    "seo_title": "Compress PDF to 100 KB Online Free — No Upload, No Signup",
    "teaser": "A portal wants your PDF under 100 KB? Here is how to shrink it free in your browser — the file never leaves your device.",
    "alt": "compress-pdf-100kb-hindi",
-   "tryTool": "compress-pdf",
+   "tryTool": "compress-pdf-to-100kb",
    "tryLabel": "Compress your PDF to 100 KB — free, in your browser.",
    "body": [
     "p:Government portals, college admissions and job sites often set the same hard rule: your uploaded PDF must be under 100 KB. A scanned document is usually ten or twenty times that, so the form rejects it and the deadline does not move. The good news is that most of that weight is waste — oversized scans and uncompressed images — and it can be removed in under a minute, free, without uploading your document anywhere.",
@@ -669,7 +669,7 @@
    "seo_title": "PDF को 100 KB में Compress करें — फ्री ऑनलाइन, बिना अपलोड",
    "teaser": "फॉर्म में PDF 100 KB से कम चाहिए? जानिए कैसे अपने ब्राउज़र में ही फ्री में PDF छोटा करें — फाइल आपके फोन से बाहर जाती ही नहीं।",
    "alt": "compress-pdf-to-100kb",
-   "tryTool": "compress-pdf",
+   "tryTool": "compress-pdf-to-100kb",
    "tryLabel": "अपनी PDF को 100 KB तक अभी छोटा करें",
    "body": [
     "p:सरकारी फॉर्म, कॉलेज एडमिशन और नौकरी की वेबसाइट्स पर एक नियम बार-बार आता है — आपकी PDF 100 KB से कम होनी चाहिए। स्कैन किया हुआ दस्तावेज़ आमतौर पर इससे दस-बीस गुना बड़ा होता है, इसलिए पोर्टल उसे रिजेक्ट कर देता है और आखिरी तारीख रुकती नहीं। अच्छी खबर ये है कि PDF का ज़्यादातर वज़न फालतू होता है — बड़े स्कैन और बिना compress की हुई तस्वीरें — और इसे एक मिनट से भी कम में, बिल्कुल फ्री, हटाया जा सकता है।",
@@ -710,7 +710,7 @@
    "seo_title": "Compress PDF to 300 KB Online Free — No Upload, No Signup",
    "teaser": "A portal wants your PDF under 300 KB? Here is how to shrink it free in your browser — the file never leaves your device.",
    "alt": "compress-pdf-300kb-hindi",
-   "tryTool": "compress-pdf",
+   "tryTool": "compress-pdf-to-300kb",
    "tryLabel": "Compress your PDF to 300 KB — free, in your browser.",
    "body": [
     "p:Plenty of portals set their upload limit at 300 KB — generous enough for a few scanned pages, far too small for what a phone scanner app produces. A three-page marksheet scanned at full quality can pass 3 MB, ten times the limit, so the upload fails even though the document itself is short. The weight is almost all waste, and it can be removed in under a minute, free, without uploading your document anywhere.",
@@ -752,7 +752,7 @@
    "seo_title": "PDF को 300 KB में Compress करें — फ्री ऑनलाइन, बिना अपलोड",
    "teaser": "फॉर्म में PDF 300 KB से कम चाहिए? जानिए कैसे अपने ब्राउज़र में ही फ्री में PDF छोटा करें — फाइल आपके फोन से बाहर जाती ही नहीं।",
    "alt": "compress-pdf-to-300kb",
-   "tryTool": "compress-pdf",
+   "tryTool": "compress-pdf-to-300kb",
    "tryLabel": "अपनी PDF को 300 KB तक अभी छोटा करें",
    "body": [
     "p:कई पोर्टल अपनी अपलोड सीमा 300 KB रखते हैं — कुछ स्कैन किए पन्नों के लिए काफी, लेकिन फोन के स्कैनर ऐप की बनाई फाइल के सामने बहुत कम। तीन पन्नों की मार्कशीट पूरी क्वालिटी में स्कैन हो तो 3 MB पार कर जाती है, यानी सीमा से दस गुना, और अपलोड फेल हो जाता है। अच्छी खबर ये है कि PDF का ज़्यादातर वज़न फालतू होता है — और इसे एक मिनट से भी कम में, बिल्कुल फ्री, हटाया जा सकता है।",
@@ -793,7 +793,7 @@
    "seo_title": "Compress PDF to 2 MB Online Free — No Upload, No Signup",
    "teaser": "A portal or email wants your PDF under 2 MB? Here is how to shrink it free in your browser — the file never leaves your device.",
    "alt": "compress-pdf-2mb-hindi",
-   "tryTool": "compress-pdf",
+   "tryTool": "compress-pdf-to-2mb",
    "tryLabel": "Compress your PDF to 2 MB — free, in your browser.",
    "body": [
     "p:Two megabytes is the limit that shows up when a portal wants everything in one file — the whole application packet, all certificates together — or when an email refuses to carry your attachment. A phone-scanned set of documents easily reaches 10 or 20 MB, five or ten times the limit. Most of that weight is waste, and it can be removed in a minute or two, free, without uploading your documents anywhere.",
@@ -835,7 +835,7 @@
    "seo_title": "PDF को 2 MB में Compress करें — फ्री ऑनलाइन, बिना अपलोड",
    "teaser": "फॉर्म या ईमेल में PDF 2 MB से कम चाहिए? जानिए कैसे अपने ब्राउज़र में ही फ्री में PDF छोटा करें — फाइल आपके फोन से बाहर जाती ही नहीं।",
    "alt": "compress-pdf-to-2mb",
-   "tryTool": "compress-pdf",
+   "tryTool": "compress-pdf-to-2mb",
    "tryLabel": "अपनी PDF को 2 MB तक अभी छोटा करें",
    "body": [
     "p:2 MB की सीमा तब आती है जब पोर्टल सब कुछ एक ही फाइल में चाहता है — पूरा आवेदन पैकेट, सारे प्रमाणपत्र एक साथ — या जब ईमेल आपका attachment ले जाने से मना कर देता है। फोन से स्कैन किए दस्तावेज़ों का सेट आसानी से 10 या 20 MB पहुंच जाता है, यानी सीमा से पांच-दस गुना। इस वज़न का ज़्यादातर हिस्सा फालतू होता है — और इसे एक-दो मिनट में, बिल्कुल फ्री, हटाया जा सकता है।",
@@ -876,7 +876,7 @@
    "seo_title": "Photo Size 15 KB JPG Online Free — No Upload, No Signup",
    "teaser": "A form wants your photo at 15 KB in JPG? Here is how to shrink any photo to exactly that size, free in your browser.",
    "alt": "photo-size-15-kb-jpg-hindi",
-   "tryTool": "compress-image",
+   "tryTool": "compress-image-to-15kb",
    "tryLabel": "Make your photo a 15 KB JPG — free, in your browser.",
    "body": [
     "p:Fifteen kilobytes is one of the smallest sizes a form ever asks for — it appears for signatures, thumb-size photos and older portals with strict upload limits. A phone photo is two or three hundred times bigger, so the upload fails outright. The fix takes under a minute, is free, and happens without uploading your photo anywhere.",
@@ -918,7 +918,7 @@
    "seo_title": "Photo Size 15 KB JPG करें — फ्री ऑनलाइन, बिना अपलोड",
    "teaser": "फॉर्म में फोटो 15 KB की JPG चाहिए? जानिए कैसे किसी भी फोटो को ठीक उसी साइज़ में छोटा करें — फ्री, अपने ब्राउज़र में ही।",
    "alt": "photo-size-15-kb-jpg",
-   "tryTool": "compress-image",
+   "tryTool": "compress-image-to-15kb",
    "tryLabel": "अपनी फोटो को 15 KB JPG अभी बनाएं",
    "body": [
     "p:15 KB उन सबसे छोटे साइज़ों में है जो कोई फॉर्म कभी मांगता है — ये हस्ताक्षर, बहुत छोटी फोटो और सख्त अपलोड सीमा वाले पुराने पोर्टल पर आता है। फोन की फोटो इससे दो-तीन सौ गुना बड़ी होती है, इसलिए अपलोड सीधे फेल हो जाता है। इसका हल एक मिनट से भी कम में मिलता है, बिल्कुल फ्री है, और आपकी फोटो कहीं अपलोड किए बिना होता है।",

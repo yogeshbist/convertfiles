@@ -257,10 +257,20 @@ TOOLS = [
          desc='See the hidden metadata in a photo — camera, date, GPS location — and remove it without re-encoding. Free, in your browser, nothing uploaded.',
          intro='Photos carry the camera model, the date and often the exact GPS location of where they were taken. See what yours reveal, then strip it. JPEG, PNG and WebP are cleaned without touching the picture itself. ' + NOTHING,
          steps=[('Drop the photos', 'The metadata is shown at once, including any location.'), ('Check what is there', 'A red GPS line means the photo says where it was taken.'), ('Remove and download', 'The picture is identical; the data is gone.')],
+         uses_h='When to strip a photo\u2019s metadata',
+         uses=[('Before sharing photos publicly',
+                'A photo posted to a classified ad, a marketplace listing or a public page can carry the GPS coordinates of your home. Strip the metadata first and the picture shows only what it shows.'),
+               ('Photos of documents and ID proofs',
+                'Photos sent for verification carry the phone model and the exact time they were taken. Removing the metadata leaves a clean file that says nothing beyond the document itself.'),
+               ('Property and selling listings',
+                'Listing photos taken at a property reveal its exact location through GPS tags, even when the address is kept vague in the listing text. Clean them before uploading.')],
          faq=[('Does removing EXIF reduce image quality?', 'Not for JPEG, PNG or WebP — the metadata segments are cut out and the image data is copied byte for byte. Other formats are re-saved as JPEG at high quality.'),
               ('Why is the file only slightly smaller?', 'Metadata is usually a few kilobytes; an embedded preview thumbnail can be tens of kilobytes, which is where any real saving comes from. The picture itself is copied byte for byte, so the file size mostly stays the same — what leaves is the data about the photo, not the photo.'),
               ('Does WhatsApp remove EXIF?', 'WhatsApp and most social networks strip it on upload, but email, cloud drives and many websites do not. Cleaning it yourself is the only way to be sure.'),
-              ('Will my photo appear rotated afterwards?', 'No. If the photo relied on an orientation tag, it is re-saved the right way up so it still displays correctly. That matters because the strip removes the tag — without the re-save, the picture would fall back to its stored sideways orientation in many viewers.')],
+              ('Will my photo appear rotated afterwards?', 'No. If the photo relied on an orientation tag, it is re-saved the right way up so it still displays correctly. That matters because the strip removes the tag — without the re-save, the picture would fall back to its stored sideways orientation in many viewers.'),
+              ('Can a photo really reveal where I live?', 'Yes, if it was taken at home with location tagging on. The GPS coordinates sit in the EXIF data, accurate to a few metres, and anyone who downloads the original file can read them with a free viewer — including this site\u2019s metadata viewer. Photos sent through WhatsApp are stripped by WhatsApp itself; photos shared as files, by email or on most websites are not.'),
+              ('Does removing EXIF change the photo itself?', 'No. For JPEG, PNG and WebP the picture data is copied byte for byte; only the metadata segments are cut. The cleaned photo looks identical, pixel for pixel — it simply no longer says where, when or with what it was taken.'),
+              ('How do I check what my photo reveals before I share it?', 'Drop it on the view metadata tool first: any GPS location is shown in red at the top of the list. If it is there, strip it here and share the cleaned copy.')],
          related=['view-metadata', 'compress-image', 'heic-to-jpg']),
 
     dict(slug='view-metadata', group='image', name='View photo metadata',
@@ -424,6 +434,115 @@ KB_OVERRIDES = {
         'Compress PDF to 300KB Online Free — No Upload, No Sign-Up',
         'Compress a PDF to 300KB or under — the exact size portals ask for, already preset on this page. '
         'Drop the file, press the button, download. Free, no sign-up, and nothing is uploaded: it runs in your browser.'),
+    'compress-pdf-to-100kb': (
+        'Compress PDF to 100KB Online Free — No Upload, No Sign-Up',
+        'Compress a PDF to 100KB or under — the size form portals set for document uploads, already preset on this page. '
+        'Drop the file, press the button, download. Free, no sign-up, and nothing is uploaded: it runs in your browser.'),
+    'compress-pdf-to-2mb': (
+        'Compress PDF to 2MB Online Free — No Upload, No Sign-Up',
+        'Compress a PDF to 2MB or under — already preset on this page. Small enough to email and upload anywhere, '
+        'big enough to look like the original. Free, no sign-up, and nothing is uploaded: it runs in your browser.'),
+    'compress-image-to-40kb': (
+        'Compress Image to 40KB Online Free — No Upload, No Sign-Up',
+        'Compress a JPG or PNG photo to 40KB or under — the size exam and job forms ask for, already preset on this page. '
+        'Free, no sign-up, and nothing is uploaded: it runs in your browser.'),
+}
+
+
+# Per-page content overrides for the size pages people actually search for
+# (1 Dec 2026 GSC fix round: these pages lost most of their impressions in
+# the November core update while their rankings held — the shared template
+# was too thin to keep showing for the range of queries they used to win).
+# 'intro' replaces the template intro, 'uses' renders as its own section
+# (uses_h is its heading), 'faq' is appended to the template questions.
+KB_CONTENT_OVERRIDES = {
+    'compress-pdf-to-100kb': {
+        'intro': ('100 KB is the ceiling many uploads set for a document PDF — a marksheet, a certificate, an ID proof. '
+                  'Drop the PDF and it comes back under 100 KB, the target already set. Strong compression redraws the '
+                  'pages as pictures at the size the target needs; Light compression keeps the text selectable. ') + NOTHING,
+        'uses_h': 'Where you need a PDF under 100 KB',
+        'uses': [('Job and exam form uploads',
+                  'Document uploads on application forms are often capped at 100 KB or 200 KB per file. A phone scan of a '
+                  'single page usually starts at 1–3 MB, so it has to come down a long way — that is the job this page is preset for.'),
+                 ('Certificates and marksheets',
+                  'A scanned marksheet or certificate that will be read on screen, not printed, loses nothing that matters '
+                  'at 100 KB: names, marks and seals stay readable at the resolution the tool picks.'),
+                 ('Email and messaging attachments',
+                  'When a PDF has to travel by email or a messaging app and the original scan is several MB, a 100 KB '
+                  'version sends instantly and opens fast on the other side.')],
+        'faq': [('My scan is 5 MB. Can it really reach 100 KB?',
+                 'Yes, if the pages stay readable at the smaller size. Strong compression redraws each page as a picture '
+                 'sized for the target, and a one- or two-page scan reaches 100 KB comfortably. A long, dense document may '
+                 'not — then you get the smallest readable version and a note saying so, rather than a blur.'),
+                ('The portal still rejects my 100 KB PDF. Why?',
+                 'Size is only one of the checks. Portals also reject the wrong file type (a JPG renamed to .pdf), extra '
+                 'pages merged in that the notice does not ask for, or a file name with spaces and special characters. '
+                 'Compress here first, then check the name and page count against what the notice asks.'),
+                ('100 KB or 200 KB — which page should I use?',
+                 'Use the exact number your form or notice states. If it says up to 100 KB, this page; up to 200 KB, the '
+                 '200 KB page. A bigger target keeps more detail, so never compress further than the form asks.')]},
+    'compress-pdf-to-300kb': {
+        'intro': ('300 KB is the document size a large share of online application forms ask for — big enough for a '
+                  'clear multi-page scan, small enough for a portal to accept. The target is already set: drop the PDF '
+                  'and download it back under 300 KB. ') + NOTHING,
+        'uses_h': 'Where you need a PDF under 300 KB',
+        'uses': [('Application-form document uploads',
+                  'Marksheets, certificates and category or income proofs are commonly asked as one PDF under 300 KB. '
+                  'Merge the pages first if they are separate scans, then bring the merged file under the limit here.'),
+                 ('Scanned documents that stay sharp',
+                  'At 300 KB a two- to four-page scan keeps print-readable detail — the middle ground between the tight '
+                  '100 KB pages and a full-size scan.'),
+                 ('One PDF instead of many photos',
+                  'Portals that ask for one PDF of all your documents reject a pile of JPGs. Put the pages into one PDF '
+                  'with the images-to-PDF tool, then set its size here.')],
+        'faq': [('How many pages can fit in 300 KB?',
+                 'It depends on the pages. A clean text page redraws to roughly 40–80 KB at readable quality, so three '
+                 'to five pages is typical; photo-heavy pages take more. If the file cannot reach 300 KB readably, you '
+                 'get the smallest readable version and a note saying so.'),
+                ('Should I use Strong or Light compression for 300 KB?',
+                 'Strong, for scans and photo PDFs — it is the mode that can move megabytes. Light keeps the text '
+                 'selectable and only rewrites the file structure, so it suits a text PDF that is only slightly over '
+                 'the limit.')]},
+    'compress-pdf-to-2mb': {
+        'intro': ('2 MB is the comfortable size: small enough to email and upload anywhere, big enough that a document '
+                  'looks exactly like the original. The target is preset — drop the PDF and get it back under 2 MB. ') + NOTHING,
+        'uses_h': 'Where you need a PDF under 2 MB',
+        'uses': [('Email attachments',
+                  'A scan that starts at 10–20 MB bounces off slow connections and fills inboxes. At 2 MB the same '
+                  'document sends in seconds and still prints cleanly.'),
+                 ('Applications that allow up to 2 MB',
+                  'Where a portal allows 2 MB, use the room: the pages keep near-original quality instead of being '
+                  'squeezed to a smaller cap meant for tighter forms.'),
+                 ('Keeping records digitally',
+                  'Bills, agreements and records you keep on a drive or in the cloud stay readable for years at 2 MB a '
+                  'file, without a folder of 20 MB scans eating the space.')],
+        'faq': [('Will a 2 MB PDF print well?',
+                 'Yes. Pages are redrawn at a resolution picked for the 2 MB target, which for typical documents is at '
+                 'or near print quality. Only a poster-size print would want the untouched original.'),
+                ('My PDF is already under 2 MB. Should I compress it anyway?',
+                 'There is nothing to gain — the tool tells you it is already under the target. Compressing again can '
+                 'only redraw pages that did not need it.')]},
+    'compress-image-to-40kb': {
+        'intro': ('40 KB is the photo size Indian exam and job forms ask for again and again — big enough for a clear '
+                  'face photo, small enough for the portal to accept. The target is preset: drop the photo and download '
+                  'it back under 40 KB. ') + NOTHING,
+        'uses_h': 'Where you need a photo under 40 KB',
+        'uses': [('Exam and job form photos',
+                  'Forms that state a photo of 20–50 KB reject files that are bigger — and sometimes smaller — than the '
+                  'band. 40 KB sits safely inside it, at roughly 500 pixels wide: clearly recognisable on an admit card.'),
+                 ('Photo and signature sets',
+                  'When the same form also wants a signature in a small KB band, prepare both here: the photo at 40 KB, '
+                  'and the signature on the 20 KB or 30 KB page.'),
+                 ('Profile and ID uploads',
+                  'Any portal that caps a profile or ID photo at 50 KB accepts a 40 KB file with room to spare.')],
+        'faq': [('What dimensions work best for a 40 KB photo?',
+                 'The size forms pair with this KB band is usually a passport-style 3.5 × 4.5 cm photo — about 413 × 531 '
+                 'pixels at 300 dpi, or 276 × 354 at 200 dpi. Use the passport photo tool for the exact shape first, '
+                 'then this page for the exact file size.'),
+                ('My photo is under 40 KB already, but the form rejects it. Why?',
+                 'Then the problem is not the file size: check the dimensions the notice states, that the file is a JPG '
+                 '(not a PNG or a renamed file), and that the background and face size match the rules. Your exam\u2019s '
+                 'photo guide lists all three.')]},
 }
 
 
@@ -473,6 +592,15 @@ def kb_page(base, kb):
         d['related'] = [base['slug'] + '-to-' + kb_slug(k) for k in KB_PAGES['compress-pdf'] if k != kb] + ['merge-pdf', 'images-to-pdf']
     if d['slug'] in KB_OVERRIDES:
         d['title'], d['desc'] = KB_OVERRIDES[d['slug']]
+    _c = KB_CONTENT_OVERRIDES.get(d['slug'])
+    if _c:
+        if _c.get('intro'):
+            d['intro'] = _c['intro']
+        if _c.get('uses'):
+            d['uses'] = _c['uses']
+            d['uses_h'] = _c.get('uses_h', 'Where you need it')
+        if _c.get('faq'):
+            d['faq'] = d['faq'] + _c['faq']
     return d
 
 

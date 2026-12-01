@@ -29,7 +29,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/app.css?v=ccf227e5">
+<link rel="preload" href="/css/app.css?v=7e7c8135" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=7e7c8135"></noscript>
 <!-- site:head -->
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
 <script>window.SITE = {"domain": "https://convertfiles.in", "contact": "support@convertfiles.in", "api": "https://convertfiles-api.convertfiles.workers.dev", "ads": {"client": "ca-pub-3081346168059285", "slots": {"result": "8055560270", "home": "4307886954", "article": "3651168992"}}};</script>
@@ -78,12 +78,12 @@
 </svg>
 
 <!-- masthead:band -->
-<div class="brand-masthead"><img class="brand-masthead-logo" src="/assets/logo.png" alt="" width="480" height="480"><span class="brand-masthead-name">Convert Files</span></div>
+<div class="brand-masthead"><img class="brand-masthead-logo" src="/assets/logo.png" alt="" width="192" height="192"><span class="brand-masthead-name">Convert Files</span></div>
 <!-- /masthead:band -->
 
 <header class="nav">
   <div class="nav-in">
-    <a class="brand" href="/" id="brand" aria-label="Convert Files home"><img class="brand-logo" src="/assets/logo.png" alt="convertfiles.in" width="480" height="480"></a>
+    <a class="brand" href="/" id="brand" aria-label="Convert Files home"><img class="brand-logo" src="/assets/logo.png" alt="convertfiles.in" width="192" height="192"></a>
     <nav class="tabs" aria-label="Sections">
       <a class="tab" id="nav-convert" href="/">Convert</a>
       <button class="tab" id="nav-files">My files <span class="pill" id="files-count"></span></button>
@@ -247,7 +247,7 @@
 <h2>If the portal wants a different size</h2>
 <p>The same tool takes any target — 100 KB, 300 KB and 500 KB are one tap presets, and you can type any number the form asks for, in KB. For photographs and signatures the companion tool compresses images to exact sizes like 20 KB or 50 KB. One habit worth keeping: after compressing, open the result once and zoom in. Ten seconds of checking beats a rejected application.</p></div>
 <h2>Questions</h2><dl class="faq-list"><dt>My PDF is 2.4 MB and the portal allows 2 MB. How do I bring it under?</dt><dd>Open the compressor here, drop the file in, set the target to 2 MB and download. The tool aims at the size you set, so the result lands just under 2 MB without you having to guess a quality level. Keep the scans in the file at 200 to 300 DPI so the portal&#x27;s zoom check still passes.</dd><dt>Why do portals reject files that look only slightly over the limit?</dt><dd>Because their limit is a hard byte count, not a judgement call. Their 2 MB is 2,000,000 bytes — or 2,097,152, if they mean MiB — and your 2.4 MB report is over both. Any file even a few kilobytes over is rejected the same way, which is why aiming just under the limit matters more than aiming roughly at it.</dd><dt>Is it better to compress to 2 MB or re-scan at lower DPI?</dt><dd>Compress the file you have; re-scanning is the slow path and risks worse alignment and lighting. But check what is actually heavy before you compress: a native digital PDF, like one downloaded from a university, is usually well under 1 MB already, and if yours is over 2 MB it is almost certainly scans, photos, or both.</dd><dt>Is my PDF uploaded anywhere?</dt><dd>No. The compression runs in your browser, on your device, and the file never leaves it — which is the point when the document is a dissertation, a tender or a thesis with unpublished data. You can verify it in the Network tab, or disconnect from the internet after the page loads and compress offline.</dd></dl>
-<div class="try"><span class="t">Compress your PDF to 2 MB — free, in your browser.</span><a class="btn primary" href="/compress-pdf/">Compress PDF to a size</a></div></article>
+<div class="try"><span class="t">Compress your PDF to 2 MB — free, in your browser.</span><a class="btn primary" href="/compress-pdf-to-2mb/">Compress PDF to 2 MB</a></div></article>
   </section>
 
 </main>
@@ -279,14 +279,14 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=ccf227e5"></script>
-<script defer src="/js/encoders.js?v=ccf227e5"></script>
-<script defer src="/js/docmodel.js?v=ccf227e5"></script>
-<script defer src="/js/convert.js?v=ccf227e5"></script>
-<script defer src="/js/db.js?v=ccf227e5"></script>
-<script defer src="/js/lang.js?v=ccf227e5"></script>
-<script defer src="/js/content.js?v=ccf227e5"></script>
-<script defer src="/js/app.js?v=ccf227e5"></script>
-<script defer src="/js/theme.js?v=ccf227e5"></script>
+<script defer src="/js/formats.js?v=7e7c8135"></script>
+<script defer src="/js/encoders.js?v=7e7c8135"></script>
+<script defer src="/js/docmodel.js?v=7e7c8135"></script>
+<script defer src="/js/convert.js?v=7e7c8135"></script>
+<script defer src="/js/db.js?v=7e7c8135"></script>
+<script defer src="/js/lang.js?v=7e7c8135"></script>
+<script defer src="/js/content.js?v=7e7c8135"></script>
+<script defer src="/js/app.js?v=7e7c8135"></script>
+<script defer src="/js/theme.js?v=7e7c8135"></script>
 </body>
 </html>

@@ -849,10 +849,10 @@ body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-ev
 /* 3 — Liquid Glass (light): frosted white over a soft pastel wash */
 [data-theme="liquid"]{color-scheme:light;
   --bg:#F4F1FA; --surface:#FFFFFF; --surface-2:#F3F0FA; --surface-3:#E9E4F5;
-  --ink:#1F2937; --ink-2:#374151; --muted:#6B7280;
+  --ink:#1F2937; --ink-2:#374151; --muted:#5B6472;
   --line:#E3DEF2; --line-2:#CFC8E6;
   --accent:#7C3AED; --accent-d:#6D28D9; --accent-soft:#EDE9FE; --accent-ink:#FFFFFF;
-  --pop:#0284C7; --pop-d:#0369A1; --pop-soft:#E0F2FE; --fam-mix:#1F2937; --scrim:rgba(31,41,55,.42); --canvas:#E9E4F5;
+  --pop:#0369A1; --pop-d:#0369A1; --pop-soft:#E0F2FE; --fam-mix:#1F2937; --scrim:rgba(31,41,55,.42); --canvas:#E9E4F5;
   --ok:#15803D; --ok-soft:#DCFCE7; --err:#DC2626; --err-soft:#FEE2E2;
   --shadow:0 1px 2px rgba(31,41,55,.06),0 10px 30px rgba(31,41,55,.10);
   --shadow-lg:0 2px 4px rgba(31,41,55,.08),0 24px 60px rgba(31,41,55,.16);

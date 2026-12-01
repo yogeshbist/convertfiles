@@ -594,6 +594,30 @@ for _e in EXAMS_SORTED[:4]:
                '<h3>%s</h3><p>%s</p><span class="rt">%s</span></a>'
                % (_e['slug'], esc(_e['advt']), _cls, esc(_status), esc(_c['name']), esc(_c['tagline']), ' \u00b7 '.join(_facts)))
 index = replace_block(index, 'home:exams', ''.join(_ec))
+# Mock Tests promo section on the homepage (added 1 Dec 2026, SEO internal
+# linking — the hub was reachable from the body of no page, only the nav).
+# The section shell is inserted once, right before the About section and
+# inside the home:only region, so strip_home() keeps it homepage-only; the
+# cards ride in a home:mock block so later builds refresh them exactly
+# like home:exams above.
+if '<!-- home:mock -->' not in index:
+    index = index.replace('    <section class="home rv" id="about">',
+        '    <section class="home rv">\n'
+        '      <div class="home-h"><h2>Mock Tests</h2><a class="btn sm" href="/mock-tests/">All mock tests</a></div>\n'
+        '      <p class="lead">Free online mock tests \u2014 asal previous-year papers aur official pattern par bane model (sample) papers, timer, auto-submit, instant result aur topic-wise feedback ke saath. Koi sign-up nahi.</p>\n'
+        '      <div class="guides" id="home-mock"><!-- home:mock -->\n<!-- /home:mock --></div>\n'
+        '    </section>\n\n'
+        '    <section class="home rv" id="about">', 1)
+_mkc = []
+for _m in MOCKTESTS:
+    _nq = len(load_json(_m['data'][:-5]))
+    _mkc.append('<a class="gcard rv xmini" href="/mock-tests/%s/">'
+                '<span class="cat">%s</span>'
+                '<h3>%s</h3><p>%s</p><span class="rt">%d questions \u00b7 %d min \u00b7 Free</span></a>'
+                % (_m['slug'],
+                   'Model Paper \u00b7 Sample Test' if _m.get('kind') == 'model' else 'Previous Year Paper',
+                   esc(_m['title_en']), esc(_m['paper_en']), _nq, _m['minutes']))
+index = replace_block(index, 'home:mock', ''.join(_mkc))
 index = re.sub(r'(<a class="btn sm" href="/exam-forms/">)(?:All exams|See all \d+ sarkari exam forms)(</a>)',
                r'\g<1>See all %d sarkari exam forms\g<2>' % len(OPEN_EXAMS), index)
 # Sitewide footer discovery links for the Results / Admit Card pages (added
@@ -2031,8 +2055,8 @@ for _lang in ('en', 'hi'):
     _faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
                'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _faq_items]}
     _hpage = replace_block(BASE, 'page:meta', page_meta(
-        'Mock Tests — पिछले Papers के Free Online Test, Timer और Feedback के साथ' if _hi else
-        'Mock Tests — Free Online Previous-Year Paper Tests with Timer & Feedback',
+        'Mock Tests — पिछले Papers और Model Papers के Free Online Test, Timer और Feedback के साथ' if _hi else
+        'Mock Tests — Free Online Mock Tests: Previous-Year Papers & Model Practice Tests',
         'पिछले सालों के असल sarkari exam papers के free online mock test, और जहाँ board paper public नहीं करता वहाँ official pattern पर बने model papers — timer, auto-submit, instant result और topic-wise feedback। RRB NTPC समेत सारे exams card-wise, आने वाले exam पहले। कोई sign-up नहीं।' if _hi else
         'Free online mock tests from real previous-year sarkari exam papers, plus model papers built on the official pattern where boards publish no papers — timer, auto-submit, instant result and topic-wise feedback. Every exam as a card, upcoming exams first. No sign-up.',
         _base + 'mock-tests/', jsonld=[_hc_ld, _faq_ld],
@@ -2094,11 +2118,24 @@ for _m in MOCKTESTS:
     _tb.append('<script type="application/json" id="mt-data">' + _payload + '</script>')
     _tb.append('</div>')
     _is_model = _m.get('kind') == 'model'
+    # SEO (1 Dec 2026): kind-aware title/description carrying the question
+    # count and the search phrases candidates actually type ('Previous Year
+    # Paper' / 'Sample Practice Paper', 'Free Online Mock Test'), built only
+    # from fields already in mocktests.json. Plus a Quiz schema block that
+    # states only what the page verifiably is — free, timed, about this exam.
+    _mt_title = ('%s — Sample Practice Paper (Model Test), %d Questions, Free Online' % (_m['crumb_en'], _nq)) if _is_model else \
+        ('%s Previous Year Paper — %d Questions, Free Online Mock Test' % (_m['crumb_en'], _nq))
+    _mt_desc = ('Free online model test — %s sample practice paper (official pattern): %d questions, %d min timer, auto-submit, instant result & feedback. No sign-up.' % (_m['crumb_en'], _nq, _m['minutes'])) if _is_model else \
+        ('Free online mock test — %s ka asal previous-year paper: %d questions, %d min timer, auto-submit, instant result & topic-wise feedback. No sign-up.' % (_m['crumb_en'], _nq, _m['minutes']))
+    _quiz_ld = {'@context': 'https://schema.org', '@type': 'Quiz', 'name': _m['title_en'],
+                'url': DOMAIN + '/mock-tests/' + _m['slug'] + '/', 'description': _mt_desc,
+                'inLanguage': 'en-IN', 'isAccessibleForFree': True,
+                'timeRequired': 'PT%dM' % _m['minutes'],
+                'about': {'@type': 'Thing', 'name': _m['crumb_en']},
+                'publisher': {'@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/'}}
     _tpage = replace_block(BASE, 'page:meta', page_meta(
-        _m['title_en'] + ' — Free Online Test with Timer & Topic-wise Feedback',
-        ('%s ke official pattern par bana model (sample) mock test do — %d questions, %d minute timer, auto-submit, instant result aur topic-wise feedback. Free, no sign-up.' % (_m['crumb_en'], _nq, _m['minutes'])) if _is_model else
-        ('%s ka asal previous-year paper online mock test ke roop me do — %d questions, %d minute timer, auto-submit, instant result aur topic-wise feedback. Free, no sign-up.' % (_m['crumb_en'], _nq, _m['minutes'])),
-        'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld]))
+        _mt_title, _mt_desc,
+        'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld, _quiz_ld]))
     _tpage = replace_block(_tpage, 'page:body', '\n'.join(_tb))
     _tpage = _tpage.replace('<h1>Free Online File Converter</h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
     _tpage = _tpage.replace(HERO_P, ('<p>Official pattern par bana model (sample) paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']) if _is_model else

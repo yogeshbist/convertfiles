@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Quantitative Aptitude",
+  "topic": "Problems on Ages",
+  "q": "A father is 5 times as old as his son. If the son is 8 years old, what will the father's age be after 5 years?",
+  "options": [
+   "40 years",
+   "50 years",
+   "43 years",
+   "45 years"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 2,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "Find the simple interest on Rs. 8000 at 10% per annum for 3 years.",
+  "options": [
+   "Rs. 2640",
+   "Rs. 2160",
+   "Rs. 3200",
+   "Rs. 2400"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Quantitative Aptitude",
+  "topic": "Discount",
+  "q": "The marked price of an article is Rs. 400. After a discount of 20%, what is the selling price?",
+  "options": [
+   "Rs. 340",
+   "Rs. 380",
+   "Rs. 300",
+   "Rs. 320"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Quantitative Aptitude",
+  "topic": "HCF & LCM",
+  "q": "What is the LCM of 4 and 6?",
+  "options": [
+   "24",
+   "16",
+   "8",
+   "12"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 32 x 10 + 32?",
+  "options": [
+   "352",
+   "320",
+   "288",
+   "384"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "Quantitative Aptitude",
+  "topic": "Ratio & Proportion",
+  "q": "Rs. 2800 is divided between A and B in the ratio 2:5. What is A's share?",
+  "options": [
+   "Rs. 800",
+   "Rs. 2000",
+   "Rs. 1200",
+   "Rs. 400"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 7,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the area of a rectangle with length 25 m and breadth 20 m?",
+  "options": [
+   "500 sq m",
+   "525 sq m",
+   "90 sq m",
+   "480 sq m"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit & Loss",
+  "q": "A shopkeeper buys an item for Rs. 300 and sells it at a loss of 20%. What is the selling price?",
+  "options": [
+   "Rs. 240",
+   "Rs. 252",
+   "Rs. 228",
+   "Rs. 280"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 9,
+  "subject": "Quantitative Aptitude",
+  "topic": "Trains",
+  "q": "A train 120 m long runs at 30 m/s. In how much time will it pass a pole?",
+  "options": [
+   "6 seconds",
+   "2 seconds",
+   "4 seconds",
+   "8 seconds"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time, Speed & Distance",
+  "q": "A vehicle covers 360 km in 5 hours. What is its average speed?",
+  "options": [
+   "82 km/h",
+   "62 km/h",
+   "108 km/h",
+   "72 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 5, 15, 45, 135, ?",
+  "options": [
+   "1215",
+   "410",
+   "400",
+   "405"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "Reasoning Ability",
+  "topic": "Ranking",
+  "q": "In a row of 40 students, Mohan is 15th from the left end. What is his position from the right end?",
+  "options": [
+   "25th",
+   "24th",
+   "26th",
+   "27th"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 7, 12, 18, 25, ?",
+  "options": [
+   "34",
+   "33",
+   "29",
+   "43"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 14,
+  "subject": "Reasoning Ability",
+  "topic": "Mathematical Operations",
+  "q": "If A means +, B means -, C means x and D means /, what is the value of 12 C 3 B 6 A 4?",
+  "options": [
+   "34",
+   "30",
+   "26",
+   "40"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 15,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If BOX is coded as CPY, how will MAP be coded in the same language?",
+  "options": [
+   "NBQ",
+   "OCR",
+   "MAP",
+   "PAM"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "Reasoning Ability",
+  "topic": "Syllogism",
+  "q": "Statements: All pens are books. All books are chairs. Conclusions: I. All pens are chairs. II. Some chairs are pens. Which conclusion(s) follow?",
+  "options": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither follows"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 17,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If each letter is given its position value in the English alphabet (A=1, B=2, ..., Z=26), what is the total value of the word BEE?",
+  "options": [
+   "12",
+   "14",
+   "9",
+   "17"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If CAT is coded as 24 by adding the position values of its letters (C=3, A=1, T=20), what is the code for DOG?",
+  "options": [
+   "24",
+   "26",
+   "28",
+   "22"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "Reasoning Ability",
+  "topic": "Calendar",
+  "q": "On which day of the week was 11 July 2024?",
+  "options": [
+   "Wednesday",
+   "Monday",
+   "Thursday",
+   "Saturday"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "Reasoning Ability",
+  "topic": "Syllogism",
+  "q": "Statements: Some doctors are teachers. All teachers are educated. Conclusions: I. Some doctors are educated. II. All educated persons are teachers. Which conclusion(s) follow?",
+  "options": [
+   "Only II follows",
+   "Only I follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'ABANDON'.",
+  "options": [
+   "Keep",
+   "Cherish",
+   "Leave",
+   "Build"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 22,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'TRANSPARENT'.",
+  "options": [
+   "Clear",
+   "Fragile",
+   "Bright",
+   "Opaque"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: I have known him ___ ten years.",
+  "options": [
+   "since",
+   "from",
+   "by",
+   "for"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Each of the boys ___ given a prize.",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "have"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "The idiom 'a blessing in disguise' means:",
+  "options": [
+   "A religious ceremony",
+   "A hidden benefit in something that seems bad",
+   "A secret gift",
+   "A person in costume"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "One word for 'the study of living organisms':",
+  "options": [
+   "Geology",
+   "Biology",
+   "Astronomy",
+   "Botany only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "Maintainance",
+   "Maintenance",
+   "Maintenence",
+   "Maintanance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: The news ___ very disturbing.",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "have been"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "General English",
+  "topic": "Vocabulary",
+  "q": "Choose the word closest in meaning to 'PRUDENT'.",
+  "options": [
+   "Foolish",
+   "Wealthy",
+   "Wise and careful",
+   "Silent"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 30,
+  "subject": "General English",
+  "topic": "Sentence Correction",
+  "q": "Choose the correct sentence:",
+  "options": [
+   "She is senior to me.",
+   "She is senior than me.",
+   "She is more senior from me.",
+   "She is senior from me."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The first President of India was:",
+  "options": [
+   "Dr. S. Radhakrishnan",
+   "Dr. Zakir Husain",
+   "Dr. Rajendra Prasad",
+   "V. V. Giri"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which state is known as the 'Spice Garden of India'?",
+  "options": [
+   "Kerala",
+   "Karnataka",
+   "Tamil Nadu",
+   "Assam"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 33,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "The Battle of Plassey was fought in the year:",
+  "options": [
+   "1764",
+   "1772",
+   "1782",
+   "1757"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 34,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "NITI Aayog was formed in the year:",
+  "options": [
+   "2014",
+   "2015",
+   "2016",
+   "2013"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The SI unit of force is:",
+  "options": [
+   "Joule",
+   "Watt",
+   "Pascal",
+   "Newton"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 36,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Panchayati Raj was introduced in India by which constitutional amendment?",
+  "options": [
+   "52nd Amendment",
+   "61st Amendment",
+   "86th Amendment",
+   "73rd Amendment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "q": "In which year did India first win the Cricket World Cup?",
+  "options": [
+   "1983",
+   "1975",
+   "1987",
+   "2011"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "The headquarters of the Reserve Bank of India is located in:",
+  "options": [
+   "New Delhi",
+   "Kolkata",
+   "Mumbai",
+   "Chennai"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "General Awareness",
+  "topic": "Awards",
+  "q": "The Nobel Prize in Economics was first awarded in the year:",
+  "options": [
+   "1901",
+   "1969",
+   "1950",
+   "1972"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Which planet is known as the Red Planet?",
+  "options": [
+   "Mars",
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 41,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Concepts",
+  "q": "The business entity concept means:",
+  "options": [
+   "Business and owner are one and the same",
+   "Only companies can maintain accounts",
+   "The business is treated as separate from its owner",
+   "Personal expenses are business expenses"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 42,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Concepts",
+  "q": "Dual aspect concept implies that every transaction has:",
+  "options": [
+   "Two cash effects",
+   "A profit and a loss effect",
+   "A debit aspect and an equal credit aspect",
+   "An entry in two financial years"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Journal & Ledger",
+  "q": "Cash book is a:",
+  "options": [
+   "Purely a memorandum book",
+   "Subsidiary book as well as a principal book (ledger for cash/bank)",
+   "Part of the trial balance only",
+   "Register maintained only by banks"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Journal & Ledger",
+  "q": "Contra entries in a double-column cash book arise on:",
+  "options": [
+   "Credit purchase of goods",
+   "Payment of salary by cheque",
+   "Cash sales of goods",
+   "Deposit of cash into bank or withdrawal of cash from bank for office use"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Trial Balance",
+  "q": "A trial balance is prepared to check:",
+  "options": [
+   "Arithmetical accuracy of the ledger accounts",
+   "Profitability of the business",
+   "Financial position of the business",
+   "Cash flows of the business"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Depreciation",
+  "q": "Depreciation is charged on fixed assets mainly because of the:",
+  "options": [
+   "Cash concept",
+   "Realisation concept",
+   "Money measurement concept",
+   "Matching concept — cost of the asset is matched with revenue over its useful life"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Depreciation",
+  "q": "An asset costing Rs. 2,00,000 is depreciated at 10% WDV. Depreciation for the second year is:",
+  "options": [
+   "Rs. 20,000",
+   "Rs. 16,000",
+   "Rs. 22,000",
+   "Rs. 18,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Financial Statements",
+  "q": "Gross profit is transferred from the Trading Account to the:",
+  "options": [
+   "Balance Sheet directly",
+   "Profit & Loss Account",
+   "Capital Account",
+   "Cash Account"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Financial Statements",
+  "q": "Income received in advance is shown in the Balance Sheet as a:",
+  "options": [
+   "Current asset",
+   "Current liability",
+   "Income of the year",
+   "Capital reserve"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 50,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Financial Statements",
+  "q": "Fictitious assets are shown on which side of the Balance Sheet?",
+  "options": [
+   "Liabilities side",
+   "They are not shown anywhere",
+   "Assets side",
+   "Both sides"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 51,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Ratio Analysis",
+  "q": "Quick (liquid) ratio excludes which of the following from current assets?",
+  "options": [
+   "Stock (inventory) and prepaid expenses",
+   "Debtors",
+   "Cash in hand",
+   "Bills receivable"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 52,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Ratio Analysis",
+  "q": "Gross Profit Ratio is calculated as:",
+  "options": [
+   "Gross Profit / Total Assets x 100",
+   "Net Profit / Net Sales x 100",
+   "Gross Profit / Net Sales x 100",
+   "Gross Profit / Cost of Goods Sold x 100"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Ratio Analysis",
+  "q": "Return on Capital Employed (ROCE) measures:",
+  "options": [
+   "Dividend relative to market price",
+   "Profit before interest and tax relative to capital employed",
+   "Sales relative to fixed assets",
+   "Net profit relative to number of shares"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cash Flow",
+  "q": "Dividend received by a non-financial enterprise is classified under AS-3 as:",
+  "options": [
+   "Operating activity",
+   "Investing activity",
+   "Financing activity",
+   "Not shown in cash flow statement"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 55,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cash Flow",
+  "q": "Proceeds from issue of shares are shown under:",
+  "options": [
+   "Operating activities",
+   "Investing activities",
+   "Financing activities",
+   "Cash equivalents"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Working Capital",
+  "q": "A decrease in current liabilities (other things equal) results in:",
+  "options": [
+   "Decrease in working capital",
+   "No change in working capital",
+   "Increase in working capital",
+   "Increase in fixed assets"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cost Accounting",
+  "q": "Fixed cost per unit:",
+  "options": [
+   "Increases as production increases",
+   "Decreases as production increases",
+   "Remains constant at all levels",
+   "Is always equal to variable cost per unit"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cost Accounting",
+  "q": "EOQ (Economic Order Quantity) is the quantity at which:",
+  "options": [
+   "Total ordering cost and carrying cost are minimum/balanced",
+   "Ordering cost is zero",
+   "Carrying cost is zero",
+   "Stock-outs are maximum"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 59,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Marginal Costing",
+  "q": "P/V ratio is calculated as:",
+  "options": [
+   "Profit / Sales x 100",
+   "Contribution / Sales x 100",
+   "Fixed Cost / Sales x 100",
+   "Variable Cost / Sales x 100"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Marginal Costing",
+  "q": "If fixed cost is Rs. 60,000 and P/V ratio is 40%, break-even sales are:",
+  "options": [
+   "Rs. 1,00,000",
+   "Rs. 1,50,000",
+   "Rs. 2,40,000",
+   "Rs. 1,20,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Budgeting",
+  "q": "A flexible budget is useful because it:",
+  "options": [
+   "Adjusts budgeted costs to the actual level of activity",
+   "Fixes costs for five years",
+   "Ignores variable costs",
+   "Is prepared only by government departments"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Companies Act",
+  "q": "A company must hold its board meetings at least how many times a year under the Companies Act, 2013?",
+  "options": [
+   "Four times, with gap not exceeding 120 days",
+   "Twice a year",
+   "Once a year",
+   "Twelve times a year"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Companies Act",
+  "q": "The register of members of a company is maintained under which section of the Companies Act, 2013?",
+  "options": [
+   "Section 139",
+   "Section 88",
+   "Section 56",
+   "Section 186"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 64,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Companies Act",
+  "q": "Interim dividend is declared by:",
+  "options": [
+   "Shareholders in AGM",
+   "The statutory auditor",
+   "The Board of Directors",
+   "The Registrar of Companies"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Audit",
+  "q": "Test checking in audit refers to:",
+  "options": [
+   "Checking a sample of transactions instead of all transactions",
+   "Checking only cash transactions",
+   "Re-performing the entire accounting",
+   "Checking the auditor's own work"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Audit",
+  "q": "Internal check is a system under which:",
+  "options": [
+   "Only the cashier checks all work",
+   "Auditor resides in the office permanently",
+   "Work of one employee is automatically checked by another",
+   "No employee can check any work"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 67,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Income Tax",
+  "q": "Assessment year means the period of 12 months commencing on:",
+  "options": [
+   "1 January every year",
+   "1 July every year",
+   "The date of filing return",
+   "1 April every year, following the previous (financial) year"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 68,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Income Tax",
+  "q": "TDS on payment to contractors is deducted under which section?",
+  "options": [
+   "Section 192",
+   "Section 194C",
+   "Section 194H",
+   "Section 194I"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 69,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Income Tax",
+  "q": "Rent received from house property is taxable under the head:",
+  "options": [
+   "Income from Business",
+   "Capital Gains",
+   "Income from Other Sources only",
+   "Income from House Property"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 70,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "GST",
+  "q": "GST is a tax levied on:",
+  "options": [
+   "Income of individuals",
+   "Wealth of companies",
+   "Supply of goods and services",
+   "Import of capital only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 71,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "GST",
+  "q": "The annual return under GST for regular taxpayers is:",
+  "options": [
+   "GSTR-1",
+   "GSTR-9",
+   "GSTR-3B",
+   "GSTR-4"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 72,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "GST",
+  "q": "E-invoicing under GST is primarily applicable based on the supplier's:",
+  "options": [
+   "Number of employees",
+   "Age of the business",
+   "Aggregate annual turnover crossing the prescribed threshold",
+   "Type of goods sold only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Banking",
+  "q": "A cheque is considered stale after how many months from its date?",
+  "options": [
+   "6 months",
+   "12 months",
+   "3 months",
+   "1 month"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Banking",
+  "q": "When a cheque deposited is dishonoured, the bank balance as per cash book will:",
+  "options": [
+   "Increase",
+   "Decrease when the entry is recorded",
+   "Remain unaffected forever",
+   "Become equal to pass book automatically"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Banking",
+  "q": "NEFT transactions are settled:",
+  "options": [
+   "In batches through RBI's settlement system",
+   "Only once a month",
+   "Instantly at all times including holidays in old system",
+   "Only through physical clearing houses"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Partnership",
+  "q": "Under the Indian Partnership Act, 1932, in the absence of agreement, a partner is entitled to interest on capital:",
+  "options": [
+   "At 6% per annum",
+   "At 12% per annum",
+   "No interest on capital is allowed",
+   "At bank rate"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Partnership",
+  "q": "On dissolution of a firm, losses including deficiencies of capital are first paid out of:",
+  "options": [
+   "Profits of the firm",
+   "Capital of partners",
+   "Private assets of partners",
+   "Loans from partners"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Bills of Exchange",
+  "q": "When a bill is endorsed, the endorser transfers it to the:",
+  "options": [
+   "Drawee",
+   "Drawer only",
+   "Bank only",
+   "Endorsee"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Bills of Exchange",
+  "q": "Noting charges paid on dishonour of a bill are ultimately borne by:",
+  "options": [
+   "The holder",
+   "The endorser",
+   "The bank",
+   "The acceptor (drawee)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 80,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "MSME & NSIC",
+  "q": "As per the revised MSME definition (2025), the turnover limit for a small enterprise does not exceed:",
+  "options": [
+   "Rs. 10 crore",
+   "Rs. 100 crore",
+   "Rs. 50 crore",
+   "Rs. 250 crore"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "MSME & NSIC",
+  "q": "NSIC facilitates MSME participation in government purchases through:",
+  "options": [
+   "Direct allotment of all government contracts",
+   "Free supply of machinery",
+   "Waiver of GST for MSMEs",
+   "Government Purchase / Single Point Registration Scheme (SPRS) and tender support"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 82,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "MSME & NSIC",
+  "q": "The Public Procurement Policy for MSEs mandates what minimum share of annual procurement by Central Ministries/PSUs from MSEs?",
+  "options": [
+   "10%",
+   "15%",
+   "25%",
+   "33%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Finance Management",
+  "q": "Capital budgeting is concerned with:",
+  "options": [
+   "Day-to-day cash management",
+   "Preparation of the cash book",
+   "Evaluation and selection of long-term investment proposals",
+   "Fixing salaries of employees"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Finance Management",
+  "q": "The payback period method measures:",
+  "options": [
+   "Profit earned over project life",
+   "Rate of return on capital",
+   "Time required to recover the initial investment from cash inflows",
+   "Present value of future inflows"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Finance Management",
+  "q": "A higher degree of financial leverage generally means:",
+  "options": [
+   "Higher proportion of debt in the capital structure",
+   "Higher proportion of equity only",
+   "No debt at all",
+   "Higher cash balance"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Interest & Loans",
+  "q": "Compound interest on Rs. 10,000 at 10% per annum for 2 years is:",
+  "options": [
+   "Rs. 2,000",
+   "Rs. 2,200",
+   "Rs. 1,900",
+   "Rs. 2,100"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 87,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Interest & Loans",
+  "q": "An annuity is:",
+  "options": [
+   "A one-time lump sum payment",
+   "A series of equal payments made at regular intervals",
+   "Interest paid only at maturity",
+   "A type of share capital"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Standards",
+  "q": "AS-2 deals with:",
+  "options": [
+   "Depreciation Accounting",
+   "Cash Flow Statements",
+   "Earnings Per Share",
+   "Valuation of Inventories"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Standards",
+  "q": "AS-10 (Revised) deals with:",
+  "options": [
+   "Revenue Recognition",
+   "Leases",
+   "Borrowing Costs",
+   "Property, Plant and Equipment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 90,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Inventory",
+  "q": "Under the weighted average method, issue price of material is:",
+  "options": [
+   "Price of the latest lot",
+   "Price of the oldest lot",
+   "Highest price during the year",
+   "Total cost of materials available divided by total quantity available"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Reserves",
+  "q": "Debenture Redemption Reserve is created out of:",
+  "options": [
+   "Profits available for dividend (divisible profits)",
+   "Capital profits only",
+   "Revaluation gains",
+   "Share premium only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Reserves",
+  "q": "Secret reserves are created by:",
+  "options": [
+   "Transferring profits to general reserve openly",
+   "Issuing bonus shares",
+   "Creating a sinking fund",
+   "Understating assets or overstating liabilities"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Debentures",
+  "q": "Debentures issued as collateral security are shown in the balance sheet:",
+  "options": [
+   "As a note/disclosure against the loan, not as a liability amount",
+   "As share capital",
+   "As current assets",
+   "They are never disclosed"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Shares",
+  "q": "Forfeited shares can be re-issued at:",
+  "options": [
+   "Only at premium",
+   "Only at par",
+   "Par, premium or discount, as decided, subject to conditions",
+   "Never re-issued"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 95,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Shares",
+  "q": "Securities premium can be used for:",
+  "options": [
+   "Issuing fully paid bonus shares",
+   "Paying dividend to shareholders",
+   "Paying routine salaries",
+   "Writing off revenue losses"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 96,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Rectification",
+  "q": "Purchase of furniture wrongly debited to purchases account is an error of:",
+  "options": [
+   "Commission",
+   "Omission",
+   "Compensation",
+   "Principle"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Rectification",
+  "q": "If the trial balance agrees, it is a proof that:",
+  "options": [
+   "No error of any kind exists",
+   "Profit is correctly calculated",
+   "There are no arithmetical errors in posting and balancing (not that books are fully correct)",
+   "Fraud has not occurred"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Provident Fund & Payroll",
+  "q": "Wages under the Payment of Wages Act must generally be paid before the expiry of:",
+  "options": [
+   "Last day of the same month only",
+   "7th day (establishments with less than 1000 employees) after the wage period",
+   "15 days after retirement",
+   "End of financial year"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Provident Fund & Payroll",
+  "q": "Gratuity is payable to an employee generally after continuous service of at least:",
+  "options": [
+   "3 years",
+   "5 years",
+   "7 years",
+   "10 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Standard Costing",
+  "q": "Material price variance is calculated as:",
+  "options": [
+   "Actual price minus standard price, multiplied by standard quantity",
+   "Standard price minus actual price, multiplied by actual quantity",
+   "Standard quantity minus actual quantity, multiplied by actual price",
+   "Budgeted cost minus standard cost"
+  ],
+  "correct": 2
+ }
+]

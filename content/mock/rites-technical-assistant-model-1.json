@@ -1,0 +1,1627 @@
+[
+ {
+  "src": 1,
+  "subject": "Engineering Drawing",
+  "topic": "Sheet sizes",
+  "q": "How many A4 sheets make up the area of one A0 sheet?",
+  "options": [
+   "4",
+   "32",
+   "8",
+   "16"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 2,
+  "subject": "Engineering Drawing",
+  "topic": "Sheet sizes",
+  "q": "The untrimmed (raw) size corresponding to A0 is closest to:",
+  "options": [
+   "841 x 1189 mm",
+   "900 x 1200 mm",
+   "1000 x 1414 mm",
+   "880 x 1230 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Engineering Drawing",
+  "topic": "Projection",
+  "q": "In third angle projection, the top view is placed:",
+  "options": [
+   "Left of the front view",
+   "Behind the front view",
+   "Below the front view",
+   "Above the front view"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Engineering Drawing",
+  "topic": "Projection",
+  "q": "A point lying in the first quadrant, when projected, gives its top view:",
+  "options": [
+   "Above the XY line",
+   "On the XY line",
+   "Below the XY line",
+   "Coinciding with the front view"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Engineering Drawing",
+  "topic": "Sectioning",
+  "q": "When a cutting plane passes through ribs, webs or spokes, standard practice is to:",
+  "options": [
+   "Show them in red",
+   "Omit them from the view",
+   "Hatch them fully",
+   "Not hatch them when cut longitudinally"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "Engineering Drawing",
+  "topic": "Sectioning",
+  "q": "A half section is used for:",
+  "options": [
+   "Only circular objects",
+   "Exploded assemblies",
+   "Long objects only",
+   "Symmetrical objects, showing half interior and half exterior"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "Engineering Drawing",
+  "topic": "Dimensioning",
+  "q": "In a drawing, a dimension marked 'R20' on a fillet indicates:",
+  "options": [
+   "A reference dimension",
+   "A 20 mm chamfer",
+   "A 20 mm diameter",
+   "A radius of 20 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 8,
+  "subject": "Engineering Drawing",
+  "topic": "Dimensioning",
+  "q": "A dimension given in brackets, e.g. (50), in many drawing standards indicates:",
+  "options": [
+   "A repeated dimension",
+   "A diameter",
+   "A tolerance value",
+   "A reference (auxiliary) dimension not for manufacture"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "Engineering Drawing",
+  "topic": "Scales",
+  "q": "An enlarging scale has a representative fraction:",
+  "options": [
+   "Less than 1",
+   "Equal to 1",
+   "Greater than 1",
+   "Equal to zero"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Engineering Drawing",
+  "topic": "Scales",
+  "q": "A drawing made to 2:1 scale is:",
+  "options": [
+   "A reduced drawing",
+   "Full size",
+   "An enlarged drawing",
+   "A freehand sketch"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "Engineering Drawing",
+  "topic": "Curves",
+  "q": "The locus of a point moving so that its distance from a fixed point (focus) equals its distance from a fixed line (directrix) is a:",
+  "options": [
+   "Hyperbola",
+   "Cycloid",
+   "Ellipse",
+   "Parabola"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "Engineering Drawing",
+  "topic": "Curves",
+  "q": "An ellipse is the locus where the ratio of distances from focus and directrix (eccentricity) is:",
+  "options": [
+   "Equal to 1",
+   "Greater than 1",
+   "Less than 1",
+   "Zero"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Engineering Drawing",
+  "topic": "Isometric",
+  "q": "The isometric length of a 100 mm true length edge is about:",
+  "options": [
+   "100 mm",
+   "86.6 mm",
+   "81.6 mm",
+   "70.7 mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "Engineering Drawing",
+  "topic": "Development",
+  "q": "Development of the lateral surface of a right cone gives:",
+  "options": [
+   "A triangle",
+   "A full circle",
+   "A rectangle",
+   "A sector of a circle"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "Engineering Drawing",
+  "topic": "Development",
+  "q": "Development of a cylinder gives a rectangle whose one side equals:",
+  "options": [
+   "The slant height",
+   "Twice the radius only",
+   "The diameter",
+   "The circumference of the base circle"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Engineering Drawing",
+  "topic": "Threads",
+  "q": "In simplified representation, the minor diameter of an external metric thread is drawn with:",
+  "options": [
+   "A dashed line",
+   "No line at all",
+   "A thick line",
+   "A thin line at about 0.8 times the major diameter"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "Engineering Drawing",
+  "topic": "Lines",
+  "q": "A cutting plane line is drawn as:",
+  "options": [
+   "Dashed thin line",
+   "Wavy line",
+   "Continuous thin line",
+   "Chain thin line with thick ends"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "Engineering Drawing",
+  "topic": "Lines",
+  "q": "Break lines for a long object are shown as:",
+  "options": [
+   "Chain lines",
+   "Hidden lines",
+   "Thick straight lines",
+   "Thin freehand wavy or ruled zigzag lines"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "Engineering Drawing",
+  "topic": "Lettering",
+  "q": "As per SP 46, the height of capital letters for main titles on a drawing is generally in the range of:",
+  "options": [
+   "20-25 mm",
+   "0.5-1 mm",
+   "1.8-2.5 mm",
+   "7-10 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 20,
+  "subject": "Engineering Drawing",
+  "topic": "Dimensioning",
+  "q": "Arrowheads on dimension lines are normally drawn with a length to width ratio of about:",
+  "options": [
+   "10:1",
+   "1:3",
+   "1:1",
+   "3:1"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "Engineering Drawing",
+  "topic": "Projection",
+  "q": "The side view of an object in first angle projection is placed:",
+  "options": [
+   "Always above the front view",
+   "Always below the plan",
+   "On the same side as the viewing direction",
+   "On the opposite side of the direction from which it is viewed"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "Engineering Drawing",
+  "topic": "Auxiliary views",
+  "q": "An auxiliary view is projected onto a plane:",
+  "options": [
+   "Horizontal only",
+   "Vertical only",
+   "Parallel to the front plane",
+   "Inclined to all principal planes, parallel to the inclined surface"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "Engineering Drawing",
+  "topic": "Scales",
+  "q": "A plain scale marked with RF 1:40,000 on a survey plan is mainly used for:",
+  "options": [
+   "Watch components",
+   "Building details",
+   "Machine parts",
+   "Cadastral / topographic maps"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "Engineering Drawing",
+  "topic": "Dimensioning",
+  "q": "Chain dimensioning means:",
+  "options": [
+   "Dimensions given only in chains",
+   "Dimensioning by coordinates",
+   "Dimensions drawn on a chain line",
+   "Dimensions placed in a continuous series from one feature to the next"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "Engineering Drawing",
+  "topic": "Sheet layout",
+  "q": "The purpose of providing folding marks and a filing margin on large sheets is to:",
+  "options": [
+   "Cut the sheet",
+   "Mark the centre of the sheet",
+   "Decorate the sheet",
+   "Fold the print to A4 size for filing with the title block visible"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "AutoCAD",
+  "topic": "Xrefs",
+  "q": "An XREF attached as 'Overlay' differs from 'Attachment' in that:",
+  "options": [
+   "It is always in colour",
+   "It converts to a block",
+   "It cannot be seen",
+   "It is not carried when the host drawing is itself attached as an xref to another drawing"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 27,
+  "subject": "AutoCAD",
+  "topic": "Xrefs",
+  "q": "Binding an xref with the 'Insert' option:",
+  "options": [
+   "Freezes all layers",
+   "Exports the drawing to PDF",
+   "Deletes the xref",
+   "Converts it into a block and merges layer names without the drawing-name prefix"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "AutoCAD",
+  "topic": "Blocks",
+  "q": "Dynamic blocks in AutoCAD can contain:",
+  "options": [
+   "Only 3D solids",
+   "External references",
+   "Only text",
+   "Parameters and actions that allow stretching, flipping or aligning the block"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "AutoCAD",
+  "topic": "Attributes",
+  "q": "ATTDEF is used to:",
+  "options": [
+   "Delete attributes",
+   "Set dimension text",
+   "Define a layer",
+   "Define an attribute that can be attached to a block"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "AutoCAD",
+  "topic": "Annotative",
+  "q": "Annotative objects in AutoCAD:",
+  "options": [
+   "Cannot be plotted",
+   "Are used only in 3D",
+   "Have a fixed size in model space",
+   "Automatically adjust their displayed size for different viewport scales"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "AutoCAD",
+  "topic": "Modify",
+  "q": "The OVERKILL command is used to:",
+  "options": [
+   "Kill the current command",
+   "Purge layers",
+   "Delete all objects",
+   "Remove duplicate or overlapping geometry and clean up the drawing"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 32,
+  "subject": "AutoCAD",
+  "topic": "Modify",
+  "q": "PEDIT is used to:",
+  "options": [
+   "Edit text paragraphs",
+   "Edit a point cloud",
+   "Print the drawing",
+   "Edit a polyline, including joining lines and changing width"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 33,
+  "subject": "AutoCAD",
+  "topic": "Commands",
+  "q": "DIVIDE command:",
+  "options": [
+   "Divides the screen",
+   "Cuts the object at two points",
+   "Splits an object into equal physical parts",
+   "Places point objects or blocks at equal intervals along an object without breaking it"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 34,
+  "subject": "AutoCAD",
+  "topic": "Commands",
+  "q": "MEASURE command places points or blocks along an object at:",
+  "options": [
+   "Random intervals",
+   "Only at the ends",
+   "Equal number of divisions",
+   "Specified distance intervals"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "AutoCAD",
+  "topic": "Layouts",
+  "q": "A viewport in a layout is used to:",
+  "options": [
+   "Type commands",
+   "Hold attributes",
+   "Store blocks",
+   "Display model space at a set scale on the paper sheet"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 36,
+  "subject": "AutoCAD",
+  "topic": "Plotting",
+  "q": "A CTB plot style file controls plotting based on:",
+  "options": [
+   "Object type",
+   "Drawing name",
+   "Layer names",
+   "Object colour"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "AutoCAD",
+  "topic": "Layers",
+  "q": "Setting a layer to 'No Plot' means:",
+  "options": [
+   "Objects are hidden",
+   "The layer becomes current",
+   "The layer is deleted",
+   "Objects are displayed but do not print/plot"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "AutoCAD",
+  "topic": "Coordinates",
+  "q": "UCS stands for:",
+  "options": [
+   "Unified Command Set",
+   "Universal Coordinate Scale",
+   "User Coordinate System",
+   "Unit Control System"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "AutoCAD",
+  "topic": "3D",
+  "q": "EXTRUDE command creates a solid by:",
+  "options": [
+   "Cutting a solid",
+   "Revolving a profile",
+   "Giving thickness / sweeping a 2D profile along a straight path",
+   "Joining two solids"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "AutoCAD",
+  "topic": "3D",
+  "q": "REVOLVE creates a solid by:",
+  "options": [
+   "Filleting edges",
+   "Extruding linearly",
+   "Rotating a 2D profile about an axis",
+   "Mirroring a solid"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "AutoCAD",
+  "topic": "Data",
+  "q": "DATAEXTRACTION in AutoCAD is used to:",
+  "options": [
+   "Compress the drawing",
+   "Recover data",
+   "Extract block attribute and object data to a table or file",
+   "Delete extra data"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 42,
+  "subject": "AutoCAD",
+  "topic": "Files",
+  "q": "eTransmit is used to:",
+  "options": [
+   "Transmit coordinates to a total station only",
+   "Send the drawing by email directly",
+   "Package a drawing with its xrefs, fonts and plot files into one set for sharing",
+   "Convert DWG to PDF"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "AutoCAD",
+  "topic": "Import",
+  "q": "PDFIMPORT can:",
+  "options": [
+   "Print to PDF",
+   "Only attach a PDF as an underlay",
+   "Import geometry, text and images from a PDF into the drawing as editable objects",
+   "Convert DWG to PDF"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "AutoCAD",
+  "topic": "Selection",
+  "q": "QSELECT is used to:",
+  "options": [
+   "Select the previous object",
+   "Zoom to selection",
+   "Select objects quickly by properties such as type, layer or colour",
+   "Quit selection"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 45,
+  "subject": "AutoCAD",
+  "topic": "Text",
+  "q": "A field in AutoCAD text can:",
+  "options": [
+   "Replace dimensions",
+   "Never update",
+   "Automatically display updated values such as area, date or sheet number",
+   "Only show the file name"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "AutoCAD",
+  "topic": "Hatch",
+  "q": "Associative hatch means the hatch:",
+  "options": [
+   "Is always ANSI31",
+   "Is linked to a block",
+   "Updates automatically when its boundary is modified",
+   "Cannot be edited"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 47,
+  "subject": "AutoCAD",
+  "topic": "Dimensions",
+  "q": "DIMBREAK is used to:",
+  "options": [
+   "Split dimension text",
+   "Delete a dimension",
+   "Add a gap (break) in a dimension or extension line where it crosses other objects",
+   "Break an object at a dimension"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "AutoCAD",
+  "topic": "Recovery",
+  "q": "AUDIT command:",
+  "options": [
+   "Audits layer usage",
+   "Prints the drawing",
+   "Checks the drawing database for errors and can fix them",
+   "Counts objects"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 49,
+  "subject": "AutoCAD",
+  "topic": "Grips",
+  "q": "With grips, pressing the spacebar or Enter after selecting a grip cycles through:",
+  "options": [
+   "Snap modes",
+   "Zoom options",
+   "Stretch, Move, Rotate, Scale and Mirror editing modes",
+   "Layer states"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 50,
+  "subject": "AutoCAD",
+  "topic": "Images",
+  "q": "IMAGECLIP is used to:",
+  "options": [
+   "Convert image to lines",
+   "Delete an image",
+   "Crop (clip) the displayed boundary of an attached raster image",
+   "Enhance image colours"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 51,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Foundations",
+  "q": "The portion of a well foundation below the maximum scour level that grips the soil is called:",
+  "options": [
+   "Cutting edge",
+   "Steining",
+   "Grip length",
+   "Well cap"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Foundations",
+  "q": "The bottom plug of a well foundation is made of:",
+  "options": [
+   "Brick masonry",
+   "Timber",
+   "Mass concrete placed under water (tremie)",
+   "Steel plates"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Foundations",
+  "q": "Kentledge is used in well sinking to:",
+  "options": [
+   "Seal the well",
+   "Measure the depth",
+   "Provide additional sinking load on the well curb",
+   "Cut the soil"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 54,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Hydraulics",
+  "q": "As per Lacey's theory, the silt factor f is approximately equal to:",
+  "options": [
+   "1.76 x square root of mean particle size in mm",
+   "0.5 x particle size",
+   "Particle size in cm",
+   "2.5 x square root of discharge"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 55,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Hydraulics",
+  "q": "For design, the maximum scour depth at a pier is taken as a multiple of the mean (regime) scour depth R, generally:",
+  "options": [
+   "2.0 R",
+   "0.5 R",
+   "3.5 R",
+   "1.0 R"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Bearings",
+  "q": "A guided sliding bearing in a bridge:",
+  "options": [
+   "Allows movement in one direction and restrains the perpendicular direction",
+   "Allows no movement at all",
+   "Is used only in footbridges",
+   "Allows movement in all directions"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Bearings",
+  "q": "Jacking points are provided in bridge design mainly for:",
+  "options": [
+   "Lifting the superstructure for bearing inspection / replacement",
+   "Fixing railings",
+   "Drainage",
+   "Launching girders"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Superstructure",
+  "q": "In PSC girders, loss of prestress occurs due to:",
+  "options": [
+   "Elastic shortening, creep, shrinkage, relaxation, friction and anchorage slip",
+   "Only temperature",
+   "Painting of girders",
+   "Only elastic shortening"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 59,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Superstructure",
+  "q": "End diaphragms / cross girders in a girder bridge serve to:",
+  "options": [
+   "Distribute loads between girders and provide torsional stiffness",
+   "Support the railing only",
+   "Act as expansion joints",
+   "Increase the span"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 60,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Substructure",
+  "q": "A spill-through abutment differs from a solid abutment in that:",
+  "options": [
+   "The earth slope passes through / in front of the abutment between columns",
+   "It is used only for railways",
+   "It needs no wing walls at all in any case",
+   "It has no foundation"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Drawings",
+  "q": "Which drawing shows the reinforcement arrangement and bar sizes for a pier?",
+  "options": [
+   "Detailed structural / reinforcement drawing of the pier",
+   "Location plan",
+   "Land plan",
+   "GAD only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Drawings",
+  "q": "BBS stands for:",
+  "options": [
+   "Bar Bending Schedule",
+   "Basic Bridge Section",
+   "Beam Bending Statement",
+   "Bridge Bearing Schedule"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Reinforcement",
+  "q": "As per standard practice, the deduction for a 90-degree bend in a reinforcing bar is:",
+  "options": [
+   "2 x bar diameter",
+   "4 x bar diameter",
+   "No deduction",
+   "1 x bar diameter"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Reinforcement",
+  "q": "For Fe 415 steel in M20 concrete, the design development length of a deformed bar is about:",
+  "options": [
+   "30 diameters",
+   "40 diameters",
+   "47 diameters",
+   "60 diameters"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Codes",
+  "q": "Bridge loading for railway bridges in India is governed by:",
+  "options": [
+   "The Bridge Rules (IRS) with standard loadings such as MBG-1987 / BGML",
+   "IS 456 only",
+   "MORTH specifications only",
+   "IRC:6"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Codes",
+  "q": "IRC:112 is the code of practice for:",
+  "options": [
+   "Concrete road bridges",
+   "Masonry bridges",
+   "Bearings",
+   "Steel bridges"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 67,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Construction",
+  "q": "Incremental launching of a bridge deck is generally used for:",
+  "options": [
+   "Continuous decks over obstacles where cranes / falsework are difficult",
+   "Only timber bridges",
+   "Culvert construction",
+   "Very short footbridges"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 68,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Construction",
+  "q": "Balanced cantilever construction is suited for:",
+  "options": [
+   "Long span bridges built segment by segment from piers",
+   "Only arch bridges",
+   "Temporary bridges",
+   "Small culverts"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Components",
+  "q": "Drainage spouts on a bridge deck are provided to:",
+  "options": [
+   "Discharge rainwater from the deck away from the substructure",
+   "Vent steam",
+   "Fix the kerb",
+   "Water the bearings"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Components",
+  "q": "Shear keys / seismic restrainers in bridges are provided to:",
+  "options": [
+   "Prevent excessive lateral displacement / unseating of the superstructure in an earthquake",
+   "Support vertical load",
+   "Reduce scour",
+   "Increase deck width"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Hydraulics",
+  "q": "Linear waterway of a bridge means:",
+  "options": [
+   "Width of waterway available for flow at HFL between abutments",
+   "Length of the approach road",
+   "Depth of water",
+   "Total length of the bridge"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Inspection",
+  "q": "Bearings are inspected mainly for:",
+  "options": [
+   "Corrosion, deformation, tilting, and freedom of intended movement",
+   "Number of bolts only",
+   "Dust only",
+   "Paint colour only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Steel bridges",
+  "q": "HSFG bolts in steel bridge connections work on the principle of:",
+  "options": [
+   "Friction between connected plates due to high clamping force",
+   "Welding",
+   "Adhesive bonding",
+   "Bearing on the bolt shank"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Superstructure",
+  "q": "A box girder section is preferred for long spans mainly because of its:",
+  "options": [
+   "High torsional rigidity",
+   "Simple formwork",
+   "Low cost for all spans",
+   "Low weight of concrete"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "Bridge Engineering & Bridge Drawings",
+  "topic": "Drawings",
+  "q": "In a bridge GAD, the founding level of a well foundation is decided with reference to:",
+  "options": [
+   "Maximum scour level and required grip below it",
+   "Only the deck level",
+   "The nearest rail level",
+   "Only the bed level"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Curves",
+  "q": "For BG, cant is computed by e = G x V^2 / (127 x R). For V = 100 kmph, R = 1000 m and G = 1750 mm, the cant is about:",
+  "options": [
+   "88 mm",
+   "110 mm",
+   "138 mm",
+   "175 mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Curves",
+  "q": "The versine on a 20 m chord for a curve of radius 800 m is:",
+  "options": [
+   "25 mm",
+   "50 mm",
+   "62.5 mm",
+   "100 mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 78,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Curves",
+  "q": "Cant deficiency is:",
+  "options": [
+   "Equilibrium cant required for the fastest train minus the actual cant provided",
+   "Negative cant",
+   "Cant on straight track",
+   "Cant provided minus equilibrium cant"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Curves",
+  "q": "The maximum cant deficiency generally permitted on BG for speeds up to 100 kmph is:",
+  "options": [
+   "75 mm",
+   "100 mm",
+   "150 mm",
+   "50 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 80,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "LWR",
+  "q": "Destressing of LWR is carried out to:",
+  "options": [
+   "Set the rail free of stress at the specified rail temperature range",
+   "Weld the joints",
+   "Change the sleepers",
+   "Paint the rails"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "LWR",
+  "q": "The breathing length of an LWR is the length:",
+  "options": [
+   "At each end over which rail movement takes place with temperature change",
+   "Between two stations",
+   "Of one rail panel",
+   "Of the whole LWR"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Turnouts",
+  "q": "The crossing number N for a V-crossing is related to the crossing angle alpha by:",
+  "options": [
+   "N = cot alpha",
+   "N = sin alpha",
+   "N = 1 / sin alpha only",
+   "N = tan alpha"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Turnouts",
+  "q": "Check rail clearance on BG should be between:",
+  "options": [
+   "41-45 mm",
+   "50-55 mm",
+   "60-65 mm",
+   "30-35 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Track",
+  "q": "Sleeper density M+7 for a track means:",
+  "options": [
+   "7 sleepers per rail length more than the number of metres in the rail length",
+   "7 extra sleepers per km",
+   "M sleepers per km",
+   "7 sleepers per metre"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Track",
+  "q": "For a 13 m rail, sleeper density M+7 gives how many sleepers under one rail length?",
+  "options": [
+   "13",
+   "18",
+   "20",
+   "26"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 86,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Rails",
+  "q": "A 60 kg/m UIC rail has a nominal height of approximately:",
+  "options": [
+   "140 mm",
+   "156 mm",
+   "172 mm",
+   "190 mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Curves",
+  "q": "Gauge is widened on sharp curves mainly to:",
+  "options": [
+   "Allow rigid wheelbase vehicles to negotiate the curve without binding",
+   "Reduce wear of the outer rail",
+   "Save ballast",
+   "Increase speed"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Alignment",
+  "q": "The ruling gradient of a section is:",
+  "options": [
+   "The gradient that determines the load a locomotive can haul over the section",
+   "The gradient in station yards",
+   "Always 1 in 100",
+   "The steepest gradient anywhere"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Alignment",
+  "q": "Station yards on BG are generally laid at a gradient not steeper than:",
+  "options": [
+   "1 in 100",
+   "1 in 200",
+   "1 in 400 (flatter preferred, up to 1 in 1200 in certain cases)",
+   "1 in 50"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Curves",
+  "q": "Versine-based curve realignment commonly uses the:",
+  "options": [
+   "Hallade (versine) method",
+   "Theodolite method only",
+   "Tacheometric method",
+   "Compass method"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 91,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Points",
+  "q": "Stretcher bars in a turnout connect:",
+  "options": [
+   "Crossing to lead rail",
+   "Two sleepers",
+   "The two tongue rails so they move together",
+   "Rail to sleeper"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 92,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Track",
+  "q": "Ballast shoulder width is increased on curves and in LWR territory mainly to:",
+  "options": [
+   "Save stone",
+   "Increase lateral resistance of the track against buckling / shifting",
+   "Improve drainage only",
+   "Support the cess path"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Drawings",
+  "q": "A Signalling and Interlocking Plan (SIP) is prepared on the basis of:",
+  "options": [
+   "The land plan",
+   "The approved Engineering Scale Plan (ESP)",
+   "The GAD of a bridge",
+   "The working time table"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Formation",
+  "q": "Side slope commonly adopted for railway embankment (bank) is:",
+  "options": [
+   "1:1",
+   "2:1 (horizontal : vertical)",
+   "1:2",
+   "Vertical"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 95,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Track",
+  "q": "Hogged rail ends at joints are caused mainly by:",
+  "options": [
+   "Corrosion",
+   "Battering / plastic flow due to wheel impacts at the joint gap",
+   "Creep only",
+   "Paint failure"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "LWR",
+  "q": "Buckling of track in summer occurs mainly due to:",
+  "options": [
+   "Low rail temperature",
+   "High compressive thermal forces in LWR with inadequate ballast resistance",
+   "Excessive cant",
+   "Loose fish bolts only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Rails",
+  "q": "Flash butt welding is preferred for depot welding of rail panels because it:",
+  "options": [
+   "Needs no electricity",
+   "Gives a consistent, high-quality weld over the full rail section",
+   "Is the slowest method",
+   "Works only for MG"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Curves",
+  "q": "Negative cant arises when:",
+  "options": [
+   "Cant is provided on a straight",
+   "A turnout takes off from a canted main line curve in the opposite direction",
+   "Speed is zero",
+   "Radius is infinite"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Drawings",
+  "q": "On an alignment L-section, a rising gradient of 1 in 200 over a chainage of 400 m gives a rise of:",
+  "options": [
+   "0.5 m",
+   "1.0 m",
+   "2.0 m",
+   "4.0 m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Railway Engineering & Alignment Drawings",
+  "topic": "Stations",
+  "q": "The minimum distance between two running lines (track centres) for new BG works as per IRSOD is generally:",
+  "options": [
+   "4.725 m",
+   "5.30 m",
+   "6.00 m",
+   "3.80 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 101,
+  "subject": "Surveying & Levelling",
+  "topic": "Levelling",
+  "q": "In a levelling run, sum of back sights is 12.450 m and sum of fore sights is 10.230 m. If the first RL is 100.000 m, the last RL is:",
+  "options": [
+   "99.780 m",
+   "102.220 m",
+   "100.220 m",
+   "97.780 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 102,
+  "subject": "Surveying & Levelling",
+  "topic": "Levelling",
+  "q": "The two-peg test is performed to check:",
+  "options": [
+   "Staff accuracy",
+   "Collimation (line of sight) error of the level",
+   "Chain length",
+   "Compass declination"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 103,
+  "subject": "Surveying & Levelling",
+  "topic": "Levelling",
+  "q": "The correction for curvature of the earth in levelling for a distance of 2 km is about:",
+  "options": [
+   "0.157 m (negative)",
+   "0.314 m",
+   "0.067 m",
+   "1.57 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 104,
+  "subject": "Surveying & Levelling",
+  "topic": "Compass",
+  "q": "If the fore bearing of a line is 60 degrees, its back bearing is:",
+  "options": [
+   "120 degrees",
+   "240 degrees",
+   "300 degrees",
+   "60 degrees"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 105,
+  "subject": "Surveying & Levelling",
+  "topic": "Compass",
+  "q": "Local attraction at a station is detected when:",
+  "options": [
+   "FB and BB of a line differ by exactly 180 degrees",
+   "FB and BB of lines at that station do not differ by 180 degrees",
+   "The needle is sluggish",
+   "Declination is zero"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 106,
+  "subject": "Surveying & Levelling",
+  "topic": "Compass",
+  "q": "Lines joining places of equal declination are called:",
+  "options": [
+   "Agonic lines",
+   "Isogonic lines",
+   "Isoclinic lines",
+   "Contour lines"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 107,
+  "subject": "Surveying & Levelling",
+  "topic": "Tacheometry",
+  "q": "In stadia tacheometry with an anallactic lens, the multiplying constant K and additive constant C are:",
+  "options": [
+   "K = 50, C = 0.5",
+   "K = 100, C = 0",
+   "K = 100, C = 0.5",
+   "K = 200, C = 0"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 108,
+  "subject": "Surveying & Levelling",
+  "topic": "Traverse",
+  "q": "In a closed traverse, the algebraic sum of latitudes should theoretically be:",
+  "options": [
+   "Equal to perimeter",
+   "Zero",
+   "Equal to sum of departures",
+   "Maximum"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 109,
+  "subject": "Surveying & Levelling",
+  "topic": "Traverse",
+  "q": "Bowditch's rule for adjusting a traverse distributes the closing error in proportion to:",
+  "options": [
+   "The angles",
+   "The lengths of the sides",
+   "The bearings",
+   "Equal shares"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 110,
+  "subject": "Surveying & Levelling",
+  "topic": "Earthwork",
+  "q": "Prismoidal formula for volume between two end areas A1, A2 with mid area Am and length L is:",
+  "options": [
+   "L/2 x (A1 + A2)",
+   "L/6 x (A1 + 4Am + A2)",
+   "L x (A1 + A2)",
+   "L/3 x (A1 + A2)"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Surveying & Levelling",
+  "topic": "Chains",
+  "q": "One acre is equal to how many square Gunter's chains?",
+  "options": [
+   "5",
+   "10",
+   "20",
+   "100"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 112,
+  "subject": "Surveying & Levelling",
+  "topic": "Theodolite",
+  "q": "Transiting a theodolite means:",
+  "options": [
+   "Moving it to a new station",
+   "Rotating the telescope 180 degrees in the vertical plane",
+   "Levelling it",
+   "Centering it"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 113,
+  "subject": "Surveying & Levelling",
+  "topic": "Theodolite",
+  "q": "The temporary adjustment done at every instrument setup is:",
+  "options": [
+   "Removal of parallax only",
+   "Centering, levelling and elimination of parallax",
+   "Adjustment of the vertical circle",
+   "Changing the vernier"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 114,
+  "subject": "Surveying & Levelling",
+  "topic": "Contours",
+  "q": "A contour gradient line on a map is drawn to:",
+  "options": [
+   "Join equal elevations",
+   "Trace a line of constant slope for alignment of a road / railway",
+   "Mark the boundary",
+   "Show the watershed only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 115,
+  "subject": "Surveying & Levelling",
+  "topic": "GNSS",
+  "q": "DGPS (Differential GPS) improves accuracy mainly by:",
+  "options": [
+   "Using more satellites only",
+   "Applying corrections from a reference station at a known position",
+   "Increasing signal power",
+   "Using a bigger antenna"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 116,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Revisions",
+  "q": "In AutoCAD-based offices, a revision cloud with a delta (triangle) mark is used to:",
+  "options": [
+   "Highlight the revised portion of the drawing and link it to the revision number",
+   "Delete old geometry",
+   "Mark the north point",
+   "Show hidden lines"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 117,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Checking",
+  "q": "A 'back-check' in drawing QA means:",
+  "options": [
+   "Checking the back side of the print",
+   "Verifying that the checker's comments / corrections have been correctly incorporated",
+   "Rechecking the title block only",
+   "Checking the drawing register"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 118,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Approvals",
+  "q": "A drawing returned as 'Approved with comments' generally means:",
+  "options": [
+   "It is rejected",
+   "Work may proceed incorporating the comments, and a revised drawing is reissued",
+   "No further action is needed ever",
+   "Payment is approved"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Consistency",
+  "q": "Chainage continuity between two adjacent alignment drawings is checked so that:",
+  "options": [
+   "Both sheets have the same size",
+   "Chainages, levels and curve data match at the match line without gaps or overlaps",
+   "Colours match",
+   "Fonts match"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 120,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Scales",
+  "q": "A bar (graphic) scale is drawn on survey and alignment drawings because:",
+  "options": [
+   "It looks better than a stated scale",
+   "It remains correct even if the print is enlarged or reduced",
+   "It is compulsory for colour prints",
+   "It replaces the title block"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 121,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Coordinates",
+  "q": "Grid / coordinate references on a GAD help the site team to:",
+  "options": [
+   "Only file the drawing",
+   "Set out the structure at the correct location and orientation",
+   "Choose materials",
+   "Fix the drawing scale"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 122,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Transmittal",
+  "q": "A drawing transmittal note records:",
+  "options": [
+   "Only the drawing number",
+   "Drawing numbers, revisions, titles, number of copies and date of issue",
+   "Only the sender's name",
+   "The cost of printing"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 123,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Interference",
+  "q": "Interface / clash checking between structural and alignment drawings is done to ensure:",
+  "options": [
+   "The drawings have the same revision",
+   "Levels, clearances and locations of connected works agree and nothing clashes",
+   "The same draughtsman drew both",
+   "Both use the same paper size"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 124,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Dimensioning",
+  "q": "Before issue, every dimension that is calculated from other dimensions should be:",
+  "options": [
+   "Removed",
+   "Cross-verified, because a wrong derived dimension passes unnoticed most easily",
+   "Rounded to the nearest metre",
+   "Put in brackets"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 125,
+  "subject": "Drawing Standards & Quality Control",
+  "topic": "Records",
+  "q": "Superseded drawings in an office must be:",
+  "options": [
+   "Kept in circulation",
+   "Stamped superseded / withdrawn and removed from the current set to prevent use at site",
+   "Reissued with a new number silently",
+   "Given to the contractor"
+  ],
+  "correct": 2
+ }
+]

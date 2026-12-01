@@ -16720,7 +16720,8 @@
   "photo_kind": "upload",
   "portal": "assamrifles.gov.in",
   "posts": 354,
-  "slug": "assam-rifles-technical-tradesman-rally"
+  "slug": "assam-rifles-technical-tradesman-rally",
+  "model": "assam-rifles-tradesman-model-1"
  },
  {
   "advt": "Advt No. IOCL/MKTG/ER/APPR/2026-27",
@@ -23136,7 +23137,8 @@
   "photo_kind": "upload",
   "portal": "nplindia.in",
   "posts": 25,
-  "slug": "csir-npl-mts"
+  "slug": "csir-npl-mts",
+  "model": "csir-npl-mts-model-1"
  },
  {
   "advt": "Vacancy Nos. CL/09/26 – CL/11/26",
@@ -26415,7 +26417,8 @@
   "photo_kind": "upload",
   "portal": "sssc.uk.gov.in",
   "posts": 1694,
-  "slug": "uksssc-uniformed-constable-2026"
+  "slug": "uksssc-uniformed-constable-2026",
+  "model": "uksssc-uniformed-constable-model-1"
  },
  {
   "advt": "Advertisement Notification No. 11 of 2026",
@@ -28824,7 +28827,8 @@
   "photo_kind": "upload",
   "portal": "upessc.up.gov.in",
   "posts": null,
-  "slug": "uptet-february-2027"
+  "slug": "uptet-february-2027",
+  "model": "uptet-paper-1-model-1"
  },
  {
   "advt": "HTET December 2026",
@@ -32488,7 +32492,8 @@
   "photo_kind": "upload",
   "portal": "recruit.rites.com",
   "posts": 5,
-  "slug": "rites-technician-draughtsman-2026"
+  "slug": "rites-technician-draughtsman-2026",
+  "model": "rites-technician-draughtsman-model-1"
  },
  {
   "advt": "Vc. No. RG/50/26",
@@ -32715,7 +32720,8 @@
   "photo_kind": "upload",
   "portal": "recruit.rites.com",
   "posts": 3,
-  "slug": "rites-technical-assistant-2026"
+  "slug": "rites-technical-assistant-2026",
+  "model": "rites-technical-assistant-model-1"
  },
  {
   "advt": "Advt. No. A-6/E-1/2026",
@@ -34302,7 +34308,8 @@
   "photo_kind": "upload",
   "portal": "nsic.co.in",
   "posts": 42,
-  "slug": "nsic-hr-01-2026"
+  "slug": "nsic-hr-01-2026",
+  "model": "nsic-am-fa-model-1"
  },
  {
   "advt": "Advt. No. NSIC/HR/02/2026",
@@ -34531,7 +34538,8 @@
   "photo_kind": "upload",
   "portal": "nsic.co.in",
   "posts": 41,
-  "slug": "nsic-hr-02-2026"
+  "slug": "nsic-hr-02-2026",
+  "model": "nsic-hr02-am-fa-model-1"
  },
  {
   "advt": "Advt. No. 18/26",
@@ -36546,7 +36554,8 @@
   "photo_kind": "upload",
   "portal": "cetonline.karnataka.gov.in",
   "posts": 355,
-  "slug": "karnataka-forest-beat-forester-2026"
+  "slug": "karnataka-forest-beat-forester-2026",
+  "model": "karnataka-beat-forester-model-1"
  },
  {
   "advt": "Advt. No. RECPDCL/HR/2026/03 dated 27.10.2026",
@@ -37643,7 +37652,8 @@
   "photo_kind": "upload",
   "portal": "rites.com",
   "posts": 6,
-  "slug": "rites-sr-technical-assistant-2026"
+  "slug": "rites-sr-technical-assistant-2026",
+  "model": "rites-sr-technical-assistant-model-1"
  },
  {
   "advt": "Walk-in Interview Notice dated 16/11/2026 (no advt. number printed)",
@@ -47141,7 +47151,8 @@
   "photo_kind": "upload",
   "portal": "recruitment.csir.res.in",
   "posts": 29,
-  "slug": "csir-various-posts-2026"
+  "slug": "csir-various-posts-2026",
+  "model": "csir-mts-model-1"
  },
  {
   "advt": "Advt. No. ESTB-1/762/2025-HOME SECTION",
@@ -50986,7 +50997,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ipa-it-division-model-1"
  },
  {
   "slug": "dibd-bhashini-young-professional-2026",

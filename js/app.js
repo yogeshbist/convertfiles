@@ -1668,3 +1668,226 @@
   });
   apply();
 })();
+
+/* ---------------- mock tests: timed PYQ test engine ----------------
+   Only /mock-tests/<slug>/ pages carry #mt-data; this block no-ops
+   everywhere else. The whole test runs in the browser: countdown timer,
+   auto-submit at zero, instant scoring with negative marking, per-
+   question timing, section/topic analysis and Hinglish feedback.
+   Questions and the answer key are baked into the page by build.py
+   from content/mock/*.json (parsed from the board's official print). */
+(function () {
+  var dataEl = document.getElementById('mt-data');
+  if (!dataEl) return;
+  var DATA = JSON.parse(dataEl.textContent);
+  var QUESTIONS = DATA.questions;
+  var TOTAL_TIME = (DATA.minutes || 90) * 60;
+  var NEG = 1 / 3;
+  var cur = 0, done = false, left = TOTAL_TIME, timerId = null, lastTs = null;
+  var answers = [], marked = {}, visited = {}, qtime = [];
+  for (var i = 0; i < QUESTIONS.length; i++) { answers.push(null); qtime.push(0); }
+  visited[0] = true;
+
+  function $(id) { return document.getElementById(id); }
+  function fmt(s) { s = Math.max(0, Math.floor(s)); var m = Math.floor(s / 60), ss = s % 60; return (m < 10 ? '0' : '') + m + ':' + (ss < 10 ? '0' : '') + ss; }
+  function esc(s) { return (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function attCount() { return answers.filter(function (a) { return a !== null; }).length; }
+
+  function startTest() {
+    $('mt-screen-start').hidden = true;
+    $('mt-screen-test').hidden = false;
+    lastTs = Date.now();
+    timerId = setInterval(tick, 1000);
+    renderQ(); renderPalette();
+    window.scrollTo(0, 0);
+  }
+  function tick() {
+    left--;
+    var t = $('mt-timer');
+    t.textContent = fmt(left);
+    if (left <= 300) t.classList.add('low');
+    if (left <= 0) finish(true);
+  }
+  function stamp() { var now = Date.now(); qtime[cur] += (now - lastTs) / 1000; lastTs = now; }
+  function go(n) {
+    if (n < 0 || n >= QUESTIONS.length) return;
+    stamp(); cur = n; visited[n] = true;
+    renderQ(); renderPalette();
+  }
+  function optLabel(q, i) {
+    return (q.options && q.options.every(function (o) { return (o || '').trim(); })) ? esc(q.options[i]) : 'Option ' + (i + 1);
+  }
+  function renderQ() {
+    var q = QUESTIONS[cur];
+    $('mt-att').textContent = 'Answered: ' + attCount() + ' / ' + QUESTIONS.length;
+    $('mt-prog').style.width = (attCount() / QUESTIONS.length * 100) + '%';
+    var h = '<div class="mt-qhead"><span class="mt-qno">Question ' + (cur + 1) + ' of ' + QUESTIONS.length + '</span>' +
+      '<span class="mt-tag subj">' + esc(q.subject) + '</span><span class="mt-tag">' + esc(q.topic) + '</span>' +
+      (marked[cur] ? '<span class="mt-pill mark">Marked for review</span>' : '') + '</div>';
+    if (q.img) h += '<img class="mt-qimg" src="/assets/mock/' + q.img + '" alt="Question ' + (cur + 1) + ' — original paper print">';
+    else h += '<div class="mt-qtext">' + esc(q.q) + '</div>';
+    if (q.img) h += '<p class="mt-small" style="margin-bottom:6px">Upar original paper ka print hai — options wahi se padh kar neeche number chunein.</p>';
+    for (var i = 0; i < 4; i++)
+      h += '<div class="mt-opt' + (answers[cur] === i + 1 ? ' sel' : '') + '" data-i="' + i + '"><span class="mt-bub">' + (i + 1) + '</span><span>' + optLabel(q, i) + '</span></div>';
+    h += '<div class="mt-btnrow">' +
+      '<button class="btn" id="mt-prev"' + (cur === 0 ? ' disabled' : '') + '>&larr; Previous</button>' +
+      '<button class="btn" id="mt-clear">Clear</button>' +
+      '<button class="btn" id="mt-mark">' + (marked[cur] ? 'Unmark' : 'Mark for Review') + '</button>' +
+      '<button class="btn primary" id="mt-next">' + (cur === QUESTIONS.length - 1 ? 'Save' : 'Save &amp; Next &rarr;') + '</button></div>';
+    $('mt-qcard').innerHTML = h;
+    var opts = $('mt-qcard').querySelectorAll('.mt-opt');
+    for (var k = 0; k < opts.length; k++) opts[k].onclick = function () { answers[cur] = +this.getAttribute('data-i') + 1; renderQ(); renderPalette(); };
+    $('mt-prev').onclick = function () { go(cur - 1); };
+    $('mt-next').onclick = function () { if (cur < QUESTIONS.length - 1) go(cur + 1); else { stamp(); renderQ(); renderPalette(); } };
+    $('mt-clear').onclick = function () { answers[cur] = null; renderQ(); renderPalette(); };
+    $('mt-mark').onclick = function () { if (marked[cur]) delete marked[cur]; else marked[cur] = true; renderQ(); renderPalette(); };
+  }
+  function renderPalette() {
+    var h = '';
+    for (var i = 0; i < QUESTIONS.length; i++) {
+      var cls = 'mt-pal';
+      if (answers[i] !== null && marked[i]) cls += ' ansmarked';
+      else if (answers[i] !== null) cls += ' answered';
+      else if (marked[i]) cls += ' marked';
+      else if (visited[i]) cls += ' seen';
+      if (i === cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    }
+    $('mt-palette').innerHTML = h;
+    var pals = $('mt-palette').querySelectorAll('.mt-pal');
+    for (var k = 0; k < pals.length; k++) pals[k].onclick = function () { go(+this.getAttribute('data-i')); };
+  }
+  function askSubmit() {
+    $('mt-modal-text').innerHTML = 'Aapne <b>' + attCount() + ' / ' + QUESTIONS.length + '</b> questions attempt kiye hain.<br>Submit karne ke baad jawab badle nahi ja sakenge.';
+    $('mt-modal').classList.add('open');
+  }
+  function finish(auto) {
+    if (done) return; done = true;
+    stamp(); clearInterval(timerId);
+    $('mt-modal').classList.remove('open');
+    $('mt-screen-test').hidden = true;
+    showResult(auto);
+    window.scrollTo(0, 0);
+  }
+  function statsFor(list) {
+    var att = 0, cor = 0, time = 0;
+    list.forEach(function (i) { time += qtime[i]; if (answers[i] !== null) { att++; if (answers[i] === QUESTIONS[i].correct) cor++; } });
+    return { n: list.length, att: att, cor: cor, wrong: att - cor, skip: list.length - att,
+             score: cor - (att - cor) * NEG, acc: att ? Math.round(cor / att * 100) : 0,
+             avg: att ? Math.round(time / att) : 0 };
+  }
+  function stat(v, l) { return '<div class="mt-stat"><b>' + v + '</b><span>' + l + '</span></div>'; }
+  function verdict(S) {
+    var p = S.score / QUESTIONS.length * 100;
+    if (p >= 65) return 'Bahut strong performance! Is level par consistency banaye rakho — roz ek PYQ test aur galtiyon ki review hi aage ka kaam hai.';
+    if (p >= 40) return 'Taiyaari sahi raaste par hai. Neeche diye topic-wise sudhaar par kaam karne se score tezi se badhega.';
+    if (p >= 20) return 'Base ban raha hai, par abhi kai topics me pakad kamzor hai. Neeche wali feedback ko ek-ek karke follow karo.';
+    return 'Abhi shuruaat ki stage hai — pehle topic-wise basics mazboot karo, phir full tests ki speed badhao. Neeche ka plan madad karega.';
+  }
+  function feedback(S, bySubj, topics) {
+    var F = [];
+    var subjStats = Object.keys(bySubj).map(function (s) { return { s: s, st: statsFor(bySubj[s]) }; });
+    var attempted = subjStats.filter(function (x) { return x.st.att >= 4; });
+    if (attempted.length) {
+      var weak = attempted.slice().sort(function (a, b) { return a.st.acc - b.st.acc; })[0];
+      var strong = attempted.slice().sort(function (a, b) { return b.st.acc - a.st.acc; })[0];
+      if (weak.st.acc < 55) F.push('<b>' + weak.s + '</b> sabse kamzor section raha — accuracy sirf ' + weak.st.acc + '%. Is section ke neeche diye kamzor topics pehle revise karo, phir unhi ke topic-wise questions lagao.');
+      if (strong.st.acc >= 70 && strong.s !== weak.s) F.push('<b>' + strong.s + '</b> aapki taqat hai (' + strong.st.acc + '% accuracy) — ise banaye rakhne ke liye roz thodi practice kaafi hai.');
+    }
+    topics.filter(function (x) { return x.st.att >= 2 && x.st.acc < 50; }).slice(0, 3).forEach(function (x) {
+      F.push('<b>' + x.t + '</b> (' + x.s + ') me ' + x.st.att + ' me se ' + (x.st.att - x.st.cor) + ' galat. Is topic ke basic concepts dobara padho, phir kam se kam 20 practice questions lagao — seedha full test mat do.');
+    });
+    if (S.wrong >= 5) F.push('Galat jawabon se kul <b>&minus;' + (Math.round(S.wrong * NEG * 100) / 100) + ' marks</b> kate. Jin sawalon me do options ke beech confuse ho, wahi attempt karo; bilkul andaza-nahi wale sawal chhodna is paper me faydemand hai — har 3 galat, 1 sahi ka number kha jate hain.');
+    subjStats.forEach(function (x) {
+      if (x.st.att >= 5 && x.st.avg >= 80 && x.st.acc < 65) F.push('<b>' + x.s + '</b> me per question avg ' + x.st.avg + ' sec laga — time zyada, accuracy kam. Pehle bina timer ke accuracy lao, phir dheere-dheere speed badhao; lambey sawalo ko pehle mark karke chhodo, aakhir me laut kar karo.');
+      if (x.st.skip >= 6) {
+        var sk = bySubj[x.s].filter(function (i) { return answers[i] === null; }).map(function (i) { return QUESTIONS[i].topic; });
+        var uniq = []; sk.forEach(function (t) { if (uniq.indexOf(t) === -1) uniq.push(t); });
+        F.push('<b>' + x.s + '</b> me ' + x.st.skip + ' sawal chhode gaye — khaaskar: ' + uniq.slice(0, 3).join(', ') + '. Ye topics alag se padhne ki list me daal lo.');
+      }
+    });
+    var fastWrong = 0;
+    QUESTIONS.forEach(function (q, i) { if (answers[i] !== null && answers[i] !== q.correct && qtime[i] < 8) fastWrong++; });
+    if (fastWrong >= 4) F.push(fastWrong + ' sawal 8 second se kam me galat hue — ye jaldbazi/andaze ke jawab lagte hain. Sawal poora padhne ki aadat dalo; pehli nazar wala option aksar trap hota hai.');
+    if (!F.length) F.push('Koi badi kamzori nahi dikhi — aise hi roz ek test aur galat sawalo ki review chalate raho.');
+    F.push('Agla kadam: upar ke sabse kamzor 2 topics pehle theek karo, phir yehi paper 3-4 din baad dobara do aur score compare karo.');
+    return F;
+  }
+  function optText(q, n) { return (q.options && q.options.every(function (o) { return (o || '').trim(); })) ? q.options[n - 1] : ''; }
+  function showResult(auto) {
+    var all = QUESTIONS.map(function (_, i) { return i; });
+    var S = statsFor(all);
+    var used = TOTAL_TIME - left;
+    var bySubj = {}, byTopic = {};
+    QUESTIONS.forEach(function (q, i) {
+      (bySubj[q.subject] = bySubj[q.subject] || []).push(i);
+      var k = q.subject + '||' + q.topic;
+      (byTopic[k] = byTopic[k] || []).push(i);
+    });
+    var h = '<div class="mt-card"><h2 class="mt-h">Test Result ' + (auto ? '<span class="mt-pill bad">Samay khatm — auto-submitted</span>' : '') + '</h2>' +
+      '<div class="mt-scorewrap"><div><div class="mt-score">' + (Math.round(S.score * 100) / 100) + '</div><div class="mt-small">Score / ' + QUESTIONS.length + ' marks</div></div>' +
+      '<p class="mt-small" style="max-width:430px">' + verdict(S) + '</p></div>' +
+      '<div class="mt-stats">' +
+      stat(S.cor, 'Sahi jawab') + stat(S.wrong, 'Galat jawab') + stat(S.skip, 'Chhode gaye') +
+      stat(S.acc + '%', 'Accuracy') + stat(fmt(used), 'Time laga') +
+      stat(Math.round(used / Math.max(S.att, 1)) + 's', 'Avg / question') +
+      stat('&minus;' + (Math.round(S.wrong * NEG * 100) / 100), 'Negative se kata') + '</div>';
+    h += '<h3 class="mt-h3">Section-wise performance</h3><div class="mt-tablewrap"><table class="mt-table"><tr><th>Section</th><th>Attempt</th><th>Sahi</th><th>Accuracy</th><th></th><th>Score</th><th>Avg time</th></tr>';
+    Object.keys(bySubj).forEach(function (s) {
+      var st = statsFor(bySubj[s]);
+      h += '<tr><td><b>' + esc(s) + '</b></td><td>' + st.att + '/' + st.n + '</td><td>' + st.cor + '</td><td>' + st.acc + '%</td>' +
+        '<td><div class="mt-bar"><i style="width:' + st.acc + '%"></i></div></td><td>' + (Math.round(st.score * 100) / 100) + '</td><td>' + st.avg + 's/q</td></tr>';
+    });
+    h += '</table></div>';
+    var topics = Object.keys(byTopic).map(function (k) { var p = k.split('||'); return { s: p[0], t: p[1], st: statsFor(byTopic[k]) }; })
+      .filter(function (x) { return x.st.att > 0; })
+      .sort(function (a, b) { return a.st.acc - b.st.acc || b.st.n - a.st.n; });
+    h += '<h3 class="mt-h3">Topic-wise performance <span class="mt-small">(sabse kamzor pehle)</span></h3><div class="mt-tablewrap"><table class="mt-table"><tr><th>Topic</th><th>Section</th><th>Attempt</th><th>Sahi</th><th>Accuracy</th><th></th></tr>';
+    topics.forEach(function (x) {
+      var col = x.st.acc < 40 ? 'var(--err)' : x.st.acc < 70 ? '#D98F1F' : 'var(--ok)';
+      h += '<tr><td>' + esc(x.t) + '</td><td>' + esc(x.s) + '</td><td>' + x.st.att + '/' + x.st.n + '</td><td>' + x.st.cor + '</td><td>' + x.st.acc + '%</td>' +
+        '<td><div class="mt-bar"><i style="width:' + x.st.acc + '%;background:' + col + '"></i></div></td></tr>';
+    });
+    h += '</table></div>';
+    h += '<h3 class="mt-h3">Aapki Feedback — kahan sudhaar chahiye</h3><div class="mt-feedback"><ul>' +
+      feedback(S, bySubj, topics).map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul></div>';
+    h += '<div class="mt-btnrow"><button class="btn primary" onclick="location.reload()">Dobara Test Do</button>' +
+      '<a class="btn" href="/mock-tests/">Saare Mock Tests</a></div></div>';
+    h += '<div class="mt-card"><h3 class="mt-h3" style="margin-top:0">Answers Review</h3><div class="mt-filters">' +
+      '<button class="btn primary" data-f="all">Saare (' + QUESTIONS.length + ')</button>' +
+      '<button class="btn" data-f="bad">Galat (' + S.wrong + ')</button>' +
+      '<button class="btn" data-f="skip">Chhode (' + S.skip + ')</button>' +
+      '<button class="btn" data-f="ok">Sahi (' + S.cor + ')</button></div><div id="mt-revlist"></div></div>';
+    var res = $('mt-result');
+    res.innerHTML = h;
+    res.hidden = false;
+    function draw(f) {
+      var r = '';
+      QUESTIONS.forEach(function (q, i) {
+        var a = answers[i], ok = a !== null && a === q.correct, bad = a !== null && !ok, sk = a === null;
+        if (f === 'bad' && !bad) return; if (f === 'skip' && !sk) return; if (f === 'ok' && !ok) return;
+        r += '<div class="mt-rev ' + (ok ? 'ok' : bad ? 'bad' : 'skip') + '"><div class="mt-qhead"><b>Q.' + (i + 1) + '</b>' +
+          '<span class="mt-tag subj">' + esc(q.subject) + '</span><span class="mt-tag">' + esc(q.topic) + '</span>' +
+          (ok ? '<span class="mt-pill ok">Sahi +1</span>' : bad ? '<span class="mt-pill bad">Galat &minus;1/3</span>' : '<span class="mt-pill skip">Chhoda</span>') +
+          '<span class="mt-small">Time: ' + Math.round(qtime[i]) + 's</span></div>';
+        if (q.img) r += '<img class="mt-qimg" src="/assets/mock/' + q.img + '" alt="">';
+        else r += '<div class="mt-rq">' + esc(q.q) + '</div>';
+        r += '<div class="mt-ans">Aapka jawab: <b>' + (sk ? '—' : 'Option ' + a + (optText(q, a) ? ' · ' + esc(optText(q, a)) : '')) + '</b></div>' +
+          '<div class="mt-ans">Sahi jawab: <b style="color:var(--ok)">Option ' + q.correct + (optText(q, q.correct) ? ' · ' + esc(optText(q, q.correct)) : '') + '</b></div></div>';
+      });
+      $('mt-revlist').innerHTML = r || '<p class="mt-small">Is filter me koi question nahi.</p>';
+    }
+    draw('all');
+    var fbtns = res.querySelectorAll('.mt-filters .btn');
+    for (var k = 0; k < fbtns.length; k++) fbtns[k].onclick = function () {
+      for (var j = 0; j < fbtns.length; j++) fbtns[j].classList.remove('primary');
+      this.classList.add('primary'); draw(this.getAttribute('data-f'));
+    };
+  }
+  $('mt-start').onclick = startTest;
+  $('mt-submit-top').onclick = askSubmit;
+  $('mt-submit2').onclick = askSubmit;
+  $('mt-modal-no').onclick = function () { $('mt-modal').classList.remove('open'); };
+  $('mt-modal-yes').onclick = function () { finish(false); };
+  document.addEventListener('contextmenu', function (e) { if (!$('mt-screen-test').hidden) e.preventDefault(); });
+})();

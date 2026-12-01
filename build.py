@@ -1412,14 +1412,26 @@ def exam_detail(e, lang):
             ''.join(pcards),
             'ये paper exam board का official print है; सही जवाब हरे ✓ निशान के साथ उसी में दिए हैं। Paper पर हक़ board का है — यहाँ सिर्फ़ पढ़ाई के लिए free रखा है।' if hi else
             'This is the exam board\u2019s official print; the correct answers are marked with a green \u2713 inside it. The paper belongs to the board — it is kept here free, for study only.'))
-    if e.get('mock') and e['mock'] in MOCK_BY_SLUG:
-        _mt = MOCK_BY_SLUG[e['mock']]
+    # PYQ (mock) and Model (model) tests are two separate options on an exam
+    # page (Yogesh, 1 Dec 2026): each gets its own clearly-labelled card, and
+    # an exam can carry both.
+    for _tf in ('mock', 'model'):
+        if not (e.get(_tf) and e[_tf] in MOCK_BY_SLUG):
+            continue
+        _mt = MOCK_BY_SLUG[e[_tf]]
         _mt_nq = len(load_json(_mt['data'][:-5]))
+        if _tf == 'model':
+            _h2 = 'Online Mock Test — Sample Practice Paper (Model)' if not hi else 'Online Mock Test — Sample Practice Paper (Model)'
+            _stats = ('%d सवाल · %d मिनट · negative −%s · Submit करते ही instant result + topic-wise feedback. Free, कोई sign-up नहीं। Ye official pattern par bana model (sample) paper hai — board ke asal previous-year questions nahi hain।' % (_mt_nq, _mt['minutes'], _mt['neg'])) if hi else \
+                ('%d questions · %d minutes · negative −%s · Instant result + topic-wise feedback the moment you submit. Free, no sign-up. This is a model (sample) paper built on the official exam pattern — not the board\'s real previous-year questions.' % (_mt_nq, _mt['minutes'], _mt['neg']))
+        else:
+            _h2 = 'Online Mock Test — यही Paper Timer के साथ दो' if hi else 'Online Mock Test — take this paper with a timer'
+            _stats = ('%d सवाल · %d मिनट · negative −%s · Submit करते ही instant result + topic-wise feedback. Free, कोई sign-up नहीं।' % (_mt_nq, _mt['minutes'], _mt['neg'])) if hi else \
+                ('%d questions · %d minutes · negative −%s · Instant result + topic-wise feedback the moment you submit. Free, no sign-up.' % (_mt_nq, _mt['minutes'], _mt['neg']))
         body.append('<h2>%s</h2><div class="kit"><div class="kitcard"><h3>%s</h3><p>%s</p><a class="btn primary" href="/mock-tests/%s/">%s</a></div></div>' % (
-            'Online Mock Test — यही Paper Timer के साथ दो' if hi else 'Online Mock Test — take this paper with a timer',
+            _h2,
             esc(_mt['title_' + lang]),
-            ('%d सवाल · %d मिनट · negative −%s · Submit करते ही instant result + topic-wise feedback. Free, कोई sign-up नहीं।' % (_mt_nq, _mt['minutes'], _mt['neg'])) if hi else
-            ('%d questions · %d minutes · negative −%s · Instant result + topic-wise feedback the moment you submit. Free, no sign-up.' % (_mt_nq, _mt['minutes'], _mt['neg'])),
+            _stats,
             _mt['slug'],
             'Mock Test शुरू करो — Free' if hi else 'Start the Mock Test — Free'))
     if _stage == 'open':
@@ -1590,8 +1602,8 @@ for _lang in ('en', 'hi'):
            _trust,
            '<p class="mt-note"><b>%s</b> %s <a href="/%smock-tests/">%s</a></p>' % (
                'Naya: ' if _hi else 'New: ',
-               'Mock Tests — asal pichle saal ke papers ke online test, timer aur turant feedback ke saath.' if _hi else
-               'Mock Tests — online tests from real previous-year papers, with a timer and instant feedback.',
+               'Mock Tests — asal pichle saal ke papers aur official-pattern model papers ke online test, timer aur turant feedback ke saath.' if _hi else
+               'Mock Tests — online tests from real previous-year papers and official-pattern model papers, with a timer and instant feedback.',
                ('hi/' if _hi else ''), 'Mock Tests dekho \u2192' if _hi else 'See Mock Tests \u2192'),
                       ''.join(_steps3),
            _main_html,
@@ -1892,7 +1904,7 @@ def _mock_test_card(m, lang):
             '<div class="ecell"><span>Negative</span><b>−%s</b></div>'
             '<div class="ecell"><span>%s</span><b>%s</b></div></div>'
             '<p><a class="btn primary" href="/mock-tests/%s/">%s</a></p></article>' % (
-        'PYQ · Previous Year Paper', 'TEST LIVE' if not hi else 'TEST LIVE',
+        'MODEL · Sample Paper' if m.get('kind') == 'model' else 'PYQ · Previous Year Paper', 'TEST LIVE' if not hi else 'TEST LIVE',
         m['slug'], esc(m['title_' + lang]), esc(m['paper_' + lang]),
         'सवाल' if hi else 'Questions', nq,
         'समय' if hi else 'Time', m['minutes'], m['neg'],
@@ -1904,7 +1916,9 @@ def _mock_exam_card(e, lang):
     hi = lang == 'hi'
     c = e[lang]
     stage = exam_stage(e)
-    ready = e.get('mock') in MOCK_BY_SLUG
+    _pyq_ready = e.get('mock') in MOCK_BY_SLUG
+    _model_ready = e.get('model') in MOCK_BY_SLUG
+    ready = _pyq_ready or _model_ready
     if stage == 'open':
         when = ('Last date: ' if not hi else 'अंतिम तिथि: ') + dstr(e['dates']['apply_end'], lang)
         chip = ('Form chal raha hai' if hi else 'Form open') if not ready else ('Mock Test LIVE' if not hi else 'Mock Test LIVE')
@@ -1912,8 +1926,8 @@ def _mock_exam_card(e, lang):
         when = 'Form band ho gaya' if hi else 'Form closed'
         chip = 'Exam ho gaya / result baaki' if hi else 'Exam over / result awaited'
     if ready:
-        chip = 'Mock Test LIVE'
-        link = '/mock-tests/%s/' % e['mock']
+        chip = 'Mock Test LIVE' if _pyq_ready else 'Model Test LIVE'
+        link = '/mock-tests/%s/' % (e['mock'] if _pyq_ready else e['model'])
         btn = 'Mock Test दो — Free' if hi else 'Take the Mock Test — Free'
     else:
         link = '/' + exam_path(e, lang)
@@ -1922,7 +1936,7 @@ def _mock_exam_card(e, lang):
     if e.get('posts'):
         cells += '<div class="ecell"><span>%s</span><b>%s</b></div>' % ('कुल पद' if hi else 'Total posts', '{:,}'.format(e['posts']))
     cells += '<div class="ecell"><span>%s</span><b>%s</b></div>' % ('स्थिति' if hi else 'Status', when)
-    cells += '<div class="ecell"><span>Mock Test</span><b>%s</b></div>' % ('Ready' if ready else 'Coming soon',)
+    cells += '<div class="ecell"><span>Mock Test</span><b>%s</b></div>' % ((('Ready' if _pyq_ready else 'Model ready') if ready else 'Coming soon'),)
     return ('<article class="ecard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
             '<span class="status-chip %s">%s</span></div>'
             '<span class="cat">%s</span><h3><a href="%s">%s</a></h3>'
@@ -1936,7 +1950,7 @@ def _mock_exam_card(e, lang):
 _MOCK_FAQS = {
     'en': [
         ('Are these mock tests free?', 'Yes — every mock test here is completely free. No sign-up, no payment, nothing to install. The test runs in your browser.'),
-        ('Are these real exam questions?', 'Yes. Every test is built from the official previous-year paper of that exam, with the official answer key. They are for practice only — we do not claim the same questions will come again.'),
+        ('Are these real exam questions?', 'Most tests are built from the official previous-year paper of that exam, with the official answer key. Where a board never publishes its papers, the test is clearly marked as a Model Paper — original questions prepared by us on the official exam pattern, not the board\'s real questions. All tests are for practice only — we do not claim the same questions will come again.'),
         ('How does the timer work?', 'The countdown starts the moment you press Start, exactly like the real exam hall. When the time runs out, the test submits itself — and your result appears instantly.'),
         ('What feedback do I get after the test?', 'Your score with negative marking, accuracy, time per question, section-wise and topic-wise performance — and plain advice on which topics are weak and what to do next.'),
         ('Is there negative marking?', 'Yes, the same as the real paper. For RRB NTPC it is −1/3 mark per wrong answer, so guessing blindly costs you — the result shows exactly how many marks negative marking took away.'),
@@ -1944,7 +1958,7 @@ _MOCK_FAQS = {
     ],
     'hi': [
         ('क्या ये mock test free हैं?', 'हाँ — यहाँ हर mock test बिल्कुल free है। कोई sign-up नहीं, कोई payment नहीं, कुछ install नहीं करना। Test आपके browser में ही चलता है।'),
-        ('क्या ये असल exam के questions हैं?', 'हाँ। हर test उस exam के official पिछले साल के paper से बना है, official answer key के साथ। ये सिर्फ़ practice के लिए हैं — हम यह दावा नहीं करते कि यही questions फिर आएँगे।'),
+        ('क्या ये असल exam के questions हैं?', 'ज़्यादातर test उस exam के official पिछले साल के paper से बने हैं, official answer key के साथ। जहाँ board अपने papers कभी public नहीं करता, वहाँ test पर साफ़ Model Paper लिखा होता है — वे official pattern पर हमारे बनाए हुए original questions हैं, board के असल questions नहीं। सारे test सिर्फ़ practice के लिए हैं — हम यह दावा नहीं करते कि यही questions फिर आएँगे।'),
         ('Timer कैसे चलता है?', 'Start दबाते ही countdown शुरू, बिल्कुल असल exam hall की तरह। समय ख़त्म होते ही test अपने आप submit हो जाता है — और result तुरंत दिखता है।'),
         ('Test के बाद feedback में क्या मिलेगा?', 'Negative marking के साथ score, accuracy, per-question time, section-wise और topic-wise performance — और साफ़ सलाह कि कौन से topics कमज़ोर हैं और आगे क्या करना है।'),
         ('क्या negative marking है?', 'हाँ, बिल्कुल असल paper जितनी। RRB NTPC में हर ग़लत जवाब पर −1/3 mark है, इसलिए अंधा guess महँगा पड़ता है — result में दिखेगा कि negative से कितने marks कटे।'),
@@ -1970,14 +1984,14 @@ for _lang in ('en', 'hi'):
     _hc, _hc_ld = crumbs([('Home', '/'), ('Mock Tests', None)])
     _hb.append(_hc)
     _hb.append('<p class="lead">%s</p>' % (
-        'पिछले सालों के असल exam papers, अब online test के रूप में — timer, auto-submit और तुरंत result के साथ। नीचे card-wise exams हैं: जिनके form चल रहे हैं वे पहले (सबसे नज़दीक last date सबसे ऊपर), फिर बड़े repeat होने वाले exams (Railway, SSC, DSSSB, UPSC, bank, PSC) के पिछले cycle — जिनके papers से अगले cycle की तैयारी होती है। हर test के बाद topic-wise feedback मिलेगा कि तैयारी कहाँ कमज़ोर है। सब बिल्कुल free, कोई sign-up नहीं।' if _hi else
-        'Real previous-year exam papers as online tests — with a timer, auto-submit and an instant result. Below, the exams as cards: exams whose forms are still open come first (soonest last date on top), then the previous cycles of the big recurring exams (Railway, SSC, DSSSB, UPSC, banks, PSCs) whose papers the next cycle is prepared from. After every test you get topic-wise feedback on exactly where your preparation is weak. All free, no sign-up.'))
+        'पिछले सालों के असल exam papers, अब online test के रूप में — और जहाँ board paper public नहीं करता, वहाँ official pattern पर बने model papers (साफ़ MODEL लिखा हुआ) — timer, auto-submit और तुरंत result के साथ। नीचे card-wise exams हैं: जिनके form चल रहे हैं वे पहले (सबसे नज़दीक last date सबसे ऊपर), फिर बड़े repeat होने वाले exams (Railway, SSC, DSSSB, UPSC, bank, PSC) के पिछले cycle — जिनके papers से अगले cycle की तैयारी होती है। हर test के बाद topic-wise feedback मिलेगा कि तैयारी कहाँ कमज़ोर है। सब बिल्कुल free, कोई sign-up नहीं।' if _hi else
+        'Real previous-year exam papers as online tests — and, where a board never publishes its papers, model papers built on the official pattern (clearly marked MODEL) — with a timer, auto-submit and an instant result. Below, the exams as cards: exams whose forms are still open come first (soonest last date on top), then the previous cycles of the big recurring exams (Railway, SSC, DSSSB, UPSC, banks, PSCs) whose papers the next cycle is prepared from. After every test you get topic-wise feedback on exactly where your preparation is weak. All free, no sign-up.'))
     _hb.append('<h2>%s</h2>' % ('Taiyaar Mock Tests — abhi do' if _hi else 'Ready Mock Tests — take one now'))
     _hb.append('<div class="exam-grid">' + ''.join(_mock_test_card(_m, _lang) for _m in MOCKTESTS) + '</div>')
     _hb.append('<h2>%s</h2>' % ('सारे Exams — Mock Test ki sthiti' if _hi else 'All Exams — Mock Test status'))
     _hb.append('<p>%s</p>' % (
-        'जिन exams के official पिछले papers हमारे पास verified हैं, उनके test LIVE हैं। बाकी exams के test ek-ek karke ban rahe hain — pehle un exams ke jin ke form abhi chal rahe hain. Card par click karne se LIVE test wala page ya exam ki jaankari wala page khulega।' if _hi else
-        'Tests are LIVE for the exams whose official previous-year papers we hold verified. Tests for the remaining exams are being built one by one — upcoming exams first. Past one-off recruitments are not listed here; they live in the Exam Form Centre. Click a card to open its live test, or the exam\u2019s detail page.'))
+        'जिन exams के official पिछले papers हमारे पास verified हैं, उनके test LIVE हैं, aur jin boards ke papers public nahi hote unke liye model papers bhi jud rahe hain। बाकी exams के test ek-ek karke ban rahe hain — pehle un exams ke jin ke form abhi chal rahe hain. Card par click karne se LIVE test wala page ya exam ki jaankari wala page khulega।' if _hi else
+        'Tests are LIVE for the exams whose official previous-year papers we hold verified, and model papers are being added for exams whose boards publish no papers. Tests for the remaining exams are being built one by one — upcoming exams first. Past one-off recruitments are not listed here; they live in the Exam Form Centre. Click a card to open its live test, or the exam\u2019s detail page.'))
     _hb.append('<div class="exam-search"><div class="exam-search-pill"><span class="exam-search-ic" aria-hidden="true"><svg><use href="#i-search"/></svg></span>'
                '<input type="search" id="examSearch" autocomplete="off" placeholder="%s" aria-label="%s">'
                '<button type="button" class="exam-search-btn" id="examGo">%s</button></div>'
@@ -2009,8 +2023,8 @@ for _lang in ('en', 'hi'):
     _hb.append('<h2>%s</h2>' % ('Aksar puche jaane wale sawal' if _hi else 'Frequently asked questions'))
     _hb.append(''.join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in _faq_items))
     _hb.append('<p class="exam-disc">%s</p>' % (
-        'Note: ये questions पिछले exams के असल papers से हैं और सिर्फ़ practice के लिए हैं। हम यह दावा नहीं करते कि यही questions आने वाले exam में आएँगे। Paper पर हक़ exam board का है।' if _hi else
-        'Note: these questions are from real previous-year exam papers and are here for practice only. We do not claim the same questions will appear in any coming exam. The papers belong to their exam boards.'))
+        'Note: PYQ tests में पिछले exams के असल papers हैं; जिन tests पर Model Paper लिखा है, उनमें official pattern पर हमारे बनाए हुए original questions हैं। सब सिर्फ़ practice के लिए हैं। हम यह दावा नहीं करते कि यही questions आने वाले exam में आएँगे। पिछले papers पर हक़ exam board का है।' if _hi else
+        'Note: PYQ tests use real previous-year exam papers; tests marked Model Paper carry original questions made by us on the official pattern. All are here for practice only. We do not claim the same questions will appear in any coming exam. The previous-year papers belong to their exam boards.'))
     _hb.append('<p class="seo-more"><a href="/%sexam-forms/">%s</a></p>' % (
         _base, 'Exam Form Centre — सारे खुले हुए फॉर्म' if _hi else 'Exam Form Centre — every open form'))
     _hb.append('</section>')
@@ -2019,8 +2033,8 @@ for _lang in ('en', 'hi'):
     _hpage = replace_block(BASE, 'page:meta', page_meta(
         'Mock Tests — पिछले Papers के Free Online Test, Timer और Feedback के साथ' if _hi else
         'Mock Tests — Free Online Previous-Year Paper Tests with Timer & Feedback',
-        'पिछले सालों के असल sarkari exam papers के free online mock test — timer, auto-submit, instant result और topic-wise feedback। RRB NTPC समेत सारे exams card-wise, आने वाले exam पहले। कोई sign-up नहीं।' if _hi else
-        'Free online mock tests built from real previous-year sarkari exam papers — timer, auto-submit, instant result and topic-wise feedback. Every exam as a card, upcoming exams first. No sign-up.',
+        'पिछले सालों के असल sarkari exam papers के free online mock test, और जहाँ board paper public नहीं करता वहाँ official pattern पर बने model papers — timer, auto-submit, instant result और topic-wise feedback। RRB NTPC समेत सारे exams card-wise, आने वाले exam पहले। कोई sign-up नहीं।' if _hi else
+        'Free online mock tests from real previous-year sarkari exam papers, plus model papers built on the official pattern where boards publish no papers — timer, auto-submit, instant result and topic-wise feedback. Every exam as a card, upcoming exams first. No sign-up.',
         _base + 'mock-tests/', jsonld=[_hc_ld, _faq_ld],
         extra_meta='<link rel="alternate" hreflang="en" href="%s/mock-tests/"><link rel="alternate" hreflang="hi" href="%s/hi/mock-tests/"><link rel="alternate" hreflang="x-default" href="%s/mock-tests/">' % (DOMAIN, DOMAIN, DOMAIN)))
     _hpage = replace_block(_hpage, 'page:body', '\n'.join(_hb))
@@ -2028,8 +2042,8 @@ for _lang in ('en', 'hi'):
         _hpage = _hpage.replace('<html lang="en">', '<html lang="hi">', 1)
     _hpage = _hpage.replace('<h1>Free Online File Converter</h1>', '<h1>Mock Tests</h1>')
     _hpage = _hpage.replace(HERO_P, '<p>%s</p>' % (
-        'पिछले papers के free online test — timer, auto-submit और topic-wise feedback के साथ।' if _hi else
-        'Free online tests from real previous-year papers — timer, auto-submit and topic-wise feedback.'))
+        'पिछले papers और official pattern पर बने model papers के free online test — timer, auto-submit और topic-wise feedback के साथ।' if _hi else
+        'Free online tests from real previous-year papers and official-pattern model papers — timer, auto-submit and topic-wise feedback.'))
     write(_base + 'mock-tests/index.html', hide_converter(strip_home(_hpage)))
 
 for _m in MOCKTESTS:
@@ -2059,7 +2073,7 @@ for _m in MOCKTESTS:
         '</div></section>')
     _tb.append(
         '<section id="mt-screen-test" hidden><div class="mt-topbar"><div class="mt-topbar-in">'
-        '<b>' + esc(_m['crumb_en']) + ' · PYQ Test</b><span class="mt-small" id="mt-att"></span>'
+        '<b>' + esc(_m['crumb_en']) + (' · Model Test' if _m.get('kind') == 'model' else ' · PYQ Test') + '</b><span class="mt-small" id="mt-att"></span>'
         '<div class="mt-timer" id="mt-timer">%d:00</div>' % _m['minutes'] +
         '<button class="btn primary" id="mt-submit-top">Submit Test</button></div>'
         '<div class="mt-progress"><i id="mt-prog"></i></div></div>'
@@ -2079,13 +2093,16 @@ for _m in MOCKTESTS:
         '<button class="btn primary" id="mt-modal-yes">Haan, Submit karo</button></div></div></div>')
     _tb.append('<script type="application/json" id="mt-data">' + _payload + '</script>')
     _tb.append('</div>')
+    _is_model = _m.get('kind') == 'model'
     _tpage = replace_block(BASE, 'page:meta', page_meta(
         _m['title_en'] + ' — Free Online Test with Timer & Topic-wise Feedback',
-        '%s ka asal previous-year paper online mock test ke roop me do — %d questions, %d minute timer, auto-submit, instant result aur topic-wise feedback. Free, no sign-up.' % (_m['crumb_en'], _nq, _m['minutes']),
+        ('%s ke official pattern par bana model (sample) mock test do — %d questions, %d minute timer, auto-submit, instant result aur topic-wise feedback. Free, no sign-up.' % (_m['crumb_en'], _nq, _m['minutes'])) if _is_model else
+        ('%s ka asal previous-year paper online mock test ke roop me do — %d questions, %d minute timer, auto-submit, instant result aur topic-wise feedback. Free, no sign-up.' % (_m['crumb_en'], _nq, _m['minutes'])),
         'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld]))
     _tpage = replace_block(_tpage, 'page:body', '\n'.join(_tb))
     _tpage = _tpage.replace('<h1>Free Online File Converter</h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
-    _tpage = _tpage.replace(HERO_P, '<p>Asal previous-year paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes'])
+    _tpage = _tpage.replace(HERO_P, ('<p>Official pattern par bana model (sample) paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']) if _is_model else
+        ('<p>Asal previous-year paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']))
     write('mock-tests/' + _m['slug'] + '/index.html', hide_converter(strip_home(_tpage)))
 
 

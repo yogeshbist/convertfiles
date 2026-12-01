@@ -48,5 +48,33 @@
    ]
   ],
   "note_en": "Note: Ye questions DSSSB JE (Electrical) ke asal previous-year paper se liye gaye hain aur <b>sirf practice / preparation ke liye</b> hain. Hum ye dawa nahi karte ki yehi questions aane wale exam me aayenge. Original paper me 200 questions the — 3 questions (Q.10, Q.13, Q.148) board ne khud discrepancy ki wajah se ignore kiye the, isliye is test me 197 rakhe gaye hain. Paper ka English version use hua hai aur questions original print ki image ke roop me dikhte hain — options print se padh kar neeche number chunein."
+ },
+ {
+  "slug": "jk-bank-po-model-1",
+  "exam_slug": "jk-bank-probationary-officer-2026",
+  "kind": "model",
+  "title_en": "J&K Bank Probationary Officer (Prelims) — Model Paper (Sample Test)",
+  "title_hi": "J&K Bank Probationary Officer (Prelims) — मॉडल Paper (Sample Test)",
+  "crumb_en": "J&K Bank PO Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · English Language 30 · Quantitative Aptitude 35 · Reasoning Ability 35 · 100 questions · 60 minutes",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · English Language 30 · Quantitative Aptitude 35 · Reasoning Ability 35 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/jk-bank-po-model-1.json",
+  "sections": [
+   [
+    "English Language",
+    30
+   ],
+   [
+    "Quantitative Aptitude",
+    35
+   ],
+   [
+    "Reasoning Ability",
+    35
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne J&K Bank PO Prelims ke <b>official pattern</b> (Notification No. JKB/HR/Rectt/2026-492: English 30, Quant 35, Reasoning 35 sawal; kul 100 sawal, 100 marks, 60 minute; galat jawab par us sawal ke marks ka 1/4 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — J&K Bank apne purane papers public nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal exam me har section ka alag 20-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai aur har sawal 1 mark ka mana gaya hai."
  }
 ]

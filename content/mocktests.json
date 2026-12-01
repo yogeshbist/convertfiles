@@ -2410,5 +2410,533 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Nagaland Police Constable (GD) bharti ke <b>official syllabus</b> ke hisaab se khud banaye hain: kul 80 sawal, 120 minute. <b>Asal marking saaf:</b> asal exam me har sawal <b>0.5 ank</b> ka hota hai (kul <b>40 ank</b>); is practice test me har sawal 1 ank ka mana gaya hai. Official syllabus section-wise sawal ginati nahi deta — is test ka bantwara (GA & GK 12 · General Science 10 · Elementary Mathematics 10 · Mental Aptitude 10 · Naga Culture & Nagaland GK 10 · History 8 · Polity 8 · Social Sciences 8 · Sports 4) <b>model ka apna</b> hai. Official notice me <b>negative marking ka ullekh nahi</b> hai — isliye is practice test me galat jawab par koi ank nahi katega. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "nta-shrestha-nets-model-1",
+  "exam_slug": "nta-shrestha-nets-2027",
+  "kind": "model",
+  "title_en": "NTA SHRESHTA (NETS) 2027 — Model Paper (Sample Test)",
+  "title_hi": "NTA SHRESHTA (NETS) 2027 — मॉडल Paper (Sample Test)",
+  "crumb_en": "NTA SHRESHTA (NETS) 2027",
+  "paper_en": "Model paper (sample test) on the official pattern · Mathematics 25 · Science 25 · Social Science 25 · General Awareness 25 · 100 questions · 400 marks (+4 per question) · 180 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 180 मिनट · koi negative marking nahi",
+  "minutes": 180,
+  "neg": "0",
+  "data": "mock/nta-shrestha-nets-model-1.json",
+  "sections": [
+   [
+    "Mathematics",
+    25
+   ],
+   [
+    "Science",
+    25
+   ],
+   [
+    "Social Science",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NTA SHRESHTA (NETS) 2027 ke <b>official pattern</b> ke hisaab se khud banaye hain: Mathematics 25 · Science 25 · Social Science 25 · General Awareness 25 — kul 100 sawal, 180 minute. <b>Asal marking saaf:</b> asal exam me har sahi jawab par <b>+4 ank</b> milte hain (kul <b>400 ank</b>) aur koi negative marking nahi hai; is practice test me har sawal 1 ank ka mana gaya hai. Ye paper <b>Class 9 entry (NCERT Class 8 level)</b> par bana hai — Class 11 entry ka syllabus level (Class 10) alag aur uncha hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "aees-prt-model-1",
+  "exam_slug": "aees-teacher-recruitment",
+  "kind": "model",
+  "title_en": "AEES PRT (Primary Teacher) — Model Paper (Sample Test)",
+  "title_hi": "AEES PRT (Primary Teacher) — मॉडल Paper (Sample Test)",
+  "crumb_en": "AEES PRT (Primary Teacher)",
+  "paper_en": "Model paper (sample test) on the official pattern · General English 5 · General Hindi 5 · General Reasoning 5 · General Knowledge 5 · Basic Computer Literacy 5 · Numerical Ability 5 · Teaching Methodology 15 · Subject Concerned 75 · 120 questions · 120 marks · 120 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 120 सवाल · 120 मिनट · koi negative marking nahi",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/aees-prt-model-1.json",
+  "sections": [
+   [
+    "General English",
+    5
+   ],
+   [
+    "General Hindi",
+    5
+   ],
+   [
+    "General Reasoning",
+    5
+   ],
+   [
+    "General Knowledge",
+    5
+   ],
+   [
+    "Basic Computer Literacy",
+    5
+   ],
+   [
+    "Numerical Ability",
+    5
+   ],
+   [
+    "Teaching Methodology",
+    15
+   ],
+   [
+    "Subject Concerned",
+    75
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AEES PRT (Primary Teacher) ke <b>official pattern</b> ke hisaab se khud banaye hain: General English 5 · General Hindi 5 · General Reasoning 5 · General Knowledge 5 · Basic Computer Literacy 5 · Numerical Ability 5 · Teaching Methodology 15 · Subject Concerned 75 — kul 120 sawal, 120 minute. Ye model <b>sirf PRT (Primary Teacher) post</b> ke liye hai — PGT, TGT aur Principal ke pattern/subject alag hain. Asal marking: har sawal 1 ank (kul 120 ank), CBT me koi negative marking nahi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bpcl-pwbd-model-1",
+  "exam_slug": "bpcl-pwbd-special-drive-2026",
+  "kind": "model",
+  "title_en": "BPCL PwBD Special Drive 2026 — Model Paper (Sample Test)",
+  "title_hi": "BPCL PwBD Special Drive 2026 — मॉडल Paper (Sample Test)",
+  "crumb_en": "BPCL PwBD Special Drive 2026",
+  "paper_en": "Model paper (sample test) on the official pattern · Verbal Ability 30 · Quantitative Aptitude 40 · Logical Reasoning 30 · 100 questions · 100 marks · 120 minutes · No negative marking mentioned in the official notification",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 120 मिनट · official notification me negative marking ka ullekh nahi",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/bpcl-pwbd-model-1.json",
+  "sections": [
+   [
+    "Verbal Ability",
+    30
+   ],
+   [
+    "Quantitative Aptitude",
+    40
+   ],
+   [
+    "Logical Reasoning",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BPCL PwBD Special Drive 2026 ke <b>official pattern</b> ke hisaab se khud banaye hain: Verbal Ability 30 · Quantitative Aptitude 40 · Logical Reasoning 30 — kul 100 sawal, 120 minute. <b>Dhyaan dein:</b> official notification me <b>negative marking ka koi ullekh hi nahi</b> hai — isliye is practice test me galat jawab par koi ank nahi katega. Ye paper Associate Executive (Engineering / Official Language – Hindi) aur Junior Executive (Accounts) ke common pattern (45/49 posts wale pattern) par hai; <b>Quality Assurance (QA) profile ka pattern alag</b> hai (usme Professional Knowledge extra hai) — woh is model me nahi hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "grse-journeyman-electrician-model-1",
+  "exam_slug": "grse-journeyman-driver-2026",
+  "kind": "model",
+  "title_en": "GRSE Journeyman (Electrician) — Model Paper (Sample Test)",
+  "title_hi": "GRSE Journeyman (Electrician) — मॉडल Paper (Sample Test)",
+  "crumb_en": "GRSE Journeyman (Electrician)",
+  "paper_en": "Model paper (sample test) on the official pattern · Trade — Electrician (Part I) 80 · General Knowledge, Aptitude, Reasoning & Numerical Ability (Part II) 20 · 100 questions · 100 marks · 120 minutes · No negative marking mentioned in the official notification",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 120 मिनट · official notification me negative marking ka ullekh nahi",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/grse-journeyman-electrician-model-1.json",
+  "sections": [
+   [
+    "Trade — Electrician (Part I)",
+    80
+   ],
+   [
+    "General Knowledge, Aptitude, Reasoning & Numerical Ability (Part II)",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne GRSE Journeyman (Electrician) ke <b>official pattern</b> ke hisaab se khud banaye hain: Trade — Electrician (Part I) 80 · General Knowledge, Aptitude, Reasoning & Numerical Ability (Part II) 20 — kul 100 sawal, 120 minute. <b>Dhyaan dein:</b> official notification me <b>negative marking ka koi ullekh hi nahi</b> hai — isliye is practice test me galat jawab par koi ank nahi katega. Part-I (80 sawal) <b>sirf Electrician trade</b> (sabse bada trade) par hai — baaki trades aur Driver (Vehicle) post ke liye Part-I alag hoga; Part-II (20 sawal) sabke liye common hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "htet-level-1-model-1",
+  "exam_slug": "htet-december-2026",
+  "kind": "model",
+  "title_en": "HTET Level-1 (PRT) — Model Paper (Sample Test)",
+  "title_hi": "HTET Level-1 (PRT) — मॉडल Paper (Sample Test)",
+  "crumb_en": "HTET Level-1 (PRT)",
+  "paper_en": "Model paper (sample test) on the official pattern · Child Development and Pedagogy 30 · Language — Hindi 15 · Language — English 15 · General Studies 30 · Mathematics 30 · Environmental Studies 30 · 150 questions · 150 marks · 150 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 150 सवाल · 150 मिनट · koi negative marking nahi",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/htet-level-1-model-1.json",
+  "sections": [
+   [
+    "Child Development and Pedagogy",
+    30
+   ],
+   [
+    "Language — Hindi",
+    15
+   ],
+   [
+    "Language — English",
+    15
+   ],
+   [
+    "General Studies",
+    30
+   ],
+   [
+    "Mathematics",
+    30
+   ],
+   [
+    "Environmental Studies",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne HTET Level-1 (PRT) ke <b>official pattern</b> ke hisaab se khud banaye hain: Child Development and Pedagogy 30 · Language — Hindi 15 · Language — English 15 · General Studies 30 · Mathematics 30 · Environmental Studies 30 — kul 150 sawal, 150 minute. Ye model <b>sirf Level-1 (PRT, Classes 1–5)</b> ka hai — Level-2 (TGT) aur Level-3 (PGT) ke pattern alag hain (unme Subject-Specific 60 sawal hote hain). Asal marking: har sawal 1 ank (kul 150 ank), koi negative marking nahi. HTET ek eligibility test hai, vacancy bharti nahi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bihar-vidhan-sabha-aso-model-1",
+  "exam_slug": "bihar-vidhan-sabha-aso-caretaker-2026",
+  "kind": "model",
+  "title_en": "Bihar Vidhan Sabha ASO & Assistant Caretaker (Prelims) — Model Paper (Sample Test)",
+  "title_hi": "Bihar Vidhan Sabha ASO & Assistant Caretaker (Prelims) — मॉडल Paper (Sample Test)",
+  "crumb_en": "Bihar Vidhan Sabha ASO & Assistant Caretaker (Prelims)",
+  "paper_en": "Model paper (sample test) on the official pattern · General Studies 40 · General Science and Mathematics 30 · Mental Ability and Logical Reasoning 30 · 100 questions · 400 marks (+4 per question, −1 per wrong answer) · 120 minutes · −1 per wrong answer (each question carries 4 marks)",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 120 मिनट · har sawal 4 ank ka, galat jawab par −1",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/bihar-vidhan-sabha-aso-model-1.json",
+  "sections": [
+   [
+    "General Studies",
+    40
+   ],
+   [
+    "General Science and Mathematics",
+    30
+   ],
+   [
+    "Mental Ability and Logical Reasoning",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Bihar Vidhan Sabha ASO & Assistant Caretaker (Prelims) ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies 40 · General Science and Mathematics 30 · Mental Ability and Logical Reasoning 30 — kul 100 sawal, 120 minute. <b>Asal marking saaf:</b> asal Prelims me har sawal <b>4 ank</b> ka hota hai (kul <b>400 ank</b>) aur har galat jawab par <b>−1 ank</b> katega; is practice test me har sawal 1 ank ka mana gaya hai aur galat jawab par usi anupaat (1/4) se 0.25 katega. Ye common Prelims ASO aur Assistant Caretaker dono posts ke liye hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "uppsc-ro-aro-model-1",
+  "exam_slug": "uppsc-ro-aro",
+  "kind": "model",
+  "title_en": "UPPSC RO/ARO Prelims — Model Paper (Sample Test)",
+  "title_hi": "UPPSC RO/ARO Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "UPPSC RO/ARO Prelims",
+  "paper_en": "Model paper (sample test) on the official pattern · General Studies 140 · General Hindi 60 · 200 questions · 320 marks (General Studies 200 + General Hindi 120) · 180 minutes · −1/3 of the question's marks per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 200 सवाल · 180 मिनट · galat jawab par us sawal ke ankon ka 1/3 katega",
+  "minutes": 180,
+  "neg": "1/3",
+  "data": "mock/uppsc-ro-aro-model-1.json",
+  "sections": [
+   [
+    "General Studies",
+    140
+   ],
+   [
+    "General Hindi",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC RO/ARO Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies 140 · General Hindi 60 — kul 200 sawal, 180 minute. Ye model <b>sirf Prelims</b> ka hai — Mains descriptive (likhit) hai, uska model nahi hai. General Studies ke andar ka topic-bantwara <b>model ka apna</b> hai; official bantwara sirf GS 140 + General Hindi 60 ka hai. Asal marking: GS 140 sawal / 200 ank aur General Hindi 60 sawal / 120 ank (kul 320 ank); galat jawab par us sawal ke ankon ka 1/3 katega. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bel-kotdwar-te-model-1",
+  "exam_slug": "bel-trainee-engineer-kotdwar",
+  "kind": "model",
+  "title_en": "BEL Trainee Engineer-I Kotdwar (Electronics) — Model Paper (Sample Test)",
+  "title_hi": "BEL Trainee Engineer-I Kotdwar (Electronics) — मॉडल Paper (Sample Test)",
+  "crumb_en": "BEL Trainee Engineer-I Kotdwar (Electronics)",
+  "paper_en": "Model paper (sample test) on the official pattern · Technical — Electronics Engineering 75 · General Aptitude 25 · 100 questions · 100 marks · 90 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 90 मिनट · galat jawab par −0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/bel-kotdwar-te-model-1.json",
+  "sections": [
+   [
+    "Technical — Electronics Engineering",
+    75
+   ],
+   [
+    "General Aptitude",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BEL Trainee Engineer-I Kotdwar (Electronics) ke <b>official pattern</b> ke hisaab se khud banaye hain: Technical — Electronics Engineering 75 · General Aptitude 25 — kul 100 sawal, 90 minute. Official pattern me Technical aur General Aptitude ek hi <b>combined section</b> hai — is test ka Technical 75 : Aptitude 25 bantwara <b>model ka apna</b> hai. Technical hissa <b>sirf Electronics discipline</b> (sabse badi) par hai; baaki disciplines ke liye technical sawal alag honge. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ukpsc-lower-pcs-model-1",
+  "exam_slug": "ukpsc-lower-pcs",
+  "kind": "model",
+  "title_en": "UKPSC Lower PCS Prelims — Model Paper (Sample Test)",
+  "title_hi": "UKPSC Lower PCS Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "UKPSC Lower PCS Prelims",
+  "paper_en": "Model paper (sample test) on the official pattern · General Studies — General Science & Computer Operation 12 · General Studies — History of India & National Movement 14 · General Studies — Indian Polity & Economy 14 · General Studies — Geography & Demography of India 10 · General Studies — Current Events 10 · General Studies — History of Uttarakhand 8 · General Studies — Culture of Uttarakhand 8 · General Studies — Geography & Demography of Uttarakhand 10 · General Studies — Uttarakhand: Political, Economic & Administrative Background 8 · General Studies — Uttarakhand: Economic & Natural Resources 6 · General Aptitude Test 50 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 150 सवाल · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ukpsc-lower-pcs-model-1.json",
+  "sections": [
+   [
+    "General Studies — General Science & Computer Operation",
+    12
+   ],
+   [
+    "General Studies — History of India & National Movement",
+    14
+   ],
+   [
+    "General Studies — Indian Polity & Economy",
+    14
+   ],
+   [
+    "General Studies — Geography & Demography of India",
+    10
+   ],
+   [
+    "General Studies — Current Events",
+    10
+   ],
+   [
+    "General Studies — History of Uttarakhand",
+    8
+   ],
+   [
+    "General Studies — Culture of Uttarakhand",
+    8
+   ],
+   [
+    "General Studies — Geography & Demography of Uttarakhand",
+    10
+   ],
+   [
+    "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+    8
+   ],
+   [
+    "General Studies — Uttarakhand: Economic & Natural Resources",
+    6
+   ],
+   [
+    "General Aptitude Test",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKPSC Lower PCS Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies — General Science & Computer Operation 12 · General Studies — History of India & National Movement 14 · General Studies — Indian Polity & Economy 14 · General Studies — Geography & Demography of India 10 · General Studies — Current Events 10 · General Studies — History of Uttarakhand 8 · General Studies — Culture of Uttarakhand 8 · General Studies — Geography & Demography of Uttarakhand 10 · General Studies — Uttarakhand: Political, Economic & Administrative Background 8 · General Studies — Uttarakhand: Economic & Natural Resources 6 · General Aptitude Test 50 — kul 150 sawal, 120 minute. Ye model <b>sirf Prelims</b> ka hai; Mains descriptive hai. Official split pakka hai — Part-1 General Studies 100 sawal + Part-2 General Aptitude Test 50 sawal (kul 150 ank); GS ke andar ka topic-bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-amvi-model-1",
+  "exam_slug": "appsc-amvi-and-others",
+  "kind": "model",
+  "title_en": "APPSC AMVI — Model Paper (Sample Test)",
+  "title_hi": "APPSC AMVI — मॉडल Paper (Sample Test)",
+  "crumb_en": "APPSC AMVI",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I: General Studies & Mental Ability 150 · Paper-II: Automobile Engineering 150 · 300 questions · 450 marks (Paper-I 150 + Paper-II 300) · 300 minutes · negative = 1/3 of the question's marks per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 300 सवाल · 300 मिनट · galat jawab par us sawal ke ankon ka 1/3 katega",
+  "minutes": 300,
+  "neg": "1/3",
+  "data": "mock/appsc-amvi-model-1.json",
+  "sections": [
+   [
+    "Paper-I: General Studies & Mental Ability",
+    150
+   ],
+   [
+    "Paper-II: Automobile Engineering",
+    150
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC AMVI ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-I: General Studies & Mental Ability 150 · Paper-II: Automobile Engineering 150 — kul 300 sawal, 300 minute. <b>Asal marking saaf:</b> Paper-I (General Studies & Mental Ability) 150 sawal × 1 ank = 150 ank; Paper-II (Automobile Engineering) 150 sawal × <b>2 ank = 300 ank</b>; kul <b>450 ank</b>. Negative marking har galat jawab par us sawal ke ankon ka <b>1/3</b> hai — Paper-I me −1/3 aur Paper-II me −2/3; is practice test me har sawal 1 ank ka mana gaya hai aur wahi 1/3 anupaat lagaya gaya hai. Ye model <b>sirf AMVI post</b> (sabse bada) ke liye hai — is notification ke baaki posts ke pattern alag hain. Asal exam me dono papers alag sittings me hote hain; ye practice test dono ko ek saath deta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cgssb-group-2-model-1",
+  "exam_slug": "cgssb-group-2-recruitment",
+  "kind": "model",
+  "title_en": "CGSSB Group-2 — Model Paper (Sample Test)",
+  "title_hi": "CGSSB Group-2 — मॉडल Paper (Sample Test)",
+  "crumb_en": "CGSSB Group-2",
+  "paper_en": "Model paper (sample test) on the official pattern · General Knowledge of Computer 20 · General Studies 20 · General Knowledge of Chhattisgarh 20 · General Mental Ability 10 · General Mathematics 10 · General Hindi 10 · General English 10 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/cgssb-group-2-model-1.json",
+  "sections": [
+   [
+    "General Knowledge of Computer",
+    20
+   ],
+   [
+    "General Studies",
+    20
+   ],
+   [
+    "General Knowledge of Chhattisgarh",
+    20
+   ],
+   [
+    "General Mental Ability",
+    10
+   ],
+   [
+    "General Mathematics",
+    10
+   ],
+   [
+    "General Hindi",
+    10
+   ],
+   [
+    "General English",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CGSSB Group-2 ke <b>official pattern</b> ke hisaab se khud banaye hain: General Knowledge of Computer 20 · General Studies 20 · General Knowledge of Chhattisgarh 20 · General Mental Ability 10 · General Mathematics 10 · General Hindi 10 · General English 10 — kul 100 sawal, 120 minute. Asal marking: har sawal 1 ank (kul 100 ank); minimum qualifying — Unreserved 33%, reserved/PwD 23%. Kuch posts ke liye written exam ke baad Physical/Skill test bhi hai — woh is model me nahi hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "tgpsc-mpso-aso-model-1",
+  "exam_slug": "tgpsc-mpso-aso",
+  "kind": "model",
+  "title_en": "TGPSC MPSO / ASO — Model Paper (Sample Test)",
+  "title_hi": "TGPSC MPSO / ASO — मॉडल Paper (Sample Test)",
+  "crumb_en": "TGPSC MPSO / ASO",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I: General Studies and General Abilities 150 · Paper-II: Statistics 150 · 300 questions · 300 marks · 300 minutes · No negative marking mentioned in the official notification",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 300 सवाल · 300 मिनट · official notification me negative marking ka ullekh nahi",
+  "minutes": 300,
+  "neg": "0",
+  "data": "mock/tgpsc-mpso-aso-model-1.json",
+  "sections": [
+   [
+    "Paper-I: General Studies and General Abilities",
+    150
+   ],
+   [
+    "Paper-II: Statistics",
+    150
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne TGPSC MPSO / ASO ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-I: General Studies and General Abilities 150 · Paper-II: Statistics 150 — kul 300 sawal, 300 minute. <b>Imaandaari wala note:</b> official notification me <b>negative marking ka koi ullekh hi nahi</b> hai — kuch aggregator sites ke −1/3 / −1/4 wale dawe purane saalon ke pattern par hain, isliye is practice test me galat jawab par koi ank nahi katega. Paper-I aur Paper-II asal exam me alag sittings me hote hain; ye practice test dono ko ek sanyukt test me deta hai. Asal papers English + Telugu bilingual hote hain; ye model English me hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "wbpsc-ido-model-1",
+  "exam_slug": "wbpsc-ido-2026",
+  "kind": "model",
+  "title_en": "WBPSC IDO (Industrial Development Officer) — Model Paper (Sample Test)",
+  "title_hi": "WBPSC IDO (Industrial Development Officer) — मॉडल Paper (Sample Test)",
+  "crumb_en": "WBPSC IDO (Industrial Development Officer)",
+  "paper_en": "Model paper (sample test) on the official pattern · English 15 · Industrial Safety, Security and Pollution Control 10 · Environment, Energy Conservation and Renewable Energy 15 · Physical Science 15 · Elementary Computer Knowledge 10 · Industrial Scenario and Industrial Potential in West Bengal 15 · Mental Ability and Arithmetic 20 · 100 questions · 100 marks (Part-I written) · 90 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 90 मिनट · galat jawab par −0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/wbpsc-ido-model-1.json",
+  "sections": [
+   [
+    "English",
+    15
+   ],
+   [
+    "Industrial Safety, Security and Pollution Control",
+    10
+   ],
+   [
+    "Environment, Energy Conservation and Renewable Energy",
+    15
+   ],
+   [
+    "Physical Science",
+    15
+   ],
+   [
+    "Elementary Computer Knowledge",
+    10
+   ],
+   [
+    "Industrial Scenario and Industrial Potential in West Bengal",
+    15
+   ],
+   [
+    "Mental Ability and Arithmetic",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne WBPSC IDO (Industrial Development Officer) ke <b>official pattern</b> ke hisaab se khud banaye hain: English 15 · Industrial Safety, Security and Pollution Control 10 · Environment, Energy Conservation and Renewable Energy 15 · Physical Science 15 · Elementary Computer Knowledge 10 · Industrial Scenario and Industrial Potential in West Bengal 15 · Mental Ability and Arithmetic 20 — kul 100 sawal, 90 minute. Ye model <b>sirf Part-I (MCQ written exam)</b> ka hai — 15 ank ka Interview isme shamil nahi hai (woh MCQ nahi hai). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "kea-je-town-planner-model-1",
+  "exam_slug": "kea-je-town-planner-2026",
+  "kind": "model",
+  "title_en": "KEA JE (Civil) & Assistant Town Planner — Model Paper (Sample Test)",
+  "title_hi": "KEA JE (Civil) & Assistant Town Planner — मॉडल Paper (Sample Test)",
+  "crumb_en": "KEA JE (Civil) & Assistant Town Planner",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-1: General Knowledge 100 · Paper-2: Specific Paper (Civil Engineering) 100 · 200 questions · 200 marks · 240 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 200 सवाल · 240 मिनट · galat jawab par −0.25",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/kea-je-town-planner-model-1.json",
+  "sections": [
+   [
+    "Paper-1: General Knowledge",
+    100
+   ],
+   [
+    "Paper-2: Specific Paper (Civil Engineering)",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne KEA JE (Civil) & Assistant Town Planner ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-1: General Knowledge 100 · Paper-2: Specific Paper (Civil Engineering) 100 — kul 200 sawal, 240 minute. Paper-2 is model me <b>Civil stream</b> par hai. <b>Compulsory Kannada Language Test (qualifying)</b> is model se <b>bahar</b> hai — woh alag qualifying test hai, merit me nahi judta. Asal exam me dono papers alag sittings me hote hain; ye practice test dono ko ek saath deta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "opsc-scientific-officer-model-1",
+  "exam_slug": "opsc-scientific-officer-2026",
+  "kind": "model",
+  "title_en": "OPSC Scientific Officer — Model Paper (Sample Test)",
+  "title_hi": "OPSC Scientific Officer — मॉडल Paper (Sample Test)",
+  "crumb_en": "OPSC Scientific Officer",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I: General English 50 · Paper-I: General Awareness, Aptitude and Reasoning 50 · Paper-II: Biology (Division Subject) 150 · 250 questions · 400 marks (Paper-I 100 + Paper-II 300) · 240 minutes · negative = 25% of the question's marks (−0.25 on Paper-I, −0.50 on Paper-II)",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 250 सवाल · 240 मिनट · Paper-I par −0.25 aur Paper-II par −0.50 (sawal ke ankon ka 25%)",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/opsc-scientific-officer-model-1.json",
+  "sections": [
+   [
+    "Paper-I: General English",
+    50
+   ],
+   [
+    "Paper-I: General Awareness, Aptitude and Reasoning",
+    50
+   ],
+   [
+    "Paper-II: Biology (Division Subject)",
+    150
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne OPSC Scientific Officer ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-I: General English 50 · Paper-I: General Awareness, Aptitude and Reasoning 50 · Paper-II: Biology (Division Subject) 150 — kul 250 sawal, 240 minute. <b>Asal marking saaf:</b> Paper-I 100 sawal × 1 ank = 100 ank, galat par −0.25; Paper-II 150 sawal × <b>2 ank = 300 ank</b>, galat par −0.50 — dono par negative sawal ke ankon ka 25% (1/4) hai; kul <b>400 ank</b>. Is practice test me har sawal 1 ank ka mana gaya hai aur wahi 1/4 anupaat lagaya gaya hai. Paper-II <b>sirf Biology division</b> (sabse badi) par hai — baaki 9 divisions ke Paper-II alag hote hain; Paper-I sabke liye common hai. Personality Test (50 ank) isme shamil nahi hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "kea-fda-sda-model-1",
+  "exam_slug": "kea-fda-sda",
+  "kind": "model",
+  "title_en": "KEA FDA & SDA — Model Paper (Sample Test)",
+  "title_hi": "KEA FDA & SDA — मॉडल Paper (Sample Test)",
+  "crumb_en": "KEA FDA & SDA",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-1: General Knowledge 100 · Paper-2: General Kannada 34 · Paper-2: General English 33 · Paper-2: Computer Knowledge 33 · 200 questions · 200 marks · 240 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 200 सवाल · 240 मिनट · galat jawab par −0.25",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/kea-fda-sda-model-1.json",
+  "sections": [
+   [
+    "Paper-1: General Knowledge",
+    100
+   ],
+   [
+    "Paper-2: General Kannada",
+    34
+   ],
+   [
+    "Paper-2: General English",
+    33
+   ],
+   [
+    "Paper-2: Computer Knowledge",
+    33
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne KEA FDA & SDA ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-1: General Knowledge 100 · Paper-2: General Kannada 34 · Paper-2: General English 33 · Paper-2: Computer Knowledge 33 — kul 200 sawal, 240 minute. Paper-2 ke andar ka bantwara (Kannada 34 · English 33 · Computer 33) <b>model ka apna</b> hai — notification Paper-2 ke teen vishayon ka alag bantwara nahi deta. <b>Dhyaan dein:</b> asal exam me Kannada section <b>Kannada lipi</b> me hota hai; is model ke Kannada sawal English-medium me hain taaki lipi na padh sakne wale bhi practice kar saken. <b>Compulsory Kannada Language Test (qualifying) alag hai</b> — woh is model me nahi hai. Asal exam me dono papers alag sittings me hote hain; ye practice test dono ko ek saath deta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

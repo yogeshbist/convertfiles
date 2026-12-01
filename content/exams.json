@@ -657,7 +657,8 @@
   "portal": "apply.upessc.org",
   "posts": 17735,
   "slug": "up-tgt",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "upessc-tgt-model-1"
  },
  {
   "advt": "Advt 08/2026",
@@ -2301,7 +2302,8 @@
   "portal": "cetonline.karnataka.gov.in",
   "posts": 5431,
   "slug": "kea-fda-sda",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "kea-fda-sda-model-1"
  },
  {
   "advt": "Advt 14/2026",
@@ -3612,7 +3614,8 @@
   "photo_kind": "upload",
   "portal": "uppsc.up.nic.in",
   "posts": 501,
-  "slug": "uppsc-ro-aro"
+  "slug": "uppsc-ro-aro",
+  "model": "uppsc-ro-aro-model-1"
  },
  {
   "advt": "Advt 17556/HR/All-India/2026",
@@ -4924,7 +4927,8 @@
   "portal": "cgssb.cgstate.gov.in",
   "posts": 1703,
   "slug": "cgssb-group-2-recruitment",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "cgssb-group-2-model-1"
  },
  {
   "advt": "Notifications dated 07 Nov 2026",
@@ -5151,7 +5155,8 @@
   "portal": "jkb.bank.in (Careers)",
   "posts": 1397,
   "slug": "jk-bank-po-banking-associate",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "jk-bank-ba-model-1"
  },
  {
   "advt": "Advt 05/2026/JRHMS-CHO-Integrated",
@@ -8715,7 +8720,8 @@
   "portal": "aees.onlineregistrationforms.com",
   "posts": 254,
   "slug": "aees-teacher-recruitment",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "aees-prt-model-1"
  },
  {
   "advt": "Advertisement for Engagement of Apprentices 2026-27",
@@ -15876,7 +15882,8 @@
   "portal": "jobapply.in",
   "posts": 23,
   "slug": "bel-trainee-engineer-kotdwar",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "bel-kotdwar-te-model-1"
  },
  {
   "advt": "Advt No. RECT-02/2026",
@@ -16295,7 +16302,8 @@
   "photo_kind": "upload",
   "portal": "ukpsc.net.in",
   "posts": 54,
-  "slug": "ukpsc-lower-pcs"
+  "slug": "ukpsc-lower-pcs",
+  "model": "ukpsc-lower-pcs-model-1"
  },
  {
   "advt": "Notifications 31–36/2026",
@@ -16504,7 +16512,8 @@
   "portal": "portal-psc.ap.gov.in",
   "posts": 106,
   "slug": "appsc-amvi-and-others",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "appsc-amvi-model-1"
  },
  {
   "advt": "Memo No. I.12016/A Branch (Rect Cell)/2026/1892",
@@ -19120,7 +19129,8 @@
   "portal": "tgpsc.gov.in",
   "posts": 102,
   "slug": "tgpsc-mpso-aso",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "tgpsc-mpso-aso-model-1"
  },
  {
   "advt": "Advt No. 83/UKSSSC/2026",
@@ -21482,7 +21492,8 @@
   "portal": "psc.wb.gov.in",
   "posts": 247,
   "slug": "wbpsc-ido-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "wbpsc-ido-model-1"
  },
  {
   "advt": "Notices ED/KEA/40–41/NeVi/2026",
@@ -21688,7 +21699,8 @@
   "portal": "cetonline.karnataka.gov.in/kea",
   "posts": 218,
   "slug": "kea-je-town-planner-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "kea-je-town-planner-model-1"
  },
  {
   "advt": "Advertisement No. 14 of 2026-27",
@@ -21892,7 +21904,8 @@
   "portal": "opsc.gov.in",
   "posts": 89,
   "slug": "opsc-scientific-officer-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "opsc-scientific-officer-model-1"
  },
  {
   "advt": "Advertisement No. A-5/E-1/2026",
@@ -27963,7 +27976,8 @@
   "portal": "ibpsreg.ibps.in",
   "posts": 49,
   "slug": "bpcl-pwbd-special-drive-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "bpcl-pwbd-model-1"
  },
  {
   "advt": "Employment Notice No. 06/CHK/HC/2026",
@@ -29059,7 +29073,8 @@
   "portal": "htet2026.org",
   "posts": null,
   "slug": "htet-december-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "htet-level-1-model-1"
  },
  {
   "advt": "Advt No. 10/2026",
@@ -29507,7 +29522,8 @@
   "portal": "grse.in",
   "posts": 58,
   "slug": "grse-journeyman-driver-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "grse-journeyman-electrician-model-1"
  },
  {
   "advt": "CRPD/SCO/2026-27/29",
@@ -36121,7 +36137,8 @@
   "portal": "blasrecruit.in",
   "posts": 84,
   "slug": "bihar-vidhan-sabha-aso-caretaker-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "bihar-vidhan-sabha-aso-model-1"
  },
  {
   "advt": "SHRESHTA (NETS) – 2027 (Public Notice dated 14.11.2026)",
@@ -36334,7 +36351,8 @@
   "photo_kind": "upload",
   "portal": "exams.nta.nic.in",
   "posts": 2400,
-  "slug": "nta-shrestha-nets-2027"
+  "slug": "nta-shrestha-nets-2027",
+  "model": "nta-shrestha-nets-model-1"
  },
  {
   "advt": "Notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD dated 17.11.2026",

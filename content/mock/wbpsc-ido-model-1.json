@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'DILIGENT'.",
+  "options": [
+   "Hardworking",
+   "Lazy",
+   "Careless",
+   "Wealthy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'TRANSPARENT'.",
+  "options": [
+   "Opaque",
+   "Smooth",
+   "Clear",
+   "Fragile"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 3,
+  "subject": "English",
+  "topic": "Idioms",
+  "q": "The idiom 'to burn the midnight oil' means:",
+  "options": [
+   "To work late into the night",
+   "To light a lamp",
+   "To celebrate at night",
+   "To waste resources"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "English",
+  "topic": "Grammar",
+  "q": "Choose the correct sentence:",
+  "options": [
+   "She has working here since 2019.",
+   "She was working here since 2019.",
+   "She has been working here since 2019.",
+   "She is working here since 2019."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "English",
+  "topic": "Vocabulary",
+  "q": "One word for 'a person who speaks many languages' is:",
+  "options": [
+   "Bilingual only",
+   "Linguist teacher",
+   "Polyglot",
+   "Orator"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: The committee ___ submitted its report.",
+  "options": [
+   "have",
+   "has",
+   "are",
+   "were"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "Occurrance",
+   "Occurence",
+   "Ocurrence",
+   "Occurrence"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 8,
+  "subject": "English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'ABANDON'.",
+  "options": [
+   "Give up",
+   "Cherish",
+   "Hold",
+   "Begin"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 9,
+  "subject": "English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'ANCIENT'.",
+  "options": [
+   "Historic",
+   "Old",
+   "Antique",
+   "Modern"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 10,
+  "subject": "English",
+  "topic": "Idioms",
+  "q": "'A blessing in disguise' means:",
+  "options": [
+   "A religious ceremony",
+   "A hidden benefit",
+   "A costly gift",
+   "A clear loss"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "English",
+  "topic": "Grammar",
+  "q": "Choose the correct passive form of: 'The manager approved the proposal.'",
+  "options": [
+   "The proposal has approved by the manager.",
+   "The proposal approved by the manager.",
+   "The proposal was approved by the manager.",
+   "The proposal is approved by the manager."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "English",
+  "topic": "Vocabulary",
+  "q": "One word for 'a written account of one's own life' is:",
+  "options": [
+   "Autobiography",
+   "Biography",
+   "Memoir of another",
+   "Chronicle"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: He is senior ___ me in service.",
+  "options": [
+   "to",
+   "from",
+   "than",
+   "of"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "English",
+  "topic": "Prepositions",
+  "q": "Fill in the blank: She is suffering ___ fever.",
+  "options": [
+   "by",
+   "with",
+   "from",
+   "of"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word (a person who starts a business):",
+  "options": [
+   "Entreprenur",
+   "Entrepreneur",
+   "Entreprenuer",
+   "Enterpreneur"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 16,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Safety",
+  "q": "The Factories Act in India was enacted in the year:",
+  "options": [
+   "1948",
+   "1935",
+   "1956",
+   "1972"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 17,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Safety",
+  "q": "PPE stands for:",
+  "options": [
+   "Public Protection Equipment",
+   "Plant Protection Essentials",
+   "Personal Production Equipment",
+   "Personal Protective Equipment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Safety",
+  "q": "A fire extinguisher marked 'Class B' is used for fires involving:",
+  "options": [
+   "Cooking oils only",
+   "Electrical equipment only",
+   "Flammable liquids",
+   "Wood and paper"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 19,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Pollution Control",
+  "q": "The Central Pollution Control Board (CPCB) functions under which Act framework for water pollution?",
+  "options": [
+   "Air Act, 1981 only",
+   "Environment Act, 1986 only",
+   "Factories Act, 1948",
+   "Water (Prevention and Control of Pollution) Act, 1974"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 20,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Safety",
+  "q": "The colour code for a safety helmet worn by a visitor at many industrial sites is commonly:",
+  "options": [
+   "No colour system exists",
+   "Always black",
+   "Always red",
+   "White/Green as per site code"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Pollution Control",
+  "q": "BOD of water is a measure of:",
+  "options": [
+   "Total dissolved salts",
+   "Oxygen required by micro-organisms to decompose organic matter",
+   "Hardness of water",
+   "Acidity of water"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Safety",
+  "q": "Lockout-Tagout (LOTO) is a safety procedure used to:",
+  "options": [
+   "Control worker attendance",
+   "Label finished goods",
+   "Speed up machine repair",
+   "Isolate energy sources before maintenance"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Pollution Control",
+  "q": "Which gas is mainly responsible for acid rain when combined with moisture?",
+  "options": [
+   "Sulphur dioxide",
+   "Oxygen",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Safety",
+  "q": "The permissible exposure to noise for 8 hours in Indian factories is generally:",
+  "options": [
+   "90 dBA",
+   "110 dBA",
+   "70 dBA",
+   "120 dBA"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "Industrial Safety, Security and Pollution Control",
+  "topic": "Pollution Control",
+  "q": "Electrostatic precipitators are used in industry to control:",
+  "options": [
+   "Soil pollution",
+   "Water pollution",
+   "Noise pollution",
+   "Particulate air pollution"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Climate",
+  "q": "The Paris Agreement (2015) aims to limit global warming preferably to:",
+  "options": [
+   "0.5°C above pre-industrial levels",
+   "5°C above pre-industrial levels",
+   "1.5°C above pre-industrial levels",
+   "3°C above pre-industrial levels"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Renewable Energy",
+  "q": "Which is the largest source of renewable electricity generation in India by installed capacity (utility scale)?",
+  "options": [
+   "Geothermal power",
+   "Solar power",
+   "Tidal power",
+   "Small hydro only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Environment",
+  "q": "The Chipko Movement was associated with the protection of:",
+  "options": [
+   "Grasslands",
+   "Forests",
+   "Rivers only",
+   "Wetlands only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 29,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Renewable Energy",
+  "q": "A solar photovoltaic cell converts sunlight directly into:",
+  "options": [
+   "Heat only",
+   "Electricity",
+   "Sound",
+   "Chemical fuel"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Environment",
+  "q": "World Environment Day is celebrated on:",
+  "options": [
+   "5 June",
+   "22 April",
+   "16 September",
+   "5 July"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Energy Conservation",
+  "q": "BEE in the context of energy conservation stands for:",
+  "options": [
+   "Bengal Energy Establishment",
+   "Bureau of Energy Efficiency",
+   "Bureau of Environmental Engineering",
+   "Board of Electricity Enterprises"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Environment",
+  "q": "Which gas is the most abundant greenhouse gas in Earth's atmosphere by volume among these?",
+  "options": [
+   "Nitrous oxide",
+   "Water vapour",
+   "Methane",
+   "Ozone"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Renewable Energy",
+  "q": "Wind turbines convert which form of energy into electrical energy?",
+  "options": [
+   "Nuclear energy",
+   "Potential energy of water",
+   "Kinetic energy of wind",
+   "Chemical energy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Environment",
+  "q": "The Ramsar Convention is related to the conservation of:",
+  "options": [
+   "Mountains",
+   "Wetlands",
+   "Coral reefs only",
+   "Deserts"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Energy Conservation",
+  "q": "LED lamps save energy mainly because they:",
+  "options": [
+   "Convert more electricity into light than into heat",
+   "Use more voltage",
+   "Contain mercury",
+   "Work only on DC"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Environment",
+  "q": "Ozone layer depletion is mainly caused by:",
+  "options": [
+   "Nitrogen oxides only from soil",
+   "Carbon dioxide only",
+   "Oxygen",
+   "Chlorofluorocarbons (CFCs)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Renewable Energy",
+  "q": "Biogas mainly consists of:",
+  "options": [
+   "Propane only",
+   "Hydrogen",
+   "Carbon monoxide only",
+   "Methane"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Environment",
+  "q": "The 'Green India Mission' is a mission under:",
+  "options": [
+   "National Rural Health Mission",
+   "National Water Policy only",
+   "National Education Policy",
+   "National Action Plan on Climate Change"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 39,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Energy Conservation",
+  "q": "Star rating of electrical appliances in India is given by:",
+  "options": [
+   "Bureau of Indian Standards only",
+   "NITI Aayog",
+   "Bureau of Energy Efficiency",
+   "Central Electricity Authority only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "Environment, Energy Conservation and Renewable Energy",
+  "topic": "Environment",
+  "q": "Which of the following is a non-renewable resource?",
+  "options": [
+   "Wind energy",
+   "Coal",
+   "Solar energy",
+   "Tidal energy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "A car travels 100 km in 2 hours. Its average speed is:",
+  "options": [
+   "200 km/h",
+   "40 km/h",
+   "60 km/h",
+   "50 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "The SI unit of force is:",
+  "options": [
+   "Pascal",
+   "Watt",
+   "Joule",
+   "Newton"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "A current of 2 A flows through a 10 ohm resistor. The voltage across it (V=IR) is:",
+  "options": [
+   "5 V",
+   "20 V",
+   "12 V",
+   "0.2 V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "Physical Science",
+  "topic": "Chemistry",
+  "q": "The chemical symbol of sodium is:",
+  "options": [
+   "Na",
+   "Sd",
+   "N",
+   "So"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "Physical Science",
+  "topic": "Chemistry",
+  "q": "The pH of a neutral solution at room temperature is:",
+  "options": [
+   "7",
+   "0",
+   "1",
+   "14"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "Which instrument is used to measure atmospheric pressure?",
+  "options": [
+   "Barometer",
+   "Thermometer",
+   "Hygrometer",
+   "Ammeter"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "Physical Science",
+  "topic": "Chemistry",
+  "q": "The most abundant gas in Earth's atmosphere is:",
+  "options": [
+   "Carbon dioxide",
+   "Argon",
+   "Oxygen",
+   "Nitrogen"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "Light travels fastest in:",
+  "options": [
+   "Water",
+   "Glass",
+   "Vacuum",
+   "Air at sea level"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 49,
+  "subject": "Physical Science",
+  "topic": "Chemistry",
+  "q": "The atomic number of carbon is:",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "4"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "Power is measured in:",
+  "options": [
+   "Watt",
+   "Joule",
+   "Newton",
+   "Volt"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Physical Science",
+  "topic": "Chemistry",
+  "q": "Which of the following is a compound?",
+  "options": [
+   "Oxygen",
+   "Gold",
+   "Water",
+   "Iron"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "A body of mass 2 kg is acted on by gravity (g = 9.8 m/s²). Its weight is approximately:",
+  "options": [
+   "4.9 N",
+   "9.8 N",
+   "2 N",
+   "19.6 N"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "Physical Science",
+  "topic": "Chemistry",
+  "q": "The common name of NaHCO3 is:",
+  "options": [
+   "Bleaching powder",
+   "Washing soda",
+   "Caustic soda",
+   "Baking soda"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 54,
+  "subject": "Physical Science",
+  "topic": "Physics",
+  "q": "Sound cannot travel through:",
+  "options": [
+   "Air",
+   "Steel",
+   "Water",
+   "Vacuum"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Physical Science",
+  "topic": "Chemistry",
+  "q": "Which acid is present in vinegar?",
+  "options": [
+   "Hydrochloric acid",
+   "Acetic acid",
+   "Sulphuric acid",
+   "Citric acid"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Basics",
+  "q": "CPU stands for:",
+  "options": [
+   "Central Processing Utility",
+   "Central Processing Unit",
+   "Central Programme Unit",
+   "Computer Personal Unit"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 57,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Basics",
+  "q": "Which of the following is an input device?",
+  "options": [
+   "Printer",
+   "Keyboard",
+   "Speaker",
+   "Monitor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Software",
+  "q": "MS Excel is primarily used for:",
+  "options": [
+   "Photo editing",
+   "Spreadsheets",
+   "Video editing",
+   "Web browsing"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Basics",
+  "q": "1 GB is equal to approximately:",
+  "options": [
+   "512 MB",
+   "2048 MB exactly in all systems",
+   "1024 MB",
+   "100 MB"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Internet",
+  "q": "WWW stands for:",
+  "options": [
+   "World Wide Web",
+   "World Web Window",
+   "Wide World Web",
+   "Web World Wide"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Software",
+  "q": "Which software is an operating system?",
+  "options": [
+   "Windows",
+   "Google Chrome",
+   "MS Word",
+   "Tally"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Basics",
+  "q": "RAM is a type of memory that is:",
+  "options": [
+   "Volatile (temporary)",
+   "Magnetic tape only",
+   "Optical storage",
+   "Permanent storage"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Internet",
+  "q": "An email address is unique because of its:",
+  "options": [
+   "Subject line",
+   "Username and domain combination",
+   "Attachment size",
+   "Font style"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 64,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Basics",
+  "q": "The 'brain' of the computer is the:",
+  "options": [
+   "Hard disk",
+   "UPS",
+   "CPU",
+   "Monitor"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Elementary Computer Knowledge",
+  "topic": "Security",
+  "q": "A strong password should ideally contain:",
+  "options": [
+   "A single common word",
+   "Only your name",
+   "Only your birth date",
+   "A mix of letters, numbers and symbols"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 66,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "MSME",
+  "q": "Under the revised MSME definition (2020), a micro enterprise is one whose investment in plant and machinery does not exceed:",
+  "options": [
+   "₹5 crore",
+   "₹10 lakh",
+   "₹1 crore",
+   "₹25 crore"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 67,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "Haldia in West Bengal is best known for its:",
+  "options": [
+   "Coal mines",
+   "Tea gardens",
+   "Petrochemical complex",
+   "Jute mills only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "Durgapur is famous as the:",
+  "options": [
+   "Tea City",
+   "Port City",
+   "Steel City of West Bengal",
+   "Textile City"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "GI Products",
+  "q": "Which West Bengal product was the first from India to receive a GI tag?",
+  "options": [
+   "Bengal Cotton",
+   "Bankura Terracotta",
+   "Darjeeling Tea",
+   "Murshidabad Silk"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "MSME",
+  "q": "MSME stands for:",
+  "options": [
+   "Major, Small and Medium Enterprises",
+   "Micro, Small and Medium Enterprises",
+   "Municipal Small Manufacturing Enterprises",
+   "Micro, Standard and Medium Establishments"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "The oldest major port serving Kolkata trade on the Hooghly is under:",
+  "options": [
+   "Visakhapatnam Port",
+   "Syama Prasad Mookerjee Port",
+   "Paradip Port",
+   "Haldia Dock only as a separate trust"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 72,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "Raniganj–Asansol belt of West Bengal is known for:",
+  "options": [
+   "IT parks only",
+   "Coal mining and steel",
+   "Tea processing",
+   "Ship building"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Handicrafts",
+  "q": "Bankura district of West Bengal is famous for its:",
+  "options": [
+   "Brass bells",
+   "Blue pottery",
+   "Pashmina shawls",
+   "Terracotta horses"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 74,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "Salt Lake Sector V in Kolkata is known as a hub of:",
+  "options": [
+   "Information Technology",
+   "Leather tanning only",
+   "Jute industry",
+   "Tea auction"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "MSME",
+  "q": "The Udyam portal is used for:",
+  "options": [
+   "Registration of MSMEs",
+   "Booking railway tickets",
+   "Filing income tax of large companies",
+   "Land mutation in WB"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "Leather goods industry in Kolkata is concentrated around:",
+  "options": [
+   "Salt Lake Sector V",
+   "Howrah station area",
+   "Tangra–Topsia area",
+   "Rajarhat wetlands only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Agriculture-Industry",
+  "q": "West Bengal is a leading producer of which fibre crop used by its historic mill industry?",
+  "options": [
+   "Wool",
+   "Cotton",
+   "Silk",
+   "Jute"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "The West Bengal State MSME facilitation portal/cell primarily helps entrepreneurs with:",
+  "options": [
+   "Foreign visas",
+   "Single-window clearances and approvals",
+   "University admissions",
+   "Personal loans"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "GI Products",
+  "q": "'Banglar Rasogolla' received a GI tag in the year:",
+  "options": [
+   "2017",
+   "2010",
+   "2020",
+   "2005"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 80,
+  "subject": "Industrial Scenario and Industrial Potential in West Bengal",
+  "topic": "Industry",
+  "q": "Howrah has traditionally been known for its concentration of:",
+  "options": [
+   "Aircraft manufacturing",
+   "Foundry and engineering units",
+   "Tea gardens",
+   "Diamond cutting"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "15% of 240 is:",
+  "options": [
+   "24",
+   "48",
+   "36",
+   "30"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 82,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "The simple interest on ₹1,000 at 5% per annum for 2 years is:",
+  "options": [
+   "₹50",
+   "₹200",
+   "₹150",
+   "₹100"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "If a train covers 180 km in 3 hours, its speed is:",
+  "options": [
+   "50 km/h",
+   "60 km/h",
+   "45 km/h",
+   "90 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 84,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Reasoning",
+  "q": "What comes next in the series: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "36",
+   "44",
+   "40",
+   "42"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "The average of 3, 5 and 7 is:",
+  "options": [
+   "6",
+   "4",
+   "15",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 86,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "A shopkeeper gives a discount of 10% on an article marked ₹500. The selling price is:",
+  "options": [
+   "₹490",
+   "₹475",
+   "₹450",
+   "₹400"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Reasoning",
+  "q": "If CAT is coded as 3120 (alphabet positions), then DOG is coded as:",
+  "options": [
+   "4158",
+   "4157",
+   "4167",
+   "3157"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "The ratio 2:3 expressed as a percentage (first term as share of total 5) is:",
+  "options": [
+   "30%",
+   "60%",
+   "50%",
+   "40%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "If 5 workers complete a job in 12 days, in how many days will 10 workers (same rate) complete it?",
+  "options": [
+   "6 days",
+   "10 days",
+   "24 days",
+   "8 days"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Reasoning",
+  "q": "Find the odd one out:",
+  "options": [
+   "Carrot",
+   "Onion",
+   "Apple",
+   "Potato"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "What is 25% of 25% of 400?",
+  "options": [
+   "10",
+   "100",
+   "50",
+   "25"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 92,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "The HCF of 12 and 18 is:",
+  "options": [
+   "9",
+   "3",
+   "36",
+   "6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Reasoning",
+  "q": "A is the brother of B. B is the sister of C. How is A related to C?",
+  "options": [
+   "Father",
+   "Uncle",
+   "Brother",
+   "Cousin"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 94,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "If x + 7 = 15, then x equals:",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "22"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 95,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "A rectangle has length 8 cm and breadth 5 cm. Its area is:",
+  "options": [
+   "40 sq cm",
+   "26 sq cm",
+   "80 sq cm",
+   "13 sq cm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 96,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Reasoning",
+  "q": "What comes next: A, C, F, J, O, ?",
+  "options": [
+   "U",
+   "V",
+   "T",
+   "S"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 97,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "The selling price of an item bought for ₹800 and sold at 25% profit is:",
+  "options": [
+   "₹900",
+   "₹1,200",
+   "₹1,000",
+   "₹950"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "How many minutes are there in 2.5 hours?",
+  "options": [
+   "90",
+   "180",
+   "150",
+   "120"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Reasoning",
+  "q": "If today is Monday, what day will it be after 10 days?",
+  "options": [
+   "Friday",
+   "Thursday",
+   "Wednesday",
+   "Tuesday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "Mental Ability and Arithmetic",
+  "topic": "Arithmetic",
+  "q": "The LCM of 4 and 6 is:",
+  "options": [
+   "2",
+   "24",
+   "12",
+   "6"
+  ],
+  "correct": 3
+ }
+]

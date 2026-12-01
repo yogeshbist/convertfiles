@@ -1,0 +1,1952 @@
+[
+ {
+  "src": 1,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to CANDID.",
+  "options": [
+   "Frank",
+   "Secretive",
+   "Rude",
+   "Shy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to TRANSPARENT.",
+  "options": [
+   "Clear",
+   "Fragile",
+   "Opaque",
+   "Visible"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 3,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to ABANDON.",
+  "options": [
+   "Keep",
+   "Give up",
+   "Hold",
+   "Cherish"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 4,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to ANCIENT.",
+  "options": [
+   "Old",
+   "Antique",
+   "Distant",
+   "Modern"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to DILIGENT.",
+  "options": [
+   "Hardworking",
+   "Lazy",
+   "Careless",
+   "Clever"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to EXPAND.",
+  "options": [
+   "Enlarge",
+   "Extend",
+   "Contract",
+   "Stretch"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to PRECISE.",
+  "options": [
+   "Rough",
+   "Exact",
+   "Quick",
+   "Brief"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to VICTORY.",
+  "options": [
+   "Success",
+   "Glory",
+   "Honour",
+   "Defeat"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to OBSTACLE.",
+  "options": [
+   "Hindrance",
+   "Support",
+   "Advantage",
+   "Opening"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to GENEROUS.",
+  "options": [
+   "Kind",
+   "Wealthy",
+   "Stingy",
+   "Humble"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to bite the dust' mean?",
+  "options": [
+   "To eat quickly",
+   "To fail or suffer defeat",
+   "To work in a field",
+   "To hide from danger"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 12,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does the idiom 'a blessing in disguise' mean?",
+  "options": [
+   "A religious ceremony",
+   "A gift from a stranger",
+   "A lucky escape from duty",
+   "A hidden benefit in something that first seems bad"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to burn the midnight oil' mean?",
+  "options": [
+   "To work or study late into the night",
+   "To waste money",
+   "To cook at night",
+   "To keep a lamp burning"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does the idiom 'once in a blue moon' mean?",
+  "options": [
+   "Every month",
+   "On a full-moon night",
+   "Very rarely",
+   "Once a year"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to turn a deaf ear' mean?",
+  "options": [
+   "To have a hearing problem",
+   "To refuse to listen or pay attention",
+   "To listen very carefully",
+   "To pretend to sleep"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 16,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "A person who speaks many languages is called a",
+  "options": [
+   "Linguist teacher",
+   "Orator",
+   "Bilingual",
+   "Polyglot"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "A place where birds are kept is called an",
+  "options": [
+   "Aviary",
+   "Apiary",
+   "Aquarium",
+   "Stable"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "A person who can use both hands equally well is called",
+  "options": [
+   "Ambivalent",
+   "Versatile",
+   "Ambidextrous",
+   "Ambiguous"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 19,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "A government by the people is called a",
+  "options": [
+   "Monarchy",
+   "Democracy",
+   "Bureaucracy",
+   "Aristocracy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 20,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "The scientific study of living organisms is called",
+  "options": [
+   "Geology",
+   "Astronomy",
+   "Botany",
+   "Biology"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: She has been working in this office ___ 2019.",
+  "options": [
+   "since",
+   "for",
+   "from",
+   "by"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Neither of the two boys ___ present in the class yesterday.",
+  "options": [
+   "were",
+   "are",
+   "was",
+   "have been"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: He is very good ___ mathematics.",
+  "options": [
+   "in",
+   "at",
+   "for",
+   "with"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: The number of students in the hall ___ increasing every day.",
+  "options": [
+   "are",
+   "were",
+   "have",
+   "is"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: I prefer tea ___ coffee.",
+  "options": [
+   "to",
+   "than",
+   "over than",
+   "from"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: He asked me where I ___.",
+  "options": [
+   "live",
+   "am living",
+   "lived",
+   "will live"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: By this time tomorrow, we ___ the examination.",
+  "options": [
+   "finish",
+   "will have finished",
+   "finished",
+   "have finish"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Hardly had he entered the room ___ the bell rang.",
+  "options": [
+   "than",
+   "then",
+   "while",
+   "when"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: One of my friends ___ in Delhi.",
+  "options": [
+   "lives",
+   "live",
+   "are living",
+   "living"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: She is the girl ___ won the first prize.",
+  "options": [
+   "which",
+   "whom won",
+   "who",
+   "what"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 31,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Occurence",
+   "Occurrence",
+   "Occurrance",
+   "Ocurrence"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Accomodate",
+   "Acommodate",
+   "Accommodete",
+   "Accommodate"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 33,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Questionnaire",
+   "Questionaire",
+   "Questionnair",
+   "Quesionnaire"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "General English",
+  "topic": "Voice",
+  "q": "Choose the correct passive voice of: 'She wrote a letter.'",
+  "options": [
+   "A letter is written by her.",
+   "A letter has being written by her.",
+   "A letter was written by her.",
+   "A letter was being write by her."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 35,
+  "subject": "General English",
+  "topic": "Voice",
+  "q": "Choose the correct active voice of: 'The door was opened by the guard.'",
+  "options": [
+   "The guard opens the door.",
+   "The guard opened the door.",
+   "The guard had open the door.",
+   "The guard was opening the door by himself."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "General English",
+  "topic": "Narration",
+  "q": "Choose the correct indirect speech of: He said, \"I am busy today.\"",
+  "options": [
+   "He said that he is busy today.",
+   "He said that I am busy that day.",
+   "He told that he had busy that day.",
+   "He said that he was busy that day."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "Read the passage and answer the question. PASSAGE: The e-Courts project aims to digitise court records across India. Under the project, case files are scanned and stored electronically so that litigants can track the status of their cases online. Judges and lawyers can access orders and judgments of any district court through a common portal. The project also provides SMS and email alerts about hearing dates. However, its success depends on reliable internet connectivity and trained staff in every court complex. What is the main aim of the e-Courts project?",
+  "options": [
+   "To digitise court records",
+   "To build new court buildings",
+   "To appoint more judges",
+   "To reduce court fees"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "Read the passage and answer the question. PASSAGE: The e-Courts project aims to digitise court records across India. Under the project, case files are scanned and stored electronically so that litigants can track the status of their cases online. Judges and lawyers can access orders and judgments of any district court through a common portal. The project also provides SMS and email alerts about hearing dates. However, its success depends on reliable internet connectivity and trained staff in every court complex. How can litigants use the project?",
+  "options": [
+   "They can argue their cases from home",
+   "They can meet the judge online",
+   "They can track the status of their cases online",
+   "They can file cases without a lawyer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "Read the passage and answer the question. PASSAGE: The e-Courts project aims to digitise court records across India. Under the project, case files are scanned and stored electronically so that litigants can track the status of their cases online. Judges and lawyers can access orders and judgments of any district court through a common portal. The project also provides SMS and email alerts about hearing dates. However, its success depends on reliable internet connectivity and trained staff in every court complex. Through which means does the project send alerts about hearing dates?",
+  "options": [
+   "Newspapers and radio",
+   "SMS and email",
+   "Notice boards only",
+   "Speed post only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "Read the passage and answer the question. PASSAGE: The e-Courts project aims to digitise court records across India. Under the project, case files are scanned and stored electronically so that litigants can track the status of their cases online. Judges and lawyers can access orders and judgments of any district court through a common portal. The project also provides SMS and email alerts about hearing dates. However, its success depends on reliable internet connectivity and trained staff in every court complex. According to the passage, the success of the project depends on",
+  "options": [
+   "more court buildings",
+   "higher filing fees",
+   "foreign software companies",
+   "reliable internet connectivity and trained staff"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "Who wrote the National Anthem of India?",
+  "options": [
+   "Rabindranath Tagore",
+   "Bankim Chandra Chatterjee",
+   "Sarojini Naidu",
+   "Subhas Chandra Bose"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "Who was the first President of India?",
+  "options": [
+   "Dr. S. Radhakrishnan",
+   "Dr. Zakir Husain",
+   "Dr. Rajendra Prasad",
+   "V. V. Giri"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "Article 21 of the Indian Constitution is related to",
+  "options": [
+   "Right to equality",
+   "Protection of life and personal liberty",
+   "Right to freedom of religion",
+   "Right against exploitation"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "In which year was the Supreme Court of India established?",
+  "options": [
+   "1947",
+   "1949",
+   "1952",
+   "1950"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "How many Schedules were there in the Indian Constitution originally?",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "7"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "Who is known as the Father of the Indian Constitution?",
+  "options": [
+   "Jawaharlal Nehru",
+   "Dr. Rajendra Prasad",
+   "Dr. B. R. Ambedkar",
+   "Sardar Vallabhbhai Patel"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 47,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "The Chief Justice of India is appointed by the",
+  "options": [
+   "Prime Minister of India",
+   "President of India",
+   "Parliament",
+   "Governor of Delhi"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 48,
+  "subject": "General Aptitude",
+  "topic": "Indian Polity",
+  "q": "What is the maximum strength of the Rajya Sabha?",
+  "options": [
+   "245 members",
+   "238 members",
+   "260 members",
+   "250 members"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "General Aptitude",
+  "topic": "History",
+  "q": "In which year was the First Battle of Panipat fought?",
+  "options": [
+   "1526",
+   "1556",
+   "1761",
+   "1506"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "General Aptitude",
+  "topic": "History",
+  "q": "Who wrote the book 'The Discovery of India'?",
+  "options": [
+   "Mahatma Gandhi",
+   "Rabindranath Tagore",
+   "Jawaharlal Nehru",
+   "B. R. Ambedkar"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 51,
+  "subject": "General Aptitude",
+  "topic": "Geography",
+  "q": "Which is the longest river of India?",
+  "options": [
+   "Yamuna",
+   "Ganga",
+   "Godavari",
+   "Brahmaputra"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 52,
+  "subject": "General Aptitude",
+  "topic": "Geography",
+  "q": "Which Indian State has the largest area?",
+  "options": [
+   "Madhya Pradesh",
+   "Maharashtra",
+   "Uttar Pradesh",
+   "Rajasthan"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "General Aptitude",
+  "topic": "Geography",
+  "q": "Through how many Indian States does the Tropic of Cancer pass?",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "General Aptitude",
+  "topic": "Science",
+  "q": "Which is the largest planet in our solar system?",
+  "options": [
+   "Saturn",
+   "Neptune",
+   "Jupiter",
+   "Earth"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "General Aptitude",
+  "topic": "Science",
+  "q": "What is the chemical symbol of gold?",
+  "options": [
+   "Ag",
+   "Au",
+   "Gd",
+   "Go"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "General Aptitude",
+  "topic": "Science",
+  "q": "Which gas do green plants absorb from the air for photosynthesis?",
+  "options": [
+   "Oxygen",
+   "Nitrogen",
+   "Hydrogen",
+   "Carbon dioxide"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "General Aptitude",
+  "topic": "Science",
+  "q": "Deficiency of which vitamin causes night blindness?",
+  "options": [
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin D",
+   "Vitamin B12"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "General Aptitude",
+  "topic": "Science",
+  "q": "Which metal is liquid at room temperature?",
+  "options": [
+   "Aluminium",
+   "Lead",
+   "Mercury",
+   "Tin"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "General Aptitude",
+  "topic": "Science",
+  "q": "What is the speed of light in vacuum?",
+  "options": [
+   "3 x 10^6 m/s",
+   "3 x 10^8 m/s",
+   "1.5 x 10^8 m/s",
+   "3 x 10^5 m/s"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "General Aptitude",
+  "topic": "Science",
+  "q": "Which organ of the human body purifies the blood?",
+  "options": [
+   "Liver",
+   "Heart",
+   "Spleen",
+   "Kidney"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "General Aptitude",
+  "topic": "Banking & Economy",
+  "q": "In which year was the Reserve Bank of India established?",
+  "options": [
+   "1935",
+   "1947",
+   "1934",
+   "1950"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "General Aptitude",
+  "topic": "Awards & Sports",
+  "q": "Who was the first Indian woman to go into space?",
+  "options": [
+   "Sunita Williams",
+   "Rakesh Sharma",
+   "Kalpana Chawla",
+   "Valentina Tereshkova"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 63,
+  "subject": "General Aptitude",
+  "topic": "Sports",
+  "q": "Which city will host the 2028 Olympic Games?",
+  "options": [
+   "Paris",
+   "Los Angeles",
+   "Brisbane",
+   "Tokyo"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 64,
+  "subject": "General Aptitude",
+  "topic": "World GK",
+  "q": "Where is the headquarters of UNESCO located?",
+  "options": [
+   "Geneva",
+   "New York",
+   "Rome",
+   "Paris"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 65,
+  "subject": "General Aptitude",
+  "topic": "World GK",
+  "q": "What is the currency of Japan?",
+  "options": [
+   "Yen",
+   "Won",
+   "Yuan",
+   "Ringgit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "General Aptitude",
+  "topic": "Science & Tech",
+  "q": "What was the name of India's first satellite?",
+  "options": [
+   "Bhaskara",
+   "Rohini",
+   "Aryabhata",
+   "INSAT-1A"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 67,
+  "subject": "General Aptitude",
+  "topic": "Science & Tech",
+  "q": "Who is credited with inventing the telephone?",
+  "options": [
+   "Thomas Edison",
+   "Alexander Graham Bell",
+   "Nikola Tesla",
+   "Guglielmo Marconi"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "General Aptitude",
+  "topic": "General Knowledge",
+  "q": "What is the national animal of India?",
+  "options": [
+   "Asiatic Lion",
+   "Indian Elephant",
+   "Leopard",
+   "Bengal Tiger"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 69,
+  "subject": "General Aptitude",
+  "topic": "General Knowledge",
+  "q": "World Environment Day is observed on",
+  "options": [
+   "5 June",
+   "22 April",
+   "5 July",
+   "16 September"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "General Aptitude",
+  "topic": "Science & Tech",
+  "q": "What is the full form of CPU?",
+  "options": [
+   "Computer Personal Unit",
+   "Central Program Unit",
+   "Central Processing Unit",
+   "Control Processing Unit"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 71,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "40",
+   "42",
+   "44",
+   "36"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 72,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "Find the next number in the series: 3, 9, 27, 81, ?",
+  "options": [
+   "162",
+   "108",
+   "324",
+   "243"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 73,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Letter Series",
+  "q": "Find the next letter in the series: A, C, F, J, O, ?",
+  "options": [
+   "U",
+   "T",
+   "S",
+   "V"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 121, 144, 169, 190",
+  "options": [
+   "121",
+   "144",
+   "190",
+   "169"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 75,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, CAT is written as 24 (sum of the positions of its letters in the alphabet). How will DOG be written in the same code?",
+  "options": [
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 76,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, BOOK is written as CPPL. How will PEN be written in the same code?",
+  "options": [
+   "PEM",
+   "QGP",
+   "ODM",
+   "QFO"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Blood Relations",
+  "q": "A is the brother of B. B is the mother of C. How is A related to C?",
+  "options": [
+   "Maternal uncle",
+   "Paternal uncle",
+   "Brother",
+   "Grandfather"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Direction Sense",
+  "q": "A man walks 6 km towards the East. He then turns to his left and walks 8 km. How far is he from his starting point?",
+  "options": [
+   "14 km",
+   "12 km",
+   "10 km",
+   "9 km"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 79,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Syllogism",
+  "q": "Statements: All pens are books. All books are chairs. Conclusions: (I) All pens are chairs. (II) Some chairs are pens. Which conclusion(s) follow?",
+  "options": [
+   "Only I follows",
+   "Both I and II follow",
+   "Only II follows",
+   "Neither follows"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Ranking",
+  "q": "In a row of 40 students, Ravi is 15th from the left end. What is his position from the right end?",
+  "options": [
+   "25th",
+   "24th",
+   "27th",
+   "26th"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Calendar",
+  "q": "If today is Monday, what day of the week will it be after 15 days?",
+  "options": [
+   "Tuesday",
+   "Monday",
+   "Wednesday",
+   "Sunday"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Analogy",
+  "q": "Book is to Pages as Wall is to:",
+  "options": [
+   "Room",
+   "Roof",
+   "Bricks",
+   "Painter"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Number Analogy",
+  "q": "8 : 64 :: 9 : ?",
+  "options": [
+   "72",
+   "81",
+   "99",
+   "63"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 84,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Statement & Conclusion",
+  "q": "Statement: All the students of this class passed the examination. Conclusion: This class has no weak student in the examination. The conclusion is:",
+  "options": [
+   "Definitely true",
+   "Definitely false, because some students must fail",
+   "Irrelevant to the statement",
+   "Not necessarily true, because passing does not prove there was no weak student"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Alphabet Test",
+  "q": "Which letter is exactly midway between the 10th letter and the 20th letter of the English alphabet?",
+  "options": [
+   "O",
+   "N",
+   "P",
+   "M"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "What is 15% of 240?",
+  "options": [
+   "32",
+   "38",
+   "36",
+   "42"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Profit and Loss",
+  "q": "An article is bought for Rs. 800 and sold for Rs. 920. What is the profit percentage?",
+  "options": [
+   "12%",
+   "15%",
+   "20%",
+   "10%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "What is the simple interest on Rs. 5,000 at 6% per annum for 3 years?",
+  "options": [
+   "Rs. 800",
+   "Rs. 950",
+   "Rs. 1,000",
+   "Rs. 900"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Average",
+  "q": "What is the average of the first 10 natural numbers?",
+  "options": [
+   "5.5",
+   "5",
+   "6",
+   "6.5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Time and Distance",
+  "q": "A train runs at a speed of 60 km/h. How much distance will it cover in 45 minutes?",
+  "options": [
+   "40 km",
+   "50 km",
+   "45 km",
+   "55 km"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Time and Work",
+  "q": "A can do a piece of work in 10 days and B can do it in 15 days. In how many days will they finish it together?",
+  "options": [
+   "5 days",
+   "6 days",
+   "8 days",
+   "12 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Ratio",
+  "q": "Two numbers are in the ratio 3 : 5 and their sum is 40. What is the larger number?",
+  "options": [
+   "15",
+   "20",
+   "30",
+   "25"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "HCF and LCM",
+  "q": "What is the HCF of 24 and 36?",
+  "options": [
+   "12",
+   "6",
+   "18",
+   "24"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "HCF and LCM",
+  "q": "What is the LCM of 12 and 18?",
+  "options": [
+   "24",
+   "54",
+   "36",
+   "72"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 95,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Square Roots",
+  "q": "What is the square root of 1444?",
+  "options": [
+   "32",
+   "38",
+   "36",
+   "42"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "A number is increased by 20% and then decreased by 20%. What is the net change?",
+  "options": [
+   "No change",
+   "4% increase",
+   "2% decrease",
+   "4% decrease"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Probability",
+  "q": "A bag contains 3 red balls and 2 blue balls. One ball is drawn at random. What is the probability that it is red?",
+  "options": [
+   "3/5",
+   "2/5",
+   "1/5",
+   "3/2"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the area of a circle whose radius is 7 cm? (Take pi = 22/7)",
+  "options": [
+   "144 sq cm",
+   "164 sq cm",
+   "154 sq cm",
+   "124 sq cm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Time and Work",
+  "q": "Pipe A can fill a tank in 4 hours and pipe B can fill it in 6 hours. If both are opened together, in how much time will the tank be filled?",
+  "options": [
+   "2 hours",
+   "2 hours 24 minutes",
+   "2 hours 30 minutes",
+   "3 hours"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "Reasoning and Quantitative Aptitude",
+  "topic": "Algebra",
+  "q": "If 3x + 7 = 22, what is the value of x?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 101,
+  "subject": "Technical Aptitude",
+  "topic": "Data Structures",
+  "q": "Which data structure works on the LIFO (Last In First Out) principle?",
+  "options": [
+   "Stack",
+   "Queue",
+   "Array",
+   "Linked list"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 102,
+  "subject": "Technical Aptitude",
+  "topic": "Data Structures",
+  "q": "Which data structure is used to implement Breadth First Search (BFS) of a graph?",
+  "options": [
+   "Stack",
+   "Tree",
+   "Queue",
+   "Heap"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 103,
+  "subject": "Technical Aptitude",
+  "topic": "Data Structures",
+  "q": "Which data structure is used to implement Depth First Search (DFS) of a graph?",
+  "options": [
+   "Queue",
+   "Stack",
+   "Array",
+   "Hash table"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 104,
+  "subject": "Technical Aptitude",
+  "topic": "Data Structures",
+  "q": "In a tree with n nodes, how many edges are there?",
+  "options": [
+   "n",
+   "n + 1",
+   "2n",
+   "n - 1"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 105,
+  "subject": "Technical Aptitude",
+  "topic": "Data Structures",
+  "q": "What is the time complexity of inserting an element at the beginning of a linked list?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n log n)"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 106,
+  "subject": "Technical Aptitude",
+  "topic": "Data Structures",
+  "q": "Which data structure is normally used to implement recursion?",
+  "options": [
+   "Queue",
+   "Graph",
+   "Stack",
+   "Array"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 107,
+  "subject": "Technical Aptitude",
+  "topic": "Algorithms",
+  "q": "What is the worst-case time complexity of binary search on a sorted array?",
+  "options": [
+   "O(n)",
+   "O(log n)",
+   "O(n log n)",
+   "O(1)"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 108,
+  "subject": "Technical Aptitude",
+  "topic": "Algorithms",
+  "q": "What is the average-case time complexity of quicksort?",
+  "options": [
+   "O(n)",
+   "O(n^2)",
+   "O(log n)",
+   "O(n log n)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 109,
+  "subject": "Technical Aptitude",
+  "topic": "Algorithms",
+  "q": "Which of the following algorithms is based on the greedy approach?",
+  "options": [
+   "Dijkstra's algorithm",
+   "Binary search",
+   "Merge sort",
+   "Depth first search"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 110,
+  "subject": "Technical Aptitude",
+  "topic": "DBMS",
+  "q": "Which SQL command removes all rows from a table while keeping the table structure intact?",
+  "options": [
+   "DROP",
+   "DELETE ALL ROWS",
+   "TRUNCATE",
+   "REMOVE"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 111,
+  "subject": "Technical Aptitude",
+  "topic": "DBMS",
+  "q": "The main purpose of normalisation in a database is to",
+  "options": [
+   "Increase data redundancy",
+   "Reduce data redundancy",
+   "Speed up the network",
+   "Encrypt the data"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 112,
+  "subject": "Technical Aptitude",
+  "topic": "DBMS",
+  "q": "In the ACID properties of a transaction, 'A' stands for",
+  "options": [
+   "Availability",
+   "Accuracy",
+   "Association",
+   "Atomicity"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 113,
+  "subject": "Technical Aptitude",
+  "topic": "DBMS",
+  "q": "Which type of join returns all rows from the left table and the matching rows from the right table?",
+  "options": [
+   "LEFT JOIN",
+   "INNER JOIN",
+   "CROSS JOIN",
+   "SELF JOIN"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 114,
+  "subject": "Technical Aptitude",
+  "topic": "DBMS",
+  "q": "A foreign key in a table is a field that",
+  "options": [
+   "Uniquely identifies each row of the same table",
+   "Stores only numeric values",
+   "Refers to the primary key of another table",
+   "Cannot be indexed"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 115,
+  "subject": "Technical Aptitude",
+  "topic": "DBMS",
+  "q": "Which of the following is a NoSQL database?",
+  "options": [
+   "MySQL",
+   "MongoDB",
+   "Oracle",
+   "PostgreSQL"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 116,
+  "subject": "Technical Aptitude",
+  "topic": "Operating Systems",
+  "q": "Which of the following CPU scheduling algorithms is preemptive?",
+  "options": [
+   "First Come First Served",
+   "Shortest Job First (non-preemptive)",
+   "Priority (non-preemptive)",
+   "Round Robin"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 117,
+  "subject": "Technical Aptitude",
+  "topic": "Operating Systems",
+  "q": "Which of the following is NOT a necessary condition for a deadlock to occur?",
+  "options": [
+   "Preemption",
+   "Mutual exclusion",
+   "Hold and wait",
+   "Circular wait"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 118,
+  "subject": "Technical Aptitude",
+  "topic": "Operating Systems",
+  "q": "The core part of an operating system that controls all hardware operations is called the",
+  "options": [
+   "Shell",
+   "Compiler",
+   "Kernel",
+   "Driver store"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 119,
+  "subject": "Technical Aptitude",
+  "topic": "Operating Systems",
+  "q": "Which of the following is an example of system software?",
+  "options": [
+   "Word processor",
+   "Operating system",
+   "Spreadsheet",
+   "Web browser"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 120,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Networks",
+  "q": "Which layer of the OSI model is responsible for routing of packets?",
+  "options": [
+   "Transport layer",
+   "Data link layer",
+   "Session layer",
+   "Network layer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 121,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Networks",
+  "q": "Which protocol is used for sending e-mail?",
+  "options": [
+   "SMTP",
+   "FTP",
+   "SNMP",
+   "HTTP"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 122,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Networks",
+  "q": "The function of DNS is to convert",
+  "options": [
+   "IP addresses into MAC addresses",
+   "Text into binary code",
+   "Domain names into IP addresses",
+   "Analog signals into digital signals"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 123,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Networks",
+  "q": "TCP is a",
+  "options": [
+   "Connectionless protocol",
+   "Connection-oriented protocol",
+   "Routing protocol",
+   "Data link protocol"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 124,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Networks",
+  "q": "What is the standard port number of HTTPS?",
+  "options": [
+   "80",
+   "21",
+   "25",
+   "443"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 125,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Networks",
+  "q": "What is the standard port number of HTTP?",
+  "options": [
+   "80",
+   "443",
+   "110",
+   "23"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 126,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Fundamentals",
+  "q": "What is the binary equivalent of the decimal number 25?",
+  "options": [
+   "10101",
+   "11101",
+   "11001",
+   "10011"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 127,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Fundamentals",
+  "q": "How many different values can be represented by 8 bits?",
+  "options": [
+   "128",
+   "256",
+   "512",
+   "64"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 128,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Fundamentals",
+  "q": "The hexadecimal digit F is equal to which decimal number?",
+  "options": [
+   "16",
+   "14",
+   "10",
+   "15"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 129,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Fundamentals",
+  "q": "Which of the following memory is volatile?",
+  "options": [
+   "RAM",
+   "ROM",
+   "Hard disk",
+   "CD-ROM"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 130,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Fundamentals",
+  "q": "Cache memory is placed between the",
+  "options": [
+   "Hard disk and monitor",
+   "Keyboard and CPU",
+   "CPU and main memory",
+   "Printer and CPU"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 131,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Fundamentals",
+  "q": "The IP address 192.168.1.1 is an example of a",
+  "options": [
+   "Public IPv4 address",
+   "Private IPv4 address",
+   "IPv6 address",
+   "MAC address"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 132,
+  "subject": "Technical Aptitude",
+  "topic": "Programming in C",
+  "q": "In C language, which operator is used to obtain the address of a variable?",
+  "options": [
+   "*",
+   "#",
+   "%",
+   "&"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 133,
+  "subject": "Technical Aptitude",
+  "topic": "Programming in C",
+  "q": "What is the output of the following C code? int a = 5; printf(\"%d\", a++);",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "Error"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 134,
+  "subject": "Technical Aptitude",
+  "topic": "Python",
+  "q": "Which keyword is used to define a function in Python?",
+  "options": [
+   "function",
+   "define",
+   "def",
+   "fun"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 135,
+  "subject": "Technical Aptitude",
+  "topic": "Python",
+  "q": "Which of the following data types in Python is immutable?",
+  "options": [
+   "List",
+   "Tuple",
+   "Dictionary",
+   "Set"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 136,
+  "subject": "Technical Aptitude",
+  "topic": "OOP",
+  "q": "Which concept of OOP binds data and the methods that operate on it into a single unit?",
+  "options": [
+   "Inheritance",
+   "Polymorphism",
+   "Abstraction",
+   "Encapsulation"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 137,
+  "subject": "Technical Aptitude",
+  "topic": "OOP",
+  "q": "Which keyword is used to inherit a class in Java?",
+  "options": [
+   "extends",
+   "implements only",
+   "inherits",
+   "super class"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 138,
+  "subject": "Technical Aptitude",
+  "topic": "OOP",
+  "q": "Method overloading is an example of",
+  "options": [
+   "Run-time polymorphism",
+   "Encapsulation",
+   "Compile-time polymorphism",
+   "Abstraction"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 139,
+  "subject": "Technical Aptitude",
+  "topic": "OOP",
+  "q": "Which of the following is NOT a concept of OOP?",
+  "options": [
+   "Inheritance",
+   "Compilation",
+   "Polymorphism",
+   "Encapsulation"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 140,
+  "subject": "Technical Aptitude",
+  "topic": "Web Technologies",
+  "q": "Which HTML tag is used to create a hyperlink?",
+  "options": [
+   "<link>",
+   "<href>",
+   "<url>",
+   "<a>"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 141,
+  "subject": "Technical Aptitude",
+  "topic": "Web Technologies",
+  "q": "What is the full form of CSS?",
+  "options": [
+   "Cascading Style Sheets",
+   "Computer Styled Sections",
+   "Creative Style System",
+   "Coded Style Sheets"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 142,
+  "subject": "Technical Aptitude",
+  "topic": "Web Technologies",
+  "q": "What is the full form of HTTP?",
+  "options": [
+   "HyperText Transmission Program",
+   "HighText Transfer Protocol",
+   "HyperText Transfer Protocol",
+   "HyperText Transfer Program"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 143,
+  "subject": "Technical Aptitude",
+  "topic": "Web Technologies",
+  "q": "Which keyword declares a block-scoped variable in JavaScript?",
+  "options": [
+   "var only",
+   "let",
+   "dim",
+   "declare"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 144,
+  "subject": "Technical Aptitude",
+  "topic": "Java",
+  "q": "Which method is the entry point of a Java application?",
+  "options": [
+   "start",
+   "run",
+   "init",
+   "main"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 145,
+  "subject": "Technical Aptitude",
+  "topic": "Software Engineering",
+  "q": "Which is the first phase of the Software Development Life Cycle (SDLC)?",
+  "options": [
+   "Requirement analysis",
+   "Design",
+   "Testing",
+   "Deployment"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 146,
+  "subject": "Technical Aptitude",
+  "topic": "Software Engineering",
+  "q": "Beta testing is carried out by",
+  "options": [
+   "Developers at the development site",
+   "The testing team only",
+   "End users at their own site",
+   "The project manager"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 147,
+  "subject": "Technical Aptitude",
+  "topic": "Software Engineering",
+  "q": "Which of the following is an Agile methodology?",
+  "options": [
+   "Waterfall",
+   "Scrum",
+   "Spiral only",
+   "V-Model"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 148,
+  "subject": "Technical Aptitude",
+  "topic": "Software Engineering",
+  "q": "An interpreter differs from a compiler because it",
+  "options": [
+   "Translates the whole program at once",
+   "Converts code into machine language permanently",
+   "Is used only for HTML",
+   "Translates and executes the program line by line"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 149,
+  "subject": "Technical Aptitude",
+  "topic": "DBMS",
+  "q": "Which of the following is NOT a database management system?",
+  "options": [
+   "Photoshop",
+   "MySQL",
+   "Oracle",
+   "PostgreSQL"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 150,
+  "subject": "Technical Aptitude",
+  "topic": "Computer Fundamentals",
+  "q": "Which part of the computer is known as its 'brain'?",
+  "options": [
+   "Monitor",
+   "Hard disk",
+   "CPU",
+   "RAM"
+  ],
+  "correct": 3
+ }
+]

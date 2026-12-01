@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 7, 13, 19, 25, 31, ?",
+  "options": [
+   "37",
+   "43",
+   "35",
+   "40"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 6, 12, 24, 48, ?",
+  "options": [
+   "80",
+   "96",
+   "144",
+   "108"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 4, 9, 16, 25, 36, ?",
+  "options": [
+   "45",
+   "42",
+   "49",
+   "52"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 4,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 2, 5, 11, 20, 32, ?",
+  "options": [
+   "49",
+   "44",
+   "45",
+   "47"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, CAT is written as ECV. How is DOG written in that code?",
+  "options": [
+   "EPH",
+   "FQI",
+   "CNF",
+   "GRJ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code language, PEN is written as KVM. How is BOOK written in that code?",
+  "options": [
+   "YLLP",
+   "KOOL",
+   "YKKP",
+   "YLPL"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 7,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Analogy",
+  "q": "4 : 16 :: 7 : ?",
+  "options": [
+   "56",
+   "28",
+   "49",
+   "42"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Analogy",
+  "q": "Doctor : Hospital :: Teacher : ?",
+  "options": [
+   "Book",
+   "Student",
+   "Class",
+   "School"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 12, 18, 27, 35",
+  "options": [
+   "35",
+   "12",
+   "27",
+   "18"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Blood Relations",
+  "q": "Pointing to a woman, Ravi said, 'She is the daughter of my grandfather's only son.' How is the woman related to Ravi?",
+  "options": [
+   "Cousin",
+   "Aunt",
+   "Mother",
+   "Sister"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Direction Sense",
+  "q": "A man walks 5 km North, then turns right and walks 3 km, then turns right again and walks 5 km. How far is he from the starting point?",
+  "options": [
+   "0 km",
+   "5 km",
+   "3 km",
+   "8 km"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Alphabet Test",
+  "q": "Which letter is exactly midway between the 7th letter (G) and the 19th letter (S) of the English alphabet?",
+  "options": [
+   "K",
+   "M",
+   "N",
+   "L"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 13,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Statement and Conclusion",
+  "q": "Statements: All pens are books. All books are chairs. Conclusions: I. All pens are chairs. II. Some chairs are pens. Which conclusion(s) follow?",
+  "options": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither follows"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What is the missing number: 3, 7, 15, 31, 63, ?",
+  "options": [
+   "111",
+   "123",
+   "95",
+   "127"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Word Formation",
+  "q": "Which word cannot be formed from the letters of the word 'TEACHER'?",
+  "options": [
+   "EARTH",
+   "TEACH",
+   "CHEAT",
+   "REACH"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Ranking",
+  "q": "In a row of 40 students, Mohan is 15th from the left. What is his position from the right?",
+  "options": [
+   "24th",
+   "26th",
+   "25th",
+   "27th"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Age Problems",
+  "q": "The sum of the ages of a father and his son is 60 years. The father is 4 times as old as the son. What is the son's age?",
+  "options": [
+   "10 years",
+   "12 years",
+   "20 years",
+   "15 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Clock",
+  "q": "At what time between 4 and 5 o'clock will the hands of a clock be together?",
+  "options": [
+   "24 minutes past 4",
+   "22 minutes past 4",
+   "20 minutes past 4",
+   "21 9/11 minutes past 4"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Letter Series",
+  "q": "What comes next: A, C, F, J, O, ?",
+  "options": [
+   "U",
+   "S",
+   "T",
+   "V"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: January, March, May, June",
+  "options": [
+   "January",
+   "March",
+   "June",
+   "May"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Calendar Reasoning",
+  "q": "If today is Friday, what day will it be after 50 days?",
+  "options": [
+   "Sunday",
+   "Monday",
+   "Thursday",
+   "Saturday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Seating Arrangement",
+  "q": "Five friends sit in a row. A is at one end and B sits immediately next to A. C sits in the middle. Who sits at position 2 from the left if A is at the left end?",
+  "options": [
+   "D",
+   "B",
+   "E",
+   "C"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Logical Reasoning",
+  "q": "If all Zips are Zaps and some Zaps are Zops, which of the following is definitely true?",
+  "options": [
+   "No Zip is a Zop",
+   "All Zips are Zops",
+   "Some Zaps are Zips",
+   "All Zops are Zips"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 24,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 1, 1, 2, 3, 5, 8, 13, ?",
+  "options": [
+   "21",
+   "19",
+   "18",
+   "20"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Mathematical Operations",
+  "q": "If '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−', what is the value of 12 + 4 − 2?",
+  "options": [
+   "52",
+   "50",
+   "48",
+   "46"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "Numerical Aptitude",
+  "topic": "Percentage",
+  "q": "What is 20% of 450?",
+  "options": [
+   "90",
+   "80",
+   "100",
+   "95"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "Numerical Aptitude",
+  "topic": "Percentage",
+  "q": "A number increased by 25% becomes 150. What is the number?",
+  "options": [
+   "100",
+   "125",
+   "120",
+   "110"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "Numerical Aptitude",
+  "topic": "Profit and Loss",
+  "q": "An article bought for ₹750 is sold for ₹900. What is the profit percentage?",
+  "options": [
+   "25%",
+   "15%",
+   "10%",
+   "20%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Numerical Aptitude",
+  "topic": "Simple Interest",
+  "q": "What is the simple interest on ₹5,000 at 8% per annum for 3 years?",
+  "options": [
+   "₹1,600",
+   "₹1,200",
+   "₹1,000",
+   "₹1,400"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Numerical Aptitude",
+  "topic": "Average",
+  "q": "The average of 12, 18, 24, 30 and 36 is:",
+  "options": [
+   "26",
+   "22",
+   "28",
+   "24"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "Numerical Aptitude",
+  "topic": "Ratio and Proportion",
+  "q": "Divide ₹840 between A and B in the ratio 3 : 4. How much does B get?",
+  "options": [
+   "₹540",
+   "₹360",
+   "₹480",
+   "₹420"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "Numerical Aptitude",
+  "topic": "Time and Work",
+  "q": "A can do a piece of work in 10 days and B in 15 days. In how many days can they do it together?",
+  "options": [
+   "6 days",
+   "8 days",
+   "5 days",
+   "12 days"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 33,
+  "subject": "Numerical Aptitude",
+  "topic": "Time and Distance",
+  "q": "A train running at 60 km/h crosses a pole in 9 seconds. What is the length of the train?",
+  "options": [
+   "180 metres",
+   "144 metres",
+   "120 metres",
+   "135 metres"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "Numerical Aptitude",
+  "topic": "HCF and LCM",
+  "q": "What is the HCF of 48 and 72?",
+  "options": [
+   "18",
+   "36",
+   "24",
+   "12"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 35,
+  "subject": "Numerical Aptitude",
+  "topic": "Number System",
+  "q": "What is the smallest prime number?",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 36,
+  "subject": "Numerical Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 15 × 4 + 36 ÷ 6 − 8?",
+  "options": [
+   "58",
+   "52",
+   "56",
+   "62"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 37,
+  "subject": "Numerical Aptitude",
+  "topic": "Percentage",
+  "q": "If the price of sugar rises by 20%, by what percent must consumption be reduced so that expenditure stays the same?",
+  "options": [
+   "15%",
+   "20%",
+   "25%",
+   "16.67%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "Numerical Aptitude",
+  "topic": "Compound Interest",
+  "q": "The compound interest on ₹10,000 at 10% per annum for 2 years is:",
+  "options": [
+   "₹2,100",
+   "₹2,200",
+   "₹2,050",
+   "₹2,000"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "Numerical Aptitude",
+  "topic": "Area",
+  "q": "The area of a rectangle with length 25 m and breadth 12 m is:",
+  "options": [
+   "74 m",
+   "320 sq m",
+   "300 sq m",
+   "280 sq m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "Numerical Aptitude",
+  "topic": "Time and Work",
+  "q": "If 6 men can complete a work in 12 days, in how many days can 9 men complete the same work?",
+  "options": [
+   "18 days",
+   "8 days",
+   "10 days",
+   "6 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Numerical Aptitude",
+  "topic": "Average",
+  "q": "The average age of 5 persons is 30 years. If one person aged 50 leaves, what is the average age of the remaining 4?",
+  "options": [
+   "25 years",
+   "24 years",
+   "28 years",
+   "26 years"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Numerical Aptitude",
+  "topic": "Partnership",
+  "q": "A and B invest ₹30,000 and ₹20,000 in a business. If the yearly profit is ₹15,000, what is A's share?",
+  "options": [
+   "₹6,000",
+   "₹7,500",
+   "₹9,000",
+   "₹10,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "Numerical Aptitude",
+  "topic": "Speed",
+  "q": "A car covers 240 km in 4 hours. What is its average speed?",
+  "options": [
+   "65 km/h",
+   "60 km/h",
+   "50 km/h",
+   "55 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "Numerical Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of (25)² − (15)²?",
+  "options": [
+   "350",
+   "300",
+   "450",
+   "400"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Numerical Aptitude",
+  "topic": "Number System",
+  "q": "How many numbers between 1 and 100 are divisible by both 4 and 6?",
+  "options": [
+   "10",
+   "12",
+   "6",
+   "8"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "Numerical Aptitude",
+  "topic": "Percentage",
+  "q": "A student scored 270 marks out of 360. What is his percentage?",
+  "options": [
+   "75%",
+   "72%",
+   "70%",
+   "80%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "Numerical Aptitude",
+  "topic": "Mixture",
+  "q": "In a 60-litre mixture, milk and water are in the ratio 7 : 3. How much milk is in the mixture?",
+  "options": [
+   "18 litres",
+   "36 litres",
+   "42 litres",
+   "45 litres"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Numerical Aptitude",
+  "topic": "Trains",
+  "q": "Two trains of lengths 120 m and 180 m run towards each other at 40 km/h and 50 km/h. In how many seconds will they cross each other?",
+  "options": [
+   "15 seconds",
+   "12 seconds",
+   "18 seconds",
+   "10 seconds"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Numerical Aptitude",
+  "topic": "Geometry",
+  "q": "The sum of the interior angles of a hexagon is:",
+  "options": [
+   "360°",
+   "900°",
+   "540°",
+   "720°"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Numerical Aptitude",
+  "topic": "Profit and Loss",
+  "q": "A shopkeeper gives a discount of 10% on a marked price of ₹2,000 and still gains 20%. What is the cost price?",
+  "options": [
+   "₹1,500",
+   "₹1,400",
+   "₹1,750",
+   "₹1,600"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'CANDID'.",
+  "options": [
+   "Rude",
+   "Frank",
+   "Timid",
+   "Clever"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 52,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'ABANDON'.",
+  "options": [
+   "Hold",
+   "Join",
+   "Leave",
+   "Keep"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'ANCIENT'.",
+  "options": [
+   "Old",
+   "Distant",
+   "Antique",
+   "Modern"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 54,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'EXPAND'.",
+  "options": [
+   "Extend",
+   "Enlarge",
+   "Contract",
+   "Increase"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to burn the midnight oil' mean?",
+  "options": [
+   "To light a lamp",
+   "To work late into the night",
+   "To cook at night",
+   "To waste money"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does 'a blessing in disguise' mean?",
+  "options": [
+   "A hidden benefit in something that seems bad",
+   "A religious ceremony",
+   "A person in costume",
+   "A secret prayer"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A person who speaks many languages is called a:",
+  "options": [
+   "Linguist teacher",
+   "Polyglot",
+   "Orator",
+   "Bilingual"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A place where birds are kept is called an:",
+  "options": [
+   "Aviary",
+   "Aquarium",
+   "Apiary",
+   "Stable"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 59,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Occurrance",
+   "Ocurrence",
+   "Occurrence",
+   "Occurence"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Select the word with the correct spelling (meaning: to cause self-consciousness).",
+  "options": [
+   "Embarass",
+   "Emmbarass",
+   "Embarras",
+   "Embarrass"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: She has been working here ___ 2019.",
+  "options": [
+   "from",
+   "by",
+   "for",
+   "since"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Neither the teacher nor the students ___ present.",
+  "options": [
+   "were",
+   "is",
+   "was",
+   "has been"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Choose the correct sentence.",
+  "options": [
+   "He not know swimming.",
+   "He does not know swimming.",
+   "He do not know swimming.",
+   "He doesn't knows swimming."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 64,
+  "subject": "General English",
+  "topic": "Vocabulary",
+  "q": "Choose the word closest in meaning to 'TRANSPARENT'.",
+  "options": [
+   "Thick",
+   "Coloured",
+   "Clear",
+   "Fragile"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "General English",
+  "topic": "Vocabulary",
+  "q": "Choose the word opposite in meaning to 'VICTORY'.",
+  "options": [
+   "Glory",
+   "Defeat",
+   "Success",
+   "Triumph"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 66,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "Fill in the blank: The train had left before we ___ the station.",
+  "options": [
+   "reaches",
+   "reaching now",
+   "reach",
+   "reached"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "Fill in the blank: He is suffering ___ fever.",
+  "options": [
+   "from",
+   "with",
+   "of",
+   "by"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 68,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Choose the correct alternative: 'I have seen the film yesterday.'",
+  "options": [
+   "I see the film yesterday.",
+   "I had seen the film yesterday.",
+   "I saw the film yesterday.",
+   "I have saw the film yesterday."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "What does 'to bite the dust' mean?",
+  "options": [
+   "To fall on the ground literally",
+   "To eat quickly",
+   "To fail or be defeated",
+   "To clean the floor"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A speech given without preparation is called:",
+  "options": [
+   "Memorised",
+   "Debate",
+   "Oration",
+   "Extempore"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'PROMPT'.",
+  "options": [
+   "Careless",
+   "Quick",
+   "Slow",
+   "Late"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 72,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'INCLUDE'.",
+  "options": [
+   "Exclude",
+   "Add",
+   "Contain",
+   "Admit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: The committee ___ submitted its report.",
+  "options": [
+   "were",
+   "are",
+   "have",
+   "has"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 74,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Which part has an error: 'Each of the boys / have brought / their own book / to the class.'",
+  "options": [
+   "have brought",
+   "their own book",
+   "Each of the boys",
+   "to the class"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "Fill in the blank: She is very good ___ Mathematics.",
+  "options": [
+   "in",
+   "at",
+   "for",
+   "with"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 76,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who is the constitutional head of a State in India?",
+  "options": [
+   "Speaker",
+   "Chief Minister",
+   "Governor",
+   "Chief Justice of the High Court"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Under which Article can the President declare a National Emergency?",
+  "options": [
+   "Article 360",
+   "Article 352",
+   "Article 356",
+   "Article 370"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 78,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "In which year was the Indian National Congress founded?",
+  "options": [
+   "1905",
+   "1920",
+   "1857",
+   "1885"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "Who was the first Governor-General of independent India?",
+  "options": [
+   "Dr. Rajendra Prasad",
+   "C. Rajagopalachari",
+   "Lord Mountbatten",
+   "Jawaharlal Nehru"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which is the longest river in India?",
+  "options": [
+   "Ganga",
+   "Yamuna",
+   "Brahmaputra",
+   "Godavari"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "The Tropic of Cancer does NOT pass through which state?",
+  "options": [
+   "Madhya Pradesh",
+   "West Bengal",
+   "Gujarat",
+   "Bihar"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 82,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "What is the chemical formula of common salt?",
+  "options": [
+   "KCl",
+   "CaCO3",
+   "NaCl",
+   "NaOH"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Which gas is most abundant in the Earth's atmosphere?",
+  "options": [
+   "Nitrogen",
+   "Oxygen",
+   "Argon",
+   "Carbon dioxide"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "How many fundamental rights are there in the Indian Constitution at present?",
+  "options": [
+   "Five",
+   "Six",
+   "Seven",
+   "Eight"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 85,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "Who issues one-rupee notes in India?",
+  "options": [
+   "Ministry of Finance",
+   "State Bank of India",
+   "Reserve Bank of India",
+   "NITI Aayog"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "The Supreme Court of India is located in:",
+  "options": [
+   "Chennai",
+   "Mumbai",
+   "New Delhi",
+   "Kolkata"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "What is the SI unit of force?",
+  "options": [
+   "Watt",
+   "Newton",
+   "Joule",
+   "Pascal"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "The Battle of Plassey was fought in:",
+  "options": [
+   "1772",
+   "1782",
+   "1764",
+   "1757"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which planet is known as the Red Planet?",
+  "options": [
+   "Venus",
+   "Mars",
+   "Mercury",
+   "Jupiter"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "q": "How many players are there in a cricket team on the field?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "General Awareness",
+  "topic": "Awards",
+  "q": "The Bharat Ratna is India's highest ___ award.",
+  "options": [
+   "Civilian",
+   "Military",
+   "Literary",
+   "Sports"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The Rajya Sabha is chaired by the:",
+  "options": [
+   "Prime Minister",
+   "Speaker",
+   "President of India",
+   "Vice-President of India"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "General Awareness",
+  "topic": "Computers",
+  "q": "What does 'CPU' stand for?",
+  "options": [
+   "Central Program Unit",
+   "Computer Personal Unit",
+   "Control Processing Unit",
+   "Central Processing Unit"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Which vitamin is produced in the human body when exposed to sunlight?",
+  "options": [
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin B12"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which is the largest state of India by area?",
+  "options": [
+   "Uttar Pradesh",
+   "Rajasthan",
+   "Madhya Pradesh",
+   "Maharashtra"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "Who wrote the Indian national anthem 'Jana Gana Mana'?",
+  "options": [
+   "Bankim Chandra Chatterjee",
+   "Subhas Chandra Bose",
+   "Rabindranath Tagore",
+   "Sarojini Naidu"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 97,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "GST in India was launched in which year?",
+  "options": [
+   "2015",
+   "2016",
+   "2018",
+   "2017"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 98,
+  "subject": "General Awareness",
+  "topic": "General Awareness",
+  "q": "Which organ of the human body purifies blood?",
+  "options": [
+   "Kidney",
+   "Spleen",
+   "Heart",
+   "Liver"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 99,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The minimum age to become a member of the Lok Sabha is:",
+  "options": [
+   "30 years",
+   "25 years",
+   "35 years",
+   "21 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Water is made up of hydrogen and oxygen in the ratio (by mass approximately):",
+  "options": [
+   "2 : 1",
+   "8 : 1",
+   "1 : 8",
+   "1 : 2"
+  ],
+  "correct": 3
+ }
+]

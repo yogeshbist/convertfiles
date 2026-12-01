@@ -3404,7 +3404,8 @@
   "portal": "psc.wb.gov.in",
   "posts": 1145,
   "slug": "wbpsc-sub-surveyor",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "wbpsc-sub-surveyor-model-1"
  },
  {
   "advt": "Advt A-4/E-1/2026",
@@ -4067,7 +4068,8 @@
   "portal": "cewacor.nic.in",
   "posts": 327,
   "slug": "cwc-recruitment",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "cwc-recruitment-model-1"
  },
  {
   "advt": "Advt ONGC/APPR/1/2026",
@@ -12760,7 +12762,8 @@
   "portal": "ssbodisha.ac.in",
   "posts": 435,
   "slug": "odisha-ssb-lab-assistant-storekeeper",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "odisha-ssb-lab-assistant-physics-model-1"
  },
  {
   "advt": "Advt AIIMS/BTI/RC/Faculty/2026/2490",
@@ -15679,7 +15682,8 @@
   "portal": "recruitment.cftri.res.in",
   "posts": 28,
   "slug": "csir-cftri-technician",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "csir-cftri-technician-model-1"
  },
  {
   "advt": "Advt No. 21001/HR/KOT/REC/02",
@@ -17611,7 +17615,8 @@
   "portal": "dsssbonline.nic.in",
   "posts": 25,
   "slug": "dsssb-sweeper-chowkidar",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "dsssb-sweeper-chowkidar-model-1"
  },
  {
   "advt": "TES-57 (July 2027 Course)",
@@ -18264,7 +18269,8 @@
   "portal": "ousssc.odisha.gov.in",
   "posts": 7268,
   "slug": "odisha-police-constable",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "odisha-police-constable-model-1"
  },
  {
   "advt": "Advt No. 017/2026",
@@ -21291,7 +21297,8 @@
   "portal": "sssb.punjab.gov.in",
   "posts": 262,
   "slug": "psssb-je-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "psssb-je-civil-model-1"
  },
  {
   "advt": "Advertisement No. 15/2024",

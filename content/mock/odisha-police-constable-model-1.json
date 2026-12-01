@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Odia Language",
+  "topic": "Synonyms (Pratishabda)",
+  "q": "'ସୂର୍ଯ୍ୟ' ଶବ୍ଦର ପ୍ରତିଶବ୍ଦ କଣ?",
+  "options": [
+   "ଚନ୍ଦ୍ର",
+   "ତାରା",
+   "ରବି",
+   "ମେଘ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 2,
+  "subject": "Odia Language",
+  "topic": "Synonyms (Pratishabda)",
+  "q": "'ଚନ୍ଦ୍ର' ଶବ୍ଦର ପ୍ରତିଶବ୍ଦ କଣ?",
+  "options": [
+   "ଶଶୀ",
+   "ସୂର୍ଯ୍ୟ",
+   "ନକ୍ଷତ୍ର",
+   "ବିଜୁଳି"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 3,
+  "subject": "Odia Language",
+  "topic": "Synonyms (Pratishabda)",
+  "q": "'ଜଳ' ଶବ୍ଦର ପ୍ରତିଶବ୍ଦ କଣ?",
+  "options": [
+   "ଅଗ୍ନି",
+   "ବାୟୁ",
+   "ମାଟି",
+   "ନୀର"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Odia Language",
+  "topic": "Antonyms (Biparita Shabda)",
+  "q": "'ଦିନ' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କଣ?",
+  "options": [
+   "ସକାଳ",
+   "ରାତି",
+   "ସନ୍ଧ୍ୟା",
+   "ମଧ୍ୟାହ୍ନ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 5,
+  "subject": "Odia Language",
+  "topic": "Antonyms (Biparita Shabda)",
+  "q": "'ଆଲୋକ' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କଣ?",
+  "options": [
+   "ଉଜ୍ଜ୍ୱଳ",
+   "ଝଲକ",
+   "ଅନ୍ଧକାର",
+   "କିରଣ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "Odia Language",
+  "topic": "Antonyms (Biparita Shabda)",
+  "q": "'ଜୟ' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କଣ?",
+  "options": [
+   "ବିଜୟ",
+   "ସଫଳତା",
+   "ଯଶ",
+   "ପରାଜୟ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "Odia Language",
+  "topic": "Sandhi",
+  "q": "'ବିଦ୍ୟା + ଆଳୟ' ମିଶିଲେ କଣ ହେବ?",
+  "options": [
+   "ବିଦ୍ୟାଲୟ",
+   "ବିଦ୍ୟାଆଳୟ",
+   "ବିଦ୍ୟଳୟ",
+   "ବିଦ୍ୟାଳୟ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 8,
+  "subject": "Odia Language",
+  "topic": "Sandhi",
+  "q": "'ସୂର୍ଯ୍ୟ + ଉଦୟ' ର ସନ୍ଧି ରୂପ କଣ?",
+  "options": [
+   "ସୂର୍ଯ୍ୟଉଦୟ",
+   "ସୂର୍ଯ୍ୟୋଦୟ",
+   "ସୂର୍ଯ୍ୟୁଦୟ",
+   "ସୂର୍ଯ୍ୟୋଦୟଃ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 9,
+  "subject": "Odia Language",
+  "topic": "Sandhi",
+  "q": "'ମହା + ଇନ୍ଦ୍ର' ମିଶିଲେ କଣ ହେବ?",
+  "options": [
+   "ମହାଇନ୍ଦ୍ର",
+   "ମହିନ୍ଦ୍ର",
+   "ମହେନ୍ଦ୍ର",
+   "ମହେନ୍ଦ୍ରଃ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Odia Language",
+  "topic": "Samasa",
+  "q": "'ରାଜପୁତ୍ର' ଶବ୍ଦରେ କେଉଁ ସମାସ ଅଛି?",
+  "options": [
+   "ଦ୍ୱନ୍ଦ୍ୱ",
+   "କର୍ମଧାରୟ",
+   "ଷଷ୍ଠୀ ତତ୍‌ପୁରୁଷ",
+   "ବହୁବ୍ରୀହି"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "Odia Language",
+  "topic": "Samasa",
+  "q": "'ମାତାପିତା' ଶବ୍ଦରେ କେଉଁ ସମାସ ଅଛି?",
+  "options": [
+   "ତତ୍‌ପୁରୁଷ",
+   "ବହୁବ୍ରୀହି",
+   "ଅବ୍ୟୟୀଭାବ",
+   "ଦ୍ୱନ୍ଦ୍ୱ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "Odia Language",
+  "topic": "Samasa",
+  "q": "'ନୀଳକଣ୍ଠ' ଶବ୍ଦରେ କେଉଁ ସମାସ ଅଛି?",
+  "options": [
+   "ଦ୍ୱନ୍ଦ୍ୱ",
+   "ବହୁବ୍ରୀହି",
+   "ଦ୍ୱିଗୁ",
+   "କର୍ମଧାରୟ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 13,
+  "subject": "Odia Language",
+  "topic": "Spelling (Banana)",
+  "q": "'ବିଦ୍ୟାଳୟ' ଶବ୍ଦର କେଉଁଟି ଶୁଦ୍ଧ ବନାନ?",
+  "options": [
+   "ବିଦ୍ୟାଲୟ",
+   "ବିଧ୍ୟାଳୟ",
+   "ବିଦ୍ୟାଳୟ",
+   "ବିଦ୍ୟାଲୟଃ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "Odia Language",
+  "topic": "Spelling (Banana)",
+  "q": "'ପରୀକ୍ଷା' ଶବ୍ଦର କେଉଁଟି ଶୁଦ୍ଧ ବନାନ?",
+  "options": [
+   "ପରୀକ୍ଷା",
+   "ପରିକ୍ଷା",
+   "ପରୀଖ୍ୟା",
+   "ପରିଖା"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 15,
+  "subject": "Odia Language",
+  "topic": "One Word Substitution",
+  "q": "'ଯିଏ ସବୁ ବିଷୟ ଜାଣେ' — ଏକ ଶବ୍ଦରେ କଣ?",
+  "options": [
+   "ଅଳ୍ପଜ୍ଞ",
+   "ବିଦ୍ୱାନ",
+   "ପଣ୍ଡିତ",
+   "ସର୍ବଜ୍ଞ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Odia Language",
+  "topic": "Odia Literature",
+  "q": "ଓଡ଼ିଆ ଉପନ୍ୟାସର ଜନକ 'ବ୍ୟାସକବି' କିଏ?",
+  "options": [
+   "ଗୋପବନ୍ଧୁ ଦାସ",
+   "ଫକୀର ମୋହନ ସେନାପତି",
+   "ସାରଳା ଦାସ",
+   "ରାଧାନାଥ ରାୟ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Odia Language",
+  "topic": "Odia Literature",
+  "q": "ଓଡ଼ିଆ ମହାଭାରତର ରଚୟିତା କିଏ?",
+  "options": [
+   "ସାରଳା ଦାସ",
+   "ଫକୀର ମୋହନ ସେନାପତି",
+   "ଜଗନ୍ନାଥ ଦାସ",
+   "ବଳରାମ ଦାସ"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Odia Language",
+  "topic": "Bibhakti (Case)",
+  "q": "'ରାମ ଘରକୁ ଗଲା' — ଏଥିରେ 'ଘରକୁ' କେଉଁ ବିଭକ୍ତି?",
+  "options": [
+   "ଦ୍ୱିତୀୟା ବିଭକ୍ତି",
+   "ପ୍ରଥମା ବିଭକ୍ତି",
+   "ତୃତୀୟା ବିଭକ୍ତି",
+   "ଷଷ୍ଠୀ ବିଭକ୍ତି"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Odia Language",
+  "topic": "Proverbs (Prabada)",
+  "q": "ପ୍ରବାଦଟି ପୂରଣ କରନ୍ତୁ: 'ଅତି ଲୋଭ ____, ଅତି ପାପ ମୃତ୍ୟୁ'",
+  "options": [
+   "ଧନ",
+   "ସୁଖ",
+   "ଲାଭ",
+   "ପାପ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 20,
+  "subject": "Odia Language",
+  "topic": "Gender (Linga)",
+  "q": "'ଶିକ୍ଷକ' ଶବ୍ଦର ସ୍ତ୍ରୀଲିଙ୍ଗ ରୂପ କଣ?",
+  "options": [
+   "ଶିକ୍ଷିକା",
+   "ଶିକ୍ଷକୀ",
+   "ଶିକ୍ଷୟିତ୍ରୀ",
+   "ଶିକ୍ଷାୟତ୍ରୀ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'BRAVE'.",
+  "options": [
+   "Cowardly",
+   "Timid",
+   "Courageous",
+   "Weak"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 22,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'ANCIENT'.",
+  "options": [
+   "Old",
+   "Antique",
+   "Modern",
+   "Primitive"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'RAPID'.",
+  "options": [
+   "Swift",
+   "Slow",
+   "Steady",
+   "Calm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'VICTORY'.",
+  "options": [
+   "Triumph",
+   "Success",
+   "Glory",
+   "Defeat"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "A person who speaks many languages is called a:",
+  "options": [
+   "Linguist teacher",
+   "Orator",
+   "Bilingual",
+   "Polyglot"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "Government by the people is called:",
+  "options": [
+   "Monarchy",
+   "Dictatorship",
+   "Democracy",
+   "Aristocracy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "He has been suffering from fever ___ Monday.",
+  "options": [
+   "for",
+   "from",
+   "since",
+   "by"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "She is very good ___ mathematics.",
+  "options": [
+   "in",
+   "on",
+   "for",
+   "at"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word meaning 'an incident or event'.",
+  "options": [
+   "Occurrance",
+   "Occurrence",
+   "Ocurrence",
+   "Occurance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word meaning 'a group of people appointed for a purpose'.",
+  "options": [
+   "Comittee",
+   "Committee",
+   "Commitee",
+   "Committe"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 31,
+  "subject": "English Language",
+  "topic": "Voice",
+  "q": "Choose the correct passive voice: 'The police caught the thief.'",
+  "options": [
+   "The thief is caught by the police.",
+   "The thief has caught by the police.",
+   "The thief was being catch by the police.",
+   "The thief was caught by the police."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 32,
+  "subject": "English Language",
+  "topic": "Voice",
+  "q": "Choose the correct active voice: 'The letter was written by Ravi.'",
+  "options": [
+   "Ravi writes the letter.",
+   "Ravi wrote the letter.",
+   "Ravi has write the letter.",
+   "Ravi was writing by the letter."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "English Language",
+  "topic": "Narration",
+  "q": "Choose the correct indirect speech: He said, \"I am busy.\"",
+  "options": [
+   "He said that he was busy.",
+   "He said that he is busy.",
+   "He said that I am busy.",
+   "He told that he had busy."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "English Language",
+  "topic": "Articles",
+  "q": "He is ___ honest man.",
+  "options": [
+   "a",
+   "the",
+   "no article",
+   "an"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "English Language",
+  "topic": "Vocabulary",
+  "q": "What is the plural of 'Child'?",
+  "options": [
+   "Childs",
+   "Children",
+   "Childes",
+   "Childrens"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "The idiom 'to bite the dust' means:",
+  "options": [
+   "To fail",
+   "To eat quickly",
+   "To work hard",
+   "To hide underground"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 37,
+  "subject": "English Language",
+  "topic": "Subject-Verb Agreement",
+  "q": "Neither the teacher nor the students ___ present in the class.",
+  "options": [
+   "were",
+   "was",
+   "is",
+   "has been"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "He died ___ cancer.",
+  "options": [
+   "from",
+   "of",
+   "by",
+   "with"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "A place where birds are kept is called an:",
+  "options": [
+   "Aviary",
+   "Apiary",
+   "Aquarium",
+   "Stable"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'TRANSPARENT'.",
+  "options": [
+   "Clear",
+   "Opaque",
+   "Obvious",
+   "Fragile"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "What is the capital of Odisha?",
+  "options": [
+   "Cuttack",
+   "Puri",
+   "Bhubaneswar",
+   "Sambalpur"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 42,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "Who was the first Chief Minister of Odisha after Independence?",
+  "options": [
+   "Biju Patnaik",
+   "Nabakrushna Choudhury",
+   "Biswanath Das",
+   "Harekrushna Mahatab"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "The Sun Temple at Konark was built by:",
+  "options": [
+   "Anangabhima Deva",
+   "Narasimhadeva I",
+   "Kapilendra Deva",
+   "Langula Narasingha Deva"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "Chilika Lake is famous as India's largest:",
+  "options": [
+   "Brackish water lagoon",
+   "Freshwater lake",
+   "Salt lake",
+   "Artificial reservoir"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "General Knowledge",
+  "topic": "Indian Polity",
+  "q": "The President of India is elected by:",
+  "options": [
+   "An electoral college of MPs and MLAs",
+   "All citizens directly",
+   "Members of the Lok Sabha only",
+   "State Governors"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "General Knowledge",
+  "topic": "Indian Polity",
+  "q": "Fundamental Rights are given in which Part of the Indian Constitution?",
+  "options": [
+   "Part II",
+   "Part III",
+   "Part IV",
+   "Part V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "General Knowledge",
+  "topic": "Indian History",
+  "q": "Who was the first President of independent India?",
+  "options": [
+   "Dr. S. Radhakrishnan",
+   "Jawaharlal Nehru",
+   "Dr. Rajendra Prasad",
+   "Sardar Vallabhbhai Patel"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "General Knowledge",
+  "topic": "Indian Economy",
+  "q": "The Reserve Bank of India was established in the year:",
+  "options": [
+   "1947",
+   "1950",
+   "1921",
+   "1935"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "The Hirakud Dam is built across which river?",
+  "options": [
+   "Brahmani",
+   "Baitarani",
+   "Subarnarekha",
+   "Mahanadi"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "General Knowledge",
+  "topic": "General Science",
+  "q": "Which is the national animal of India?",
+  "options": [
+   "Asiatic Lion",
+   "Bengal Tiger",
+   "Indian Elephant",
+   "One-horned Rhinoceros"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "General Knowledge",
+  "topic": "Indian Culture",
+  "q": "Who wrote the National Anthem 'Jana Gana Mana'?",
+  "options": [
+   "Bankim Chandra Chatterjee",
+   "Sarojini Naidu",
+   "Rabindranath Tagore",
+   "Subhas Chandra Bose"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "Utkal Divas (Odisha Day) is celebrated on:",
+  "options": [
+   "15 August",
+   "1 April",
+   "26 January",
+   "2 October"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 53,
+  "subject": "General Knowledge",
+  "topic": "Indian History",
+  "q": "The Battle of Plassey was fought in the year:",
+  "options": [
+   "1764",
+   "1772",
+   "1782",
+   "1757"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 54,
+  "subject": "General Knowledge",
+  "topic": "Sports",
+  "q": "Who was the first Indian woman to win an Olympic medal?",
+  "options": [
+   "P. T. Usha",
+   "Mary Kom",
+   "Saina Nehwal",
+   "Karnam Malleswari"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "General Knowledge",
+  "topic": "World GK",
+  "q": "The headquarters of UNESCO is located in:",
+  "options": [
+   "New York",
+   "Geneva",
+   "Rome",
+   "Paris"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 56,
+  "subject": "General Knowledge",
+  "topic": "General Science",
+  "q": "Night blindness is caused by the deficiency of:",
+  "options": [
+   "Vitamin C",
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin B12"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "General Knowledge",
+  "topic": "General Science",
+  "q": "Which gas is filled in balloons to make them float?",
+  "options": [
+   "Oxygen",
+   "Helium",
+   "Carbon dioxide",
+   "Nitrogen"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "General Knowledge",
+  "topic": "Indian Geography",
+  "q": "Which is the longest river of India?",
+  "options": [
+   "Godavari",
+   "Yamuna",
+   "Ganga",
+   "Brahmaputra"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "The famous Jagannath Temple is located in:",
+  "options": [
+   "Bhubaneswar",
+   "Konark",
+   "Puri",
+   "Cuttack"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "General Knowledge",
+  "topic": "Odisha GK",
+  "q": "Who is popularly known as 'Utkalmani'?",
+  "options": [
+   "Madhusudan Rao",
+   "Gopabandhu Das",
+   "Fakir Mohan Senapati",
+   "Harekrushna Mahatab"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Percentage",
+  "q": "What is 25% of 640?",
+  "options": [
+   "160",
+   "140",
+   "180",
+   "120"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Average",
+  "q": "The average of 12, 18, 24 and 30 is:",
+  "options": [
+   "20",
+   "22",
+   "21",
+   "24"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 63,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Speed, Time and Distance",
+  "q": "A train travels 60 km in 45 minutes. Its speed is:",
+  "options": [
+   "60 km/h",
+   "75 km/h",
+   "90 km/h",
+   "80 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Simple Interest",
+  "q": "The simple interest on Rs. 5,000 at 6% per annum for 2 years is:",
+  "options": [
+   "Rs. 300",
+   "Rs. 500",
+   "Rs. 660",
+   "Rs. 600"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 65,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Profit and Loss",
+  "q": "An article bought for Rs. 800 is sold for Rs. 920. The profit percent is:",
+  "options": [
+   "15%",
+   "12%",
+   "20%",
+   "10%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "HCF and LCM",
+  "q": "The HCF of 24 and 36 is:",
+  "options": [
+   "6",
+   "12",
+   "18",
+   "72"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "HCF and LCM",
+  "q": "The LCM of 8 and 12 is:",
+  "options": [
+   "48",
+   "24",
+   "96",
+   "16"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Time and Work",
+  "q": "5 workers can complete a work in 12 days. In how many days can 10 workers complete the same work?",
+  "options": [
+   "24 days",
+   "8 days",
+   "6 days",
+   "10 days"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Ratio and Proportion",
+  "q": "Two numbers are in the ratio 3 : 5 and their sum is 40. The larger number is:",
+  "options": [
+   "15",
+   "20",
+   "25",
+   "30"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Mensuration",
+  "q": "The perimeter of a square of side 15 cm is:",
+  "options": [
+   "45 cm",
+   "60 cm",
+   "225 cm",
+   "75 cm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Percentage",
+  "q": "15% of a number is 45. The number is:",
+  "options": [
+   "300",
+   "150",
+   "450",
+   "225"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Unitary Method",
+  "q": "If 8 pens cost Rs. 120, the cost of 15 pens is:",
+  "options": [
+   "Rs. 225",
+   "Rs. 200",
+   "Rs. 240",
+   "Rs. 180"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Mensuration",
+  "q": "The area of a rectangle 12 m long and 9 m broad is:",
+  "options": [
+   "108 sq. m",
+   "96 sq. m",
+   "42 sq. m",
+   "118 sq. m"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next number: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "42",
+   "36",
+   "40",
+   "44"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next number: 5, 10, 20, 40, ?",
+  "options": [
+   "60",
+   "70",
+   "100",
+   "80"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: Apple, Mango, Banana, Potato",
+  "options": [
+   "Apple",
+   "Mango",
+   "Banana",
+   "Potato"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If CAT is coded as 24 (sum of letter positions), how is DOG coded?",
+  "options": [
+   "24",
+   "26",
+   "25",
+   "28"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 78,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If A = 1, B = 2, C = 3 and so on, the code for BAD is:",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Blood Relations",
+  "q": "A is the brother of B. B is the mother of C. How is A related to C?",
+  "options": [
+   "Maternal uncle",
+   "Paternal uncle",
+   "Grandfather",
+   "Brother"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 80,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Direction Sense",
+  "q": "A man faces East and turns to his left. Which direction does he face now?",
+  "options": [
+   "South",
+   "West",
+   "North",
+   "East"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 81,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Letter Series",
+  "q": "Find the next letter: A, C, F, J, O, ?",
+  "options": [
+   "T",
+   "U",
+   "S",
+   "V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Calendar",
+  "q": "If yesterday was Friday, the day after tomorrow will be:",
+  "options": [
+   "Sunday",
+   "Tuesday",
+   "Monday",
+   "Saturday"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Syllogism",
+  "q": "Statements: All pens are books. All books are chairs. Which conclusion follows?",
+  "options": [
+   "All chairs are pens.",
+   "Some books are not chairs.",
+   "No pen is a chair.",
+   "All pens are chairs."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 84,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next number: 121, 144, 169, 196, ?",
+  "options": [
+   "216",
+   "221",
+   "256",
+   "225"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Quantitative Aptitude and Reasoning",
+  "topic": "Analogy",
+  "q": "Book : Pages :: Wall : ?",
+  "options": [
+   "Roof",
+   "Door",
+   "Bricks",
+   "Window"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 86,
+  "subject": "Basic Computer Literacy",
+  "topic": "Computer Fundamentals",
+  "q": "The full form of CPU is:",
+  "options": [
+   "Central Processing Unit",
+   "Central Program Unit",
+   "Computer Processing Unit",
+   "Central Peripheral Unit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "Basic Computer Literacy",
+  "topic": "Computer Fundamentals",
+  "q": "Which of the following is an input device?",
+  "options": [
+   "Monitor",
+   "Printer",
+   "Speaker",
+   "Keyboard"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 88,
+  "subject": "Basic Computer Literacy",
+  "topic": "Memory",
+  "q": "The full form of RAM is:",
+  "options": [
+   "Random Access Memory",
+   "Read Access Memory",
+   "Rapid Access Machine",
+   "Random Allotment Memory"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "Basic Computer Literacy",
+  "topic": "Memory",
+  "q": "1 KB is equal to:",
+  "options": [
+   "1000 bytes",
+   "512 bytes",
+   "1024 bytes",
+   "2048 bytes"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "Basic Computer Literacy",
+  "topic": "Software",
+  "q": "Which of the following is an operating system?",
+  "options": [
+   "Windows",
+   "MS Word",
+   "MS Excel",
+   "Tally"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 91,
+  "subject": "Basic Computer Literacy",
+  "topic": "Shortcuts",
+  "q": "The keyboard shortcut for copying selected text is:",
+  "options": [
+   "Ctrl + C",
+   "Ctrl + V",
+   "Ctrl + X",
+   "Ctrl + P"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "Basic Computer Literacy",
+  "topic": "Computer Fundamentals",
+  "q": "Which part of the computer is called its 'brain'?",
+  "options": [
+   "Hard disk",
+   "CPU",
+   "Monitor",
+   "RAM"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "Basic Computer Literacy",
+  "topic": "Computer Fundamentals",
+  "q": "Which of the following is an output device?",
+  "options": [
+   "Keyboard",
+   "Mouse",
+   "Monitor",
+   "Scanner"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 94,
+  "subject": "Basic Computer Literacy",
+  "topic": "Computer Fundamentals",
+  "q": "The full form of USB is:",
+  "options": [
+   "Universal Serial Bus",
+   "United Serial Bus",
+   "Universal System Backup",
+   "Unique Serial Byte"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Basic Computer Literacy",
+  "topic": "Internet",
+  "q": "Which symbol must be present in every e-mail address?",
+  "options": [
+   "@",
+   "#",
+   "$",
+   "%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 96,
+  "subject": "Basic Computer Literacy",
+  "topic": "Internet",
+  "q": "The full form of WWW is:",
+  "options": [
+   "World Web Window",
+   "World Wide Web",
+   "Wide World Web",
+   "Web World Wide"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "Basic Computer Literacy",
+  "topic": "Memory",
+  "q": "Which of the following stores data permanently?",
+  "options": [
+   "RAM",
+   "Hard disk",
+   "Cache memory",
+   "Register"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "Basic Computer Literacy",
+  "topic": "Number System",
+  "q": "The binary equivalent of decimal number 5 is:",
+  "options": [
+   "110",
+   "100",
+   "111",
+   "101"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 99,
+  "subject": "Basic Computer Literacy",
+  "topic": "Software",
+  "q": "MS Word is an example of:",
+  "options": [
+   "System software",
+   "Operating system",
+   "Application software",
+   "Firmware"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Basic Computer Literacy",
+  "topic": "Memory",
+  "q": "The smallest unit of data in a computer is:",
+  "options": [
+   "Byte",
+   "Bit",
+   "Nibble",
+   "Kilobyte"
+  ],
+  "correct": 2
+ }
+]

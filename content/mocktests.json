@@ -3406,5 +3406,297 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Artisan Grade-IV ke <b>official pattern</b> ke hisaab se khud banaye hain: Trade Theory 70 · Engineering Drawing & Workshop Calculations 30 · Reasoning Ability 20 — kul 120 sawal, 120 ank, 90 minute, galat jawab par −0.25. Trade Theory trade-wise hoti hai — ye model sabse bade trade <b>Fitter (278 posts)</b> par hai; Welder, Machinist, Electrician aadi trades ke liye alag trade paper lagega. CBE ke baad qualifying Skill Test bhi hai, woh isme nahi hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "csir-cftri-technician-model-1",
+  "exam_slug": "csir-cftri-technician",
+  "kind": "model",
+  "title_en": "CSIR-CFTRI Technician (Electronics Mechanic) — Model Paper (Sample Test)",
+  "title_hi": "CSIR-CFTRI Technician (Electronics Mechanic) — मॉडल Paper (Sample Test)",
+  "crumb_en": "CSIR-CFTRI Technician",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I Mental Ability 50 · Paper-II General Awareness 25 + English 25 · Paper-III Concerned Trade (Electronics Mechanic) 50 · 150 questions · 400 marks (real marking) · 150 minutes · Real marking: Paper-I 2 marks/question, qualifying, NO negative; Paper-II & III 3 marks/question, −1 per wrong answer (practice test: 1 mark/question, −1/3 per wrong answer)",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-I Mental Ability 50 · Paper-II GA 25 + English 25 · Paper-III Trade (Electronics Mechanic) 50 · 150 सवाल · 400 अंक (असल marking) · 150 मिनट · असल marking: Paper-I प्रति सवाल 2 अंक, qualifying, कोई negative नहीं; Paper-II व III प्रति सवाल 3 अंक, −1 प्रति गलत उत्तर (practice test me: प्रति सवाल 1 अंक, −1/3 प्रति गलत उत्तर)",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/csir-cftri-technician-model-1.json",
+  "sections": [
+   [
+    "Mental Ability Test (Paper-I)",
+    50
+   ],
+   [
+    "General Awareness (Paper-II)",
+    25
+   ],
+   [
+    "English Language (Paper-II)",
+    25
+   ],
+   [
+    "Electronics Mechanic — Concerned Trade (Paper-III)",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-CFTRI Technician (1) (Advt. No. Rec.02/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. <b>Asal marking saaf-saaf:</b> Paper-I Mental Ability = 50 sawal × <b>2 ank</b> = 100 ank, ye paper sirf <b>qualifying</b> hai aur isme <b>koi negative marking NAHI</b> hai; Paper-II = General Awareness 25 × <b>3 ank</b> + English 25 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; Paper-III Concerned Trade = 50 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>. Dhyaan dein: Paper-II + Paper-III milakar <b>100 sawal / 300 ank</b> hain aur final merit sirf inhi par banti hai; <b>150 sawal / 400 ank poore exam ke kul hain</b>. <b>Practice test ki seema (imaandaari se):</b> hamara engine ek hi negative leta hai, isliye yahan har sawal 1 ank ka mana gaya hai aur negative <b>1/3</b> rakha hai — ye wahi anupaat hai jo asal exam ke Paper-II + III par lagu hota hai; <b>lekin is practice test me Paper-I ke galat jawabon par bhi 1/3 katega, jabki asal exam me Paper-I par negative hai hi nahi</b> — apna score usi hisaab se samjhein. Paper-III asal me 13 trades ke liye alag-alag hota hai — ye model sabse bade trade <b>Electronics Mechanic (7 posts)</b> par hai; baaki trades ke liye Paper-I aur Paper-II (100 sawal) bilkul yahi lagega, sirf Paper-III unke apne trade ka hoga. Trade Test (qualifying) is paper me shaamil nahi hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "odisha-police-constable-model-1",
+  "exam_slug": "odisha-police-constable",
+  "kind": "model",
+  "title_en": "Odisha Police Constable — Model Paper (Sample Test)",
+  "title_hi": "Odisha Police Constable — मॉडल Paper (Sample Test)",
+  "crumb_en": "Odisha Police Constable",
+  "paper_en": "Model paper (sample test) on the official pattern · Odia Language 20 · English Language 20 · General Knowledge 20 · Quantitative Aptitude and Reasoning 25 · Basic Computer Literacy 15 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 100 अंक · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/odisha-police-constable-model-1.json",
+  "sections": [
+   [
+    "Odia Language",
+    20
+   ],
+   [
+    "English Language",
+    20
+   ],
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "Quantitative Aptitude and Reasoning",
+    25
+   ],
+   [
+    "Basic Computer Literacy",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne OUSSSC Common Written Examination (Advt. 01-CRE-2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Odia Language 20 · English Language 20 · General Knowledge 20 · Quantitative Aptitude and Reasoning 25 · Basic Computer Literacy 15 — kul 100 sawal, 100 ank, 120 minute, galat jawab par −0.25. <b>Caveat:</b> advertisement paanch subjects ke naam deta hai lekin subject-wise sawal-ginati fix NAHI karta — upar wala 20/20/20/25/15 bantwara <b>hamara model-bantwara</b> hai, board ka ghoshit split nahi. Ye model sirf sabhi posts ke liye common Written Exam ka hai; Constable (Communication) aur Driver posts ke alag Special Papers isme shaamil nahi hain. Written ke baad PM/PET (qualifying), driving test (driver posts), medical aur DV hote hain — ve isme nahi hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "psssb-je-civil-model-1",
+  "exam_slug": "psssb-je-2026",
+  "kind": "model",
+  "title_en": "PSSSB Junior Engineer (Civil) — Model Paper (Sample Test)",
+  "title_hi": "PSSSB Junior Engineer (Civil) — मॉडल Paper (Sample Test)",
+  "crumb_en": "PSSSB Junior Engineer",
+  "paper_en": "Model paper (sample test) on the official pattern · Part A (GK & Current Affairs, Punjab History & Culture, Reasoning, Punjabi, English, ICT) 40 · Part B Civil Engineering 80 · 120 questions · 120 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Part A 40 + Part B Civil Engineering 80 · 120 सवाल · 120 अंक · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/psssb-je-civil-model-1.json",
+  "sections": [
+   [
+    "Part A — General Knowledge and Current Affairs",
+    10
+   ],
+   [
+    "Part A — Punjab History and Culture",
+    5
+   ],
+   [
+    "Part A — Logical Reasoning and Mental Ability",
+    10
+   ],
+   [
+    "Part A — Punjabi",
+    5
+   ],
+   [
+    "Part A — English",
+    5
+   ],
+   [
+    "Part A — ICT",
+    5
+   ],
+   [
+    "Part B — Civil Engineering (Surveying)",
+    10
+   ],
+   [
+    "Part B — Civil Engineering (Building Materials)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Building Construction)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Soil Mechanics)",
+    6
+   ],
+   [
+    "Part B — Civil Engineering (Fluid Mechanics and Hydraulics)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Irrigation Engineering and Hydrology)",
+    6
+   ],
+   [
+    "Part B — Civil Engineering (Highway Engineering)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Environmental Engineering)",
+    6
+   ],
+   [
+    "Part B — Civil Engineering (Estimation and Costing)",
+    6
+   ],
+   [
+    "Part B — Civil Engineering (RCC and Steel Structures)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Strength of Materials and Applied Mechanics)",
+    6
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne PSSSB Junior Engineer (Advt. 07/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Part A 40 + Part B 80 — kul 120 sawal, 120 ank, 120 minute, galat jawab par −0.25. Ye paper sirf <b>Civil branch</b> (228 posts, sabse bada group) ke liye hai; Electrical (32) aur Mechanical (2) candidates ka Part B alag hoga — Part A teeno branches ke liye common hai. <b>Caveat:</b> Part A ke andar ka vishay-bantwara (GK & Current Affairs 10 · Punjab History & Culture 5 · Logical Reasoning & Mental Ability 10 · Punjabi 5 · English 5 · ICT 5) board ke syllabus ke approximate weightage par aadharit <b>hamara model-bantwara</b> hai; pakka ghoshit split sirf Part A 40 / Part B 80 ka hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "odisha-ssb-lab-assistant-physics-model-1",
+  "exam_slug": "odisha-ssb-lab-assistant-storekeeper",
+  "kind": "model",
+  "title_en": "Odisha SSB Lab Assistant-cum-Storekeeper (Physics) — Model Paper (Sample Test)",
+  "title_hi": "Odisha SSB Lab Assistant-cum-Storekeeper (Physics) — मॉडल Paper (Sample Test)",
+  "crumb_en": "Odisha SSB Lab Assistant",
+  "paper_en": "Model paper (sample test) on the official pattern · Physics (B.Sc. Honours level) 100 · 100 questions · 150 marks (real marking) · 120 minutes · Real marking: +1.5 per question, −0.5 per wrong answer (practice test: 1 mark/question, −1/3 per wrong answer)",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Physics 100 सवाल · 150 अंक (असल marking) · 120 मिनट · असल marking: प्रति सवाल +1.5 अंक, गलत उत्तर पर −0.5 (practice test me: प्रति सवाल 1 अंक, −1/3 प्रति गलत उत्तर)",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/odisha-ssb-lab-assistant-physics-model-1.json",
+  "sections": [
+   [
+    "Mechanics and Properties of Matter",
+    14
+   ],
+   [
+    "Thermodynamics and Statistical Mechanics",
+    10
+   ],
+   [
+    "Optics",
+    12
+   ],
+   [
+    "Electricity and Magnetism",
+    14
+   ],
+   [
+    "Electronics",
+    12
+   ],
+   [
+    "Modern Physics",
+    14
+   ],
+   [
+    "Waves and Oscillations",
+    8
+   ],
+   [
+    "Laboratory Practice and Instruments",
+    16
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSB Odisha Lab Assistant-cum-Storekeeper (Advt. 04/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. <b>Asal marking saaf:</b> har sawal <b>+1.5 ank</b> ka hai, galat jawab par <b>−0.5</b> katega — kul <b>100 sawal / 150 ank</b>, 120 minute; qualifying marks UR 40%, SC/ST/SEBC/PwD 30%. Is practice test me har sawal 1 ank ka mana gaya hai aur negative <b>1/3</b> rakha hai — ye wahi anupaat (0.5/1.5) hai jo asal exam me hai. Selection sirf isi written test par hai, koi interview nahi. Ye paper sirf <b>Physics subject</b> (109 posts, sabse bada group) ke liye hai; baaki 10 subjects (Chemistry, Botany, Zoology aadi) ke paper alag honge. Subject ke andar ka unit-bantwara <b>hamara model-bantwara</b> hai — board ne unit-wise sawal-ginati ghoshit nahi ki, sirf kul 100 sawal / 150 ank ghoshit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cwc-recruitment-model-1",
+  "exam_slug": "cwc-recruitment",
+  "kind": "model",
+  "title_en": "CWC Junior Executive (General) — Model Paper (Sample Test)",
+  "title_hi": "CWC Junior Executive (General) — मॉडल Paper (Sample Test)",
+  "crumb_en": "CWC Recruitment",
+  "paper_en": "Model paper (sample test) on the official pattern · Reasoning and Computer Aptitude 50 · Data Analysis & Interpretation and Quantitative Aptitude 50 · General Awareness 50 · English Language 50 · 200 questions · 200 marks (objective part only) · 150 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 200 सवाल (सिर्फ objective हिस्सा) · 200 अंक · 150 मिनट · galat jawab par −0.25",
+  "minutes": 150,
+  "neg": "0.25",
+  "data": "mock/cwc-recruitment-model-1.json",
+  "sections": [
+   [
+    "Reasoning and Computer Aptitude",
+    50
+   ],
+   [
+    "Data Analysis & Interpretation and Quantitative Aptitude",
+    50
+   ],
+   [
+    "General Awareness",
+    50
+   ],
+   [
+    "English Language",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CWC (Advt. CWC/I-Manpower/DR/Rectt/2026/01) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye paper sirf <b>Junior Executive (General)</b> post (78 posts, sabse bada) ke liye hai — baaki posts (AM General/Technical/Finance/Engineering, JE Technical) ke pattern alag hain. Sections: Reasoning and Computer Aptitude 50 · Data Analysis & Interpretation and Quantitative Aptitude 50 · General Awareness 50 · English Language 50 — kul 200 sawal, 200 ank, 150 minute, galat jawab par −0.25. <b>Caveat:</b> asal paper me objective ke alawa <b>Descriptive Test (Language and Comprehension — 2 sawal, 30 ank, 30 minute)</b> bhi hota hai; wah MCQ format me nahi ban sakta, isliye ye model sirf 200 objective sawalon ka hai — descriptive hissa isme shaamil NAHI hai (poora asal exam descriptive samet 202 sawal / 230 ank / 180 minute ka hota hai). Asal exam me sections alag-alag timed hote hain; is practice test me ek hi kul timer hai. JE (General) ki selection sirf online test par hoti hai, koi interview nahi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "dsssb-sweeper-chowkidar-model-1",
+  "exam_slug": "dsssb-sweeper-chowkidar",
+  "kind": "model",
+  "title_en": "DSSSB Sweeper / Chowkidar — Model Paper (Sample Test)",
+  "title_hi": "DSSSB Sweeper / Chowkidar — मॉडल Paper (Sample Test)",
+  "crumb_en": "DSSSB Sweeper / Chowkidar",
+  "paper_en": "Model paper (sample test) on the official pattern · English 25 · Hindi 25 · General Knowledge 25 · Arithmetic 25 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 100 सवाल · 100 अंक · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/dsssb-sweeper-chowkidar-model-1.json",
+  "sections": [
+   [
+    "English",
+    25
+   ],
+   [
+    "Hindi",
+    25
+   ],
+   [
+    "General Knowledge",
+    25
+   ],
+   [
+    "Arithmetic",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne DSSSB (Advt. 05/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Dono post codes — Sweeper/Safai Karamchari (46/26, 10 posts) aur Chowkidar (47/26, 15 posts) — ka MCQ pattern ek hi hai, isliye ye ek <b>combined paper</b> hai: English 25 · Hindi 25 · General Knowledge (Current Affairs samet) 25 · Arithmetic 25 — kul 100 sawal, 100 ank, 120 minute, galat jawab par −0.25. Qualifying: UR/EWS 50%, OBC (Delhi)/SC/ST/PwBD/ESM 45%. <b>Interview (15 ank) is model paper me shaamil NAHI hai</b> — final merit MCQ + interview dono ke ankon par banti hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "wbpsc-sub-surveyor-model-1",
+  "exam_slug": "wbpsc-sub-surveyor",
+  "kind": "model",
+  "title_en": "WBPSC Sub-Surveyor (Paper-II) — Model Paper (Sample Test)",
+  "title_hi": "WBPSC Sub-Surveyor (Paper-II) — मॉडल Paper (Sample Test)",
+  "crumb_en": "WBPSC Sub-Surveyor",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-II only: English 50 · Elementary Mathematics 50 · Survey Engineering 100 · 200 questions · 200 marks · 150 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · सिर्फ Paper-II: English 50 · Elementary Mathematics 50 · Survey Engineering 100 · 200 सवाल · 200 अंक · 150 मिनट · galat jawab par −0.25",
+  "minutes": 150,
+  "neg": "0.25",
+  "data": "mock/wbpsc-sub-surveyor-model-1.json",
+  "sections": [
+   [
+    "English",
+    50
+   ],
+   [
+    "Elementary Mathematics",
+    50
+   ],
+   [
+    "Survey Engineering",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne WBPSC Sub-Surveyor (Advt. 22/2024) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model sirf <b>Paper-II</b> ka hai: English 50 · Elementary Mathematics 50 · Survey Engineering 100 — kul 200 sawal, 200 ank, 150 minute, galat jawab par −0.25. <b>Caveat:</b> bharti me <b>Paper-I (Bengali/Nepali, 50 ank, 1 ghanta)</b> bhi hai, lekin wah descriptive (conventional) type ka sirf <b>qualifying</b> paper hai (30% pass marks chahiye) — uska MCQ model nahi banta, isliye wah isme shaamil nahi hai. Final merit sirf Paper-II ke ankon par banti hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

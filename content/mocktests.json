@@ -76,5 +76,25 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne J&K Bank PO Prelims ke <b>official pattern</b> (Notification No. JKB/HR/Rectt/2026-492: English 30, Quant 35, Reasoning 35 sawal; kul 100 sawal, 100 marks, 60 minute; galat jawab par us sawal ke marks ka 1/4 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — J&K Bank apne purane papers public nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal exam me har section ka alag 20-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai aur har sawal 1 mark ka mana gaya hai."
+ },
+ {
+  "slug": "mpsc-group-c-model-1",
+  "exam_slug": "mpsc-group-c-2026",
+  "kind": "model",
+  "title_en": "MPSC Group-C Combined Prelims — Model Paper (Sample Test)",
+  "title_hi": "MPSC Group-C Combined Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "MPSC Group-C Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · General Ability Test (सामान्य क्षमता चाचणी) · History, Geography, Economics, Current Affairs, Polity, General Science, Arithmetic & Intelligence Test · 100 questions · 60 minutes · Marathi & English",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · सामान्य क्षमता चाचणी · इतिहास, भूगोल, अर्थव्यवस्था, चालू घडामोडी, राज्यशास्त्र, सामान्य विज्ञान, अंकगणित व बुद्धिमापन चाचणी · 100 सवाल · 60 मिनट · मराठी व English",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/mpsc-group-c-model-1.json",
+  "sections": [
+   [
+    "सामान्य क्षमता चाचणी (General Ability Test)",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne MPSC Group-C Combined Prelims ke <b>official pattern</b> (Commission ke official syllabus, दिनांक ९ ऑक्टोबर २०२४: ek hi paper 'सामान्य क्षमता चाचणी' — इतिहास, भूगोल, अर्थव्यवस्था, चालू घडामोडी, राज्यशास्त्र, सामान्य विज्ञान, अंकगणित व बुद्धिमापन चाचणी; kul 100 questions, 100 marks, 60 minute; galat jawab par १/४ (25%) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — MPSC ke asal papers scanned hote hain aur unse verified test abhi taiyaar nahi ho paya hai. Asal paper ki tarah sawal Marathi ke saath English me bhi diye gaye hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

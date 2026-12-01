@@ -1219,5 +1219,312 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Odisha Livelihoods Mission (OLM) bharti ke <b>official CBT pattern</b> (kul 100 MCQ, 100 marks, 90 minute, English only; galat jawab par −0.33, bina jawab par koi katauti nahi; common syllabus — Logical Reasoning, Quantitative Abilities, General Knowledge, General English — ke saath post ka domain-specific syllabus) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Official pattern section-wise sawal bantwara publish nahi karta — is test ka 20×5 bantwara (har section 20 sawal) model ka apna hai. (2) 57 alag posts ke domain syllabus alag-alag hain; is paper ka Domain section sabse bade vacancy cluster — <b>Block Manager (453) + Block Mission Manager (174)</b> — ke Rural Development / DAY-NRLM / SHG syllabus par hai. Common 80 sawal sabhi posts ke liye lagu hain, lekin Block Accountant cum MIS jaise vishesh posts ke domain hisse ko ye paper cover nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Odisha Livelihoods Mission (OLM) bharti ke <b>official CBT pattern</b> (kul 100 MCQ, 100 marks, 90 minute, English only; galat jawab par −0.33, bina jawab par koi katauti nahi; common syllabus — Logical Reasoning, Quantitative Abilities, General Knowledge, General English — ke saath post ka domain-specific syllabus) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Official pattern section-wise sawal bantwara publish nahi karta — is test ka 20×5 bantwara (har section 20 sawal) model ka apna hai. (2) 57 alag posts ke domain syllabus alag-alag hain; is paper ka Domain section sabse bade vacancy cluster — <b>Block Manager (453) + Block Mission Manager (174)</b> — ke Rural Development / DAY-NRLM / SHG syllabus par hai. Common 80 sawal sabhi posts ke liye lagu hain, lekin Block Accountant cum MIS jaise vishesh posts ke domain hisse ko ye paper cover nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-diet-lecturer-model-1",
+  "exam_slug": "appsc-diet-lecturer",
+  "kind": "model",
+  "title_en": "APPSC DIET Lecturer (Senior Lecturer / Lecturer, DIET & SCERT) — Model Paper (Sample Test)",
+  "title_hi": "APPSC DIET Lecturer (Senior Lecturer / Lecturer, DIET & SCERT) — मॉडल Paper (Sample Test)",
+  "crumb_en": "APPSC DIET Lecturer",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I: General Studies & Mental Ability 150 · Paper-II: Education & Pedagogy (Common Core) 150 · 300 questions · 450 marks · 300 minutes · −1/3 of the question's marks per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-I: General Studies & Mental Ability 150 · Paper-II: Education & Pedagogy (Common Core) 150 · 300 सवाल · 450 अंक · 300 मिनट · प्रति गलत उत्तर सवाल के अंकों का −1/3",
+  "minutes": 300,
+  "neg": "1/3",
+  "data": "mock/appsc-diet-lecturer-model-1.json",
+  "sections": [
+   [
+    "General Studies — Current Affairs",
+    20
+   ],
+   [
+    "General Studies — History",
+    20
+   ],
+   [
+    "General Studies — Polity & Governance",
+    20
+   ],
+   [
+    "General Studies — Geography",
+    15
+   ],
+   [
+    "General Studies — Economy",
+    15
+   ],
+   [
+    "General Studies — Science & Technology",
+    15
+   ],
+   [
+    "General Studies — Andhra Pradesh",
+    15
+   ],
+   [
+    "Mental Ability",
+    30
+   ],
+   [
+    "Education — Foundations & Policy",
+    30
+   ],
+   [
+    "Education — Psychology & Learning",
+    30
+   ],
+   [
+    "Education — Teaching-Learning & Pedagogy",
+    30
+   ],
+   [
+    "Education — Assessment & Evaluation",
+    20
+   ],
+   [
+    "Education — Research & Statistics",
+    20
+   ],
+   [
+    "Education — ICT & Teacher Education",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Senior Lecturer / Lecturer (DIET & SCERT) bharti (Notification No. 30/2026) ke <b>official pattern</b> (Paper-I: General Studies & Mental Ability 150 sawal / 150 ank / 150 minute; Paper-II: 150 sawal / 300 ank / 150 minute; kul 300 sawal, 450 ank, 300 minute; galat jawab par sawal ke ank ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal exam me Paper-II candidate ke apne <b>PG subject (concerned subject)</b> par hota hai, jo candidate ke hisaab se badalta hai (Telugu, English, Maths, Sciences, Social Studies aadi). Is model paper ka Paper-II <b>Education & Pedagogy ke common core</b> par banaya gaya hai (Foundations & Policy, Psychology & Learning, Teaching-Learning & Pedagogy, Assessment & Evaluation, Research & Statistics, ICT & Teacher Education) — kisi ek subject-specialisation ka Paper-II isme NAHI hai. (2) Paper-I aur Paper-II ke andar ka sub-section bantwara model ka apna hai — notification sirf kul ginati deta hai. (3) Asal Paper-II me har sawal 2 ank ka hota hai (isliye wahan galat jawab par −2/3 katega); is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal negative ka wahi anupaat. Ye test dono duplicate entries (APPSC DIET Lecturer aur APPSC Senior Lecturer & Lecturer DIET/SCERT) par shared hai — dono ek hi Notification 30/2026 ki bharti hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Senior Lecturer / Lecturer (DIET & SCERT) bharti (Notification No. 30/2026) ke <b>official pattern</b> (Paper-I: General Studies & Mental Ability 150 sawal / 150 ank / 150 minute; Paper-II: 150 sawal / 300 ank / 150 minute; kul 300 sawal, 450 ank, 300 minute; galat jawab par sawal ke ank ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal exam me Paper-II candidate ke apne <b>PG subject (concerned subject)</b> par hota hai, jo candidate ke hisaab se badalta hai (Telugu, English, Maths, Sciences, Social Studies aadi). Is model paper ka Paper-II <b>Education & Pedagogy ke common core</b> par banaya gaya hai (Foundations & Policy, Psychology & Learning, Teaching-Learning & Pedagogy, Assessment & Evaluation, Research & Statistics, ICT & Teacher Education) — kisi ek subject-specialisation ka Paper-II isme NAHI hai. (2) Paper-I aur Paper-II ke andar ka sub-section bantwara model ka apna hai — notification sirf kul ginati deta hai. (3) Asal Paper-II me har sawal 2 ank ka hota hai (isliye wahan galat jawab par −2/3 katega); is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal negative ka wahi anupaat. Ye test dono duplicate entries (APPSC DIET Lecturer aur APPSC Senior Lecturer & Lecturer DIET/SCERT) par shared hai — dono ek hi Notification 30/2026 ki bharti hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-forensic-ad-model-1",
+  "exam_slug": "appsc-assistant-director-forensic-2026",
+  "kind": "model",
+  "title_en": "APPSC Assistant Director (Forensic Science) Paper-I — Model Paper (Sample Test)",
+  "title_hi": "APPSC Assistant Director (Forensic Science) Paper-I — मॉडल Paper (Sample Test)",
+  "crumb_en": "APPSC Asst Director (Forensic) Paper-I",
+  "paper_en": "Model paper (sample test) — Paper-I only · General Studies & Mental Ability · 150 questions · 150 marks · 150 minutes · −1/3 per wrong answer",
+  "paper_hi": "Model paper (sample test) — sirf Paper-I · General Studies & Mental Ability · 150 सवाल · 150 अंक · 150 मिनट · −1/3 प्रति गलत उत्तर",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/appsc-forensic-ad-model-1.json",
+  "sections": [
+   [
+    "Indian History",
+    20
+   ],
+   [
+    "Geography",
+    20
+   ],
+   [
+    "Indian Polity & Governance",
+    20
+   ],
+   [
+    "Indian Economy",
+    15
+   ],
+   [
+    "General Science & Technology",
+    15
+   ],
+   [
+    "Environment & Disaster Management",
+    10
+   ],
+   [
+    "Andhra Pradesh Special",
+    10
+   ],
+   [
+    "Current Affairs",
+    10
+   ],
+   [
+    "Mental Ability",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Director (Forensic Science Service) bharti (Notification No. 38/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein: ye model SIRF Paper-I (General Studies & Mental Ability — 150 sawal, 150 ank, 150 minute; galat jawab par 1/3 negative) ka hai</b>, jo chaaron post codes ke liye common hai. <b>Paper-II isme shaamil NAHI hai</b> — Paper-II post-specific hota hai (Forensic Engineering, Physics, Chemistry, Biology — har subject ke liye alag) aur uske liye alag model lagega. Paper-I ke andar ka subject-bantwara (History 20, Geography 20, Polity 20, Economy 15, Science & Technology 15, Environment & Disaster Management 10, Andhra Pradesh Special 10, Current Affairs 10, Mental Ability 30) model ka apna hai — notification sirf Paper-I ki kul ginati deta hai. Paper-I ke baad qualifying Computer Proficiency Test (CPT) bhi hota hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Director (Forensic Science Service) bharti (Notification No. 38/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein: ye model SIRF Paper-I (General Studies & Mental Ability — 150 sawal, 150 ank, 150 minute; galat jawab par 1/3 negative) ka hai</b>, jo chaaron post codes ke liye common hai. <b>Paper-II isme shaamil NAHI hai</b> — Paper-II post-specific hota hai (Forensic Engineering, Physics, Chemistry, Biology — har subject ke liye alag) aur uske liye alag model lagega. Paper-I ke andar ka subject-bantwara (History 20, Geography 20, Polity 20, Economy 15, Science & Technology 15, Environment & Disaster Management 10, Andhra Pradesh Special 10, Current Affairs 10, Mental Ability 30) model ka apna hai — notification sirf Paper-I ki kul ginati deta hai. Paper-I ke baad qualifying Computer Proficiency Test (CPT) bhi hota hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "aau-atma-model-1",
+  "exam_slug": "aau-atma-recruitment-2026",
+  "kind": "model",
+  "title_en": "AAU ATMA (BTM / ATM, Assam) — Model Paper (Sample Test)",
+  "title_hi": "AAU ATMA (BTM / ATM, असम) — मॉडल Paper (Sample Test)",
+  "crumb_en": "AAU ATMA (Assam)",
+  "paper_en": "Model paper (sample test) on the official pattern · Quantitative Aptitude 15 · Reasoning 15 · General Awareness & Current Affairs 15 · General English 10 · Computer Knowledge 10 · General Agriculture 35 · 100 questions · 100 marks · 180 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Quantitative Aptitude 15 · Reasoning 15 · General Awareness & Current Affairs 15 · General English 10 · Computer Knowledge 10 · General Agriculture 35 · 100 सवाल · 100 अंक · 180 मिनट · कोई negative marking नहीं",
+  "minutes": 180,
+  "neg": "0",
+  "data": "mock/aau-atma-model-1.json",
+  "sections": [
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "Reasoning",
+    15
+   ],
+   [
+    "General Awareness & Current Affairs",
+    15
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "Computer Knowledge",
+    10
+   ],
+   [
+    "General Agriculture",
+    35
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Agricultural University (AAU), Jorhat ki CSS-ATMA bharti (Advertisement No. 05/2026, Directorate of Agriculture, Assam) ke <b>official pattern</b> (100 objective sawal, 100 ank, 180 minute, OMR-based; koi negative marking nahi) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sabse bade group <b>BTM (Block Technology Manager, 33) + ATM (Assistant Technology Manager, 257) = 290/310 posts</b> ke liye hai — in dono posts ka syllabus notification me ek hi hai. Deputy Project Director, Accountant-cum-Clerk aur Computer Programmer ke syllabus alag hain — un par ye paper lagu nahi. (2) Notification sirf vishay (subjects) deta hai, prati-vishay sawal ginati nahi — is test ka section-bantwara (Quantitative Aptitude 15, Reasoning 15, General Awareness & Current Affairs 15, General English 10, Computer Knowledge 10, General Agriculture 35) model ka apna hai; General Agriculture ko sabse zyada wazan isliye diya gaya hai ki ATM/BTM ka core kaam agriculture extension hai. (3) Asal test OMR par hota hai; ye practice test online format me hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Agricultural University (AAU), Jorhat ki CSS-ATMA bharti (Advertisement No. 05/2026, Directorate of Agriculture, Assam) ke <b>official pattern</b> (100 objective sawal, 100 ank, 180 minute, OMR-based; koi negative marking nahi) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sabse bade group <b>BTM (Block Technology Manager, 33) + ATM (Assistant Technology Manager, 257) = 290/310 posts</b> ke liye hai — in dono posts ka syllabus notification me ek hi hai. Deputy Project Director, Accountant-cum-Clerk aur Computer Programmer ke syllabus alag hain — un par ye paper lagu nahi. (2) Notification sirf vishay (subjects) deta hai, prati-vishay sawal ginati nahi — is test ka section-bantwara (Quantitative Aptitude 15, Reasoning 15, General Awareness & Current Affairs 15, General English 10, Computer Knowledge 10, General Agriculture 35) model ka apna hai; General Agriculture ko sabse zyada wazan isliye diya gaya hai ki ATM/BTM ka core kaam agriculture extension hai. (3) Asal test OMR par hota hai; ye practice test online format me hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cg-police-narayanpur-model-1",
+  "exam_slug": "cg-police-narayanpur-bastar-fighter-2026",
+  "kind": "model",
+  "title_en": "CG Police Narayanpur Bastar Fighter Constable — Model Paper (Sample Test)",
+  "title_hi": "CG Police नारायणपुर बस्तर फाइटर कांस्टेबल — मॉडल Paper (Sample Test)",
+  "crumb_en": "CG Bastar Fighter (Narayanpur)",
+  "paper_en": "Model paper (sample test) on the Bastar Fighter pattern · General Knowledge 15 · Local Knowledge — Bastar & Narayanpur 15 · Reasoning & Analytical Ability 10 · Arithmetic 10 · 50 questions · 50 marks · 60 minutes",
+  "paper_hi": "Bastar Fighter pattern par bana model paper (sample test) · General Knowledge 15 · Local Knowledge — Bastar & Narayanpur 15 · Reasoning & Analytical Ability 10 · Arithmetic 10 · 50 सवाल · 50 अंक · 60 मिनट",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/cg-police-narayanpur-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "Local Knowledge — Bastar & Narayanpur",
+    15
+   ],
+   [
+    "Reasoning & Analytical Ability",
+    10
+   ],
+   [
+    "Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "oil-india-executive-model-1",
+  "exam_slug": "oil-india-executive",
+  "kind": "model",
+  "title_en": "Oil India Executive — Model Paper (Sample Test)",
+  "title_hi": "Oil India Executive — मॉडल Paper (Sample Test)",
+  "crumb_en": "Oil India Executive",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · Section-I: General English 15 · Reasoning 15 · Numerical Aptitude 10 · Section-II: Mechanical Engineering 60 · 100 questions · 100 marks · 90 minutes · Negative marking not stated in the official notification (model: none)",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · Section-I: General English 15 · Reasoning 15 · Numerical Aptitude 10 · Section-II: Mechanical Engineering 60 · 100 सवाल · 100 अंक · 90 मिनट · Negative marking official notification me stated नहीं (model me: कोई नहीं)",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/oil-india-executive-model-1.json",
+  "sections": [
+   [
+    "General English",
+    15
+   ],
+   [
+    "Reasoning",
+    15
+   ],
+   [
+    "Numerical Aptitude",
+    10
+   ],
+   [
+    "Mechanical Engineering (Discipline)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Oil India Limited ki Executive bharti (Advt. No. HRAQ/REC-EX-B/2026-03) ke <b>official CBT pattern</b> (Section-I: General English, Reasoning & Numerical Aptitude — 40 ank; Section-II: Subject Knowledge — 60 ank; kul 100 sawal, 100 ank, 90 minute; qualifying 50% UR/OBC/EWS, 40% SC/ST/PwBD) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Imaandaari se khaas note — negative marking:</b> Oil India ke official notification / syllabus me <b>negative marking ka koi ullekh hi nahi hai</b>, isliye is model me negative marking <b>0</b> rakhi gayi hai. Asal exam me board ka niyam isse alag ho sakta hai — candidate asal notification dhyaan se padhe. <b>Dhyaan dein:</b> (1) Section-II sirf <b>Mechanical Engineering (ME-02)</b> ke liye hai — ye sabse bada post-group hai (32 posts me se 14); baaki post codes (CH-01, PE-03, AC-04, HO-05, CS-06) ke Section-II alag honge, unke liye is paper ka sirf Section-I (40 sawal) common hai. (2) Section-I ke andar ka bantwara (English 15, Reasoning 15, Numerical 10) model ka apna hai — official pattern sirf kul 40 ank deta hai. (3) Grade A posts (HO-05, CS-06) par CBT ke baad qualifying Proficiency / Skill Test bhi hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Oil India Limited ki Executive bharti (Advt. No. HRAQ/REC-EX-B/2026-03) ke <b>official CBT pattern</b> (Section-I: General English, Reasoning & Numerical Aptitude — 40 ank; Section-II: Subject Knowledge — 60 ank; kul 100 sawal, 100 ank, 90 minute; qualifying 50% UR/OBC/EWS, 40% SC/ST/PwBD) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Imaandaari se khaas note — negative marking:</b> Oil India ke official notification / syllabus me <b>negative marking ka koi ullekh hi nahi hai</b>, isliye is model me negative marking <b>0</b> rakhi gayi hai. Asal exam me board ka niyam isse alag ho sakta hai — candidate asal notification dhyaan se padhe. <b>Dhyaan dein:</b> (1) Section-II sirf <b>Mechanical Engineering (ME-02)</b> ke liye hai — ye sabse bada post-group hai (32 posts me se 14); baaki post codes (CH-01, PE-03, AC-04, HO-05, CS-06) ke Section-II alag honge, unke liye is paper ka sirf Section-I (40 sawal) common hai. (2) Section-I ke andar ka bantwara (English 15, Reasoning 15, Numerical 10) model ka apna hai — official pattern sirf kul 40 ank deta hai. (3) Grade A posts (HO-05, CS-06) par CBT ke baad qualifying Proficiency / Skill Test bhi hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "pau-sanitary-inspector-model-1",
+  "exam_slug": "pau-teaching-non-teaching-2026",
+  "kind": "model",
+  "title_en": "PAU Sanitary Inspector — Model Paper (Sample Test)",
+  "title_hi": "PAU Sanitary Inspector — मॉडल Paper (Sample Test)",
+  "crumb_en": "PAU Sanitary Inspector",
+  "paper_en": "Model paper (sample test) on the official Sanitary Inspector pattern · 120 questions · 120 minutes · Real exam marking: +4 / −1 per question, 480 marks, 40% qualifying (practice test: 1 mark per question, −0.25 per wrong answer — same ratio)",
+  "paper_hi": "Official Sanitary Inspector pattern par bana model paper (sample test) · 120 सवाल · 120 मिनट · Asal exam marking: प्रति सवाल +4 / −1, कुल 480 अंक, 40% qualifying (practice test me: प्रति सवाल 1 अंक, −0.25 प्रति गलत उत्तर — वही अनुपात)",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/pau-sanitary-inspector-model-1.json",
+  "sections": [
+   [
+    "Environmental Sanitation & Public Health",
+    18
+   ],
+   [
+    "Water Supply, Treatment & Quality",
+    20
+   ],
+   [
+    "Waste Management, Sewage & Excreta Disposal",
+    20
+   ],
+   [
+    "Communicable Diseases, Immunization & Epidemiology",
+    22
+   ],
+   [
+    "Food Sanitation, Housing & Occupational Health",
+    20
+   ],
+   [
+    "Health Administration, Acts & Programmes",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab Agricultural University (PAU), Ludhiana ki bharti (Advertisement No. 03/2026) me <b>Sanitary Inspector (Sr. No. 14)</b> post ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Asal marking dhyaan se padhein:</b> asal exam me 120 MCQ hote hain, har sawal <b>4 ank</b> ka (kul <b>480 ank</b>), galat jawab par <b>−1</b> katega, samay 2 ghante, paper sirf English me, aur minimum qualifying <b>40%</b> hai (Punjab ke SC/BC ke liye 35%). Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−0.25</b> katega — asal marking (+4 / −1) ka wahi anupaat (1/4). <b>Dhyaan dein:</b> (1) Ye paper is panel bharti ke 15 posts me se <b>SIRF Sanitary Inspector (Sr. No. 14)</b> ke liye hai — baaki posts (Teaching/Scientist, Additional Director, Deputy Controller, Medical Officer, Packer aadi) ka selection interview / shortlisting / practical test se hai, un par ye paper lagu nahi. (2) Advertisement pattern deta hai lekin subject-wise bantwara ya vistaarit syllabus NAHI deta — is test ka subject-bantwara model ka apna hai, Sanitary Inspector diploma course ke standard syllabus par aadharit. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab Agricultural University (PAU), Ludhiana ki bharti (Advertisement No. 03/2026) me <b>Sanitary Inspector (Sr. No. 14)</b> post ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Asal marking dhyaan se padhein:</b> asal exam me 120 MCQ hote hain, har sawal <b>4 ank</b> ka (kul <b>480 ank</b>), galat jawab par <b>−1</b> katega, samay 2 ghante, paper sirf English me, aur minimum qualifying <b>40%</b> hai (Punjab ke SC/BC ke liye 35%). Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−0.25</b> katega — asal marking (+4 / −1) ka wahi anupaat (1/4). <b>Dhyaan dein:</b> (1) Ye paper is panel bharti ke 15 posts me se <b>SIRF Sanitary Inspector (Sr. No. 14)</b> ke liye hai — baaki posts (Teaching/Scientist, Additional Director, Deputy Controller, Medical Officer, Packer aadi) ka selection interview / shortlisting / practical test se hai, un par ye paper lagu nahi. (2) Advertisement pattern deta hai lekin subject-wise bantwara ya vistaarit syllabus NAHI deta — is test ka subject-bantwara model ka apna hai, Sanitary Inspector diploma course ke standard syllabus par aadharit. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "sbi-sco-data-scientist-model-1",
+  "exam_slug": "sbi-sco-data-scientist-2026",
+  "kind": "model",
+  "title_en": "SBI SCO Data Scientist (Manager / Deputy Manager) — Model Paper (Sample Test)",
+  "title_hi": "SBI SCO Data Scientist (Manager / Deputy Manager) — मॉडल Paper (Sample Test)",
+  "crumb_en": "SBI SCO Data Scientist",
+  "paper_en": "Model paper (sample test) on the official pattern · Test of Reasoning 15 · Quantitative Aptitude 15 · English Language 20 · Professional Knowledge 60 · 110 questions · 150 marks · 120 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Test of Reasoning 15 · Quantitative Aptitude 15 · English Language 20 · Professional Knowledge 60 · 110 सवाल · 150 अंक · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/sbi-sco-data-scientist-model-1.json",
+  "sections": [
+   [
+    "Test of Reasoning",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "English Language",
+    20
+   ],
+   [
+    "Professional Knowledge",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Data Scientist bharti (Advertisement No. CRPD/SCO/2026-27/31) ke <b>official pattern</b> (General Aptitude: Test of Reasoning 15 + Quantitative Aptitude 15 + English Language 20 = 50 sawal, 45 minute composite; Professional Knowledge 60 sawal / 100 ank, 75 minute; kul 110 sawal, 150 ank, 120 minute; galat jawab par koi negative marking nahi) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Manager (MMGS-III) aur Deputy Manager (MMGS-II)</b> posts ke written test ke liye hai — <b>Chief Manager (SMGS-IV) ki selection sirf shortlisting + interview se hai</b>, us par koi written test nahi. (2) General Aptitude ke teeno hisse <b>qualifying</b> hain — asal exam me unke ank merit me NAHI judte; merit Professional Knowledge par banti hai (final merit = written test 70 : interview 30). Is practice test me saare 110 sawal ek hi test ke roop me diye gaye hain. (3) Professional Knowledge ka andar ka bantwara Manager post ke notified breakup par hai; Deputy Manager ka notified breakup kuch alag hai. (4) Bank ne advertisement me adhikar rakha hai ki woh written test hata kar shortlisting + interview bhi apna sakta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Data Scientist bharti (Advertisement No. CRPD/SCO/2026-27/31) ke <b>official pattern</b> (General Aptitude: Test of Reasoning 15 + Quantitative Aptitude 15 + English Language 20 = 50 sawal, 45 minute composite; Professional Knowledge 60 sawal / 100 ank, 75 minute; kul 110 sawal, 150 ank, 120 minute; galat jawab par koi negative marking nahi) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Manager (MMGS-III) aur Deputy Manager (MMGS-II)</b> posts ke written test ke liye hai — <b>Chief Manager (SMGS-IV) ki selection sirf shortlisting + interview se hai</b>, us par koi written test nahi. (2) General Aptitude ke teeno hisse <b>qualifying</b> hain — asal exam me unke ank merit me NAHI judte; merit Professional Knowledge par banti hai (final merit = written test 70 : interview 30). Is practice test me saare 110 sawal ek hi test ke roop me diye gaye hain. (3) Professional Knowledge ka andar ka bantwara Manager post ke notified breakup par hai; Deputy Manager ka notified breakup kuch alag hai. (4) Bank ne advertisement me adhikar rakha hai ki woh written test hata kar shortlisting + interview bhi apna sakta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

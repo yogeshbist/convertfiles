@@ -12324,7 +12324,8 @@
   "photo_kind": "upload",
   "portal": "psc.ap.gov.in",
   "posts": 160,
-  "slug": "appsc-diet-lecturer"
+  "slug": "appsc-diet-lecturer",
+  "model": "appsc-diet-lecturer-model-1"
  },
  {
   "advt": "Notices ED/KEA/42–43/Ne.V/2026",
@@ -14201,7 +14202,8 @@
   "photo_kind": "upload",
   "portal": "oil-india.com",
   "posts": 32,
-  "slug": "oil-india-executive"
+  "slug": "oil-india-executive",
+  "model": "oil-india-executive-model-1"
  },
  {
   "advt": "Advt 01/2026 (JSA) & 02/2026 (Office Attendant)",
@@ -25526,7 +25528,8 @@
   "photo_kind": "upload",
   "portal": "online.aau.ac.in",
   "posts": 310,
-  "slug": "aau-atma-recruitment-2026"
+  "slug": "aau-atma-recruitment-2026",
+  "model": "aau-atma-model-1"
  },
  {
   "advt": "F. No. AIIMS/MG/Reg/SR(NA)/2026-27/04A",
@@ -30828,7 +30831,8 @@
   "photo_kind": "upload",
   "portal": "psc.ap.gov.in",
   "posts": 8,
-  "slug": "appsc-assistant-director-forensic-2026"
+  "slug": "appsc-assistant-director-forensic-2026",
+  "model": "appsc-forensic-ad-model-1"
  },
  {
   "advt": "File No. DRDA-N/3-294/2026-27/221",
@@ -33623,7 +33627,8 @@
   "photo_kind": "live",
   "portal": "sbi.bank.in",
   "posts": 20,
-  "slug": "sbi-sco-data-scientist-2026"
+  "slug": "sbi-sco-data-scientist-2026",
+  "model": "sbi-sco-data-scientist-model-1"
  },
  {
   "advt": "Advt. No. 8/Grade 'A' and 'B'/2026-27",
@@ -39893,7 +39898,8 @@
   "photo_kind": "upload",
   "portal": "psc.ap.gov.in",
   "posts": 160,
-  "slug": "appsc-senior-lecturer-lecturer-diet-2026"
+  "slug": "appsc-senior-lecturer-lecturer-diet-2026",
+  "model": "appsc-diet-lecturer-model-1"
  },
  {
   "advt": "Advt. No. NaBFID/REC/EVP/2026-27/02",
@@ -47362,7 +47368,8 @@
   "photo_kind": "upload",
   "portal": "narayanpur.cgpolice.gov.in",
   "posts": 383,
-  "slug": "cg-police-narayanpur-bastar-fighter-2026"
+  "slug": "cg-police-narayanpur-bastar-fighter-2026",
+  "model": "cg-police-narayanpur-model-1"
  },
  {
   "advt": "Advertisement No. 02 of 2026",
@@ -49425,7 +49432,8 @@
   "photo_kind": "upload",
   "portal": "r.pau-apms.in",
   "posts": null,
-  "slug": "pau-teaching-non-teaching-2026"
+  "slug": "pau-teaching-non-teaching-2026",
+  "model": "pau-sanitary-inspector-model-1"
  },
  {
   "slug": "ccras-phd-fellowship-jrf-2026",

@@ -434,7 +434,8 @@
   "portal": "rrbapply.gov.in",
   "posts": 1688,
   "slug": "rrb-ntpc-undergraduate",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "rrb-ntpc-ug-model-1"
  },
  {
   "admit": {
@@ -1695,7 +1696,8 @@
   "photo_kind": "live",
   "portal": "rrbapply.gov.in",
   "posts": 191,
-  "slug": "rrb-ministerial-isolated"
+  "slug": "rrb-ministerial-isolated",
+  "model": "rrb-ministerial-model-1"
  },
  {
   "advt": "Advt 24-Exam/2026 & 25-Exam/2026",
@@ -1869,7 +1871,8 @@
   "photo_kind": "autofetch",
   "portal": "upsssc.gov.in",
   "posts": 1536,
-  "slug": "upsssc-junior-engineer-mains"
+  "slug": "upsssc-junior-engineer-mains",
+  "model": "upsssc-je-mains-model-1"
  },
  {
   "advt": "Notice 04/2026 (NWR/AA)",
@@ -2511,7 +2514,8 @@
   "photo_kind": "upload",
   "portal": "hprca.hp.gov.in",
   "posts": 2423,
-  "slug": "hprca-teacher"
+  "slug": "hprca-teacher",
+  "model": "hprca-teacher-model-1"
  },
  {
   "advt": "Engagement Notice — FY 2026-27",
@@ -2744,7 +2748,8 @@
   "portal": "indianbank.bank.in",
   "posts": 1500,
   "slug": "indian-bank-apprentice",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "indian-bank-apprentice-model-1"
  },
  {
   "advt": "Advt 06/2026",
@@ -7542,7 +7547,8 @@
   "photo_kind": "upload",
   "portal": "cspc.co.in",
   "posts": 1501,
-  "slug": "cg-state-power-companies"
+  "slug": "cg-state-power-companies",
+  "model": "cg-power-je-model-1"
  },
  {
   "advt": "BCECEB/Health(SR)/2026(III)/01",
@@ -12519,7 +12525,8 @@
   "portal": "cetonline.karnataka.gov.in",
   "posts": 171,
   "slug": "kea-female-supervisor",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "kea-model-1"
  },
  {
   "advt": "Advt No. 04/2026",
@@ -19313,7 +19320,8 @@
   "portal": "sssc.uk.gov.in",
   "posts": 78,
   "slug": "uksssc-technician-grade-2",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "uksssc-technician-model-1"
  },
  {
   "advt": "Advertisement Notification No. 09 of 2026",
@@ -19534,7 +19542,8 @@
   "photo_kind": "upload",
   "portal": "jkssb.nic.in",
   "posts": 2863,
-  "slug": "jkssb-class-iv-mts"
+  "slug": "jkssb-class-iv-mts",
+  "model": "jkssb-class-iv-model-1"
  },
  {
   "advt": "Advt. No. ACDM-13015/1/2026-ACAD-VMMC",
@@ -30575,7 +30584,8 @@
   "photo_kind": "upload",
   "portal": "cbes.goa.gov.in",
   "posts": 11,
-  "slug": "gspcb-je-jeo-2026"
+  "slug": "gspcb-je-jeo-2026",
+  "model": "gspcb-je-jeo-model-1"
  },
  {
   "advt": "Notification No. 38/2026",
@@ -33823,7 +33833,8 @@
   "photo_kind": "upload",
   "portal": "sidbi.in",
   "posts": 68,
-  "slug": "sidbi-grade-a-b-2026"
+  "slug": "sidbi-grade-a-b-2026",
+  "model": "sidbi-grade-a-model-1"
  },
  {
   "advt": "Advt. No. KP/S/18/2026",
@@ -43251,7 +43262,8 @@
   "portal": "apply.upessc.org",
   "posts": 17735,
   "slug": "upessc-tgt-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "upessc-tgt-model-1"
  },
  {
   "advt": "Advt. No. 01/2026",

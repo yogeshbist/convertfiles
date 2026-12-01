@@ -1,0 +1,1627 @@
+[
+ {
+  "src": 1,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Time and Work",
+  "q": "A can do a piece of work in 8 days and B in 24 days. Working together, they will finish it in:",
+  "options": [
+   "32 days",
+   "6 days",
+   "5 days",
+   "8 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Average",
+  "q": "The average of 46, 8, 9, 57 is:",
+  "options": [
+   "35",
+   "30",
+   "32",
+   "27"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "An article bought for ₹800 is sold at a profit of 25%. Its selling price is:",
+  "options": [
+   "₹1000",
+   "₹950",
+   "₹825",
+   "₹1050"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Percentage",
+  "q": "A number is increased by 20%. If the original number is 640, the new number is:",
+  "options": [
+   "808",
+   "768",
+   "748",
+   "660"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 5,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Percentage",
+  "q": "A number is increased by 40%. If the original number is 200, the new number is:",
+  "options": [
+   "280",
+   "240",
+   "260",
+   "320"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Simple Interest",
+  "q": "The simple interest on ₹8000 at 8% per annum for 2 years is:",
+  "options": [
+   "₹640",
+   "₹2560",
+   "₹1280",
+   "₹1380"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "An article bought for ₹1250 is sold at a profit of 20%. Its selling price is:",
+  "options": [
+   "₹1270",
+   "₹1500",
+   "₹1450",
+   "₹1550"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Simple Interest",
+  "q": "The simple interest on ₹2000 at 10% per annum for 2 years is:",
+  "options": [
+   "₹200",
+   "₹800",
+   "₹500",
+   "₹400"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Time and Work",
+  "q": "A can do a piece of work in 6 days and B in 12 days. Working together, they will finish it in:",
+  "options": [
+   "6 days",
+   "18 days",
+   "4 days",
+   "3 days"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "An article bought for ₹1250 is sold at a profit of 10%. Its selling price is:",
+  "options": [
+   "₹1260",
+   "₹1325",
+   "₹1375",
+   "₹1425"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "A shopkeeper buys a cycle for ₹900 and sells it at a loss of 20%. The selling price is:",
+  "options": [
+   "₹720",
+   "₹880",
+   "₹660",
+   "₹780"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 12,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Time and Distance",
+  "q": "A car covers 300 km in 5 hours. Its average speed is:",
+  "options": [
+   "120 km/h",
+   "70 km/h",
+   "60 km/h",
+   "50 km/h"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "A shopkeeper buys a cycle for ₹900 and sells it at a loss of 10%. The selling price is:",
+  "options": [
+   "₹810",
+   "₹870",
+   "₹890",
+   "₹750"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Simple Interest",
+  "q": "The simple interest on ₹8000 at 5% per annum for 3 years is:",
+  "options": [
+   "₹2400",
+   "₹600",
+   "₹1200",
+   "₹1300"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Average",
+  "q": "The average of 7, 47, 9, 53 is:",
+  "options": [
+   "26",
+   "34",
+   "31",
+   "29"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Time and Work",
+  "q": "A can do a piece of work in 10 days and B in 15 days. Working together, they will finish it in:",
+  "options": [
+   "8 days",
+   "5 days",
+   "25 days",
+   "6 days"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "A shopkeeper buys a cycle for ₹600 and sells it at a loss of 10%. The selling price is:",
+  "options": [
+   "₹480",
+   "₹590",
+   "₹600",
+   "₹540"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Time and Distance",
+  "q": "A car covers 300 km in 3 hours. Its average speed is:",
+  "options": [
+   "200 km/h",
+   "90 km/h",
+   "110 km/h",
+   "100 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Percentage",
+  "q": "A number is increased by 25%. If the original number is 800, the new number is:",
+  "options": [
+   "980",
+   "825",
+   "1000",
+   "1040"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "An article bought for ₹1000 is sold at a profit of 10%. Its selling price is:",
+  "options": [
+   "₹1100",
+   "₹1150",
+   "₹1050",
+   "₹1010"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 21,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Ratio and Proportion",
+  "q": "₹90 is divided between A and B in the ratio 4:5. A's share is:",
+  "options": [
+   "₹40",
+   "₹50",
+   "₹-10",
+   "₹90"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Ratio and Proportion",
+  "q": "₹220 is divided between A and B in the ratio 5:6. A's share is:",
+  "options": [
+   "₹50",
+   "₹100",
+   "₹120",
+   "₹150"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Profit and Loss",
+  "q": "A shopkeeper buys a cycle for ₹1200 and sells it at a loss of 20%. The selling price is:",
+  "options": [
+   "₹1180",
+   "₹900",
+   "₹1020",
+   "₹960"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Simple Interest",
+  "q": "The simple interest on ₹10000 at 10% per annum for 3 years is:",
+  "options": [
+   "₹1500",
+   "₹3000",
+   "₹6000",
+   "₹3100"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Simple Interest",
+  "q": "The simple interest on ₹2000 at 5% per annum for 2 years is:",
+  "options": [
+   "₹100",
+   "₹300",
+   "₹200",
+   "₹400"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 26,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "HCF and LCM",
+  "q": "The LCM of 8 and 12 is:",
+  "options": [
+   "48",
+   "24",
+   "96",
+   "20"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "HCF and LCM",
+  "q": "The HCF of 16 and 24 is:",
+  "options": [
+   "8",
+   "16",
+   "10",
+   "48"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 28,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Divisibility",
+  "q": "Which of the following numbers is divisible by 9?",
+  "options": [
+   "4571",
+   "4580",
+   "4573",
+   "4572"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "HCF and LCM",
+  "q": "The LCM of 5 and 15 is:",
+  "options": [
+   "15",
+   "75",
+   "30",
+   "11"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Unit Digit",
+  "q": "The unit digit of 7² is:",
+  "options": [
+   "9",
+   "8",
+   "1",
+   "7"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "HCF and LCM",
+  "q": "The LCM of 9 and 12 is:",
+  "options": [
+   "36",
+   "108",
+   "72",
+   "32"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Divisibility",
+  "q": "Which of the following numbers is divisible by 11?",
+  "options": [
+   "1355",
+   "1352",
+   "1353",
+   "1349"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Unit Digit",
+  "q": "The unit digit of 12² is:",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "6"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Number System",
+  "q": "The sum of the first 20 natural numbers is:",
+  "options": [
+   "220",
+   "200",
+   "190",
+   "210"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Number System",
+  "q": "How many prime numbers are there between 1 and 20?",
+  "options": [
+   "7",
+   "8",
+   "10",
+   "9"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Number System",
+  "q": "The smallest prime number is:",
+  "options": [
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 37,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Squares and Roots",
+  "q": "The square root of 441 is:",
+  "options": [
+   "21",
+   "23",
+   "26",
+   "18"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Squares and Roots",
+  "q": "The square root of 144 is:",
+  "options": [
+   "14",
+   "17",
+   "9",
+   "12"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 39,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "HCF and LCM",
+  "q": "The HCF of 12 and 18 is:",
+  "options": [
+   "8",
+   "6",
+   "36",
+   "12"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "HCF and LCM",
+  "q": "The HCF of 15 and 25 is:",
+  "options": [
+   "10",
+   "5",
+   "75",
+   "7"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Linear Equations",
+  "q": "If 2x + 6 = 16, then x equals:",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Geometric Progression",
+  "q": "The 5th term of the GP 3, 9, 27, … is:",
+  "options": [
+   "246",
+   "243",
+   "81",
+   "729"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Quadratic Equations",
+  "q": "The sum and product of the roots of x² − 5x + 4 = 0 are respectively:",
+  "options": [
+   "4 and 5",
+   "5 and −4",
+   "−5 and 4",
+   "5 and 4"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 44,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Polynomials",
+  "q": "The degree of the polynomial 4x³ − 2x² + 7x − 5 is:",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "7"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Polynomials",
+  "q": "If p(x) = x² − 5x + 6, then p(2) equals:",
+  "options": [
+   "-2",
+   "2",
+   "6",
+   "0"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Indices",
+  "q": "The value of 2⁵ × 2³ is:",
+  "options": [
+   "128",
+   "512",
+   "64",
+   "256"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Geometric Progression",
+  "q": "The 4th term of the GP 2, 4, 8, … is:",
+  "options": [
+   "32",
+   "8",
+   "16",
+   "18"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Logarithms",
+  "q": "The value of log₁₀ 1000 is:",
+  "options": [
+   "10",
+   "3",
+   "4",
+   "2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Geometric Progression",
+  "q": "The 4th term of the GP 3, 6, 12, … is:",
+  "options": [
+   "27",
+   "12",
+   "48",
+   "24"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Arithmetic Progression",
+  "q": "The 7th term of the AP 5, 7, 9, … is:",
+  "options": [
+   "21",
+   "19",
+   "15",
+   "17"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Linear Equations",
+  "q": "If 4x + 4 = 24, then x equals:",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "4"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Geometric Progression",
+  "q": "The 5th term of the GP 3, 6, 12, … is:",
+  "options": [
+   "51",
+   "24",
+   "96",
+   "48"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Arithmetic Progression",
+  "q": "The 7th term of the AP 5, 9, 13, … is:",
+  "options": [
+   "37",
+   "29",
+   "33",
+   "25"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Arithmetic Progression",
+  "q": "The 6th term of the AP 5, 7, 9, … is:",
+  "options": [
+   "19",
+   "17",
+   "15",
+   "13"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Arithmetic Progression",
+  "q": "The 8th term of the AP 5, 8, 11, … is:",
+  "options": [
+   "26",
+   "23",
+   "29",
+   "32"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Linear Equations",
+  "q": "If 2x + 9 = 17, then x equals:",
+  "options": [
+   "5",
+   "7",
+   "4",
+   "3"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Geometric Progression",
+  "q": "The 5th term of the GP 2, 6, 18, … is:",
+  "options": [
+   "54",
+   "164",
+   "162",
+   "486"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 58,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Logarithms",
+  "q": "The value of log₂ 32 is:",
+  "options": [
+   "6",
+   "4",
+   "16",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Logarithms",
+  "q": "log (m × n) is equal to:",
+  "options": [
+   "log m × log n",
+   "(log m)ⁿ",
+   "log m + log n",
+   "log m − log n"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Quadratic Equations",
+  "q": "The sum and product of the roots of x² − 3x + 2 = 0 are respectively:",
+  "options": [
+   "3 and 2",
+   "−3 and 2",
+   "2 and 3",
+   "3 and −2"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Arithmetic Progression",
+  "q": "The 6th term of the AP 3, 6, 9, … is:",
+  "options": [
+   "24",
+   "15",
+   "18",
+   "21"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Arithmetic Progression",
+  "q": "The 5th term of the AP 3, 6, 9, … is:",
+  "options": [
+   "18",
+   "12",
+   "21",
+   "15"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 63,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Quadratic Equations",
+  "q": "The sum and product of the roots of x² − 13x + 42 = 0 are respectively:",
+  "options": [
+   "13 and −42",
+   "42 and 13",
+   "13 and 42",
+   "−13 and 42"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Quadratic Equations",
+  "q": "The sum and product of the roots of x² − 10x + 24 = 0 are respectively:",
+  "options": [
+   "10 and −24",
+   "24 and 10",
+   "10 and 24",
+   "−10 and 24"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Simultaneous Equations",
+  "q": "If x + y = 5 and x − y = 1, then x equals:",
+  "options": [
+   "5",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 66,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Triangles",
+  "q": "The sum of the interior angles of a triangle is:",
+  "options": [
+   "180°",
+   "90°",
+   "270°",
+   "360°"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 67,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Triangles",
+  "q": "In an equilateral triangle, each angle measures:",
+  "options": [
+   "45°",
+   "30°",
+   "60°",
+   "90°"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Circles",
+  "q": "The angle in a semicircle is:",
+  "options": [
+   "180°",
+   "An acute angle",
+   "A right angle (90°)",
+   "An obtuse angle"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Circles",
+  "q": "The length of the longest chord of a circle is equal to its:",
+  "options": [
+   "Circumference",
+   "Arc",
+   "Radius",
+   "Diameter"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 70,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Quadrilaterals",
+  "q": "The sum of the interior angles of a quadrilateral is:",
+  "options": [
+   "270°",
+   "180°",
+   "540°",
+   "360°"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Polygons",
+  "q": "Each exterior angle of a regular hexagon is:",
+  "options": [
+   "90°",
+   "45°",
+   "60°",
+   "72°"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Triangles",
+  "q": "The point where the medians of a triangle meet is called the:",
+  "options": [
+   "Incentre",
+   "Circumcentre",
+   "Orthocentre",
+   "Centroid"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 73,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Circles",
+  "q": "A tangent to a circle is perpendicular to:",
+  "options": [
+   "Any chord",
+   "The radius at the point of contact",
+   "The secant",
+   "The diameter"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 74,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Triangles",
+  "q": "In a right triangle, the side opposite the right angle is called the:",
+  "options": [
+   "Base",
+   "Perpendicular",
+   "Hypotenuse",
+   "Median"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 75,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Congruence",
+  "q": "Two triangles are congruent by the SSS criterion when:",
+  "options": [
+   "Their corresponding sides are equal",
+   "Their corresponding angles are equal",
+   "One side and one angle are equal",
+   "Their areas are equal"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Pythagoras Theorem",
+  "q": "A right-angled triangle has legs 6 cm and 8 cm. Its hypotenuse is:",
+  "options": [
+   "10 cm",
+   "12 cm",
+   "14 cm",
+   "9 cm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 77,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Polygons",
+  "q": "The sum of the interior angles of a polygon with 6 sides is:",
+  "options": [
+   "720°",
+   "900°",
+   "1080°",
+   "540°"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Areas",
+  "q": "The area of a rectangle of length 9 cm and breadth 7 cm is:",
+  "options": [
+   "63 cm²",
+   "16 cm²",
+   "73 cm²",
+   "32 cm²"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Polygons",
+  "q": "The sum of the interior angles of a polygon with 10 sides is:",
+  "options": [
+   "1440°",
+   "1260°",
+   "1620°",
+   "1800°"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 80,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Triangles",
+  "q": "Two angles of a triangle are 70° and 40°. The third angle is:",
+  "options": [
+   "110°",
+   "60°",
+   "80°",
+   "70°"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Areas",
+  "q": "The area of a rectangle of length 15 cm and breadth 8 cm is:",
+  "options": [
+   "130 cm²",
+   "120 cm²",
+   "23 cm²",
+   "46 cm²"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Circles",
+  "q": "The area of a circle of radius 7 cm (π = 22/7) is:",
+  "options": [
+   "301 cm²",
+   "-7 cm²",
+   "44 cm²",
+   "147 cm²"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Polygons",
+  "q": "The sum of the interior angles of a polygon with 5 sides is:",
+  "options": [
+   "540°",
+   "360°",
+   "900°",
+   "720°"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Areas",
+  "q": "The area of a rectangle of length 20 cm and breadth 6 cm is:",
+  "options": [
+   "130 cm²",
+   "52 cm²",
+   "120 cm²",
+   "26 cm²"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Triangles",
+  "q": "Two angles of a triangle are 80° and 30°. The third angle is:",
+  "options": [
+   "110°",
+   "60°",
+   "70°",
+   "80°"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 86,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "The value of sin 60° is:",
+  "options": [
+   "√3/2",
+   "√3",
+   "1/√2",
+   "1/2"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "The value of cos 60° is:",
+  "options": [
+   "0",
+   "1/2",
+   "1",
+   "√3/2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "The value of tan 45° is:",
+  "options": [
+   "√3",
+   "1/√3",
+   "1",
+   "0"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 89,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "The value of sin 90° is:",
+  "options": [
+   "0",
+   "1/2",
+   "1",
+   "Not defined"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "The value of tan 30° is:",
+  "options": [
+   "1",
+   "1/√3",
+   "√3",
+   "1/2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 91,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Identities",
+  "q": "sin²θ + cos²θ equals:",
+  "options": [
+   "tan²θ",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 92,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Identities",
+  "q": "1 + tan²θ equals:",
+  "options": [
+   "sec²θ",
+   "cosec²θ",
+   "1",
+   "cot²θ"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 93,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Identities",
+  "q": "sin (90° − θ) is equal to:",
+  "options": [
+   "cos θ",
+   "tan θ",
+   "−cos θ",
+   "sin θ"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "The value of cosec 30° is:",
+  "options": [
+   "√2",
+   "2/√3",
+   "1/2",
+   "2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "The value of sec 0° is:",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "Not defined"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Heights and Distances",
+  "q": "A tower casts a shadow equal to its height. The Sun's angle of elevation is:",
+  "options": [
+   "90°",
+   "45°",
+   "30°",
+   "60°"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Identities",
+  "q": "The value of sin 30° + cos 60° is:",
+  "options": [
+   "√3/2",
+   "1",
+   "1/2",
+   "3/2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Standard Values",
+  "q": "tan 90° is:",
+  "options": [
+   "Not defined (∞)",
+   "1",
+   "√3",
+   "0"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 99,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Identities",
+  "q": "cos²θ − sin²θ is equal to:",
+  "options": [
+   "tan 2θ",
+   "cos 2θ",
+   "sin 2θ",
+   "1"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Heights and Distances",
+  "q": "From a point 20 m away from a building, the angle of elevation of its top is 45°. The height of the building is:",
+  "options": [
+   "40 m",
+   "20√3 m",
+   "20 m",
+   "10 m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 101,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Volumes",
+  "q": "The volume of a cylinder of radius 7 cm and height 20 cm (π = 22/7) is:",
+  "options": [
+   "980 cm³",
+   "1470 cm³",
+   "2940 cm³",
+   "3380 cm³"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 102,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Surface Areas",
+  "q": "The total surface area of a cube of side 10 cm is:",
+  "options": [
+   "600 cm²",
+   "300 cm²",
+   "1000 cm²",
+   "400 cm²"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 103,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Circles",
+  "q": "The circumference of a circle of radius 21 cm (π = 22/7) is:",
+  "options": [
+   "1386 cm",
+   "66 cm",
+   "132 cm",
+   "154 cm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 104,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Circles",
+  "q": "The circumference of a circle of radius 7 cm (π = 22/7) is:",
+  "options": [
+   "22 cm",
+   "66 cm",
+   "154 cm",
+   "44 cm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 105,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Volumes",
+  "q": "The volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7) is:",
+  "options": [
+   "490 cm³",
+   "735 cm³",
+   "1910 cm³",
+   "1470 cm³"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 106,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Volumes",
+  "q": "The volume of a cube of side 5 cm is:",
+  "options": [
+   "62 cm³",
+   "150 cm³",
+   "130 cm³",
+   "125 cm³"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 107,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Volumes",
+  "q": "The volume of a cuboid 8 cm × 4 cm × 5 cm is:",
+  "options": [
+   "80 cm³",
+   "180 cm³",
+   "160 cm³",
+   "184 cm³"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 108,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Volumes",
+  "q": "The volume of a cube of side 10 cm is:",
+  "options": [
+   "1000 cm³",
+   "500 cm³",
+   "1010 cm³",
+   "600 cm³"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 109,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Volumes",
+  "q": "The volume of a cuboid 12 cm × 6 cm × 3 cm is:",
+  "options": [
+   "108 cm³",
+   "252 cm³",
+   "216 cm³",
+   "236 cm³"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 110,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Surface Areas",
+  "q": "The total surface area of a cube of side 9 cm is:",
+  "options": [
+   "243 cm²",
+   "486 cm²",
+   "324 cm²",
+   "729 cm²"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Statistics",
+  "q": "The median of 4, 23, 9, 15, 8 is:",
+  "options": [
+   "9",
+   "12",
+   "8",
+   "15"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 112,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Coordinate Geometry",
+  "q": "The midpoint of the segment joining (1, 1) and (5, 9) is:",
+  "options": [
+   "(4, 8)",
+   "(3, 6)",
+   "(4, 5)",
+   "(3, 5)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 113,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Coordinate Geometry",
+  "q": "The midpoint of the segment joining (0, 2) and (8, 4) is:",
+  "options": [
+   "(5, 3)",
+   "(4, 3)",
+   "(8, 2)",
+   "(4, 4)"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 114,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Coordinate Geometry",
+  "q": "The distance of the point (6, 8) from the origin is:",
+  "options": [
+   "12",
+   "14",
+   "10",
+   "48"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 115,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Statistics",
+  "q": "The mode of 4, 6, 6, 8, 6, 10, 6 is:",
+  "options": [
+   "10",
+   "6",
+   "4",
+   "8"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 116,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Coordinate Geometry",
+  "q": "The midpoint of the segment joining (2, 3) and (6, 7) is:",
+  "options": [
+   "(4, 5)",
+   "(4, 6)",
+   "(5, 5)",
+   "(4, 4)"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 117,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Probability",
+  "q": "A die is thrown once. The probability of getting an even number is:",
+  "options": [
+   "1/2",
+   "1/6",
+   "1/3",
+   "2/3"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 118,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Statistics",
+  "q": "The mean of the first five multiples of 3 is:",
+  "options": [
+   "6",
+   "9",
+   "15",
+   "12"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Statistics",
+  "q": "The median of 15, 8, 13, 12, 4 is:",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "13"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 120,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Probability",
+  "q": "A coin is tossed once. The probability of getting a head is:",
+  "options": [
+   "1/2",
+   "1/4",
+   "1",
+   "0"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 121,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Coordinate Geometry",
+  "q": "The slope of the line joining (1, 2) and (3, 6) is:",
+  "options": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 122,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Statistics",
+  "q": "The median of 18, 21, 11, 4, 5 is:",
+  "options": [
+   "18",
+   "11",
+   "12",
+   "5"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 123,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Probability",
+  "q": "The probability of a sure event is:",
+  "options": [
+   "1",
+   "−1",
+   "1/2",
+   "0"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 124,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Coordinate Geometry",
+  "q": "The distance of the point (5, 12) from the origin is:",
+  "options": [
+   "15",
+   "13",
+   "60",
+   "17"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 125,
+  "subject": "Mathematics (Concerned Subject)",
+  "topic": "Statistics",
+  "q": "The median of 29, 5, 16, 2, 12 is:",
+  "options": [
+   "5",
+   "16",
+   "12",
+   "13"
+  ],
+  "correct": 3
+ }
+]

@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Ohm's Law",
+  "q": "A current of 2 A flows through a resistance of 10 Ω. What is the voltage across the resistance?",
+  "options": [
+   "20",
+   "40",
+   "10",
+   "30"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Ohm's Law",
+  "q": "A current of 3 A flows through a resistance of 20 Ω. What is the voltage across the resistance?",
+  "options": [
+   "120",
+   "60",
+   "30",
+   "70"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Ohm's Law",
+  "q": "A current of 5 A flows through a resistance of 12 Ω. What is the voltage across the resistance?",
+  "options": [
+   "60",
+   "70",
+   "30",
+   "120"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Ohm's Law",
+  "q": "A current of 4 A flows through a resistance of 25 Ω. What is the voltage across the resistance?",
+  "options": [
+   "50",
+   "110",
+   "100",
+   "200"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Ohm's Law",
+  "q": "A current of 6 A flows through a resistance of 15 Ω. What is the voltage across the resistance?",
+  "options": [
+   "180",
+   "100",
+   "90",
+   "45"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Ohm's Law",
+  "q": "A current of 2.5 A flows through a resistance of 40 Ω. What is the voltage across the resistance?",
+  "options": [
+   "110",
+   "200",
+   "50",
+   "100"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "An appliance connected to a 230 V supply draws 5 A current. What is its power consumption?",
+  "options": [
+   "2300",
+   "1150",
+   "575",
+   "1250"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "An appliance connected to a 220 V supply draws 10 A current. What is its power consumption?",
+  "options": [
+   "4400",
+   "2300",
+   "1100",
+   "2200"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "An appliance connected to a 12 V supply draws 3 A current. What is its power consumption?",
+  "options": [
+   "72",
+   "18",
+   "136",
+   "36"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 10,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "An appliance connected to a 48 V supply draws 2 A current. What is its power consumption?",
+  "options": [
+   "196",
+   "96",
+   "48",
+   "192"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "An appliance connected to a 110 V supply draws 4 A current. What is its power consumption?",
+  "options": [
+   "440",
+   "220",
+   "880",
+   "540"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 12,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Series Resistance",
+  "q": "Three resistances of 10 Ω, 20 Ω and 30 Ω are connected in series. Their equivalent resistance is:",
+  "options": [
+   "30",
+   "60",
+   "120",
+   "80"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 13,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Series Resistance",
+  "q": "Three resistances of 5 Ω, 15 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+  "options": [
+   "15",
+   "30",
+   "50",
+   "60"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 14,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Series Resistance",
+  "q": "Three resistances of 100 Ω, 50 Ω and 25 Ω are connected in series. Their equivalent resistance is:",
+  "options": [
+   "87",
+   "350",
+   "195",
+   "175"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Series Resistance",
+  "q": "Three resistances of 8 Ω, 12 Ω and 20 Ω are connected in series. Their equivalent resistance is:",
+  "options": [
+   "60",
+   "40",
+   "80",
+   "20"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 16,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Parallel Resistance",
+  "q": "Two resistors of 20 Ω and 20 Ω are connected in parallel. Their equivalent resistance is:",
+  "options": [
+   "13",
+   "10",
+   "40",
+   "30"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Parallel Resistance",
+  "q": "Two resistors of 30 Ω and 30 Ω are connected in parallel. Their equivalent resistance is:",
+  "options": [
+   "60",
+   "18",
+   "15",
+   "45"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 18,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Parallel Resistance",
+  "q": "Two resistors of 10 Ω and 10 Ω are connected in parallel. Their equivalent resistance is:",
+  "options": [
+   "15",
+   "8",
+   "20",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Parallel Resistance",
+  "q": "Two resistors of 40 Ω and 40 Ω are connected in parallel. Their equivalent resistance is:",
+  "options": [
+   "23",
+   "20",
+   "80",
+   "60"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 20,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Parallel Resistance",
+  "q": "Two resistors of 12 Ω and 12 Ω are connected in parallel. Their equivalent resistance is:",
+  "options": [
+   "24",
+   "9",
+   "18",
+   "6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Energy",
+  "q": "A 1.5 kW heater runs for 4 hours. How many units (kWh) of energy does it consume?",
+  "options": [
+   "8",
+   "3",
+   "6",
+   "12"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 22,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Energy",
+  "q": "A 2 kW heater runs for 5 hours. How many units (kWh) of energy does it consume?",
+  "options": [
+   "10",
+   "5",
+   "20",
+   "12"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 23,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Energy",
+  "q": "A 0.5 kW heater runs for 10 hours. How many units (kWh) of energy does it consume?",
+  "options": [
+   "10",
+   "2.5",
+   "5",
+   "7"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 24,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Energy",
+  "q": "A 3 kW heater runs for 2 hours. How many units (kWh) of energy does it consume?",
+  "options": [
+   "8",
+   "6",
+   "12",
+   "3"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Energy",
+  "q": "A 1 kW heater runs for 8 hours. How many units (kWh) of energy does it consume?",
+  "options": [
+   "10",
+   "8",
+   "16",
+   "4"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "A lamp rated 100 W at 100 V has a filament resistance of:",
+  "options": [
+   "200",
+   "50",
+   "100",
+   "150"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "A lamp rated 400 W at 200 V has a filament resistance of:",
+  "options": [
+   "150",
+   "100",
+   "50",
+   "200"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Electric Power",
+  "q": "A lamp rated 529 W at 230 V has a filament resistance of:",
+  "options": [
+   "50",
+   "200",
+   "150",
+   "100"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Cells and Batteries",
+  "q": "6 cells of 1.5 V each are connected in series. The total voltage is:",
+  "options": [
+   "1.5",
+   "18",
+   "9",
+   "10.5"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 30,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Cells and Batteries",
+  "q": "4 cells of 2 V each are connected in series. The total voltage is:",
+  "options": [
+   "2",
+   "8",
+   "16",
+   "9.5"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 31,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Cells and Batteries",
+  "q": "12 cells of 1.5 V each are connected in series. The total voltage is:",
+  "options": [
+   "18",
+   "36",
+   "19.5",
+   "1.5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Cells and Batteries",
+  "q": "3 cells of 2 V each are connected in series. The total voltage is:",
+  "options": [
+   "7.5",
+   "12",
+   "2",
+   "6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 33,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Fundamentals",
+  "q": "An alternating quantity has a time period of 0.02 seconds. Its frequency is:",
+  "options": [
+   "25",
+   "200",
+   "50",
+   "100"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Fundamentals",
+  "q": "An alternating quantity has a time period of 0.01 seconds. Its frequency is:",
+  "options": [
+   "200",
+   "400",
+   "100",
+   "50"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 35,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Fundamentals",
+  "q": "An alternating quantity has a time period of 0.04 seconds. Its frequency is:",
+  "options": [
+   "12.5",
+   "25",
+   "100",
+   "50"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Fundamentals",
+  "q": "The RMS value of an alternating voltage is 230 V. Its maximum (peak) value is approximately:",
+  "options": [
+   "230",
+   "375",
+   "460",
+   "325"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Fundamentals",
+  "q": "The RMS value of an alternating voltage is 110 V. Its maximum (peak) value is approximately:",
+  "options": [
+   "206",
+   "156",
+   "110",
+   "220"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 38,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Resistance",
+  "q": "If the length of a wire is doubled (keeping area and material the same), its resistance becomes:",
+  "options": [
+   "Double",
+   "Unchanged",
+   "Half",
+   "Four times"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Resistance",
+  "q": "If both the length and the diameter of a wire are doubled, its resistance will:",
+  "options": [
+   "Become double",
+   "Remain the same",
+   "Become four times",
+   "Become half"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Capacitors",
+  "q": "Two capacitors of 10 µF and 20 µF are connected in parallel. Their equivalent capacitance is:",
+  "options": [
+   "40",
+   "30",
+   "15",
+   "60"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Capacitors",
+  "q": "Two capacitors of 5 µF and 15 µF are connected in parallel. Their equivalent capacitance is:",
+  "options": [
+   "30",
+   "40",
+   "10",
+   "20"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Capacitors",
+  "q": "Two capacitors of 100 µF and 200 µF are connected in parallel. Their equivalent capacitance is:",
+  "options": [
+   "300",
+   "600",
+   "310",
+   "150"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Units",
+  "q": "The SI unit of electrical resistance is:",
+  "options": [
+   "Ohm",
+   "Watt",
+   "Ampere",
+   "Volt"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 44,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Units",
+  "q": "The unit of electrical conductance is:",
+  "options": [
+   "Henry",
+   "Siemens",
+   "Farad",
+   "Ohm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 45,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Units",
+  "q": "One kilowatt-hour (kWh) is equal to:",
+  "options": [
+   "360 joules",
+   "3.6 × 10⁶ joules",
+   "1000 joules",
+   "3.6 × 10³ joules"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Basic Concepts",
+  "q": "The rate of flow of electric charge is called:",
+  "options": [
+   "Power",
+   "Electric current",
+   "Resistance",
+   "Voltage"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Basic Concepts",
+  "q": "Which of the following is an insulator?",
+  "options": [
+   "Iron",
+   "Mica",
+   "Aluminium",
+   "Copper"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 48,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Basic Concepts",
+  "q": "Which material has the lowest resistivity among the following?",
+  "options": [
+   "Aluminium",
+   "Silver",
+   "Copper",
+   "Nichrome"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Wiring and Safety",
+  "q": "A fuse wire is always connected in:",
+  "options": [
+   "Parallel with the circuit",
+   "The earth wire",
+   "Series with the circuit",
+   "The neutral only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 50,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Wiring and Safety",
+  "q": "Fuse wire is made of a material having:",
+  "options": [
+   "High resistivity and high melting point",
+   "High melting point",
+   "Low resistivity only",
+   "Low melting point"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Wiring and Safety",
+  "q": "The colour of the earth wire in house wiring is generally:",
+  "options": [
+   "Green",
+   "Blue",
+   "Black",
+   "Red"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 52,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Wiring and Safety",
+  "q": "MCB stands for:",
+  "options": [
+   "Miniature Circuit Breaker",
+   "Motor Circuit Breaker",
+   "Maximum Current Breaker",
+   "Main Circuit Board"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Wiring and Safety",
+  "q": "The purpose of earthing an electrical appliance is to:",
+  "options": [
+   "Increase its speed",
+   "Protect the user from electric shock",
+   "Increase its voltage",
+   "Reduce its power consumption"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Heating Effect",
+  "q": "The heating element of an electric iron is made of:",
+  "options": [
+   "Copper",
+   "Tungsten",
+   "Aluminium",
+   "Nichrome"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Heating Effect",
+  "q": "The filament of an incandescent lamp is made of:",
+  "options": [
+   "Nichrome",
+   "Tungsten",
+   "Copper",
+   "Carbon only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Heating Effect",
+  "q": "Mica is commonly used in an electric iron as:",
+  "options": [
+   "The heating element",
+   "The power cord",
+   "An insulating support for the element",
+   "The thermostat contact"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Cells and Batteries",
+  "q": "The voltage of one lead-acid cell is approximately:",
+  "options": [
+   "12 V",
+   "1.5 V",
+   "6 V",
+   "2 V"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 58,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Cells and Batteries",
+  "q": "The electrolyte used in a lead-acid battery is:",
+  "options": [
+   "Nitric acid",
+   "Dilute sulphuric acid",
+   "Hydrochloric acid",
+   "Distilled water"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Cells and Batteries",
+  "q": "The instrument used to measure the specific gravity of battery electrolyte is:",
+  "options": [
+   "Voltmeter",
+   "Ammeter",
+   "Lactometer",
+   "Hydrometer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 60,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Magnetism",
+  "q": "Fleming's left-hand rule is used to find the direction of:",
+  "options": [
+   "Polarity of an electromagnet",
+   "Force on a current-carrying conductor in a magnetic field",
+   "Induced EMF in a generator",
+   "Magnetic flux"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "Magnetism",
+  "q": "Fleming's right-hand rule is used in connection with:",
+  "options": [
+   "Transformers",
+   "Solenoids only",
+   "Motors",
+   "Generators (induced EMF)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "DC Machines",
+  "q": "In a DC generator, the commutator converts:",
+  "options": [
+   "Low voltage into high voltage",
+   "AC induced in the armature into DC at the terminals",
+   "DC into AC",
+   "Mechanical energy into heat"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "DC Machines",
+  "q": "The purpose of a starter in a DC motor is to:",
+  "options": [
+   "Reverse the direction",
+   "Increase the starting torque to maximum",
+   "Increase the speed above rated",
+   "Limit the starting current"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "DC Machines",
+  "q": "Which DC motor gives the highest starting torque?",
+  "options": [
+   "DC series motor",
+   "DC shunt motor",
+   "Permanent magnet motor",
+   "Cumulative compound motor"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 65,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Machines",
+  "q": "A transformer works on the principle of:",
+  "options": [
+   "Self induction only",
+   "Electromagnetic force",
+   "Electrostatic induction",
+   "Mutual induction"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 66,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Machines",
+  "q": "A transformer cannot work on:",
+  "options": [
+   "Single-phase supply",
+   "AC supply",
+   "DC supply",
+   "Three-phase supply"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 67,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Machines",
+  "q": "Transformer cores are laminated to reduce:",
+  "options": [
+   "Hysteresis losses",
+   "Friction losses",
+   "Eddy current losses",
+   "Copper losses"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Machines",
+  "q": "The oil used in a transformer serves as:",
+  "options": [
+   "Conductor",
+   "Fuel",
+   "Lubricant only",
+   "Coolant and insulator"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 69,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Machines",
+  "q": "A single-phase induction motor is:",
+  "options": [
+   "Self-starting",
+   "Always synchronous",
+   "Started by a commutator",
+   "Not self-starting"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 70,
+  "subject": "Technical Subject (Electrical Trade)",
+  "topic": "AC Machines",
+  "q": "The motor used in a ceiling fan is a:",
+  "options": [
+   "Universal motor",
+   "Capacitor (single-phase induction) motor",
+   "DC series motor",
+   "Synchronous motor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'रामायण' शब्द में कौन-सी संधि है?",
+  "options": [
+   "वृद्धि संधि",
+   "गुण संधि",
+   "दीर्घ संधि",
+   "यण संधि"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'सूर्योदय' में संधि है:",
+  "options": [
+   "अयादि संधि",
+   "व्यंजन संधि",
+   "दीर्घ संधि",
+   "गुण संधि"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 73,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "हिंदी वर्णमाला में स्वरों की संख्या है:",
+  "options": [
+   "13",
+   "11",
+   "10",
+   "44"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 74,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'विद्यालय' का सही संधि-विच्छेद है:",
+  "options": [
+   "विद्य + आलय",
+   "विद्या + अलय",
+   "विद् + यालय",
+   "विद्या + आलय"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 75,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'नौ दो ग्यारह होना' मुहावरे का अर्थ है:",
+  "options": [
+   "झगड़ा करना",
+   "देर करना",
+   "गिनती करना",
+   "चुपके से भाग जाना"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'अमर' शब्द का विलोम है:",
+  "options": [
+   "मर्त्य",
+   "स्थिर",
+   "अजर",
+   "अनंत"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 77,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'कमल' का पर्यायवाची शब्द है:",
+  "options": [
+   "प्रसून",
+   "पंकज",
+   "कुसुम",
+   "सुमन"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 78,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'जो कभी न मरे' के लिए एक शब्द है:",
+  "options": [
+   "मुमूर्षु",
+   "नश्वर",
+   "अजन्मा",
+   "अमर"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "सर्वनाम के कुल भेद हैं:",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "व्याकरण",
+  "q": "'राजपुत्र' में कौन-सा समास है?",
+  "options": [
+   "अव्ययीभाव समास",
+   "बहुव्रीहि समास",
+   "द्वंद्व समास",
+   "तत्पुरुष समास"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Polity",
+  "q": "The Constitution of India came into force on:",
+  "options": [
+   "2 October 1950",
+   "15 August 1947",
+   "26 January 1950",
+   "26 November 1949"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 82,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Polity",
+  "q": "How many Fundamental Rights are there in the Indian Constitution at present?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "5"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Polity",
+  "q": "The minimum age to become a member of the Lok Sabha is:",
+  "options": [
+   "25 years",
+   "30 years",
+   "35 years",
+   "21 years"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Polity",
+  "q": "Article 21 of the Indian Constitution guarantees:",
+  "options": [
+   "Right to Freedom of Religion",
+   "Right to Equality",
+   "Right to Life and Personal Liberty",
+   "Right against Exploitation"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Polity",
+  "q": "The Finance Commission is constituted under Article:",
+  "options": [
+   "280",
+   "263",
+   "312",
+   "368"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "History",
+  "q": "The Battle of Plassey was fought in the year:",
+  "options": [
+   "1757",
+   "1782",
+   "1772",
+   "1764"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "History",
+  "q": "Who founded the Indian National Congress in 1885?",
+  "options": [
+   "W. C. Bonnerjee",
+   "Surendranath Banerjee",
+   "A. O. Hume",
+   "Dadabhai Naoroji"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "History",
+  "q": "The Quit India Movement was launched in:",
+  "options": [
+   "1942",
+   "1947",
+   "1920",
+   "1930"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "History",
+  "q": "Who was the first Governor-General of independent India?",
+  "options": [
+   "Jawaharlal Nehru",
+   "Dr. Rajendra Prasad",
+   "Lord Mountbatten",
+   "C. Rajagopalachari"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Geography",
+  "q": "Which is the longest river of India?",
+  "options": [
+   "Brahmaputra",
+   "Ganga",
+   "Yamuna",
+   "Godavari"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 91,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "Uttarakhand state was formed on:",
+  "options": [
+   "9 November 2001",
+   "15 August 2000",
+   "1 November 2000",
+   "9 November 2000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 92,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "The summer capital (ग्रीष्मकालीन राजधानी) of Uttarakhand is:",
+  "options": [
+   "Haridwar",
+   "Nainital",
+   "Dehradun",
+   "Gairsain"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "The High Court of Uttarakhand is situated at:",
+  "options": [
+   "Almora",
+   "Dehradun",
+   "Nainital",
+   "Haridwar"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 94,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "The river Ganga originates from:",
+  "options": [
+   "Gangotri glacier (Gaumukh)",
+   "Yamunotri",
+   "Badrinath",
+   "Kedarnath"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "Jim Corbett National Park was established in the year:",
+  "options": [
+   "1936",
+   "1950",
+   "1982",
+   "1973"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 96,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "Jim Corbett National Park was earlier known as:",
+  "options": [
+   "Ramganga National Park",
+   "Govind National Park",
+   "Hailey National Park",
+   "Kumaon National Park"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 97,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "The Tehri Dam is built on which river?",
+  "options": [
+   "Alaknanda",
+   "Bhagirathi",
+   "Yamuna",
+   "Mandakini"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "Valley of Flowers National Park is located in which district?",
+  "options": [
+   "Chamoli",
+   "Uttarkashi",
+   "Rudraprayag",
+   "Pithoragarh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 99,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "The Chipko Movement is associated with the protection of:",
+  "options": [
+   "Rivers",
+   "Forests (trees)",
+   "Glaciers",
+   "Wildlife sanctuaries"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "General Hindi, GK & Uttarakhand GK",
+  "topic": "Uttarakhand GK",
+  "q": "Gaura Devi is associated with which movement?",
+  "options": [
+   "Chipko Movement",
+   "Narmada Bachao",
+   "Jungle Bachao",
+   "Appiko Movement"
+  ],
+  "correct": 1
+ }
+]

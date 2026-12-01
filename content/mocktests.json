@@ -224,5 +224,353 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne J&K Bank Banking Associate ke <b>official pattern</b> (Notification No. JKB/HR/Rectt/2026-493: English Language 30, Quantitative Aptitude 35, Reasoning Ability 35 sawal; kul 100 sawal, 100 marks, 60 minute; galat jawab par us sawal ke marks ka 1/4 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — J&K Bank apne purane papers public nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal exam me har section ka alag 20-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai aur har sawal 1 mark ka mana gaya hai."
+ },
+ {
+  "slug": "rrb-ministerial-model-1",
+  "exam_slug": "rrb-ministerial-isolated",
+  "kind": "model",
+  "title_en": "RRB Ministerial & Isolated Categories (Junior Translator) — Model Paper (Sample Test)",
+  "title_hi": "RRB Ministerial & Isolated Categories (Junior Translator) — मॉडल Paper (Sample Test)",
+  "crumb_en": "RRB Ministerial & Isolated",
+  "paper_en": "Model paper (sample test) on the official Junior Translator pattern · Hindi 30 · English 20 · GK, Reasoning, Arithmetic & Computer 50 · 100 questions · 100 marks · 90 minutes · −1/3 per wrong answer",
+  "paper_hi": "Official Junior Translator pattern par bana model paper (sample test) · Hindi 30 · English 20 · GK, Reasoning, Arithmetic व Computer 50 · 100 सवाल · 100 अंक · 90 मिनट · −1/3 प्रति गलत उत्तर",
+  "minutes": 90,
+  "neg": "1/3",
+  "data": "mock/rrb-ministerial-model-1.json",
+  "sections": [
+   [
+    "Hindi",
+    30
+   ],
+   [
+    "English",
+    20
+   ],
+   [
+    "General Knowledge, General Intelligence, Simple Arithmetic and Computer Knowledge",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RRB Ministerial & Isolated Categories (CEN 09/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Hindi 30, English 20, aur General Knowledge / General Intelligence / Simple Arithmetic / Computer Knowledge 50 — kul 100 sawal, 100 marks, 90 minute; galat jawab par 1/3 negative. Ye paper sabse bade post-group <b>Junior Translator (Hindi)</b> (191 posts me se 79) ke pattern par hai. Non-Translator posts ki Professional Ability har post ki alag hoti hai — un candidates ke liye ye paper general sections ki practice ke liye hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "jkssb-class-iv-model-1",
+  "exam_slug": "jkssb-class-iv-mts",
+  "kind": "model",
+  "title_en": "JKSSB Class-IV (MTS) — Model Paper (Sample Test)",
+  "title_hi": "JKSSB Class-IV (MTS) — मॉडल Paper (Sample Test)",
+  "crumb_en": "JKSSB Class-IV (MTS)",
+  "paper_en": "Model paper (sample test) on the official pattern · Basic Mathematics 20 · Basic Reasoning 20 · Basic English 20 · General Awareness and Science 40 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Basic Mathematics 20 · Basic Reasoning 20 · Basic English 20 · General Awareness and Science 40 · 100 सवाल · 100 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/jkssb-class-iv-model-1.json",
+  "sections": [
+   [
+    "Basic Mathematics",
+    20
+   ],
+   [
+    "Basic Reasoning",
+    20
+   ],
+   [
+    "Basic English",
+    20
+   ],
+   [
+    "General Awareness and Science",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Class-IV bharti (Advt Notification No. 09 of 2026, Annexure 'C') ke <b>official pattern</b> ke hisaab se khud banaye hain: Basic Mathematics 20, Basic Reasoning 20, Basic English 20, General Awareness and Science 40 — kul 100 sawal, 100 marks, 120 minute; galat jawab par 0.25 (1/4) negative. Asal test OMR par, sirf English me hota hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "indian-bank-apprentice-model-1",
+  "exam_slug": "indian-bank-apprentice",
+  "kind": "model",
+  "title_en": "Indian Bank Apprentice — Model Paper (Sample Test)",
+  "title_hi": "Indian Bank Apprentice — मॉडल Paper (Sample Test)",
+  "crumb_en": "Indian Bank Apprentice",
+  "paper_en": "Model paper (sample test) on the official pattern · Reasoning Aptitude 15 · Computer Knowledge 10 · English Language 25 · Quantitative Aptitude 25 · General Awareness (Banking) 25 · 100 questions · 100 marks · 60 minutes · No negative marking in the official notification",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Reasoning 15 · Computer 10 · English 25 · Quant 25 · Banking GA 25 · 100 सवाल · 100 अंक · 60 मिनट · Official notification me negative marking nahi",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/indian-bank-apprentice-model-1.json",
+  "sections": [
+   [
+    "Reasoning Aptitude",
+    15
+   ],
+   [
+    "Computer Knowledge",
+    10
+   ],
+   [
+    "English Language",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "General Awareness (Banking)",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Indian Bank Apprentice (Engagement Notice FY 2026-27) ke <b>official pattern</b> ke hisaab se khud banaye hain: Reasoning Aptitude 15, Computer Knowledge 10, English Language 25, Quantitative Aptitude 25, General Awareness (Banking Industry) 25 — kul 100 sawal, 100 marks, 60 minute composite time. <b>Bank ke official notification me negative marking ka koi ullekh nahi hai</b> — isliye is practice test me bhi galat jawab par koi ank nahi katega. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "upsssc-je-mains-model-1",
+  "exam_slug": "upsssc-junior-engineer-mains",
+  "kind": "model",
+  "title_en": "UPSSSC Junior Engineer Mains (Mechanical) — Model Paper (Sample Test)",
+  "title_hi": "UPSSSC Junior Engineer Mains (Mechanical) — मॉडल Paper (Sample Test)",
+  "crumb_en": "UPSSSC JE Mains (Mechanical)",
+  "paper_en": "Model paper (sample test) on the official Mains pattern · Technical Subject (Mechanical) 65 · Computer & IT 15 · UP General Information 20 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Mains pattern par bana model paper (sample test) · Technical (Mechanical) 65 · Computer व IT 15 · UP General Information 20 · 100 सवाल · 100 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/upsssc-je-mains-model-1.json",
+  "sections": [
+   [
+    "Mechanical Engineering (Technical)",
+    65
+   ],
+   [
+    "Computer and Information Technology",
+    15
+   ],
+   [
+    "General Information Related to Uttar Pradesh",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPSSSC Junior Engineer Mains (Advt 24-Exam/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Technical Subject 65, Computer and Information Technology 15, General Information Related to Uttar Pradesh 20 — kul 100 sawal, 100 marks, 120 minute; galat jawab par 0.25 negative. Ye paper <b>Mechanical branch</b> ka hai. Electrical branch (Advt 25-Exam/2026) ka technical section alag hoga — Computer aur UP GK wale hisse dono branches ke liye ek jaise hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rrb-ntpc-ug-model-1",
+  "exam_slug": "rrb-ntpc-undergraduate",
+  "kind": "model",
+  "title_en": "RRB NTPC Undergraduate CBT-1 — Model Paper (Sample Test)",
+  "title_hi": "RRB NTPC Undergraduate CBT-1 — मॉडल Paper (Sample Test)",
+  "crumb_en": "RRB NTPC Undergraduate CBT-1",
+  "paper_en": "Model paper (sample test) on the official CBT-1 pattern · Mathematics 30 · General Intelligence & Reasoning 30 · General Awareness 40 · 100 questions · 90 minutes · −1/3 per wrong answer",
+  "paper_hi": "Official CBT-1 pattern par bana model paper (sample test) · Mathematics 30 · General Intelligence व Reasoning 30 · General Awareness 40 · 100 सवाल · 90 मिनट · −1/3 प्रति गलत उत्तर",
+  "minutes": 90,
+  "neg": "1/3",
+  "data": "mock/rrb-ntpc-ug-model-1.json",
+  "sections": [
+   [
+    "Mathematics",
+    30
+   ],
+   [
+    "General Intelligence & Reasoning",
+    30
+   ],
+   [
+    "General Awareness",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RRB NTPC CBT-1 ke <b>verified pattern</b> ke hisaab se khud banaye hain (NTPC parivar ka CBT-1 structure Graduate aur Undergraduate dono ke liye ek jaisa hai): Mathematics 30, General Intelligence & Reasoning 30, General Awareness 40 — kul 100 sawal, 90 minute; galat jawab par 1/3 negative. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "sidbi-grade-a-model-1",
+  "exam_slug": "sidbi-grade-a-b-2026",
+  "kind": "model",
+  "title_en": "SIDBI Grade A — Phase I Model Paper (Sample Test)",
+  "title_hi": "SIDBI Grade A — Phase I मॉडल Paper (Sample Test)",
+  "crumb_en": "SIDBI Grade A Phase I",
+  "paper_en": "Model paper (sample test) on the official Phase I pattern · Reasoning Aptitude 15 · English Language 15 · Quantitative Aptitude 15 · General Awareness 15 · 60 questions · 60 marks · 60 minutes · −1/4 per wrong answer",
+  "paper_hi": "Official Phase I pattern par bana model paper (sample test) · Reasoning 15 · English 15 · Quant 15 · General Awareness 15 · 60 सवाल · 60 अंक · 60 मिनट · −1/4 प्रति गलत उत्तर",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/sidbi-grade-a-model-1.json",
+  "sections": [
+   [
+    "Reasoning Aptitude",
+    15
+   ],
+   [
+    "English Language",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "General Awareness",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SIDBI Grade 'A' Phase I (Advt. No. 8/Grade 'A' and 'B'/2026-27) ke <b>official pattern</b> ke hisaab se khud banaye hain: Reasoning Aptitude 15, English Language 15, Quantitative Aptitude 15, General Awareness (Banking/Financial, Economic/Social aur Computer topics) 15 — kul 60 sawal, 60 marks, 60 minute; galat jawab par us sawal ke marks ka 1/4 negative. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "hprca-teacher-model-1",
+  "exam_slug": "hprca-teacher",
+  "kind": "model",
+  "title_en": "HPRCA Teacher Screening Test — Model Paper (Sample Test)",
+  "title_hi": "HPRCA Teacher Screening Test — मॉडल Paper (Sample Test)",
+  "crumb_en": "HPRCA Teacher Screening",
+  "paper_en": "Model paper (sample test) on the official pattern · 120 questions · 120 marks · 90 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 120 सवाल · 120 अंक · 90 मिनट · कोई negative marking नहीं",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/hprca-teacher-model-1.json",
+  "sections": [
+   [
+    "Himachal Pradesh GK",
+    25
+   ],
+   [
+    "General Knowledge",
+    25
+   ],
+   [
+    "Child Pedagogy & Teaching Aptitude",
+    25
+   ],
+   [
+    "English Language",
+    15
+   ],
+   [
+    "Hindi Language",
+    10
+   ],
+   [
+    "Mathematics",
+    10
+   ],
+   [
+    "General Intelligence & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Teacher Screening Test (Advt 14/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: ek hi paper, 120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b>. Official notice me subject-wise bantwara diya hi nahi gaya hai, isliye is paper ka bantwara — Himachal Pradesh GK 25, General Knowledge 25, Child Pedagogy & Teaching Aptitude 25, English 15, Hindi 10, Mathematics 10, Reasoning 10 — <b>ConvertFiles ka apna model-bantwara hai</b>, board ka ghoshit bantwara nahi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "gspcb-je-jeo-model-1",
+  "exam_slug": "gspcb-je-jeo-2026",
+  "kind": "model",
+  "title_en": "GSPCB Junior Environmental Engineer & Officer — Model Paper (Sample Test)",
+  "title_hi": "GSPCB Junior Environmental Engineer व Officer — मॉडल Paper (Sample Test)",
+  "crumb_en": "GSPCB JE & JEO",
+  "paper_en": "Model paper (sample test) on the official pattern · Konkani Language 10 · Environmental Science & Engineering 30 · GK, Reasoning & Ability 35 · 75 questions · 75 marks · 90 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Konkani 10 · Environmental Science व Engineering 30 · GK, Reasoning व Ability 35 · 75 सवाल · 75 अंक · 90 मिनट",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/gspcb-je-jeo-model-1.json",
+  "sections": [
+   [
+    "Konkani Language",
+    10
+   ],
+   [
+    "Environmental Science & Engineering",
+    30
+   ],
+   [
+    "General Knowledge, Reasoning & Ability",
+    35
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne GSPCB Junior Environmental Engineer & Junior Environmental Officer bharti (Advt No. 02/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal; asal exam me kam se kam 4 ank laana zaroori hai), Environmental Science & Engineering 30, General Knowledge, Reasoning & Ability 35 — kul 75 sawal, 75 marks, 90 minute. <b>Negative marking ka official notification me ullekh nahi hai</b> — isliye is practice test me galat jawab par koi ank nahi katega. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cg-power-je-model-1",
+  "exam_slug": "cg-state-power-companies",
+  "kind": "model",
+  "title_en": "Chhattisgarh Power Companies Junior Engineer (Electrical) — Model Paper (Sample Test)",
+  "title_hi": "Chhattisgarh Power Companies Junior Engineer (Electrical) — मॉडल Paper (Sample Test)",
+  "crumb_en": "CG Power Companies JE (Electrical)",
+  "paper_en": "Model paper (sample test) on the official JE CBT pattern · Part I Professional Subject (Electrical) 80 · Part II General Ability 20 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official JE CBT pattern par bana model paper (sample test) · Part I Professional (Electrical) 80 · Part II General Ability 20 · 100 सवाल · 100 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/cg-power-je-model-1.json",
+  "sections": [
+   [
+    "Professional Subject (Electrical Engineering)",
+    80
+   ],
+   [
+    "General Ability (GK, English, Hindi, Reasoning & Quant)",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne Chhattisgarh Power Companies (CSPDCL/CSPTCL/CSPGCL) JE bharti ke official CBT pattern (Advt 1/2026 & 2/2026: 100 questions, 100 marks, 2 hours, −0.25 negative; Part I Professional 80 + Part II General Ability 20) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Professional section Electrical branch (JE ka sabse bada group) par hai; Civil/Mechanical/Electronics candidates ka Part I alag hoga. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "kea-model-1",
+  "exam_slug": "kea-female-supervisor",
+  "kind": "model",
+  "title_en": "KEA Female Supervisor — Model Paper (Sample Test)",
+  "title_hi": "KEA Female Supervisor — मॉडल Paper (Sample Test)",
+  "crumb_en": "KEA Female Supervisor",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-1 General Knowledge 100 questions · Paper-2 Specific Paper 100 questions · 200 questions · 200 marks · 240 minutes (2 hours per paper) · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-1 General Knowledge 100 सवाल · Paper-2 Specific Paper 100 सवाल · 200 सवाल · 200 अंक · 240 मिनट (प्रति paper 2 घंटे) · −0.25 प्रति गलत उत्तर",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/kea-model-1.json",
+  "sections": [
+   [
+    "Paper-1: General Knowledge",
+    100
+   ],
+   [
+    "Paper-2: Specific Paper (Women & Child Development)",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne KEA Female Supervisor ke official pattern (Paper-1 General Knowledge 100 questions/100 marks/2 hours + Paper-2 Specific Paper 100 questions/100 marks/2 hours; −0.25 negative; 35% minimum qualifying) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Asal exam me dono papers alag-alag baith kar dene hote hain aur compulsory Kannada Language Test (150 marks, qualifying) iske alawa hota hai — ye practice test sirf do MCQ papers ko ek saath deta hai. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "uksssc-technician-model-1",
+  "exam_slug": "uksssc-technician-grade-2",
+  "kind": "model",
+  "title_en": "UKSSSC Technician Grade-II (Electrical) — Model Paper (Sample Test)",
+  "title_hi": "UKSSSC Technician Grade-II (Electrical) — मॉडल Paper (Sample Test)",
+  "crumb_en": "UKSSSC Technician Grade-II (Electrical)",
+  "paper_en": "Model paper (sample test) on the official pattern · Technical Trade Subject 70 · General Hindi, GK & Uttarakhand GK 30 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Technical Trade 70 · General Hindi, GK व Uttarakhand GK 30 · 100 सवाल · 100 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/uksssc-technician-model-1.json",
+  "sections": [
+   [
+    "Technical Subject (Electrical Trade)",
+    70
+   ],
+   [
+    "General Hindi, GK & Uttarakhand GK",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne UKSSSC Technician Grade-II ke official pattern (Advt No. 83/UKSSSC/2026: 100 questions, 100 marks, 2 hours, −0.25 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Paper Electrical trade (sabse bada post-group: 53 of 78 posts) par bana hai; Mechanical (Fitter) trade ke candidates ke liye technical section alag hoga. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "upessc-tgt-model-1",
+  "exam_slug": "upessc-tgt-2026",
+  "kind": "model",
+  "title_en": "UPESSC TGT (Mathematics) — Model Paper (Sample Test)",
+  "title_hi": "UPESSC TGT (गणित) — मॉडल Paper (Sample Test)",
+  "crumb_en": "UPESSC TGT (Mathematics)",
+  "paper_en": "Model paper (sample test) on the official TGT pattern · Mathematics (concerned subject) · 125 questions · 500 marks (4 marks per question) · 120 minutes · No negative marking",
+  "paper_hi": "Official TGT pattern par bana model paper (sample test) · गणित (संबंधित विषय) · 125 सवाल · 500 अंक (प्रति सवाल 4 अंक) · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/upessc-tgt-model-1.json",
+  "sections": [
+   [
+    "Mathematics (Concerned Subject)",
+    125
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne UPESSC TGT ke official pattern (Advt No. 07/2026: 125 MCQ, 500 marks, 2 hours, no negative marking; paper candidate ke apne subject ka hota hai) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. TGT me har subject (Hindi, English, Maths, Sanskrit, Science aadi) ka alag paper hota hai — ye paper sabse aam pattern par <b>Mathematics</b> subject ka hai; dusre subjects ke candidates ke liye subject section alag hoga. Practice test me har question 1 mark par score hota hai (asal exam me 4 marks/question). Sirf practice ke liye hai."
  }
 ]

@@ -9368,7 +9368,8 @@
   "photo_kind": "upload",
   "portal": "missionshakti.odisha.gov.in",
   "posts": 1115,
-  "slug": "olm-odisha-recruitment-2026"
+  "slug": "olm-odisha-recruitment-2026",
+  "model": "olm-odisha-model-1"
  },
  {
   "advt": "Advt 02/2026",
@@ -18892,7 +18893,8 @@
   "photo_kind": "upload",
   "portal": "cpcl.co.in",
   "posts": 41,
-  "slug": "cpcl-executive"
+  "slug": "cpcl-executive",
+  "model": "cpcl-executive-model-1"
  },
  {
   "advt": "Notification No. 07/G/ES/2026",
@@ -22091,7 +22093,8 @@
   "photo_kind": "upload",
   "portal": "uppsc.up.nic.in",
   "posts": 25,
-  "slug": "uppsc-various-posts-2026"
+  "slug": "uppsc-various-posts-2026",
+  "model": "uppsc-programmer-grade-2-model-1"
  },
  {
   "advt": "Advertisement No. 022/2026",

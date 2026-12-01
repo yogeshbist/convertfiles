@@ -1124,5 +1124,100 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPSSSC Lower PCS (Combined Lower Subordinate, Intermediate Level) Main Exam ke <b>official pattern</b> (Advt 26-Exam/2026 ki exam scheme: ek objective paper — 100 questions, 100 marks, 2 ghante, galat jawab par 0.25 negative) ke hisaab se khud banaye hain. Imaandaari se note: <b>is cycle me koi alag descriptive paper hai hi nahi</b> — poori written exam yahi ek objective paper hai (koi interview bhi nahi), aur ye model use <b>poora cover</b> karta hai. Descriptive Hindi paper purane pattern me hota tha, is vigyapan me lagu nahi hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cpcl-executive-model-1",
+  "exam_slug": "cpcl-executive",
+  "kind": "model",
+  "title_en": "CPCL Executive — Model Paper (Sample Test)",
+  "title_hi": "CPCL Executive — मॉडल Paper (Sample Test)",
+  "crumb_en": "CPCL Executive",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · General Aptitude 50 · Discipline Knowledge (Chemical Engineering) 70 · 120 questions · 120 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · General Aptitude 50 · Discipline Knowledge (Chemical Engineering) 70 · 120 सवाल · 120 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/cpcl-executive-model-1.json",
+  "sections": [
+   [
+    "General Aptitude",
+    50
+   ],
+   [
+    "Discipline Knowledge (Chemical Engineering)",
+    70
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CPCL Executive bharti (Advt. No. 02 of 2026, CPCL/HRD:03:056) ke <b>official CBT pattern</b> (General Aptitude 50 sawal + Discipline Knowledge 70 sawal; kul 120 sawal, 120 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> is paper ka Discipline section sirf <b>Chemical Engineering</b> ke liye hai — ye sabse bada post-group hai (Engineer Chemical, 41 posts me se 22); Mechanical / Electrical / Civil / Instrumentation / Information Systems / Official Language post codes ke discipline hisse alag honge, unke liye sirf General Aptitude ke 50 sawal common hain. Post code CPCL 08 (Manager/Sr Manager — Secretarial) par CBT hai hi nahi, wahan ye paper lagu nahi. General Aptitude ke andar chaar sub-areas (Verbal Ability, General Knowledge, Reasoning/Logical Deduction, Numerical Ability) ka bantwara model ka apna hai — notification sirf kul 50 sawal aur sub-area ke naam deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CPCL Executive bharti (Advt. No. 02 of 2026, CPCL/HRD:03:056) ke <b>official CBT pattern</b> (General Aptitude 50 sawal + Discipline Knowledge 70 sawal; kul 120 sawal, 120 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> is paper ka Discipline section sirf <b>Chemical Engineering</b> ke liye hai — ye sabse bada post-group hai (Engineer Chemical, 41 posts me se 22); Mechanical / Electrical / Civil / Instrumentation / Information Systems / Official Language post codes ke discipline hisse alag honge, unke liye sirf General Aptitude ke 50 sawal common hain. Post code CPCL 08 (Manager/Sr Manager — Secretarial) par CBT hai hi nahi, wahan ye paper lagu nahi. General Aptitude ke andar chaar sub-areas (Verbal Ability, General Knowledge, Reasoning/Logical Deduction, Numerical Ability) ka bantwara model ka apna hai — notification sirf kul 50 sawal aur sub-area ke naam deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "uppsc-programmer-grade-2-model-1",
+  "exam_slug": "uppsc-various-posts-2026",
+  "kind": "model",
+  "title_en": "UPPSC Programmer Grade-2 — Model Paper (Sample Test)",
+  "title_hi": "UPPSC Programmer Grade-2 — मॉडल Paper (Sample Test)",
+  "crumb_en": "UPPSC Programmer Grade-2",
+  "paper_en": "Model paper (sample test) on the official Programmer Grade-2 pattern · Computer Application 50 · Logical Ability 15 · Mathematics 10 · English Comprehension 10 · 85 questions · 170 marks · 120 minutes · −1/3 of the question's marks per wrong answer",
+  "paper_hi": "Official Programmer Grade-2 pattern par bana model paper (sample test) · Computer Application 50 · Logical Ability 15 · Mathematics 10 · English Comprehension 10 · 85 सवाल · 170 अंक · 120 मिनट · प्रति गलत उत्तर सवाल के अंकों का −1/3",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/uppsc-programmer-grade-2-model-1.json",
+  "sections": [
+   [
+    "Computer Application",
+    50
+   ],
+   [
+    "Logical Ability",
+    15
+   ],
+   [
+    "Mathematics",
+    10
+   ],
+   [
+    "English Comprehension",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC <b>Programmer Grade-2</b> Examination 2026 (Advt. No. A-5/E-1/2026, Appendix-4) ke <b>official pattern</b> (Computer Application 50 sawal/100 ank, Logical Ability 15/30, Mathematics (Fundamental concepts) 10/20, English Comprehension (Unseen Passage) 10/20; kul 85 sawal, 170 marks, 120 minute; galat jawab par sawal ke ankon ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> ye paper SIRF Programmer Grade-2 post ke liye hai — isi advertisement ke baaki posts (Assistant Architect Planner aur Sports Officer) ke pattern alag hain aur unme descriptive (conventional) paper bhi shamil hai, isliye ye test un posts par lagu nahi. Is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal paper ke negative ka wahi anupaat (asal paper me har sawal 2 ank ka hota hai). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC <b>Programmer Grade-2</b> Examination 2026 (Advt. No. A-5/E-1/2026, Appendix-4) ke <b>official pattern</b> (Computer Application 50 sawal/100 ank, Logical Ability 15/30, Mathematics (Fundamental concepts) 10/20, English Comprehension (Unseen Passage) 10/20; kul 85 sawal, 170 marks, 120 minute; galat jawab par sawal ke ankon ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> ye paper SIRF Programmer Grade-2 post ke liye hai — isi advertisement ke baaki posts (Assistant Architect Planner aur Sports Officer) ke pattern alag hain aur unme descriptive (conventional) paper bhi shamil hai, isliye ye test un posts par lagu nahi. Is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal paper ke negative ka wahi anupaat (asal paper me har sawal 2 ank ka hota hai). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "olm-odisha-model-1",
+  "exam_slug": "olm-odisha-recruitment-2026",
+  "kind": "model",
+  "title_en": "OLM Odisha — Model Paper (Sample Test)",
+  "title_hi": "OLM Odisha — मॉडल Paper (Sample Test)",
+  "crumb_en": "OLM Odisha",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · Logical Reasoning 20 · Quantitative Abilities 20 · General Knowledge 20 · General English 20 · Domain: Rural Development & Livelihoods 20 · 100 questions · 100 marks · 90 minutes · −0.33 per wrong answer",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · Logical Reasoning 20 · Quantitative Abilities 20 · General Knowledge 20 · General English 20 · Domain: Rural Development & Livelihoods 20 · 100 सवाल · 100 अंक · 90 मिनट · −0.33 प्रति गलत उत्तर",
+  "minutes": 90,
+  "neg": "0.33",
+  "data": "mock/olm-odisha-model-1.json",
+  "sections": [
+   [
+    "Logical Reasoning",
+    20
+   ],
+   [
+    "Quantitative Abilities",
+    20
+   ],
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "General English",
+    20
+   ],
+   [
+    "Domain: Rural Development & Livelihoods",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Odisha Livelihoods Mission (OLM) bharti ke <b>official CBT pattern</b> (kul 100 MCQ, 100 marks, 90 minute, English only; galat jawab par −0.33, bina jawab par koi katauti nahi; common syllabus — Logical Reasoning, Quantitative Abilities, General Knowledge, General English — ke saath post ka domain-specific syllabus) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Official pattern section-wise sawal bantwara publish nahi karta — is test ka 20×5 bantwara (har section 20 sawal) model ka apna hai. (2) 57 alag posts ke domain syllabus alag-alag hain; is paper ka Domain section sabse bade vacancy cluster — <b>Block Manager (453) + Block Mission Manager (174)</b> — ke Rural Development / DAY-NRLM / SHG syllabus par hai. Common 80 sawal sabhi posts ke liye lagu hain, lekin Block Accountant cum MIS jaise vishesh posts ke domain hisse ko ye paper cover nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Odisha Livelihoods Mission (OLM) bharti ke <b>official CBT pattern</b> (kul 100 MCQ, 100 marks, 90 minute, English only; galat jawab par −0.33, bina jawab par koi katauti nahi; common syllabus — Logical Reasoning, Quantitative Abilities, General Knowledge, General English — ke saath post ka domain-specific syllabus) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Official pattern section-wise sawal bantwara publish nahi karta — is test ka 20×5 bantwara (har section 20 sawal) model ka apna hai. (2) 57 alag posts ke domain syllabus alag-alag hain; is paper ka Domain section sabse bade vacancy cluster — <b>Block Manager (453) + Block Mission Manager (174)</b> — ke Rural Development / DAY-NRLM / SHG syllabus par hai. Common 80 sawal sabhi posts ke liye lagu hain, lekin Block Accountant cum MIS jaise vishesh posts ke domain hisse ko ye paper cover nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

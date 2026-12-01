@@ -22,6 +22,31 @@
     "General Awareness",
     40
    ]
-  ]
+  ],
+  "crumb_en": "RRB NTPC Graduate CBT-1",
+  "note_en": "Note: Ye questions pichle saal ke asal RRB NTPC exam se liye gaye hain aur <b>sirf practice / preparation ke liye</b> hain. Hum ye dawa nahi karte ki yehi questions aane wale exam me aayenge. Original paper me 100 questions the — 2 questions (Q.27, Q.75) ke official print me hi text adhoora tha, isliye is test me 98 rakhe gaye hain."
+ },
+ {
+  "slug": "dsssb-je-electrical-pyq",
+  "exam_slug": "dsssb-advt-06-2026",
+  "title_en": "DSSSB JE (Electrical) — Previous Year Paper Mock Test",
+  "title_hi": "DSSSB JE (Electrical) — पिछला Paper Mock Test",
+  "crumb_en": "DSSSB JE (Electrical)",
+  "paper_en": "Real previous-year paper: DSSSB Junior Engineer (Electrical) · 200 questions · 120 minutes · +1 / −0.25",
+  "paper_hi": "असल पिछला paper: DSSSB Junior Engineer (Electrical) · 200 सवाल · 120 मिनट · +1 / −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/dsssb-je-electrical.json",
+  "sections": [
+   [
+    "Electrical Engineering (Discipline)",
+    147
+   ],
+   [
+    "English Language & Comprehension",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye questions DSSSB JE (Electrical) ke asal previous-year paper se liye gaye hain aur <b>sirf practice / preparation ke liye</b> hain. Hum ye dawa nahi karte ki yehi questions aane wale exam me aayenge. Original paper me 200 questions the — 3 questions (Q.10, Q.13, Q.148) board ne khud discrepancy ki wajah se ignore kiye the, isliye is test me 197 rakhe gaye hain. Paper ka English version use hua hai aur questions original print ki image ke roop me dikhte hain — options print se padh kar neeche number chunein."
  }
 ]

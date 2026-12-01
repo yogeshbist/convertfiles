@@ -1682,7 +1682,7 @@
   var DATA = JSON.parse(dataEl.textContent);
   var QUESTIONS = DATA.questions;
   var TOTAL_TIME = (DATA.minutes || 90) * 60;
-  var NEG = 1 / 3;
+  var NEG = (function () { var n = String(DATA.neg == null ? '0' : DATA.neg); if (n.indexOf('/') > -1) { var p = n.split('/'); return parseFloat(p[0]) / parseFloat(p[1]); } return parseFloat(n) || 0; })();
   var cur = 0, done = false, left = TOTAL_TIME, timerId = null, lastTs = null;
   var answers = [], marked = {}, visited = {}, qtime = [];
   for (var i = 0; i < QUESTIONS.length; i++) { answers.push(null); qtime.push(0); }
@@ -1797,7 +1797,7 @@
     topics.filter(function (x) { return x.st.att >= 2 && x.st.acc < 50; }).slice(0, 3).forEach(function (x) {
       F.push('<b>' + x.t + '</b> (' + x.s + ') me ' + x.st.att + ' me se ' + (x.st.att - x.st.cor) + ' galat. Is topic ke basic concepts dobara padho, phir kam se kam 20 practice questions lagao — seedha full test mat do.');
     });
-    if (S.wrong >= 5) F.push('Galat jawabon se kul <b>&minus;' + (Math.round(S.wrong * NEG * 100) / 100) + ' marks</b> kate. Jin sawalon me do options ke beech confuse ho, wahi attempt karo; bilkul andaza-nahi wale sawal chhodna is paper me faydemand hai — har 3 galat, 1 sahi ka number kha jate hain.');
+    if (S.wrong >= 5) F.push('Galat jawabon se kul <b>&minus;' + (Math.round(S.wrong * NEG * 100) / 100) + ' marks</b> kate. Jin sawalon me do options ke beech confuse ho, wahi attempt karo; bilkul andaza-nahi wale sawal chhodna is paper me faydemand hai' + (Math.abs(NEG - 1 / 3) < 0.001 ? ' — har 3 galat, 1 sahi ka number kha jate hain.' : '.') );
     subjStats.forEach(function (x) {
       if (x.st.att >= 5 && x.st.avg >= 80 && x.st.acc < 65) F.push('<b>' + x.s + '</b> me per question avg ' + x.st.avg + ' sec laga — time zyada, accuracy kam. Pehle bina timer ke accuracy lao, phir dheere-dheere speed badhao; lambey sawalo ko pehle mark karke chhodo, aakhir me laut kar karo.');
       if (x.st.skip >= 6) {

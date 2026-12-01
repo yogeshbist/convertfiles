@@ -2030,7 +2030,7 @@ for _m in MOCKTESTS:
     _payload = json.dumps({'minutes': _m['minutes'], 'neg': _m['neg'], 'questions': _qs},
                           ensure_ascii=False).replace('</', '<\\/')
     _secrows = ''.join('<tr><td><b>%s</b></td><td>%d</td></tr>' % (esc(s), n) for s, n in _m['sections'])
-    _tc, _tc_ld = crumbs([('Home', '/'), ('Mock Tests', '/mock-tests/'), ('RRB NTPC Graduate CBT-1', None)])
+    _tc, _tc_ld = crumbs([('Home', '/'), ('Mock Tests', '/mock-tests/'), (_m['crumb_en'], None)])
     _tb = ['<div class="mt-wrap">', _tc]
     _tb.append(
         '<section id="mt-screen-start"><div class="mt-card">'
@@ -2040,10 +2040,7 @@ for _m in MOCKTESTS:
         '<span class="mt-chip neg">Galat jawab: −%s (negative)</span></div>' % (_nq, _m['minutes'], _nq, _m['neg']) +
         '<h3 class="mt-h3">Sections</h3><div class="mt-tablewrap"><table class="mt-table">'
         '<tr><th>Section</th><th>Questions</th></tr>' + _secrows + '</table></div>' +
-        '<div class="mt-note"><b>Note:</b> Ye questions pichle saal ke asal RRB NTPC exam se liye gaye hain aur '
-        '<b>sirf practice / preparation ke liye</b> hain. Hum ye dawa nahi karte ki yehi questions aane wale exam me aayenge. '
-        'Original paper me 100 questions the — 2 questions (Q.27, Q.75) ke official print me hi text adhoora tha, '
-        'isliye is test me %d rakhe gaye hain.</div>' % _nq +
+        '<div class="mt-note">' + _m['note_en'] + '</div>' +
         '<h3 class="mt-h3">Instructions</h3><ul class="mt-inst">'
         '<li>Test shuru karte hi <b>%d minute ka timer</b> chalega. Samay khatm hote hi test <b>apne aap submit</b> ho jayega.</li>' % _m['minutes'] +
         '<li>Har question ke 4 options hain — ek sahi hai. <b>Clear</b> se jawab hat jayega, <b>Mark for Review</b> se sawal baad ke liye chinhit hoga.</li>'
@@ -2054,7 +2051,7 @@ for _m in MOCKTESTS:
         '</div></section>')
     _tb.append(
         '<section id="mt-screen-test" hidden><div class="mt-topbar"><div class="mt-topbar-in">'
-        '<b>RRB NTPC CBT-1 · PYQ Test</b><span class="mt-small" id="mt-att"></span>'
+        '<b>' + esc(_m['crumb_en']) + ' · PYQ Test</b><span class="mt-small" id="mt-att"></span>'
         '<div class="mt-timer" id="mt-timer">%d:00</div>' % _m['minutes'] +
         '<button class="btn primary" id="mt-submit-top">Submit Test</button></div>'
         '<div class="mt-progress"><i id="mt-prog"></i></div></div>'
@@ -2076,10 +2073,10 @@ for _m in MOCKTESTS:
     _tb.append('</div>')
     _tpage = replace_block(BASE, 'page:meta', page_meta(
         _m['title_en'] + ' — Free Online Test with Timer & Topic-wise Feedback',
-        'RRB NTPC Graduate CBT-1 ka asal 6 June 2025 paper online mock test ke roop me do — %d questions, %d minute timer, auto-submit, instant result aur topic-wise feedback. Free, no sign-up.' % (_nq, _m['minutes']),
+        '%s ka asal previous-year paper online mock test ke roop me do — %d questions, %d minute timer, auto-submit, instant result aur topic-wise feedback. Free, no sign-up.' % (_m['crumb_en'], _nq, _m['minutes']),
         'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld]))
     _tpage = replace_block(_tpage, 'page:body', '\n'.join(_tb))
-    _tpage = _tpage.replace('<h1>Free Online File Converter</h1>', '<h1>RRB NTPC Graduate CBT-1 — Mock Test</h1>')
+    _tpage = _tpage.replace('<h1>Free Online File Converter</h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
     _tpage = _tpage.replace(HERO_P, '<p>Asal previous-year paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes'])
     write('mock-tests/' + _m['slug'] + '/index.html', hide_converter(strip_home(_tpage)))
 

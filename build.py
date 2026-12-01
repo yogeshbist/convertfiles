@@ -1955,21 +1955,29 @@ _MOCK_FAQS = {
 for _lang in ('en', 'hi'):
     _hi = _lang == 'hi'
     _base = 'hi/' if _hi else ''
-    _closed = sorted((e for e in EXAMS if exam_stage(e) != 'open'),
+    # Yogesh (1 Dec): the hub keeps closed exams ONLY from boards whose exams
+    # repeat in cycles (railway, SSC-type selection boards, PSCs, banks) —
+    # their PYQs serve the next cycle. One-off past recruitments stay in the
+    # Exam Form Centre, not here.
+    _REPEAT_KEYS = ('railway recruitment', 'staff selection', 'subordinate service',
+                    'public service commission', 'education service selection', 'bank',
+                    'examinations authority', 'state selection board')
+    _closed = sorted((e for e in EXAMS if exam_stage(e) != 'open'
+                      and any(k in e['board_en'].lower() for k in _REPEAT_KEYS)),
                      key=lambda e: e['dates']['apply_end'], reverse=True)
     _all_exams = EXAMS_SORTED + _closed
     _hb = ['<section class="seo hub exam-hub">']
     _hc, _hc_ld = crumbs([('Home', '/'), ('Mock Tests', None)])
     _hb.append(_hc)
     _hb.append('<p class="lead">%s</p>' % (
-        'पिछले सालों के असल exam papers, अब online test के रूप में — timer, auto-submit और तुरंत result के साथ। नीचे card-wise सारे exams हैं: जिनके form चल रहे हैं वे पहले (सबसे नज़दीक last date सबसे ऊपर), फिर पिछले exams। हर test के बाद topic-wise feedback मिलेगा कि तैयारी कहाँ कमज़ोर है। सब बिल्कुल free, कोई sign-up नहीं।' if _hi else
-        'Real previous-year exam papers as online tests — with a timer, auto-submit and an instant result. Below, every exam as a card: exams whose forms are still open come first (soonest last date on top), then past exams. After every test you get topic-wise feedback on exactly where your preparation is weak. All free, no sign-up.'))
+        'पिछले सालों के असल exam papers, अब online test के रूप में — timer, auto-submit और तुरंत result के साथ। नीचे card-wise exams हैं: जिनके form चल रहे हैं वे पहले (सबसे नज़दीक last date सबसे ऊपर), फिर बड़े repeat होने वाले exams (Railway, SSC, DSSSB, UPSC, bank, PSC) के पिछले cycle — जिनके papers से अगले cycle की तैयारी होती है। हर test के बाद topic-wise feedback मिलेगा कि तैयारी कहाँ कमज़ोर है। सब बिल्कुल free, कोई sign-up नहीं।' if _hi else
+        'Real previous-year exam papers as online tests — with a timer, auto-submit and an instant result. Below, the exams as cards: exams whose forms are still open come first (soonest last date on top), then the previous cycles of the big recurring exams (Railway, SSC, DSSSB, UPSC, banks, PSCs) whose papers the next cycle is prepared from. After every test you get topic-wise feedback on exactly where your preparation is weak. All free, no sign-up.'))
     _hb.append('<h2>%s</h2>' % ('Taiyaar Mock Tests — abhi do' if _hi else 'Ready Mock Tests — take one now'))
     _hb.append('<div class="exam-grid">' + ''.join(_mock_test_card(_m, _lang) for _m in MOCKTESTS) + '</div>')
     _hb.append('<h2>%s</h2>' % ('सारे Exams — Mock Test ki sthiti' if _hi else 'All Exams — Mock Test status'))
     _hb.append('<p>%s</p>' % (
         'जिन exams के official पिछले papers हमारे पास verified हैं, उनके test LIVE हैं। बाकी exams के test ek-ek karke ban rahe hain — pehle un exams ke jin ke form abhi chal rahe hain. Card par click karne se LIVE test wala page ya exam ki jaankari wala page khulega।' if _hi else
-        'Tests are LIVE for the exams whose official previous-year papers we hold verified. Tests for the remaining exams are being built one by one — upcoming exams first. Click a card to open its live test, or the exam\u2019s detail page.'))
+        'Tests are LIVE for the exams whose official previous-year papers we hold verified. Tests for the remaining exams are being built one by one — upcoming exams first. Past one-off recruitments are not listed here; they live in the Exam Form Centre. Click a card to open its live test, or the exam\u2019s detail page.'))
     _hb.append('<div class="exam-search"><div class="exam-search-pill"><span class="exam-search-ic" aria-hidden="true"><svg><use href="#i-search"/></svg></span>'
                '<input type="search" id="examSearch" autocomplete="off" placeholder="%s" aria-label="%s">'
                '<button type="button" class="exam-search-btn" id="examGo">%s</button></div>'

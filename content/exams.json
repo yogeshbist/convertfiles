@@ -224,7 +224,8 @@
   "posts": 3548,
   "slug": "rrb-ntpc-graduate",
   "stage": "result-awaited",
-  "mock": "rrb-ntpc-graduate-cbt1-2025"
+  "mock": "rrb-ntpc-graduate-cbt1-2025",
+  "model": "rrb-ntpc-graduate-model-1"
  },
  {
   "advt": "CEN 07/2026",
@@ -1305,7 +1306,8 @@
   "portal": "rrbapply.gov.in",
   "posts": 1265,
   "slug": "rrb-station-master",
-  "mock": "rrb-ntpc-graduate-cbt1-2025"
+  "mock": "rrb-ntpc-graduate-cbt1-2025",
+  "model": "rrb-ntpc-graduate-model-1"
  },
  {
   "advt": "Advt 26-Exam/2026",
@@ -2963,7 +2965,8 @@
   "portal": "dsssbonline.nic.in",
   "posts": 1260,
   "slug": "dsssb-advt-06-2026",
-  "mock": "dsssb-je-electrical-pyq"
+  "mock": "dsssb-je-electrical-pyq",
+  "model": "dsssb-je-electrical-model-1"
  },
  {
   "advt": "Advt 468/202627",
@@ -44123,7 +44126,8 @@
   "portal": "jkb.bank.in",
   "posts": 1033,
   "slug": "jk-bank-banking-associate-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "jk-bank-ba-model-1"
  },
  {
   "advt": "Notification No. JKB/HR/Rectt/2026-492, dated 07-11-2026",

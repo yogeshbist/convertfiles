@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Mathematics",
+  "topic": "Number System",
+  "q": "What is the unit digit of 3^5?",
+  "options": [
+   "3",
+   "0",
+   "4",
+   "6"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Mathematics",
+  "topic": "Number System",
+  "q": "The LCM of 36 and 84 is:",
+  "options": [
+   "264",
+   "12",
+   "252",
+   "240"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 3,
+  "subject": "Mathematics",
+  "topic": "Number System",
+  "q": "What is the remainder when 1473 is divided by 13?",
+  "options": [
+   "4",
+   "2",
+   "7",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "Mathematics",
+  "topic": "Simplification",
+  "q": "Simplify: 48 ÷ 6 × 9 + 14 − 25",
+  "options": [
+   "61",
+   "71",
+   "85",
+   "49"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 5,
+  "subject": "Mathematics",
+  "topic": "Simplification",
+  "q": "Simplify: 15% of 640 + 25% of 320",
+  "options": [
+   "176",
+   "196",
+   "160",
+   "136"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "Mathematics",
+  "topic": "Percentage",
+  "q": "The price of an article is increased by 15% from ₹800. What is the new price (in ₹)?",
+  "options": [
+   "880",
+   "920",
+   "980",
+   "680"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "Mathematics",
+  "topic": "Percentage",
+  "q": "In a school of 450 students, 60% passed an examination. How many students failed?",
+  "options": [
+   "180",
+   "210",
+   "135",
+   "270"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "Mathematics",
+  "topic": "Percentage",
+  "q": "A student scored 72% marks in an examination of 600 maximum marks. How many marks did he score?",
+  "options": [
+   "420",
+   "456",
+   "414",
+   "432"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "Mathematics",
+  "topic": "Profit & Loss",
+  "q": "An article is bought for ₹1250 and sold for ₹1500. The profit percentage is:",
+  "options": [
+   "20%",
+   "24%",
+   "15%",
+   "12%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "Mathematics",
+  "topic": "Profit & Loss",
+  "q": "The marked price of a shirt is ₹2000. After a discount of 10%, its selling price is (in ₹):",
+  "options": [
+   "1800",
+   "1900",
+   "2000",
+   "1700"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 11,
+  "subject": "Mathematics",
+  "topic": "Simple & Compound Interest",
+  "q": "The simple interest on ₹8000 at 6% per annum for 3 years is (in ₹):",
+  "options": [
+   "1200",
+   "720",
+   "1440",
+   "1920"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "Mathematics",
+  "topic": "Simple & Compound Interest",
+  "q": "The compound interest on ₹10000 at 10% per annum for 2 years, compounded annually, is (in ₹):",
+  "options": [
+   "2200",
+   "2300",
+   "2100",
+   "2000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Mathematics",
+  "topic": "Simple & Compound Interest",
+  "q": "The difference between compound interest and simple interest on ₹5000 at 8% per annum for 2 years is (in ₹):",
+  "options": [
+   "48",
+   "24",
+   "32",
+   "64"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "Mathematics",
+  "topic": "Ratio & Proportion",
+  "q": "₹3500 is divided between A and B in the ratio 3:4. A's share is (in ₹):",
+  "options": [
+   "1500",
+   "1250",
+   "2000",
+   "1750"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 15,
+  "subject": "Mathematics",
+  "topic": "Ratio & Proportion",
+  "q": "A invests ₹6000 and B invests ₹4000 in a business. If the total profit at the end of the year is ₹2500, A's share of the profit is (in ₹):",
+  "options": [
+   "1000",
+   "1250",
+   "1500",
+   "2000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "Mathematics",
+  "topic": "Average",
+  "q": "The average of the numbers 12, 18, 24, 30, 36 is:",
+  "options": [
+   "27",
+   "30",
+   "22",
+   "24"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "Mathematics",
+  "topic": "Average",
+  "q": "The average weight of 10 persons is 45 kg. When one person leaves the group, the average weight of the remaining persons becomes 44 kg. The weight of the person who left is (in kg):",
+  "options": [
+   "54",
+   "49",
+   "58",
+   "44"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Mathematics",
+  "topic": "Time & Work",
+  "q": "A can complete a work in 12 days and B can complete the same work in 24 days. Working together, in how many days will they complete the work?",
+  "options": [
+   "8 days",
+   "6 days",
+   "30 days",
+   "15 days"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Mathematics",
+  "topic": "Time & Work",
+  "q": "If 15 men can complete a piece of work in 20 days, in how many days can 25 men complete the same work (assuming equal efficiency)?",
+  "options": [
+   "30",
+   "10",
+   "12",
+   "15"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "Mathematics",
+  "topic": "Time & Work",
+  "q": "Pipe A can fill a tank in 6 hours and pipe B can fill it in 12 hours. If both pipes are opened together, the tank will be filled in:",
+  "options": [
+   "3 hours",
+   "5 hours",
+   "4 hours",
+   "18 hours"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "Mathematics",
+  "topic": "Time, Speed & Distance",
+  "q": "A train running at 72 km/h crosses a pole in 9 seconds. The length of the train is (in metres):",
+  "options": [
+   "200",
+   "180",
+   "220",
+   "150"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Mathematics",
+  "topic": "Time, Speed & Distance",
+  "q": "A bus covers a distance of 240 km in 4 hours. Its average speed is:",
+  "options": [
+   "50 km/h",
+   "75 km/h",
+   "60 km/h",
+   "65 km/h"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "Mathematics",
+  "topic": "Time, Speed & Distance",
+  "q": "Two trains of lengths 120 m and 180 m are running in opposite directions at 40 km/h and 50 km/h respectively. The time taken by them to cross each other is:",
+  "options": [
+   "8 seconds",
+   "12 seconds",
+   "14 seconds",
+   "18 seconds"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "Mathematics",
+  "topic": "Mensuration",
+  "q": "The area of a circle of radius 7 cm is (use π = 22/7):",
+  "options": [
+   "144 cm²",
+   "126 cm²",
+   "154 cm²",
+   "176 cm²"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 25,
+  "subject": "Mathematics",
+  "topic": "Mensuration",
+  "q": "The volume of a cylinder of radius 7 cm and height 10 cm is (use π = 22/7):",
+  "options": [
+   "1540 cm³",
+   "1320 cm³",
+   "770 cm³",
+   "1650 cm³"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "q": "If a = 12 and b = 8, the value of (a + b)² is:",
+  "options": [
+   "496",
+   "400",
+   "300",
+   "208"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "q": "The sum of the roots of the equation x² − 7x + 12 = 0 is:",
+  "options": [
+   "5",
+   "12",
+   "7",
+   "-7"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "q": "The value of sin 30° + cos 60° is:",
+  "options": [
+   "1",
+   "3/2",
+   "√3/2",
+   "1/2"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "Mathematics",
+  "topic": "Geometry",
+  "q": "Two angles of a triangle are 55° and 75°. The third angle is:",
+  "options": [
+   "40°",
+   "65°",
+   "60°",
+   "50°"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "Mathematics",
+  "topic": "Data Interpretation",
+  "q": "The sales (in lakh units) of a company in four years were — 2019: 40, 2020: 55, 2021: 65, 2022: 80. The percentage increase in sales from 2021 to 2022 is (approx.):",
+  "options": [
+   "30%",
+   "15%",
+   "23%",
+   "25%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 31,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark (?) in the following number series?\n\n5, 10, 20, 40, 80, ?",
+  "options": [
+   "158",
+   "170",
+   "160",
+   "164"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark (?) in the following number series?\n\n2, 6, 12, 20, 30, ?",
+  "options": [
+   "40",
+   "46",
+   "42",
+   "52"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark (?) in the following number series?\n\n3, 8, 15, 24, 35, ?",
+  "options": [
+   "52",
+   "46",
+   "48",
+   "58"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark (?) in the following number series?\n\n4, 9, 19, 39, 79, ?",
+  "options": [
+   "157",
+   "163",
+   "169",
+   "159"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Letter Series",
+  "q": "What should come in place of the question mark (?) in the following letter series?\n\nA, D, G, J, M, ?",
+  "options": [
+   "Q",
+   "P",
+   "O",
+   "S"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Letter Series",
+  "q": "What should come in place of the question mark (?) in the following letter series?\n\nZ, X, V, T, R, ?",
+  "options": [
+   "M",
+   "P",
+   "O",
+   "Q"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Alphanumeric Series",
+  "q": "What should come in place of the question mark (?) in the following series?\n\nC3, F6, I9, L12, ?",
+  "options": [
+   "O15",
+   "P15",
+   "N15",
+   "O14"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code language, 'BOOK' is written as 'CPPL'. How will 'READ' be written in the same code language?",
+  "options": [
+   "TGCF",
+   "QDZC",
+   "SFBE",
+   "UHDG"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code language, 'CAT' is written as '3120'. How will 'DOG' be written in the same code language?",
+  "options": [
+   "4156",
+   "4157",
+   "4167",
+   "4158"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code language, 'TRAIN' is written as 'NIART'. How will 'PLANT' be written in the same code language?",
+  "options": [
+   "PLATN",
+   "PLANT",
+   "TNALP",
+   "NALPT"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Analogy",
+  "q": "Select the option that is related to the third number in the same way as the second number is related to the first number.\n\n5 : 26 :: 7 : ?",
+  "options": [
+   "51",
+   "48",
+   "64",
+   "50"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Analogy",
+  "q": "Select the option that is related to the third word in the same way as the second word is related to the first word.\n\nDoctor : Hospital :: Teacher : ?",
+  "options": [
+   "Office",
+   "Court",
+   "School",
+   "Laboratory"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Analogy",
+  "q": "Select the option that is related to the third number in the same way as the second number is related to the first number.\n\n121 : 11 :: 256 : ?",
+  "options": [
+   "16",
+   "18",
+   "15",
+   "14"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 44,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Odd One Out",
+  "q": "Three of the following four numbers are alike in a certain way and one is different. Select the different one.",
+  "options": [
+   "169",
+   "144",
+   "121",
+   "190"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Odd One Out",
+  "q": "Three of the following four words are alike in a certain way and one is different. Select the different one.",
+  "options": [
+   "Mango",
+   "Potato",
+   "Apple",
+   "Banana"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Blood Relations",
+  "q": "A is the brother of B. B is the mother of C. How is A related to C?",
+  "options": [
+   "Maternal uncle",
+   "Paternal uncle",
+   "Father",
+   "Brother"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Blood Relations",
+  "q": "Pointing to a photograph of a woman, Ravi said, \"She is the daughter of my grandfather's only son.\" How is the woman related to Ravi?",
+  "options": [
+   "Cousin",
+   "Sister",
+   "Aunt",
+   "Mother"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 48,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Blood Relations",
+  "q": "P is the wife of Q. Q is the father of R. R is the brother of S. How is P related to S?",
+  "options": [
+   "Grandmother",
+   "Aunt",
+   "Sister",
+   "Mother"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Direction Sense",
+  "q": "A man walks 5 km towards the East. Then he turns left and walks 3 km. Then he turns left again and walks 5 km. How far is he from his starting point?",
+  "options": [
+   "5 km",
+   "8 km",
+   "13 km",
+   "3 km"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Direction Sense",
+  "q": "Rita walks 3 km towards the North and then 4 km towards the East. What is the shortest distance between her starting point and her final position?",
+  "options": [
+   "7 km",
+   "5 km",
+   "6 km",
+   "12 km"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Ranking & Order",
+  "q": "In a row of 45 students, Ravi is 15th from the left end. What is his position from the right end?",
+  "options": [
+   "31st",
+   "30th",
+   "29th",
+   "33rd"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 52,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Ranking & Order",
+  "q": "Among five friends A, B, C, D and E, C is taller than A, who is taller than B. E is taller than D, who is taller than B. C is taller than E, and A is taller than E. Who is the tallest among them?",
+  "options": [
+   "C",
+   "D",
+   "B",
+   "A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Syllogism",
+  "q": "Statements: All pens are books. All books are chairs.\nConclusions: I. All pens are chairs. II. Some chairs are pens.\n\nWhich of the conclusions logically follow(s)?",
+  "options": [
+   "Only conclusion II follows",
+   "Both conclusions I and II follow",
+   "Only conclusion I follows",
+   "Neither conclusion follows"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Syllogism",
+  "q": "Statements: Some cats are dogs. All dogs are animals.\nConclusions: I. Some cats are animals. II. All cats are animals.\n\nWhich of the conclusions logically follow(s)?",
+  "options": [
+   "Only conclusion I follows",
+   "Both conclusions I and II follow",
+   "Neither conclusion follows",
+   "Only conclusion II follows"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 55,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Statement & Conclusion",
+  "q": "Statement: All students who study regularly pass the examination. Ramesh studies regularly.\nConclusions: I. Ramesh will pass the examination. II. Ramesh is the most intelligent student of his class.\n\nWhich of the conclusions logically follow(s)?",
+  "options": [
+   "Neither conclusion follows",
+   "Both conclusions I and II follow",
+   "Only conclusion II follows",
+   "Only conclusion I follows"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 56,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Statement & Conclusion",
+  "q": "Statement: In a one-day cricket match, the total runs made by a team were 200, out of which 160 runs were made by spinners.\nConclusions: I. 80% of the team consists of spinners. II. The opening batsmen were spinners.\n\nWhich of the conclusions logically follow(s)?",
+  "options": [
+   "Only conclusion I follows",
+   "Both conclusions I and II follow",
+   "Only conclusion II follows",
+   "Neither conclusion follows"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Calendar",
+  "q": "What day of the week will be on 15 August 2027?",
+  "options": [
+   "Monday",
+   "Wednesday",
+   "Tuesday",
+   "Sunday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 58,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Clock",
+  "q": "What is the angle between the hour hand and the minute hand of a clock at 4:20?",
+  "options": [
+   "35°",
+   "10°",
+   "5°",
+   "25°"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Puzzles & Seating",
+  "q": "Five persons P, Q, R, S and T are sitting in a row facing North. R sits in the exact middle. Q sits at the right end. P sits second to the left of R. S sits immediately to the right of P.\n\nWho sits at the left end of the row?",
+  "options": [
+   "Q",
+   "P",
+   "R",
+   "S"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "General Intelligence & Reasoning",
+  "topic": "Mathematical Operations",
+  "q": "If '+' means '×', '−' means '+', '×' means '−' and '÷' means '+', then the value of 8 + 4 − 2 is:",
+  "options": [
+   "24",
+   "34",
+   "14",
+   "40"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "In the First Battle of Panipat (1526), Babur defeated which ruler?",
+  "options": [
+   "Sher Shah Suri",
+   "Rana Sanga",
+   "Humayun",
+   "Ibrahim Lodi"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "The Battle of Plassey (1757) was fought between the British East India Company and whom?",
+  "options": [
+   "Tipu Sultan",
+   "Hyder Ali",
+   "Mir Jafar",
+   "Siraj-ud-Daulah, the Nawab of Bengal"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 63,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "In which year was the Quit India Movement launched?",
+  "options": [
+   "1942",
+   "1920",
+   "1930",
+   "1947"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "The Dandi March of 1930 was undertaken by Mahatma Gandhi to protest against which law?",
+  "options": [
+   "The Vernacular Press Act",
+   "The salt law",
+   "The Arms Act",
+   "The Rowlatt Act"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 65,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "The Jallianwala Bagh massacre of 1919 took place in which city?",
+  "options": [
+   "Lahore",
+   "Amritsar",
+   "Lucknow",
+   "Delhi"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 66,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "Who was the founder of the Maurya Empire?",
+  "options": [
+   "Bindusara",
+   "Samudragupta",
+   "Chandragupta Maurya",
+   "Ashoka"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 67,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "Most of Ashoka's edicts were written in which script?",
+  "options": [
+   "Tamil",
+   "Brahmi",
+   "Kharoshthi",
+   "Devanagari"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "Who was the first Indian to become the Governor-General of independent India?",
+  "options": [
+   "Sardar Vallabhbhai Patel",
+   "Jawaharlal Nehru",
+   "C. Rajagopalachari",
+   "Dr. Rajendra Prasad"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "In which year was the Indian National Congress founded?",
+  "options": [
+   "1920",
+   "1905",
+   "1885",
+   "1867"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "The Battle of Haldighati (1576) was fought between Maharana Pratap and the forces of which Mughal emperor?",
+  "options": [
+   "Akbar",
+   "Babur",
+   "Aurangzeb",
+   "Shah Jahan"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which is the largest state of India by area?",
+  "options": [
+   "Rajasthan",
+   "Maharashtra",
+   "Madhya Pradesh",
+   "Uttar Pradesh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which river is known as the 'Sorrow of Bihar'?",
+  "options": [
+   "Ganga",
+   "Son",
+   "Kosi",
+   "Gandak"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "General Awareness",
+  "topic": "World Geography",
+  "q": "The Tropic of Cancer passes through how many Indian states?",
+  "options": [
+   "6",
+   "9",
+   "7",
+   "8"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 74,
+  "subject": "General Awareness",
+  "topic": "World Geography",
+  "q": "Which is the largest planet of our solar system?",
+  "options": [
+   "Saturn",
+   "Earth",
+   "Jupiter",
+   "Neptune"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 75,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which is the southernmost point of India (located in the Nicobar Islands)?",
+  "options": [
+   "Indira Point",
+   "Kanyakumari",
+   "Point Calimere",
+   "Minicoy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "General Awareness",
+  "topic": "World Geography",
+  "q": "The Sahara Desert is located in which continent?",
+  "options": [
+   "South America",
+   "Asia",
+   "Australia",
+   "Africa"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "General Awareness",
+  "topic": "World Geography",
+  "q": "What is the capital of Australia?",
+  "options": [
+   "Sydney",
+   "Perth",
+   "Canberra",
+   "Melbourne"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 78,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which Indian state has the longest coastline?",
+  "options": [
+   "Tamil Nadu",
+   "Gujarat",
+   "Andhra Pradesh",
+   "Maharashtra"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Article 21 of the Indian Constitution is related to which right?",
+  "options": [
+   "Right to Equality",
+   "Right against Exploitation",
+   "Right to Freedom of Religion",
+   "Right to Life and Personal Liberty"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 80,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who was the first President of India?",
+  "options": [
+   "Giani Zail Singh",
+   "Dr. A.P.J. Abdul Kalam",
+   "Dr. S. Radhakrishnan",
+   "Dr. Rajendra Prasad"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The 73rd Constitutional Amendment is related to which institution?",
+  "options": [
+   "Anti-defection",
+   "Panchayati Raj",
+   "Municipalities",
+   "Cooperative Societies"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The Finance Commission of India is constituted under which Article?",
+  "options": [
+   "Article 263",
+   "Article 312",
+   "Article 368",
+   "Article 280"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "What is the minimum age required to become a member of the Lok Sabha?",
+  "options": [
+   "35 years",
+   "25 years",
+   "21 years",
+   "30 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 84,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Fundamental Rights are enshrined in which Part of the Indian Constitution?",
+  "options": [
+   "Part II",
+   "Part III",
+   "Part V",
+   "Part IV"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 85,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who appoints the Governor of a State in India?",
+  "options": [
+   "The Vice-President",
+   "The President",
+   "The Chief Justice of India",
+   "The Prime Minister"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The Constitution of India came into force on which date?",
+  "options": [
+   "26 January 1949",
+   "26 January 1950",
+   "15 August 1947",
+   "26 November 1949"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "What is the chemical symbol of gold?",
+  "options": [
+   "Gd",
+   "Au",
+   "Go",
+   "Ag"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "What is the speed of light in vacuum (approximately)?",
+  "options": [
+   "3 × 10⁵ m/s",
+   "3 × 10⁶ m/s",
+   "3 × 10⁷ m/s",
+   "3 × 10⁸ m/s"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Night blindness is caused by the deficiency of which vitamin?",
+  "options": [
+   "Vitamin C",
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin B12"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "What is the SI unit of force?",
+  "options": [
+   "Watt",
+   "Pascal",
+   "Joule",
+   "Newton"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Which gas is absorbed by green plants for photosynthesis?",
+  "options": [
+   "Nitrogen",
+   "Carbon dioxide",
+   "Oxygen",
+   "Hydrogen"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Which is the hardest naturally occurring substance?",
+  "options": [
+   "Iron",
+   "Quartz",
+   "Platinum",
+   "Diamond"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "What is the pH value of a neutral solution at 25°C?",
+  "options": [
+   "1",
+   "0",
+   "14",
+   "7"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "Which instrument is used to measure atmospheric pressure?",
+  "options": [
+   "Hygrometer",
+   "Thermometer",
+   "Altimeter",
+   "Barometer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "General Awareness",
+  "topic": "Railways",
+  "q": "The first railway in India ran in 1853 between which two places?",
+  "options": [
+   "Delhi and Agra",
+   "Chennai and Arcot",
+   "Kolkata and Howrah",
+   "Mumbai and Thane"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 96,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "In which year did India's Chandrayaan-3 mission successfully land near the Moon's south pole?",
+  "options": [
+   "2023",
+   "2021",
+   "2024",
+   "2019"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 97,
+  "subject": "General Awareness",
+  "topic": "Books & Authors",
+  "q": "Who wrote the poetry collection 'Gitanjali'?",
+  "options": [
+   "Sarojini Naidu",
+   "Subhas Chandra Bose",
+   "Rabindranath Tagore",
+   "Bankim Chandra Chatterjee"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "General Awareness",
+  "topic": "Books & Authors",
+  "q": "The national song 'Vande Mataram' appears in which novel?",
+  "options": [
+   "Anandamath",
+   "Godan",
+   "Madhushala",
+   "Devdas"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 99,
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "q": "How many medals did India win in total at the Paris Olympics 2024?",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "7"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 100,
+  "subject": "General Awareness",
+  "topic": "Computers",
+  "q": "Who is credited with inventing the World Wide Web (WWW)?",
+  "options": [
+   "Steve Jobs",
+   "Bill Gates",
+   "Vint Cerf",
+   "Tim Berners-Lee"
+  ],
+  "correct": 4
+ }
+]

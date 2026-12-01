@@ -1,0 +1,2602 @@
+[
+ {
+  "src": 1,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "Two resistors of 4 Ω and 6 Ω are connected in parallel. Their equivalent resistance is:",
+  "options": [
+   "2 Ω",
+   "10 Ω",
+   "2.4 Ω",
+   "5 Ω"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 2,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "A 12 V source is connected across a series combination of 3 Ω and 9 Ω resistors. The voltage across the 9 Ω resistor is:",
+  "options": [
+   "12 V",
+   "9 V",
+   "3 V",
+   "6 V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "At a junction, 10 A current enters and two branches carry 4 A and 2.5 A away from the junction. The current in the third branch (leaving the junction) is:",
+  "options": [
+   "3.5 A",
+   "16.5 A",
+   "3 A",
+   "7.5 A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "A 46 Ω resistor is connected across a 230 V supply. The power consumed by the resistor is:",
+  "options": [
+   "5 W",
+   "230 W",
+   "1150 W",
+   "1300 W"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "Kirchhoff's Current Law (KCL) is based on the law of conservation of:",
+  "options": [
+   "Charge",
+   "Mass",
+   "Energy",
+   "Momentum"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "Kirchhoff's Voltage Law (KVL) is based on the law of conservation of:",
+  "options": [
+   "Charge",
+   "Mass",
+   "Energy",
+   "Momentum"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "According to Thevenin's theorem, any linear network can be replaced by an equivalent circuit consisting of:",
+  "options": [
+   "A voltage source in series with a resistance",
+   "A voltage source in parallel with a resistance",
+   "A current source in parallel with a resistance",
+   "Only a resistance"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "Norton's equivalent circuit consists of:",
+  "options": [
+   "A voltage source in parallel with a resistance",
+   "Only a current source",
+   "A voltage source in series with a resistance",
+   "A current source in parallel with a resistance"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "For maximum power transfer from a source to a load, the load resistance should be:",
+  "options": [
+   "Twice the source resistance",
+   "Zero",
+   "Equal to the internal (Thevenin) resistance of the source",
+   "Half the source resistance"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "The superposition theorem cannot be directly applied to calculate:",
+  "options": [
+   "Resistance",
+   "Voltage",
+   "Power",
+   "Current"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "The SI unit of conductance is:",
+  "options": [
+   "Ohm",
+   "Siemens",
+   "Farad",
+   "Henry"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 12,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "The resistance of a conductor is directly proportional to its:",
+  "options": [
+   "Length",
+   "Current",
+   "Cross-sectional area",
+   "Voltage"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "An ideal voltage source has an internal resistance of:",
+  "options": [
+   "Infinite ohm",
+   "Ten ohm",
+   "Zero ohm",
+   "One ohm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "Three equal resistors of 9 Ω each are connected in delta. The equivalent star resistance per phase is:",
+  "options": [
+   "27 Ω",
+   "1 Ω",
+   "9 Ω",
+   "3 Ω"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "The resistivity of a material is measured in:",
+  "options": [
+   "Ohm-centimetre only",
+   "Ohm/metre",
+   "Mho-metre",
+   "Ohm-metre"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "When the temperature of a copper conductor increases, its resistance:",
+  "options": [
+   "Remains unchanged",
+   "First decreases, then increases",
+   "Decreases",
+   "Increases"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "In an open circuit, the current flowing is:",
+  "options": [
+   "Zero",
+   "Infinite",
+   "Maximum",
+   "Equal to the short-circuit current"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "A 400 W heater is used for 5 hours daily. The energy consumed in 2 days is:",
+  "options": [
+   "4 kWh",
+   "2 kWh",
+   "6 kWh",
+   "8 kWh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "A superconductor at its critical temperature has a resistance of:",
+  "options": [
+   "Zero",
+   "Negative value",
+   "Very high",
+   "One ohm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "The current through a 10 Ω resistor connected across 50 V DC supply is:",
+  "options": [
+   "500 A",
+   "50 A",
+   "5 A",
+   "0.2 A"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "Four resistors of 2 Ω, 4 Ω, 6 Ω and 8 Ω are connected in series across a 100 V supply. The total resistance of the circuit is:",
+  "options": [
+   "2 Ω",
+   "20 Ω",
+   "40 Ω",
+   "10 Ω"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Circuits",
+  "q": "The reciprocal of resistance is called:",
+  "options": [
+   "Susceptance",
+   "Conductance",
+   "Permeance",
+   "Reluctance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The RMS value of a sinusoidal alternating current is equal to:",
+  "options": [
+   "1.414 times its maximum value",
+   "1.11 times its maximum value",
+   "0.707 times its maximum value",
+   "0.637 times its maximum value"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 24,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The form factor of a sinusoidal waveform is:",
+  "options": [
+   "1.11",
+   "1.414",
+   "0.707",
+   "0.637"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "In a purely inductive circuit, the current:",
+  "options": [
+   "Lags the voltage by 90°",
+   "Leads the voltage by 45°",
+   "Is in phase with the voltage",
+   "Leads the voltage by 90°"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The average power consumed by a pure inductor connected to an AC supply is:",
+  "options": [
+   "Zero",
+   "Equal to VI",
+   "Equal to VI cos φ",
+   "Maximum"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "A coil having resistance 6 Ω and inductive reactance 8 Ω is connected to an AC supply. The impedance of the coil is:",
+  "options": [
+   "2 Ω",
+   "10 Ω",
+   "14 Ω",
+   "48 Ω"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "In the above type of R-L series circuit (R = 6 Ω, X_L = 8 Ω), the power factor is:",
+  "options": [
+   "0.8 lagging",
+   "0.6 leading",
+   "1.0",
+   "0.6 lagging"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "A series RLC circuit has L = 0.1 H and C = 10 µF. The resonant frequency of the circuit is approximately:",
+  "options": [
+   "100 Hz",
+   "159 Hz",
+   "200 Hz",
+   "318 Hz"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "At series resonance, the impedance of the circuit is:",
+  "options": [
+   "Minimum and purely resistive",
+   "Infinite",
+   "Zero",
+   "Maximum and purely resistive"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "In a balanced three-phase star-connected system, the relation between line voltage (V_L) and phase voltage (V_ph) is:",
+  "options": [
+   "V_L = V_ph / √3",
+   "V_L = √3 × V_ph",
+   "V_L = 3 × V_ph",
+   "V_L = V_ph"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The two-wattmeter method is used to measure power in a:",
+  "options": [
+   "Single-phase system",
+   "Three-phase, four-wire system only",
+   "Three-phase, three-wire system",
+   "DC system"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "A balanced three-phase load takes a line current of 20 A at 400 V (line) with a power factor of 0.8. The total power consumed is approximately:",
+  "options": [
+   "11.09 kW",
+   "5.54 kW",
+   "6.4 kW",
+   "13.86 kW"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The frequency of the AC supply in India is:",
+  "options": [
+   "25 Hz",
+   "50 Hz",
+   "100 Hz",
+   "60 Hz"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The power factor of a purely capacitive circuit is:",
+  "options": [
+   "0.8 lagging",
+   "Zero (lagging)",
+   "Zero (leading)",
+   "Unity"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The maximum value of an alternating voltage is 100 V. Its RMS value is:",
+  "options": [
+   "50 V",
+   "70.7 V",
+   "63.7 V",
+   "100 V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "The inductive reactance of a coil of inductance 0.2 H connected to a 50 Hz supply is approximately:",
+  "options": [
+   "10 Ω",
+   "62.8 Ω",
+   "31.4 Ω",
+   "126 Ω"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 38,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "AC Fundamentals",
+  "q": "Skin effect in a conductor increases with the increase in:",
+  "options": [
+   "Frequency",
+   "Diameter of the conductor only",
+   "Supply voltage",
+   "Load current only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "A 4-pole DC generator has 500 armature conductors, flux per pole 0.02 Wb and runs at 1500 rpm. If the winding is wave connected (A = 2), the EMF generated is:",
+  "options": [
+   "400 V",
+   "1000 V",
+   "250 V",
+   "500 V"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "The function of the commutator in a DC generator is to:",
+  "options": [
+   "Reduce armature reaction",
+   "Convert DC into AC",
+   "Increase the generated EMF",
+   "Convert the AC induced in the armature into DC at the terminals"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "In a DC motor, the back EMF (E_b) is given by:",
+  "options": [
+   "E_b = V × I_a R_a",
+   "E_b = V − I_a R_a",
+   "E_b = I_a R_a − V",
+   "E_b = V + I_a R_a"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 42,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "The speed of a DC motor is:",
+  "options": [
+   "Inversely proportional to back EMF",
+   "Directly proportional to back EMF and inversely proportional to flux",
+   "Directly proportional to flux",
+   "Independent of the flux"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "A starter is used in a DC motor primarily to:",
+  "options": [
+   "Reduce the speed",
+   "Reverse the direction of rotation",
+   "Increase the starting torque",
+   "Limit the starting current"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 44,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "In a DC series motor (before magnetic saturation), the torque developed is proportional to:",
+  "options": [
+   "Armature current",
+   "Inverse of armature current",
+   "Square root of armature current",
+   "Square of the armature current"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "The speed of a DC shunt motor under normal running conditions is:",
+  "options": [
+   "Very low",
+   "Approximately constant",
+   "Directly proportional to load",
+   "Zero"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "In lap winding, the number of parallel paths (A) is equal to:",
+  "options": [
+   "Always 2",
+   "Number of poles (P)",
+   "Half the number of poles",
+   "Number of conductors"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "Fleming's left-hand rule is used to find the direction of:",
+  "options": [
+   "Force on a current-carrying conductor in a motor",
+   "Flux in a transformer core",
+   "Magnetic field around a conductor",
+   "Induced EMF in a generator"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 48,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "The efficiency of a DC machine is maximum when:",
+  "options": [
+   "Variable (copper) losses are equal to constant (iron + mechanical) losses",
+   "Copper losses are zero",
+   "Iron losses are zero",
+   "Total losses are maximum"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 49,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "The brushes of a DC machine are generally made of:",
+  "options": [
+   "Aluminium",
+   "Mica",
+   "Copper",
+   "Carbon"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "Interpoles in a DC machine are provided to:",
+  "options": [
+   "Increase the armature resistance",
+   "Reduce the speed",
+   "Increase the main flux",
+   "Improve commutation"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "The armature reaction in a DC generator has the effect of:",
+  "options": [
+   "No effect on the main flux",
+   "Increasing the terminal voltage always",
+   "Increasing the main flux",
+   "Distorting and weakening the main flux"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 52,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "DC Machines",
+  "q": "Which DC motor is most suitable for applications requiring high starting torque, such as cranes and lifts?",
+  "options": [
+   "DC series motor",
+   "DC shunt motor",
+   "DC permanent-magnet motor",
+   "Cumulative compound motor only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "The EMF induced in a transformer winding is given by E = 4.44 f N Φ_m. In this equation, Φ_m stands for:",
+  "options": [
+   "Average value of flux",
+   "Leakage flux",
+   "Flux density",
+   "Maximum value of flux in the core"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 54,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "The iron (core) losses in a transformer consist of:",
+  "options": [
+   "Hysteresis loss and eddy current loss",
+   "Only copper loss",
+   "Friction and windage loss",
+   "Dielectric loss only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 55,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "Eddy current losses in a transformer core are reduced by:",
+  "options": [
+   "Increasing the flux density",
+   "Using copper windings",
+   "Using laminated core",
+   "Using a solid core"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "The open-circuit (no-load) test on a transformer is conducted to determine:",
+  "options": [
+   "Efficiency at full load",
+   "Voltage regulation",
+   "Copper losses",
+   "Iron (core) losses"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "The short-circuit test on a transformer is conducted to determine:",
+  "options": [
+   "Copper losses",
+   "No-load current",
+   "Magnetising current",
+   "Iron losses"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "The efficiency of a transformer is maximum when:",
+  "options": [
+   "Load is zero",
+   "Copper losses are zero",
+   "Iron losses are maximum",
+   "Iron losses are equal to copper losses"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "A transformer has 200 turns on the primary and 50 turns on the secondary. If the primary is connected to a 440 V supply, the secondary voltage (neglecting losses) is:",
+  "options": [
+   "1760 V",
+   "880 V",
+   "440 V",
+   "110 V"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 60,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "A transformer cannot be operated satisfactorily on DC supply because:",
+  "options": [
+   "No alternating flux is produced in the core",
+   "The efficiency becomes very high",
+   "The core becomes saturated permanently",
+   "The windings get open-circuited"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "The Buchholz relay is used for the protection of:",
+  "options": [
+   "Alternators against overload",
+   "Oil-filled transformers against internal faults",
+   "Transmission lines against lightning",
+   "Motors against single phasing"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 62,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "In a transformer, the breather contains silica gel, which is used to:",
+  "options": [
+   "Increase the oil level",
+   "Cool the transformer oil",
+   "Filter dust from the oil",
+   "Absorb moisture from the air entering the conservator"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 63,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "The all-day efficiency is an important consideration for:",
+  "options": [
+   "Auto-transformers",
+   "Instrument transformers",
+   "Distribution transformers",
+   "Power transformers"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "An auto-transformer has:",
+  "options": [
+   "No iron core",
+   "A single winding common to both primary and secondary",
+   "Three windings",
+   "Two completely separate windings"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 65,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "In the cooling method designation 'ONAN', the letters stand for:",
+  "options": [
+   "Oil Natural Air Natural",
+   "Oil Natural Air Forced",
+   "Oil Immersed Air Natural",
+   "Oil Forced Air Natural"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transformers",
+  "q": "For transformers operating in parallel, which of the following conditions is NOT essential?",
+  "options": [
+   "Same phase sequence (for three-phase)",
+   "Same voltage ratio",
+   "Same polarity",
+   "Equal kVA ratings of all transformers"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "A three-phase induction motor is also known as:",
+  "options": [
+   "Universal motor",
+   "Synchronous motor",
+   "Asynchronous motor",
+   "Commutator motor"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "The synchronous speed of a 4-pole, 50 Hz three-phase induction motor is:",
+  "options": [
+   "1500 rpm",
+   "1000 rpm",
+   "750 rpm",
+   "3000 rpm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "A 4-pole, 50 Hz induction motor runs at 1440 rpm. Its percentage slip is:",
+  "options": [
+   "2%",
+   "10%",
+   "4%",
+   "6%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "At the instant of starting, the slip of a three-phase induction motor is:",
+  "options": [
+   "Zero",
+   "Unity (1)",
+   "Infinity",
+   "0.5"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "The frequency of the rotor current in a three-phase induction motor is equal to:",
+  "options": [
+   "Slip × rotor frequency",
+   "Supply frequency divided by slip",
+   "Supply frequency",
+   "Slip × supply frequency"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 72,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "When a three-phase induction motor is started by a star-delta starter, the starting current is reduced to:",
+  "options": [
+   "One-third of the direct-on-line (DOL) value",
+   "One-ninth of the DOL value",
+   "Same as the DOL value",
+   "Half of the DOL value"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "The torque developed by a three-phase induction motor is approximately proportional to:",
+  "options": [
+   "Square root of the supply voltage",
+   "Inverse of the supply voltage",
+   "Square of the supply voltage",
+   "Supply voltage"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "'Crawling' in a three-phase induction motor occurs at a speed of about:",
+  "options": [
+   "One-seventh of the synchronous speed",
+   "Full synchronous speed",
+   "One-third of the synchronous speed",
+   "Half of the synchronous speed"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "A double-cage induction motor is preferred where:",
+  "options": [
+   "High starting torque is required",
+   "Very low starting torque is required",
+   "Speed control is not required",
+   "Only single-phase supply is available"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "The no-load current of a three-phase induction motor is much larger than that of a similar-rated transformer mainly because of:",
+  "options": [
+   "Its rotating parts",
+   "The presence of the air gap in its magnetic circuit",
+   "Its lower efficiency",
+   "Its higher supply voltage"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 77,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "The speed of a three-phase induction motor can be controlled by varying the:",
+  "options": [
+   "Colour of the frame",
+   "Type of bearing",
+   "Supply frequency",
+   "Length of the shaft"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 78,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Induction Motors",
+  "q": "In a squirrel-cage induction motor, the rotor conductors are:",
+  "options": [
+   "Connected to the stator supply",
+   "Permanently short-circuited by end rings",
+   "Connected to slip rings",
+   "Kept open-circuited"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "A synchronous motor is:",
+  "options": [
+   "Started by hand only",
+   "Not self-starting",
+   "Self-starting",
+   "Started without any auxiliary means"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "An over-excited synchronous motor operates at:",
+  "options": [
+   "Unity power factor",
+   "Leading power factor",
+   "Zero power factor",
+   "Lagging power factor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "A synchronous motor running without load and over-excited, used for power factor improvement, is called a:",
+  "options": [
+   "Synchronous generator",
+   "Phase advancer",
+   "Synchronous condenser",
+   "Rotary converter"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 82,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "In a synchronous machine, 'hunting' is reduced by using:",
+  "options": [
+   "Damper windings",
+   "Interpoles",
+   "Compensating windings",
+   "Equaliser rings"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "The V-curves of a synchronous motor show the relation between:",
+  "options": [
+   "Armature current and field current",
+   "Efficiency and load",
+   "Voltage and current of the supply",
+   "Speed and torque"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "The synchronous speed of an alternator depends upon:",
+  "options": [
+   "Field excitation",
+   "Load on the alternator",
+   "Terminal voltage",
+   "Supply frequency and number of poles"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "Before connecting an alternator in parallel with another alternator, it is essential that both have the same:",
+  "options": [
+   "Efficiency",
+   "Frequency, voltage and phase sequence",
+   "kVA rating only",
+   "Power factor only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Synchronous Machines",
+  "q": "In the EMF equation of an alternator, the factor K_d is called the:",
+  "options": [
+   "Pitch factor",
+   "Distribution (breadth) factor",
+   "Form factor",
+   "Winding resistance factor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "A power station has an average load of 40 MW and a maximum demand of 100 MW. The load factor of the station is:",
+  "options": [
+   "0.4",
+   "0.25",
+   "1.4",
+   "2.5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "The diversity factor of a power station is generally:",
+  "options": [
+   "Equal to 1",
+   "Equal to zero",
+   "Less than 1",
+   "Greater than 1"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "The demand factor of a plant is always:",
+  "options": [
+   "Greater than 1",
+   "Less than or equal to 1",
+   "Equal to load factor",
+   "Greater than diversity factor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "Which type of power plant is most suitable for meeting the peak load on a system?",
+  "options": [
+   "Pumped storage hydro plant",
+   "Run-of-river hydro plant",
+   "Steam power plant",
+   "Nuclear power plant"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 91,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "Which turbine is most suitable for high-head hydroelectric power plants?",
+  "options": [
+   "Pelton wheel turbine",
+   "Francis turbine",
+   "Propeller turbine",
+   "Kaplan turbine"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "A solar cell converts:",
+  "options": [
+   "Chemical energy into electrical energy",
+   "Solar (light) energy directly into electrical energy",
+   "Heat energy into electrical energy",
+   "Mechanical energy into electrical energy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "In a two-part tariff for electrical energy, the total charge consists of:",
+  "options": [
+   "Only a fixed monthly charge",
+   "Only a charge on energy consumed",
+   "A charge based on connected load only",
+   "A fixed charge based on maximum demand plus a running charge based on energy consumed"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "The capacity factor of a power plant is the ratio of:",
+  "options": [
+   "Actual energy produced to the maximum possible energy that could have been produced",
+   "Average load to installed capacity in kW only at peak",
+   "Maximum demand to connected load",
+   "Reserve capacity to plant capacity"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "In India, the bulk of electrical energy is generated by:",
+  "options": [
+   "Solar power plants",
+   "Hydro power plants",
+   "Thermal (coal-based) power plants",
+   "Nuclear power plants"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 96,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Power Generation",
+  "q": "The main fuel used in a nuclear power plant is:",
+  "options": [
+   "Diesel",
+   "Coal",
+   "Natural gas",
+   "Uranium"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "Skin effect in an overhead line conductor causes the effective resistance to:",
+  "options": [
+   "Remain unchanged",
+   "Become zero",
+   "Increase, because current concentrates near the surface",
+   "Decrease, because current concentrates at the centre"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "Corona in a transmission line is the phenomenon of:",
+  "options": [
+   "Sagging of the conductor",
+   "Ionisation of air surrounding the conductor",
+   "Melting of the conductor",
+   "Breaking of insulators"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "The sag of an overhead line conductor increases with an increase in:",
+  "options": [
+   "Conductor strength",
+   "Height of the tower",
+   "Tension in the conductor",
+   "Temperature"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 100,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "Pin-type insulators are generally used for voltages up to:",
+  "options": [
+   "33 kV",
+   "132 kV",
+   "220 kV",
+   "66 kV"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 101,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "The Ferranti effect in a transmission line refers to the condition where:",
+  "options": [
+   "Power factor becomes unity",
+   "Sending-end voltage is higher than receiving-end voltage at full load",
+   "Receiving-end voltage is higher than sending-end voltage on a lightly loaded long line",
+   "Current leads the voltage at the sending end"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 102,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "Electrical power is transmitted at high voltage mainly to:",
+  "options": [
+   "Improve the power factor of the load",
+   "Increase the size of conductors",
+   "Increase the current in the line",
+   "Reduce the current and hence the line losses"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 103,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "ACSR conductor, widely used for overhead transmission lines, stands for:",
+  "options": [
+   "Alloy Conductor Steel Reinforced",
+   "Aluminium Core Steel Radiator",
+   "Aluminium Conductor Silver Reinforced",
+   "Aluminium Conductor Steel Reinforced"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 104,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "Bundled conductors are used in EHV transmission lines mainly to:",
+  "options": [
+   "Reduce the tower height",
+   "Reduce corona loss and line reactance",
+   "Increase sag",
+   "Increase the weight of the line"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 105,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "In India, the standard voltage for primary distribution is:",
+  "options": [
+   "440 V",
+   "66 kV",
+   "11 kV",
+   "33 kV"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 106,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "Cable grading is done in underground cables in order to:",
+  "options": [
+   "Reduce the cable size",
+   "Increase the current rating",
+   "Equalise the dielectric stress across the insulation",
+   "Increase the insulation resistance"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 107,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "A lightning (surge) arrester is connected:",
+  "options": [
+   "Between two phases",
+   "Between the line and earth",
+   "Across the circuit breaker",
+   "In series with the line"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 108,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Transmission & Distribution",
+  "q": "The material most commonly used for overhead line conductors is:",
+  "options": [
+   "Copper only",
+   "Steel",
+   "Tungsten",
+   "Aluminium (ACSR)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 109,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "SF₆ circuit breakers are widely used because SF₆ gas has:",
+  "options": [
+   "Low dielectric strength",
+   "Excellent arc-quenching and insulating properties",
+   "High flammability",
+   "Very low density"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 110,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "HRC fuses are preferred for protection because 'HRC' indicates:",
+  "options": [
+   "High Resistance Capacity",
+   "High Rupturing Capacity",
+   "High Reactive Capacity",
+   "Heavy Rated Cartridge"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "Differential (Merz-Price) protection is primarily used to protect alternators and transformers against:",
+  "options": [
+   "External faults only",
+   "Internal faults",
+   "Lightning surges",
+   "Overloading"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 112,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "An isolator (disconnecting switch) in a substation is operated:",
+  "options": [
+   "During short circuits",
+   "On full load",
+   "On no-load (off-load) only",
+   "At any time under load"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 113,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "The rated breaking capacity of a circuit breaker is expressed in:",
+  "options": [
+   "kWh",
+   "kVAR",
+   "kW",
+   "MVA or kA"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 114,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "Distance protection is most commonly applied to the protection of:",
+  "options": [
+   "Small motors",
+   "Transmission lines",
+   "Distribution transformers only",
+   "Lighting circuits"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 115,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "The main purpose of earthing electrical equipment is to:",
+  "options": [
+   "Reduce the load current",
+   "Increase the supply voltage",
+   "Improve the power factor",
+   "Provide a low-resistance path to earth so that fault current flows safely and protective devices operate"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 116,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "A vacuum circuit breaker is most suitable for:",
+  "options": [
+   "Low-voltage lighting circuits only",
+   "Extra-high-voltage transmission above 400 kV",
+   "Medium-voltage applications (up to about 33 kV)",
+   "DC traction only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 117,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "An over-current relay operates when:",
+  "options": [
+   "The power factor falls below 0.8",
+   "The frequency exceeds its set value",
+   "The voltage falls below its set value",
+   "The current in the protected circuit exceeds its set value"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 118,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Switchgear & Protection",
+  "q": "A lightning arrester protects electrical equipment by:",
+  "options": [
+   "Increasing the insulation level",
+   "Reducing the normal operating voltage",
+   "Diverting the high-voltage surge to earth",
+   "Disconnecting the load permanently"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 119,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "A PMMC (permanent magnet moving coil) instrument can be used for the measurement of:",
+  "options": [
+   "Only power",
+   "Both AC and DC quantities",
+   "DC quantities only",
+   "AC quantities only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 120,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "A moving-iron instrument can be used for:",
+  "options": [
+   "AC measurements only",
+   "DC measurements only",
+   "Both AC and DC measurements",
+   "Only high-frequency measurements"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 121,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "In a wattmeter, the two coils are:",
+  "options": [
+   "Main coil and compensating coil only",
+   "Primary coil and secondary coil",
+   "Field coil and armature coil",
+   "Current coil and pressure (voltage) coil"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 122,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "The induction-type energy meter measures electrical energy in:",
+  "options": [
+   "Kilowatt-hours (kWh)",
+   "Kilowatts",
+   "Ampere-hours only",
+   "Kilovolt-amperes"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 123,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "'Creeping' is an error associated with:",
+  "options": [
+   "Wattmeters",
+   "Energy meters",
+   "Voltmeters",
+   "Ammeters"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 124,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "A cathode ray oscilloscope (CRO) is used to measure:",
+  "options": [
+   "Only resistance",
+   "Only insulation resistance",
+   "Only power factor",
+   "Voltage, frequency and phase difference of waveforms"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 125,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "A Wheatstone bridge is most suitable for measuring:",
+  "options": [
+   "Medium resistances",
+   "Insulation resistance",
+   "Very high resistances",
+   "Very low resistances"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 126,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "A Kelvin double bridge is used for measuring:",
+  "options": [
+   "Low resistances",
+   "Inductance",
+   "Capacitance",
+   "High resistances"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 127,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "A megger is used to measure:",
+  "options": [
+   "Low resistance",
+   "Earth resistance only",
+   "Capacitance",
+   "Insulation resistance"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 128,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "The secondary of a current transformer (CT) must never be:",
+  "options": [
+   "Earthed",
+   "Connected to an ammeter",
+   "Short-circuited",
+   "Open-circuited while the primary carries current"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 129,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "To extend the range of an ammeter, which of the following is connected with it?",
+  "options": [
+   "A low resistance (shunt) in parallel",
+   "A high resistance in series",
+   "A high resistance in parallel",
+   "A low resistance in series"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 130,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Measurements & Instruments",
+  "q": "A dynamometer-type wattmeter can be used on:",
+  "options": [
+   "Both AC and DC circuits",
+   "Only three-phase circuits",
+   "AC circuits only",
+   "DC circuits only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 131,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "The barrier potential of a silicon P-N junction diode at room temperature is approximately:",
+  "options": [
+   "0.7 V",
+   "1.1 V",
+   "0.1 V",
+   "0.3 V"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 132,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "The ripple factor of a full-wave rectifier is approximately:",
+  "options": [
+   "1.21",
+   "0.81",
+   "0.48",
+   "0.25"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 133,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "A Zener diode is mainly used as a:",
+  "options": [
+   "Rectifier in power supplies",
+   "Amplifier",
+   "Voltage regulator (in reverse breakdown region)",
+   "Oscillator"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 134,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "In a transistor, the current gain α (common-base) is the ratio of:",
+  "options": [
+   "Emitter current to base current",
+   "Collector current to base current",
+   "Base current to collector current",
+   "Collector current to emitter current"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 135,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "The binary equivalent of the decimal number 25 is:",
+  "options": [
+   "10101",
+   "11000",
+   "11001",
+   "11101"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 136,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "An inverting op-amp amplifier has R_f = 100 kΩ and R_1 = 10 kΩ. Its voltage gain is:",
+  "options": [
+   "10",
+   "-100",
+   "0.1",
+   "-10"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 137,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "An LED emits light when it is:",
+  "options": [
+   "Reverse biased",
+   "Unbiased",
+   "Forward biased",
+   "Connected to AC only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 138,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "A thyristor (SCR) can be turned OFF by:",
+  "options": [
+   "Increasing the anode voltage",
+   "Applying a negative gate pulse",
+   "Reducing the anode current below the holding current",
+   "Increasing the gate current"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 139,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "The output of an AND gate is 1 (high) only when:",
+  "options": [
+   "Any one input is 1",
+   "All inputs are 0",
+   "One input is 0 and the rest are 1",
+   "All inputs are 1"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 140,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "In the steady state, a capacitor connected to a DC supply behaves like:",
+  "options": [
+   "A resistor",
+   "A short circuit",
+   "An open circuit",
+   "A battery"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 141,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "An FET (field effect transistor) is a:",
+  "options": [
+   "Current-controlled device",
+   "Power-controlled device",
+   "Resistance-controlled device",
+   "Voltage-controlled device"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 142,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Basic Electronics",
+  "q": "For an ideal operational amplifier, the input impedance is:",
+  "options": [
+   "Zero",
+   "Equal to the load impedance",
+   "Infinite",
+   "About 1 Ω"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 143,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Electrical Utilization",
+  "q": "The unit of illumination (illuminance) is:",
+  "options": [
+   "Lux (lumen per square metre)",
+   "Weber per square metre",
+   "Lumen",
+   "Candela"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 144,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Electrical Utilization",
+  "q": "Sodium vapour lamps are widely used for street lighting because they have:",
+  "options": [
+   "Very low efficiency",
+   "High luminous efficiency",
+   "Pure white light",
+   "Instant restarting"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 145,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Electrical Utilization",
+  "q": "Induction heating is most suitable for:",
+  "options": [
+   "Drying of paper",
+   "Water heating in homes",
+   "Room heating",
+   "Melting and heat treatment of metals"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 146,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Electrical Utilization",
+  "q": "In conventional electric traction systems, the most suitable motor is the DC series motor because it has:",
+  "options": [
+   "High starting torque",
+   "Low starting torque",
+   "Constant speed",
+   "No need of a starter"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 147,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Control Systems Basics",
+  "q": "A closed-loop control system differs from an open-loop system because it uses:",
+  "options": [
+   "A digital controller only",
+   "A larger amplifier",
+   "Feedback from the output",
+   "No reference input"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 148,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Control Systems Basics",
+  "q": "The transfer function of a system is defined as the ratio of:",
+  "options": [
+   "Input to output with zero initial conditions",
+   "Output to input in the time domain",
+   "Laplace transform of output to Laplace transform of input, with zero initial conditions",
+   "Steady-state output to steady-state input only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 149,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Electrical Utilization",
+  "q": "A domestic refrigerator works on which refrigeration cycle?",
+  "options": [
+   "Steam jet cycle",
+   "Vapour compression cycle",
+   "Vapour absorption cycle",
+   "Air refrigeration cycle"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 150,
+  "subject": "Electrical Engineering (Discipline)",
+  "topic": "Electrical Utilization",
+  "q": "Electroplating is carried out using:",
+  "options": [
+   "Alternating current (AC)",
+   "Direct current (DC)",
+   "Pulsating current from a rectifier is never used",
+   "High-frequency AC"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 151,
+  "subject": "English Language & Comprehension",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nPublic libraries have quietly served Indian towns and cities for over a century. A good library is much more than a storehouse of books; it is a public space where students prepare for examinations, farmers read newspapers, and children discover stories beyond their textbooks. In recent years, many libraries have added computers and internet access, helping job-seekers fill online forms and study digital material. Yet librarians say their biggest challenge is not technology but habit: as mobile phones occupy more of people's free time, the daily reader is becoming rare. To win readers back, some libraries now organise reading clubs, storytelling hours and book exhibitions. Their experience shows that when a library becomes a welcoming place rather than a silent storehouse, people return to it.\n\nAccording to the passage, a good library is best described as:",
+  "options": [
+   "Only a storehouse of books",
+   "A public space serving many kinds of readers",
+   "A shop that sells old books",
+   "A place meant only for students"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 152,
+  "subject": "English Language & Comprehension",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nPublic libraries have quietly served Indian towns and cities for over a century. A good library is much more than a storehouse of books; it is a public space where students prepare for examinations, farmers read newspapers, and children discover stories beyond their textbooks. In recent years, many libraries have added computers and internet access, helping job-seekers fill online forms and study digital material. Yet librarians say their biggest challenge is not technology but habit: as mobile phones occupy more of people's free time, the daily reader is becoming rare. To win readers back, some libraries now organise reading clubs, storytelling hours and book exhibitions. Their experience shows that when a library becomes a welcoming place rather than a silent storehouse, people return to it.\n\nWhat has been added to many libraries in recent years?",
+  "options": [
+   "Computers and internet access",
+   "Playgrounds for children",
+   "New buildings",
+   "Cafeterias and rest rooms"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 153,
+  "subject": "English Language & Comprehension",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nPublic libraries have quietly served Indian towns and cities for over a century. A good library is much more than a storehouse of books; it is a public space where students prepare for examinations, farmers read newspapers, and children discover stories beyond their textbooks. In recent years, many libraries have added computers and internet access, helping job-seekers fill online forms and study digital material. Yet librarians say their biggest challenge is not technology but habit: as mobile phones occupy more of people's free time, the daily reader is becoming rare. To win readers back, some libraries now organise reading clubs, storytelling hours and book exhibitions. Their experience shows that when a library becomes a welcoming place rather than a silent storehouse, people return to it.\n\nAccording to librarians, their biggest challenge is:",
+  "options": [
+   "Lack of money to buy books",
+   "People are spending their free time on mobile phones instead of reading",
+   "Shortage of trained staff",
+   "Absence of electricity"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 154,
+  "subject": "English Language & Comprehension",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nPublic libraries have quietly served Indian towns and cities for over a century. A good library is much more than a storehouse of books; it is a public space where students prepare for examinations, farmers read newspapers, and children discover stories beyond their textbooks. In recent years, many libraries have added computers and internet access, helping job-seekers fill online forms and study digital material. Yet librarians say their biggest challenge is not technology but habit: as mobile phones occupy more of people's free time, the daily reader is becoming rare. To win readers back, some libraries now organise reading clubs, storytelling hours and book exhibitions. Their experience shows that when a library becomes a welcoming place rather than a silent storehouse, people return to it.\n\nHow are some libraries trying to win readers back?",
+  "options": [
+   "By lending mobile phones",
+   "By keeping libraries open all night",
+   "By charging lower membership fees",
+   "By organising reading clubs, storytelling hours and book exhibitions"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 155,
+  "subject": "English Language & Comprehension",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nPublic libraries have quietly served Indian towns and cities for over a century. A good library is much more than a storehouse of books; it is a public space where students prepare for examinations, farmers read newspapers, and children discover stories beyond their textbooks. In recent years, many libraries have added computers and internet access, helping job-seekers fill online forms and study digital material. Yet librarians say their biggest challenge is not technology but habit: as mobile phones occupy more of people's free time, the daily reader is becoming rare. To win readers back, some libraries now organise reading clubs, storytelling hours and book exhibitions. Their experience shows that when a library becomes a welcoming place rather than a silent storehouse, people return to it.\n\nIn the passage, the word 'storehouse' means:",
+  "options": [
+   "A bookshop",
+   "A reading room",
+   "A printing press",
+   "A place where things are stored"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 156,
+  "subject": "English Language & Comprehension",
+  "topic": "Cloze Test",
+  "q": "Fill in the blank (numbered) in the following passage with the most appropriate option.\n\nWater is one of the most precious resources on earth, yet it is often used carelessly. In many cities, a large quantity of water is ___ (1) through leaking pipes and open taps. Every citizen can help by ___ (2) small habits, such as turning off the tap while brushing teeth. Farmers, who use the largest share of water, are now adopting drip irrigation, which delivers water directly to the ___ (3) of plants and reduces wastage. Governments are also encouraging the harvesting of ___ (4) water during the monsoon so that it can be used in dry months. If these efforts continue, future generations will not have to ___ (5) a serious water crisis.\n\nChoose the correct option for blank (1):",
+  "options": [
+   "purified",
+   "transported",
+   "stored",
+   "wasted"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 157,
+  "subject": "English Language & Comprehension",
+  "topic": "Cloze Test",
+  "q": "Fill in the blank (numbered) in the following passage with the most appropriate option.\n\nWater is one of the most precious resources on earth, yet it is often used carelessly. In many cities, a large quantity of water is ___ (1) through leaking pipes and open taps. Every citizen can help by ___ (2) small habits, such as turning off the tap while brushing teeth. Farmers, who use the largest share of water, are now adopting drip irrigation, which delivers water directly to the ___ (3) of plants and reduces wastage. Governments are also encouraging the harvesting of ___ (4) water during the monsoon so that it can be used in dry months. If these efforts continue, future generations will not have to ___ (5) a serious water crisis.\n\nChoose the correct option for blank (2):",
+  "options": [
+   "adopting",
+   "avoiding",
+   "opposing",
+   "forgetting"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 158,
+  "subject": "English Language & Comprehension",
+  "topic": "Cloze Test",
+  "q": "Fill in the blank (numbered) in the following passage with the most appropriate option.\n\nWater is one of the most precious resources on earth, yet it is often used carelessly. In many cities, a large quantity of water is ___ (1) through leaking pipes and open taps. Every citizen can help by ___ (2) small habits, such as turning off the tap while brushing teeth. Farmers, who use the largest share of water, are now adopting drip irrigation, which delivers water directly to the ___ (3) of plants and reduces wastage. Governments are also encouraging the harvesting of ___ (4) water during the monsoon so that it can be used in dry months. If these efforts continue, future generations will not have to ___ (5) a serious water crisis.\n\nChoose the correct option for blank (3):",
+  "options": [
+   "flowers",
+   "branches",
+   "roots",
+   "leaves"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 159,
+  "subject": "English Language & Comprehension",
+  "topic": "Cloze Test",
+  "q": "Fill in the blank (numbered) in the following passage with the most appropriate option.\n\nWater is one of the most precious resources on earth, yet it is often used carelessly. In many cities, a large quantity of water is ___ (1) through leaking pipes and open taps. Every citizen can help by ___ (2) small habits, such as turning off the tap while brushing teeth. Farmers, who use the largest share of water, are now adopting drip irrigation, which delivers water directly to the ___ (3) of plants and reduces wastage. Governments are also encouraging the harvesting of ___ (4) water during the monsoon so that it can be used in dry months. If these efforts continue, future generations will not have to ___ (5) a serious water crisis.\n\nChoose the correct option for blank (4):",
+  "options": [
+   "well",
+   "rain",
+   "river",
+   "sea"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 160,
+  "subject": "English Language & Comprehension",
+  "topic": "Cloze Test",
+  "q": "Fill in the blank (numbered) in the following passage with the most appropriate option.\n\nWater is one of the most precious resources on earth, yet it is often used carelessly. In many cities, a large quantity of water is ___ (1) through leaking pipes and open taps. Every citizen can help by ___ (2) small habits, such as turning off the tap while brushing teeth. Farmers, who use the largest share of water, are now adopting drip irrigation, which delivers water directly to the ___ (3) of plants and reduces wastage. Governments are also encouraging the harvesting of ___ (4) water during the monsoon so that it can be used in dry months. If these efforts continue, future generations will not have to ___ (5) a serious water crisis.\n\nChoose the correct option for blank (5):",
+  "options": [
+   "face",
+   "facing",
+   "faces",
+   "faced"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 161,
+  "subject": "English Language & Comprehension",
+  "topic": "Synonyms",
+  "q": "Choose the word that is closest in meaning to the given word.\n\nCANDID",
+  "options": [
+   "Secretive",
+   "Frank",
+   "Clever",
+   "Rude"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 162,
+  "subject": "English Language & Comprehension",
+  "topic": "Synonyms",
+  "q": "Choose the word that is closest in meaning to the given word.\n\nSCARCE",
+  "options": [
+   "Costly",
+   "Sufficient",
+   "Common",
+   "Rare"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 163,
+  "subject": "English Language & Comprehension",
+  "topic": "Synonyms",
+  "q": "Choose the word that is closest in meaning to the given word.\n\nVACANT",
+  "options": [
+   "Crowded",
+   "Bright",
+   "Empty",
+   "Busy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 164,
+  "subject": "English Language & Comprehension",
+  "topic": "Synonyms",
+  "q": "Choose the word that is closest in meaning to the given word.\n\nTIMID",
+  "options": [
+   "Shy",
+   "Bold",
+   "Proud",
+   "Angry"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 165,
+  "subject": "English Language & Comprehension",
+  "topic": "Synonyms",
+  "q": "Choose the word that is closest in meaning to the given word.\n\nRAPID",
+  "options": [
+   "Swift",
+   "Weak",
+   "Slow",
+   "Steady"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 166,
+  "subject": "English Language & Comprehension",
+  "topic": "Antonyms",
+  "q": "Choose the word that is opposite in meaning to the given word.\n\nEXPAND",
+  "options": [
+   "Contract",
+   "Enlarge",
+   "Extend",
+   "Stretch"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 167,
+  "subject": "English Language & Comprehension",
+  "topic": "Antonyms",
+  "q": "Choose the word that is opposite in meaning to the given word.\n\nANCIENT",
+  "options": [
+   "Aged",
+   "Old",
+   "Antique",
+   "Modern"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 168,
+  "subject": "English Language & Comprehension",
+  "topic": "Antonyms",
+  "q": "Choose the word that is opposite in meaning to the given word.\n\nACCEPT",
+  "options": [
+   "Receive",
+   "Agree",
+   "Reject",
+   "Admit"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 169,
+  "subject": "English Language & Comprehension",
+  "topic": "Antonyms",
+  "q": "Choose the word that is opposite in meaning to the given word.\n\nTRANSPARENT",
+  "options": [
+   "Fragile",
+   "Obvious",
+   "Clear",
+   "Opaque"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 170,
+  "subject": "English Language & Comprehension",
+  "topic": "Antonyms",
+  "q": "Choose the word that is opposite in meaning to the given word.\n\nPERMANENT",
+  "options": [
+   "Lasting",
+   "Temporary",
+   "Fixed",
+   "Eternal"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 171,
+  "subject": "English Language & Comprehension",
+  "topic": "Idioms",
+  "q": "Choose the correct meaning of the idiom.\n\n\"To bite the dust\"",
+  "options": [
+   "To hide something in the ground",
+   "To work in a dusty field",
+   "To eat very quickly",
+   "To fail or be defeated"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 172,
+  "subject": "English Language & Comprehension",
+  "topic": "Idioms",
+  "q": "Choose the correct meaning of the idiom.\n\n\"A blessing in disguise\"",
+  "options": [
+   "A costly gift",
+   "A religious ceremony",
+   "An obvious advantage",
+   "A hidden benefit"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 173,
+  "subject": "English Language & Comprehension",
+  "topic": "Idioms",
+  "q": "Choose the correct meaning of the idiom.\n\n\"To burn the midnight oil\"",
+  "options": [
+   "To work or study late into the night",
+   "To waste oil carelessly",
+   "To cook food at night",
+   "To light a lamp at midnight"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 174,
+  "subject": "English Language & Comprehension",
+  "topic": "Idioms",
+  "q": "Choose the correct meaning of the idiom.\n\n\"Once in a blue moon\"",
+  "options": [
+   "On every full-moon night",
+   "Very often",
+   "Very rarely",
+   "Every month"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 175,
+  "subject": "English Language & Comprehension",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word that can be substituted for the given phrase.\n\n\"A person who speaks many languages\"",
+  "options": [
+   "Orator",
+   "Verbose",
+   "Bilingual",
+   "Polyglot"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 176,
+  "subject": "English Language & Comprehension",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word that can be substituted for the given phrase.\n\n\"A place where birds are kept\"",
+  "options": [
+   "Apiary",
+   "Stable",
+   "Aviary",
+   "Aquarium"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 177,
+  "subject": "English Language & Comprehension",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word that can be substituted for the given phrase.\n\n\"One who can use both hands equally well\"",
+  "options": [
+   "Skilful",
+   "Ambivalent",
+   "Ambidextrous",
+   "Versatile"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 178,
+  "subject": "English Language & Comprehension",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word that can be substituted for the given phrase.\n\n\"A speech delivered without any previous preparation\"",
+  "options": [
+   "Elocution",
+   "Oration",
+   "Sermon",
+   "Extempore"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 179,
+  "subject": "English Language & Comprehension",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Occurence",
+   "Occurrence",
+   "Occurrance",
+   "Ocurrence"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 180,
+  "subject": "English Language & Comprehension",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Accommodation",
+   "Accommodasion",
+   "Acommodation",
+   "Accomodation"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 181,
+  "subject": "English Language & Comprehension",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Committee",
+   "Commitee",
+   "Committe",
+   "Comittee"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 182,
+  "subject": "English Language & Comprehension",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Separete",
+   "Saperate",
+   "Seperate",
+   "Separate"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 183,
+  "subject": "English Language & Comprehension",
+  "topic": "Error Spotting",
+  "q": "The following sentence has been divided into parts. One of them contains an error. Choose that part.\n\n\"He is senior / than me / by two years.\"",
+  "options": [
+   "by two years",
+   "than me",
+   "No error",
+   "He is senior"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 184,
+  "subject": "English Language & Comprehension",
+  "topic": "Error Spotting",
+  "q": "The following sentence has been divided into parts. One of them contains an error. Choose that part.\n\n\"One of my friend / is coming / today.\"",
+  "options": [
+   "today",
+   "No error",
+   "One of my friend",
+   "is coming"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 185,
+  "subject": "English Language & Comprehension",
+  "topic": "Error Spotting",
+  "q": "The following sentence has been divided into parts. One of them contains an error. Choose that part.\n\n\"She / don't like / coffee.\"",
+  "options": [
+   "don't like",
+   "coffee",
+   "No error",
+   "She"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 186,
+  "subject": "English Language & Comprehension",
+  "topic": "Error Spotting",
+  "q": "The following sentence has been divided into parts. One of them contains an error. Choose that part.\n\n\"I have seen him / yesterday / at the market.\"",
+  "options": [
+   "at the market",
+   "I have seen him",
+   "No error",
+   "yesterday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 187,
+  "subject": "English Language & Comprehension",
+  "topic": "Grammar (Fill in the Blank)",
+  "q": "Fill in the blank with the most appropriate option.\n\n\"He has been working in this office ___ 2015.\"",
+  "options": [
+   "from",
+   "for",
+   "since",
+   "by"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 188,
+  "subject": "English Language & Comprehension",
+  "topic": "Grammar (Fill in the Blank)",
+  "q": "Fill in the blank with the most appropriate option.\n\n\"She is very good ___ mathematics.\"",
+  "options": [
+   "on",
+   "at",
+   "for",
+   "in"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 189,
+  "subject": "English Language & Comprehension",
+  "topic": "Grammar (Fill in the Blank)",
+  "q": "Fill in the blank with the most appropriate option.\n\n\"The train ___ before we reached the station.\"",
+  "options": [
+   "leaves",
+   "leave",
+   "had left",
+   "has left"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 190,
+  "subject": "English Language & Comprehension",
+  "topic": "Grammar (Fill in the Blank)",
+  "q": "Fill in the blank with the most appropriate option.\n\n\"Neither of the two answers ___ correct.\"",
+  "options": [
+   "is",
+   "are",
+   "were",
+   "have"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 191,
+  "subject": "English Language & Comprehension",
+  "topic": "Grammar (Fill in the Blank)",
+  "q": "Fill in the blank with the most appropriate option.\n\n\"I prefer tea ___ coffee.\"",
+  "options": [
+   "from",
+   "to",
+   "than",
+   "over"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 192,
+  "subject": "English Language & Comprehension",
+  "topic": "Grammar (Fill in the Blank)",
+  "q": "Fill in the blank with the most appropriate option.\n\n\"He congratulated me ___ my success.\"",
+  "options": [
+   "for",
+   "about",
+   "on",
+   "at"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 193,
+  "subject": "English Language & Comprehension",
+  "topic": "Active & Passive Voice",
+  "q": "Choose the correct passive voice form of the sentence.\n\n\"The teacher praised all the students.\"",
+  "options": [
+   "All the students are praised by the teacher.",
+   "All the students were praised by the teacher.",
+   "All the students have praised by the teacher.",
+   "All the students was being praised by the teacher."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 194,
+  "subject": "English Language & Comprehension",
+  "topic": "Active & Passive Voice",
+  "q": "Choose the correct passive voice form of the sentence.\n\n\"Someone has stolen my bicycle.\"",
+  "options": [
+   "My bicycle is stolen.",
+   "My bicycle has been stolen.",
+   "My bicycle was stolen by someone yesterday.",
+   "My bicycle has stolen."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 195,
+  "subject": "English Language & Comprehension",
+  "topic": "Active & Passive Voice",
+  "q": "Choose the correct active voice form of the sentence.\n\n\"The letter was written by Ravi.\"",
+  "options": [
+   "Ravi had written the letter.",
+   "Ravi has written the letter.",
+   "Ravi wrote the letter.",
+   "Ravi writes the letter."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 196,
+  "subject": "English Language & Comprehension",
+  "topic": "Direct & Indirect Speech",
+  "q": "Choose the correct indirect speech form of the sentence.\n\nHe said, \"I am busy today.\"",
+  "options": [
+   "He told that he was busy that day.",
+   "He said that he was busy today.",
+   "He said that he was busy that day.",
+   "He said that he is busy today."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 197,
+  "subject": "English Language & Comprehension",
+  "topic": "Direct & Indirect Speech",
+  "q": "Choose the correct indirect speech form of the sentence.\n\nShe said to me, \"Please help me.\"",
+  "options": [
+   "She ordered me to help her.",
+   "She requested me to help me.",
+   "She requested me to help her.",
+   "She said to me to help her."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 198,
+  "subject": "English Language & Comprehension",
+  "topic": "Direct & Indirect Speech",
+  "q": "Choose the correct indirect speech form of the sentence.\n\nRam said to Ramesh, \"Where are you going?\"",
+  "options": [
+   "Ram asked Ramesh where was he going.",
+   "Ram asked to Ramesh where he was going.",
+   "Ram asked Ramesh where he was going.",
+   "Ram asked Ramesh where he is going."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 199,
+  "subject": "English Language & Comprehension",
+  "topic": "Para Jumbles",
+  "q": "The four sentences labelled P, Q, R and S are given below. Choose the option that gives their most logical order.\n\nP: He saved money for two years to buy it.\nQ: Ramesh had always wanted a bicycle of his own.\nR: One day, he finally bought a shining new bicycle.\nS: He rode it proudly through the village streets.",
+  "options": [
+   "PRSQ",
+   "QPRS",
+   "RQPS",
+   "PQRS"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 200,
+  "subject": "English Language & Comprehension",
+  "topic": "Para Jumbles",
+  "q": "The four sentences labelled P, Q, R and S are given below. Choose the option that gives their most logical order.\n\nP: Within a few weeks, green shoots appeared everywhere.\nQ: The rain filled the dry fields with water.\nR: Dark clouds gathered in the sky by noon.\nS: The farmers sowed seeds in the wet soil.",
+  "options": [
+   "QRPS",
+   "RQSP",
+   "PRSQ",
+   "SQPR"
+  ],
+  "correct": 2
+ }
+]

@@ -1086,3 +1086,5 @@ main:has(.mt-wrap){max-width:1180px}
 .mt-modal.open{display:grid}
 .mt-modal .mt-box{background:var(--surface);border-radius:var(--r-lg);padding:24px;max-width:420px;width:100%;box-shadow:var(--shadow-lg)}
 @media print{.mt-wrap{display:none}}
+
+.mt-testcard{border:1.5px solid var(--accent)}

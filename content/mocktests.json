@@ -1942,5 +1942,473 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKSSSC Uniformed Constable (Advt No. 84/UKSSSC/2026) ke <b>official pattern</b> (General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; qualifying Gen/OBC 45%, SC/ST 35%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> ye written test Advt 84/2026 ke saare uniformed posts ke liye common pattern par bana hai; physical standards/efficiency test post-wise alag hain — unke liye MCQ paper lagu nahi. Model me General Hindi section Hindi me hai, baaki sections English me; asal paper Hindi/English dono medium me aata hai.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKSSSC Uniformed Constable (Advt No. 84/UKSSSC/2026) ke <b>official pattern</b> (General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; qualifying Gen/OBC 45%, SC/ST 35%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> ye written test Advt 84/2026 ke saare uniformed posts ke liye common pattern par bana hai; physical standards/efficiency test post-wise alag hain — unke liye MCQ paper lagu nahi. Model me General Hindi section Hindi me hai, baaki sections English me; asal paper Hindi/English dono medium me aata hai."
+ },
+ {
+  "slug": "bhel-et-mech-model-1",
+  "exam_slug": "bhel-engineer-executive-trainee-2026",
+  "kind": "model",
+  "title_en": "BHEL Engineer & Executive Trainee (Mechanical) — Model Paper (Sample Test)",
+  "title_hi": "BHEL Engineer & Executive Trainee (Mechanical) — मॉडल Paper (Sample Test)",
+  "crumb_en": "BHEL Engineer & Executive Trainee (Mechanical)",
+  "paper_en": "Model paper (sample test) on the official Examination Pattern · Mechanical Engineering (Discipline) 120 · Test of Reasoning 50 · General Knowledge 20 · General English 50 · 240 questions · 240 marks · 150 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Examination Pattern par bana model paper (sample test) · Mechanical Engineering (Discipline) 120 · Reasoning 50 · General Knowledge 20 · General English 50 · 240 सवाल · 240 अंक · 150 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 150,
+  "neg": "0.25",
+  "data": "mock/bhel-et-mech-model-1.json",
+  "sections": [
+   [
+    "Mechanical Engineering (Discipline)",
+    120
+   ],
+   [
+    "Test of Reasoning",
+    50
+   ],
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "General English",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Engineer & Executive Trainee (Advt. 02/2026) ke <b>official Examination Pattern</b> notice (careers.bhel.in) ke hisaab se khud banaye hain: Discipline 120, Test of Reasoning 50, General Knowledge 20, General English 50 — kul 240 sawal, 240 ank, 150 minute; galat jawab par −0.25. Dhyaan dein: detailed advertisement me CBE ka pattern diya hi nahi hai — pattern BHEL ke alag Examination Pattern notice se hai aur admit card ki instructions final hongi. <b>Discipline section sirf Mechanical Engineering ka hai</b> (Engineer Trainee ki sabse badi discipline); Electrical/Electronics/Civil/IT-CS/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (Reasoning + GK + English = 120 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bhel-st-mech-model-1",
+  "exam_slug": "bhel-supervisor-trainee-2026",
+  "kind": "model",
+  "title_en": "BHEL Supervisor Trainee (Mechanical) — Model Paper (Sample Test)",
+  "title_hi": "BHEL Supervisor Trainee (Mechanical) — मॉडल Paper (Sample Test)",
+  "crumb_en": "BHEL Supervisor Trainee (Mechanical)",
+  "paper_en": "Model paper (sample test) on the official Examination Pattern · Mechanical Engineering (Discipline, Diploma level) 100 · Test of Reasoning 20 · General Knowledge 10 · General English 20 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Examination Pattern par bana model paper (sample test) · Mechanical Engineering (Discipline, Diploma star) 100 · Reasoning 20 · General Knowledge 10 · General English 20 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/bhel-st-mech-model-1.json",
+  "sections": [
+   [
+    "Mechanical Engineering (Discipline)",
+    100
+   ],
+   [
+    "Test of Reasoning",
+    20
+   ],
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "General English",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Supervisor Trainee (Advt. 03/2026) ke <b>official Examination Pattern</b> ke hisaab se khud banaye hain: Discipline 100, Test of Reasoning 20, General Knowledge 10, General English 20 — kul 150 sawal, 150 ank, 120 minute; galat jawab par −0.25. <b>Discipline section sirf Mechanical ka hai, diploma star par</b> (Supervisor Trainee ki sabse badi discipline); Electrical/Electronics/Civil/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (50 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ossc-chsl-prelims-model-1",
+  "exam_slug": "ossc-chsl-2026",
+  "kind": "model",
+  "title_en": "OSSC CHSL Prelims — Model Paper (Sample Test)",
+  "title_hi": "OSSC CHSL Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "OSSC CHSL Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · Arithmetic 30 · Data Interpretation 20 · Logical Reasoning and Analytical Ability 40 · Current Events 30 · Computer and Internet Awareness 30 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer · Prelims only",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · Arithmetic 30 · Data Interpretation 20 · Logical Reasoning 40 · Current Events 30 · Computer Awareness 30 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर · सिर्फ़ Prelims",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ossc-chsl-prelims-model-1.json",
+  "sections": [
+   [
+    "Arithmetic",
+    30
+   ],
+   [
+    "Data Interpretation",
+    20
+   ],
+   [
+    "Logical Reasoning and Analytical Ability",
+    40
+   ],
+   [
+    "Current Events",
+    30
+   ],
+   [
+    "Computer and Internet Awareness",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne OSSC CHSL (Advt. No. IIE-21/2026-4273/OSSC) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: kul 150 sawal, 150 ank, 120 minute; galat jawab par −0.25. Ye paper <b>sirf Stage-I Preliminary</b> (sabhi posts ke liye common) ka hai — Stage-II Main har post ka alag technical paper (200 ank) hai, wo isme shamil nahi. Dhyaan dein: <b>OSSC ne section-wise bantwara fix nahi kiya hai</b> — sirf vishay-soochi di hai; is test ka bantwara (Arithmetic 30 · Data Interpretation 20 · Logical Reasoning 40 · Current Events 30 · Computer Awareness 30) <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "jkssb-je-civil-model-1",
+  "exam_slug": "jkssb-je-civil-2026",
+  "kind": "model",
+  "title_en": "JKSSB Junior Engineer (Civil) — Model Paper (Sample Test)",
+  "title_hi": "JKSSB Junior Engineer (Civil) — मॉडल Paper (Sample Test)",
+  "crumb_en": "JKSSB JE (Civil)",
+  "paper_en": "Model paper (sample test) on the official JE (Civil) syllabus pattern · Sirf Civil Engineering subject · 120 questions · 120 marks · 120 minutes · English, OMR · −0.25 per wrong answer",
+  "paper_hi": "Official JE (Civil) syllabus pattern par bana model paper (sample test) · सिर्फ़ Civil Engineering subject · 120 सवाल · 120 अंक · 120 मिनट · English, OMR · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/jkssb-je-civil-model-1.json",
+  "sections": [
+   [
+    "Surveying",
+    10
+   ],
+   [
+    "Mechanics and Structural Analysis",
+    15
+   ],
+   [
+    "RCC Structures",
+    15
+   ],
+   [
+    "Soil Mechanics",
+    10
+   ],
+   [
+    "Fluid Mechanics and Hydraulics",
+    15
+   ],
+   [
+    "Irrigation Engineering",
+    10
+   ],
+   [
+    "Water Supply and Waste Water Engineering",
+    10
+   ],
+   [
+    "Highway Engineering",
+    10
+   ],
+   [
+    "Railway Engineering",
+    10
+   ],
+   [
+    "Construction Planning and Management",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Junior Engineer (Civil) (Advertisement Notification No. 11 of 2026) ke pattern ke hisaab se khud banaye hain: sirf concerned subject (Civil Engineering) ka ek paper — 120 sawal, 120 ank, 120 minute, English medium, OMR-based; galat jawab par −0.25. Dhyaan dein: <b>is test ka unit-wise bantwara JKSSB ke pichle official JE (Civil) syllabus se liya gaya hai</b> — Advt 11/2026 ke liye syllabus alag se notify hona hai; naya syllabus notify hone par bantwara badal sakta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bpsc-aedo-model-1",
+  "exam_slug": "bpsc-aedo-2026",
+  "kind": "model",
+  "title_en": "BPSC AEDO Prelims (General Studies) — Model Paper (Sample Test)",
+  "title_hi": "BPSC AEDO Prelims (General Studies) — मॉडल Paper (Sample Test)",
+  "crumb_en": "BPSC AEDO Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · General Studies (ek hi paper) · 150 questions · 150 marks · 120 minutes · −1/3 per wrong answer · Prelims only",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · General Studies (एक ही paper) · 150 सवाल · 150 अंक · 120 मिनट · −1/3 प्रति गलत उत्तर · सिर्फ़ Prelims",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/bpsc-aedo-model-1.json",
+  "sections": [
+   [
+    "Ancient History",
+    22
+   ],
+   [
+    "Indian Polity",
+    22
+   ],
+   [
+    "General Science",
+    22
+   ],
+   [
+    "Geography",
+    20
+   ],
+   [
+    "Current Affairs & GK",
+    20
+   ],
+   [
+    "Bihar Special",
+    18
+   ],
+   [
+    "Indian Economy",
+    16
+   ],
+   [
+    "Environment",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BPSC Assistant Education Development Officer (AEDO, Advt. No. 16/2026) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: General Studies ka ek hi paper — 150 sawal, 150 ank, 120 minute; galat jawab par 1/3 ank katauti. Ye model <b>sirf Prelims (GS)</b> ka hai — Mains alag hai, wo isme shamil nahi. Paper ke andar ka topic-bantwara (History 22 · Polity 22 · General Science 22 · Geography 20 · Current Affairs & GK 20 · Bihar Special 18 · Economy 16 · Environment 10) <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "csir-nml-technician-model-1",
+  "exam_slug": "csir-nml-technician-2026",
+  "kind": "model",
+  "title_en": "CSIR-NML Technician — Model Paper (Sample Test)",
+  "title_hi": "CSIR-NML Technician — मॉडल Paper (Sample Test)",
+  "crumb_en": "CSIR-NML Technician",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I Mental Ability 50 · Paper-II General Awareness 25 + English 25 · Paper-III Concerned Subject 50 · 150 questions · 400 marks (real marking) · 150 minutes · Real marking: Paper-I 2 marks/question with NO negative; Paper-II & III 3 marks/question, −1 per wrong answer (practice test: 1 mark/question, −1/3 per wrong answer)",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-I Mental Ability 50 · Paper-II GA 25 + English 25 · Paper-III Subject 50 · 150 सवाल · 400 अंक (असल marking) · 150 मिनट · असल marking: Paper-I प्रति सवाल 2 अंक, कोई negative नहीं; Paper-II व III प्रति सवाल 3 अंक, −1 प्रति गलत उत्तर (practice test me: प्रति सवाल 1 अंक, −1/3 प्रति गलत उत्तर)",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/csir-nml-technician-model-1.json",
+  "sections": [
+   [
+    "Mental Ability Test (Paper-I)",
+    50
+   ],
+   [
+    "General Awareness (Paper-II)",
+    25
+   ],
+   [
+    "English Language (Paper-II)",
+    25
+   ],
+   [
+    "Concerned Subject (Paper-III)",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-NML Technician (1) (Advt. No. 01/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. <b>Asal marking saaf-saaf:</b> Paper-I Mental Ability = 50 sawal × <b>2 ank</b> = 100 ank aur usme <b>koi negative marking NAHI</b> hai; Paper-II = General Awareness 25 × <b>3 ank</b> + English 25 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; Paper-III Concerned Subject = 50 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; kul <b>150 sawal / 400 ank</b>, 150 minute (Trade Test iske alawa qualifying hai). Final merit Paper-II + Paper-III par banti hai. <b>Practice test ki seema (imaandaari se):</b> hamara engine ek hi negative leta hai, isliye yahan har sawal 1 ank ka mana gaya hai aur negative <b>1/3</b> rakha hai — ye wahi anupaat hai jo asal exam ke 100 sawalon / 300 ankon (Paper-II + III) par lagu hota hai; <b>lekin is practice test me Paper-I ke galat jawabon par bhi 1/3 katega, jabki asal exam me Paper-I par negative hai hi nahi</b> — apna score usi hisaab se samjhein. Dhyaan dein: asal Paper-III har trade ke liye alag hota hai; is model ka Paper-III common ITI fundamentals par hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "gsssb-cce-model-1",
+  "exam_slug": "gsssb-cce",
+  "kind": "model",
+  "title_en": "GSSSB CCE Prelims — Model Paper (Sample Test)",
+  "title_hi": "GSSSB CCE Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "GSSSB CCE Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · Reasoning 60 · Quantitative Aptitude 30 · General Awareness and Current Affairs 30 · English 15 · Gujarati 15 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer · Prelims only",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · Reasoning 60 · Quant 30 · GA व Current Affairs 30 · English 15 · Gujarati 15 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर · सिर्फ़ Prelims",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/gsssb-cce-model-1.json",
+  "sections": [
+   [
+    "Reasoning",
+    60
+   ],
+   [
+    "Quantitative Aptitude",
+    30
+   ],
+   [
+    "General Awareness and Current Affairs",
+    30
+   ],
+   [
+    "English",
+    15
+   ],
+   [
+    "Gujarati",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne GSSSB CCE (Advt 468/202627) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: Reasoning 60, Quantitative Aptitude 30, General Awareness & Current Affairs 30, English 15, Gujarati 15 — kul 150 sawal, 150 ank, 120 minute; galat jawab par −0.25. Ye paper <b>sirf Prelims</b> ka hai — Group-A ka Mains descriptive hai aur Group-B ka Mains alag paper hai, wo isme shamil nahi. Gujarati section ke sawal Gujarati lipi me hain, asal paper ki tarah. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "scl-technician-ta-model-1",
+  "exam_slug": "scl-technician-technical-assistant",
+  "kind": "model",
+  "title_en": "SCL Technician 'B' / Technical Assistant — Model Paper (Sample Test)",
+  "title_hi": "SCL Technician 'B' / Technical Assistant — मॉडल Paper (Sample Test)",
+  "crumb_en": "SCL Technician / Technical Assistant",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · Part A — General English 25 · Quantitative Aptitude 25 · General Intelligence and Logical Ability 25 · General Knowledge / Current Affairs 25 · Part B — Trade-Wise (Electronics) 100 · 200 questions · 200 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · Part A — English 25 · Quant 25 · Reasoning 25 · GK 25 · Part B — Trade-Wise (Electronics) 100 · 200 सवाल · 200 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/scl-technician-ta-model-1.json",
+  "sections": [
+   [
+    "General English",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "General Intelligence and Logical Ability",
+    25
+   ],
+   [
+    "General Knowledge and Current Affairs",
+    25
+   ],
+   [
+    "Part B — Trade-Wise (Electronics)",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Semi-Conductor Laboratory (SCL) Technician 'B' / Technical Assistant (Advt. No. SCL:DR:01/2026) ke <b>official CBT pattern</b> ke hisaab se khud banaye hain: Part A (English 25 + Quantitative Aptitude 25 + General Intelligence 25 + GK/Current Affairs 25 = 100) + Part B trade-wise 100 — kul 200 sawal, 200 ank, 120 minute (Part A 60 + Part B 60); galat jawab par −0.25. Ye paper <b>sirf Technician 'B' / Technical Assistant CBT</b> ke liye hai. Dhyaan dein: asal Part B har trade ke liye alag hota hai — <b>is model ka Part B Electronics trade par hai</b>; dusre trades ke candidates ke liye Part B alag hoga, Part A common rahega. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ap-hc-civil-judge-screening-model-1",
+  "exam_slug": "ap-high-court-civil-judge-2026",
+  "kind": "model",
+  "title_en": "AP High Court Civil Judge Screening Test — Model Paper (Sample Test)",
+  "title_hi": "AP High Court Civil Judge Screening Test — मॉडल Paper (Sample Test)",
+  "crumb_en": "AP HC Civil Judge Screening",
+  "paper_en": "Model paper (sample test) on the official Screening Test pattern · Civil Laws 50 · Criminal Laws 50 · 100 questions · 100 marks · 120 minutes · No negative marking stated in the notification · Screening only — marks do not count in merit",
+  "paper_hi": "Official Screening Test pattern par bana model paper (sample test) · Civil Laws 50 · Criminal Laws 50 · 100 सवाल · 100 अंक · 120 मिनट · Notification me negative marking नहीं · सिर्फ़ Screening — अंक merit me नहीं जुड़ते",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/ap-hc-civil-judge-screening-model-1.json",
+  "sections": [
+   [
+    "Civil Laws",
+    50
+   ],
+   [
+    "Criminal Laws",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP High Court Civil Judge (Junior Division) (Notification No. 118/2026-RC) ke <b>official Screening Test pattern</b> ke hisaab se khud banaye hain: computer-based test, 100 MCQ, 100 ank, 120 minute. Ye model <b>sirf Screening Test</b> ka hai — screening ke ank final merit me <b>nahi</b> judte (40%+ par Written Exam ke liye 1:10 shortlisting hoti hai); uske baad ka Written Examination descriptive hai, uske liye ye model nahi hai. <b>Notification me screening ke liye negative marking stated nahi hai</b> — isliye is practice test me bhi galat jawab par koi ank nahi katega. Civil/Criminal ka 50-50 bantwara <b>model ka apna</b> hai — notification koi section-wise bantwara nahi deta. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ap-dsc-sgt-model-1",
+  "exam_slug": "ap-dsc-teacher-recruitment",
+  "kind": "model",
+  "title_en": "AP DSC SGT — Model Paper (Sample Test)",
+  "title_hi": "AP DSC SGT — मॉडल Paper (Sample Test)",
+  "crumb_en": "AP DSC SGT",
+  "paper_en": "Model paper (sample test) on the official SGT pattern · General Knowledge & Current Affairs 16 · Perspectives in Education 8 · Educational Psychology 16 · Language-I (Telugu) 24 · Language-II (English) 24 · Mathematics 24 · Science 24 · Social Studies 24 · 160 questions · 80 marks (0.5 mark per question) · 150 minutes · No negative marking",
+  "paper_hi": "Official SGT pattern par bana model paper (sample test) · GK व Current Affairs 16 · Perspectives 8 · Educational Psychology 16 · Language-I (Telugu) 24 · Language-II (English) 24 · Maths 24 · Science 24 · Social 24 · 160 सवाल · 80 अंक (प्रति सवाल 0.5 अंक) · 150 मिनट · कोई negative marking नहीं",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/ap-dsc-sgt-model-1.json",
+  "sections": [
+   [
+    "General Knowledge and Current Affairs",
+    16
+   ],
+   [
+    "Perspectives in Education",
+    8
+   ],
+   [
+    "Educational Psychology",
+    16
+   ],
+   [
+    "Language-I (Telugu)",
+    24
+   ],
+   [
+    "Language-II (English)",
+    24
+   ],
+   [
+    "Mathematics",
+    24
+   ],
+   [
+    "Science",
+    24
+   ],
+   [
+    "Social Studies",
+    24
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP DSC (APTRT-2026) ke <b>official SGT pattern</b> ke hisaab se khud banaye hain: kul 160 sawal, 150 minute. Ye model <b>sirf SGT (Secondary Grade Teacher) paper</b> ka hai — dusre posts ke papers alag hain. <b>Asal marking saaf:</b> asal exam me har sawal <b>0.5 ank</b> ka hota hai (kul <b>80 ank</b>) aur koi negative marking nahi hai; is practice test me har sawal 1 ank ka mana gaya hai. Language-I me <b>Telugu</b> rakha hai. Dhyaan dein: final merit me <b>20% TET weightage alag se</b> judta hai — wo is test ka hissa nahi hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "opsc-aso-model-1",
+  "exam_slug": "opsc-aso-recruitment",
+  "kind": "model",
+  "title_en": "OPSC ASO — Model Paper (Sample Test)",
+  "title_hi": "OPSC ASO — मॉडल Paper (Sample Test)",
+  "crumb_en": "OPSC ASO",
+  "paper_en": "Model paper (sample test) on the official written-exam pattern · Paper-I General Awareness 100 · Paper-II Reasoning & Mental Ability 50 + Mathematics 50 · Paper-III English 100 + Odia 100 · 400 questions · 400 marks · 300 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official written-exam pattern par bana model paper (sample test) · Paper-I GA 100 · Paper-II Reasoning 50 + Maths 50 · Paper-III English 100 + Odia 100 · 400 सवाल · 400 अंक · 300 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 300,
+  "neg": "0.25",
+  "data": "mock/opsc-aso-model-1.json",
+  "sections": [
+   [
+    "Paper I: General Awareness",
+    100
+   ],
+   [
+    "Paper II: Reasoning and Mental Ability",
+    50
+   ],
+   [
+    "Paper II: Mathematics",
+    50
+   ],
+   [
+    "Paper III: English",
+    100
+   ],
+   [
+    "Paper III: Odia",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne OPSC Assistant Section Officer (ASO, Advt 15 of 2026-27) ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-I General Awareness 100, Paper-II Reasoning & Mental Ability 50 + Mathematics 50, Paper-III English 100 + Odia 100 — kul 400 sawal, 400 ank; galat jawab par −0.25. <b>Paper-IV Computer Skill Test practical/qualifying hai — wo is model me shamil nahi hai.</b> Dhyaan dein: asal exam me teeno papers <b>alag-alag sittings</b> me hote hain (90 + 90 + 120 minute); hamare engine ki seema ke kaaran ye model ek hi sanyukt 300-minute test ke roop me diya gaya hai — paper-wise samay ka dhyaan khud rakhein. Odia section ke sawal Odia lipi me hain, asal paper ki tarah. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "nagaland-police-constable-model-1",
+  "exam_slug": "nagaland-police-constable-gd",
+  "kind": "model",
+  "title_en": "Nagaland Police Constable (GD) — Model Paper (Sample Test)",
+  "title_hi": "Nagaland Police Constable (GD) — मॉडल Paper (Sample Test)",
+  "crumb_en": "Nagaland Police Constable (GD)",
+  "paper_en": "Model paper (sample test) on the official written-test pattern · 80 questions · 40 marks (0.5 mark per question) · 120 minutes · No negative marking mentioned in the official notice",
+  "paper_hi": "Official written-test pattern par bana model paper (sample test) · 80 सवाल · 40 अंक (प्रति सवाल 0.5 अंक) · 120 मिनट · Official notice me negative marking का उल्लेख नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/nagaland-police-constable-model-1.json",
+  "sections": [
+   [
+    "General Awareness and General Knowledge",
+    12
+   ],
+   [
+    "General Science",
+    10
+   ],
+   [
+    "Elementary Mathematics",
+    10
+   ],
+   [
+    "General Mental Aptitude",
+    10
+   ],
+   [
+    "Naga Culture, Heritage and Nagaland GK",
+    10
+   ],
+   [
+    "Indian History",
+    8
+   ],
+   [
+    "Indian Polity",
+    8
+   ],
+   [
+    "Social Sciences",
+    8
+   ],
+   [
+    "Sports",
+    4
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Nagaland Police Constable (GD) bharti ke <b>official syllabus</b> ke hisaab se khud banaye hain: kul 80 sawal, 120 minute. <b>Asal marking saaf:</b> asal exam me har sawal <b>0.5 ank</b> ka hota hai (kul <b>40 ank</b>); is practice test me har sawal 1 ank ka mana gaya hai. Official syllabus section-wise sawal ginati nahi deta — is test ka bantwara (GA & GK 12 · General Science 10 · Elementary Mathematics 10 · Mental Aptitude 10 · Naga Culture & Nagaland GK 10 · History 8 · Polity 8 · Social Sciences 8 · Sports 4) <b>model ka apna</b> hai. Official notice me <b>negative marking ka ullekh nahi</b> hai — isliye is practice test me galat jawab par koi ank nahi katega. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

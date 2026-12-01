@@ -1,0 +1,1952 @@
+[
+ {
+  "src": 1,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 6, 10, 15, 21, ?",
+  "options": [
+   "31",
+   "27",
+   "26",
+   "28"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 2,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 5, 7, 10, 14, 19, ?",
+  "options": [
+   "28",
+   "25",
+   "24",
+   "23"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 2, 6, 11, 17, 24, ?",
+  "options": [
+   "32",
+   "31",
+   "35",
+   "30"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 7, 10, 14, 19, 25, ?",
+  "options": [
+   "35",
+   "30",
+   "32",
+   "31"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 4, 9, 15, 22, 30, ?",
+  "options": [
+   "37",
+   "38",
+   "42",
+   "39"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "Find the next term: 5, 10, 17, 26, 37, ?",
+  "options": [
+   "50",
+   "55",
+   "41",
+   "48"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 7,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "What comes next: 2, 5, 11, 23, 47, ?",
+  "options": [
+   "93",
+   "105",
+   "96",
+   "95"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 8,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Number Series",
+  "q": "What comes next: 3, 8, 18, 38, 78, ?",
+  "options": [
+   "156",
+   "160",
+   "158",
+   "168"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Average",
+  "q": "What is the average of 12, 18, 24, 30?",
+  "options": [
+   "21",
+   "24",
+   "26",
+   "19"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Average",
+  "q": "What is the average of 15, 25, 35, 45, 55?",
+  "options": [
+   "33",
+   "40",
+   "35",
+   "38"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Profit and Loss",
+  "q": "An article bought for Rs. 500 is sold at a profit of 20%. What is the selling price?",
+  "options": [
+   "Rs. 575",
+   "Rs. 600",
+   "Rs. 500",
+   "Rs. 640"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 12,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Profit and Loss",
+  "q": "An article bought for Rs. 800 is sold at a profit of 15%. What is the selling price?",
+  "options": [
+   "Rs. 800",
+   "Rs. 895",
+   "Rs. 920",
+   "Rs. 960"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Profit and Loss",
+  "q": "An article bought for Rs. 250 is sold at a profit of 12%. What is the selling price?",
+  "options": [
+   "Rs. 255",
+   "Rs. 280",
+   "Rs. 250",
+   "Rs. 320"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 14,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Profit and Loss",
+  "q": "An article sold for Rs. 660 gives a profit of 10%. What is the cost price?",
+  "options": [
+   "Rs. 560",
+   "Rs. 600",
+   "Rs. 660",
+   "Rs. 650"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 15,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Profit and Loss",
+  "q": "An article sold for Rs. 920 gives a profit of 15%. What is the cost price?",
+  "options": [
+   "Rs. 760",
+   "Rs. 800",
+   "Rs. 920",
+   "Rs. 850"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 16,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Simple Interest",
+  "q": "What is the simple interest on Rs. 2000 at 5% per annum for 3 years?",
+  "options": [
+   "Rs. 600",
+   "Rs. 300",
+   "Rs. 350",
+   "Rs. 260"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Simple Interest",
+  "q": "What is the simple interest on Rs. 5000 at 6% per annum for 2 years?",
+  "options": [
+   "Rs. 600",
+   "Rs. 1200",
+   "Rs. 560",
+   "Rs. 650"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Ratio",
+  "q": "Rs. 900 is divided between A and B in the ratio 2:3. What is A's share?",
+  "options": [
+   "Rs. 360",
+   "Rs. 410",
+   "Rs. 540",
+   "Rs. 310"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Ratio",
+  "q": "Rs. 1400 is divided between A and B in the ratio 3:4. What is A's share?",
+  "options": [
+   "Rs. 650",
+   "Rs. 550",
+   "Rs. 800",
+   "Rs. 600"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 20,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Speed and Time",
+  "q": "A train covers 240 km in 4 hours. What is its average speed?",
+  "options": [
+   "68 km/h",
+   "55 km/h",
+   "75 km/h",
+   "60 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Speed and Time",
+  "q": "A train covers 315 km in 7 hours. What is its average speed?",
+  "options": [
+   "45 km/h",
+   "53 km/h",
+   "40 km/h",
+   "60 km/h"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Speed and Time",
+  "q": "A train covers 180 km in 3 hours. What is its average speed?",
+  "options": [
+   "75 km/h",
+   "55 km/h",
+   "68 km/h",
+   "60 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Time and Work",
+  "q": "A can do a work in 10 days and B in 15 days. Working together, in how many days will they finish it?",
+  "options": [
+   "10 days",
+   "6 days",
+   "25 days",
+   "8 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Time and Work",
+  "q": "A can do a work in 12 days and B in 18 days. Working together, in how many days will they finish it?",
+  "options": [
+   "9 days",
+   "11 days",
+   "7 days",
+   "30 days"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 25,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Time and Work",
+  "q": "A can do a work in 8 days and B in 24 days. Working together, in how many days will they finish it?",
+  "options": [
+   "32 days",
+   "10 days",
+   "6 days",
+   "8 days"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 26,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "HCF and LCM",
+  "q": "What is the HCF of 12 and 18?",
+  "options": [
+   "8",
+   "18",
+   "12",
+   "6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 27,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "HCF and LCM",
+  "q": "What is the HCF of 24 and 36?",
+  "options": [
+   "36",
+   "12",
+   "14",
+   "24"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "HCF and LCM",
+  "q": "What is the LCM of 4 and 6?",
+  "options": [
+   "24",
+   "16",
+   "10",
+   "12"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "HCF and LCM",
+  "q": "What is the LCM of 6 and 8?",
+  "options": [
+   "24",
+   "22",
+   "48",
+   "28"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "HCF and LCM",
+  "q": "What is the LCM of 5 and 7?",
+  "options": [
+   "35",
+   "33",
+   "47",
+   "39"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Percentage",
+  "q": "What is 25% of 480?",
+  "options": [
+   "105",
+   "145",
+   "130",
+   "120"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 32,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Percentage",
+  "q": "What is 15% of 300?",
+  "options": [
+   "70",
+   "30",
+   "45",
+   "55"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Coding-Decoding",
+  "q": "If CAT is coded as ECV, how is DOG coded in the same code?",
+  "options": [
+   "FQI",
+   "GRJ",
+   "EPH",
+   "ITL"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Coding-Decoding",
+  "q": "If PEN is coded as SHQ, how is INK coded in the same code?",
+  "options": [
+   "NSP",
+   "LQN",
+   "MRO",
+   "KPM"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Coding-Decoding",
+  "q": "If BAT is coded as CBU, how is EGG coded in the same code?",
+  "options": [
+   "EGG",
+   "GII",
+   "JLL",
+   "FHH"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 36,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 121, 144, 169, 190, 196",
+  "options": [
+   "169",
+   "144",
+   "190",
+   "121"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: Apple, Mango, Banana, Potato, Grapes",
+  "options": [
+   "Mango",
+   "Banana",
+   "Apple",
+   "Potato"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Classification",
+  "q": "Find the odd one out: 2, 3, 5, 9, 11",
+  "options": [
+   "2",
+   "3",
+   "9",
+   "5"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Direction Sense",
+  "q": "A man walks 5 km east, then turns left and walks 3 km. In which direction is he facing now?",
+  "options": [
+   "North",
+   "West",
+   "South",
+   "East"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Direction Sense",
+  "q": "Ravi faces south. He turns 90 degrees to his right. Which direction does he face now?",
+  "options": [
+   "East",
+   "North",
+   "West",
+   "South"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Blood Relation",
+  "q": "Pointing to a woman, a man says, 'She is the daughter of my mother's only son.' Who is the woman to the man?",
+  "options": [
+   "His sister",
+   "His niece",
+   "His wife",
+   "His daughter"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Verbal Reasoning",
+  "q": "Book is to Pages as Wall is to:",
+  "options": [
+   "Door",
+   "Bricks",
+   "Room",
+   "Roof"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Verbal Reasoning",
+  "q": "Doctor is to Hospital as Teacher is to:",
+  "options": [
+   "Class Monitor",
+   "Book",
+   "School",
+   "Student"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Age Problems",
+  "q": "A father is 3 times as old as his son. If the son is 12 years old, what is the father's age?",
+  "options": [
+   "42 years",
+   "32 years",
+   "36 years",
+   "15 years"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 45,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Age Problems",
+  "q": "A father is 4 times as old as his son. If the son is 9 years old, what is the father's age?",
+  "options": [
+   "42 years",
+   "36 years",
+   "32 years",
+   "13 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Area and Perimeter",
+  "q": "What is the area of a rectangle of length 12 m and breadth 8 m?",
+  "options": [
+   "88 sq m",
+   "106 sq m",
+   "96 sq m",
+   "40 sq m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 47,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Area and Perimeter",
+  "q": "What is the area of a rectangle of length 15 m and breadth 10 m?",
+  "options": [
+   "160 sq m",
+   "150 sq m",
+   "50 sq m",
+   "142 sq m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 48,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Area and Perimeter",
+  "q": "What is the area of a rectangle of length 9 m and breadth 7 m?",
+  "options": [
+   "55 sq m",
+   "63 sq m",
+   "73 sq m",
+   "32 sq m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Area and Perimeter",
+  "q": "What is the perimeter of a square of side 14 cm?",
+  "options": [
+   "56 cm",
+   "62 cm",
+   "196 cm",
+   "28 cm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Mental Ability Test (Paper-I)",
+  "topic": "Speed and Time",
+  "q": "A train running at 20 m/s crosses a pole in 9 seconds. What is the length of the train?",
+  "options": [
+   "29 m",
+   "180 m",
+   "210 m",
+   "160 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Indian Polity",
+  "q": "Who is the constitutional head of the Government of India?",
+  "options": [
+   "The President",
+   "The Prime Minister",
+   "The Vice-President",
+   "The Chief Justice"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 52,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Geography",
+  "q": "Which is the largest river in the world by discharge of water?",
+  "options": [
+   "Amazon",
+   "Mississippi",
+   "Yangtze",
+   "Nile"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "History",
+  "q": "In which year did India become a Republic?",
+  "options": [
+   "1950",
+   "1947",
+   "1952",
+   "1949"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Science GK",
+  "q": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+  "options": [
+   "Carbon dioxide",
+   "Hydrogen",
+   "Oxygen",
+   "Nitrogen"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 55,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Indian Polity",
+  "q": "The Rajya Sabha is also known as:",
+  "options": [
+   "Council of States",
+   "Legislative Assembly",
+   "Federal Court",
+   "House of the People"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Sports",
+  "q": "How many players are there in a cricket team on the field (one side)?",
+  "options": [
+   "11",
+   "12",
+   "10",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Geography",
+  "q": "Which is the capital of Jharkhand?",
+  "options": [
+   "Ranchi",
+   "Bhubaneswar",
+   "Raipur",
+   "Patna"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Economy",
+  "q": "The 'Make in India' initiative was launched in which year?",
+  "options": [
+   "2016",
+   "2013",
+   "2015",
+   "2014"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "History",
+  "q": "Who was the first woman to receive the Nobel Prize?",
+  "options": [
+   "Marie Curie",
+   "Malala Yousafzai",
+   "Mother Teresa",
+   "Pearl S. Buck"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 60,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Science GK",
+  "q": "The chemical formula of common salt is:",
+  "options": [
+   "NaCl",
+   "KCl",
+   "CaCO3",
+   "NaOH"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Indian Polity",
+  "q": "Which Article of the Indian Constitution abolishes untouchability?",
+  "options": [
+   "Article 21",
+   "Article 15",
+   "Article 17",
+   "Article 23"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Geography",
+  "q": "Mount Everest is located in which mountain range?",
+  "options": [
+   "Hindu Kush",
+   "Himalayas",
+   "Karakoram",
+   "Alps"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Awards",
+  "q": "The highest civilian award of India is:",
+  "options": [
+   "Padma Shri",
+   "Padma Vibhushan",
+   "Bharat Ratna",
+   "Padma Bhushan"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Science GK",
+  "q": "Which planet has the largest number of known moons among these?",
+  "options": [
+   "Neptune",
+   "Jupiter",
+   "Saturn",
+   "Uranus"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "History",
+  "q": "The First World War began in which year?",
+  "options": [
+   "1918",
+   "1905",
+   "1914",
+   "1939"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 66,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Economy",
+  "q": "Which organisation publishes the 'World Economic Outlook' report?",
+  "options": [
+   "UNDP",
+   "WTO",
+   "World Bank",
+   "IMF"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Geography",
+  "q": "The city of Jamshedpur is situated on the bank of which river?",
+  "options": [
+   "Damodar",
+   "Mahanadi",
+   "Subarnarekha",
+   "Brahmani"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Indian Polity",
+  "q": "Who administers the oath of office to the President of India?",
+  "options": [
+   "Prime Minister",
+   "Chief Justice of India",
+   "Vice-President",
+   "Speaker of Lok Sabha"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 69,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Science GK",
+  "q": "Which vitamin deficiency causes night blindness?",
+  "options": [
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin B",
+   "Vitamin D"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Current GK",
+  "q": "The Chandrayaan-3 lander was named:",
+  "options": [
+   "Aditya",
+   "Vikram",
+   "Vikram Sarabhai",
+   "Pragyan"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "History",
+  "q": "The Indian National Army (Azad Hind Fauj) was led in its most famous phase by:",
+  "options": [
+   "Rash Behari Bose",
+   "Subhas Chandra Bose",
+   "Lakshmi Sehgal",
+   "Mohan Singh"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 72,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Sports",
+  "q": "The five Olympic rings represent:",
+  "options": [
+   "The participating countries",
+   "The number of sports",
+   "The inhabited continents",
+   "The host cities"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Geography",
+  "q": "Which state is known as the 'Spice Garden of India'?",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Karnataka",
+   "Assam"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Science GK",
+  "q": "What is the main source of energy for the Earth?",
+  "options": [
+   "The Sun",
+   "The Moon",
+   "Wind",
+   "Ocean tides"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "General Awareness (Paper-II)",
+  "topic": "Indian Polity",
+  "q": "The Panchayati Raj system has how many tiers in most states?",
+  "options": [
+   "Two",
+   "Four",
+   "Five",
+   "Three"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "English Language (Paper-II)",
+  "topic": "Synonyms",
+  "q": "Choose the word nearest in meaning to 'ABANDON':",
+  "options": [
+   "Leave",
+   "Hold",
+   "Continue",
+   "Keep"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 77,
+  "subject": "English Language (Paper-II)",
+  "topic": "Synonyms",
+  "q": "Choose the word nearest in meaning to 'BRIEF':",
+  "options": [
+   "Detailed",
+   "Wide",
+   "Long",
+   "Short"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "English Language (Paper-II)",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'ANCIENT':",
+  "options": [
+   "Antique",
+   "Old",
+   "Historical",
+   "Modern"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "English Language (Paper-II)",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'EXPAND':",
+  "options": [
+   "Extend",
+   "Enlarge",
+   "Increase",
+   "Contract"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 80,
+  "subject": "English Language (Paper-II)",
+  "topic": "Idioms",
+  "q": "The idiom 'to bite the dust' means:",
+  "options": [
+   "To hide something",
+   "To eat quickly",
+   "To fail or be defeated",
+   "To work in a field"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 81,
+  "subject": "English Language (Paper-II)",
+  "topic": "Idioms",
+  "q": "'A blessing in disguise' means:",
+  "options": [
+   "A costly gift",
+   "A hidden benefit",
+   "A visible loss",
+   "A religious ceremony"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "English Language (Paper-II)",
+  "topic": "One Word Substitution",
+  "q": "A person who speaks many languages is called a:",
+  "options": [
+   "Linguist teacher",
+   "Bilingual",
+   "Orator",
+   "Polyglot"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "English Language (Paper-II)",
+  "topic": "One Word Substitution",
+  "q": "A place where birds are kept is called an:",
+  "options": [
+   "Aviary",
+   "Stable",
+   "Apiary",
+   "Aquarium"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Fill in the blank: He has been suffering from fever ___ Monday.",
+  "options": [
+   "since",
+   "for",
+   "from",
+   "by"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Fill in the blank: She is good ___ mathematics.",
+  "options": [
+   "in",
+   "for",
+   "at",
+   "on"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 86,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Choose the correct sentence:",
+  "options": [
+   "She do not know swimming.",
+   "She did not knows swimming.",
+   "She does not know swimming.",
+   "She does not knows swimming."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Fill in the blank: The train ___ before we reached the station.",
+  "options": [
+   "has leave",
+   "had left",
+   "leaves yesterday",
+   "leaving"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "English Language (Paper-II)",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word:",
+  "options": [
+   "Occurence",
+   "Occurrance",
+   "Ocurrence",
+   "Occurrence"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "English Language (Paper-II)",
+  "topic": "Spelling",
+  "q": "Which of the following words is spelt correctly?",
+  "options": [
+   "Committee",
+   "Commitee",
+   "Comittee",
+   "Comitee"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "English Language (Paper-II)",
+  "topic": "Synonyms",
+  "q": "Choose the word nearest in meaning to 'HAPPY':",
+  "options": [
+   "Angry",
+   "Sad",
+   "Tired",
+   "Joyful"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "English Language (Paper-II)",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'TRANSPARENT':",
+  "options": [
+   "Opaque",
+   "Fragile",
+   "Clear",
+   "Thin"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Neither the teacher nor the students ___ present.",
+  "options": [
+   "has",
+   "was",
+   "is",
+   "were"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Choose the correct passive voice of 'She writes a letter.':",
+  "options": [
+   "A letter is being write by her.",
+   "A letter was write by her.",
+   "A letter has written by her.",
+   "A letter is written by her."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "English Language (Paper-II)",
+  "topic": "Vocabulary",
+  "q": "Choose the correct meaning of 'FRAGILE':",
+  "options": [
+   "Very heavy",
+   "Rough",
+   "Easily broken",
+   "Very strong"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 95,
+  "subject": "English Language (Paper-II)",
+  "topic": "Idioms",
+  "q": "'To smell a rat' means:",
+  "options": [
+   "To clean a room",
+   "To keep a pet",
+   "To cook food",
+   "To suspect something wrong"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 96,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Fill in the blank: He is senior ___ me by two years.",
+  "options": [
+   "from",
+   "than",
+   "of",
+   "to"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "English Language (Paper-II)",
+  "topic": "One Word Substitution",
+  "q": "A speech delivered without preparation is called:",
+  "options": [
+   "Extempore",
+   "Debate",
+   "Oration",
+   "Elocution"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "English Language (Paper-II)",
+  "topic": "Synonyms",
+  "q": "Choose the word nearest in meaning to 'BEGIN':",
+  "options": [
+   "Commence",
+   "Finish",
+   "Stop",
+   "Close"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 99,
+  "subject": "English Language (Paper-II)",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'VICTORY':",
+  "options": [
+   "Glory",
+   "Honour",
+   "Success",
+   "Defeat"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 100,
+  "subject": "English Language (Paper-II)",
+  "topic": "Grammar",
+  "q": "Fill in the blank: I prefer tea ___ coffee.",
+  "options": [
+   "over than",
+   "from",
+   "to",
+   "than"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 101,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Units and Measurement",
+  "q": "The SI unit of electric current is:",
+  "options": [
+   "Watt",
+   "Volt",
+   "Ampere",
+   "Ohm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 102,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Units and Measurement",
+  "q": "One kilowatt is equal to how many watts?",
+  "options": [
+   "500 W",
+   "10000 W",
+   "100 W",
+   "1000 W"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 103,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "According to Ohm's law, V is equal to:",
+  "options": [
+   "R / I",
+   "I / R",
+   "I + R",
+   "I x R"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 104,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "The unit of electrical resistance is:",
+  "options": [
+   "Henry",
+   "Ohm",
+   "Ampere",
+   "Volt"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 105,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Workshop Safety",
+  "q": "Which colour is used for safety signs indicating prohibition (e.g., no smoking)?",
+  "options": [
+   "Red",
+   "Yellow",
+   "Green",
+   "Blue"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 106,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Workshop Safety",
+  "q": "Before repairing an electrical machine, the first step is to:",
+  "options": [
+   "Remove the cover",
+   "Switch off and isolate the supply",
+   "Oil the bearings",
+   "Clean the machine"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 107,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Tools",
+  "q": "A vernier caliper is used to measure:",
+  "options": [
+   "Weight",
+   "Length with high accuracy",
+   "Pressure",
+   "Temperature"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 108,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Tools",
+  "q": "Which tool is used to tighten or loosen nuts and bolts of a fixed size?",
+  "options": [
+   "Spanner",
+   "Chisel",
+   "Hammer",
+   "File"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 109,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Fitting",
+  "q": "The process of removing metal with a file is called:",
+  "options": [
+   "Grinding",
+   "Turning",
+   "Drilling",
+   "Filing"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 110,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Welding",
+  "q": "In arc welding, the electric arc is produced between the electrode and:",
+  "options": [
+   "Workpiece",
+   "Welding table",
+   "Earth clamp only",
+   "Power source casing"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 111,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Electrical Machines",
+  "q": "A transformer works on the principle of:",
+  "options": [
+   "Electromagnetic induction",
+   "Thermoelectric effect",
+   "Electrolysis",
+   "Photoelectric effect"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 112,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "Fuse wire is made of a material having:",
+  "options": [
+   "Low cost only",
+   "High melting point",
+   "High resistance only",
+   "Low melting point"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 113,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Chemistry Basics",
+  "q": "The chemical symbol of iron is:",
+  "options": [
+   "Ir",
+   "Fr",
+   "Fe",
+   "In"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 114,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Chemistry Basics",
+  "q": "The pH of a neutral solution is:",
+  "options": [
+   "14",
+   "0",
+   "1",
+   "7"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 115,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Chemistry Basics",
+  "q": "Which gas is used in balloons because it is light and non-flammable?",
+  "options": [
+   "Oxygen",
+   "Helium",
+   "Hydrogen",
+   "Nitrogen"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 116,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Mechanical Basics",
+  "q": "The unit of power in the SI system is:",
+  "options": [
+   "Pascal",
+   "Watt",
+   "Joule",
+   "Newton"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 117,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Mechanical Basics",
+  "q": "A screw thread is an example of which simple machine?",
+  "options": [
+   "Wheel and axle",
+   "Inclined plane",
+   "Pulley",
+   "Lever"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 118,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Materials",
+  "q": "Which of the following is a good conductor of electricity?",
+  "options": [
+   "Plastic",
+   "Copper",
+   "Wood",
+   "Rubber"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Materials",
+  "q": "Cast iron is an alloy of iron and:",
+  "options": [
+   "Copper",
+   "Zinc",
+   "Carbon",
+   "Tin"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 120,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Materials",
+  "q": "Brass is an alloy of copper and:",
+  "options": [
+   "Nickel",
+   "Zinc",
+   "Lead",
+   "Tin"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 121,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Measurement",
+  "q": "A micrometer screw gauge can measure thickness up to an accuracy of:",
+  "options": [
+   "0.5 mm",
+   "1 mm",
+   "0.1 mm",
+   "0.01 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 122,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "In a series circuit, which quantity remains the same through all components?",
+  "options": [
+   "Resistance",
+   "Current",
+   "Power",
+   "Voltage"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 123,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "The frequency of AC supply in India is:",
+  "options": [
+   "50 Hz",
+   "60 Hz",
+   "100 Hz",
+   "40 Hz"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 124,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Workshop Practice",
+  "q": "While using a grinding wheel, the operator must wear:",
+  "options": [
+   "Loose clothes",
+   "Ear plugs only",
+   "Safety goggles",
+   "Cotton gloves only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 125,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Chemistry Basics",
+  "q": "The process of coating iron with zinc to prevent rusting is called:",
+  "options": [
+   "Tempering",
+   "Anodising",
+   "Galvanisation",
+   "Electroplating with copper"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 126,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Mechanical Basics",
+  "q": "Which instrument is used to measure the speed of rotation of a shaft?",
+  "options": [
+   "Thermometer",
+   "Barometer",
+   "Tachometer",
+   "Multimeter"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 127,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Tools",
+  "q": "A 'bench vice' is used for:",
+  "options": [
+   "Cutting metal",
+   "Holding the workpiece firmly",
+   "Marking lines",
+   "Measuring angles"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 128,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Fitting",
+  "q": "Making holes with a rotating tool is an operation performed on which machine?",
+  "options": [
+   "Milling cutter holder",
+   "Planer only",
+   "Drilling machine",
+   "Shaper only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 129,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Electrical Basics",
+  "q": "Which device is used to step up or step down AC voltage?",
+  "options": [
+   "Generator",
+   "Transformer",
+   "Rectifier",
+   "Inverter"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 130,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Chemistry Basics",
+  "q": "In the electrolysis of water, hydrogen and oxygen are produced in the volume ratio of:",
+  "options": [
+   "1:2",
+   "1:1",
+   "3:1",
+   "2:1"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 131,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Materials",
+  "q": "Which metal is extracted from bauxite ore?",
+  "options": [
+   "Zinc",
+   "Copper",
+   "Iron",
+   "Aluminium"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 132,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Workshop Safety",
+  "q": "Fire caused by electrical equipment should NOT be extinguished with:",
+  "options": [
+   "Water",
+   "CO2 extinguisher",
+   "Dry powder extinguisher",
+   "Sand"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 133,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Units and Measurement",
+  "q": "One horsepower (HP) is approximately equal to:",
+  "options": [
+   "250 watts",
+   "1000 watts",
+   "500 watts",
+   "746 watts"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 134,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Mechanical Basics",
+  "q": "The function of a lubricant in a machine is to reduce:",
+  "options": [
+   "Speed",
+   "Friction",
+   "Temperature only",
+   "Load"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 135,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "An ammeter is always connected in:",
+  "options": [
+   "Parallel with the load",
+   "Series with the load",
+   "Across the supply only",
+   "Any way"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 136,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Plumbing and Common Trades",
+  "q": "Which tool is commonly used to cut metal pipes?",
+  "options": [
+   "Screwdriver",
+   "Spanner",
+   "Mallet",
+   "Pipe cutter / hacksaw"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 137,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Chemistry Basics",
+  "q": "The hardest form of carbon among the following is:",
+  "options": [
+   "Coal",
+   "Charcoal",
+   "Graphite",
+   "Diamond"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 138,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Draughting Basics",
+  "q": "A drawing scale of 1:50 means:",
+  "options": [
+   "Drawing is 50 times bigger",
+   "No relation",
+   "1 unit on drawing = 50 units on the object",
+   "50 units on drawing = 1 unit on object"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 139,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Computer Basics",
+  "q": "The full form of CPU is:",
+  "options": [
+   "Computer Personal Unit",
+   "Central Processing Unit",
+   "Control Processing Unit",
+   "Central Program Unit"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 140,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Computer Basics",
+  "q": "Which of the following is an output device?",
+  "options": [
+   "Mouse",
+   "Scanner",
+   "Monitor",
+   "Keyboard"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 141,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Workshop Maths",
+  "q": "The value of pi is approximately:",
+  "options": [
+   "3.0416",
+   "3.1416",
+   "3.2416",
+   "2.1416"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 142,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "A resistor of 4 ohms is connected across a 12 V supply. Using Ohm's law, the current drawn is:",
+  "options": [
+   "5 A",
+   "48 A",
+   "3 A",
+   "2 A"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 143,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "A resistor of 6 ohms is connected across a 24 V supply. Using Ohm's law, the current drawn is:",
+  "options": [
+   "144 A",
+   "4 A",
+   "6 A",
+   "3 A"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 144,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "A resistor of 5 ohms is connected across a 10 V supply. Using Ohm's law, the current drawn is:",
+  "options": [
+   "2 A",
+   "4 A",
+   "1 A",
+   "50 A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 145,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Workshop Maths",
+  "q": "What is the cross-sectional area of a round bar of diameter 10 mm? (pi = 3.1416)",
+  "options": [
+   "93.5 sq mm",
+   "78.5 sq mm",
+   "66.5 sq mm",
+   "31.4 sq mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 146,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Workshop Maths",
+  "q": "What is the cross-sectional area of a round bar of diameter 20 mm? (pi = 3.1416)",
+  "options": [
+   "62.8 sq mm",
+   "302.2 sq mm",
+   "314.2 sq mm",
+   "329.2 sq mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 147,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "A motor is rated at 2 kW. Its power in watts is:",
+  "options": [
+   "2000 W",
+   "1492 W",
+   "20 W",
+   "200 W"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 148,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Basic Electricity",
+  "q": "A motor is rated at 5 kW. Its power in watts is:",
+  "options": [
+   "50 W",
+   "5000 W",
+   "500 W",
+   "3730 W"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 149,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Units and Measurement",
+  "q": "100 degree C is equal to how many degrees Fahrenheit?",
+  "options": [
+   "132 F",
+   "202 F",
+   "212 F",
+   "230 F"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 150,
+  "subject": "Concerned Subject (Paper-III)",
+  "topic": "Units and Measurement",
+  "q": "50 degree C is equal to how many degrees Fahrenheit?",
+  "options": [
+   "140 F",
+   "112 F",
+   "122 F",
+   "82 F"
+  ],
+  "correct": 3
+ }
+]

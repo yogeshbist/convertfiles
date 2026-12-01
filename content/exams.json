@@ -3184,7 +3184,8 @@
   "portal": "ojas.gujarat.gov.in",
   "posts": 1237,
   "slug": "gsssb-cce",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "gsssb-cce-model-1"
  },
  {
   "advt": "Advt 22/2024",
@@ -4714,7 +4715,8 @@
   "portal": "tet2dsc.apcfss.in",
   "posts": 2721,
   "slug": "ap-dsc-teacher-recruitment",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "ap-dsc-sgt-model-1"
  },
  {
   "advt": "Exam G20227",
@@ -6451,7 +6453,8 @@
   "portal": "opsc.gov.in",
   "posts": 340,
   "slug": "opsc-aso-recruitment",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "opsc-aso-model-1"
  },
  {
   "advt": "Advt CC/04/2025",
@@ -11279,7 +11282,8 @@
   "portal": "nagalandpolicerecruitment.in",
   "posts": 1137,
   "slug": "nagaland-police-constable-gd",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "nagaland-police-constable-model-1"
  },
  {
   "advt": "Advt URSC:04:2026",
@@ -13993,7 +13997,8 @@
   "portal": "scl.gov.in",
   "posts": 83,
   "slug": "scl-technician-technical-assistant",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "scl-technician-ta-model-1"
  },
  {
   "advt": "Advt HRAQ/REC-EX-B/2026-03",
@@ -24408,7 +24413,8 @@
   "portal": "aphc.gov.in",
   "posts": 119,
   "slug": "ap-high-court-civil-judge-2026",
-  "stage": "result-awaited"
+  "stage": "result-awaited",
+  "model": "ap-hc-civil-judge-screening-model-1"
  },
  {
   "advt": "Advertisement No. 03 of 2026",
@@ -26635,7 +26641,8 @@
   "photo_kind": "upload",
   "portal": "jkssb.nic.in",
   "posts": 458,
-  "slug": "jkssb-je-civil-2026"
+  "slug": "jkssb-je-civil-2026",
+  "model": "jkssb-je-civil-model-1"
  },
  {
   "advt": "Notification No. 10 of 2026",
@@ -40598,7 +40605,8 @@
   "photo_kind": "upload",
   "portal": "careers.bhel.in",
   "posts": 200,
-  "slug": "bhel-engineer-executive-trainee-2026"
+  "slug": "bhel-engineer-executive-trainee-2026",
+  "model": "bhel-et-mech-model-1"
  },
  {
   "advt": "Advt. 03/2026",
@@ -40831,7 +40839,8 @@
   "photo_kind": "upload",
   "portal": "careers.bhel.in",
   "posts": 215,
-  "slug": "bhel-supervisor-trainee-2026"
+  "slug": "bhel-supervisor-trainee-2026",
+  "model": "bhel-st-mech-model-1"
  },
  {
   "advt": "District Coordinator (11 states, no advt. number)",
@@ -42841,7 +42850,8 @@
   "photo_kind": "upload",
   "portal": "ossc.gov.in",
   "posts": 132,
-  "slug": "ossc-chsl-2026"
+  "slug": "ossc-chsl-2026",
+  "model": "ossc-chsl-prelims-model-1"
  },
  {
   "advt": "Advt. No. 09/2026",
@@ -45076,7 +45086,8 @@
   "photo_kind": "live",
   "portal": "bpsconline.bihar.gov.in",
   "posts": 935,
-  "slug": "bpsc-aedo-2026"
+  "slug": "bpsc-aedo-2026",
+  "model": "bpsc-aedo-model-1"
  },
  {
   "advt": "Advt. No. आस्था/प्रशा २(ब)/१५८०/२०२६",
@@ -46922,7 +46933,8 @@
   "photo_kind": "upload",
   "portal": "tiru.ngri.res.in",
   "posts": 28,
-  "slug": "csir-nml-technician-2026"
+  "slug": "csir-nml-technician-2026",
+  "model": "csir-nml-technician-model-1"
  },
  {
   "advt": "Advt. No. R&A/02/2026",

@@ -1,0 +1,1952 @@
+[
+ {
+  "src": 1,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Measurements",
+  "q": "The least count of a standard vernier caliper is:",
+  "options": [
+   "0.05 mm",
+   "0.02 mm",
+   "0.1 mm",
+   "0.01 mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Measurements",
+  "q": "A micrometer screw gauge works on the principle of:",
+  "options": [
+   "Lever",
+   "Wedge",
+   "Screw and nut",
+   "Hydraulic pressure"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 3,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "A file is specified by its:",
+  "options": [
+   "Colour",
+   "Weight only",
+   "Handle size",
+   "Length, shape and cut"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "The tool used to cut external threads by hand is called a:",
+  "options": [
+   "Die",
+   "Reamer",
+   "Drill",
+   "Tap"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 5,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "A tap is used for cutting:",
+  "options": [
+   "External threads",
+   "Grooves",
+   "Internal threads",
+   "Keyways"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Measurements",
+  "q": "A sine bar is used to measure:",
+  "options": [
+   "Diameters",
+   "Angles accurately",
+   "Lengths",
+   "Surface roughness"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "The point angle of a standard twist drill is:",
+  "options": [
+   "118°",
+   "100°",
+   "135°",
+   "90°"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "In drilling, the dead centre of the drill is called:",
+  "options": [
+   "Land",
+   "Chisel edge",
+   "Helix",
+   "Flute"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 9,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Measurements",
+  "q": "Slip gauges are used as standards for:",
+  "options": [
+   "Temperature measurement",
+   "Length measurement",
+   "Angle measurement",
+   "Mass measurement"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 10,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "The process of enlarging a drilled hole to accurate size with a multi-edge tool is:",
+  "options": [
+   "Boring only",
+   "Counter sinking",
+   "Tapping",
+   "Reaming"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "A hacksaw blade is specified by:",
+  "options": [
+   "Length and number of teeth per unit length (pitch)",
+   "Weight and colour",
+   "Handle type",
+   "Frame size only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 12,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Measurements",
+  "q": "The instrument used to check the flatness of a surface is a:",
+  "options": [
+   "Vernier caliper",
+   "Bevel protractor",
+   "Surface plate with straight edge / dial indicator",
+   "Micrometer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "Punch used for marking centre of holes before drilling is:",
+  "options": [
+   "Prick punch only for leather",
+   "Drift punch",
+   "Pin punch",
+   "Centre punch"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "Grinding wheel is specified by abrasive, grit size, grade, structure and:",
+  "options": [
+   "Bond",
+   "Weight",
+   "Speed only",
+   "Colour"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 15,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Measurements",
+  "q": "The standard temperature for measurement in metrology is:",
+  "options": [
+   "25°C",
+   "37°C",
+   "0°C",
+   "20°C"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "A surface roughness is commonly expressed in:",
+  "options": [
+   "Millimetres",
+   "Micrometers (µm)",
+   "Centimetres",
+   "Degrees"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "The tool used for scraping bearings is called a:",
+  "options": [
+   "Chisel",
+   "Scraper",
+   "Punch",
+   "File"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Measurements",
+  "q": "A bevel protractor is used to measure:",
+  "options": [
+   "Depth",
+   "Lengths",
+   "Angles",
+   "Bore diameter"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 19,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "Counterboring is done to:",
+  "options": [
+   "Make a conical recess",
+   "Cut threads in a hole",
+   "Enlarge the end of a hole to accommodate a bolt head or nut",
+   "Finish a hole to size"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Workshop Technology",
+  "q": "The chisel used for cutting keyways is a:",
+  "options": [
+   "Cross-cut (cape) chisel",
+   "Flat chisel",
+   "Round nose chisel",
+   "Diamond point chisel"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 21,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics Basics",
+  "q": "The temperature at absolute zero is:",
+  "options": [
+   "0°C",
+   "−100°C",
+   "−459°C",
+   "−273.15°C"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics Basics",
+  "q": "Heat transfer from a hot body to a cold body without any medium is by:",
+  "options": [
+   "Radiation",
+   "Convection",
+   "Conduction",
+   "Evaporation"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 23,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics Basics",
+  "q": "The device that converts heat energy into mechanical work is called a:",
+  "options": [
+   "Refrigerator",
+   "Heat engine",
+   "Heat pump",
+   "Calorimeter"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "In a petrol engine, the fuel-air mixture is ignited by:",
+  "options": [
+   "Self ignition",
+   "A glow plug only",
+   "A spark plug",
+   "Compression heat"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 25,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The part that connects the piston to the crankshaft is the:",
+  "options": [
+   "Camshaft",
+   "Push rod",
+   "Connecting rod",
+   "Rocker arm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 26,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "A two-stroke engine completes the cycle in:",
+  "options": [
+   "One revolution of the crankshaft",
+   "Two revolutions of the crankshaft",
+   "Half a revolution",
+   "Four revolutions"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The carburettor is used in:",
+  "options": [
+   "Steam engines",
+   "Petrol engines to mix air and fuel",
+   "Gas turbines only",
+   "Diesel engines to inject fuel"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The flywheel of an engine is mounted on the:",
+  "options": [
+   "Crankshaft",
+   "Gearbox shaft",
+   "Camshaft",
+   "Axle"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics Basics",
+  "q": "Boiling point of water at standard atmospheric pressure is:",
+  "options": [
+   "90°C",
+   "212°C is Celsius value",
+   "110°C",
+   "100°C"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics Basics",
+  "q": "Latent heat is the heat required to change:",
+  "options": [
+   "Volume of a liquid",
+   "Temperature by 1°C",
+   "Phase without changing temperature",
+   "Pressure of a gas"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 31,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The ratio of brake power to indicated power is called:",
+  "options": [
+   "Volumetric efficiency",
+   "Thermal efficiency",
+   "Relative efficiency",
+   "Mechanical efficiency"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 32,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration Basics",
+  "q": "The part of a refrigerator where cooling effect is produced is the:",
+  "options": [
+   "Condenser",
+   "Evaporator",
+   "Expansion valve",
+   "Compressor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration Basics",
+  "q": "In a vapour compression refrigerator, the refrigerant in the compressor is:",
+  "options": [
+   "Compressed as a liquid",
+   "Heated as a liquid",
+   "Expanded as a vapour",
+   "Compressed as a vapour"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 34,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics Basics",
+  "q": "A thermometer works on the principle of:",
+  "options": [
+   "Thermal expansion of matter",
+   "Radiation only",
+   "Pressure of gases only",
+   "Electrical resistance only in all types"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "Knocking in a diesel engine occurs due to:",
+  "options": [
+   "Early injection always",
+   "Low compression ratio being absent",
+   "Delay period being too long",
+   "Very high cetane fuel"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics Basics",
+  "q": "The unit of heat in SI is:",
+  "options": [
+   "BTU",
+   "Watt",
+   "Joule",
+   "Calorie only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The stroke of an engine is the distance travelled by the piston between:",
+  "options": [
+   "Inlet and exhaust",
+   "Two successive sparks",
+   "Valve opening and closing",
+   "TDC and BDC"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration Basics",
+  "q": "The commonly used refrigerant in a domestic refrigerator (modern) is:",
+  "options": [
+   "Sulphur dioxide",
+   "Ammonia in home units",
+   "R-134a / R-600a class refrigerant",
+   "Carbon monoxide"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "The property of a fluid that resists its own flow is:",
+  "options": [
+   "Viscosity",
+   "Density",
+   "Surface tension",
+   "Pressure"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "A manometer is used to measure:",
+  "options": [
+   "Velocity of flow",
+   "Pressure of a fluid",
+   "Viscosity",
+   "Discharge"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "The upward force exerted by a liquid on an immersed body is called:",
+  "options": [
+   "Frictional force",
+   "Centrifugal force",
+   "Buoyant force",
+   "Gravitational force"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 42,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "A centrifugal pump is used to:",
+  "options": [
+   "Generate steam",
+   "Measure flow",
+   "Compress air",
+   "Raise liquid from a lower to a higher level"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "Pascal's law is applied in:",
+  "options": [
+   "Orifice meter",
+   "Rotameter",
+   "Venturimeter",
+   "Hydraulic lift and press"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 44,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "The SI unit of pressure is:",
+  "options": [
+   "Pascal (N/m²)",
+   "Atmosphere",
+   "Torr",
+   "Bar only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "Water is stored in an overhead tank and supplied by gravity; the pressure at the tap increases with:",
+  "options": [
+   "Colour of the tank",
+   "Height of the water column",
+   "Diameter of the tank only",
+   "Length of the pipe only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "A turbine that works on the impulse principle is:",
+  "options": [
+   "Propeller turbine",
+   "Pelton wheel",
+   "Francis turbine",
+   "Kaplan turbine"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "The flow in which fluid particles move in straight parallel lines is called:",
+  "options": [
+   "Rotational flow",
+   "Turbulent flow",
+   "Vortex flow",
+   "Laminar flow"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "Priming is needed in a centrifugal pump to:",
+  "options": [
+   "Increase the speed",
+   "Fill the casing with liquid before starting",
+   "Cool the motor",
+   "Lubricate the bearings"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "The density of water is maximum at:",
+  "options": [
+   "0°C",
+   "25°C",
+   "100°C",
+   "4°C"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "An orifice meter measures:",
+  "options": [
+   "Temperature",
+   "Pressure head only",
+   "Rate of flow",
+   "Viscosity"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 51,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "Specific gravity of a liquid is the ratio of its density to the density of:",
+  "options": [
+   "Mercury",
+   "Water at 4°C",
+   "Oil",
+   "Air"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 52,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Basics",
+  "q": "The head loss due to friction in a pipe increases with:",
+  "options": [
+   "Diameter only",
+   "Length of pipe and velocity of flow",
+   "Colour of pipe",
+   "Temperature only in all cases"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 53,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "The SI unit of force is:",
+  "options": [
+   "Pascal",
+   "Dyne",
+   "Newton",
+   "Joule"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 54,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "Stress is defined as:",
+  "options": [
+   "Force × distance",
+   "Force × area",
+   "Area / force",
+   "Force per unit area"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "When a body is pulled at both ends, the stress induced is:",
+  "options": [
+   "Bending stress only",
+   "Compressive stress",
+   "Tensile stress",
+   "Shear stress"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "Young's modulus is the ratio of:",
+  "options": [
+   "Load to deflection",
+   "Strain to stress",
+   "Stress to strain within elastic limit",
+   "Stress to load"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "The moment of a force is equal to:",
+  "options": [
+   "Force × area",
+   "Force × perpendicular distance",
+   "Force / distance",
+   "Force + distance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "A simply supported beam has supports that:",
+  "options": [
+   "Allow rotation but not translation at the ends",
+   "Are at mid-span",
+   "Fix the ends completely",
+   "Allow free sliding at both ends"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 59,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "The property of a material to resist indentation is:",
+  "options": [
+   "Creep",
+   "Hardness",
+   "Ductility",
+   "Toughness"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "Power is defined as:",
+  "options": [
+   "Rate of doing work",
+   "Work × time",
+   "Force × distance",
+   "Energy stored"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "1 kW is equal to:",
+  "options": [
+   "735.5 W in SI",
+   "3600 J",
+   "1000 W",
+   "100 W"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "The stress in a bar of cross-section 10 mm² carrying a load of 1000 N is:",
+  "options": [
+   "10 N/mm²",
+   "50 N/mm²",
+   "100 N/mm²",
+   "1000 N/mm²"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 63,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "Friction force always acts:",
+  "options": [
+   "Opposite to the direction of motion",
+   "Perpendicular to motion",
+   "In the direction of motion",
+   "At 45° to motion"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "The centre of gravity of a rectangle lies at:",
+  "options": [
+   "The mid-point of one side",
+   "The intersection of its diagonals",
+   "Outside the body",
+   "A corner"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 65,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "A beam supported at both ends with a central point load has maximum bending moment:",
+  "options": [
+   "At the centre",
+   "At the supports",
+   "Uniform throughout",
+   "At quarter points"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "Hooke's law states that within the elastic limit, stress is:",
+  "options": [
+   "Independent of strain",
+   "Equal to strain",
+   "Inversely proportional to strain",
+   "Directly proportional to strain"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "The unit of work in SI is:",
+  "options": [
+   "Newton",
+   "Watt",
+   "Pascal",
+   "Joule"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 68,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Mechanics Basics",
+  "q": "A riveted joint can fail by:",
+  "options": [
+   "Expansion only",
+   "Corrosion only",
+   "Melting of the plate",
+   "Tearing, shearing or crushing of the plate/rivet"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 69,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "The main constituent of cast iron is:",
+  "options": [
+   "Pure aluminium",
+   "Iron with 2–4% carbon",
+   "Copper and zinc",
+   "Iron with 0.1% carbon only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "In a lathe machine, the workpiece is held in a:",
+  "options": [
+   "Chuck",
+   "Vice on the table",
+   "Tailstock always",
+   "Collet of a drill only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "The operation of turning a tapered surface on a lathe is called:",
+  "options": [
+   "Taper turning",
+   "Facing",
+   "Knurling",
+   "Parting off"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "Knurling is done to provide:",
+  "options": [
+   "A rough gripping surface",
+   "A smooth finish",
+   "Threads",
+   "A tapered surface"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "Casting is the process of:",
+  "options": [
+   "Rolling metal into sheets",
+   "Joining metals with bolts",
+   "Hammering metal into shape",
+   "Pouring molten metal into a mould and solidifying it"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 74,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "Soldering is a joining process used for:",
+  "options": [
+   "Cutting metals",
+   "Low-temperature joining with a filler melting below 450°C",
+   "Joining thick steel plates",
+   "High-strength structural joints"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "In welding, MIG stands for:",
+  "options": [
+   "Manual Inert Gas welding",
+   "Metal Iron Gas welding",
+   "Metal Internal Groove welding",
+   "Metal Inert Gas welding"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "A mould is made in casting using a:",
+  "options": [
+   "Core only",
+   "Pattern",
+   "Die always of steel",
+   "Riser only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 77,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "The process of forcing metal through a die opening to get a uniform cross-section is:",
+  "options": [
+   "Extrusion",
+   "Casting",
+   "Forging",
+   "Broaching"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "Sheet metal is generally produced by:",
+  "options": [
+   "Extrusion only",
+   "Rolling",
+   "Casting in sand",
+   "Sintering"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "The lathe bed is made of:",
+  "options": [
+   "Mild steel sheet",
+   "Copper",
+   "Aluminium",
+   "Cast iron"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 80,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "A shaper machine uses a:",
+  "options": [
+   "Rotating workpiece",
+   "Rotating multi-point cutter",
+   "Single point tool with reciprocating motion",
+   "Abrasive wheel"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 81,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "In a milling machine, the cutter:",
+  "options": [
+   "Remains stationary",
+   "Moves like a drill only",
+   "Rotates and cuts with multiple teeth",
+   "Reciprocates"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 82,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "Heat treatment process that softens steel and removes internal stresses is:",
+  "options": [
+   "Cyaniding",
+   "Carburising",
+   "Annealing",
+   "Hardening"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "Galvanising is the coating of steel with:",
+  "options": [
+   "Chromium",
+   "Nickel",
+   "Tin",
+   "Zinc"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 84,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing Basics",
+  "q": "A die is used in a press for:",
+  "options": [
+   "Holding a workpiece on a lathe",
+   "Shaping or cutting sheet metal",
+   "Measuring angles",
+   "Cutting internal threads"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 85,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Transmission",
+  "q": "A belt drive transmits power by:",
+  "options": [
+   "Positive engagement of teeth",
+   "Magnetic force",
+   "Friction between the belt and pulleys",
+   "Hydraulic pressure"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 86,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Transmission",
+  "q": "A gear drive is preferred over a belt drive when:",
+  "options": [
+   "An exact velocity ratio is required",
+   "Centres are very far apart",
+   "Silent operation only matters",
+   "Cost must be lowest"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Transmission",
+  "q": "The gear used to transmit power between intersecting shafts is a:",
+  "options": [
+   "Bevel gear",
+   "Rack and pinion",
+   "Helical gear",
+   "Spur gear"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Transmission",
+  "q": "A chain drive is a:",
+  "options": [
+   "Positive drive",
+   "Belt drive",
+   "Hydraulic drive",
+   "Friction drive"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Elements",
+  "q": "A bearing is used to:",
+  "options": [
+   "Join two plates permanently",
+   "Transmit torque between pulleys",
+   "Store energy",
+   "Support a rotating shaft and reduce friction"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 90,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Elements",
+  "q": "Ball bearings are suitable for:",
+  "options": [
+   "Only axial loads at low speed",
+   "Sliding motion only",
+   "High speeds with radial and axial loads",
+   "Very slow heavy shafts only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Elements",
+  "q": "A coupling is used to:",
+  "options": [
+   "Change speed",
+   "Join a shaft to a pulley loosely",
+   "Reverse rotation",
+   "Connect two shafts in line"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 92,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Elements",
+  "q": "The screw thread used in a bench vice is generally:",
+  "options": [
+   "Knuckle thread",
+   "V-thread only",
+   "Buttress thread only",
+   "Square or Acme thread"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Safety",
+  "q": "Before repairing any machine, the first safety step is to:",
+  "options": [
+   "Wear gloves only",
+   "Inform a friend",
+   "Switch off and isolate the power supply",
+   "Clean the machine"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 94,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Safety",
+  "q": "Safety goggles are worn during grinding to protect the eyes from:",
+  "options": [
+   "Flying particles and sparks",
+   "Heat of the room",
+   "Dust on the floor",
+   "Noise"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Transmission",
+  "q": "If a driver pulley of 100 mm drives a pulley of 200 mm, the driven pulley speed is:",
+  "options": [
+   "Half the driver speed",
+   "Double the driver speed",
+   "Four times driver speed",
+   "Equal to driver speed"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 96,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Elements",
+  "q": "Lubrication in machines is done to:",
+  "options": [
+   "Reduce friction and wear",
+   "Cool the room",
+   "Increase weight",
+   "Increase friction"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 97,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Safety",
+  "q": "A fire extinguisher of CO₂ type is suitable for:",
+  "options": [
+   "Metal fires of magnesium only",
+   "Electrical fires",
+   "Cooking oil fires mainly",
+   "Burning wood piles only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Transmission",
+  "q": "Worm gearing is used when:",
+  "options": [
+   "Shafts are parallel and far apart",
+   "Only small reduction is needed",
+   "Speed increase is needed",
+   "A large speed reduction in a compact space is needed"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 99,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Elements",
+  "q": "A spring stores:",
+  "options": [
+   "Kinetic energy only",
+   "Potential energy",
+   "Electrical energy",
+   "Heat energy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Safety",
+  "q": "The full form of PPE is:",
+  "options": [
+   "Personal Power Equipment",
+   "Plant Protection Essentials",
+   "Protective Power Ensemble",
+   "Personal Protective Equipment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 101,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 4, 7, 10, 13, 16, ?",
+  "options": [
+   "22",
+   "18",
+   "25",
+   "19"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 102,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 10, 15, 20, 25, 30, ?",
+  "options": [
+   "40",
+   "35",
+   "45",
+   "34"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 103,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 7, 9, 11, 13, 15, ?",
+  "options": [
+   "21",
+   "17",
+   "19",
+   "16"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 104,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 6, 12, 24, 48, ?",
+  "options": [
+   "96",
+   "48",
+   "94",
+   "98"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 105,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 5, 10, 20, 40, 80, ?",
+  "options": [
+   "160",
+   "80",
+   "162",
+   "158"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 106,
+  "subject": "Test of Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If PEN is coded as RGP, how is INK coded in the same language?",
+  "options": [
+   "KPM",
+   "LQN",
+   "JOL",
+   "NSP"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 107,
+  "subject": "Test of Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If SUN is coded as VXQ, how is SKY coded in the same language?",
+  "options": [
+   "UMA",
+   "VNB",
+   "YQE",
+   "WOC"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 108,
+  "subject": "Test of Reasoning",
+  "topic": "Analogy",
+  "q": "Pen : Write :: Knife : ?",
+  "options": [
+   "Cut",
+   "Sew",
+   "Draw",
+   "Eat"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 109,
+  "subject": "Test of Reasoning",
+  "topic": "Analogy",
+  "q": "Bird : Fly :: Fish : ?",
+  "options": [
+   "Walk",
+   "Crawl",
+   "Swim",
+   "Jump"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 110,
+  "subject": "Test of Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 2, 3, 5, 9, 11",
+  "options": [
+   "3",
+   "9",
+   "5",
+   "2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Test of Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: Rose, Lotus, Lily, Mango",
+  "options": [
+   "Lily",
+   "Lotus",
+   "Mango",
+   "Rose"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 112,
+  "subject": "Test of Reasoning",
+  "topic": "Direction Sense",
+  "q": "A boy walks towards East, then turns left. Which direction is he walking now?",
+  "options": [
+   "North-West",
+   "South",
+   "West",
+   "North"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 113,
+  "subject": "Test of Reasoning",
+  "topic": "Blood Relations",
+  "q": "X is the father of Y. Y is the brother of Z. How is X related to Z?",
+  "options": [
+   "Uncle",
+   "Grandfather",
+   "Father",
+   "Brother"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 114,
+  "subject": "Test of Reasoning",
+  "topic": "Ranking",
+  "q": "In a row of 25 boys, Arun is 10th from the left. His position from the right is:",
+  "options": [
+   "14th",
+   "17th",
+   "15th",
+   "16th"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 115,
+  "subject": "Test of Reasoning",
+  "topic": "Alphabet Series",
+  "q": "What comes next: B, D, G, K, P, ?",
+  "options": [
+   "U",
+   "T",
+   "V",
+   "W"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 116,
+  "subject": "Test of Reasoning",
+  "topic": "Calendar",
+  "q": "If yesterday was Friday, what day will it be the day after tomorrow?",
+  "options": [
+   "Tuesday",
+   "Monday",
+   "Sunday",
+   "Saturday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 117,
+  "subject": "Test of Reasoning",
+  "topic": "Mathematical Reasoning",
+  "q": "If 3 workers make 12 chairs in a day, 5 workers will make how many chairs in a day (same rate)?",
+  "options": [
+   "20",
+   "24",
+   "15",
+   "18"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 118,
+  "subject": "Test of Reasoning",
+  "topic": "Percentage",
+  "q": "What is 10% of 500?",
+  "options": [
+   "50",
+   "45",
+   "100",
+   "60"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 119,
+  "subject": "Test of Reasoning",
+  "topic": "Percentage",
+  "q": "What is 50% of 80?",
+  "options": [
+   "35",
+   "50",
+   "80",
+   "40"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 120,
+  "subject": "Test of Reasoning",
+  "topic": "Percentage",
+  "q": "What is 25% of 240?",
+  "options": [
+   "120",
+   "55",
+   "60",
+   "70"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 121,
+  "subject": "General Knowledge",
+  "topic": "Geography",
+  "q": "Which is the largest state of India by area?",
+  "options": [
+   "Rajasthan",
+   "Maharashtra",
+   "Madhya Pradesh",
+   "Uttar Pradesh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 122,
+  "subject": "General Knowledge",
+  "topic": "Indian Polity",
+  "q": "The minimum age to become a member of the Lok Sabha is:",
+  "options": [
+   "25 years",
+   "30 years",
+   "35 years",
+   "21 years"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 123,
+  "subject": "General Knowledge",
+  "topic": "Science",
+  "q": "Which metal is liquid at room temperature?",
+  "options": [
+   "Iron",
+   "Aluminium",
+   "Mercury",
+   "Copper"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 124,
+  "subject": "General Knowledge",
+  "topic": "History",
+  "q": "Who was the first Prime Minister of India?",
+  "options": [
+   "Sardar Patel",
+   "Lal Bahadur Shastri",
+   "Jawaharlal Nehru",
+   "Rajendra Prasad"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 125,
+  "subject": "General Knowledge",
+  "topic": "Geography",
+  "q": "The capital of Arunachal Pradesh is:",
+  "options": [
+   "Dispur",
+   "Kohima",
+   "Imphal",
+   "Itanagar"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 126,
+  "subject": "General Knowledge",
+  "topic": "Science",
+  "q": "The chemical symbol of gold is:",
+  "options": [
+   "Go",
+   "Ag",
+   "Gd",
+   "Au"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 127,
+  "subject": "General Knowledge",
+  "topic": "Sports",
+  "q": "In which sport is the term 'LBW' used?",
+  "options": [
+   "Football",
+   "Hockey",
+   "Tennis",
+   "Cricket"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 128,
+  "subject": "General Knowledge",
+  "topic": "Economy",
+  "q": "Which institution prints currency notes in India?",
+  "options": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "NITI Aayog",
+   "Ministry of Commerce"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 129,
+  "subject": "General Knowledge",
+  "topic": "Current Affairs",
+  "q": "The headquarters of UNESCO is located at:",
+  "options": [
+   "Paris",
+   "Rome",
+   "London",
+   "Geneva"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 130,
+  "subject": "General Knowledge",
+  "topic": "Miscellaneous",
+  "q": "National Science Day is celebrated in India on:",
+  "options": [
+   "14 November",
+   "28 February",
+   "5 June",
+   "11 May"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 131,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'BEGIN'.",
+  "options": [
+   "Close",
+   "Start",
+   "Stop",
+   "End"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 132,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'BRIGHT'.",
+  "options": [
+   "Dark",
+   "Dim",
+   "Shining",
+   "Dull"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 133,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'QUICK'.",
+  "options": [
+   "Late",
+   "Fast",
+   "Slow",
+   "Weak"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 134,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'RICH'.",
+  "options": [
+   "Empty",
+   "Wealthy",
+   "Needy",
+   "Poor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 135,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'HOT'.",
+  "options": [
+   "Heated",
+   "Warm",
+   "Cold",
+   "Boiling"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 136,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'VICTORY'.",
+  "options": [
+   "Defeat",
+   "Glory",
+   "Success",
+   "Win"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 137,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'ARRIVE'.",
+  "options": [
+   "Enter",
+   "Reach",
+   "Come",
+   "Depart"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 138,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'BUILD'.",
+  "options": [
+   "Construct",
+   "Make",
+   "Raise",
+   "Demolish"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 139,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "He ___ playing football since morning.",
+  "options": [
+   "was been",
+   "is been",
+   "have being",
+   "has been"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 140,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "The teacher asked the students to ___ quiet.",
+  "options": [
+   "kept always",
+   "keep",
+   "keeps",
+   "keeping yesterday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 141,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "This is the boy ___ won the race.",
+  "options": [
+   "whose car",
+   "whom use only",
+   "which",
+   "who"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 142,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "She has ___ her homework.",
+  "options": [
+   "finishing to",
+   "finished",
+   "finish",
+   "finishes yesterday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 143,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "He jumped ___ the river.",
+  "options": [
+   "between",
+   "into",
+   "upon of",
+   "in to of"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 144,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "The book is ___ the table.",
+  "options": [
+   "onto of",
+   "between of",
+   "on",
+   "within of"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 145,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "The idiom 'once in a blue moon' means:",
+  "options": [
+   "Once a month fixed",
+   "Very rarely",
+   "On a full moon only",
+   "Every night"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 146,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A place where birds are kept is called an:",
+  "options": [
+   "Stable",
+   "Apiary",
+   "Aviary",
+   "Aquarium"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 147,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word meaning 'separate or different':",
+  "options": [
+   "Saparate",
+   "Separete",
+   "Separate",
+   "Seperate"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 148,
+  "subject": "General English",
+  "topic": "Voice",
+  "q": "Passive voice of 'He teaches English' is:",
+  "options": [
+   "English is taught by him",
+   "English was teach by him",
+   "English is being teach by him",
+   "English teaches by him"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 149,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Neither of the two men ___ present.",
+  "options": [
+   "was",
+   "have been",
+   "were",
+   "are"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 150,
+  "subject": "General English",
+  "topic": "Vocabulary",
+  "q": "Choose the word closest in meaning to 'ANCIENT'.",
+  "options": [
+   "New",
+   "Fresh",
+   "Very old",
+   "Recent"
+  ],
+  "correct": 3
+ }
+]

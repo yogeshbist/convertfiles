@@ -572,5 +572,557 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne UPESSC TGT ke official pattern (Advt No. 07/2026: 125 MCQ, 500 marks, 2 hours, no negative marking; paper candidate ke apne subject ka hota hai) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. TGT me har subject (Hindi, English, Maths, Sanskrit, Science aadi) ka alag paper hota hai — ye paper sabse aam pattern par <b>Mathematics</b> subject ka hai; dusre subjects ke candidates ke liye subject section alag hoga. Practice test me har question 1 mark par score hota hai (asal exam me 4 marks/question). Sirf practice ke liye hai."
+ },
+ {
+  "slug": "mpsc-state-services-model-1",
+  "exam_slug": "mpsc-state-services-2026",
+  "kind": "model",
+  "title_en": "MPSC State Services (Rajyaseva) Prelims Paper-I — Model Paper (Sample Test)",
+  "title_hi": "MPSC State Services (Rajyaseva) Prelims Paper-I — मॉडल Paper (Sample Test)",
+  "crumb_en": "MPSC Rajyaseva Prelims Paper-I",
+  "paper_en": "Model paper (sample test) on the official Prelims Paper-I (General Studies) pattern · 100 questions · 200 marks · 120 minutes · Marathi + English",
+  "paper_hi": "Official Prelims Paper-I (General Studies) pattern par bana model paper (sample test) · 100 सवाल · 200 अंक · 120 मिनट · मराठी + English",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/mpsc-state-services-model-1.json",
+  "sections": [
+   [
+    "सामान्य अध्ययन — पेपर १ (General Studies — Paper I)",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne MPSC State Services (Rajyaseva) Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model <b>sirf Paper-I (General Studies)</b> ka hai — 100 questions, 200 marks, 2 ghante; Paper-II CSAT (80 questions, qualifying — 33% zaroori) ek alag paper hai aur isme shaamil nahi hai. Official syllabus me vishayon ki ginati bandhi hui nahi hai, isliye is model ka subject-bantwara (Itihaas 15 · Bhugol 15 · Rajyashastra 15 · Arthavyavastha 12 · Samanya Vigyaan 15 · Paryavaran 8 · Chaloo Ghatna 12 · Maharashtra Vishesh 8) <b>model ka apna bantwara</b> hai. Asal exam me har sawal 2 marks ka hota hai aur galat jawab par us sawal ke marks ka 1/4 katta hai; is practice test me har sawal 1 mark ka mana gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-group-2-model-1",
+  "exam_slug": "appsc-group-2-services",
+  "kind": "model",
+  "title_en": "APPSC Group-2 Services Screening Test — Model Paper (Sample Test)",
+  "title_hi": "APPSC Group-2 Services Screening Test — मॉडल Paper (Sample Test)",
+  "crumb_en": "APPSC Group-2 Screening Test",
+  "paper_en": "Model paper (sample test) on the official Screening Test pattern (General Studies & Mental Ability) · Indian History 30 · Geography 30 · Indian Society 30 · Current Affairs 30 · Mental Ability 30 · 150 questions · 150 minutes",
+  "paper_hi": "Official Screening Test pattern (General Studies & Mental Ability) par bana model paper (sample test) · Indian History 30 · Geography 30 · Indian Society 30 · Current Affairs 30 · Mental Ability 30 · 150 सवाल · 150 मिनट",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/appsc-group-2-model-1.json",
+  "sections": [
+   [
+    "Indian History",
+    30
+   ],
+   [
+    "Geography",
+    30
+   ],
+   [
+    "Indian Society",
+    30
+   ],
+   [
+    "Current Affairs",
+    30
+   ],
+   [
+    "Mental Ability",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Group-2 Services (Notification No. 37/2026) ke <b>official Screening Test pattern</b> ke hisaab se khud banaye hain: ek paper 'General Studies & Mental Ability', 150 questions, 150 marks, 150 minute, paanch barabar hisse (Indian History 30 · Geography 30 · Indian Society 30 · Current Affairs 30 · Mental Ability 30), galat jawab par 1/3 negative. Dhyaan dein: Screening Test ke marks merit me <b>nahi</b> judte — ye sirf Mains ke liye shortlisting hai; merit sirf Mains se banti hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "afcat-model-1",
+  "exam_slug": "afcat-01-2027",
+  "kind": "model",
+  "title_en": "AFCAT 01/2027 — Model Paper (Sample Test)",
+  "title_hi": "AFCAT 01/2027 — मॉडल Paper (Sample Test)",
+  "crumb_en": "AFCAT 01/2027",
+  "paper_en": "Model paper (sample test) on the official AFCAT pattern · General Awareness 25 · Verbal Ability in English 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32 · 100 questions · 300 marks · 120 minutes · English only",
+  "paper_hi": "Official AFCAT pattern par bana model paper (sample test) · General Awareness 25 · Verbal Ability in English 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32 · 100 सवाल · 300 अंक · 120 मिनट · English only",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/afcat-model-1.json",
+  "sections": [
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "Verbal Ability in English",
+    25
+   ],
+   [
+    "Numerical Ability",
+    18
+   ],
+   [
+    "Reasoning and Military Aptitude",
+    32
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AFCAT 01/2027 ke <b>official pattern</b> (100 questions, 300 marks, 2 ghante, English only) ke hisaab se khud banaye hain. Asal exam me har sahi jawab par <b>+3</b> aur galat par <b>−1</b> milta hai — yani galat jawab par sawal ke marks ka 1/3 katta hai, isliye is practice test me negative 1/3 rakha gaya hai aur har sawal 1 mark ka mana gaya hai. Official notification me vishay-war ginati bandhi hui nahi hai, isliye subject-bantwara (General Awareness 25 · Verbal Ability 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32) <b>model ka apna</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "mp-nhm-staff-nurse-model-1",
+  "exam_slug": "mp-nhm-staff-nurse-2026",
+  "kind": "model",
+  "title_en": "MP NHM Contract Staff Nurse — Model Paper (Sample Test)",
+  "title_hi": "MP NHM Contract Staff Nurse — मॉडल Paper (Sample Test)",
+  "crumb_en": "MP NHM Staff Nurse",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · Nursing Subjects 75 · General Sections 25 · 100 questions · 120 minutes · No negative marking",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · Nursing Subjects 75 · General Sections 25 · 100 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": 0,
+  "data": "mock/mp-nhm-staff-nurse-model-1.json",
+  "sections": [
+   [
+    "Nursing Subjects",
+    75
+   ],
+   [
+    "General Sections",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne MP NHM Contract Staff Nurse bharti ke <b>official pattern</b> (NHM MP rulebook: 100 MCQ, har sawal 1 mark, 2 ghante, <b>koi negative marking nahi</b>; qualifying 40% UR / 36% EWS / 35% OBC / 30% SC-ST) ke hisaab se khud banaye hain. Subject-bantwara (Nursing Subjects 75 · General Sections 25) rulebook ke syllabus-pattern ke hisaab se rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "osssc-ophthalmic-model-1",
+  "exam_slug": "osssc-ophthalmic-officer",
+  "kind": "model",
+  "title_en": "OSSSC Ophthalmic Officer — Model Paper (Sample Test)",
+  "title_hi": "OSSSC Ophthalmic Officer — मॉडल Paper (Sample Test)",
+  "crumb_en": "OSSSC Ophthalmic Officer",
+  "paper_en": "Model paper (sample test) on the official written-test pattern · Ophthalmic Subjects (COA/COSA) 60 · Practical Skills 25 · Arithmetic 10 · English 5 · 100 questions · 120 minutes",
+  "paper_hi": "Official written-test pattern par bana model paper (sample test) · Ophthalmic Subjects (COA/COSA) 60 · Practical Skills 25 · Arithmetic 10 · English 5 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/osssc-ophthalmic-model-1.json",
+  "sections": [
+   [
+    "Ophthalmic Subjects (COA/COSA)",
+    60
+   ],
+   [
+    "Practical Skills",
+    25
+   ],
+   [
+    "Arithmetic",
+    10
+   ],
+   [
+    "English",
+    5
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne OSSSC Ophthalmic Officer (Advertisement IIE-103/2026) ki <b>official examination scheme</b> ke hisaab se khud banaye hain: ek paper, 100 questions, 100 marks, 2 ghante (Ophthalmic Subjects 60 · Practical Skills 25 · Arithmetic (HSC standard) 10 · English (HSC standard) 5), galat jawab par 0.25 negative. Minimum qualifying marks: 30% (SC/ST/PwD/ESM/Sportsperson) aur 35% (anya). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bihar-vidhan-sabha-jsa-model-1",
+  "exam_slug": "bihar-vidhan-sabha-jsa-2026",
+  "kind": "model",
+  "title_en": "Bihar Vidhan Sabha Junior Secretariat Assistant — Model Paper (Sample Test)",
+  "title_hi": "Bihar Vidhan Sabha Junior Secretariat Assistant — मॉडल Paper (Sample Test)",
+  "crumb_en": "Bihar Vidhan Sabha JSA",
+  "paper_en": "Model paper (sample test) on the official pattern · General Studies 50 · General Science & Maths 20 · Mental Ability & Logical Reasoning 30 · 100 questions · 400 marks · 120 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · General Studies 50 · General Science & Maths 20 · Mental Ability & Logical Reasoning 30 · 100 सवाल · 400 अंक · 120 मिनट",
+  "minutes": 120,
+  "neg": "1/4",
+  "data": "mock/bihar-vidhan-sabha-jsa-model-1.json",
+  "sections": [
+   [
+    "General Studies",
+    50
+   ],
+   [
+    "General Science and Mathematics",
+    20
+   ],
+   [
+    "Mental Ability and Logical Reasoning",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Bihar Vidhan Sabha Junior Secretariat Assistant (Advt. No. 01/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies 50 · General Science & Maths 20 · Mental Ability & Logical Reasoning 30 — kul 100 questions, 2 ghante. Asal exam me har sawal <b>4 marks</b> ka hota hai (kul 400 marks) aur galat jawab par <b>−1</b> katta hai — yani sawal ke marks ka 1/4; is practice test me har sawal 1 mark ka mana gaya hai aur negative 1/4 rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-aee-model-1",
+  "exam_slug": "appsc-aee-recruitment",
+  "kind": "model",
+  "title_en": "APPSC Assistant Executive Engineer Paper-1 — Model Paper (Sample Test)",
+  "title_hi": "APPSC Assistant Executive Engineer Paper-1 — मॉडल Paper (Sample Test)",
+  "crumb_en": "APPSC AEE Paper-1",
+  "paper_en": "Model paper (sample test) on the official Paper-1 pattern (General Studies & Mental Ability — sabhi branches ke liye common) · 150 questions · 150 marks · 150 minutes",
+  "paper_hi": "Official Paper-1 pattern (General Studies & Mental Ability — सभी branches के लिए common) par bana model paper (sample test) · 150 सवाल · 150 अंक · 150 मिनट",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/appsc-aee-model-1.json",
+  "sections": [
+   [
+    "General Studies — History",
+    20
+   ],
+   [
+    "General Studies — Geography",
+    18
+   ],
+   [
+    "General Studies — Polity",
+    20
+   ],
+   [
+    "General Studies — Economy",
+    15
+   ],
+   [
+    "General Studies — Science & Technology",
+    15
+   ],
+   [
+    "General Studies — Environment & Disaster Management",
+    10
+   ],
+   [
+    "General Studies — Andhra Pradesh",
+    22
+   ],
+   [
+    "Mental Ability",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Executive Engineer (Notification 27/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model <b>sirf Paper-1 (General Studies & Mental Ability)</b> ka hai, jo sabhi branches ke liye common hai — 150 questions, 150 marks, 150 minute, galat jawab par 1/3 negative. Paper-2 aur Paper-3 branch-specific hain (Civil, Mechanical, Electrical aadi), unpar ye model lagu nahi hota. Paper-1 ke andar ka subject-bantwara (History 20 · Geography 18 · Polity 20 · Economy 15 · Science & Technology 15 · Environment & Disaster Management 10 · Andhra Pradesh Special 22 · Mental Ability 30) <b>model ka apna bantwara</b> hai — notification sirf paper-wise kul ginati deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "jkssb-je-mech-model-1",
+  "exam_slug": "jkssb-je-mechanical-2026",
+  "kind": "model",
+  "title_en": "JKSSB Junior Engineer (Mechanical) — Model Paper (Sample Test)",
+  "title_hi": "JKSSB Junior Engineer (Mechanical) — मॉडल Paper (Sample Test)",
+  "crumb_en": "JKSSB JE Mechanical",
+  "paper_en": "Model paper (sample test) on the official pattern · Sirf Mechanical Engineering subject · 120 questions · 120 marks · 120 minutes · English, OMR",
+  "paper_hi": "Official pattern par bana model paper (sample test) · सिर्फ Mechanical Engineering subject · 120 सवाल · 120 अंक · 120 मिनट · English, OMR",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/jkssb-je-mech-model-1.json",
+  "sections": [
+   [
+    "Production Engineering and Manufacturing Technology",
+    20
+   ],
+   [
+    "Thermal Engineering, Thermodynamics and IC Engines",
+    20
+   ],
+   [
+    "Theory of Machines and Machine Design",
+    20
+   ],
+   [
+    "Fluid Mechanics and Hydraulic Machinery",
+    15
+   ],
+   [
+    "Strength of Materials and Engineering Mechanics",
+    15
+   ],
+   [
+    "Material Science and Engineering Materials",
+    10
+   ],
+   [
+    "Industrial Management and CAD/CAM",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Junior Engineer (Mechanical) (Notification No. 10 of 2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: sirf concerned subject (Mechanical Engineering) ka ek paper — 120 questions, 120 marks, 120 minute, English medium, OMR-based, galat jawab par 0.25 negative. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rssb-je-model-1",
+  "exam_slug": "rssb-junior-engineer-2026",
+  "kind": "model",
+  "title_en": "RSSB Junior Engineer (Civil) — Model Paper (Sample Test)",
+  "title_hi": "RSSB Junior Engineer (Civil) — मॉडल Paper (Sample Test)",
+  "crumb_en": "RSSB JE Civil",
+  "paper_en": "Model paper (sample test) on the official pattern · Part A — General Knowledge of Rajasthan 40 · Part B — Civil Engineering 80 · 120 questions · 120 marks · 120 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Part A — Rajasthan GK 40 · Part B — Civil Engineering 80 · 120 सवाल · 120 अंक · 120 मिनट",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/rssb-je-model-1.json",
+  "sections": [
+   [
+    "Part A — General Knowledge of Rajasthan",
+    40
+   ],
+   [
+    "Part B — Civil Engineering (Building Materials & Construction)",
+    12
+   ],
+   [
+    "Part B — Civil Engineering (Surveying)",
+    12
+   ],
+   [
+    "Part B — Civil Engineering (Soil Mechanics & Foundations)",
+    10
+   ],
+   [
+    "Part B — Civil Engineering (Hydraulics)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Irrigation)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Highway Engineering)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (RCC & Steel Structures)",
+    10
+   ],
+   [
+    "Part B — Civil Engineering (Estimation & Management)",
+    6
+   ],
+   [
+    "Part B — Civil Engineering (Environmental Engineering)",
+    6
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RSSB Junior Engineer (Advt No. 10/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Part A — Rajasthan ka Samanya Gyan 40 · Part B — sambandhit subject 80 — kul 120 questions, 120 marks, 2 ghante, galat jawab par 1/3 negative, minimum qualifying 40%. Ye model <b>Civil branch</b> ka hai (Civil hi sabse bada group hai); Mechanical/Electrical ke liye Part B alag hoga, Part A common rahega. Dhyaan dein: asal RSSB exam me har sawal ke <b>5 options (A–E)</b> hote hain — E 'not attempted' ke liye hota hai; is site ke format me 4 options hain, isliye model me 4 hi options rakhe gaye hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "gujarat-police-constable-model-1",
+  "exam_slug": "gujarat-police-constable-technical-2026",
+  "kind": "model",
+  "title_en": "Gujarat Police Lokrakshak (Constable) — Model Paper (Sample Test)",
+  "title_hi": "Gujarat Police Lokrakshak (Constable) — मॉडल Paper (Sample Test)",
+  "crumb_en": "Gujarat Police Lokrakshak",
+  "paper_en": "Model paper (sample test) on the official Lokrakshak pattern · Part A 80 · Part B 120 · 200 questions · 200 marks · 180 minutes",
+  "paper_hi": "Official Lokrakshak pattern par bana model paper (sample test) · Part A 80 · Part B 120 · 200 सवाल · 200 अंक · 180 मिनट",
+  "minutes": 180,
+  "neg": 0.25,
+  "data": "mock/gujarat-police-constable-model-1.json",
+  "sections": [
+   [
+    "Reasoning and Data Interpretation",
+    30
+   ],
+   [
+    "Quantitative Aptitude",
+    30
+   ],
+   [
+    "Comprehension in Gujarati Language",
+    20
+   ],
+   [
+    "Constitution of India",
+    30
+   ],
+   [
+    "Current Affairs, Science & Technology and General Knowledge",
+    40
+   ],
+   [
+    "History, Cultural Heritage and Geography of Gujarat and Bharat",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Gujarat Police bharti (GPRB Advt. GPRB/202627/1) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model entry ke sabse bade cadre <b>Lokrakshak (Constable)</b> ke pattern par hai — Part A (Reasoning & Data Interpretation 30 · Quantitative Aptitude 30 · Gujarati Comprehension 20) + Part B (Constitution 30 · Current Affairs, Science & GK 40 · History, Culture & Geography 50) = 200 questions, 200 marks, 3 ghante, galat jawab par 0.25 negative. PSI aur anya cadres ke pattern alag hain — unpar ye lagu nahi. Asal paper me har sawal ke <b>5 options</b> hote hain (E = Not Attempted, us par negative nahi); site ke format ke kaaran model me 4 options hain. Asal exam me Part A aur Part B <b>dono me alag-alag 40%</b> laana zaroori hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "uppsc-pcsj-model-1",
+  "exam_slug": "uppsc-civil-judge-pcs-2026",
+  "kind": "model",
+  "title_en": "UPPSC Civil Judge (PCS-J) Prelims — Model Paper (Sample Test)",
+  "title_hi": "UPPSC Civil Judge (PCS-J) Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "UPPSC PCS-J Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · Paper-I General Knowledge 150 · Paper-II Law 150 · 300 questions · 240 minutes (dono papers ek test me)",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · Paper-I General Knowledge 150 · Paper-II Law 150 · 300 सवाल · 240 मिनट (दोनों papers एक test में)",
+  "minutes": 240,
+  "neg": "1/3",
+  "data": "mock/uppsc-pcsj-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    150
+   ],
+   [
+    "Law",
+    150
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC Civil Judge (Junior Division) Prelims (Advt. No. A-6/E-1/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-I General Knowledge (150 questions, 150 marks, 2 ghante) + Paper-II Law (150 questions, 300 marks, 2 ghante), galat jawab par us sawal ke marks ka 1/3 negative. Site ke format ke kaaran <b>do papers ek hi test me</b> rakhe gaye hain aur kul samay 240 minute rakha hai — asal exam me dono papers alag-alag hote hain. Ek seema: asal exam me Law ke sawal <b>2 marks</b> ke hote hain (kul 450 marks), lekin ye practice engine har sawal ko barabar (1 mark) deta hai, isliye is test ka score asal marking ke hisaab se nahi hoga. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "hprca-radiographer-model-1",
+  "exam_slug": "hprca-radiographer",
+  "kind": "model",
+  "title_en": "HPRCA Radiographer (Job Trainee) — Model Paper (Sample Test)",
+  "title_hi": "HPRCA Radiographer (Job Trainee) — मॉडल Paper (Sample Test)",
+  "crumb_en": "HPRCA Radiographer",
+  "paper_en": "Model paper (sample test) on the official screening-test pattern · 120 questions · 120 marks · 90 minutes · No negative marking",
+  "paper_hi": "Official screening-test pattern par bana model paper (sample test) · 120 सवाल · 120 अंक · 90 मिनट · कोई negative marking नहीं",
+  "minutes": 90,
+  "neg": 0,
+  "data": "mock/hprca-radiographer-model-1.json",
+  "sections": [
+   [
+    "Radiography & Imaging Technology",
+    60
+   ],
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "Himachal Pradesh GK",
+    15
+   ],
+   [
+    "English Language",
+    10
+   ],
+   [
+    "Hindi Language",
+    10
+   ],
+   [
+    "Mathematics & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Radiographer (Job Trainee) screening test ke <b>official pattern</b> (120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Official notice me subject-wise bantwara diya hi nahi gaya hai, isliye is model ka subject-bantwara (Radiography & Imaging Technology 60 · General Knowledge 15 · Himachal Pradesh GK 15 · English 10 · Hindi 10 · Mathematics & Reasoning 10) <b>model ka apna bantwara</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cg-police-fighter-model-1",
+  "exam_slug": "cg-police-sukma-fighter-constable",
+  "kind": "model",
+  "title_en": "CG Police Sukma Bastar Fighter Constable — Model Paper (Sample Test)",
+  "title_hi": "CG Police Sukma Bastar Fighter Constable — मॉडल Paper (Sample Test)",
+  "crumb_en": "CG Police Bastar Fighter",
+  "paper_en": "Model paper (sample test) on the official written-exam pattern · 50 questions · 50 marks · 60 minutes",
+  "paper_hi": "Official written-exam pattern par bana model paper (sample test) · 50 सवाल · 50 अंक · 60 मिनट",
+  "minutes": 60,
+  "neg": 0,
+  "data": "mock/cg-police-fighter-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "Local Knowledge — Bastar & Sukma",
+    15
+   ],
+   [
+    "Reasoning & Analytical Ability",
+    10
+   ],
+   [
+    "Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CG Police Sukma Bastar Fighter Constable bharti ke <b>official written-exam pattern</b> (50 objective questions, 50 marks; vishay: Samanya Gyan, Buddhi Kshamata, Sthaniya Gyan — Bastar/Sukma, Ganit) ke hisaab se khud banaye hain. Official niyamon me negative marking ka ullekh nahi hai, isliye is test me negative marking nahi rakhi gayi hai. Subject-bantwara (General Knowledge 15 · Local Knowledge 15 · Reasoning 10 · Arithmetic 10) <b>model ka apna</b> hai, aur samay 60 minute model ke hisaab se rakha hai. Ye sirf written hissa hai — asal chayan me sharirik pariksha (PET), interview aur bonus marks bhi shaamil hain. Paper ka star 10th/5th kaksha ke hisaab se rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "asrb-technical-assistant-model-1",
+  "exam_slug": "asrb-icar-technical-assistant",
+  "kind": "model",
+  "title_en": "ASRB ICAR Technical Assistant (T-3/T-4) Prelims — Model Paper (Sample Test)",
+  "title_hi": "ASRB ICAR Technical Assistant (T-3/T-4) Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "ASRB Technical Assistant Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 · 100 questions · 60 minutes",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": 0.25,
+  "data": "mock/asrb-technical-assistant-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    25
+   ],
+   [
+    "General English",
+    25
+   ],
+   [
+    "General Agriculture",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne ASRB ICAR Technical Assistant (T-3/T-4) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 — kul 100 questions, 100 marks, 60 minute, galat jawab par 0.25 negative. Ye model <b>sirf Prelims</b> ka hai, jo qualifying hota hai; Mains (Paper-II) har functional group ka alag subject paper hota hai, isliye uska ek common model nahi banaya gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "upsssc-lower-pcs-model-1",
+  "exam_slug": "upsssc-lower-pcs",
+  "kind": "model",
+  "title_en": "UPSSSC Lower PCS Mains — Model Paper (Sample Test)",
+  "title_hi": "UPSSSC Lower PCS Mains — मॉडल Paper (Sample Test)",
+  "crumb_en": "UPSSSC Lower PCS Mains",
+  "paper_en": "Model paper (sample test) on the official Mains pattern (Advt 26-Exam/2026, Intermediate level) · Part-1 General Studies, DI & Hindi 65 · Part-2 Computer & IT 15 · Part-3 UP GK 20 · 100 questions · 120 minutes",
+  "paper_hi": "Official Mains pattern (Advt 26-Exam/2026, Intermediate level) par bana model paper (sample test) · Part-1 General Studies, DI & Hindi 65 · Part-2 Computer & IT 15 · Part-3 UP GK 20 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/upsssc-lower-pcs-model-1.json",
+  "sections": [
+   [
+    "History of India & Indian National Movement",
+    5
+   ],
+   [
+    "Indian Polity & Constitution",
+    5
+   ],
+   [
+    "Geography of India & World",
+    5
+   ],
+   [
+    "Indian Economy & Social Development",
+    5
+   ],
+   [
+    "Rural Society & Development",
+    5
+   ],
+   [
+    "Current Events",
+    5
+   ],
+   [
+    "Science & Technology",
+    5
+   ],
+   [
+    "Environment, Ecology & Disaster Management",
+    10
+   ],
+   [
+    "Data Interpretation",
+    10
+   ],
+   [
+    "General Hindi",
+    10
+   ],
+   [
+    "Computer & Information Technology",
+    15
+   ],
+   [
+    "General Knowledge of Uttar Pradesh",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPSSSC Lower PCS (Combined Lower Subordinate, Intermediate Level) Main Exam ke <b>official pattern</b> (Advt 26-Exam/2026 ki exam scheme: ek objective paper — 100 questions, 100 marks, 2 ghante, galat jawab par 0.25 negative) ke hisaab se khud banaye hain. Imaandaari se note: <b>is cycle me koi alag descriptive paper hai hi nahi</b> — poori written exam yahi ek objective paper hai (koi interview bhi nahi), aur ye model use <b>poora cover</b> karta hai. Descriptive Hindi paper purane pattern me hota tha, is vigyapan me lagu nahi hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

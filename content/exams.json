@@ -1466,7 +1466,8 @@
   "photo_kind": "autofetch",
   "portal": "upsssc.gov.in",
   "posts": 1784,
-  "slug": "upsssc-lower-pcs"
+  "slug": "upsssc-lower-pcs",
+  "model": "upsssc-lower-pcs-model-1"
  },
  {
   "advt": "CEN 09/2026",
@@ -6225,7 +6226,8 @@
   "photo_kind": "upload",
   "portal": "psc.ap.gov.in (OTPR)",
   "posts": 503,
-  "slug": "appsc-aee-recruitment"
+  "slug": "appsc-aee-recruitment",
+  "model": "appsc-aee-model-1"
  },
  {
   "advt": "Advt 15 of 2026-27",
@@ -6876,7 +6878,8 @@
   "photo_kind": "upload",
   "portal": "osssc.gov.in",
   "posts": 238,
-  "slug": "osssc-ophthalmic-officer"
+  "slug": "osssc-ophthalmic-officer",
+  "model": "osssc-ophthalmic-model-1"
  },
  {
   "advt": "Advt Pers./26-10/Apprentice/2026-27/01",
@@ -11067,7 +11070,8 @@
   "photo_kind": "upload",
   "portal": "psc.ap.gov.in",
   "posts": 720,
-  "slug": "appsc-group-2-services"
+  "slug": "appsc-group-2-services",
+  "model": "appsc-group-2-model-1"
  },
  {
   "advt": "Advt PHQ(B-II)/RECT/CONSTABLES(GD)/WP(C)/2026",
@@ -12114,7 +12118,8 @@
   "photo_kind": "upload",
   "portal": "sukma.cgpolice.gov.in",
   "posts": 375,
-  "slug": "cg-police-sukma-fighter-constable"
+  "slug": "cg-police-sukma-fighter-constable",
+  "model": "cg-police-fighter-model-1"
  },
  {
   "advt": "Brief Notification No. 30/2026",
@@ -13358,7 +13363,8 @@
   "photo_kind": "upload",
   "portal": "hprca.hp.gov.in",
   "posts": 43,
-  "slug": "hprca-radiographer"
+  "slug": "hprca-radiographer",
+  "model": "hprca-radiographer-model-1"
  },
  {
   "advt": "Advt BOB/HRM/REC/ADVT/2026/18",
@@ -14607,7 +14613,8 @@
   "photo_kind": "upload",
   "portal": "afcat.edcil.co.in",
   "posts": 284,
-  "slug": "afcat-01-2027"
+  "slug": "afcat-01-2027",
+  "model": "afcat-model-1"
  },
  {
   "advt": "F. No. 2(2)/2025-Exam",
@@ -14814,7 +14821,8 @@
   "photo_kind": "upload",
   "portal": "asrb.gov.in",
   "posts": 1393,
-  "slug": "asrb-icar-technical-assistant"
+  "slug": "asrb-icar-technical-assistant",
+  "model": "asrb-technical-assistant-model-1"
  },
  {
   "advt": "Advt No. PLR/ET/04/2026/05",
@@ -21043,7 +21051,8 @@
   "photo_kind": "upload",
   "portal": "mpsconline.gov.in",
   "posts": 524,
-  "slug": "mpsc-state-services-2026"
+  "slug": "mpsc-state-services-2026",
+  "model": "mpsc-state-services-model-1"
  },
  {
   "advt": "Advertisement No. 07/2026",
@@ -26834,7 +26843,8 @@
   "photo_kind": "upload",
   "portal": "jkssb.nic.in",
   "posts": 127,
-  "slug": "jkssb-je-mechanical-2026"
+  "slug": "jkssb-je-mechanical-2026",
+  "model": "jkssb-je-mech-model-1"
  },
  {
   "advt": "Advt No. 01/2026-27 (NT)",
@@ -29253,7 +29263,8 @@
   "photo_kind": "upload",
   "portal": "rssb.rajasthan.gov.in",
   "posts": 1909,
-  "slug": "rssb-junior-engineer-2026"
+  "slug": "rssb-junior-engineer-2026",
+  "model": "rssb-je-model-1"
  },
  {
   "advt": "Employment Notification No. 2026/05 (J&OP)",
@@ -32930,7 +32941,8 @@
   "photo_kind": "upload",
   "portal": "uppsc.up.nic.in",
   "posts": 365,
-  "slug": "uppsc-civil-judge-pcs-2026"
+  "slug": "uppsc-civil-judge-pcs-2026",
+  "model": "uppsc-pcsj-model-1"
  },
  {
   "advt": "Advt. No. AIIMS/MG/Admin/Recruitment/03/Faculty/2026/03",
@@ -35196,7 +35208,8 @@
   "photo_kind": "upload",
   "portal": "iforms.mponline.gov.in",
   "posts": 301,
-  "slug": "mp-nhm-staff-nurse-2026"
+  "slug": "mp-nhm-staff-nurse-2026",
+  "model": "mp-nhm-staff-nurse-model-1"
  },
  {
   "advt": "Advt. No. 05/2026-27 – FSDD",
@@ -39216,7 +39229,8 @@
   "photo_kind": "upload",
   "portal": "ojas.gujarat.gov.in",
   "posts": 13152,
-  "slug": "gujarat-police-constable-technical-2026"
+  "slug": "gujarat-police-constable-technical-2026",
+  "model": "gujarat-police-constable-model-1"
  },
  {
   "advt": "Advt. SI(GD)/2026",
@@ -39662,7 +39676,8 @@
   "photo_kind": "upload",
   "portal": "portal-psc.ap.gov.in",
   "posts": 720,
-  "slug": "appsc-group-ii-services-2026"
+  "slug": "appsc-group-ii-services-2026",
+  "model": "appsc-group-2-model-1"
  },
  {
   "advt": "Notification No. 30/2026",
@@ -43478,7 +43493,8 @@
   "photo_kind": "upload",
   "portal": "vidhansabha.bihar.gov.in",
   "posts": 15,
-  "slug": "bihar-vidhan-sabha-jsa-2026"
+  "slug": "bihar-vidhan-sabha-jsa-2026",
+  "model": "bihar-vidhan-sabha-jsa-model-1"
  },
  {
   "advt": "Advt. No. 02/2026",

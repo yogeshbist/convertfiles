@@ -1,0 +1,652 @@
+[
+ {
+  "src": 1,
+  "subject": "General Knowledge",
+  "topic": "Indian Polity",
+  "q": "The Constitution of India came into force on:",
+  "options": [
+   "15 August 1947",
+   "26 November 1949",
+   "2 October 1950",
+   "26 January 1950"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 2,
+  "subject": "General Knowledge",
+  "topic": "Indian Polity",
+  "q": "Who is known as the Father of the Indian Constitution?",
+  "options": [
+   "Jawaharlal Nehru",
+   "Dr. B. R. Ambedkar",
+   "Dr. Rajendra Prasad",
+   "Sardar Vallabhbhai Patel"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "General Knowledge",
+  "topic": "Indian History",
+  "q": "The first war of Indian Independence (Sepoy Mutiny) took place in:",
+  "options": [
+   "1857",
+   "1757",
+   "1885",
+   "1905"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "General Knowledge",
+  "topic": "Indian History",
+  "q": "Mahatma Gandhi launched the Quit India Movement in the year:",
+  "options": [
+   "1920",
+   "1930",
+   "1942",
+   "1935"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "General Knowledge",
+  "topic": "Geography",
+  "q": "The longest river of India is:",
+  "options": [
+   "Godavari",
+   "Ganga",
+   "Yamuna",
+   "Brahmaputra"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "General Knowledge",
+  "topic": "Geography",
+  "q": "Which is the largest state of India by area?",
+  "options": [
+   "Madhya Pradesh",
+   "Maharashtra",
+   "Rajasthan",
+   "Uttar Pradesh"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "General Knowledge",
+  "topic": "Chhattisgarh GK",
+  "q": "The state of Chhattisgarh was formed on:",
+  "options": [
+   "15 August 2000",
+   "26 January 2001",
+   "1 November 2001",
+   "1 November 2000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 8,
+  "subject": "General Knowledge",
+  "topic": "Chhattisgarh GK",
+  "q": "Chhattisgarh was carved out of which state?",
+  "options": [
+   "Madhya Pradesh",
+   "Uttar Pradesh",
+   "Maharashtra",
+   "Odisha"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 9,
+  "subject": "General Knowledge",
+  "topic": "Chhattisgarh GK",
+  "q": "The capital of Chhattisgarh is:",
+  "options": [
+   "Bilaspur",
+   "Raipur",
+   "Durg",
+   "Jagdalpur"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 10,
+  "subject": "General Knowledge",
+  "topic": "Chhattisgarh GK",
+  "q": "The High Court of Chhattisgarh is located at:",
+  "options": [
+   "Bilaspur",
+   "Raipur",
+   "Bhilai",
+   "Korba"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 11,
+  "subject": "General Knowledge",
+  "topic": "Chhattisgarh GK",
+  "q": "How many seats does Chhattisgarh have in the Lok Sabha?",
+  "options": [
+   "10",
+   "13",
+   "7",
+   "11"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "General Knowledge",
+  "topic": "General Science",
+  "q": "Which gas do plants absorb from the air for photosynthesis?",
+  "options": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "General Knowledge",
+  "topic": "General Science",
+  "q": "The chemical symbol of water is:",
+  "options": [
+   "CO₂",
+   "O₂",
+   "H₂",
+   "H₂O"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "General Knowledge",
+  "topic": "General Science",
+  "q": "Which organ of the human body purifies the blood?",
+  "options": [
+   "Liver",
+   "Heart",
+   "Kidney",
+   "Lungs"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "General Knowledge",
+  "topic": "Computer Knowledge",
+  "q": "CPU stands for:",
+  "options": [
+   "Central Processing Unit",
+   "Central Program Unit",
+   "Computer Personal Unit",
+   "Central Peripheral Unit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Sukma District",
+  "q": "Sukma district was carved out of which district in 2012?",
+  "options": [
+   "Bastar",
+   "Dantewada",
+   "Bijapur",
+   "Narayanpur"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Sukma District",
+  "q": "Sukma is located in which direction of Chhattisgarh?",
+  "options": [
+   "Northernmost part",
+   "Easternmost part",
+   "Southernmost part",
+   "Westernmost part"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 18,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Bastar Division",
+  "q": "How many districts are there in the Bastar division of Chhattisgarh?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "8"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Bastar Division",
+  "q": "The headquarters of Bastar division is at:",
+  "options": [
+   "Raipur",
+   "Jagdalpur",
+   "Sukma",
+   "Kanker"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 20,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Geography",
+  "q": "The Chitrakote waterfall, called the 'Niagara of India', is on which river?",
+  "options": [
+   "Godavari",
+   "Sabari",
+   "Mahanadi",
+   "Indravati"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Geography",
+  "q": "The Indravati river is a tributary of which river?",
+  "options": [
+   "Mahanadi",
+   "Krishna",
+   "Godavari",
+   "Narmada"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 22,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Geography",
+  "q": "The famous Tirathgarh waterfall is located in which national park?",
+  "options": [
+   "Indravati National Park",
+   "Guru Ghasidas National Park",
+   "Udanti-Sitanadi Sanctuary",
+   "Kanger Valley National Park"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Geography",
+  "q": "The Kutumsar caves are famous in which national park?",
+  "options": [
+   "Kanger Valley National Park",
+   "Indravati National Park",
+   "Sanjay National Park",
+   "Achanakmar Sanctuary"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Culture",
+  "q": "The Danteshwari Temple, one of the 51 Shaktipeethas, is located at:",
+  "options": [
+   "Jagdalpur",
+   "Dantewada",
+   "Sukma",
+   "Bijapur"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Culture",
+  "q": "Bastar Dussehra is mainly dedicated to which goddess?",
+  "options": [
+   "Goddess Durga",
+   "Goddess Danteshwari",
+   "Goddess Kali",
+   "Goddess Lakshmi"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Culture",
+  "q": "The Bison Horn dance (Bhomra) is performed by which tribe of Bastar?",
+  "options": [
+   "Baiga",
+   "Kamar",
+   "Birhor",
+   "Maria"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 27,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Tribes",
+  "q": "Which is the largest tribal community of Chhattisgarh?",
+  "options": [
+   "Oraon",
+   "Baiga",
+   "Gond",
+   "Kanwar"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Geography",
+  "q": "The Bailadila iron ore mines, operated by NMDC, are located in which district?",
+  "options": [
+   "Dantewada",
+   "Sukma",
+   "Kanker",
+   "Rajnandgaon"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Sukma District",
+  "q": "Sukma district shares its border with which state's Malkangiri district?",
+  "options": [
+   "Andhra Pradesh",
+   "Telangana",
+   "Jharkhand",
+   "Odisha"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "Local Knowledge — Bastar & Sukma",
+  "topic": "Sukma District",
+  "q": "Konta, a major town of Sukma district, is situated on the bank of which river?",
+  "options": [
+   "Sabari",
+   "Indravati",
+   "Mahanadi",
+   "Shivnath"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Analogy",
+  "q": "Book : Pages :: Wall : ?",
+  "options": [
+   "Rooms",
+   "Paint",
+   "Bricks",
+   "Roof"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: Apple, Mango, Banana, Potato",
+  "options": [
+   "Apple",
+   "Potato",
+   "Mango",
+   "Banana"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Blood Relation",
+  "q": "A man said about a woman, 'She is the daughter of my mother.' How is the woman related to the man?",
+  "options": [
+   "Aunt",
+   "Sister",
+   "Mother",
+   "Niece"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Direction Sense",
+  "q": "Ravi faces North. He turns right, then right again. Which direction does he face now?",
+  "options": [
+   "East",
+   "West",
+   "South",
+   "North"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 35,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Ranking",
+  "q": "In a row of 10 students, Mohan is 4th from the left. His position from the right is:",
+  "options": [
+   "7th",
+   "6th",
+   "5th",
+   "8th"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Number Series",
+  "q": "Find the next term of the series: 20, 25, 30, 35, ?",
+  "options": [
+   "45",
+   "35",
+   "41",
+   "40"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Number Series",
+  "q": "Find the next term of the series: 25, 36, 49, 64, ?",
+  "options": [
+   "77",
+   "81",
+   "86",
+   "79"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 38,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Letter Series",
+  "q": "Find the next term of the series: H, L, P, T, ?",
+  "options": [
+   "Y",
+   "W",
+   "T",
+   "X"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 39,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, CAT is written as ECV. How will BEE be written in the same code?",
+  "options": [
+   "EHH",
+   "CFF",
+   "DGG",
+   "EEB"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "Reasoning & Analytical Ability",
+  "topic": "Number Series",
+  "q": "Find the next term of the series: 3, 6, 12, 24, ?",
+  "options": [
+   "48",
+   "96",
+   "72",
+   "27"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 41,
+  "subject": "Arithmetic",
+  "topic": "Percentage",
+  "q": "What is 30% of 450?",
+  "options": [
+   "145",
+   "125",
+   "140",
+   "135"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Arithmetic",
+  "topic": "Average",
+  "q": "The average of 93, 32, 47 and 64 is:",
+  "options": [
+   "59",
+   "61",
+   "57",
+   "63"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Arithmetic",
+  "topic": "Ratio",
+  "q": "₹420 is divided between A and B in the ratio 3:4. A's share is:",
+  "options": [
+   "₹240",
+   "₹180",
+   "₹120",
+   "₹300"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "Arithmetic",
+  "topic": "Simple Interest",
+  "q": "The simple interest on ₹5000 at 5% per annum for 2 years is:",
+  "options": [
+   "₹600",
+   "₹400",
+   "₹500",
+   "₹250"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 45,
+  "subject": "Arithmetic",
+  "topic": "Profit & Loss",
+  "q": "An article bought for ₹1000 is sold at a profit of 50%. Its selling price is:",
+  "options": [
+   "₹500",
+   "₹1550",
+   "₹1050",
+   "₹1500"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "Arithmetic",
+  "topic": "Time & Work",
+  "q": "A can finish a work in 12 days and B can finish it in 24 days. Working together, they will finish it in:",
+  "options": [
+   "36 days",
+   "8 days",
+   "12 days",
+   "24 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Arithmetic",
+  "topic": "Speed & Distance",
+  "q": "A train covers 240 km in 6 hours. Its speed is:",
+  "options": [
+   "50 km/h",
+   "30 km/h",
+   "40 km/h",
+   "45 km/h"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Arithmetic",
+  "topic": "Area",
+  "q": "The area of a rectangle of length 30 m and breadth 9 m is:",
+  "options": [
+   "270 m²",
+   "78 m²",
+   "290 m²",
+   "250 m²"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 49,
+  "subject": "Arithmetic",
+  "topic": "LCM",
+  "q": "The LCM of 4 and 6 is:",
+  "options": [
+   "24",
+   "16",
+   "6",
+   "12"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Arithmetic",
+  "topic": "Fractions",
+  "q": "Which of the following fractions is the largest?",
+  "options": [
+   "5/6",
+   "4/5",
+   "7/8",
+   "6/7"
+  ],
+  "correct": 3
+ }
+]

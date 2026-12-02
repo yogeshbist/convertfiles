@@ -5379,12 +5379,12 @@
   "board_en": "Bank of Baroda",
   "board_hi": "बैंक ऑफ़ बड़ौदा",
   "dates": {
-   "apply_end": "2026-11-24",
+   "apply_end": "2026-12-07",
    "apply_start": "2026-11-04",
    "correction_end": null,
    "correction_start": null,
    "exam": null,
-   "fee_end": "2026-11-24"
+   "fee_end": "2026-12-07"
   },
   "en": {
    "checklist": [
@@ -5415,7 +5415,7 @@
     "Keep NISM/IRDA certificates ready if the post asks for them — shortlisting checks them.",
     "Prepare a clean, updated resume; experience documents decide the shortlist.",
     "Keep the photo at 20–50 KB and signature at 10–20 KB exactly as Annexure-II says.",
-    "Apply before 24 November 2026 — applications and fee close together."
+    "Apply before 7 December 2026 — applications and fee close together."
    ],
    "eligibility": [
     "Posts: Senior Relationship Manager 791, Territory Head 35, Group Head 8, Investment Product Manager 2, Head – Investment 1.",
@@ -5467,17 +5467,18 @@
    "specs": [
     "Photograph: recent colour photo, 200 × 230 pixels, JPG, 20–50 KB.",
     "Signature: scan at 140 × 60 pixels, JPG, 10–20 KB — not in capital letters.",
-    "Documents: PDF files in A4 size, each up to 500 KB; scan at 200 DPI."
+    "Documents: PDF files in A4 size, each up to 500 KB; scan at 200 DPI.",
+    "Last date extended: the original last date of 24 November 2026 was extended to 7 December 2026, 11:59 PM (addendum dated 24 November 2026)."
    ],
    "steps": [
     "Open the Careers section of bankofbaroda.bank.in and read Advt BOB/HRM/REC/ADVT/2026/20 in full.",
     "Choose the one post whose age and experience band fits you.",
     "Register and fill the application with exact experience details.",
     "Upload photo, signature and documents in the sizes given in Annexure-II.",
-    "Pay the fee online (₹850, or ₹175 for SC/ST/PwBD/ESM-DESM/women) and submit before 24 November 2026.",
+    "Pay the fee online (₹850, or ₹175 for SC/ST/PwBD/ESM-DESM/women) and submit before 7 December 2026.",
     "Save the application number and print."
    ],
-   "tagline": "837 wealth-management posts — mostly 791 Senior Relationship Managers — for experienced graduates. Last date 24 November 2026."
+   "tagline": "837 wealth-management posts — mostly 791 Senior Relationship Managers — for experienced graduates. Last date 7 December 2026."
   },
   "guide": {
    "en": null,
@@ -5512,7 +5513,7 @@
     "Post mangta ho to NISM/IRDA certificates ready rakho — shortlisting me ve check hote hain.",
     "Saaf, updated resume taiyaar rakho; shortlist anubhav ke documents par nirbhar hai.",
     "Annexure-II ke hisaab se photo 20–50 KB aur signature 10–20 KB hi rakho.",
-    "24 November 2026 se pehle apply karo — application aur fee ek saath band hote hain."
+    "7 December 2026 se pehle apply karo — application aur fee ek saath band hote hain."
    ],
    "eligibility": [
     "Pad: Senior Relationship Manager 791, Territory Head 35, Group Head 8, Investment Product Manager 2, Head – Investment 1.",
@@ -5564,17 +5565,18 @@
    "specs": [
     "Photograph: nayi colour photo, 200 × 230 pixels, JPG, 20–50 KB.",
     "Signature: 140 × 60 pixels par scan, JPG, 10–20 KB — capital aksharon me nahi.",
-    "Documents: A4 size ki PDF files, har ek 500 KB tak; 200 DPI par scan karo."
+    "Documents: A4 size ki PDF files, har ek 500 KB tak; 200 DPI par scan karo.",
+    "Last date extended: 24 November 2026 ki original last date ko badha kar 7 December 2026, 11:59 PM kar diya gaya hai (addendum dated 24 November 2026)."
    ],
    "steps": [
     "bankofbaroda.bank.in ka Careers section kholo aur Advt BOB/HRM/REC/ADVT/2026/20 poora padho.",
     "Woh ek post chuno jiska aayu aur anubhav band tum par fit baithta hai.",
     "Register karo aur anubhav ke sahi vivaran ke saath application bharo.",
     "Annexure-II me diye sizes me photo, signature aur documents upload karo.",
-    "Fee online do (₹850, ya SC/ST/PwBD/ESM-DESM/mahilaon ke liye ₹175) aur 24 November 2026 se pehle submit karo.",
+    "Fee online do (₹850, ya SC/ST/PwBD/ESM-DESM/mahilaon ke liye ₹175) aur 7 December 2026 se pehle submit karo.",
     "Application number aur print sambhal kar rakho."
    ],
-   "tagline": "837 wealth-management pad — jinme 791 Senior Relationship Manager — anubhavi graduates ke liye. Antim tithi 24 November 2026."
+   "tagline": "837 wealth-management pad — jinme 791 Senior Relationship Manager — anubhavi graduates ke liye. Antim tithi 7 December 2026."
   },
   "links": {
    "apply": "https://bankappsweb.bankofbaroda.bank.in/BobRecruitment/",
@@ -51697,6 +51699,2262 @@
     {
      "q": "SMPA Sounding Supervisor ki salary aur nature kya hai?",
      "a": "₹26,000/month consolidated; 3 saal ka contract (annual performance review par renewable); 12 ghante/day tide-based kaam, Marine Department (KDS) me. Selection: written/proficiency test aur/ya personal interview."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "du-senior-assistant-assistant-2026",
+  "advt": "Advt. No. R&P/323/2026",
+  "board_en": "University of Delhi (DU)",
+  "board_hi": "दिल्ली विश्वविद्यालय (DU)",
+  "posts": 126,
+  "dates": {
+   "apply_start": "2026-10-23",
+   "apply_end": "2026-12-10",
+   "fee_end": "2026-12-10",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://dunt.uod.ac.in/index.php/site/login",
+   "notice": "https://www.du.ac.in/uploads/new-web/19102026-2Advt.%20323%20%20Vacancy.pdf",
+   "site": "https://www.du.ac.in/"
+  },
+  "portal": "dunt.uod.ac.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "University of Delhi Senior Assistant & Assistant Recruitment 2026",
+   "tagline": "126 posts — Senior Assistant 46 + Assistant 80; apply online 23 October–10 December 2026 (extended); Prelim + Main + Skill Test.",
+   "qual": "Bachelor's degree + experience (Sr Asst 3 yrs / Asst 2 yrs); typing 35 wpm EN or 30 wpm HI (Asst); age 35 / 32",
+   "specs": [
+    "126 regular non-teaching posts — Senior Assistant (ND0601, Pay Level 06) 46 and Assistant (ND0401, Pay Level 04) 80 — in the University of Delhi, under Advertisement No. R&P/323/2026 dated 19 October 2026.",
+    "Senior Assistant (46): UR 21, SC 6, ST 3, OBC 12, EWS 4 (PwBD 1 LD, 1 HI). Assistant (80): UR 35, SC 11, ST 6, OBC 21, EWS 7 (PwBD 1 LD, 2 HI, 1 OBD).",
+    "Eligibility: Senior Assistant — Bachelor's degree from a recognised university + 3 years' experience as Assistant or equivalent in Pay Level 4 (Central/State Government, University, PSU or autonomous body, or an equivalent pay package in a reputed private company/corporate bank with an annual turnover of at least Rs. 200 crore); proficiency in computer applications, noting and drafting. Assistant — Bachelor's degree + 2 years' experience as Junior Assistant or equivalent (same organisations) + English typing 35 wpm or Hindi typing 30 wpm + proficiency in computer operations.",
+    "Age as on the closing date: Senior Assistant 35 years; Assistant 32 years. Relaxation as per Government of India / University rules; departmental candidates and DU contract/ad-hoc employees get the relaxations stated in the General Instructions.",
+    "Fee (online, non-refundable): General/Unreserved Rs. 1,000; OBC (NCL), EWS and Female Rs. 800; SC, ST and PwBD Rs. 600. Candidates who applied for Assistant under Advt. No. R&P/311/2024 are exempted from the fee for only one of the two advertisements (R&P/323/2026 or R&P/325/2026).",
+    "Selection: Stage 1 — Preliminary test (MCQ, 100 questions, 200 marks, 2 hours 30 minutes, negative marking 0.5 per wrong answer; shortlisting only) → Stage 2 — Main Examination (descriptive, 200 marks, 2 hours; merit is drawn on this) followed by a Skill Test (100 marks, qualifying — 50 to pass) → Document Verification. Question papers are bilingual (English and Hindi).",
+    "Dates: online registration 23 October 2026 to 10 December 2026. The last date was extended twice — first to 30 November 2026, then to 10 December 2026 (extension notice posted on du.ac.in on 30 November 2026). The original last date was 9 November 2026.",
+    "How to apply: online ONLY through the University of Delhi recruitment portal dunt.uod.ac.in — register, fill the form, upload photograph/signature and documents, pay the fee and submit before 10 December 2026.",
+    "All facts above are from Advertisement No. R&P/323/2026 and its Qualification, Scheme of Examination and General Instructions documents (du.ac.in) and the extension notice posted on 30 November 2026."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Senior Assistant: Bachelor's degree from a recognised university + 3 years' experience as Assistant or equivalent in Pay Level 4 (Central/State Government, University, PSU or autonomous body, or equivalent pay package in a reputed private company/corporate bank with annual turnover of at least Rs. 200 crore); proficiency in computer applications, noting and drafting.",
+    "Assistant: Bachelor's degree + 2 years' experience as Junior Assistant or equivalent (same organisations) + English typing 35 wpm or Hindi typing 30 wpm + proficiency in computer operations.",
+    "Age as on the closing date: Senior Assistant 35 years; Assistant 32 years (relaxation as per Government of India / University rules).",
+    "Qualification and experience must be held as on the closing date of application (10 December 2026)."
+   ],
+   "fees": [
+    "General/Unreserved: Rs. 1,000.",
+    "OBC (NCL), EWS and Female: Rs. 800.",
+    "SC, ST and PwBD: Rs. 600.",
+    "Fee is payable online and is non-refundable. Candidates who applied under Advt. No. R&P/311/2024 are exempted for only one of the two advertisements (R&P/323/2026 or R&P/325/2026)."
+   ],
+   "fees_short": "₹1,000 · ₹800 · ₹600",
+   "dos": [
+    "Read Advt. No. R&P/323/2026 and its Qualification, Scheme and General Instructions documents on du.ac.in before applying — check the post-wise experience and typing conditions.",
+    "Apply only on the DU recruitment portal dunt.uod.ac.in — register, upload photograph/signature and documents, pay the fee and submit before 10 December 2026.",
+    "Keep experience certificates (3 years for Senior Assistant, 2 years for Assistant) and the typing-speed proof ready — eligibility is checked as on the closing date.",
+    "If you applied under Advt. No. R&P/311/2024, use the fee exemption for only one of the two advertisements (323 or 325)."
+   ],
+   "donts": [
+    "Do not apply for Senior Assistant without 3 years' experience as Assistant (Level 4) — the notice makes it essential.",
+    "Do not apply for Assistant without the 2 years' Junior Assistant experience and the typing speed — both are essential.",
+    "Do not wait till the last day — the portal was extended twice and the 10 December 2026 date is the final one on record.",
+    "Do not apply on any other website — the University accepts applications only through dunt.uod.ac.in."
+   ],
+   "checklist": [
+    "Bachelor's degree certificate and mark sheets",
+    "Experience certificates (3 years for Senior Assistant / 2 years for Assistant, as Assistant or Junior Assistant)",
+    "Typing-speed proof (Assistant: English 35 wpm or Hindi 30 wpm)",
+    "Recent passport-size photograph and signature (as per portal requirements)",
+    "Fee payment receipt (Rs. 1,000 / 800 / 600 as per category)",
+    "Category certificate, if applicable (OBC-NCL from 01.04.2026; EWS income & asset certificate)"
+   ],
+   "documents": [
+    "Degree certificate and mark sheets",
+    "Experience certificates (post-wise)",
+    "Typing-speed proof (Assistant)",
+    "Recent passport-size photograph and signature",
+    "Fee payment receipt",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "du.ac.in par Advt. No. R&P/323/2026 (19.10.2026) padhen — last date 10 December 2026 (extended).",
+    "DU recruitment portal dunt.uod.ac.in par register karen aur Senior Assistant ya Assistant chunen.",
+    "Form bharen, photograph/signature aur documents upload karen.",
+    "Fee online pay karen (₹1,000 / ₹800 / ₹600) aur form 10 December 2026 se pehle submit karen.",
+    "Preliminary test ki date ke liye du.ac.in dekhte rahen."
+   ],
+   "mistakes": [
+    "Bina 3 saal ke experience ke Senior Assistant ke liye apply karna",
+    "Typing speed ke bina Assistant ke liye apply karna",
+    "10 December ki extended last date ko miss karna",
+    "DU portal ke alawa kisi aur link se apply karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "DU Senior Assistant & Assistant Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 126 posts — Senior Assistant (ND0601, Pay Level 06) 46 aur Assistant (ND0401, Pay Level 04) 80. Advertisement No. R&P/323/2026 (19.10.2026)."
+    },
+    {
+     "q": "DU Senior Assistant & Assistant ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — DU recruitment portal dunt.uod.ac.in par. Registration 23 October 2026 se 10 December 2026 tak (extended — pehle 9 November, phir 30 November thi). Fee: UR ₹1,000, OBC-NCL/EWS/Female ₹800, SC/ST/PwBD ₹600."
+    },
+    {
+     "q": "DU Senior Assistant & Assistant ke liye qualification aur age kya hai?",
+     "a": "Senior Assistant: Bachelor's degree + 3 saal ka experience Assistant (Level 4) ke roop me + computer proficiency; age 35 saal. Assistant: Bachelor's degree + 2 saal ka experience Junior Assistant ke roop me + English typing 35 wpm ya Hindi typing 30 wpm + computer proficiency; age 32 saal. Age closing date (10 December 2026) ko gini jayegi."
+    },
+    {
+     "q": "DU Senior Assistant & Assistant ki selection kya hai?",
+     "a": "Stage 1 — Preliminary test (MCQ, 100 sawal, 200 ank, 2.5 ghante, galat par −0.5; sirf shortlisting ke liye) → Stage 2 — Main Examination (descriptive, 200 ank, 2 ghante; merit isi par) + Skill Test (100 ank, qualifying — 50 pass) → Document Verification. Papers bilingual (English/Hindi) hote hain."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "दिल्ली विश्वविद्यालय सीनियर असिस्टेंट और असिस्टेंट भर्ती 2026",
+   "tagline": "126 posts — सीनियर असिस्टेंट 46 + असिस्टेंट 80; 23 अक्टूबर–10 दिसंबर 2026 online apply (extended); Prelim + Main + Skill Test।",
+   "qual": "Bachelor's degree + experience (सीनियर असिस्टेंट 3 साल / असिस्टेंट 2 साल); typing 35 wpm EN या 30 wpm HI (असिस्टेंट); age 35 / 32",
+   "specs": [
+    "126 regular non-teaching posts — सीनियर असिस्टेंट (ND0601, Pay Level 06) 46 aur असिस्टेंट (ND0401, Pay Level 04) 80 — दिल्ली विश्वविद्यालय me, Advertisement No. R&P/323/2026 (19 अक्टूबर 2026) ke tahat.",
+    "सीनियर असिस्टेंट (46): UR 21, SC 6, ST 3, OBC 12, EWS 4 (PwBD 1 LD, 1 HI). असिस्टेंट (80): UR 35, SC 11, ST 6, OBC 21, EWS 7 (PwBD 1 LD, 2 HI, 1 OBD).",
+    "Eligibility: सीनियर असिस्टेंट — Bachelor's degree + 3 saal ka experience Assistant ya equivalent (Pay Level 4) ke roop me (Central/State Government, University, PSU ya autonomous body, ya ₹200 crore+ turnover wali reputed private company/corporate bank me equivalent pay package); computer applications, noting aur drafting me proficiency. असिस्टेंट — Bachelor's degree + 2 saal ka experience Junior Assistant ya equivalent (wahi organisations) + English typing 35 wpm ya Hindi typing 30 wpm + computer operations me proficiency.",
+    "Age closing date ko: सीनियर असिस्टेंट 35 saal; असिस्टेंट 32 saal. Relaxation Government of India / University ke niyamon ke anusaar; departmental candidates aur DU ke contract/ad-hoc employees ko General Instructions me likhi relaxations milti hain.",
+    "Fee (online, non-refundable): General/Unreserved ₹1,000; OBC (NCL), EWS aur Female ₹800; SC, ST aur PwBD ₹600. Advt. No. R&P/311/2024 ke tahat Assistant ke liye apply kar chuke candidates ko dono advertisements (R&P/323/2026 ya R&P/325/2026) me se sirf ek ke liye fee exemption milti hai.",
+    "Selection: Stage 1 — Preliminary test (MCQ, 100 sawal, 200 ank, 2 ghante 30 minute, galat par −0.5; sirf shortlisting ke liye) → Stage 2 — Main Examination (descriptive, 200 ank, 2 ghante; merit isi par) + Skill Test (100 ank, qualifying — 50 pass) → Document Verification. Question papers bilingual (English aur Hindi) hote hain.",
+    "Dates: online registration 23 अक्टूबर 2026 se 10 दिसंबर 2026 tak. Last date do baar badhi — pehle 30 नवंबर 2026, phir 10 दिसंबर 2026 (extension notice du.ac.in par 30 नवंबर 2026 ko post hua). Original last date 9 नवंबर 2026 thi.",
+    "Apply kaise karen: online ONLY — University of Delhi ke recruitment portal dunt.uod.ac.in par — register karen, form bharen, photograph/signature aur documents upload karen, fee pay karen aur 10 दिसंबर 2026 se pehle submit karen.",
+    "Upar ke saare facts Advertisement No. R&P/323/2026 aur uske Qualification, Scheme of Examination aur General Instructions documents (du.ac.in) aur 30 नवंबर 2026 ke extension notice se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "सीनियर असिस्टेंट: Bachelor's degree + 3 saal ka experience Assistant ya equivalent (Pay Level 4) ke roop me (Central/State Government, University, PSU ya autonomous body, ya ₹200 crore+ turnover wali reputed private company/corporate bank me equivalent pay package); computer applications, noting aur drafting me proficiency.",
+    "असिस्टेंट: Bachelor's degree + 2 saal ka experience Junior Assistant ya equivalent (wahi organisations) + English typing 35 wpm ya Hindi typing 30 wpm + computer operations me proficiency.",
+    "Age closing date ko: सीनियर असिस्टेंट 35 saal; असिस्टेंट 32 saal (relaxation Government of India / University ke niyamon ke anusaar).",
+    "Qualification aur experience closing date (10 दिसंबर 2026) tak hone chahiye."
+   ],
+   "fees": [
+    "General/Unreserved: ₹1,000.",
+    "OBC (NCL), EWS aur Female: ₹800.",
+    "SC, ST aur PwBD: ₹600.",
+    "Fee online pay karni hai aur wapas nahi hoti. Advt. No. R&P/311/2024 ke tahat apply kar chuke candidates ko dono advertisements (R&P/323/2026 ya R&P/325/2026) me se sirf ek ke liye exemption milti hai."
+   ],
+   "fees_short": "₹1,000 · ₹800 · ₹600",
+   "dos": [
+    "Apply karne se pehle du.ac.in par Advt. No. R&P/323/2026 aur uske Qualification, Scheme aur General Instructions documents padhen — post-wise experience aur typing shartein check karen.",
+    "Sirf DU recruitment portal dunt.uod.ac.in par apply karen — register karen, photograph/signature aur documents upload karen, fee pay karen aur 10 दिसंबर 2026 se pehle submit karen.",
+    "Experience certificates (सीनियर असिस्टेंट 3 saal / असिस्टेंट 2 saal) aur typing-speed proof ready rakhen — eligibility closing date ke hisaab se check hoti hai.",
+    "Agar aapne Advt. No. R&P/311/2024 ke tahat apply kiya tha to fee exemption sirf ek advertisement (323 ya 325) ke liye istemal karen."
+   ],
+   "donts": [
+    "Bina 3 saal ke experience ke सीनियर असिस्टेंट ke liye apply mat karen — notice me ye essential hai.",
+    "Bina 2 saal ke Junior Assistant experience aur typing speed ke असिस्टेंट ke liye apply mat karen — dono essential hain.",
+    "Aakhri din ka intezaar mat karen — last date do baar badh chuki hai aur 10 दिसंबर 2026 hi aakhri date hai.",
+    "Kisi aur website se apply mat karen — University sirf dunt.uod.ac.in par applications leti hai."
+   ],
+   "checklist": [
+    "Bachelor's degree certificate aur mark sheets",
+    "Experience certificates (सीनियर असिस्टेंट 3 saal / असिस्टेंट 2 saal, Assistant ya Junior Assistant ke roop me)",
+    "Typing-speed proof (असिस्टेंट: English 35 wpm ya Hindi 30 wpm)",
+    "Recent passport-size photograph aur signature (portal requirements ke anusaar)",
+    "Fee payment receipt (category ke hisaab se ₹1,000 / ₹800 / ₹600)",
+    "Category certificate, agar applicable hai (OBC-NCL 01.04.2026 se; EWS income & asset certificate)"
+   ],
+   "documents": [
+    "Degree certificate aur mark sheets",
+    "Experience certificates (post-wise)",
+    "Typing-speed proof (असिस्टेंट)",
+    "Recent passport-size photograph aur signature",
+    "Fee payment receipt",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "du.ac.in par Advt. No. R&P/323/2026 (19.10.2026) padhen — last date 10 दिसंबर 2026 (extended).",
+    "DU recruitment portal dunt.uod.ac.in par register karen aur सीनियर असिस्टेंट ya असिस्टेंट chunen.",
+    "Form bharen, photograph/signature aur documents upload karen.",
+    "Fee online pay karen (₹1,000 / ₹800 / ₹600) aur form 10 दिसंबर 2026 se pehle submit karen.",
+    "Preliminary test ki date ke liye du.ac.in dekhte rahen."
+   ],
+   "mistakes": [
+    "Bina 3 saal ke experience ke सीनियर असिस्टेंट ke liye apply karna",
+    "Typing speed ke bina असिस्टेंट ke liye apply karna",
+    "10 दिसंबर ki extended last date ko miss karna",
+    "DU portal ke alawa kisi aur link se apply karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "DU Senior Assistant & Assistant Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 126 posts — सीनियर असिस्टेंट (ND0601, Pay Level 06) 46 aur असिस्टेंट (ND0401, Pay Level 04) 80. Advertisement No. R&P/323/2026 (19.10.2026)."
+    },
+    {
+     "q": "DU Senior Assistant & Assistant ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — DU recruitment portal dunt.uod.ac.in par. Registration 23 अक्टूबर 2026 se 10 दिसंबर 2026 tak (extended — pehle 9 नवंबर, phir 30 नवंबर thi). Fee: UR ₹1,000, OBC-NCL/EWS/Female ₹800, SC/ST/PwBD ₹600."
+    },
+    {
+     "q": "DU Senior Assistant & Assistant ke liye qualification aur age kya hai?",
+     "a": "सीनियर असिस्टेंट: Bachelor's degree + 3 saal ka experience Assistant (Level 4) ke roop me + computer proficiency; age 35 saal. असिस्टेंट: Bachelor's degree + 2 saal ka experience Junior Assistant ke roop me + English typing 35 wpm ya Hindi typing 30 wpm + computer proficiency; age 32 saal. Age closing date (10 दिसंबर 2026) ko gini jayegi."
+    },
+    {
+     "q": "DU Senior Assistant & Assistant ki selection kya hai?",
+     "a": "Stage 1 — Preliminary test (MCQ, 100 sawal, 200 ank, 2.5 ghante, galat par −0.5; sirf shortlisting ke liye) → Stage 2 — Main Examination (descriptive, 200 ank, 2 ghante; merit isi par) + Skill Test (100 ank, qualifying — 50 pass) → Document Verification. Papers bilingual (English/Hindi) hote hain."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "du-assistant-additional-posts-2026",
+  "advt": "Advt. No. R&P/325/2026",
+  "board_en": "University of Delhi (DU)",
+  "board_hi": "दिल्ली विश्वविद्यालय (DU)",
+  "posts": 215,
+  "dates": {
+   "apply_start": "2026-10-30",
+   "apply_end": "2026-12-10",
+   "fee_end": "2026-12-10",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://dunt.uod.ac.in/index.php/site/login",
+   "notice": "https://www.du.ac.in/uploads/new-web/29102026-2Advt.%20%20325%20Assistant%20Vacancy.pdf",
+   "site": "https://www.du.ac.in/"
+  },
+  "portal": "dunt.uod.ac.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "University of Delhi Assistant (Additional Posts) Recruitment 2026",
+   "tagline": "215 Assistant posts (Pay Level 04); apply online 30 October–10 December 2026 (extended); Prelim + Main + Skill Test.",
+   "qual": "Bachelor's degree + 2 yrs experience as Junior Assistant; typing 35 wpm EN or 30 wpm HI; age 32",
+   "specs": [
+    "215 Assistant (Additional Posts) vacancies (ND0401, Pay Level 04) in the University of Delhi, under Advertisement No. R&P/325/2026 dated 29 October 2026, issued under Clause 6(ix)(iii) of the Recruitment Rules (Non-Teaching Employees). These are regular posts.",
+    "Category split: UR 164, SC 33, ST 18 (PwBD 01 — Visual Impairment).",
+    "Eligibility: Bachelor's degree from a recognised institute/university + 2 years' experience as Junior Assistant or equivalent in a University / Research Establishment / Central or State Government / PSU / Autonomous Body, or an equivalent pay package in a reputed private company / corporate bank with a minimum annual turnover of at least Rs. 200 crore + English typing 35 wpm or Hindi typing 30 wpm + proficiency in computer operations.",
+    "Age: 32 years as on the closing date. Relaxation as per Government of India / University rules; departmental candidates and DU contract/ad-hoc employees get the relaxations stated in the General Instructions (including a one-time age exemption for DU contract/daily-wage/ad-hoc employees with at least 1 year of service).",
+    "Fee (online, non-refundable): General/Unreserved Rs. 1,000; OBC (NCL), EWS and Female Rs. 800; SC, ST and PwBD Rs. 600. Candidates who applied for Assistant under Advt. No. R&P/311/2024 are exempted from the fee.",
+    "Selection: Stage 1 — Preliminary test (MCQ, 100 questions, 200 marks, 2 hours 30 minutes, negative marking 0.5 per wrong answer; shortlisting only) → Stage 2 — Main Examination (descriptive, 200 marks, 2 hours; merit is drawn on this) followed by a Skill Test (100 marks, qualifying — 50 to pass) → Document Verification. Question papers are bilingual (English and Hindi). DU contract/ad-hoc/temporary employees get 1 extra mark per year of service (up to 10) in the Preliminary Test and in the final merit.",
+    "Dates: online applications 30 October 2026 to 10 December 2026. The last date was extended twice — first to 30 November 2026, then to 10 December 2026 (extension notice posted on du.ac.in on 30 November 2026). The original last date was 19 November 2026 (or two weeks from publication in Employment News, whichever was later).",
+    "How to apply: online ONLY through the University of Delhi recruitment portal dunt.uod.ac.in — register, fill the form, upload photograph/signature and documents, pay the fee and submit before 10 December 2026.",
+    "All facts above are from Advertisement No. R&P/325/2026 and its Qualification, Scheme of Examination and General Instructions documents (du.ac.in) and the extension notice posted on 30 November 2026."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Bachelor's degree from a recognised institute/university.",
+    "2 years' experience as Junior Assistant or equivalent in a University / Research Establishment / Central or State Government / PSU / Autonomous Body, or an equivalent pay package in a reputed private company / corporate bank with a minimum annual turnover of at least Rs. 200 crore.",
+    "English typing 35 wpm or Hindi typing 30 wpm; proficiency in computer operations.",
+    "Age 32 years as on the closing date (relaxation as per Government of India / University rules).",
+    "Qualification and experience must be held as on the closing date of application (10 December 2026)."
+   ],
+   "fees": [
+    "General/Unreserved: Rs. 1,000.",
+    "OBC (NCL), EWS and Female: Rs. 800.",
+    "SC, ST and PwBD: Rs. 600.",
+    "Fee is payable online and is non-refundable. Candidates who applied under Advt. No. R&P/311/2024 are exempted from the fee."
+   ],
+   "fees_short": "₹1,000 · ₹800 · ₹600",
+   "dos": [
+    "Read Advt. No. R&P/325/2026 and its Qualification, Scheme and General Instructions documents on du.ac.in before applying — check the 2-year experience and typing conditions.",
+    "Apply only on the DU recruitment portal dunt.uod.ac.in — register, upload photograph/signature and documents, pay the fee and submit before 10 December 2026.",
+    "Keep the 2-year Junior Assistant experience proof and typing-speed proof ready — eligibility is checked as on the closing date.",
+    "If you applied under Advt. No. R&P/311/2024, use the fee exemption for this advertisement."
+   ],
+   "donts": [
+    "Do not apply without 2 years' experience as Junior Assistant or equivalent — the notice makes it essential.",
+    "Do not apply without the typing speed (English 35 wpm or Hindi 30 wpm) — it is essential and tested in the Skill Test.",
+    "Do not confuse this with Advt. No. R&P/323/2026 — the two advertisements are separate and you are considered only against the one you apply for.",
+    "Do not wait till the last day — the 10 December 2026 date is the final extension on record."
+   ],
+   "checklist": [
+    "Bachelor's degree certificate and mark sheets",
+    "2 years' experience proof as Junior Assistant or equivalent",
+    "Typing-speed proof (English 35 wpm or Hindi 30 wpm)",
+    "Recent passport-size photograph and signature (as per portal requirements)",
+    "Fee payment receipt (Rs. 1,000 / 800 / 600 as per category)",
+    "Category certificate, if applicable (OBC-NCL from 01.04.2026; EWS income & asset certificate)"
+   ],
+   "documents": [
+    "Degree certificate and mark sheets",
+    "Experience certificate (2 years as Junior Assistant or equivalent)",
+    "Typing-speed proof",
+    "Recent passport-size photograph and signature",
+    "Fee payment receipt",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "du.ac.in par Advt. No. R&P/325/2026 (29.10.2026) padhen — last date 10 December 2026 (extended).",
+    "DU recruitment portal dunt.uod.ac.in par register karen aur Assistant (Additional Posts) chunen.",
+    "Form bharen, photograph/signature aur documents upload karen.",
+    "Fee online pay karen (₹1,000 / ₹800 / ₹600) aur form 10 December 2026 se pehle submit karen.",
+    "Preliminary test ki date ke liye du.ac.in dekhte rahen."
+   ],
+   "mistakes": [
+    "Bina 2 saal ke Junior Assistant experience ke apply karna",
+    "Typing speed ke bina apply karna",
+    "R&P/323/2026 se confuse hokar galat advertisement me apply karna",
+    "10 December ki extended last date ko miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "DU Assistant (Additional Posts) Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 215 Assistant posts (ND0401, Pay Level 04) — UR 164, SC 33, ST 18 (PwBD 01 VI). Advertisement No. R&P/325/2026 (29.10.2026)."
+    },
+    {
+     "q": "DU Assistant (Additional Posts) ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — DU recruitment portal dunt.uod.ac.in par. Registration 30 October 2026 se 10 December 2026 tak (extended — pehle 19 November, phir 30 November thi). Fee: UR ₹1,000, OBC-NCL/EWS/Female ₹800, SC/ST/PwBD ₹600."
+    },
+    {
+     "q": "DU Assistant (Additional Posts) ke liye qualification aur age kya hai?",
+     "a": "Bachelor's degree + 2 saal ka experience Junior Assistant ya equivalent ke roop me (University/Research Establishment/Central/State Govt/PSU/Autonomous Body, ya ₹200 crore+ turnover wali reputed private company/corporate bank) + English typing 35 wpm ya Hindi typing 30 wpm + computer proficiency. Age 32 saal (closing date ko)."
+    },
+    {
+     "q": "DU Assistant (Additional Posts) ki selection kya hai?",
+     "a": "Stage 1 — Preliminary test (MCQ, 100 sawal, 200 ank, 2.5 ghante, galat par −0.5; sirf shortlisting ke liye) → Stage 2 — Main Examination (descriptive, 200 ank, 2 ghante; merit isi par) + Skill Test (100 ank, qualifying — 50 pass) → Document Verification. Papers bilingual (English/Hindi) hote hain."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "दिल्ली विश्वविद्यालय असिस्टेंट (अतिरिक्त पद) भर्ती 2026",
+   "tagline": "215 असिस्टेंट posts (Pay Level 04); 30 अक्टूबर–10 दिसंबर 2026 online apply (extended); Prelim + Main + Skill Test।",
+   "qual": "Bachelor's degree + 2 साल का experience Junior Assistant के रूप में; typing 35 wpm EN या 30 wpm HI; age 32",
+   "specs": [
+    "215 असिस्टेंट (अतिरिक्त पद) vacancies (ND0401, Pay Level 04) — दिल्ली विश्वविद्यालय me, Advertisement No. R&P/325/2026 (29 अक्टूबर 2026) ke tahat, Recruitment Rules (Non-Teaching Employees) ke Clause 6(ix)(iii) ke antargat. Ye regular posts hain.",
+    "Category split: UR 164, SC 33, ST 18 (PwBD 01 — Visual Impairment).",
+    "Eligibility: Bachelor's degree + 2 saal ka experience Junior Assistant ya equivalent ke roop me (University / Research Establishment / Central ya State Government / PSU / Autonomous Body, ya ₹200 crore+ annual turnover wali reputed private company / corporate bank me equivalent pay package) + English typing 35 wpm ya Hindi typing 30 wpm + computer operations me proficiency.",
+    "Age: closing date ko 32 saal. Relaxation Government of India / University ke niyamon ke anusaar; departmental candidates aur DU ke contract/ad-hoc employees ko General Instructions me likhi relaxations milti hain (DU ke contract/daily-wage/ad-hoc employees ko Preliminary Test aur final merit me har saal ki service ke liye 1 extra mark, zyada se zyada 10).",
+    "Fee (online, non-refundable): General/Unreserved ₹1,000; OBC (NCL), EWS aur Female ₹800; SC, ST aur PwBD ₹600. Advt. No. R&P/311/2024 ke tahat Assistant ke liye apply kar chuke candidates ko fee exemption milti hai.",
+    "Selection: Stage 1 — Preliminary test (MCQ, 100 sawal, 200 ank, 2 ghante 30 minute, galat par −0.5; sirf shortlisting ke liye) → Stage 2 — Main Examination (descriptive, 200 ank, 2 ghante; merit isi par) + Skill Test (100 ank, qualifying — 50 pass) → Document Verification. Question papers bilingual (English aur Hindi) hote hain.",
+    "Dates: online applications 30 अक्टूबर 2026 se 10 दिसंबर 2026 tak. Last date do baar badhi — pehle 30 नवंबर 2026, phir 10 दिसंबर 2026 (extension notice du.ac.in par 30 नवंबर 2026 ko post hua). Original last date 19 नवंबर 2026 thi (ya Employment News me prakashan se 2 hafte, jo bhi baad me ho).",
+    "Apply kaise karen: online ONLY — University of Delhi ke recruitment portal dunt.uod.ac.in par — register karen, form bharen, photograph/signature aur documents upload karen, fee pay karen aur 10 दिसंबर 2026 se pehle submit karen.",
+    "Upar ke saare facts Advertisement No. R&P/325/2026 aur uske Qualification, Scheme of Examination aur General Instructions documents (du.ac.in) aur 30 नवंबर 2026 ke extension notice se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Bachelor's degree from a recognised institute/university.",
+    "2 saal ka experience Junior Assistant ya equivalent ke roop me (University / Research Establishment / Central ya State Government / PSU / Autonomous Body, ya ₹200 crore+ annual turnover wali reputed private company / corporate bank me equivalent pay package).",
+    "English typing 35 wpm ya Hindi typing 30 wpm; computer operations me proficiency.",
+    "Age closing date ko 32 saal (relaxation Government of India / University ke niyamon ke anusaar).",
+    "Qualification aur experience closing date (10 दिसंबर 2026) tak hone chahiye."
+   ],
+   "fees": [
+    "General/Unreserved: ₹1,000.",
+    "OBC (NCL), EWS aur Female: ₹800.",
+    "SC, ST aur PwBD: ₹600.",
+    "Fee online pay karni hai aur wapas nahi hoti. Advt. No. R&P/311/2024 ke tahat apply kar chuke candidates ko fee exemption milti hai."
+   ],
+   "fees_short": "₹1,000 · ₹800 · ₹600",
+   "dos": [
+    "Apply karne se pehle du.ac.in par Advt. No. R&P/325/2026 aur uske Qualification, Scheme aur General Instructions documents padhen — 2 saal ke experience aur typing shartein check karen.",
+    "Sirf DU recruitment portal dunt.uod.ac.in par apply karen — register karen, photograph/signature aur documents upload karen, fee pay karen aur 10 दिसंबर 2026 se pehle submit karen.",
+    "2 saal ke Junior Assistant experience ka proof aur typing-speed proof ready rakhen — eligibility closing date ke hisaab se check hoti hai.",
+    "Agar aapne Advt. No. R&P/311/2024 ke tahat apply kiya tha to is advertisement ke liye fee exemption istemal karen."
+   ],
+   "donts": [
+    "Bina 2 saal ke Junior Assistant experience ke apply mat karen — notice me ye essential hai.",
+    "Bina typing speed (English 35 wpm ya Hindi 30 wpm) ke apply mat karen — ye essential hai aur Skill Test me check hoti hai.",
+    "Ise Advt. No. R&P/323/2026 se confuse mat karen — dono advertisements alag hain aur aapko sirf usi ke liye consider kiya jayega jisme aapne apply kiya hai.",
+    "Aakhri din ka intezaar mat karen — 10 दिसंबर 2026 hi aakhri extension hai."
+   ],
+   "checklist": [
+    "Bachelor's degree certificate aur mark sheets",
+    "2 saal ka experience proof (Junior Assistant ya equivalent)",
+    "Typing-speed proof (English 35 wpm ya Hindi 30 wpm)",
+    "Recent passport-size photograph aur signature (portal requirements ke anusaar)",
+    "Fee payment receipt (category ke hisaab se ₹1,000 / ₹800 / ₹600)",
+    "Category certificate, agar applicable hai (OBC-NCL 01.04.2026 se; EWS income & asset certificate)"
+   ],
+   "documents": [
+    "Degree certificate aur mark sheets",
+    "Experience certificate (2 saal, Junior Assistant ya equivalent)",
+    "Typing-speed proof",
+    "Recent passport-size photograph aur signature",
+    "Fee payment receipt",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "du.ac.in par Advt. No. R&P/325/2026 (29.10.2026) padhen — last date 10 दिसंबर 2026 (extended).",
+    "DU recruitment portal dunt.uod.ac.in par register karen aur Assistant (Additional Posts) chunen.",
+    "Form bharen, photograph/signature aur documents upload karen.",
+    "Fee online pay karen (₹1,000 / ₹800 / ₹600) aur form 10 दिसंबर 2026 se pehle submit karen.",
+    "Preliminary test ki date ke liye du.ac.in dekhte rahen."
+   ],
+   "mistakes": [
+    "Bina 2 saal ke Junior Assistant experience ke apply karna",
+    "Typing speed ke bina apply karna",
+    "R&P/323/2026 se confuse hokar galat advertisement me apply karna",
+    "10 दिसंबर ki extended last date ko miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "DU Assistant (Additional Posts) Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 215 असिस्टेंट posts (ND0401, Pay Level 04) — UR 164, SC 33, ST 18 (PwBD 01 VI). Advertisement No. R&P/325/2026 (29.10.2026)."
+    },
+    {
+     "q": "DU Assistant (Additional Posts) ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — DU recruitment portal dunt.uod.ac.in par. Registration 30 अक्टूबर 2026 se 10 दिसंबर 2026 tak (extended — pehle 19 नवंबर, phir 30 नवंबर thi). Fee: UR ₹1,000, OBC-NCL/EWS/Female ₹800, SC/ST/PwBD ₹600."
+    },
+    {
+     "q": "DU Assistant (Additional Posts) ke liye qualification aur age kya hai?",
+     "a": "Bachelor's degree + 2 saal ka experience Junior Assistant ya equivalent ke roop me (University/Research Establishment/Central/State Govt/PSU/Autonomous Body, ya ₹200 crore+ turnover wali reputed private company/corporate bank) + English typing 35 wpm ya Hindi typing 30 wpm + computer proficiency. Age 32 saal (closing date ko)."
+    },
+    {
+     "q": "DU Assistant (Additional Posts) ki selection kya hai?",
+     "a": "Stage 1 — Preliminary test (MCQ, 100 sawal, 200 ank, 2.5 ghante, galat par −0.5; sirf shortlisting ke liye) → Stage 2 — Main Examination (descriptive, 200 ank, 2 ghante; merit isi par) + Skill Test (100 ank, qualifying — 50 pass) → Document Verification. Papers bilingual (English/Hindi) hote hain."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "du-faculty-technology-non-teaching-2026",
+  "advt": "Advt. No. R&P/327/2026",
+  "board_en": "University of Delhi (DU) — Faculty of Technology",
+  "board_hi": "दिल्ली विश्वविद्यालय (DU) — प्रौद्योगिकी संकाय",
+  "posts": 25,
+  "dates": {
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-22",
+   "fee_end": "2026-12-22",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://dunt.uod.ac.in/index.php/site/login",
+   "notice": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
+   "site": "https://www.du.ac.in/"
+  },
+  "portal": "dunt.uod.ac.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "University of Delhi Faculty of Technology Non-Teaching Recruitment 2026",
+   "tagline": "25 posts — Sr Technical Assistant 1 + Technical Assistant 3 + Lab Assistant 7 + Lab Attendant 14; apply online 1–22 December 2026; written test + skill test.",
+   "qual": "B.E./B.Tech/Diploma/ITI + experience (post-wise); age 30–35",
+   "specs": [
+    "25 non-teaching posts in the Faculty of Technology (FOT) of the University of Delhi — Senior Technical Assistant 1, Technical Assistant 3, Laboratory Assistant 7, Laboratory Attendant 14 — under Advertisement No. R&P/327/2026 dated 1 December 2026. These are regular posts.",
+    "Department-wise: Computer Engineering — Technical Assistant 1, Laboratory Assistant 2, Laboratory Attendant 4; Electrical Engineering — Technical Assistant 2, Laboratory Assistant 1, Laboratory Attendant 5; Electronics & Communication Engineering — Senior Technical Assistant 1, Laboratory Assistant 4, Laboratory Attendant 5 (PwBD 1 LV). Pay Levels 01–06 (VII CPC).",
+    "Eligibility: Senior Technical Assistant — B.E./B.Tech in the relevant/allied branch + 3 years' experience in the related field, OR a 3-year State Board Diploma in the relevant/allied subject + 10 years' industrial/laboratory experience. Technical Assistant — 3-year State Board Diploma + 5 years' industrial/laboratory experience. Laboratory Assistant — 3-year State Board Diploma + 2 years' experience, OR 10th pass + ITI in the relevant trade + 5 years' experience. Laboratory Attendant — 10th pass + ITI in the relevant trade + 2 years' experience.",
+    "Age as on the closing date: Senior Technical Assistant, Technical Assistant and Laboratory Assistant 35 years; Laboratory Attendant 30 years. Relaxation as per Government of India / University rules.",
+    "Fee (online, non-refundable): General/Unreserved Rs. 1,000; OBC (NCL), EWS and Female Rs. 800; SC, ST and PwBD Rs. 600.",
+    "Selection: Written Test (MCQ-based, 100 questions, 400 marks, 2 hours; 4 marks per question, negative marking 1 mark per wrong answer; trade 70 questions / 280 marks + General Science 10 / Reasoning 10 / Mathematical Ability 10) → Skill Test (100 marks, qualifying — 50 to pass) → Document Verification and Medical Examination. Final merit is drawn on the written test only; the skill test is qualifying.",
+    "Dates: online applications 1 December 2026 to 22 December 2026 (11:59 PM), or within two weeks from publication in Employment News, whichever is later.",
+    "How to apply: online ONLY through the University of Delhi recruitment portal dunt.uod.ac.in — register, fill the form, upload photograph/signature and documents, pay the fee and submit before 22 December 2026.",
+    "All facts above are from Advertisement No. R&P/327/2026 and its Vacancy, Qualification, Scheme of Examination and General Instructions documents (du.ac.in)."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Senior Technical Assistant: B.E./B.Tech in the relevant/allied branch + 3 years' experience, OR 3-year State Board Diploma + 10 years' industrial/laboratory experience.",
+    "Technical Assistant: 3-year State Board Diploma in the relevant/allied subject + 5 years' industrial/laboratory experience.",
+    "Laboratory Assistant: 3-year State Board Diploma + 2 years' experience, OR 10th pass + ITI in the relevant trade + 5 years' experience.",
+    "Laboratory Attendant: 10th pass + ITI in the relevant trade + 2 years' experience.",
+    "Age as on the closing date: 35 years (Senior Technical Assistant, Technical Assistant, Laboratory Assistant); 30 years (Laboratory Attendant).",
+    "Qualification and experience must be held as on the closing date of application (22 December 2026)."
+   ],
+   "fees": [
+    "General/Unreserved: Rs. 1,000.",
+    "OBC (NCL), EWS and Female: Rs. 800.",
+    "SC, ST and PwBD: Rs. 600.",
+    "Fee is payable online and is non-refundable."
+   ],
+   "fees_short": "₹1,000 · ₹800 · ₹600",
+   "dos": [
+    "Read Advt. No. R&P/327/2026 and its Qualification and Scheme documents on du.ac.in before applying — check the post-wise diploma/ITI and experience conditions.",
+    "Apply only on the DU recruitment portal dunt.uod.ac.in — choose the correct department (Computer / Electrical / Electronics & Communication) and post code.",
+    "Keep the diploma/ITI certificate and the experience proof (2 / 3 / 5 / 10 years, post-wise) ready — eligibility is checked as on the closing date.",
+    "Prepare for the written test (trade 70 questions + General Science, Reasoning and Maths 10 each; negative marking 1 mark) and the practical skill test."
+   ],
+   "donts": [
+    "Do not apply for Senior Technical Assistant without the B.E./B.Tech + 3 years or Diploma + 10 years combination — the notice makes it essential.",
+    "Do not apply for Laboratory Attendant without 10th + ITI + 2 years' experience.",
+    "Do not ignore the negative marking (1 mark per wrong answer) in the written test.",
+    "Do not apply on any other website — the University accepts applications only through dunt.uod.ac.in."
+   ],
+   "checklist": [
+    "B.E./B.Tech / Diploma / 10th + ITI certificate and mark sheets (post-wise)",
+    "Experience proof (2 / 3 / 5 / 10 years, post-wise)",
+    "Recent passport-size photograph and signature (as per portal requirements)",
+    "Fee payment receipt (Rs. 1,000 / 800 / 600 as per category)",
+    "Category certificate, if applicable (OBC-NCL from 01.04.2026; EWS income & asset certificate)"
+   ],
+   "documents": [
+    "Degree / Diploma / ITI certificate and mark sheets",
+    "Experience certificates (post-wise)",
+    "Recent passport-size photograph and signature",
+    "Fee payment receipt",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "du.ac.in par Advt. No. R&P/327/2026 (01.12.2026) padhen — last date 22 December 2026.",
+    "DU recruitment portal dunt.uod.ac.in par register karen aur Faculty of Technology ka post chunen.",
+    "Form bharen, photograph/signature aur documents upload karen.",
+    "Fee online pay karen (₹1,000 / ₹800 / ₹600) aur form 22 December 2026 se pehle submit karen.",
+    "Written test ki date ke liye du.ac.in dekhte rahen."
+   ],
+   "mistakes": [
+    "Galat department/post code chunnna",
+    "Experience ke bina Senior Technical Assistant ke liye apply karna",
+    "Negative marking ko nazarandaaz karke written test dena",
+    "22 December ki last date ko miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "DU Faculty of Technology Non-Teaching Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 25 posts — सीनियर टेक्निकल असिस्टेंट 1, टेक्निकल असिस्टेंट 3, लेबोरेटरी असिस्टेंट 7, लेबोरेटरी अटेंडेंट 14. Advertisement No. R&P/327/2026 (01.12.2026). Departments: Computer Engineering, Electrical Engineering, Electronics & Communication Engineering."
+    },
+    {
+     "q": "DU Faculty of Technology Non-Teaching ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — DU recruitment portal dunt.uod.ac.in par. Registration 1 December 2026 se 22 December 2026 (11:59 PM) tak. Fee: UR ₹1,000, OBC-NCL/EWS/Female ₹800, SC/ST/PwBD ₹600."
+    },
+    {
+     "q": "DU Faculty of Technology Non-Teaching ke liye qualification aur age kya hai?",
+     "a": "सीनियर टेक्निकल असिस्टेंट: B.E./B.Tech + 3 saal ka experience ya 3-saal Diploma + 10 saal ka experience; age 35. टेक्निकल असिस्टेंट: 3-saal Diploma + 5 saal; age 35. लेबोरेटरी असिस्टेंट: 3-saal Diploma + 2 saal ya 10th + ITI + 5 saal; age 35. लेबोरेटरी अटेंडेंट: 10th + ITI + 2 saal; age 30."
+    },
+    {
+     "q": "DU Faculty of Technology Non-Teaching ki selection kya hai?",
+     "a": "Written Test (MCQ, 100 sawal, 400 ank, 2 ghante; har sawal 4 ank, galat par −1) → Skill Test (100 ank, qualifying — 50 pass) → Document Verification aur Medical Examination. Final merit sirf written test par banti hai; skill test qualifying hai."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "दिल्ली विश्वविद्यालय प्रौद्योगिकी संकाय गैर-शैक्षणिक भर्ती 2026",
+   "tagline": "25 posts — सीनियर टेक्निकल असिस्टेंट 1 + टेक्निकल असिस्टेंट 3 + लैब असिस्टेंट 7 + लैब अटेंडेंट 14; 1–22 दिसंबर 2026 online apply; written test + skill test।",
+   "qual": "B.E./B.Tech/Diploma/ITI + experience (post-wise); age 30–35",
+   "specs": [
+    "25 non-teaching posts — दिल्ली विश्वविद्यालय ke Faculty of Technology (FOT) me: सीनियर टेक्निकल असिस्टेंट 1, टेक्निकल असिस्टेंट 3, लेबोरेटरी असिस्टेंट 7, लेबोरेटरी अटेंडेंट 14 — Advertisement No. R&P/327/2026 (1 दिसंबर 2026) ke tahat. Ye regular posts hain.",
+    "Department-wise: Computer Engineering — टेक्निकल असिस्टेंट 1, लेबोरेटरी असिस्टेंट 2, लेबोरेटरी अटेंडेंट 4; Electrical Engineering — टेक्निकल असिस्टेंट 2, लेबोरेटरी असिस्टेंट 1, लेबोरेटरी अटेंडेंट 5; Electronics & Communication Engineering — सीनियर टेक्निकल असिस्टेंट 1, लेबोरेटरी असिस्टेंट 4, लेबोरेटरी अटेंडेंट 5 (PwBD 1 LV). Pay Levels 01–06 (VII CPC).",
+    "Eligibility: सीनियर टेक्निकल असिस्टेंट — relevant/allied branch me B.E./B.Tech + 3 saal ka experience, ya 3-saal State Board Diploma + 10 saal ka industrial/laboratory experience. टेक्निकल असिस्टेंट — 3-saal State Board Diploma + 5 saal ka experience. लेबोरेटरी असिस्टेंट — 3-saal State Board Diploma + 2 saal ka experience, ya 10th pass + relevant trade me ITI + 5 saal ka experience. लेबोरेटरी अटेंडेंट — 10th pass + relevant trade me ITI + 2 saal ka experience.",
+    "Age closing date ko: सीनियर टेक्निकल असिस्टेंट, टेक्निकल असिस्टेंट aur लेबोरेटरी असिस्टेंट 35 saal; लेबोरेटरी अटेंडेंट 30 saal. Relaxation Government of India / University ke niyamon ke anusaar.",
+    "Fee (online, non-refundable): General/Unreserved ₹1,000; OBC (NCL), EWS aur Female ₹800; SC, ST aur PwBD ₹600.",
+    "Selection: Written Test (MCQ-based, 100 sawal, 400 ank, 2 ghante; har sawal 4 ank, galat par −1; trade 70 sawal / 280 ank + General Science 10 / Reasoning 10 / Mathematical Ability 10) → Skill Test (100 ank, qualifying — 50 pass) → Document Verification aur Medical Examination. Final merit sirf written test par banti hai; skill test qualifying hai.",
+    "Dates: online applications 1 दिसंबर 2026 se 22 दिसंबर 2026 (11:59 PM) tak, ya Employment News me prakashan se 2 hafte, jo bhi baad me ho.",
+    "Apply kaise karen: online ONLY — University of Delhi ke recruitment portal dunt.uod.ac.in par — register karen, form bharen, photograph/signature aur documents upload karen, fee pay karen aur 22 दिसंबर 2026 se pehle submit karen.",
+    "Upar ke saare facts Advertisement No. R&P/327/2026 aur uske Vacancy, Qualification, Scheme of Examination aur General Instructions documents (du.ac.in) se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "सीनियर टेक्निकल असिस्टेंट: relevant/allied branch me B.E./B.Tech + 3 saal ka experience, ya 3-saal State Board Diploma + 10 saal ka industrial/laboratory experience.",
+    "टेक्निकल असिस्टेंट: 3-saal State Board Diploma + 5 saal ka industrial/laboratory experience.",
+    "लेबोरेटरी असिस्टेंट: 3-saal State Board Diploma + 2 saal ka experience, ya 10th pass + relevant trade me ITI + 5 saal ka experience.",
+    "लेबोरेटरी अटेंडेंट: 10th pass + relevant trade me ITI + 2 saal ka experience.",
+    "Age closing date ko: 35 saal (सीनियर टेक्निकल असिस्टेंट, टेक्निकल असिस्टेंट, लेबोरेटरी असिस्टेंट); 30 saal (लेबोरेटरी अटेंडेंट).",
+    "Qualification aur experience closing date (22 दिसंबर 2026) tak hone chahiye."
+   ],
+   "fees": [
+    "General/Unreserved: ₹1,000.",
+    "OBC (NCL), EWS aur Female: ₹800.",
+    "SC, ST aur PwBD: ₹600.",
+    "Fee online pay karni hai aur wapas nahi hoti."
+   ],
+   "fees_short": "₹1,000 · ₹800 · ₹600",
+   "dos": [
+    "Apply karne se pehle du.ac.in par Advt. No. R&P/327/2026 aur uske Qualification aur Scheme documents padhen — post-wise diploma/ITI aur experience shartein check karen.",
+    "Sirf DU recruitment portal dunt.uod.ac.in par apply karen — sahi department (Computer / Electrical / Electronics & Communication) aur post code chunen.",
+    "Diploma/ITI certificate aur experience proof (post-wise 2 / 3 / 5 / 10 saal) ready rakhen — eligibility closing date ke hisaab se check hoti hai.",
+    "Written test (trade 70 sawal + General Science, Reasoning aur Maths 10-10; galat par −1) aur practical skill test ki taiyari karen."
+   ],
+   "donts": [
+    "B.E./B.Tech + 3 saal ya Diploma + 10 saal ke bina सीनियर टेक्निकल असिस्टेंट ke liye apply mat karen — notice me ye essential hai.",
+    "10th + ITI + 2 saal ke bina लेबोरेटरी अटेंडेंट ke liye apply mat karen.",
+    "Written test me negative marking (galat par −1) ko nazarandaaz mat karen.",
+    "Kisi aur website se apply mat karen — University sirf dunt.uod.ac.in par applications leti hai."
+   ],
+   "checklist": [
+    "B.E./B.Tech / Diploma / 10th + ITI certificate aur mark sheets (post-wise)",
+    "Experience proof (post-wise 2 / 3 / 5 / 10 saal)",
+    "Recent passport-size photograph aur signature (portal requirements ke anusaar)",
+    "Fee payment receipt (category ke hisaab se ₹1,000 / ₹800 / ₹600)",
+    "Category certificate, agar applicable hai (OBC-NCL 01.04.2026 se; EWS income & asset certificate)"
+   ],
+   "documents": [
+    "Degree / Diploma / ITI certificate aur mark sheets",
+    "Experience certificates (post-wise)",
+    "Recent passport-size photograph aur signature",
+    "Fee payment receipt",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "du.ac.in par Advt. No. R&P/327/2026 (01.12.2026) padhen — last date 22 दिसंबर 2026.",
+    "DU recruitment portal dunt.uod.ac.in par register karen aur Faculty of Technology ka post chunen.",
+    "Form bharen, photograph/signature aur documents upload karen.",
+    "Fee online pay karen (₹1,000 / ₹800 / ₹600) aur form 22 दिसंबर 2026 se pehle submit karen.",
+    "Written test ki date ke liye du.ac.in dekhte rahen."
+   ],
+   "mistakes": [
+    "Galat department/post code chunnna",
+    "Experience ke bina सीनियर टेक्निकल असिस्टेंट ke liye apply karna",
+    "Negative marking ko nazarandaaz karke written test dena",
+    "22 दिसंबर ki last date ko miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "DU Faculty of Technology Non-Teaching Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 25 posts — सीनियर टेक्निकल असिस्टेंट 1, टेक्निकल असिस्टेंट 3, लेबोरेटरी असिस्टेंट 7, लेबोरेटरी अटेंडेंट 14. Advertisement No. R&P/327/2026 (01.12.2026). Departments: Computer Engineering, Electrical Engineering, Electronics & Communication Engineering."
+    },
+    {
+     "q": "DU Faculty of Technology Non-Teaching ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — DU recruitment portal dunt.uod.ac.in par. Registration 1 दिसंबर 2026 se 22 दिसंबर 2026 (11:59 PM) tak. Fee: UR ₹1,000, OBC-NCL/EWS/Female ₹800, SC/ST/PwBD ₹600."
+    },
+    {
+     "q": "DU Faculty of Technology Non-Teaching ke liye qualification aur age kya hai?",
+     "a": "सीनियर टेक्निकल असिस्टेंट: B.E./B.Tech + 3 saal ka experience ya 3-saal Diploma + 10 saal ka experience; age 35. टेक्निकल असिस्टेंट: 3-saal Diploma + 5 saal; age 35. लेबोरेटरी असिस्टेंट: 3-saal Diploma + 2 saal ya 10th + ITI + 5 saal; age 35. लेबोरेटरी अटेंडेंट: 10th + ITI + 2 saal; age 30."
+    },
+    {
+     "q": "DU Faculty of Technology Non-Teaching ki selection kya hai?",
+     "a": "Written Test (MCQ, 100 sawal, 400 ank, 2 ghante; har sawal 4 ank, galat par −1) → Skill Test (100 ank, qualifying — 50 pass) → Document Verification aur Medical Examination. Final merit sirf written test par banti hai; skill test qualifying hai."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ssc-stenographer-grade-c-ldce-2026",
+  "advt": "Notice No. 4/12/2026-CONF-5",
+  "board_en": "Staff Selection Commission (SSC)",
+  "board_hi": "कर्मचारी चयन आयोग (SSC)",
+  "posts": 320,
+  "dates": {
+   "apply_start": "2026-11-17",
+   "apply_end": "2026-12-08",
+   "fee_end": "2026-12-08",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": "February–March 2027 (CBT, Delhi-NCR only)",
+   "exam_hi": "फरवरी–मार्च 2027 (CBT, सिर्फ दिल्ली-NCR)"
+  },
+  "links": {
+   "apply": "https://ssc.gov.in/",
+   "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+   "site": "https://ssc.gov.in/"
+  },
+  "portal": "ssc.gov.in",
+  "photo_kind": "live",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "SSC Grade 'C' Stenographers LDCE 2026",
+   "tagline": "320 tentative vacancies — departmental exam for serving Grade 'D' Stenographers only; apply online 17 November–8 December 2026; CBT Feb–Mar 2027 (Delhi-NCR only).",
+   "qual": "Regularly appointed Stenographer Grade 'D' with 3–6 yrs approved service (cadre-wise); no fee",
+   "specs": [
+    "320 tentative vacancies of Stenographer Grade 'C' (Personal Assistant) through the Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026 — Notice No. 4/12/2026-CONF-5, Staff Selection Commission, uploaded on ssc.gov.in on 17 November 2026.",
+    "THIS IS A DEPARTMENTAL EXAMINATION — only regularly appointed Stenographers Grade 'D' of the participating services/cadres can apply. It is NOT an open recruitment for fresh candidates.",
+    "Cadre-wise vacancies: Central Secretariat Stenographers Service (CSSS, DoPT) 287 (UR 210, SC 61, ST 16, PwBD 11), Railway Board Secretariat Stenographers Service (RBSSS) 8, Armed Forces Headquarters (AFHQ) 14, IFS Branch (B) (Ministry of External Affairs) 8, Election Commission of India 1, Central Vigilance Commission 2. Inclusion of ECI and CVC vacancies is subject to resolution of an issue pertaining to their Recruitment Rules.",
+    "Approved service required on the crucial date: CSSS 6 years (crucial date 1 July 2026); RBSSS 6 years (1 July 2026); IFS Branch (B) 6 years plus mandatory training (1 July 2026); AFHQ 3 years (1 January 2026); ECI 3 years (1 July 2026); CVC 5 years (1 January 2026). Candidates must be able to transcribe shorthand notes on computers.",
+    "No application fee is stated in the notice — no fee is charged for this departmental examination.",
+    "Dates: online submission 17 November 2026 to 8 December 2026 (11:00 PM). The printed online application, with documents, duly forwarded by the Head of Department / Head of Office, must reach the Regional Director, SSC (Northern Region), Block No. 12, C.G.O. Complex, Lodhi Road, New Delhi – 110003 by 22 December 2026 (6:00 PM); 29 December 2026 (6:00 PM) for candidates in specified remote/abroad categories.",
+    "Selection: Computer Based Examination in February–March 2027 (Delhi-NCR only), followed by the Skill Test (stenography/shorthand) as per the notice. Exam information is given on sscnr.nic.in about 10 days before the exam.",
+    "Photo/signature: the photograph is a LIVE photograph captured in the application module (no pre-existing photograph; face fully inside the red rectangle, no cap/mask/glasses); the signature is a scanned image in JPEG, 10 to 20 KB, about 6.0 cm (width) x 2.0 cm (height). One Time Registration (OTR) must be done on the new website ssc.gov.in (OTR on the old ssc.nic.in will not work).",
+    "How to apply: online on ssc.gov.in — complete One Time Registration, log in, select 'Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026' under the Live Exam tab, fill the form, capture the live photograph, upload the signature and submit before 8 December 2026 (11:00 PM); then send the printout through proper channel.",
+    "All facts above are from Notice No. 4/12/2026-CONF-5 (ssc.gov.in, 39 pages)."
+   ],
+   "eligibility": [
+    "Regularly appointed Stenographer Grade 'D' of one of the participating services/cadres only: CSSS (DoPT), RBSSS (Ministry of Railways), AFHQ, IFS Branch (B) (Ministry of External Affairs), ECI, CVC.",
+    "Approved service on the crucial date: CSSS 6 years (1 July 2026); RBSSS 6 years (1 July 2026); IFS Branch (B) 6 years + mandatory training (1 July 2026); AFHQ 3 years (1 January 2026); ECI 3 years (1 July 2026); CVC 5 years (1 January 2026).",
+    "Must be able to transcribe shorthand notes on computers.",
+    "Fresh candidates and Grade 'D' stenographers of other services cannot apply — this is a departmental (LDCE) examination.",
+    "The printed application must be forwarded by the Head of Department / Head of Office — applications not forwarded through proper channel are not considered."
+   ],
+   "fees": [
+    "No application fee is stated in the notice — no fee is charged for this departmental examination."
+   ],
+   "fees_short": "No fee",
+   "dos": [
+    "Read Notice No. 4/12/2026-CONF-5 on ssc.gov.in in full — check your cadre's approved-service requirement and crucial date before applying.",
+    "Complete One Time Registration on the NEW website ssc.gov.in first (OTR on the old ssc.nic.in does not work).",
+    "Apply online before 8 December 2026 (11:00 PM), then get the printout forwarded by your Head of Department / Head of Office so it reaches SSC (Northern Region), New Delhi by 22 December 2026 (6:00 PM).",
+    "Capture the live photograph in the application module and upload the signature as a JPEG of 10–20 KB (about 6.0 cm x 2.0 cm)."
+   ],
+   "donts": [
+    "Do not apply if you are not a regularly appointed Stenographer Grade 'D' of a participating service — fresh candidates are not eligible.",
+    "Do not send the hard copy directly — only applications forwarded by the Head of Department / Head of Office are considered.",
+    "Do not use an old pre-existing photograph — the notice requires a live photograph captured in the application module.",
+    "Do not miss the hard-copy deadline (22 December 2026) — the online form alone is not enough."
+   ],
+   "checklist": [
+    "One Time Registration (OTR) on ssc.gov.in (new website)",
+    "Service proof: approved service as Stenographer Grade 'D' (cadre-wise 3–6 years on the crucial date)",
+    "Live photograph (captured in the application module) and scanned signature (JPEG, 10–20 KB, 6.0 cm x 2.0 cm)",
+    "Printout of the submitted online application, forwarded by the Head of Department / Head of Office",
+    "Caste/category certificate, if applicable",
+    "Valid photo ID proof"
+   ],
+   "documents": [
+    "Service / appointment proof as Stenographer Grade 'D'",
+    "Printout of the online application (HoD-forwarded)",
+    "Signature scan (JPEG, 10–20 KB)",
+    "Photo ID proof",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "ssc.gov.in par Notice No. 4/12/2026-CONF-5 (17.11.2026) padhen — sirf serving Grade 'D' Stenographers eligible hain.",
+    "ssc.gov.in par One Time Registration (OTR) karen (nayi website par; purani ssc.nic.in wali OTR nahi chalegi).",
+    "Login karke 'Grade 'C' Stenographers LDCE, 2026' chunen, form bharen, live photo capture karen aur signature (JPEG, 10–20 KB) upload karen.",
+    "Form 8 December 2026 (11:00 PM) se pehle submit karen aur printout nikalen.",
+    "Printout HoD/Head of Office se forward karwayen aur SSC (Northern Region), New Delhi ko 22 December 2026 (6:00 PM) tak pahunchayen."
+   ],
+   "mistakes": [
+    "Fresh candidate hokar departmental exam ke liye apply karna",
+    "Hard copy ko HoD se forward karwaye bina bhejna",
+    "Purani photo upload karna (live photo chahiye)",
+    "22 December ki hard-copy deadline miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 me kitni vacancy hai?",
+     "a": "Kul 320 tentative vacancies — CSSS (DoPT) 287, RBSSS 8, AFHQ 14, IFS Branch (B) 8, ECI 1, CVC 2. Notice No. 4/12/2026-CONF-5 (17.11.2026). ECI aur CVC ki vacancies unke Recruitment Rules wale issue ke hal par nirbhar hain."
+    },
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 ke liye kaun apply kar sakta hai?",
+     "a": "Sirf regularly appointed Stenographers Grade 'D' — CSSS, RBSSS, AFHQ, IFS Branch (B), ECI ya CVC me. Approved service: CSSS/RBSSS/IFS-B 6 saal (crucial date 1 July 2026), AFHQ/ECI 3 saal, CVC 5 saal. Fresh candidates eligible nahi hain — ye departmental (LDCE) exam hai."
+    },
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online — ssc.gov.in par OTR karke, 'Grade 'C' Stenographers LDCE, 2026' select karke, live photo aur signature (JPEG, 10–20 KB, 6.0 cm x 2.0 cm) ke saath form bharen. Online last date 8 December 2026 (11:00 PM). Phir printout HoD se forward karwayen — SSC (Northern Region), New Delhi ko 22 December 2026 (6:00 PM) tak pahunchna chahiye. Koi fee nahi hai."
+    },
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 ki exam kab hogi?",
+     "a": "Computer Based Examination February–March 2027 me, sirf Delhi-NCR me. Uske baad Skill Test (stenography/shorthand) hoga. Exam ki jaankari exam se ~10 din pehle sscnr.nic.in par di jayegi."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "SSC ग्रेड 'C' स्टेनोग्राफर LDCE 2026",
+   "tagline": "320 tentative vacancies — सिर्फ सेवारत ग्रेड 'D' स्टेनोग्राफरों के लिए विभागीय परीक्षा; 17 नवंबर–8 दिसंबर 2026 online apply; CBT फरवरी–मार्च 2027 (सिर्फ दिल्ली-NCR)।",
+   "qual": "Regularly appointed Stenographer Grade 'D', 3–6 साल की approved service (cadre-wise); कोई fee नहीं",
+   "specs": [
+    "320 tentative vacancies — Stenographer Grade 'C' (Personal Assistant) ki — Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026 ke dwara — Notice No. 4/12/2026-CONF-5, Staff Selection Commission, 17 नवंबर 2026 ko ssc.gov.in par upload hua.",
+    "YE DEPARTMENTAL EXAMINATION HAI — sirf participating services/cadres ke regularly appointed Stenographers Grade 'D' hi apply kar sakte hain. Ye fresh candidates ke liye open recruitment NAHI hai.",
+    "Cadre-wise vacancies: Central Secretariat Stenographers Service (CSSS, DoPT) 287 (UR 210, SC 61, ST 16, PwBD 11), Railway Board Secretariat Stenographers Service (RBSSS) 8, Armed Forces Headquarters (AFHQ) 14, IFS Branch (B) (Ministry of External Affairs) 8, Election Commission of India 1, Central Vigilance Commission 2. ECI aur CVC ki vacancies unke Recruitment Rules wale issue ke hal par nirbhar hain.",
+    "Crucial date par approved service: CSSS 6 saal (crucial date 1 July 2026); RBSSS 6 saal (1 July 2026); IFS Branch (B) 6 saal + mandatory training (1 July 2026); AFHQ 3 saal (1 January 2026); ECI 3 saal (1 July 2026); CVC 5 saal (1 January 2026). Candidates ko shorthand notes computer par transcribe karne aane chahiye.",
+    "Notice me koi application fee nahi likhi hai — is departmental examination ke liye koi fee nahi li jati.",
+    "Dates: online submission 17 नवंबर 2026 se 8 दिसंबर 2026 (11:00 PM) tak. Online application ka printout, documents ke saath, Head of Department / Head of Office se duly forwarded hokar Regional Director, SSC (Northern Region), Block No. 12, C.G.O. Complex, Lodhi Road, New Delhi – 110003 ko 22 दिसंबर 2026 (6:00 PM) tak pahunchna chahiye; specified remote/abroad categories ke liye 29 दिसंबर 2026 (6:00 PM).",
+    "Selection: Computer Based Examination February–March 2027 me (सिर्फ Delhi-NCR), uske baad Skill Test (stenography/shorthand) notice ke anusaar. Exam ki jaankari exam se ~10 din pehle sscnr.nic.in par di jayegi.",
+    "Photo/signature: photograph LIVE hoti hai — application module me capture ki jati hai (purani photo nahi; chehra red rectangle ke andar poora, bina cap/mask/chashme ke); signature scanned image JPEG, 10–20 KB, lagbhag 6.0 cm (chaudai) x 2.0 cm (unchai). One Time Registration (OTR) nayi website ssc.gov.in par karni hai (purani ssc.nic.in wali OTR nahi chalegi).",
+    "Apply kaise karen: ssc.gov.in par online — One Time Registration karen, login karen, Live Exam tab me 'Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026' chunen, form bharen, live photograph capture karen, signature upload karen aur 8 दिसंबर 2026 (11:00 PM) se pehle submit karen; phir printout proper channel se bhejen.",
+    "Upar ke saare facts Notice No. 4/12/2026-CONF-5 (ssc.gov.in, 39 pages) se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Sirf regularly appointed Stenographer Grade 'D' — participating services/cadres me: CSSS (DoPT), RBSSS (Ministry of Railways), AFHQ, IFS Branch (B) (Ministry of External Affairs), ECI, CVC.",
+    "Crucial date par approved service: CSSS 6 saal (1 July 2026); RBSSS 6 saal (1 July 2026); IFS Branch (B) 6 saal + mandatory training (1 July 2026); AFHQ 3 saal (1 January 2026); ECI 3 saal (1 July 2026); CVC 5 saal (1 January 2026).",
+    "Shorthand notes computer par transcribe karne aane chahiye.",
+    "Fresh candidates aur doosri services ke Grade 'D' stenographers apply nahi kar sakte — ye departmental (LDCE) examination hai.",
+    "Printed application Head of Department / Head of Office se forward honi chahiye — bina proper channel ke applications consider nahi hoti."
+   ],
+   "fees": [
+    "Notice me koi application fee nahi likhi hai — is departmental examination ke liye koi fee nahi li jati."
+   ],
+   "fees_short": "No fee",
+   "dos": [
+    "Apply karne se pehle ssc.gov.in par Notice No. 4/12/2026-CONF-5 poora padhen — apne cadre ki approved-service requirement aur crucial date check karen.",
+    "Pehle NAYI website ssc.gov.in par One Time Registration (OTR) karen (purani ssc.nic.in wali OTR nahi chalegi).",
+    "8 दिसंबर 2026 (11:00 PM) se pehle online apply karen, phir printout Head of Department / Head of Office se forward karwayen taaki wo SSC (Northern Region), New Delhi ko 22 दिसंबर 2026 (6:00 PM) tak pahunch jaye.",
+    "Application module me live photograph capture karen aur signature JPEG (10–20 KB, lagbhag 6.0 cm x 2.0 cm) upload karen."
+   ],
+   "donts": [
+    "Agar aap participating service ke regularly appointed Stenographer Grade 'D' nahi hain to apply mat karen — fresh candidates eligible nahi hain.",
+    "Hard copy seedha mat bhejen — sirf Head of Department / Head of Office se forwarded applications consider hoti hain.",
+    "Purani pre-existing photograph mat lagayen — notice me live photograph chahiye jo application module me capture hoti hai.",
+    "Hard-copy deadline (22 दिसंबर 2026) miss mat karen — sirf online form kaafi nahi hai."
+   ],
+   "checklist": [
+    "One Time Registration (OTR) — ssc.gov.in (nayi website)",
+    "Service proof: Stenographer Grade 'D' ke roop me approved service (cadre-wise 3–6 saal, crucial date par)",
+    "Live photograph (application module me capture) aur scanned signature (JPEG, 10–20 KB, 6.0 cm x 2.0 cm)",
+    "Submitted online application ka printout, Head of Department / Head of Office se forwarded",
+    "Caste/category certificate, agar applicable hai",
+    "Valid photo ID proof"
+   ],
+   "documents": [
+    "Service / appointment proof (Stenographer Grade 'D')",
+    "Online application ka printout (HoD-forwarded)",
+    "Signature scan (JPEG, 10–20 KB)",
+    "Photo ID proof",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "ssc.gov.in par Notice No. 4/12/2026-CONF-5 (17.11.2026) padhen — sirf serving Grade 'D' Stenographers eligible hain.",
+    "ssc.gov.in par One Time Registration (OTR) karen (nayi website par; purani ssc.nic.in wali OTR nahi chalegi).",
+    "Login karke 'Grade 'C' Stenographers LDCE, 2026' chunen, form bharen, live photo capture karen aur signature (JPEG, 10–20 KB) upload karen.",
+    "Form 8 दिसंबर 2026 (11:00 PM) se pehle submit karen aur printout nikalen.",
+    "Printout HoD/Head of Office se forward karwayen aur SSC (Northern Region), New Delhi ko 22 दिसंबर 2026 (6:00 PM) tak pahunchayen."
+   ],
+   "mistakes": [
+    "Fresh candidate hokar departmental exam ke liye apply karna",
+    "Hard copy ko HoD se forward karwaye bina bhejna",
+    "Purani photo upload karna (live photo chahiye)",
+    "22 दिसंबर ki hard-copy deadline miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 me kitni vacancy hai?",
+     "a": "Kul 320 tentative vacancies — CSSS (DoPT) 287, RBSSS 8, AFHQ 14, IFS Branch (B) 8, ECI 1, CVC 2. Notice No. 4/12/2026-CONF-5 (17.11.2026). ECI aur CVC ki vacancies unke Recruitment Rules wale issue ke hal par nirbhar hain."
+    },
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 ke liye kaun apply kar sakta hai?",
+     "a": "Sirf regularly appointed Stenographers Grade 'D' — CSSS, RBSSS, AFHQ, IFS Branch (B), ECI ya CVC me. Approved service: CSSS/RBSSS/IFS-B 6 saal (crucial date 1 July 2026), AFHQ/ECI 3 saal, CVC 5 saal. Fresh candidates eligible nahi hain — ye departmental (LDCE) exam hai."
+    },
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online — ssc.gov.in par OTR karke, 'Grade 'C' Stenographers LDCE, 2026' select karke, live photo aur signature (JPEG, 10–20 KB, 6.0 cm x 2.0 cm) ke saath form bharen. Online last date 8 दिसंबर 2026 (11:00 PM). Phir printout HoD se forward karwayen — SSC (Northern Region), New Delhi ko 22 दिसंबर 2026 (6:00 PM) tak pahunchna chahiye. Koi fee nahi hai."
+    },
+    {
+     "q": "SSC Grade 'C' Stenographers LDCE 2026 ki exam kab hogi?",
+     "a": "Computer Based Examination फरवरी–मार्च 2027 me, सिर्फ Delhi-NCR me. Uske baad Skill Test (stenography/shorthand) hoga. Exam ki jaankari exam se ~10 din pehle sscnr.nic.in par di jayegi."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tn-nhm-staff-nurse-2026",
+  "advt": "Notification No. DIPR/992/Display/2026",
+  "board_en": "National Health Mission, Tamil Nadu (NHM-TN)",
+  "board_hi": "राष्ट्रीय स्वास्थ्य मिशन, तमिलनाडु (NHM-TN)",
+  "posts": 1695,
+  "dates": {
+   "apply_start": "2026-11-20",
+   "apply_end": "2026-12-04",
+   "fee_end": "2026-12-04",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://nhm.tn.gov.in/wp-content/uploads/2026/Staff_Nures_Application_and_Guidelines.pdf",
+   "notice": "https://nhm.tn.gov.in/wp-content/uploads/2026/Staff_Nures_Application_and_Guidelines.pdf",
+   "site": "https://nhm.tn.gov.in/"
+  },
+  "portal": "nhm.tn.gov.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "TN NHM Staff Nurse Recruitment 2026",
+   "tagline": "1,695 Staff Nurse posts on contract — GNM/B.Sc Nursing + TN Nurses Council registration; offline applications to the District Health Society by 4 December 2026, 5 PM.",
+   "qual": "GNM or B.Sc Nursing + Tamil Nadu Nurses & Midwives Council registration; age ≤50 as on 20/11/2026",
+   "specs": [
+    "1,695 Staff Nurse posts on contract under the National Health Mission, Tamil Nadu — 1,039 under the Directorate of Medical & Rural Health Services (DM&RHS) and 656 under the Directorate of Medical Education & Research (DME&R) — across all 38 districts, per G.O.(Ms) No. 427 dated 18.11.2026. Notification No. DIPR/992/Display/2026, published 20 November 2026.",
+    "These are PURELY CONTRACTUAL/TEMPORARY posts (consolidated pay Rs. 21,000 per month). The notification and the Government Orders state clearly that there is no permanent absorption.",
+    "Eligibility: Diploma in General Nursing & Midwifery (GNM) or B.Sc. Nursing; registration with the Tamil Nadu Nurses and Midwives Council before the date of notification; knowledge of Tamil is compulsory. Age not more than 50 years as on the date of notification (20.11.2026).",
+    "How to apply — OFFLINE ONLY: download the application form and guidelines from the NHM-TN website (nhm.tn.gov.in) or the district website, fill it, attach self-attested copies, and submit in person in the Application Box at the Office of the District Health Officer (Office of the City Health Officer for Chennai), or by Post / Registered Post / Courier. No other mode is accepted. Last date 4 December 2026, 5:00 PM.",
+    "Selection: weightage-based scoring, maximum 100 marks (per G.O.(Ms) No. 258 dated 11.09.2026) — SSLC 20, HSC 20, qualifying exam (GNM/B.Sc.) 30, district resident 25, Transgender / Ex-Serviceman / Destitute widow 5. In case of a tie, the older candidate ranks higher.",
+    "Important dates: notification 20.11.2026; last date for applications 04.12.2026 (5:00 PM); evaluation 05.12.2026–09.12.2026; appointment orders despatched 11.12.2026.",
+    "Fee: no application fee amount or payment instruction appears in the notification, the guidelines/application PDF or the application form — no fee is mentioned.",
+    "All facts above are from the NHM-TN careers page, the Staff Nurse guidelines/application PDF (Notification No. DIPR/992/Display/2026) and G.O.(Ms) No. 258 dated 11.09.2026 / G.O.(Ms) No. 427 dated 18.11.2026 (nhm.tn.gov.in)."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Diploma in General Nursing & Midwifery (GNM) or B.Sc. Nursing from a recognised institution.",
+    "Registration with the Tamil Nadu Nurses and Midwives Council before the date of notification (20.11.2026).",
+    "Knowledge of Tamil is compulsory.",
+    "Age not more than 50 years as on the date of notification (20.11.2026).",
+    "Must be a resident of the district applied for to claim the district-resident weightage (25 marks)."
+   ],
+   "fees": [
+    "No application fee is mentioned in the notification or the guidelines/application form."
+   ],
+   "fees_short": "No fee mentioned",
+   "dos": [
+    "Download the application form and guidelines PDF from nhm.tn.gov.in (Notification No. DIPR/992/Display/2026) and read it before applying.",
+    "Submit the filled form with self-attested copies in person in the Application Box at the District Health Officer office (City Health Officer for Chennai), or by Post / Registered Post / Courier.",
+    "Attach the Tamil Nadu Nurses and Midwives Council registration proof (registration must be before 20.11.2026) and the district-residence proof to claim the 25-mark weightage.",
+    "Submit before 4 December 2026, 5:00 PM — late applications are not accepted."
+   ],
+   "donts": [
+    "Do not look for an online application link — this recruitment is OFFLINE ONLY.",
+    "Do not assume this is a permanent government job — it is purely contractual/temporary with consolidated pay of Rs. 21,000 per month and no permanent absorption.",
+    "Do not apply without TN Nurses Council registration before the notification date.",
+    "Do not submit the form at the wrong office — apply to the District Health Society of your district (City Health Officer for Chennai)."
+   ],
+   "checklist": [
+    "GNM diploma or B.Sc. Nursing certificate and mark sheets (SSLC + HSC)",
+    "Tamil Nadu Nurses and Midwives Council registration certificate (before 20.11.2026)",
+    "District residence proof",
+    "Recent passport-size photographs",
+    "Self-attested copies of all documents",
+    "Category certificate (Transgender / Ex-Serviceman / Destitute widow), if applicable"
+   ],
+   "documents": [
+    "GNM / B.Sc. Nursing certificate and mark sheets",
+    "SSLC and HSC certificates",
+    "Tamil Nadu Nurses and Midwives Council registration certificate",
+    "District residence proof",
+    "Recent passport-size photographs",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "nhm.tn.gov.in par Staff Nurse guidelines/application PDF download karen (Notification No. DIPR/992/Display/2026).",
+    "Form bharen aur self-attested copies attach karen (GNM/B.Sc, TN Nurses Council registration, residence proof).",
+    "Form ko apne district ke District Health Officer office ke Application Box me jama karen (Chennai ke liye City Health Officer), ya Post/Registered Post/Courier se bhejen.",
+    "4 December 2026, 5:00 PM se pehle jama karen.",
+    "Evaluation 05–09.12.2026; appointment orders 11.12.2026 ko bheje jayenge."
+   ],
+   "mistakes": [
+    "Online apply ka link dhoondhna (ye recruitment offline hai)",
+    "TN Nurses Council registration ke bina apply karna",
+    "District residence proof na lagana (25 marks ka weightage chhut jayega)",
+    "4 December 5 PM ki last date miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "TN NHM Staff Nurse Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 1,695 posts — Directorate of Medical & Rural Health Services (DM&RHS) me 1,039 aur Directorate of Medical Education & Research (DME&R) me 656 — Tamil Nadu ke 38 districts me. Notification No. DIPR/992/Display/2026, 20 November 2026."
+    },
+    {
+     "q": "TN NHM Staff Nurse ke liye apply kaise karen aur last date kya hai?",
+     "a": "OFFLINE ONLY — nhm.tn.gov.in ya district website se form download karen, bharen, self-attested copies lagayen aur District Health Officer office ke Application Box me jama karen (Chennai ke liye City Health Officer), ya Post/Registered Post/Courier se bhejen. Last date 4 दिसंबर 2026, 5:00 PM."
+    },
+    {
+     "q": "TN NHM Staff Nurse ke liye qualification aur age kya hai?",
+     "a": "GNM diploma ya B.Sc. Nursing + Tamil Nadu Nurses and Midwives Council me registration (notification date 20.11.2026 se pehle); Tamil ka gyaan compulsory hai. Age 50 saal se zyada nahi (notification date ko)."
+    },
+    {
+     "q": "TN NHM Staff Nurse ki salary aur selection kya hai?",
+     "a": "Consolidated pay ₹21,000/month — ye purely contractual/temporary post hai, permanent absorption nahi milega. Selection weightage-based hai (kul 100 marks): SSLC 20, HSC 20, qualifying exam 30, district resident 25, Transgender/Ex-Serviceman/Destitute widow 5. Tie hone par bade umar wale candidate ko pehle rakha jayega."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "TN NHM स्टाफ नर्स भर्ती 2026",
+   "tagline": "1,695 स्टाफ नर्स posts — contract पर; GNM/B.Sc Nursing + TN Nurses Council registration; 4 दिसंबर 2026, 5 PM तक District Health Society me offline apply।",
+   "qual": "GNM ya B.Sc Nursing + Tamil Nadu Nurses & Midwives Council registration; age ≤50 (20/11/2026 ko)",
+   "specs": [
+    "1,695 Staff Nurse posts — National Health Mission, Tamil Nadu ke tahat contract par — Directorate of Medical & Rural Health Services (DM&RHS) me 1,039 aur Directorate of Medical Education & Research (DME&R) me 656 — saare 38 districts me, G.O.(Ms) No. 427 dated 18.11.2026 ke anusaar. Notification No. DIPR/992/Display/2026, 20 नवंबर 2026 ko publish hua.",
+    "Ye PURELY CONTRACTUAL/TEMPORARY posts hain (consolidated pay ₹21,000/month). Notification aur Government Orders me saaf likha hai ki isme permanent absorption nahi milega.",
+    "Eligibility: General Nursing & Midwifery (GNM) me Diploma ya B.Sc. Nursing; Tamil Nadu Nurses and Midwives Council me registration notification date se pehle; Tamil ka gyaan compulsory. Age notification date (20.11.2026) ko 50 saal se zyada nahi.",
+    "Apply kaise karen — OFFLINE ONLY: NHM-TN website (nhm.tn.gov.in) ya district website se application form aur guidelines download karen, bharen, self-attested copies lagayen aur District Health Officer ke office me Application Box me jama karen (Chennai ke liye City Health Officer), ya Post / Registered Post / Courier se bhejen. Koi aur mode accept nahi hota. Last date 4 दिसंबर 2026, 5:00 PM.",
+    "Selection: weightage-based scoring, kul 100 marks (G.O.(Ms) No. 258 dated 11.09.2026) — SSLC 20, HSC 20, qualifying exam (GNM/B.Sc.) 30, district resident 25, Transgender / Ex-Serviceman / Destitute widow 5. Tie hone par bade umar wale candidate ko pehle rakha jayega.",
+    "Important dates: notification 20.11.2026; applications ki last date 04.12.2026 (5:00 PM); evaluation 05.12.2026–09.12.2026; appointment orders 11.12.2026 ko bheje jayenge.",
+    "Fee: notification, guidelines/application PDF ya application form me koi application fee amount ya payment instruction nahi likhi hai — koi fee mention nahi hai.",
+    "Upar ke saare facts NHM-TN careers page, Staff Nurse guidelines/application PDF (Notification No. DIPR/992/Display/2026) aur G.O.(Ms) No. 258 dated 11.09.2026 / G.O.(Ms) No. 427 dated 18.11.2026 (nhm.tn.gov.in) se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "General Nursing & Midwifery (GNM) me Diploma ya B.Sc. Nursing (recognised institution se).",
+    "Tamil Nadu Nurses and Midwives Council me registration notification date (20.11.2026) se pehle.",
+    "Tamil ka gyaan compulsory hai.",
+    "Age notification date (20.11.2026) ko 50 saal se zyada nahi.",
+    "District-resident weightage (25 marks) ke liye jis district me apply kar rahe hain, wahan ka resident hona chahiye."
+   ],
+   "fees": [
+    "Notification ya guidelines/application form me koi application fee mention nahi hai."
+   ],
+   "fees_short": "No fee mentioned",
+   "dos": [
+    "nhm.tn.gov.in se application form aur guidelines PDF download karke padhen (Notification No. DIPR/992/Display/2026).",
+    "Bhare hue form ke saath self-attested copies District Health Officer office ke Application Box me jama karen (Chennai ke liye City Health Officer), ya Post / Registered Post / Courier se bhejen.",
+    "Tamil Nadu Nurses and Midwives Council ka registration proof (20.11.2026 se pehle ka) aur district-residence proof lagayen (25 marks ka weightage milega).",
+    "4 दिसंबर 2026, 5:00 PM se pehle jama karen — late applications accept nahi hongi."
+   ],
+   "donts": [
+    "Online application link mat dhoondhen — ye recruitment OFFLINE ONLY hai.",
+    "Ye permanent government job hai aisa mat samjhen — ye purely contractual/temporary post hai, ₹21,000/month consolidated pay, permanent absorption nahi milega.",
+    "TN Nurses Council registration ke bina apply mat karen.",
+    "Galat office me form mat jama karen — apne district ki District Health Society me apply karen (Chennai ke liye City Health Officer)."
+   ],
+   "checklist": [
+    "GNM diploma ya B.Sc. Nursing certificate aur mark sheets (SSLC + HSC)",
+    "Tamil Nadu Nurses and Midwives Council registration certificate (20.11.2026 se pehle)",
+    "District residence proof",
+    "Recent passport-size photographs",
+    "Sabhi documents ki self-attested copies",
+    "Category certificate (Transgender / Ex-Serviceman / Destitute widow), agar applicable hai"
+   ],
+   "documents": [
+    "GNM / B.Sc. Nursing certificate aur mark sheets",
+    "SSLC aur HSC certificates",
+    "Tamil Nadu Nurses and Midwives Council registration certificate",
+    "District residence proof",
+    "Recent passport-size photographs",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "nhm.tn.gov.in par Staff Nurse guidelines/application PDF download karen (Notification No. DIPR/992/Display/2026).",
+    "Form bharen aur self-attested copies attach karen (GNM/B.Sc, TN Nurses Council registration, residence proof).",
+    "Form ko apne district ke District Health Officer office ke Application Box me jama karen (Chennai ke liye City Health Officer), ya Post/Registered Post/Courier se bhejen.",
+    "4 दिसंबर 2026, 5:00 PM se pehle jama karen.",
+    "Evaluation 05–09.12.2026; appointment orders 11.12.2026 ko bheje jayenge."
+   ],
+   "mistakes": [
+    "Online apply ka link dhoondhna (ye recruitment offline hai)",
+    "TN Nurses Council registration ke bina apply karna",
+    "District residence proof na lagana (25 marks ka weightage chhut jayega)",
+    "4 दिसंबर 5 PM ki last date miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "TN NHM Staff Nurse Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 1,695 posts — Directorate of Medical & Rural Health Services (DM&RHS) me 1,039 aur Directorate of Medical Education & Research (DME&R) me 656 — Tamil Nadu ke 38 districts me. Notification No. DIPR/992/Display/2026, 20 नवंबर 2026."
+    },
+    {
+     "q": "TN NHM Staff Nurse ke liye apply kaise karen aur last date kya hai?",
+     "a": "OFFLINE ONLY — nhm.tn.gov.in ya district website se form download karen, bharen, self-attested copies lagayen aur District Health Officer office ke Application Box me jama karen (Chennai ke liye City Health Officer), ya Post/Registered Post/Courier se bhejen. Last date 4 दिसंबर 2026, 5:00 PM."
+    },
+    {
+     "q": "TN NHM Staff Nurse ke liye qualification aur age kya hai?",
+     "a": "GNM diploma ya B.Sc. Nursing + Tamil Nadu Nurses and Midwives Council me registration (notification date 20.11.2026 se pehle); Tamil ka gyaan compulsory hai. Age 50 saal se zyada nahi (notification date ko)."
+    },
+    {
+     "q": "TN NHM Staff Nurse ki salary aur selection kya hai?",
+     "a": "Consolidated pay ₹21,000/month — ye purely contractual/temporary post hai, permanent absorption nahi milega. Selection weightage-based hai (kul 100 marks): SSLC 20, HSC 20, qualifying exam 30, district resident 25, Transgender/Ex-Serviceman/Destitute widow 5. Tie hone par bade umar wale candidate ko pehle rakha jayega."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "gsvm-medical-college-kanpur-faculty-2026",
+  "advt": "Letter No. ई०सी०-1/एन०डी०/2026",
+  "board_en": "Ganesh Shankar Vidyarthi Memorial Medical College, Kanpur (GSVM)",
+  "board_hi": "गणेश शंकर विद्यार्थी स्मारक मेडिकल कॉलेज, कानपुर (GSVM)",
+  "posts": 133,
+  "dates": {
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-04",
+   "fee_end": "2026-12-04",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": "Walk-in interview on 4 December 2026 (10:00 AM–4:00 PM)",
+   "exam_hi": "4 दिसंबर 2026 को वॉक-इन इंटरव्यू (सुबह 10:00–शाम 4:00)"
+  },
+  "links": {
+   "apply": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-286.pdf",
+   "notice": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-286.pdf",
+   "site": "https://gsvmmedicalcollege.com/"
+  },
+  "portal": "gsvmmedicalcollege.com",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "GSVM Medical College Kanpur Faculty Recruitment 2026 (Walk-in)",
+   "tagline": "133 faculty posts on contract — Professor 13 + Associate Professor 41 + Assistant Professor 79; walk-in interview on 4 December 2026, 10 AM–4 PM.",
+   "qual": "MD/MS or equivalent as per MCI Regulations 2022; age ≤50 / 64 / 68 (post-wise)",
+   "specs": [
+    "133 faculty posts on contract at G.S.V.M. Medical College, Kanpur — Professor 13, Associate Professor 41, Assistant Professor 79 — across 39 departments/specialties, per Letter No. ई०सी०-1/एन०डी०/2026 dated 1 December 2026 (Notice No. 286). The notice states the number of posts may increase or decrease.",
+    "WALK-IN INTERVIEW ONLY — there is no online application form. Candidates must appear in person at G.S.V.M. Medical College, Kanpur on 04-12-2026 between 10:00 AM and 4:00 PM with original documents. The 'last date' 4 December 2026 is the walk-in date, not an online deadline.",
+    "Qualification: as per the Medical Council of India, 'Minimum Qualification for Teachers in Medical Institutions Regulations, 2022' (Note 1 of the notice). The notice does not list MD/MS separately for each post.",
+    "Age — maximum age on 1 July of the appointment year: Assistant Professor 50 years, Associate Professor 64 years, Professor 68 years. Retired teachers may be appointed on contract up to age 70.",
+    "Pay (fixed, contractual, per month): Professor Rs. 2,20,000; Associate Professor Rs. 1,60,000; Assistant Professor Rs. 1,20,000; Lecturer (प्रवक्ता) Rs. 75,000.",
+    "Contract: 1 year, extendable after satisfactory service if no regular appointee is available. No pension benefits or bonus for the contract period.",
+    "Fee: no application fee is mentioned in the 2-page notice — do not pay any fee for this recruitment.",
+    "All facts above are from Notice No. 286 (Letter No. ई०सी०-1/एन०डी०/2026, 01.12.2026) on the GSVM notice board (gsvmmedicalcollege.com)."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Qualification as per MCI 'Minimum Qualification for Teachers in Medical Institutions Regulations, 2022' for the post applied for (Professor / Associate Professor / Assistant Professor).",
+    "Maximum age on 1 July of the appointment year: Assistant Professor 50 years; Associate Professor 64 years; Professor 68 years (retired teachers up to 70 years on contract).",
+    "Must appear in person for the walk-in interview on 4 December 2026 with original documents."
+   ],
+   "fees": [
+    "No application fee is mentioned in the notice."
+   ],
+   "fees_short": "No fee mentioned",
+   "dos": [
+    "Read Notice No. 286 (Letter No. ई०सी०-1/एन०डी०/2026) on gsvmmedicalcollege.com and check the post and department table (39 departments) before going.",
+    "Appear in person at G.S.V.M. Medical College, Kanpur on 4 December 2026 between 10:00 AM and 4:00 PM with all original documents and their copies.",
+    "Carry the filled application form in the format given in the notice, if any, along with qualification, experience and age proof.",
+    "Check the MCI Regulations 2022 qualification for your post — the notice refers to it for all posts."
+   ],
+   "donts": [
+    "Do not look for an online application form — this recruitment is a WALK-IN INTERVIEW ONLY.",
+    "Do not go without original documents — verification happens at the interview.",
+    "Do not pay any fee to anyone — no application fee is mentioned in the notice.",
+    "Do not assume this is a permanent appointment — it is a 1-year contract with no pension benefits or bonus."
+   ],
+   "checklist": [
+    "Filled application form (as per the notice format)",
+    "Original degree certificates (MD/MS or equivalent) and mark sheets",
+    "MCI/NMC registration certificate",
+    "Experience certificates (post-wise)",
+    "Age proof",
+    "Recent passport-size photographs",
+    "Photocopies of all documents"
+   ],
+   "documents": [
+    "Degree certificates (MD/MS or equivalent) and mark sheets",
+    "MCI/NMC registration certificate",
+    "Experience certificates",
+    "Age proof",
+    "Recent passport-size photographs"
+   ],
+   "steps": [
+    "gsvmmedicalcollege.com par Notice No. 286 (01.12.2026) padhen — 133 posts, 39 departments.",
+    "Apna post aur department check karen (Professor 13 / Associate Professor 41 / Assistant Professor 79).",
+    "Application form bharen aur original documents taiyar rakhen.",
+    "4 December 2026 ko subah 10:00–sham 4:00 ke beech G.S.V.M. Medical College, Kanpur me walk-in interview ke liye hazir hon."
+   ],
+   "mistakes": [
+    "Online form dhoondhna (ye sirf walk-in hai)",
+    "Original documents ke bina interview me jana",
+    "4 December ki walk-in date ko miss karna",
+    "Ye permanent job samajhna (1 saal ka contract hai)"
+   ],
+   "extra_faq": [
+    {
+     "q": "GSVM Medical College Kanpur Faculty Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 133 posts — Professor 13, Associate Professor 41, Assistant Professor 79 — 39 departments/specialties me. Letter No. ई०सी०-1/एन०डी०/2026 (Notice No. 286), 1 दिसंबर 2026."
+    },
+    {
+     "q": "GSVM Kanpur Faculty ke liye apply kaise karen?",
+     "a": "Online apply NAHI hai — sirf WALK-IN INTERVIEW hai. 4 दिसंबर 2026 ko subah 10:00 se sham 4:00 ke beech G.S.V.M. Medical College, Kanpur me original documents ke saath hazir hona hai. Koi application fee notice me nahi likhi hai."
+    },
+    {
+     "q": "GSVM Kanpur Faculty ke liye qualification aur age kya hai?",
+     "a": "Qualification MCI ke 'Minimum Qualification for Teachers in Medical Institutions Regulations, 2022' ke anusaar hai. Age (appointment year ke 1 July ko): Assistant Professor 50, Associate Professor 64, Professor 68 saal; retired teachers 70 saal tak contract par lag sakte hain."
+    },
+    {
+     "q": "GSVM Kanpur Faculty ki salary aur contract kya hai?",
+     "a": "Fixed contractual pay per month: Professor ₹2,20,000, Associate Professor ₹1,60,000, Assistant Professor ₹1,20,000, Lecturer ₹75,000. Contract 1 saal ka hai, satisfactory service par extend ho sakta hai; contract period me pension ya bonus nahi milega."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "GSVM मेडिकल कॉलेज कानपुर फैकल्टी भर्ती 2026 (वॉक-इन)",
+   "tagline": "133 फैकल्टी posts — contract पर; प्रोफेसर 13 + एसोसिएट प्रोफेसर 41 + असिस्टेंट प्रोफेसर 79; 4 दिसंबर 2026 को वॉक-इन इंटरव्यू, सुबह 10–शाम 4।",
+   "qual": "MD/MS ya equivalent (MCI Regulations 2022 ke anusaar); age ≤50 / 64 / 68 (post-wise)",
+   "specs": [
+    "133 faculty posts — G.S.V.M. Medical College, Kanpur me contract par: प्रोफेसर 13, एसोसिएट प्रोफेसर 41, असिस्टेंट प्रोफेसर 79 — 39 departments/specialties me, Letter No. ई०सी०-1/एन०डी०/2026 (Notice No. 286) dated 1 दिसंबर 2026 ke tahat. Notice me likha hai ki posts ki sankhya badh ya ghat sakti hai.",
+    "SIRF WALK-IN INTERVIEW — koi online application form nahi hai. Candidates ko 04-12-2026 ko subah 10:00 se sham 4:00 ke beech G.S.V.M. Medical College, Kanpur me original documents ke saath hazir hona hai. 'Last date' 4 दिसंबर 2026 walk-in ki date hai, online deadline nahi.",
+    "Qualification: Medical Council of India ke 'Minimum Qualification for Teachers in Medical Institutions Regulations, 2022' ke anusaar (notice ki Note 1). Notice me har post ke liye MD/MS alag se nahi likha hai.",
+    "Age — appointment year ke 1 July ko maximum age: असिस्टेंट प्रोफेसर 50 saal, एसोसिएट प्रोफेसर 64 saal, प्रोफेसर 68 saal. Retired teachers 70 saal tak contract par lag sakte hain.",
+    "Pay (fixed, contractual, per month): प्रोफेसर ₹2,20,000; एसोसिएट प्रोफेसर ₹1,60,000; असिस्टेंट प्रोफेसर ₹1,20,000; प्रवक्ता (Lecturer) ₹75,000.",
+    "Contract: 1 saal, satisfactory service par extend ho sakta hai agar regular appointee na ho. Contract period me pension ya bonus nahi milega.",
+    "Fee: 2-page notice me koi application fee nahi likhi hai — is recruitment ke liye koi fee mat den.",
+    "Upar ke saare facts Notice No. 286 (Letter No. ई०सी०-1/एन०डी०/2026, 01.12.2026) — GSVM notice board (gsvmmedicalcollege.com) se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Qualification MCI ke 'Minimum Qualification for Teachers in Medical Institutions Regulations, 2022' ke anusaar (Professor / Associate Professor / Assistant Professor, post-wise).",
+    "Maximum age appointment year ke 1 July ko: असिस्टेंट प्रोफेसर 50 saal; एसोसिएट प्रोफेसर 64 saal; प्रोफेसर 68 saal (retired teachers 70 saal tak contract par).",
+    "Walk-in interview ke liye 4 दिसंबर 2026 ko original documents ke saath hazir hona chahiye."
+   ],
+   "fees": [
+    "Notice me koi application fee nahi likhi hai."
+   ],
+   "fees_short": "No fee mentioned",
+   "dos": [
+    "gsvmmedicalcollege.com par Notice No. 286 (Letter No. ई०सी०-1/एन०डी०/2026) padhen aur post aur department table (39 departments) check karen.",
+    "4 दिसंबर 2026 ko subah 10:00 se sham 4:00 ke beech G.S.V.M. Medical College, Kanpur me saare original documents aur unki copies ke saath hazir hon.",
+    "Notice me diye format me bhara hua application form (agar ho), qualification, experience aur age proof saath le jayen.",
+    "Apne post ki MCI Regulations 2022 qualification check karen — notice saare posts ke liye usi par depend karta hai."
+   ],
+   "donts": [
+    "Online application form mat dhoondhen — ye recruitment sirf WALK-IN INTERVIEW hai.",
+    "Original documents ke bina mat jayen — interview par verification hoti hai.",
+    "Kisi ko koi fee mat den — notice me koi application fee nahi likhi hai.",
+    "Ye permanent appointment hai aisa mat samjhen — ye 1 saal ka contract hai, pension ya bonus nahi milega."
+   ],
+   "checklist": [
+    "Bhara hua application form (notice ke format me)",
+    "Original degree certificates (MD/MS ya equivalent) aur mark sheets",
+    "MCI/NMC registration certificate",
+    "Experience certificates (post-wise)",
+    "Age proof",
+    "Recent passport-size photographs",
+    "Sabhi documents ki photocopies"
+   ],
+   "documents": [
+    "Degree certificates (MD/MS ya equivalent) aur mark sheets",
+    "MCI/NMC registration certificate",
+    "Experience certificates",
+    "Age proof",
+    "Recent passport-size photographs"
+   ],
+   "steps": [
+    "gsvmmedicalcollege.com par Notice No. 286 (01.12.2026) padhen — 133 posts, 39 departments.",
+    "Apna post aur department check karen (Professor 13 / Associate Professor 41 / Assistant Professor 79).",
+    "Application form bharen aur original documents taiyar rakhen.",
+    "4 दिसंबर 2026 ko subah 10:00–sham 4:00 ke beech G.S.V.M. Medical College, Kanpur me walk-in interview ke liye hazir hon."
+   ],
+   "mistakes": [
+    "Online form dhoondhna (ye sirf walk-in hai)",
+    "Original documents ke bina interview me jana",
+    "4 दिसंबर ki walk-in date ko miss karna",
+    "Ye permanent job samajhna (1 saal ka contract hai)"
+   ],
+   "extra_faq": [
+    {
+     "q": "GSVM Medical College Kanpur Faculty Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 133 posts — Professor 13, Associate Professor 41, Assistant Professor 79 — 39 departments/specialties me. Letter No. ई०सी०-1/एन०डी०/2026 (Notice No. 286), 1 दिसंबर 2026."
+    },
+    {
+     "q": "GSVM Kanpur Faculty ke liye apply kaise karen?",
+     "a": "Online apply NAHI hai — sirf WALK-IN INTERVIEW hai. 4 दिसंबर 2026 ko subah 10:00 se sham 4:00 ke beech G.S.V.M. Medical College, Kanpur me original documents ke saath hazir hona hai. Koi application fee notice me nahi likhi hai."
+    },
+    {
+     "q": "GSVM Kanpur Faculty ke liye qualification aur age kya hai?",
+     "a": "Qualification MCI ke 'Minimum Qualification for Teachers in Medical Institutions Regulations, 2022' ke anusaar hai. Age (appointment year ke 1 July ko): Assistant Professor 50, Associate Professor 64, Professor 68 saal; retired teachers 70 saal tak contract par lag sakte hain."
+    },
+    {
+     "q": "GSVM Kanpur Faculty ki salary aur contract kya hai?",
+     "a": "Fixed contractual pay per month: Professor ₹2,20,000, Associate Professor ₹1,60,000, Assistant Professor ₹1,20,000, Lecturer ₹75,000. Contract 1 saal ka hai, satisfactory service par extend ho sakta hai; contract period me pension ya bonus nahi milega."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "esic-joka-junior-resident-tutor-2026",
+  "advt": "Advertisement No. 10 of 2026",
+  "board_en": "ESIC Medical College & Hospital, Joka, Kolkata",
+  "board_hi": "ईएसआईसी मेडिकल कॉलेज और अस्पताल, जोका, कोलकाता",
+  "posts": 58,
+  "dates": {
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-06",
+   "fee_end": "2026-12-06",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": "Interview on 11 December 2026 (reporting 9:30 AM)",
+   "exam_hi": "11 दिसंबर 2026 को इंटरव्यू (रिपोर्टिंग सुबह 9:30)"
+  },
+  "links": {
+   "apply": "https://forms.gle/PMzcWQvFnNTE4KxPA",
+   "notice": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Junior_Residents_at_ESIC_Joka_1796103619.pdf",
+   "site": "https://esic.gov.in/"
+  },
+  "portal": "esic.gov.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "ESIC Joka Junior Resident & Tutor/Demonstrator Recruitment 2026",
+   "tagline": "58 posts — Junior Resident 39 + Tutor/Demonstrator 19; apply via Google Form by 6 December 2026; interview 11 December 2026; 1-year contract.",
+   "qual": "MBBS + internship + MCI/NMC/WBMC registration (JR/Tutor); M.Sc + PhD (non-medical Demonstrator); age 35",
+   "specs": [
+    "58 posts at ESIC Medical College & Hospital, Joka, Kolkata — Junior Resident 39 and Tutor/Demonstrator 19 — under Advertisement No. 10 of 2026 (File No. 412(Dean-Joka).A.12/16/JuniorResident/2023/Rec.Cell/Vol.II), published on esic.gov.in on 1 December 2026. Category totals: UR 26, EWS 05, OBC 15, SC 08, ST 04. Vacancies are indicative and may vary.",
+    "Department-wise (Junior Resident / Tutor-Demonstrator): General Surgery 6/0, General Medicine 7/0, ICU 13/0, Obstetrics & Gynaecology 4/0, Paediatrics 3/0, Orthopedics 2/0, Psychiatry 1/0, Dermatology 1/0, ENT 1/0, Ophthalmology 1/0, Anatomy 0/2, Biochemistry 0/2, Microbiology 0/3, Pharmacology 0/3, Physiology 0/3, Pathology 0/3, Community Medicine 0/1, Forensic Medicine & Toxicology 0/2.",
+    "These posts are PURELY TEMPORARY on a contractual basis for 1 year, or till the joining of a Regular Medical Officer / Bonded Junior Resident, whichever is earlier.",
+    "Eligibility: Junior Resident / Tutor — (i) a recognised MBBS degree under the Indian Medical Council Act, 1956, (ii) completion of compulsory rotating internship, (iii) registration with MCI/NMC/West Bengal Medical Council. Demonstrator (non-medical, in Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology) — M.Sc in a medical subject + PhD in that subject through a regular, in-campus course, up to 30% of the posts in the department, per the NMC TEQ Gazette Notification, June 2025.",
+    "Age: 35 years as on the date of advertisement; relaxation as per Government of India rules.",
+    "Pay: the remuneration table in the notice lists Junior Resident at Rs. 1,24,542/- consolidated per month. A separate Tutor/Demonstrator pay figure is NOT stated in that table. Non-Medical Officers, if selected, are not entitled to Non-Practicing Allowance (NPA).",
+    "Fee: Rs. 500 for all other categories; NIL for SC/ST, Regular ESIC Candidates, Female Candidates and Ex-Servicemen — by Demand Draft in favour of 'ESI Fund Account No. I', payable at Kolkata.",
+    "How to apply — ONLINE ONLY through the designated Google Form in the notice: https://forms.gle/PMzcWQvFnNTE4KxPA (note: 'PMzc' with ONE 'z' after 'PM' — the form is titled 'Application for Appointment of Junior Residents in ESICMCH Joka Dec 2026'). Last date 6 December 2026 up to 23:59 hours.",
+    "Dates: last date to apply 06.12.2026 (23:59); provisional eligible list 09.12.2026; interview 11.12.2026 (reporting 9:30 AM).",
+    "All facts above are from Advertisement No. 10 of 2026 (esic.gov.in) and the live Google Form."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Junior Resident / Tutor: a recognised MBBS degree under the Indian Medical Council Act, 1956; completion of compulsory rotating internship; registration with MCI/NMC/West Bengal Medical Council.",
+    "Demonstrator (non-medical): M.Sc in a medical subject + PhD in that subject through a regular, in-campus course (Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology only).",
+    "Age 35 years as on the date of advertisement; relaxation as per Government of India rules.",
+    "Foreign medical graduates must have the required screening / registration as per the notice."
+   ],
+   "fees": [
+    "Rs. 500 for all other categories, by Demand Draft in favour of 'ESI Fund Account No. I', payable at Kolkata.",
+    "NIL for SC/ST, Regular ESIC Candidates, Female Candidates and Ex-Servicemen."
+   ],
+   "fees_short": "₹500 · exempt (SC/ST/Female/Ex-SM)",
+   "dos": [
+    "Read Advertisement No. 10 of 2026 on esic.gov.in and check the department-wise and category-wise vacancy table before applying.",
+    "Apply ONLY through the designated Google Form — https://forms.gle/PMzcWQvFnNTE4KxPA — and check the form title ('Application for Appointment of Junior Residents in ESICMCH Joka Dec 2026').",
+    "Pay the fee of Rs. 500 by Demand Draft (if applicable) and keep the DD details ready for the form.",
+    "Keep the MBBS degree, internship completion and MCI/NMC/WBMC registration certificates ready; report for the interview on 11 December 2026 at 9:30 AM if shortlisted."
+   ],
+   "donts": [
+    "Do not apply on the ESIC website or by post — applications are accepted ONLY through the designated Google Form.",
+    "Do not use a wrong form link — the correct link is https://forms.gle/PMzcWQvFnNTE4KxPA ('PMzc', one 'z' after 'PM').",
+    "Do not miss the 6 December 2026 (23:59) deadline.",
+    "Do not assume this is a permanent appointment — it is a 1-year contractual engagement, purely temporary."
+   ],
+   "checklist": [
+    "MBBS degree certificate and mark sheets",
+    "Compulsory rotating internship completion certificate",
+    "MCI/NMC/West Bengal Medical Council registration certificate",
+    "Demand Draft of Rs. 500 (if applicable), in favour of 'ESI Fund Account No. I', payable at Kolkata",
+    "Recent passport-size photograph and signature (as per the Google Form)",
+    "Category certificate, if applicable"
+   ],
+   "documents": [
+    "MBBS degree certificate and mark sheets",
+    "Internship completion certificate",
+    "MCI/NMC/West Bengal Medical Council registration certificate",
+    "Demand Draft (if applicable)",
+    "Recent passport-size photograph and signature",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "esic.gov.in par Advertisement No. 10 of 2026 padhen — 58 posts, last date 6 December 2026.",
+    "Google Form https://forms.gle/PMzcWQvFnNTE4KxPA kholen (title check karen: 'Application for Appointment of Junior Residents in ESICMCH Joka Dec 2026').",
+    "Form bharen, documents upload karen aur DD details (agar applicable) den.",
+    "6 December 2026 (11:59 PM) se pehle submit karen.",
+    "Provisional eligible list 09.12.2026 ko check karen; interview 11.12.2026, reporting 9:30 AM."
+   ],
+   "mistakes": [
+    "Galat Google Form link use karna",
+    "ESIC website ya post se apply karna (sirf Google Form chalta hai)",
+    "6 December ki last date miss karna",
+    "Ye permanent job samajhna (1 saal ka contract hai)"
+   ],
+   "extra_faq": [
+    {
+     "q": "ESIC Joka Junior Resident & Tutor Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 58 posts — Junior Resident 39 + Tutor/Demonstrator 19. Category: UR 26, EWS 05, OBC 15, SC 08, ST 04. Advertisement No. 10 of 2026 (ESIC Medical College & Hospital, Joka, Kolkata). Vacancies indicative hain aur badal sakti hain."
+    },
+    {
+     "q": "ESIC Joka Junior Resident ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — designated Google Form https://forms.gle/PMzcWQvFnNTE4KxPA se (note: 'PMzc' — 'PM' ke baad ek 'z'). Last date 6 दिसंबर 2026, 11:59 PM. Provisional eligible list 9 दिसंबर 2026, interview 11 दिसंबर 2026 (reporting 9:30 AM)."
+    },
+    {
+     "q": "ESIC Joka Junior Resident ke liye qualification aur age kya hai?",
+     "a": "MBBS degree (Indian Medical Council Act, 1956 ke tahat recognised) + compulsory rotating internship + MCI/NMC/West Bengal Medical Council me registration. Non-medical Demonstrator (Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology) ke liye M.Sc + PhD. Age advertisement date ko 35 saal; relaxation Govt. of India rules ke anusaar."
+    },
+    {
+     "q": "ESIC Joka Junior Resident ki salary aur fee kya hai?",
+     "a": "Junior Resident ki consolidated pay ₹1,24,542/month hai (Tutor/Demonstrator ki alag pay notice ki remuneration table me nahi di gayi). Fee ₹500 (DD se, 'ESI Fund Account No. I' ke naam, Kolkata payable); SC/ST, Regular ESIC Candidates, Female Candidates aur Ex-Servicemen ke liye NIL. Ye 1 saal ka purely temporary contract hai."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "ESIC जोका जूनियर रेजिडेंट और ट्यूटर/डेमॉन्स्ट्रेटर भर्ती 2026",
+   "tagline": "58 posts — जूनियर रेजिडेंट 39 + ट्यूटर/डेमॉन्स्ट्रेटर 19; 6 दिसंबर 2026 तक Google Form से apply; 11 दिसंबर 2026 को इंटरव्यू; 1 साल का contract।",
+   "qual": "MBBS + internship + MCI/NMC/WBMC registration (JR/Tutor); M.Sc + PhD (non-medical Demonstrator); age 35",
+   "specs": [
+    "58 posts — ESIC Medical College & Hospital, Joka, Kolkata me: जूनियर रेजिडेंट 39 aur ट्यूटर/डेमॉन्स्ट्रेटर 19 — Advertisement No. 10 of 2026 (File No. 412(Dean-Joka).A.12/16/JuniorResident/2023/Rec.Cell/Vol.II) ke tahat, 1 दिसंबर 2026 ko esic.gov.in par publish hua. Category totals: UR 26, EWS 05, OBC 15, SC 08, ST 04. Vacancies indicative hain aur badal sakti hain.",
+    "Department-wise (Junior Resident / Tutor-Demonstrator): General Surgery 6/0, General Medicine 7/0, ICU 13/0, Obstetrics & Gynaecology 4/0, Paediatrics 3/0, Orthopedics 2/0, Psychiatry 1/0, Dermatology 1/0, ENT 1/0, Ophthalmology 1/0, Anatomy 0/2, Biochemistry 0/2, Microbiology 0/3, Pharmacology 0/3, Physiology 0/3, Pathology 0/3, Community Medicine 0/1, Forensic Medicine & Toxicology 0/2.",
+    "Ye posts PURELY TEMPORARY hain — 1 saal ke contract par, ya Regular Medical Officer / Bonded Junior Resident ke join karne tak, jo bhi pehle ho.",
+    "Eligibility: जूनियर रेजिडेंट / ट्यूटर — (i) Indian Medical Council Act, 1956 ke tahat recognised MBBS degree, (ii) compulsory rotating internship complete, (iii) MCI/NMC/West Bengal Medical Council me registration. Demonstrator (non-medical, Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology me) — medical subject me M.Sc + usi subject me PhD (regular, in-campus course se), department ki posts ke 30% tak, NMC TEQ Gazette Notification, June 2025 ke anusaar.",
+    "Age: advertisement date ko 35 saal; relaxation Government of India rules ke anusaar.",
+    "Pay: notice ki remuneration table me जूनियर रेजिडेंट ki consolidated pay ₹1,24,542/- per month di gayi hai. Tutor/Demonstrator ki alag pay figure us table me NAHI di gayi. Non-Medical Officers ko select hone par Non-Practicing Allowance (NPA) nahi milega.",
+    "Fee: baaki saari categories ke liye ₹500; SC/ST, Regular ESIC Candidates, Female Candidates aur Ex-Servicemen ke liye NIL — Demand Draft se, 'ESI Fund Account No. I' ke naam, Kolkata payable.",
+    "Apply kaise karen — ONLINE ONLY, notice me diye designated Google Form se: https://forms.gle/PMzcWQvFnNTE4KxPA (note: 'PMzc' — 'PM' ke baad ek 'z' — form ka title hai 'Application for Appointment of Junior Residents in ESICMCH Joka Dec 2026'). Last date 6 दिसंबर 2026, 11:59 PM.",
+    "Dates: apply ki last date 06.12.2026 (23:59); provisional eligible list 09.12.2026; interview 11.12.2026 (reporting 9:30 AM).",
+    "Upar ke saare facts Advertisement No. 10 of 2026 (esic.gov.in) aur live Google Form se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "जूनियर रेजिडेंट / ट्यूटर: Indian Medical Council Act, 1956 ke tahat recognised MBBS degree; compulsory rotating internship complete; MCI/NMC/West Bengal Medical Council me registration.",
+    "Demonstrator (non-medical): medical subject me M.Sc + usi subject me PhD (regular, in-campus course se) — sirf Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology me.",
+    "Age advertisement date ko 35 saal; relaxation Government of India rules ke anusaar.",
+    "Foreign medical graduates ko notice ke anusaar screening / registration chahiye."
+   ],
+   "fees": [
+    "Baaki saari categories ke liye ₹500, Demand Draft se, 'ESI Fund Account No. I' ke naam, Kolkata payable.",
+    "SC/ST, Regular ESIC Candidates, Female Candidates aur Ex-Servicemen ke liye NIL."
+   ],
+   "fees_short": "₹500 · exempt (SC/ST/Female/Ex-SM)",
+   "dos": [
+    "esic.gov.in par Advertisement No. 10 of 2026 padhen aur department-wise aur category-wise vacancy table check karen.",
+    "Sirf designated Google Form se apply karen — https://forms.gle/PMzcWQvFnNTE4KxPA — aur form ka title check karen ('Application for Appointment of Junior Residents in ESICMCH Joka Dec 2026').",
+    "Fee ₹500 Demand Draft se pay karen (agar applicable hai) aur DD details form ke liye ready rakhen.",
+    "MBBS degree, internship completion aur MCI/NMC/WBMC registration certificates ready rakhen; shortlist hone par 11 दिसंबर 2026 ko 9:30 AM interview ke liye report karen."
+   ],
+   "donts": [
+    "ESIC website ya post se apply mat karen — applications sirf designated Google Form se accept hoti hain.",
+    "Galat form link use mat karen — sahi link https://forms.gle/PMzcWQvFnNTE4KxPA hai ('PMzc', 'PM' ke baad ek 'z').",
+    "6 दिसंबर 2026 (11:59 PM) ki deadline miss mat karen.",
+    "Ye permanent appointment hai aisa mat samjhen — ye 1 saal ka purely temporary contract hai."
+   ],
+   "checklist": [
+    "MBBS degree certificate aur mark sheets",
+    "Compulsory rotating internship completion certificate",
+    "MCI/NMC/West Bengal Medical Council registration certificate",
+    "₹500 ka Demand Draft (agar applicable hai), 'ESI Fund Account No. I' ke naam, Kolkata payable",
+    "Recent passport-size photograph aur signature (Google Form ke anusaar)",
+    "Category certificate, agar applicable hai"
+   ],
+   "documents": [
+    "MBBS degree certificate aur mark sheets",
+    "Internship completion certificate",
+    "MCI/NMC/West Bengal Medical Council registration certificate",
+    "Demand Draft (agar applicable hai)",
+    "Recent passport-size photograph aur signature",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "esic.gov.in par Advertisement No. 10 of 2026 padhen — 58 posts, last date 6 दिसंबर 2026.",
+    "Google Form https://forms.gle/PMzcWQvFnNTE4KxPA kholen (title check karen: 'Application for Appointment of Junior Residents in ESICMCH Joka Dec 2026').",
+    "Form bharen, documents upload karen aur DD details (agar applicable) den.",
+    "6 दिसंबर 2026 (11:59 PM) se pehle submit karen.",
+    "Provisional eligible list 09.12.2026 ko check karen; interview 11.12.2026, reporting 9:30 AM."
+   ],
+   "mistakes": [
+    "Galat Google Form link use karna",
+    "ESIC website ya post se apply karna (sirf Google Form chalta hai)",
+    "6 दिसंबर ki last date miss karna",
+    "Ye permanent job samajhna (1 saal ka contract hai)"
+   ],
+   "extra_faq": [
+    {
+     "q": "ESIC Joka Junior Resident & Tutor Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 58 posts — Junior Resident 39 + Tutor/Demonstrator 19. Category: UR 26, EWS 05, OBC 15, SC 08, ST 04. Advertisement No. 10 of 2026 (ESIC Medical College & Hospital, Joka, Kolkata). Vacancies indicative hain aur badal sakti hain."
+    },
+    {
+     "q": "ESIC Joka Junior Resident ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — designated Google Form https://forms.gle/PMzcWQvFnNTE4KxPA se (note: 'PMzc' — 'PM' ke baad ek 'z'). Last date 6 दिसंबर 2026, 11:59 PM. Provisional eligible list 9 दिसंबर 2026, interview 11 दिसंबर 2026 (reporting 9:30 AM)."
+    },
+    {
+     "q": "ESIC Joka Junior Resident ke liye qualification aur age kya hai?",
+     "a": "MBBS degree (Indian Medical Council Act, 1956 ke tahat recognised) + compulsory rotating internship + MCI/NMC/West Bengal Medical Council me registration. Non-medical Demonstrator (Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology) ke liye M.Sc + PhD. Age advertisement date ko 35 saal; relaxation Govt. of India rules ke anusaar."
+    },
+    {
+     "q": "ESIC Joka Junior Resident ki salary aur fee kya hai?",
+     "a": "Junior Resident ki consolidated pay ₹1,24,542/month hai (Tutor/Demonstrator ki alag pay notice ki remuneration table me nahi di gayi). Fee ₹500 (DD se, 'ESI Fund Account No. I' ke naam, Kolkata payable); SC/ST, Regular ESIC Candidates, Female Candidates aur Ex-Servicemen ke liye NIL. Ye 1 saal ka purely temporary contract hai."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "cmho-raigarh-nhm-recruitment-2026",
+  "advt": "क्रमांक /एन.एच.एम./एच.आर./2026/33222",
+  "board_en": "Office of the Chief Medical & Health Officer, Raigarh (Chhattisgarh)",
+  "board_hi": "मुख्य चिकित्सा एवं स्वास्थ्य अधिकारी कार्यालय, रायगढ़ (छत्तीसगढ़)",
+  "posts": 176,
+  "dates": {
+   "apply_start": "2026-11-24",
+   "apply_end": "2026-12-08",
+   "fee_end": "2026-12-08",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://govthealth.cg.gov.in/recraigarh2026/",
+   "notice": "https://cdn.s3waas.gov.in/s351d92be1c60d1db1d2e5e7a07da55b26/uploads/2026/11/17954284902869.pdf",
+   "site": "https://raigarh.gov.in/"
+  },
+  "portal": "govthealth.cg.gov.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "CMHO Raigarh NHM Recruitment 2026",
+   "tagline": "176 posts across 45 roles — CHO 62, MO-AYUSH, Nursing Officer, Staff Nurse, Pharmacist, Lab Technician & more; apply online 24 November–8 December 2026; NHM contract.",
+   "qual": "Post-wise (MBBS/BHMS/BAMS/BUMS/B.Sc Nursing/GNM/DMLT/BMLT/10+2 etc.); age 18–70 (medical) / 18–64 (managerial)",
+   "specs": [
+    "176 posts across 45 roles under the National Health Mission, Raigarh (Chhattisgarh) — per the vacancy table in Advertisement No. /एन.एच.एम./एच.आर./2026/33222 dated 23/11/2026 (Office of the Chief Medical & Health Officer, Raigarh). Note: the PDF table totals 176 posts (49 + 106 + 21 across its pages) in 45 roles; the figure of 180 posts seen on aggregator sites does not appear in the official PDF.",
+    "Key posts: Community Health Officer (CHO) 62 (Rs. 16,500/month); MO-AYUSH (NHM) 1, MO-AYUSH-Male 5, MO-AYUSH-Female 2 (Rs. 25,000 each); Nursing Officer (NHM) 2 and Nursing Officer (NUHM) 1 (Rs. 16,500); Staff Nurse-SNCU 11 and Staff Nurse-NBSU 5 (Rs. 16,000); 2nd ANM 3 and ANM (RBSK) 3 (Rs. 12,000); Pharmacist (RBSK) 6 and Pharmacist (NUHM) 1 (Rs. 16,500); Laboratory Technicians (NHM) 2, (BPHU) 9, (RBSK) 3, (DPHL) 4 (Rs. 14,000); Sr. Laboratory Technician 2 (Rs. 21,000); Lab Assistant (DPHL) 2 (Rs. 12,000). Other posts include Dental Surgeon (NHM and NUHM, 1 each, Rs. 27,500), Block Programme Manager 1 (Rs. 26,000), Counsellor 6, Physiotherapist 4, Radiographer 1, OT Technician 1, and support posts (Attendant, Cleaner, Cook, AAYA BAI, Class-IV, etc., Rs. 8,800–Rs. 12,000).",
+    "These posts are PURELY CONTRACTUAL under the NHM Chhattisgarh Human Resource Policy 2018 and amended rules — consolidated honorarium per month, no other allowance.",
+    "Eligibility is given post-wise in the table of the notice — CHO: B.Sc Nursing with Certificate in Community Health Integrated Course (or Post Basic B.Sc Nursing Certificate in Community Health); MO-AYUSH: BHMS/BAMS/BUMS; Nursing Officer: B.Sc Nursing or GNM with live Chhattisgarh Nursing Council registration; Staff Nurse: as per the notice; Lab Technicians: D.M.L.T. or B.M.L.T.",
+    "Age: minimum 18 years; maximum 70 years for medical posts and 64 years for managerial posts, calculated as on 01 January 2026.",
+    "Fee (Note 22 of the advertisement, by QR code in the advertisement; Transaction ID + receipt PDF to be uploaded): for posts with honorarium up to Rs. 25,000 — Divyang/SC/ST/Female Rs. 100, OBC Rs. 200, Unreserved Rs. 300; for posts with honorarium above Rs. 25,000 — Divyang/SC/ST/Female Rs. 200, OBC Rs. 300, Unreserved Rs. 400. Separate application and separate fee for each post.",
+    "How to apply: ONLINE ONLY at https://govthealth.cg.gov.in/recraigarh2026/ — registration and application window 24 November 2026 (10:00 AM) to 8 December 2026 (6:00 PM).",
+    "Selection: written examination / computer-based test / clinical skill-based test; candidates must score at least 40% (Note 27.2 for CHO and the shortlisting table on page 6 of the PDF).",
+    "All facts above are from Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026) and the live portal govthealth.cg.gov.in/recraigarh2026/."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Post-wise qualification as in the notice table: CHO — B.Sc Nursing with Certificate in Community Health Integrated Course (or Post Basic B.Sc Nursing Certificate in Community Health); MO-AYUSH — BHMS/BAMS/BUMS; Nursing Officer — B.Sc Nursing or GNM with live Chhattisgarh Nursing Council registration; Lab Technicians — D.M.L.T. or B.M.L.T.; other posts as per the notice.",
+    "Age: minimum 18 years; maximum 70 years for medical posts and 64 years for managerial posts, as on 01 January 2026.",
+    "A separate application (and separate fee) is required for each post."
+   ],
+   "fees": [
+    "By QR code in the advertisement (upload Transaction ID + receipt PDF): for posts with honorarium up to Rs. 25,000 — Divyang/SC/ST/Female Rs. 100, OBC Rs. 200, Unreserved Rs. 300.",
+    "For posts with honorarium above Rs. 25,000 — Divyang/SC/ST/Female Rs. 200, OBC Rs. 300, Unreserved Rs. 400.",
+    "Separate application and separate fee for each post."
+   ],
+   "fees_short": "₹100–₹400 (post-wise)",
+   "dos": [
+    "Read Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026) on raigarh.gov.in and check the post-wise qualification, honorarium and fee for the post you apply for.",
+    "Apply ONLY on the portal https://govthealth.cg.gov.in/recraigarh2026/ — the window is 24 November 2026 (10:00 AM) to 8 December 2026 (6:00 PM).",
+    "Pay the fee by the QR code given in the advertisement and upload the Transaction ID + receipt PDF with the application.",
+    "File a separate application (and separate fee) for each post you apply for."
+   ],
+   "donts": [
+    "Do not apply on any other website — the official portal is govthealth.cg.gov.in/recraigarh2026/.",
+    "Do not assume this is a permanent government job — it is purely contractual under NHM, with consolidated honorarium and no other allowance.",
+    "Do not apply for a post whose qualification you do not hold — the notice gives the qualification for each of the 45 roles.",
+    "Do not miss the 8 December 2026 (6:00 PM) deadline."
+   ],
+   "checklist": [
+    "Post-wise qualification certificate (B.Sc Nursing / GNM / BHMS / BAMS / BUMS / DMLT / BMLT / 10+2, as applicable)",
+    "Chhattisgarh Nursing Council registration (for Nursing Officer / Staff Nurse posts), if applicable",
+    "Fee payment receipt (QR code payment: Transaction ID + receipt PDF)",
+    "Recent passport-size photograph and signature (as per the portal)",
+    "Age proof and domicile proof",
+    "Category certificate, if applicable"
+   ],
+   "documents": [
+    "Qualification certificates (post-wise)",
+    "Registration certificate, if applicable",
+    "Fee payment receipt (Transaction ID + receipt PDF)",
+    "Recent passport-size photograph and signature",
+    "Age proof",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "raigarh.gov.in par Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026) padhen — 176 posts, 45 roles.",
+    "Apna post chunen aur uski qualification, honorarium aur fee check karen.",
+    "Portal https://govthealth.cg.gov.in/recraigarh2026/ par register karen aur form bharen.",
+    "Fee QR code se pay karen aur Transaction ID + receipt PDF upload karen (har post ke liye alag application aur alag fee).",
+    "Form 8 December 2026 (6:00 PM) se pehle submit karen."
+   ],
+   "mistakes": [
+    "Kisi aur website se apply karna (sirf govthealth.cg.gov.in/recraigarh2026/ chalta hai)",
+    "Ek hi application se kai posts ke liye apply karna (har post ke liye alag application aur fee chahiye)",
+    "QR code fee ki receipt upload karna bhoolna",
+    "Ye permanent job samajhna (NHM contract hai)"
+   ],
+   "extra_faq": [
+    {
+     "q": "CMHO Raigarh NHM Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 176 posts, 45 roles me — official PDF ki vacancy table ke anusaar (49 + 106 + 21 = 176). Sabse bada post Community Health Officer (CHO) hai — 62 posts (₹16,500/month). Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026). Aggregator sites par dikh raha 180 ka figure official PDF me nahi hai."
+    },
+    {
+     "q": "CMHO Raigarh NHM ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — portal https://govthealth.cg.gov.in/recraigarh2026/ par. Registration aur application window 24 नवंबर 2026 (10:00 AM) se 8 दिसंबर 2026 (6:00 PM) tak. Fee QR code se pay karni hai (₹100–₹400, post-wise); har post ke liye alag application aur alag fee chahiye."
+    },
+    {
+     "q": "CMHO Raigarh NHM ke liye qualification aur age kya hai?",
+     "a": "Post-wise: CHO — B.Sc Nursing + Certificate in Community Health; MO-AYUSH — BHMS/BAMS/BUMS; Nursing Officer — B.Sc Nursing ya GNM + live Chhattisgarh Nursing Council registration; Lab Technicians — D.M.L.T. ya B.M.L.T. Age: minimum 18 saal; maximum 70 saal (medical posts) aur 64 saal (managerial posts), 01.01.2026 ko."
+    },
+    {
+     "q": "CMHO Raigarh NHM ki salary aur selection kya hai?",
+     "a": "Consolidated honorarium per month — CHO ₹16,500, MO-AYUSH ₹25,000, Nursing Officer ₹16,500, Staff Nurse ₹16,000, Pharmacist ₹16,500, Lab Technician ₹14,000, Dental Surgeon ₹27,500, Block Programme Manager ₹26,000, support posts ₹8,800–₹12,000. Selection: written examination / CBT / clinical skill-based test; kam se kam 40% marks chahiye. Ye purely contractual posts hain (NHM Chhattisgarh HR Policy 2018)."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "CMHO रायगढ़ NHM भर्ती 2026",
+   "tagline": "176 posts, 45 roles — CHO 62, MO-AYUSH, Nursing Officer, Staff Nurse, Pharmacist, Lab Technician aur zyada; 24 नवंबर–8 दिसंबर 2026 online apply; NHM contract।",
+   "qual": "Post-wise (MBBS/BHMS/BAMS/BUMS/B.Sc Nursing/GNM/DMLT/BMLT/10+2 etc.); age 18–70 (medical) / 18–64 (managerial)",
+   "specs": [
+    "176 posts, 45 roles me — National Health Mission, Raigarh (Chhattisgarh) ke tahat — Advertisement No. /एन.एच.एम./एच.आर./2026/33222 dated 23/11/2026 (मुख्य चिकित्सा एवं स्वास्थ्य अधिकारी कार्यालय, रायगढ़) ki vacancy table ke anusaar. Note: PDF table me kul 176 posts hain (49 + 106 + 21); aggregator sites par dikh raha 180 posts ka figure official PDF me nahi hai.",
+    "Key posts: Community Health Officer (CHO) 62 (₹16,500/month); MO-AYUSH (NHM) 1, MO-AYUSH-Male 5, MO-AYUSH-Female 2 (₹25,000 each); Nursing Officer (NHM) 2 aur Nursing Officer (NUHM) 1 (₹16,500); Staff Nurse-SNCU 11 aur Staff Nurse-NBSU 5 (₹16,000); 2nd ANM 3 aur ANM (RBSK) 3 (₹12,000); Pharmacist (RBSK) 6 aur Pharmacist (NUHM) 1 (₹16,500); Laboratory Technicians (NHM) 2, (BPHU) 9, (RBSK) 3, (DPHL) 4 (₹14,000); Sr. Laboratory Technician 2 (₹21,000); Lab Assistant (DPHL) 2 (₹12,000). Doosre posts: Dental Surgeon (NHM aur NUHM, 1-1, ₹27,500), Block Programme Manager 1 (₹26,000), Counsellor 6, Physiotherapist 4, Radiographer 1, OT Technician 1, aur support posts (Attendant, Cleaner, Cook, AAYA BAI, Class-IV, etc., ₹8,800–₹12,000).",
+    "Ye posts PURELY CONTRACTUAL hain — NHM Chhattisgarh Human Resource Policy 2018 aur amended rules ke tahat — consolidated honorarium per month, koi aur allowance nahi.",
+    "Eligibility notice ki table me post-wise di gayi hai — CHO: B.Sc Nursing + Certificate in Community Health Integrated Course (ya Post Basic B.Sc Nursing Certificate in Community Health); MO-AYUSH: BHMS/BAMS/BUMS; Nursing Officer: B.Sc Nursing ya GNM + live Chhattisgarh Nursing Council registration; Staff Nurse: notice ke anusaar; Lab Technicians: D.M.L.T. ya B.M.L.T.",
+    "Age: minimum 18 saal; maximum 70 saal medical posts ke liye aur 64 saal managerial posts ke liye, 01 January 2026 ko calculate karke.",
+    "Fee (advertisement ki Note 22, advertisement me diye QR code se; Transaction ID + receipt PDF upload karni hai): honorarium ₹25,000 tak wale posts ke liye — Divyang/SC/ST/Female ₹100, OBC ₹200, Unreserved ₹300; honorarium ₹25,000 se zyada wale posts ke liye — Divyang/SC/ST/Female ₹200, OBC ₹300, Unreserved ₹400. Har post ke liye alag application aur alag fee.",
+    "Apply kaise karen: ONLINE ONLY — https://govthealth.cg.gov.in/recraigarh2026/ par — registration aur application window 24 नवंबर 2026 (10:00 AM) se 8 दिसंबर 2026 (6:00 PM) tak.",
+    "Selection: written examination / computer-based test / clinical skill-based test; kam se kam 40% marks chahiye (CHO ke liye Note 27.2 aur PDF ke page 6 ki shortlisting table).",
+    "Upar ke saare facts Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026) aur live portal govthealth.cg.gov.in/recraigarh2026/ se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Post-wise qualification (notice ki table ke anusaar): CHO — B.Sc Nursing + Certificate in Community Health Integrated Course (ya Post Basic B.Sc Nursing Certificate in Community Health); MO-AYUSH — BHMS/BAMS/BUMS; Nursing Officer — B.Sc Nursing ya GNM + live Chhattisgarh Nursing Council registration; Lab Technicians — D.M.L.T. ya B.M.L.T.; baaki posts notice ke anusaar.",
+    "Age: minimum 18 saal; maximum 70 saal medical posts ke liye aur 64 saal managerial posts ke liye, 01 January 2026 ko.",
+    "Har post ke liye alag application (aur alag fee) chahiye."
+   ],
+   "fees": [
+    "Advertisement me diye QR code se (Transaction ID + receipt PDF upload karen): honorarium ₹25,000 tak wale posts ke liye — Divyang/SC/ST/Female ₹100, OBC ₹200, Unreserved ₹300.",
+    "Honorarium ₹25,000 se zyada wale posts ke liye — Divyang/SC/ST/Female ₹200, OBC ₹300, Unreserved ₹400.",
+    "Har post ke liye alag application aur alag fee."
+   ],
+   "fees_short": "₹100–₹400 (post-wise)",
+   "dos": [
+    "raigarh.gov.in par Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026) padhen aur jis post ke liye apply kar rahe hain, uski qualification, honorarium aur fee check karen.",
+    "Sirf portal https://govthealth.cg.gov.in/recraigarh2026/ par apply karen — window 24 नवंबर 2026 (10:00 AM) se 8 दिसंबर 2026 (6:00 PM) tak hai.",
+    "Fee advertisement me diye QR code se pay karen aur Transaction ID + receipt PDF application ke saath upload karen.",
+    "Har post ke liye alag application (aur alag fee) bharen."
+   ],
+   "donts": [
+    "Kisi aur website se apply mat karen — official portal govthealth.cg.gov.in/recraigarh2026/ hai.",
+    "Ye permanent government job hai aisa mat samjhen — ye NHM ke tahat purely contractual hai, consolidated honorarium, koi aur allowance nahi.",
+    "Jis post ki qualification aapke paas nahi hai, uske liye apply mat karen — notice me 45 roles ki qualification di gayi hai.",
+    "8 दिसंबर 2026 (6:00 PM) ki deadline miss mat karen."
+   ],
+   "checklist": [
+    "Post-wise qualification certificate (B.Sc Nursing / GNM / BHMS / BAMS / BUMS / DMLT / BMLT / 10+2, jo applicable ho)",
+    "Chhattisgarh Nursing Council registration (Nursing Officer / Staff Nurse posts ke liye), agar applicable hai",
+    "Fee payment receipt (QR code payment: Transaction ID + receipt PDF)",
+    "Recent passport-size photograph aur signature (portal ke anusaar)",
+    "Age proof aur domicile proof",
+    "Category certificate, agar applicable hai"
+   ],
+   "documents": [
+    "Qualification certificates (post-wise)",
+    "Registration certificate, agar applicable hai",
+    "Fee payment receipt (Transaction ID + receipt PDF)",
+    "Recent passport-size photograph aur signature",
+    "Age proof",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "raigarh.gov.in par Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026) padhen — 176 posts, 45 roles.",
+    "Apna post chunen aur uski qualification, honorarium aur fee check karen.",
+    "Portal https://govthealth.cg.gov.in/recraigarh2026/ par register karen aur form bharen.",
+    "Fee QR code se pay karen aur Transaction ID + receipt PDF upload karen (har post ke liye alag application aur alag fee).",
+    "Form 8 दिसंबर 2026 (6:00 PM) se pehle submit karen."
+   ],
+   "mistakes": [
+    "Kisi aur website se apply karna (sirf govthealth.cg.gov.in/recraigarh2026/ chalta hai)",
+    "Ek hi application se kai posts ke liye apply karna (har post ke liye alag application aur fee chahiye)",
+    "QR code fee ki receipt upload karna bhoolna",
+    "Ye permanent job samajhna (NHM contract hai)"
+   ],
+   "extra_faq": [
+    {
+     "q": "CMHO Raigarh NHM Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 176 posts, 45 roles me — official PDF ki vacancy table ke anusaar (49 + 106 + 21 = 176). Sabse bada post Community Health Officer (CHO) hai — 62 posts (₹16,500/month). Advertisement No. /एन.एच.एम./एच.आर./2026/33222 (23/11/2026). Aggregator sites par dikh raha 180 ka figure official PDF me nahi hai."
+    },
+    {
+     "q": "CMHO Raigarh NHM ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — portal https://govthealth.cg.gov.in/recraigarh2026/ par. Registration aur application window 24 नवंबर 2026 (10:00 AM) se 8 दिसंबर 2026 (6:00 PM) tak. Fee QR code se pay karni hai (₹100–₹400, post-wise); har post ke liye alag application aur alag fee chahiye."
+    },
+    {
+     "q": "CMHO Raigarh NHM ke liye qualification aur age kya hai?",
+     "a": "Post-wise: CHO — B.Sc Nursing + Certificate in Community Health; MO-AYUSH — BHMS/BAMS/BUMS; Nursing Officer — B.Sc Nursing ya GNM + live Chhattisgarh Nursing Council registration; Lab Technicians — D.M.L.T. ya B.M.L.T. Age: minimum 18 saal; maximum 70 saal (medical posts) aur 64 saal (managerial posts), 01.01.2026 ko."
+    },
+    {
+     "q": "CMHO Raigarh NHM ki salary aur selection kya hai?",
+     "a": "Consolidated honorarium per month — CHO ₹16,500, MO-AYUSH ₹25,000, Nursing Officer ₹16,500, Staff Nurse ₹16,000, Pharmacist ₹16,500, Lab Technician ₹14,000, Dental Surgeon ₹27,500, Block Programme Manager ₹26,000, support posts ₹8,800–₹12,000. Selection: written examination / CBT / clinical skill-based test; kam se kam 40% marks chahiye. Ye purely contractual posts hain (NHM Chhattisgarh HR Policy 2018)."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "punjab-sind-bank-specialist-officer-2026",
+  "advt": "Lateral Recruitment of Specialist Officers 2026 (MMGS-II, MMGS-III & SMGS-IV)",
+  "board_en": "Punjab & Sind Bank",
+  "board_hi": "पंजाब एण्ड सिंध बैंक",
+  "posts": 171,
+  "dates": {
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-15",
+   "fee_end": "2026-12-15",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://ibpsreg.ibps.in/psbltoct26/",
+   "notice": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+   "site": "https://punjabandsind.bank.in/"
+  },
+  "portal": "ibpsreg.ibps.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "Punjab & Sind Bank Specialist Officer Recruitment 2026",
+   "tagline": "171 Specialist Officer posts — Manager 155 + Senior Manager 10 + Chief Manager 6; apply online 1–15 December 2026; online test + interview; regular basis.",
+   "qual": "Relevant degree (mostly 60%) + post-qualification experience (post-wise); age 25–45 (scale-wise)",
+   "specs": [
+    "171 Specialist Officer posts on a REGULAR basis at Punjab & Sind Bank — Lateral Recruitment of Specialist Officers in MMGS-II, MMGS-III and SMGS-IV — notified on 30 November 2026 (46-page notification on punjabandsind.bank.in).",
+    "Post-wise: Manager (MMGS-II) 155 — Data Privacy 3, Agriculture 10, Credit 30, Company Secretary 1, Cyber Security 10, IT 46, Forex 40, Treasury 10, Artificial Intelligence 5; Senior Manager (MMGS-III) 10 — Data Privacy 2, Risk 2, Forex 5, Artificial Intelligence 1; Chief Manager (SMGS-IV) 6 — Company Secretary 2, Risk 1, Chartered Accountant (CA) 1, Data Privacy 1, Treasury Dealer 1. Reservation: SC 11 + 13 backlog, ST 9 + 5 backlog, OBC 19 + 25 backlog, EWS 13, UR 76.",
+    "Age as on 01.12.2026: MMGS-II 25–35 years (born 02.12.1991–01.12.2001); MMGS-III 26–38 years (born 02.12.1988–01.12.2000); SMGS-IV 30–45 years (born 02.12.1981–01.12.1996). Relaxation: SC/ST 5 years, OBC (NCL) 3 years, PwBD 10 years, Ex-Servicemen 5 years, persons affected by the 1984 riots 5 years.",
+    "Qualification and experience are given post-wise in Section 2.4 of the notification (pages 4–17) — each post requires a relevant degree (in most cases 60% marks in aggregate; 55% for SC/ST/OBC-NCL/PwBD) plus relevant post-qualification experience and, for some posts, a mandatory certification. Examples: Manager–Data Privacy — full-time B.E./B.Tech (IT/CS/ECE/ETC/Electronics) or MCA/M.Sc (CS/IT) or LL.B. with 60% + a listed privacy certification (CIPP-E/CIPP-A/CIPM/CIPT/DCPP/DCPLA/DCDPO/CDPSE) + minimum 3 years' post-qualification experience in IT/BFSI, including at least 1 year in Data Privacy; Manager–Agriculture — Bachelor's in Agriculture/Horticulture/Dairy/Animal Husbandry/Forestry/Veterinary Science/Agriculture Engineering/Pisciculture with 60% + 2 years' relevant experience; Manager–Credit — Graduation in any discipline with 60% OR CA/CMA/CFA OR MBA/PGDBA/PGDBM/PGDM (Finance) with 60% + relevant experience. The cut-off date for educational qualification and post-basic-qualification work experience is 15.12.2026.",
+    "Fee (non-refundable, Section 7): SC/ST/PwD Rs. 100 + applicable taxes + payment gateway charges; General, EWS & OBC Rs. 850 + applicable taxes + payment gateway charges. Bank transaction charges are borne by the candidate.",
+    "Selection: online Written Test (100 questions / 100 marks / 105 minutes) — English Language 20 questions / 20 marks / 15 minutes, General Awareness 20 / 20 / 30 minutes, Professional Knowledge 60 / 60 / 60 minutes — followed by Personal Interview. Minimum qualifying marks: 40% for General & EWS and 35% for reserved categories, in each section and in total, to be shortlisted; only Professional Knowledge marks are reckoned for shortlisting / the rank list. Interview qualifying marks: 40% (Unreserved/EWS), 35% (reserved).",
+    "Pay scales: MMGS-II Rs. 64,820–93,960; MMGS-III Rs. 85,920–1,05,280; SMGS-IV Rs. 1,02,300–1,20,940.",
+    "Dates: online applications 01.12.2026 to 15.12.2026 (including edit/modification and online fee payment). Last date for printing the application 30.12.2026.",
+    "How to apply: online ONLY through the IBPS registration portal https://ibpsreg.ibps.in/psbltoct26/ — 'Click here for New Registration', fill the form, pay the fee online and submit before 15 December 2026.",
+    "All facts above are from the official notification (46 pages, punjabandsind.bank.in) and the live IBPS registration portal."
+   ],
+   "eligibility": [
+    "Indian citizen (or the categories listed in Section 2.1 of the notification, with a Government of India certificate of eligibility where required).",
+    "Post-wise qualification (Section 2.4): a relevant degree — in most cases with minimum 60% marks in aggregate (55% for SC/ST/OBC-NCL/PwBD) — plus relevant post-qualification experience; some posts also require a mandatory certification (e.g. privacy certification for Data Privacy posts).",
+    "Age as on 01.12.2026: MMGS-II 25–35 years; MMGS-III 26–38 years; SMGS-IV 30–45 years.",
+    "Educational qualification and post-qualification experience must be held as on the cut-off date 15.12.2026."
+   ],
+   "fees": [
+    "SC/ST/PwD: Rs. 100 + applicable taxes + payment gateway charges.",
+    "General, EWS & OBC: Rs. 850 + applicable taxes + payment gateway charges.",
+    "Fee is non-refundable; bank transaction charges are borne by the candidate."
+   ],
+   "fees_short": "₹850 · ₹100 (SC/ST/PwD)",
+   "dos": [
+    "Read the official notification (46 pages) on punjabandsind.bank.in and check the post-wise qualification, experience and certification table (Section 2.4, pages 4–17) for the post you apply for.",
+    "Apply only on the IBPS portal https://ibpsreg.ibps.in/psbltoct26/ — register, fill the form, pay the fee online and submit before 15 December 2026.",
+    "Keep the degree certificate, experience proof and mandatory certification (if any) ready — eligibility is checked as on 15.12.2026.",
+    "Prepare for the online test (Professional Knowledge carries 60 of 100 marks and is the only section reckoned for shortlisting) and the interview."
+   ],
+   "donts": [
+    "Do not apply for a post whose qualification, experience or certification you do not hold — the notice lists them post-wise.",
+    "Do not apply on any other website — applications are accepted only through the IBPS portal link above.",
+    "Do not ignore the Professional Knowledge section — only its marks count for shortlisting and the rank list.",
+    "Do not miss the 15 December 2026 deadline (edit and fee payment also close the same day)."
+   ],
+   "checklist": [
+    "Degree certificate and mark sheets (post-wise; mostly 60% aggregate)",
+    "Post-qualification experience certificates",
+    "Mandatory certification, if any (e.g. privacy certification for Data Privacy posts)",
+    "Recent passport-size photograph and signature (as per the IBPS portal)",
+    "Fee payment receipt (Rs. 850 / Rs. 100 + taxes and gateway charges)",
+    "Category certificate, if applicable"
+   ],
+   "documents": [
+    "Degree certificates and mark sheets",
+    "Experience certificates",
+    "Mandatory certification, if applicable",
+    "Recent passport-size photograph and signature",
+    "Fee payment receipt",
+    "Category certificate, if applicable"
+   ],
+   "steps": [
+    "punjabandsind.bank.in par Specialist Officers notification (30.11.2026, 46 pages) padhen — last date 15 December 2026.",
+    "Apna post chunen aur Section 2.4 me uski qualification, experience aur certification check karen.",
+    "IBPS portal https://ibpsreg.ibps.in/psbltoct26/ par 'Click here for New Registration' se register karen.",
+    "Form bharen, documents upload karen, fee online pay karen (₹850 / ₹100 + taxes) aur 15 December 2026 se pehle submit karen.",
+    "Application ka printout 30 December 2026 tak nikal len."
+   ],
+   "mistakes": [
+    "Post-wise qualification/experience/certification check kiye bina apply karna",
+    "Professional Knowledge section ko halke me lena (sirf usi ke marks shortlisting me gine jayenge)",
+    "15 December ki last date (edit + fee bhi usi din band) miss karna",
+    "Kisi aur website se apply karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "Punjab & Sind Bank Specialist Officer Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 171 posts — Manager (MMGS-II) 155, Senior Manager (MMGS-III) 10, Chief Manager (SMGS-IV) 6. Sabse zyada: Manager–IT 46, Manager–Forex 40, Manager–Credit 30. Ye regular basis ki lateral recruitment hai (notification 30.11.2026)."
+    },
+    {
+     "q": "Punjab & Sind Bank Specialist Officer ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — IBPS portal https://ibpsreg.ibps.in/psbltoct26/ par. Registration 1 दिसंबर 2026 se 15 दिसंबर 2026 tak (edit/modification aur fee payment bhi 15 दिसंबर tak). Application printout 30 दिसंबर 2026 tak nikal sakte hain. Fee: Gen/EWS/OBC ₹850 + taxes, SC/ST/PwD ₹100 + taxes."
+    },
+    {
+     "q": "Punjab & Sind Bank Specialist Officer ke liye qualification aur age kya hai?",
+     "a": "Post-wise (Section 2.4): relevant degree — zyada tar 60% marks (SC/ST/OBC-NCL/PwBD ke liye 55%) — + relevant post-qualification experience; kuch posts ke liye mandatory certification bhi hai (jaise Data Privacy ke liye CIPP-E/CIPM/CDPSE me se koi ek). Age 01.12.2026 ko: MMGS-II 25–35, MMGS-III 26–38, SMGS-IV 30–45 saal."
+    },
+    {
+     "q": "Punjab & Sind Bank Specialist Officer ki selection aur salary kya hai?",
+     "a": "Online Written Test (100 sawal / 100 ank / 105 min) — English 20, General Awareness 20, Professional Knowledge 60 — phir Personal Interview. Qualifying: har section aur kul me 40% (Gen & EWS) / 35% (reserved); shortlisting aur rank list me sirf Professional Knowledge ke marks gine jayenge. Pay scales: MMGS-II ₹64,820–93,960; MMGS-III ₹85,920–1,05,280; SMGS-IV ₹1,02,300–1,20,940."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "पंजाब एण्ड सिंध बैंक स्पेशलिस्ट ऑफिसर भर्ती 2026",
+   "tagline": "171 स्पेशलिस्ट ऑफिसर posts — मैनेजर 155 + सीनियर मैनेजर 10 + चीफ मैनेजर 6; 1–15 दिसंबर 2026 online apply; online test + interview; regular basis।",
+   "qual": "Relevant degree (zyada tar 60%) + post-qualification experience (post-wise); age 25–45 (scale-wise)",
+   "specs": [
+    "171 Specialist Officer posts — REGULAR basis par, Punjab & Sind Bank me — Lateral Recruitment of Specialist Officers in MMGS-II, MMGS-III aur SMGS-IV — 30 नवंबर 2026 ko notify hua (46-page notification, punjabandsind.bank.in).",
+    "Post-wise: Manager (MMGS-II) 155 — Data Privacy 3, Agriculture 10, Credit 30, Company Secretary 1, Cyber Security 10, IT 46, Forex 40, Treasury 10, Artificial Intelligence 5; Senior Manager (MMGS-III) 10 — Data Privacy 2, Risk 2, Forex 5, Artificial Intelligence 1; Chief Manager (SMGS-IV) 6 — Company Secretary 2, Risk 1, Chartered Accountant (CA) 1, Data Privacy 1, Treasury Dealer 1. Reservation: SC 11 + 13 backlog, ST 9 + 5 backlog, OBC 19 + 25 backlog, EWS 13, UR 76.",
+    "Age 01.12.2026 ko: MMGS-II 25–35 saal (born 02.12.1991–01.12.2001); MMGS-III 26–38 saal (born 02.12.1988–01.12.2000); SMGS-IV 30–45 saal (born 02.12.1981–01.12.1996). Relaxation: SC/ST 5 saal, OBC (NCL) 3 saal, PwBD 10 saal, Ex-Servicemen 5 saal, 1984 riots se affected 5 saal.",
+    "Qualification aur experience notification ke Section 2.4 (pages 4–17) me post-wise diye gaye hain — har post ke liye relevant degree (zyada tar 60% marks aggregate; SC/ST/OBC-NCL/PwBD ke liye 55%) + relevant post-qualification experience aur kuch posts ke liye mandatory certification. Examples: Manager–Data Privacy — full-time B.E./B.Tech (IT/CS/ECE/ETC/Electronics) ya MCA/M.Sc (CS/IT) ya LL.B. 60% ke saath + listed privacy certification (CIPP-E/CIPP-A/CIPM/CIPT/DCPP/DCPLA/DCDPO/CDPSE) + IT/BFSI me minimum 3 saal ka post-qualification experience, jisme kam se kam 1 saal Data Privacy me; Manager–Agriculture — Agriculture/Horticulture/Dairy/Animal Husbandry/Forestry/Veterinary Science/Agriculture Engineering/Pisciculture me Bachelor's 60% ke saath + 2 saal ka relevant experience; Manager–Credit — kisi bhi discipline me Graduation 60% ya CA/CMA/CFA ya MBA/PGDBA/PGDBM/PGDM (Finance) 60% + relevant experience. Educational qualification aur post-basic-qualification work experience ki cut-off date 15.12.2026 hai.",
+    "Fee (non-refundable, Section 7): SC/ST/PwD ₹100 + applicable taxes + payment gateway charges; General, EWS aur OBC ₹850 + applicable taxes + payment gateway charges. Bank transaction charges candidate ko dene honge.",
+    "Selection: online Written Test (100 sawal / 100 ank / 105 minutes) — English Language 20 sawal / 20 ank / 15 minutes, General Awareness 20 / 20 / 30 minutes, Professional Knowledge 60 / 60 / 60 minutes — phir Personal Interview. Minimum qualifying marks: har section aur kul me 40% (General & EWS) aur 35% (reserved categories); shortlisting / rank list me sirf Professional Knowledge ke marks gine jayenge. Interview qualifying marks: 40% (Unreserved/EWS), 35% (reserved).",
+    "Pay scales: MMGS-II ₹64,820–93,960; MMGS-III ₹85,920–1,05,280; SMGS-IV ₹1,02,300–1,20,940.",
+    "Dates: online applications 01.12.2026 se 15.12.2026 tak (edit/modification aur online fee payment bhi). Application ka printout 30.12.2026 tak nikal sakte hain.",
+    "Apply kaise karen: online ONLY — IBPS registration portal https://ibpsreg.ibps.in/psbltoct26/ par — 'Click here for New Registration', form bharen, fee online pay karen aur 15 दिसंबर 2026 se pehle submit karen.",
+    "Upar ke saare facts official notification (46 pages, punjabandsind.bank.in) aur live IBPS registration portal se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen (ya notification ke Section 2.1 me listed categories, Government of India ka certificate of eligibility jahan zaroori ho).",
+    "Post-wise qualification (Section 2.4): relevant degree — zyada tar minimum 60% marks aggregate (SC/ST/OBC-NCL/PwBD ke liye 55%) — + relevant post-qualification experience; kuch posts ke liye mandatory certification bhi (jaise Data Privacy posts ke liye privacy certification).",
+    "Age 01.12.2026 ko: MMGS-II 25–35 saal; MMGS-III 26–38 saal; SMGS-IV 30–45 saal.",
+    "Educational qualification aur post-qualification experience cut-off date 15.12.2026 tak hone chahiye."
+   ],
+   "fees": [
+    "SC/ST/PwD: ₹100 + applicable taxes + payment gateway charges.",
+    "General, EWS aur OBC: ₹850 + applicable taxes + payment gateway charges.",
+    "Fee non-refundable hai; bank transaction charges candidate ko dene honge."
+   ],
+   "fees_short": "₹850 · ₹100 (SC/ST/PwD)",
+   "dos": [
+    "punjabandsind.bank.in par official notification (46 pages) padhen aur jis post ke liye apply kar rahe hain, uski post-wise qualification, experience aur certification table (Section 2.4, pages 4–17) check karen.",
+    "Sirf IBPS portal https://ibpsreg.ibps.in/psbltoct26/ par apply karen — register karen, form bharen, fee online pay karen aur 15 दिसंबर 2026 se pehle submit karen.",
+    "Degree certificate, experience proof aur mandatory certification (agar ho) ready rakhen — eligibility 15.12.2026 ke hisaab se check hoti hai.",
+    "Online test ki taiyari karen (Professional Knowledge ke 100 me se 60 marks hain aur sirf usi ke marks shortlisting me gine jayenge) aur interview ki bhi."
+   ],
+   "donts": [
+    "Jis post ki qualification, experience ya certification aapke paas nahi hai, uske liye apply mat karen — notice me sab post-wise likha hai.",
+    "Kisi aur website se apply mat karen — applications sirf upar diye IBPS portal link se accept hoti hain.",
+    "Professional Knowledge section ko nazarandaaz mat karen — shortlisting aur rank list me sirf usi ke marks gine jayenge.",
+    "15 दिसंबर 2026 ki deadline miss mat karen (edit aur fee payment bhi usi din band hote hain)."
+   ],
+   "checklist": [
+    "Degree certificate aur mark sheets (post-wise; zyada tar 60% aggregate)",
+    "Post-qualification experience certificates",
+    "Mandatory certification, agar ho (jaise Data Privacy posts ke liye privacy certification)",
+    "Recent passport-size photograph aur signature (IBPS portal ke anusaar)",
+    "Fee payment receipt (₹850 / ₹100 + taxes aur gateway charges)",
+    "Category certificate, agar applicable hai"
+   ],
+   "documents": [
+    "Degree certificates aur mark sheets",
+    "Experience certificates",
+    "Mandatory certification, agar applicable hai",
+    "Recent passport-size photograph aur signature",
+    "Fee payment receipt",
+    "Category certificate, agar applicable hai"
+   ],
+   "steps": [
+    "punjabandsind.bank.in par Specialist Officers notification (30.11.2026, 46 pages) padhen — last date 15 दिसंबर 2026.",
+    "Apna post chunen aur Section 2.4 me uski qualification, experience aur certification check karen.",
+    "IBPS portal https://ibpsreg.ibps.in/psbltoct26/ par 'Click here for New Registration' se register karen.",
+    "Form bharen, documents upload karen, fee online pay karen (₹850 / ₹100 + taxes) aur 15 दिसंबर 2026 se pehle submit karen.",
+    "Application ka printout 30 दिसंबर 2026 tak nikal len."
+   ],
+   "mistakes": [
+    "Post-wise qualification/experience/certification check kiye bina apply karna",
+    "Professional Knowledge section ko halke me lena (sirf usi ke marks shortlisting me gine jayenge)",
+    "15 दिसंबर ki last date (edit + fee bhi usi din band) miss karna",
+    "Kisi aur website se apply karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "Punjab & Sind Bank Specialist Officer Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 171 posts — Manager (MMGS-II) 155, Senior Manager (MMGS-III) 10, Chief Manager (SMGS-IV) 6. Sabse zyada: Manager–IT 46, Manager–Forex 40, Manager–Credit 30. Ye regular basis ki lateral recruitment hai (notification 30.11.2026)."
+    },
+    {
+     "q": "Punjab & Sind Bank Specialist Officer ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — IBPS portal https://ibpsreg.ibps.in/psbltoct26/ par. Registration 1 दिसंबर 2026 se 15 दिसंबर 2026 tak (edit/modification aur fee payment bhi 15 दिसंबर tak). Application printout 30 दिसंबर 2026 tak nikal sakte hain. Fee: Gen/EWS/OBC ₹850 + taxes, SC/ST/PwD ₹100 + taxes."
+    },
+    {
+     "q": "Punjab & Sind Bank Specialist Officer ke liye qualification aur age kya hai?",
+     "a": "Post-wise (Section 2.4): relevant degree — zyada tar 60% marks (SC/ST/OBC-NCL/PwBD ke liye 55%) — + relevant post-qualification experience; kuch posts ke liye mandatory certification bhi hai (jaise Data Privacy ke liye CIPP-E/CIPM/CDPSE me se koi ek). Age 01.12.2026 ko: MMGS-II 25–35, MMGS-III 26–38, SMGS-IV 30–45 saal."
+    },
+    {
+     "q": "Punjab & Sind Bank Specialist Officer ki selection aur salary kya hai?",
+     "a": "Online Written Test (100 sawal / 100 ank / 105 min) — English 20, General Awareness 20, Professional Knowledge 60 — phir Personal Interview. Qualifying: har section aur kul me 40% (Gen & EWS) / 35% (reserved); shortlisting aur rank list me sirf Professional Knowledge ke marks gine jayenge. Pay scales: MMGS-II ₹64,820–93,960; MMGS-III ₹85,920–1,05,280; SMGS-IV ₹1,02,300–1,20,940."
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ap-police-slprb-recruitment-2026",
+  "advt": "Notification Nos. 81–83, 91–94/SLPRB/Rect.1 & Rect.2/2026",
+  "board_en": "State Level Police Recruitment Board, Andhra Pradesh (SLPRB, AP)",
+  "board_hi": "राज्य स्तरीय पुलिस भर्ती बोर्ड, आंध्र प्रदेश (SLPRB, AP)",
+  "posts": 2197,
+  "dates": {
+   "apply_start": "2026-11-27",
+   "apply_end": "2026-12-16",
+   "fee_end": "2026-12-16",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://slprb.ap.gov.in/apply-online/pc-civil",
+   "notice": "https://slprb.ap.gov.in//2026_PDFS/SLPRB_AP_PC_Notification_2026.pdf",
+   "site": "https://slprb.ap.gov.in/"
+  },
+  "portal": "slprb.ap.gov.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "Andhra Pradesh Police (SLPRB) Constable, SI, Driver & More Recruitment 2026",
+   "tagline": "2,197 posts across 7 notifications — SCT PC 1,156 + SI 378 + PC Communications 200 + PC Driver/Mechanic 213 + SI Communications/PTO 60 + FSL Scientific Assistant 43 + Driver Operator 147; apply online 27 November–16 December 2026.",
+   "qual": "Intermediate (Constable/Warder/Driver); Degree (SI); age 18–32 (PC) / 21–27 (SI) as on 1 July 2026",
+   "specs": [
+    "2,197 posts across 7 notifications of the State Level Police Recruitment Board, Andhra Pradesh — published 16/17 September 2026 (No. 94 published 17.09.2026), with online applications 27 November 2026 to 16 December 2026. All 7 notifications are listed on the SLPRB recruitment page (slprb.ap.gov.in/UI/recruitments) with the same apply window.",
+    "Post-wise: Notification No. 91 — SCT Police Constable (Civil/AR/Firemen/Warder) 1,156 (SCT PC Civil 542, PC AR 285, Firemen in APSDRF 158, Warder Men 150, Warder Women 21); No. 81 — SCT Sub Inspector 378 (SCT SI Civil 253, SI AR 116, SI SPF 9); No. 92 — SCT PC Communications 200; No. 93 — SCT PC Driver/Mechanic 213 (Mechanics 15, Drivers 198); No. 82 — SCT SI Communications/PTO 60 (SI Communications 50, SI PTO 10); No. 83 — FSL Scientific Assistant 43 (Physical 10, Chemical 13, Biology/Serology 20); No. 94 — Driver Operator in Fire Services 147 (Men).",
+    "Qualification: Constable/Warder/Firemen — Intermediate or equivalent (Notification No. 91). Sub Inspector (No. 81) — as on 1 July 2026, a Degree awarded by any University in India (established/incorporated by or under a Central Act or a State Act, or an institution recognised by the UGC); for SC/ST candidates, Intermediate plus a degree studied in any one of the universities in India. The qualification, age and fee details of Notifications 92, 93, 82, 83 and 94 are in their respective PDFs — check the PDF of the post you apply for.",
+    "Age as on 1 July 2026: Constable (No. 91) — 18–32 years (born 2 July 1994–1 July 2008) for Home Guard (local) and post codes 42, 53, 54; 18–24 years (born 2 July 2002–1 July 2008) for post codes 21 & 22. Sub Inspector (No. 81) — 21–27 years (born 2 July 1999–1 July 2005) for post codes 11, 12 and 31. Relaxation up to 5 years for EWS, BC (NCL), SC/ST and other listed categories.",
+    "Physical standards (No. 91): Men — height 167.6 cm, chest 86.3 cm expanded; Women — height 152.5 cm; ST Men — 160 cm / chest 80 cm, ST Women — 150 cm. Vision: distant 6/6, near 0/5 Snellen, full field of vision; colour blindness or squint disqualifies.",
+    "Women reservation: 33⅓% of vacancies in each category (including EWS) for Post Code No. 11 (SI Civil) and 20% for Post Code No. 12 (SI AR), under direct recruitment.",
+    "Fee (No. 91, Section 15): Rs. 300 for local OC (including EWS) and BC candidates, and for non-local candidates (treated as OC); Rs. 150 for local SC/ST candidates. The fee is paid first on slprb.ap.gov.in, then the Stage I online application is submitted; candidates declared qualified in the Preliminary Written Test upload the Stage II application before PMT/PET.",
+    "How to apply: ONLINE ONLY at https://slprb.ap.gov.in — each notification has its own apply-online page. The SCT PC (Civil) page (Notification No. 91) was verified live: https://slprb.ap.gov.in/apply-online/pc-civil — it shows the card 'SCT PC (Civil) & Equivalent', Notification No. 91/SLPRB/Rect.2/2026 dated 16.09.2026, fee 'SC/ST/ABO-ST: Rs. 150' and 'Others: Rs. 300', with Register and Login buttons. For other notifications, use the matching apply-online page from the SLPRB recruitment page.",
+    "All facts above are from the 7 official notification PDFs (slprb.ap.gov.in, 2026_PDFS) and the live apply-online page."
+   ],
+   "eligibility": [
+    "Indian citizen; local to Andhra Pradesh as per the Presidential Order, 2025 for local-category posts (non-local candidates are treated as OC for fee and reservation).",
+    "Constable/Warder/Firemen/Driver (Nos. 91, 92, 93, 94): Intermediate or equivalent.",
+    "Sub Inspector (No. 81): a Degree awarded by any University in India (SC/ST: Intermediate plus a degree studied in any one of the universities in India), as on 1 July 2026.",
+    "Age as on 1 July 2026: Constable 18–32 years (18–24 for post codes 21 & 22); Sub Inspector 21–27 years.",
+    "Physical standards as in the notification (height/chest/vision) — colour blindness or squint disqualifies.",
+    "Check the individual notification PDF for the post you apply for — qualification, age and fee may differ across the 7 notifications."
+   ],
+   "fees": [
+    "Rs. 300 for local OC (including EWS) and BC candidates, and for non-local candidates (treated as OC).",
+    "Rs. 150 for local SC/ST candidates.",
+    "The fee is paid first on slprb.ap.gov.in, then the Stage I online application is submitted (Notification No. 91, Section 15)."
+   ],
+   "fees_short": "₹300 · ₹150 (local SC/ST)",
+   "dos": [
+    "Read the individual notification PDF for the post you apply for on slprb.ap.gov.in — there are 7 notifications (Nos. 81–83, 91–94) with different qualifications, age limits and physical standards.",
+    "Apply only on https://slprb.ap.gov.in — use the apply-online page matching your notification (the SCT PC (Civil) page is https://slprb.ap.gov.in/apply-online/pc-civil).",
+    "Pay the fee first (Rs. 300 / Rs. 150), then submit the Stage I online application.",
+    "Keep the SSC certificate, community/EWS/NCL certificates (issued on or after 01.04.2026, where applicable), passport-size photo and signature ready for upload."
+   ],
+   "donts": [
+    "Do not apply for a post without checking its own notification PDF — the 7 notifications have different qualifications and age limits.",
+    "Do not submit the Stage I form before paying the fee — the fee is paid first.",
+    "Do not apply if you do not meet the physical standards (height/chest/vision) — colour blindness or squint disqualifies.",
+    "Do not miss the 16 December 2026 deadline."
+   ],
+   "checklist": [
+    "SSC / Intermediate certificate and mark sheets",
+    "Degree certificate (for SI posts), if applicable",
+    "Community certificate and valid Non-Creamy Layer certificate (issued on or after 01.04.2026), if applicable",
+    "EWS certificate (issued on or after 01.04.2026), if applicable",
+    "Recent passport-size photograph and signature",
+    "Fee payment receipt (Rs. 300 / Rs. 150)"
+   ],
+   "documents": [
+    "SSC / Intermediate certificate",
+    "Degree certificate (SI posts)",
+    "Community / EWS / NCL certificate, if applicable",
+    "Recent passport-size photograph and signature",
+    "Fee payment receipt"
+   ],
+   "steps": [
+    "slprb.ap.gov.in par apne post ki notification PDF padhen (7 notifications: Nos. 81–83, 91–94) — last date 16 December 2026.",
+    "Fee pehle pay karen (₹300 / ₹150) — slprb.ap.gov.in par.",
+    "Apni notification ki apply-online page par Stage I online application submit karen (SCT PC Civil: https://slprb.ap.gov.in/apply-online/pc-civil).",
+    "Preliminary Written Test ke baad qualify hone par Stage II application upload karen (PMT/PET se pehle)."
+   ],
+   "mistakes": [
+    "Bina apni notification PDF padhe apply karna (7 notifications, alag-alag eligibility)",
+    "Fee pay kiye bina Stage I form submit karna",
+    "Physical standards check kiye bina apply karna",
+    "16 December ki last date miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "AP Police (SLPRB) Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 2,197 posts, 7 notifications me — SCT PC 1,156 (Civil 542, AR 285, Firemen 158, Warder 171), SI 378 (Civil 253, AR 116, SPF 9), PC Communications 200, PC Driver/Mechanic 213, SI Communications/PTO 60, FSL Scientific Assistant 43, Driver Operator (Fire Services) 147. Notifications 16/17.09.2026 ko publish hui thi."
+    },
+    {
+     "q": "AP Police (SLPRB) ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — https://slprb.ap.gov.in par. Har notification ki apni apply-online page hai (SCT PC Civil: https://slprb.ap.gov.in/apply-online/pc-civil). Apply window 27 नवंबर 2026 se 16 दिसंबर 2026 tak. Fee pehle pay karni hai (₹300 / local SC-ST ₹150), phir Stage I form submit hota hai; PWT qualify karne par Stage II application upload karni hai."
+    },
+    {
+     "q": "AP Police (SLPRB) ke liye qualification aur age kya hai?",
+     "a": "Constable/Warder/Firemen/Driver: Intermediate ya equivalent. Sub Inspector: kisi bhi recognised university ki Degree (SC/ST: Intermediate + degree studied). Age 1 July 2026 ko: Constable 18–32 saal (post codes 21 & 22 ke liye 18–24), SI 21–27 saal. EWS/BC (NCL)/SC/ST ko 5 saal tak ki relaxation. Physical standards: Men height 167.6 cm, chest 86.3 cm expanded; Women 152.5 cm; vision 6/6 (distant), 0/5 (near) — colour blindness/squint disqualify karta hai."
+    },
+    {
+     "q": "AP Police (SLPRB) ki fee aur selection kya hai?",
+     "a": "Fee: local OC (EWS samet) aur BC ₹300, local SC/ST ₹150; non-local candidates OC treat hote hain (₹300). Selection: Preliminary Written Test → Stage II application → PMT/PET → certificate verification. Women reservation: SI Civil (Post Code 11) me 33⅓%, SI AR (Post Code 12) me 20%."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "आंध्र प्रदेश पुलिस (SLPRB) कॉन्स्टेबल, SI, ड्राइवर और अन्य भर्ती 2026",
+   "tagline": "2,197 posts, 7 notifications — SCT PC 1,156 + SI 378 + PC Communications 200 + PC Driver/Mechanic 213 + SI Communications/PTO 60 + FSL Scientific Assistant 43 + Driver Operator 147; 27 नवंबर–16 दिसंबर 2026 online apply।",
+   "qual": "Intermediate (Constable/Warder/Driver); Degree (SI); age 18–32 (PC) / 21–27 (SI), 1 July 2026 ko",
+   "specs": [
+    "2,197 posts — State Level Police Recruitment Board, Andhra Pradesh ki 7 notifications me — 16/17 सितंबर 2026 ko publish hui (No. 94: 17.09.2026), online applications 27 नवंबर 2026 se 16 दिसंबर 2026 tak. Saari 7 notifications SLPRB recruitment page (slprb.ap.gov.in/UI/recruitments) par listed hain, ek hi apply window ke saath.",
+    "Post-wise: Notification No. 91 — SCT Police Constable (Civil/AR/Firemen/Warder) 1,156 (SCT PC Civil 542, PC AR 285, Firemen in APSDRF 158, Warder Men 150, Warder Women 21); No. 81 — SCT Sub Inspector 378 (SCT SI Civil 253, SI AR 116, SI SPF 9); No. 92 — SCT PC Communications 200; No. 93 — SCT PC Driver/Mechanic 213 (Mechanics 15, Drivers 198); No. 82 — SCT SI Communications/PTO 60 (SI Communications 50, SI PTO 10); No. 83 — FSL Scientific Assistant 43 (Physical 10, Chemical 13, Biology/Serology 20); No. 94 — Driver Operator in Fire Services 147 (Men).",
+    "Qualification: Constable/Warder/Firemen — Intermediate ya equivalent (Notification No. 91). Sub Inspector (No. 81) — 1 July 2026 ko kisi bhi Indian University ki Degree (Central Act ya State Act se established, ya UGC-recognised institution); SC/ST candidates ke liye Intermediate + kisi bhi Indian university me degree studied. Notifications 92, 93, 82, 83 aur 94 ki qualification, age aur fee details unki apni PDFs me hain — jis post ke liye apply kar rahe hain, uski PDF check karen.",
+    "Age 1 July 2026 ko: Constable (No. 91) — 18–32 saal (born 2 July 1994–1 July 2008) Home Guard (local) aur post codes 42, 53, 54 ke liye; 18–24 saal (born 2 July 2002–1 July 2008) post codes 21 & 22 ke liye. Sub Inspector (No. 81) — 21–27 saal (born 2 July 1999–1 July 2005) post codes 11, 12 aur 31 ke liye. EWS, BC (NCL), SC/ST aur doosri listed categories ko 5 saal tak ki relaxation.",
+    "Physical standards (No. 91): Men — height 167.6 cm, chest 86.3 cm expanded; Women — height 152.5 cm; ST Men — 160 cm / chest 80 cm, ST Women — 150 cm. Vision: distant 6/6, near 0/5 Snellen, full field of vision; colour blindness ya squint disqualify karta hai.",
+    "Women reservation: har category (EWS samet) me Post Code No. 11 (SI Civil) ki vacancies ka 33⅓% aur Post Code No. 12 (SI AR) ki vacancies ka 20%, direct recruitment me.",
+    "Fee (No. 91, Section 15): local OC (EWS samet) aur BC candidates ke liye ₹300, aur non-local candidates ke liye bhi ₹300 (OC treat hote hain); local SC/ST candidates ke liye ₹150. Fee pehle slprb.ap.gov.in par pay karni hai, phir Stage I online application submit hota hai; Preliminary Written Test me qualify karne wale candidates PMT/PET se pehle Stage II application upload karte hain.",
+    "Apply kaise karen: ONLINE ONLY — https://slprb.ap.gov.in par — har notification ki apni apply-online page hai. SCT PC (Civil) page (Notification No. 91) live verify hua hai: https://slprb.ap.gov.in/apply-online/pc-civil — is par 'SCT PC (Civil) & Equivalent' card, Notification No. 91/SLPRB/Rect.2/2026 dated 16.09.2026, fee 'SC/ST/ABO-ST: Rs. 150' aur 'Others: Rs. 300', Register aur Login buttons dikhte hain. Baaki notifications ke liye SLPRB recruitment page se matching apply-online page use karen.",
+    "Upar ke saare facts 7 official notification PDFs (slprb.ap.gov.in, 2026_PDFS) aur live apply-online page se liye gaye hain।"
+   ],
+   "eligibility": [
+    "Indian citizen; Presidential Order, 2025 ke anusaar Andhra Pradesh ka local (local-category posts ke liye; non-local candidates fee aur reservation me OC treat hote hain).",
+    "Constable/Warder/Firemen/Driver (Nos. 91, 92, 93, 94): Intermediate ya equivalent.",
+    "Sub Inspector (No. 81): kisi bhi Indian University ki Degree (SC/ST: Intermediate + kisi bhi Indian university me degree studied), 1 July 2026 ko.",
+    "Age 1 July 2026 ko: Constable 18–32 saal (post codes 21 & 22 ke liye 18–24); Sub Inspector 21–27 saal.",
+    "Notification ke physical standards (height/chest/vision) — colour blindness ya squint disqualify karta hai.",
+    "Jis post ke liye apply kar rahe hain, uski individual notification PDF check karen — 7 notifications me qualification, age aur fee alag ho sakti hai."
+   ],
+   "fees": [
+    "Local OC (EWS samet) aur BC candidates ke liye ₹300, aur non-local candidates ke liye bhi ₹300 (OC treat hote hain).",
+    "Local SC/ST candidates ke liye ₹150.",
+    "Fee pehle slprb.ap.gov.in par pay karni hai, phir Stage I online application submit hota hai (Notification No. 91, Section 15)."
+   ],
+   "fees_short": "₹300 · ₹150 (local SC/ST)",
+   "dos": [
+    "slprb.ap.gov.in par jis post ke liye apply kar rahe hain, uski individual notification PDF padhen — 7 notifications (Nos. 81–83, 91–94) hain, alag-alag qualification, age limits aur physical standards ke saath.",
+    "Sirf https://slprb.ap.gov.in par apply karen — apni notification ki matching apply-online page use karen (SCT PC Civil: https://slprb.ap.gov.in/apply-online/pc-civil).",
+    "Fee pehle pay karen (₹300 / ₹150), phir Stage I online application submit karen.",
+    "SSC certificate, community/EWS/NCL certificates (01.04.2026 ya baad me issued, jahan applicable), passport-size photo aur signature upload ke liye ready rakhen."
+   ],
+   "donts": [
+    "Apni notification PDF padhe bina apply mat karen — 7 notifications ki qualification aur age limits alag hain.",
+    "Fee pay kiye bina Stage I form submit mat karen — fee pehle pay hoti hai.",
+    "Physical standards (height/chest/vision) check kiye bina apply mat karen — colour blindness ya squint disqualify karta hai.",
+    "16 दिसंबर 2026 ki deadline miss mat karen."
+   ],
+   "checklist": [
+    "SSC / Intermediate certificate aur mark sheets",
+    "Degree certificate (SI posts ke liye), agar applicable hai",
+    "Community certificate aur valid Non-Creamy Layer certificate (01.04.2026 ya baad me issued), agar applicable hai",
+    "EWS certificate (01.04.2026 ya baad me issued), agar applicable hai",
+    "Recent passport-size photograph aur signature",
+    "Fee payment receipt (₹300 / ₹150)"
+   ],
+   "documents": [
+    "SSC / Intermediate certificate",
+    "Degree certificate (SI posts)",
+    "Community / EWS / NCL certificate, agar applicable hai",
+    "Recent passport-size photograph aur signature",
+    "Fee payment receipt"
+   ],
+   "steps": [
+    "slprb.ap.gov.in par apne post ki notification PDF padhen (7 notifications: Nos. 81–83, 91–94) — last date 16 दिसंबर 2026.",
+    "Fee pehle pay karen (₹300 / ₹150) — slprb.ap.gov.in par.",
+    "Apni notification ki apply-online page par Stage I online application submit karen (SCT PC Civil: https://slprb.ap.gov.in/apply-online/pc-civil).",
+    "Preliminary Written Test ke baad qualify hone par Stage II application upload karen (PMT/PET se pehle)."
+   ],
+   "mistakes": [
+    "Bina apni notification PDF padhe apply karna (7 notifications, alag-alag eligibility)",
+    "Fee pay kiye bina Stage I form submit karna",
+    "Physical standards check kiye bina apply karna",
+    "16 दिसंबर ki last date miss karna"
+   ],
+   "extra_faq": [
+    {
+     "q": "AP Police (SLPRB) Recruitment 2026 me kitni vacancy hai?",
+     "a": "Kul 2,197 posts, 7 notifications me — SCT PC 1,156 (Civil 542, AR 285, Firemen 158, Warder 171), SI 378 (Civil 253, AR 116, SPF 9), PC Communications 200, PC Driver/Mechanic 213, SI Communications/PTO 60, FSL Scientific Assistant 43, Driver Operator (Fire Services) 147. Notifications 16/17.09.2026 ko publish hui thi."
+    },
+    {
+     "q": "AP Police (SLPRB) ke liye apply kaise karen aur last date kya hai?",
+     "a": "Online ONLY — https://slprb.ap.gov.in par. Har notification ki apni apply-online page hai (SCT PC Civil: https://slprb.ap.gov.in/apply-online/pc-civil). Apply window 27 नवंबर 2026 se 16 दिसंबर 2026 tak. Fee pehle pay karni hai (₹300 / local SC-ST ₹150), phir Stage I form submit hota hai; PWT qualify karne par Stage II application upload karni hai."
+    },
+    {
+     "q": "AP Police (SLPRB) ke liye qualification aur age kya hai?",
+     "a": "Constable/Warder/Firemen/Driver: Intermediate ya equivalent. Sub Inspector: kisi bhi recognised university ki Degree (SC/ST: Intermediate + degree studied). Age 1 July 2026 ko: Constable 18–32 saal (post codes 21 & 22 ke liye 18–24), SI 21–27 saal. EWS/BC (NCL)/SC/ST ko 5 saal tak ki relaxation. Physical standards: Men height 167.6 cm, chest 86.3 cm expanded; Women 152.5 cm; vision 6/6 (distant), 0/5 (near) — colour blindness/squint disqualify karta hai."
+    },
+    {
+     "q": "AP Police (SLPRB) ki fee aur selection kya hai?",
+     "a": "Fee: local OC (EWS samet) aur BC ₹300, local SC/ST ₹150; non-local candidates OC treat hote hain (₹300). Selection: Preliminary Written Test → Stage II application → PMT/PET → certificate verification. Women reservation: SI Civil (Post Code 11) me 33⅓%, SI AR (Post Code 12) me 20%."
     }
    ],
    "kit": [

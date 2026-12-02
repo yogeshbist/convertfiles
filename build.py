@@ -611,15 +611,37 @@ if '<!-- home:mock -->' not in index:
         '      <div class="guides" id="home-mock"><!-- home:mock -->\n<!-- /home:mock --></div>\n'
         '    </section>\n\n'
         '    <section class="home rv" id="about">', 1)
+# Homepage cards are per-EXAM (Yogesh, 2 Dec): an exam that has both tests
+# shows both start buttons on one card — Start PYQ Test + Start Mock Test
+# (Sample); a model-only exam shows its one button. Both-test exams first,
+# then the newest model papers; at most 6 cards on the homepage.
 _mkc = []
-for _m in MOCKTESTS:
-    _nq = len(load_json(_m['data'][:-5]))
-    _mkc.append('<a class="gcard rv xmini" href="/mock-tests/%s/">'
-                '<span class="cat">%s</span>'
-                '<h3>%s</h3><p>%s</p><span class="rt">%d questions \u00b7 %d min \u00b7 Free</span></a>'
-                % (_m['slug'],
-                   'Model Paper \u00b7 Sample Test' if _m.get('kind') == 'model' else 'Previous Year Paper',
-                   esc(_m['title_en']), esc(_m['paper_en']), _nq, _m['minutes']))
+_home_cards = []
+_shown_pairs = set()
+for _e in EXAMS:
+    _p, _md = _e.get('mock'), _e.get('model')
+    if _p in MOCK_BY_SLUG and _md in MOCK_BY_SLUG and (_p, _md) not in _shown_pairs:
+        _shown_pairs.add((_p, _md))
+        _home_cards.append((_e, _p, _md))
+for _m in reversed(MOCKTESTS):
+    if len(_home_cards) >= 6:
+        break
+    if _m.get('kind') != 'model':
+        continue
+    for _e in EXAMS:
+        if _e.get('model') == _m['slug'] and not _e.get('mock'):
+            _home_cards.append((_e, None, _m['slug']))
+            break
+for _e, _p, _md in _home_cards[:6]:
+    _btns = ''
+    if _p:
+        _btns += '<a class="btn primary sm" href="/mock-tests/%s/">Start PYQ Test</a> ' % _p
+    if _md:
+        _btns += '<a class="btn sm" href="/mock-tests/%s/">Start Mock Test (Sample)</a>' % _md
+    _mkc.append('<div class="gcard rv xmini"><span class="cat">%s</span>'
+                '<h3>%s</h3><p>%s</p><p class="rt">%s</p></div>'
+                % ('PYQ + Sample \u00b7 Free Mock Tests' if _p else 'Sample Paper \u00b7 Free Mock Test',
+                   esc(_e['en']['name']), esc(_e['board_en']), _btns))
 index = replace_block(index, 'home:mock', ''.join(_mkc))
 index = re.sub(r'(<a class="btn sm" href="/exam-forms/">)(?:All exams|See all \d+ sarkari exam forms)(</a>)',
                r'\g<1>See all %d sarkari exam forms\g<2>' % len(OPEN_EXAMS), index)
@@ -2064,6 +2086,15 @@ for _lang in ('en', 'hi'):
         'Free online tests from real previous-year papers and official-pattern model papers — timer, auto-submit and topic-wise feedback.'))
     write(_base + 'mock-tests/index.html', hide_converter(strip_home(_hpage)))
 
+# Sibling-test map (Yogesh, 2 Dec): when an exam has BOTH a PYQ test and a
+# Sample test, each test page links to the other, so a student who lands on
+# one can reach the second test from there too.
+_SIBLING = {}
+for _e in EXAMS:
+    if _e.get('mock') in MOCK_BY_SLUG and _e.get('model') in MOCK_BY_SLUG:
+        _SIBLING[_e['mock']] = _e['model']
+        _SIBLING[_e['model']] = _e['mock']
+
 for _m in MOCKTESTS:
     _qs = load_json(_m['data'][:-5])
     _nq = len(_qs)
@@ -2087,7 +2118,12 @@ for _m in MOCKTESTS:
         '<li>Right side ki palette se kisi bhi sawal par seedha ja sakte ho.</li>'
         '<li>Submit karte hi turant result — score, accuracy, speed aur <b>topic-wise feedback</b> ke saath.</li>'
         '<li>Ye test sirf isi page par chalega — paper download ya print nahi hoga, aur aapke jawab kahin save nahi hote.</li></ul>'
-        '<div class="mt-btnrow"><button class="btn primary" id="mt-start" style="font-size:16px">Start Test →</button></div>'
+        '<div class="mt-btnrow"><button class="btn primary" id="mt-start" style="font-size:16px">Start Test →</button></div>' +
+        (('<p class="mt-small" style="text-align:center;margin-top:10px">Isi exam ka dusra test bhi do: '
+          '<a href="/mock-tests/%s/"><b>%s</b></a></p>' % (
+              _SIBLING[_m['slug']],
+              'Sample Mock Test (Model Paper) →' if MOCK_BY_SLUG[_SIBLING[_m['slug']]].get('kind') == 'model'
+              else 'PYQ Test (asal Previous-Year Paper) →')) if _m['slug'] in _SIBLING else '') +
         '</div></section>')
     _tb.append(
         '<section id="mt-screen-test" hidden><div class="mt-topbar"><div class="mt-topbar-in">'

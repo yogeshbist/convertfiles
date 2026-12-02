@@ -1933,25 +1933,36 @@ def _mock_exam_card(e, lang):
         when = 'Form band ho gaya' if hi else 'Form closed'
         chip = 'Exam ho gaya / result baaki' if hi else 'Exam over / result awaited'
     if ready:
-        chip = 'Mock Test LIVE' if _pyq_ready else 'Model Test LIVE'
+        # Yogesh (2 Dec): an exam that has a PYQ gets TWO start buttons on its
+        # hub card — one for the PYQ test, one for the Sample (Model) test.
+        # An exam with only one test gets that one button.
+        chip = ('PYQ + Sample LIVE' if (_pyq_ready and _model_ready) else
+                ('Mock Test LIVE' if _pyq_ready else 'Model Test LIVE'))
         link = '/mock-tests/%s/' % (e['mock'] if _pyq_ready else e['model'])
-        btn = 'Mock Test दो — Free' if hi else 'Take the Mock Test — Free'
+        _btns = []
+        if _pyq_ready:
+            _btns.append('<a class="btn primary" href="/mock-tests/%s/">%s</a>' % (
+                e['mock'], 'PYQ Test शुरू करो — Free' if hi else 'Start PYQ Test — Free'))
+        if _model_ready:
+            _btns.append('<a class="btn%s" href="/mock-tests/%s/">%s</a>' % (
+                '' if _pyq_ready else ' primary', e['model'],
+                'Sample Test शुरू करो — Free' if hi else 'Start Sample Test — Free'))
+        btn = ' '.join(_btns)
     else:
         link = '/' + exam_path(e, lang)
-        btn = 'Exam ki jaankari' if hi else 'Exam details'
+        btn = '<a class="btn" href="%s">%s</a>' % (link, 'Exam ki jaankari' if hi else 'Exam details')
     cells = ''
     if e.get('posts'):
         cells += '<div class="ecell"><span>%s</span><b>%s</b></div>' % ('कुल पद' if hi else 'Total posts', '{:,}'.format(e['posts']))
     cells += '<div class="ecell"><span>%s</span><b>%s</b></div>' % ('स्थिति' if hi else 'Status', when)
-    cells += '<div class="ecell"><span>Mock Test</span><b>%s</b></div>' % ((('Ready' if _pyq_ready else 'Model ready') if ready else 'Coming soon'),)
+    cells += '<div class="ecell"><span>Mock Test</span><b>%s</b></div>' % ((('PYQ + Sample ready' if _model_ready else 'Ready') if _pyq_ready else ('Model ready' if ready else 'Coming soon')),)
     return ('<article class="ecard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
             '<span class="status-chip %s">%s</span></div>'
             '<span class="cat">%s</span><h3><a href="%s">%s</a></h3>'
             '<div class="ecard-grid">%s</div>'
-            '<p><a class="btn%s" href="%s">%s</a></p></article>' % (
+            '<p>%s</p></article>' % (
         _search_text(e), esc(e['advt']), 'open' if ready else 'closed', chip,
-        esc(e['board_' + lang]), link, esc(c['name']), cells,
-        ' primary' if ready else '', link, btn))
+        esc(e['board_' + lang]), link, esc(c['name']), cells, btn))
 
 
 _MOCK_FAQS = {

@@ -51945,7 +51945,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "du-assistant-prelims-model-1"
  },
  {
   "slug": "du-assistant-additional-posts-2026",
@@ -52176,7 +52177,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "du-assistant-prelims-model-1"
  },
  {
   "slug": "du-faculty-technology-non-teaching-2026",
@@ -52628,7 +52630,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ssc-steno-grade-c-ldce-model-1"
  },
  {
   "slug": "tn-nhm-staff-nurse-2026",
@@ -53747,7 +53750,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "psb-specialist-officer-model-1"
  },
  {
   "slug": "ap-police-slprb-recruitment-2026",
@@ -53972,6 +53976,7 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ap-police-pc-prelims-model-1"
  }
 ]

@@ -3698,5 +3698,137 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne WBPSC Sub-Surveyor (Advt. 22/2024) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model sirf <b>Paper-II</b> ka hai: English 50 · Elementary Mathematics 50 · Survey Engineering 100 — kul 200 sawal, 200 ank, 150 minute, galat jawab par −0.25. <b>Caveat:</b> bharti me <b>Paper-I (Bengali/Nepali, 50 ank, 1 ghanta)</b> bhi hai, lekin wah descriptive (conventional) type ka sirf <b>qualifying</b> paper hai (30% pass marks chahiye) — uska MCQ model nahi banta, isliye wah isme shaamil nahi hai. Final merit sirf Paper-II ke ankon par banti hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "du-assistant-prelims-model-1",
+  "exam_slug": "du-senior-assistant-assistant-2026",
+  "kind": "model",
+  "title_en": "DU Senior Assistant & Assistant Prelims — Model Paper (Sample Test)",
+  "title_hi": "DU Senior Assistant & Assistant Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "DU Senior Assistant & Assistant Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern (Advt R&P/323/2026 & R&P/325/2026) · General Knowledge 20 · Reasoning 20 · General Mathematical Ability 20 · Administration of Higher Educational Institutions 40 · 100 questions · 150 minutes",
+  "paper_hi": "Official Prelims pattern (Advt R&P/323/2026 aur R&P/325/2026) par bana model paper (sample test) · General Knowledge 20 · Reasoning 20 · General Mathematical Ability 20 · Administration of Higher Educational Institutions 40 · 100 सवाल · 150 मिनट",
+  "minutes": 150,
+  "neg": 0.25,
+  "data": "mock/du-assistant-prelims-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "Reasoning",
+    20
+   ],
+   [
+    "General Mathematical Ability",
+    20
+   ],
+   [
+    "Administration of Higher Educational Institutions",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Delhi University Senior Assistant & Assistant ke <b>official Prelims pattern</b> (Advt R&P/323/2026 aur R&P/325/2026 ki Scheme of Examination: ek MCQ paper — 100 questions, 200 marks, 2 ghante 30 minute) ke hisaab se khud banaye hain. Ye model <b>sirf Preliminary Test (Stage 1, shortlisting)</b> ka hai — Main Examination descriptive hai (200 marks, merit usi par) aur Skill Test qualifying hai (100 marks, 50 pass); dono is test me nahi hain. Asal marking: har sawal 2 ank (kul 200), galat par −0.5; practice engine flat +1/−0.25 deta hai (wahi 1/4 anupaat). Pehle section ka naam Senior Assistant ke liye 'General Knowledge' aur Assistant ke liye 'General Studies' hai — syllabus ek hi hai. Prelim ki cut-off fixed nahi hoti (top-5% ke average score ki 50%). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Delhi University Senior Assistant & Assistant ke <b>official Prelims pattern</b> (Advt R&P/323/2026 aur R&P/325/2026 ki Scheme of Examination: ek MCQ paper — 100 सवाल, 200 अंक, 2 घंटे 30 मिनट) ke hisaab se khud banaye hain. Ye model <b>sirf Preliminary Test (Stage 1, shortlisting)</b> ka hai — Main Examination descriptive hai (200 अंक, merit usi par) aur Skill Test qualifying hai (100 अंक, 50 pass); dono is test me nahi hain. Asal marking: har sawal 2 अंक (kul 200), galat par −0.5; practice engine flat +1/−0.25 deta hai (wahi 1/4 अनुपात). Pehle section ka naam Senior Assistant ke liye 'General Knowledge' aur Assistant ke liye 'General Studies' hai — syllabus ek hi hai. Prelim ki cut-off fixed nahi hoti (top-5% ke average score ki 50%). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ssc-steno-grade-c-ldce-model-1",
+  "exam_slug": "ssc-stenographer-grade-c-ldce-2026",
+  "kind": "model",
+  "title_en": "SSC Grade 'C' Stenographers LDCE — Model Paper (Sample Test)",
+  "title_hi": "SSC Grade 'C' Stenographers LDCE — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC Grade 'C' Stenographers LDCE",
+  "paper_en": "Model paper (sample test) on the official CBT Part-A pattern (Notice No. 4/12/2026-CONF-5) · General Awareness 100 · English Language 100 · 200 questions · 120 minutes",
+  "paper_hi": "Official CBT Part-A pattern (Notice No. 4/12/2026-CONF-5) par bana model paper (sample test) · General Awareness 100 · English Language 100 · 200 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/ssc-steno-grade-c-ldce-model-1.json",
+  "sections": [
+   [
+    "General Awareness",
+    100
+   ],
+   [
+    "Comprehension & Knowledge of English Language",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Grade 'C' Stenographers LDCE ke <b>official CBT Part-A pattern</b> (Notice No. 4/12/2026-CONF-5, Para 36: 200 questions, 200 marks, 2 ghante, galat par −0.25) ke hisaab se khud banaye hain. Ye exam <b>departmental-only</b> hai — sirf serving Stenographer Grade 'D' (CSSS/RBSSS/AFHQ/IFS(B)/ECI/CVC) apply kar sakte hain; aam aspirant eligible nahi hai. Ye model <b>sirf Part-A CBT</b> ka hai — Part-B Shorthand Skill Test (10-minute dictation @ 100 w.p.m.) ka MCQ model nahi banta, isliye woh isme nahi hai. Sections ke andar ka topic-bantwara model ka apna hai (notice sirf 100+100 ginati deta hai). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Grade 'C' Stenographers LDCE ke <b>official CBT Part-A pattern</b> (Notice No. 4/12/2026-CONF-5, Para 36: 200 सवाल, 200 अंक, 2 घंटे, गलत पर −0.25) ke hisaab se khud banaye hain. Ye exam <b>departmental-only</b> hai — sirf serving Stenographer Grade 'D' (CSSS/RBSSS/AFHQ/IFS(B)/ECI/CVC) apply kar sakte hain; aam aspirant eligible nahi hai. Ye model <b>sirf Part-A CBT</b> ka hai — Part-B Shorthand Skill Test (10-minute dictation @ 100 w.p.m.) ka MCQ model nahi banta, isliye woh isme nahi hai. Sections ke andar ka topic-बंटवारा model ka apna hai (notice sirf 100+100 गिनती deta hai). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "psb-specialist-officer-model-1",
+  "exam_slug": "punjab-sind-bank-specialist-officer-2026",
+  "kind": "model",
+  "title_en": "Punjab & Sind Bank Specialist Officer — Model Paper (Sample Test)",
+  "title_hi": "Punjab & Sind Bank Specialist Officer — मॉडल Paper (Sample Test)",
+  "crumb_en": "Punjab & Sind Bank Specialist Officer",
+  "paper_en": "Model paper (sample test) on the official online test pattern · English Language 20 · General Awareness 20 · Professional Knowledge (IT) 60 · 100 questions · 105 minutes",
+  "paper_hi": "Official online test pattern par bana model paper (sample test) · English Language 20 · General Awareness 20 · Professional Knowledge (IT) 60 · 100 सवाल · 105 मिनट",
+  "minutes": 105,
+  "neg": 0,
+  "data": "mock/psb-specialist-officer-model-1.json",
+  "sections": [
+   [
+    "English Language",
+    20
+   ],
+   [
+    "General Awareness",
+    20
+   ],
+   [
+    "Professional Knowledge (Information Technology)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab & Sind Bank Specialist Officer ke <b>official online test pattern</b> (notification Section 6: English 20 · General Awareness 20 · Professional Knowledge 60 = 100 questions, 100 marks, 105 minutes) ke hisaab se khud banaye hain. Professional Knowledge section <b>sirf Manager – IT (46 posts, sabse bada specialization)</b> ki discipline par hai — Forex, Credit, Cyber Security, Agriculture, Treasury, AI aur baaki specializations ke candidates ka PK alag discipline ka hoga, unhe ye paper cover nahi karta. <b>Negative marking notification me specified nahi hai</b>, isliye is test me galat jawab par koi katauti nahi rakhi gayi hai. Sectional timing (English 15 min · GA 30 min · PK 60 min) notification se li gayi hai — engine me ek hi kul timer hota hai. Sirf Professional Knowledge ke marks shortlisting/rank list ke liye gine jate hain. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab & Sind Bank Specialist Officer ke <b>official online test pattern</b> (notification Section 6: English 20 · General Awareness 20 · Professional Knowledge 60 = 100 सवाल, 100 अंक, 105 मिनट) ke hisaab se khud banaye hain. Professional Knowledge section <b>sirf Manager – IT (46 posts, sabse bada specialization)</b> ki discipline par hai — Forex, Credit, Cyber Security, Agriculture, Treasury, AI aur baaki specializations ke candidates ka PK alag discipline ka hoga, unhe ye paper cover nahi karta. <b>Negative marking notification me specified nahi hai</b>, isliye is test me galat jawab par koi katauti nahi rakhi gayi hai. Sectional timing (English 15 min · GA 30 min · PK 60 min) notification se li gayi hai — engine me ek hi kul timer hota hai. Sirf Professional Knowledge ke marks shortlisting/rank list ke liye gine jate hain. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ap-police-pc-prelims-model-1",
+  "exam_slug": "ap-police-slprb-recruitment-2026",
+  "kind": "model",
+  "title_en": "AP Police SCT Constable Prelims — Model Paper (Sample Test)",
+  "title_hi": "AP Police SCT Constable Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "AP Police SCT Constable Prelims",
+  "paper_en": "Model paper (sample test) on the official SCT PC Prelims pattern (Rc.No.91/SLPRB/Rect.2/2026) · English 30 · Arithmetic 30 · Reasoning & Mental Ability 35 · General Science 30 · History 30 · Geography, Polity & Economy 30 · Current Affairs 15 · 200 questions · 180 minutes",
+  "paper_hi": "Official SCT PC Prelims pattern (Rc.No.91/SLPRB/Rect.2/2026) par bana model paper (sample test) · English 30 · Arithmetic 30 · Reasoning & Mental Ability 35 · General Science 30 · History 30 · Geography, Polity & Economy 30 · Current Affairs 15 · 200 सवाल · 180 मिनट",
+  "minutes": 180,
+  "neg": 0,
+  "data": "mock/ap-police-pc-prelims-model-1.json",
+  "sections": [
+   [
+    "English",
+    30
+   ],
+   [
+    "Arithmetic",
+    30
+   ],
+   [
+    "Reasoning and Mental Ability",
+    35
+   ],
+   [
+    "General Science",
+    30
+   ],
+   [
+    "History of India",
+    30
+   ],
+   [
+    "Indian Geography, Polity and Economy",
+    30
+   ],
+   [
+    "Current Affairs",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 questions, 200 marks, 3 ghante) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-bantwara notification me fix nahi hai — ye bantwara model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 सवाल, 200 अंक, 3 घंटे) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-बंटवारा notification me fix nahi hai — ye बंटवारा model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

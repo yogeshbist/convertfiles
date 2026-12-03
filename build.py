@@ -360,6 +360,42 @@ OPEN_EXAMS = [e for e in EXAMS if exam_stage(e) == 'open']
 RESULT_EXAMS = sorted((e for e in EXAMS if exam_stage(e) != 'open'),
                       key=exam_closed_date, reverse=True)
 EXAMS_SORTED = sorted(OPEN_EXAMS, key=lambda e: e['dates']['apply_end'])
+
+# ------------------------------------------------------- Web Stories (AMP)
+# One story per exam listed in content/stories.json, generated data-first:
+# posts + last date come from exams.json itself; stories.json carries only
+# short presentation strings, and every number printed in the fee/photo/
+# signature slides must literally appear in that exam's fees/specs text
+# (build-time guard below). A story is built only while its exam is open.
+# Slides are PIL renders (storygen.py, the approved Liquid Glass demo
+# design); they regenerate only when a source file is newer than them.
+STORIES = load_json('stories') if os.path.exists('content/stories.json') else []
+STORY_MAP = {}
+for _s in STORIES:
+    _e = next((x for x in EXAMS if x['slug'] == _s['slug']), None)
+    if _e is not None and exam_stage(_e) == 'open':
+        STORY_MAP[_s['slug']] = (_e, _s)
+if STORY_MAP:
+    import re as _re_st
+    import storygen as _storygen
+    _src_mtime = max(os.path.getmtime('content/stories.json'),
+                     os.path.getmtime('content/exams.json'),
+                     os.path.getmtime(os.path.join(ROOT, 'storygen.py')))
+    for _slug, (_e, _s) in STORY_MAP.items():
+        _facts_txt = ' '.join(_e['en'].get('fees', []) + _e['en'].get('specs', []))
+        for _fld in ('fee_big', 'photo_big', 'sign_big', 'photo_sub', 'sign_sub'):
+            for _num in _re_st.findall(r'\d+', _s.get(_fld, '')):
+                assert _num in _facts_txt, \
+                    'story %s: number %s in %s not found in exams.json fees/specs' % (_slug, _num, _fld)
+        _outdir = os.path.join(ROOT, 'assets', 'stories', _slug)
+        _p1 = os.path.join(_outdir, 'p1.jpg')
+        if not (os.path.exists(_p1) and os.path.getmtime(_p1) > _src_mtime):
+            _storygen.make_slides(
+                {'posts': _e['posts'],
+                 'apply_end': datetime.date.fromisoformat(_e['dates']['apply_end']),
+                 'today': datetime.date.today()},
+                _s, _outdir)
+
 GUIDE_TO_EXAMS = {}
 for _e in EXAMS:
     for _lang in ('en', 'hi'):
@@ -1496,6 +1532,10 @@ def exam_detail(e, lang):
             'सारे papers इसी exam के official pattern पर हैं — वही timing, वही negative marking, वही sections। एक-एक करके सारे दो, हर बार result में topic-wise feedback मिलेगा।' if hi else
             'Every paper follows this exam\u2019s official pattern — same timing, same negative marking, same sections. Take them one by one; every result gives topic-wise feedback.',
             ''.join(_pcards)))
+    if e['slug'] in STORY_MAP:
+        body.append('<p class="mt-examlink"><a class="btn" href="/stories/%s/">📖 %s</a></p>' % (
+            e['slug'], 'Web Story — 5 slides me is exam ki poori jankari' if hi else
+            'Web Story — this exam in 5 quick slides'))
     # Channel join block (Yogesh, 3 Dec): every exam page carries the two
     # channel buttons near the Form Kit / Apply area, so a one-time visitor
     # can become a daily follower. Same markup on the mock-test pages.
@@ -2255,6 +2295,86 @@ for _m in MOCKTESTS:
     _tpage = _tpage.replace(HERO_P, ('<p>Official pattern par bana model (sample) paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']) if _is_model else
         ('<p>Asal previous-year paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']))
     write('mock-tests/' + _m['slug'] + '/index.html', hide_converter(strip_home(_tpage)))
+
+
+# ------------------------------------------------------------- Web Stories
+# AMP story pages (standalone documents, not the BASE template) + the
+# /stories/ hub. Facts come from exams.json via STORY_MAP; the last page
+# carries the amp-story-page-outlink to the exam's own page.
+_AMP_BOILER = ('<style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;'
+               '-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;'
+               'animation:-amp-start 8s steps(1,end) 0s 1 normal both}'
+               '@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}'
+               '@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}'
+               '@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}'
+               '@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}'
+               '@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style>'
+               '<noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;'
+               '-ms-animation:none;animation:none}</style></noscript>')
+for _slug, (_e, _s) in STORY_MAP.items():
+    _pages = []
+    _alts = ['%s — %s posts, last date aur poori jankari' % (_s['kicker'], '{:,}'.format(_e['posts'])),
+             '%s — last date' % _s['kicker'], '%s — eligibility aur fee' % _s['kicker'],
+             '%s — photo aur signature size' % _s['kicker'], '%s — poori jankari aur apply link' % _s['kicker']]
+    for _i in range(1, 6):
+        _outlink = ''
+        if _i == 5:
+            _outlink = ('<amp-story-page-outlink layout="nodisplay">'
+                        '<a href="%s/exam-forms/%s/">Poori Jankari + Apply Link</a>'
+                        '</amp-story-page-outlink>' % (DOMAIN, _slug))
+        _pages.append('<amp-story-page id="page%d"><amp-story-grid-layer template="fill">'
+                      '<amp-img src="%s/assets/stories/%s/p%d.jpg" width="1080" height="1920" '
+                      'layout="responsive" alt="%s"></amp-img></amp-story-grid-layer>%s</amp-story-page>'
+                      % (_i, DOMAIN, _slug, _i, esc(_alts[_i - 1]), _outlink))
+    _story_html = (
+        '<!doctype html><html amp lang="en"><head><meta charset="utf-8">'
+        '<title>%s — Web Story | ConvertFiles</title>'
+        '<link rel="canonical" href="%s/stories/%s/">'
+        '<meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">'
+        '<meta name="description" content="%s">'
+        '<script async src="https://cdn.ampproject.org/v0.js"></script>'
+        '<script async custom-element="amp-story" src="https://cdn.ampproject.org/v0/amp-story-1.0.js"></script>'
+        '%s</head><body>'
+        '<amp-story standalone title="%s" publisher="ConvertFiles" '
+        'publisher-logo-src="%s/assets/logo.png" poster-portrait-src="%s/assets/stories/%s/p1.jpg">'
+        '%s</amp-story></body></html>'
+        % (esc(_e['en']['name']), DOMAIN, _slug,
+           esc('%s: %s posts, last date %s — eligibility, fee, photo-signature size aur apply link, 5 slides me.' % (
+               _e['en']['name'], '{:,}'.format(_e['posts']), dstr(_e['dates']['apply_end'], 'en'))),
+           _AMP_BOILER, esc(_e['en']['name']), DOMAIN, DOMAIN, _slug, ''.join(_pages)))
+    write('stories/' + _slug + '/index.html', _story_html)
+
+if STORY_MAP:
+    _shb = ['<section class="seo hub exam-hub">']
+    _sc, _sc_ld = crumbs([('Home', '/'), ('Web Stories', None)])
+    _shb.append(_sc)
+    _shb.append('<p class="lead">Har bade exam ki kahani, 5 slides me — posts, last date, eligibility, fee aur photo-signature size. Slide par tap karo, poori story dekho, aur aakhir me seedha exam ke page par jao.</p>')
+    _scards = []
+    for _e in EXAMS_SORTED:
+        if _e['slug'] not in STORY_MAP:
+            continue
+        _scards.append('<article class="ecard"><div class="ecard-head"><span class="advt-chip">%s</span>'
+                       '<span class="status-chip open">WEB STORY</span></div>'
+                       '<a href="/stories/%s/"><img src="/assets/stories/%s/p1.jpg" alt="%s" '
+                       'style="width:100%%;border-radius:12px" loading="lazy"></a>'
+                       '<h3><a href="/stories/%s/">%s</a></h3>'
+                       '<div class="ecard-grid"><div class="ecell"><span>Total posts</span><b>%s</b></div>'
+                       '<div class="ecell"><span>Last date</span><b>%s</b></div></div>'
+                       '<p><a class="btn primary" href="/stories/%s/">Story Dekho</a> '
+                       '<a class="btn" href="/exam-forms/%s/">Exam Page</a></p></article>'
+                       % (esc(_e['advt']), _e['slug'], _e['slug'], esc(_e['en']['name']),
+                          _e['slug'], esc(_e['en']['name']), '{:,}'.format(_e['posts']),
+                          dstr(_e['dates']['apply_end'], 'en'), _e['slug'], _e['slug']))
+    _shb.append('<div class="exam-grid">' + ''.join(_scards) + '</div>')
+    _shb.append('</section>')
+    _spage = replace_block(BASE, 'page:meta', page_meta(
+        'Web Stories — Sarkari Exam ki Jankari 5 Slides Me | ConvertFiles',
+        'Bade sarkari exams ki web stories: posts, last date, eligibility, fee aur photo-signature size — 5 slides me, seedha apply link ke saath.',
+        'stories/', jsonld=[_sc_ld]))
+    _spage = replace_block(_spage, 'page:body', '\n'.join(_shb))
+    _spage = _spage.replace('<h1>Free Online File Converter</h1>', '<h1>Web Stories</h1>')
+    _spage = _spage.replace(HERO_P, '<p>Har exam, 5 slides me — tap karke dekho, aakhir me poori jankari aur apply link.</p>')
+    write('stories/index.html', hide_converter(strip_home(_spage)))
 
 
 # ------------------------------------------------------------- IndexNow key

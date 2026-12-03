@@ -13,6 +13,7 @@ Reads site.json and:
 Everything is idempotent: run it again after any edit, then commit.
 """
 import datetime, hashlib, json, os, re, sys, html
+from urllib.parse import quote as _urlquote
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'seo'))
 import formats as SEO          # noqa: E402
@@ -2094,11 +2095,36 @@ for _e in EXAMS:
     if _e.get('mock') in MOCK_BY_SLUG and _e.get('model') in MOCK_BY_SLUG:
         _SIBLING[_e['mock']] = _e['model']
         _SIBLING[_e['model']] = _e['mock']
+_NQ = {m['slug']: len(load_json(m['data'][:-5])) for m in MOCKTESTS}
 
 for _m in MOCKTESTS:
     _qs = load_json(_m['data'][:-5])
     _nq = len(_qs)
-    _payload = json.dumps({'minutes': _m['minutes'], 'neg': _m['neg'], 'questions': _qs},
+    # Result-page "Aur tests do" + share/events data (Yogesh, 3 Dec): the
+    # sibling test of the same exam first, then the open exams with the
+    # nearest last dates (hub order), one test per exam, max 4 more.
+    _more_slugs = []
+    _seen_slugs = {_m['slug']}
+    if _m['slug'] in _SIBLING:
+        _more_slugs.append(_SIBLING[_m['slug']])
+        _seen_slugs.add(_SIBLING[_m['slug']])
+    for _e in EXAMS_SORTED:
+        if len(_more_slugs) >= 5:
+            break
+        for _f in ('mock', 'model'):
+            _s = _e.get(_f)
+            if _s in MOCK_BY_SLUG and _s not in _seen_slugs:
+                _more_slugs.append(_s)
+                _seen_slugs.add(_s)
+                break
+    _more_meta = [{'slug': _s, 'title': MOCK_BY_SLUG[_s]['title_en'],
+                   'kind': MOCK_BY_SLUG[_s].get('kind', 'pyq'),
+                   'nq': _NQ[_s], 'minutes': MOCK_BY_SLUG[_s]['minutes']}
+                  for _s in _more_slugs]
+    _payload = json.dumps({'minutes': _m['minutes'], 'neg': _m['neg'], 'questions': _qs,
+                           'slug': _m['slug'], 'title': _m['title_en'],
+                           'kind': _m.get('kind', 'pyq'),
+                           'sibling': _SIBLING.get(_m['slug']), 'more': _more_meta},
                           ensure_ascii=False).replace('</', '<\\/')
     _secrows = ''.join('<tr><td><b>%s</b></td><td>%d</td></tr>' % (esc(s), n) for s, n in _m['sections'])
     _tc, _tc_ld = crumbs([('Home', '/'), ('Mock Tests', '/mock-tests/'), (_m['crumb_en'], None)])
@@ -2124,6 +2150,13 @@ for _m in MOCKTESTS:
               _SIBLING[_m['slug']],
               'Sample Mock Test (Model Paper) →' if MOCK_BY_SLUG[_SIBLING[_m['slug']]].get('kind') == 'model'
               else 'PYQ Test (asal Previous-Year Paper) →')) if _m['slug'] in _SIBLING else '') +
+        ('<div class="mt-share"><span class="mt-small"><b>Ye test doston ke saath share karo:</b></span>'
+         '<button class="btn sm" id="mt-share-web" hidden>Share karo</button>'
+         '<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=%s">WhatsApp</a>'
+         '<a class="btn sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=%s&text=%s">Telegram</a></div>'
+         % (_urlquote('Free online mock test — %s: timer, instant result aur topic-wise feedback ke saath. Tum bhi do: %s/mock-tests/%s/' % (_m['title_en'], DOMAIN, _m['slug'])),
+            _urlquote('%s/mock-tests/%s/' % (DOMAIN, _m['slug'])),
+            _urlquote('Free online mock test — %s: timer, instant result aur topic-wise feedback ke saath. Tum bhi do!' % _m['title_en']))) +
         '</div></section>')
     _tb.append(
         '<section id="mt-screen-test" hidden><div class="mt-topbar"><div class="mt-topbar-in">'

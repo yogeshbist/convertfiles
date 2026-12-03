@@ -1693,9 +1693,46 @@
   function esc(s) { return (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   function attCount() { return answers.filter(function (a) { return a !== null; }).length; }
 
+  /* GA4 events + share (3 Dec 2026): events go through the page's existing
+     gtag (dataLayer queues them until gtag.js loads). Share uses the Web
+     Share API where available, with WhatsApp/Telegram fallback links. */
+  var started = false, dropVisSent = false;
+  function track(name, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        var p = { test_slug: DATA.slug, test_kind: DATA.kind || 'pyq' };
+        if (params) for (var k in params) p[k] = params[k];
+        window.gtag('event', name, p);
+      }
+    } catch (e) {}
+  }
+  function pageUrl() { return location.origin + '/mock-tests/' + DATA.slug + '/'; }
+  function bindWebShare(btn, text) {
+    if (!btn) return;
+    if (navigator.share) {
+      btn.hidden = false;
+      btn.onclick = function () {
+        navigator.share({ title: DATA.title, text: text, url: pageUrl() }).catch(function () {});
+      };
+    }
+  }
+  function shareRowHtml(label, text) {
+    return '<div class="mt-share"><span class="mt-small"><b>' + label + '</b></span>' +
+      '<button class="btn sm" id="mt-share-res" hidden>Share karo</button>' +
+      '<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(text + ' ' + pageUrl()) + '">WhatsApp</a>' +
+      '<a class="btn sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=' + encodeURIComponent(pageUrl()) + '&text=' + encodeURIComponent(text) + '">Telegram</a></div>';
+  }
+  function dropOff(via) {
+    if (!started || done) return;
+    track('test_drop_off', { questions_attempted: attCount(), current_question: cur + 1,
+      questions_total: QUESTIONS.length, via: via, transport_type: 'beacon' });
+  }
+
   function startTest() {
     $('mt-screen-start').hidden = true;
     $('mt-screen-test').hidden = false;
+    started = true;
+    track('test_start', { questions_total: QUESTIONS.length });
     lastTs = Date.now();
     timerId = setInterval(tick, 1000);
     renderQ(); renderPalette();
@@ -1851,8 +1888,24 @@
     h += '</table></div>';
     h += '<h3 class="mt-h3">Aapki Feedback — kahan sudhaar chahiye</h3><div class="mt-feedback"><ul>' +
       feedback(S, bySubj, topics).map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul></div>';
+    track('test_complete', { score: Math.round(S.score * 100) / 100, questions_total: QUESTIONS.length,
+      attempted: S.att, correct: S.cor, accuracy: S.acc, auto_submit: auto ? 1 : 0 });
+    track('result_view', { score: Math.round(S.score * 100) / 100 });
+    h += shareRowHtml('Apna result share karo:',
+      'Maine ' + DATA.title + ' me ' + (Math.round(S.score * 100) / 100) + '/' + QUESTIONS.length + ' score kiya! Tum bhi ye free mock test do:');
     h += '<div class="mt-btnrow"><button class="btn primary" onclick="location.reload()">Dobara Test Do</button>' +
       '<a class="btn" href="/mock-tests/">Saare Mock Tests</a></div></div>';
+    if (DATA.more && DATA.more.length) {
+      h += '<div class="mt-card"><h3 class="mt-h3" style="margin-top:0">Aur tests do — taiyaari jaari rakho</h3><div class="mt-more">';
+      DATA.more.forEach(function (t) {
+        h += '<a class="mt-morecard" href="/mock-tests/' + t.slug + '/">' +
+          '<span class="mt-tag">' + (t.kind === 'model' ? 'Sample Paper' : 'PYQ Paper') + (DATA.sibling === t.slug ? ' · Isi exam ka dusra test' : '') + '</span>' +
+          '<b>' + esc(t.title) + '</b>' +
+          '<span class="mt-small">' + t.nq + ' questions · ' + t.minutes + ' min · Free</span>' +
+          '<span class="btn primary sm">Start Test</span></a>';
+      });
+      h += '</div></div>';
+    }
     h += '<div class="mt-card"><h3 class="mt-h3" style="margin-top:0">Answers Review</h3><div class="mt-filters">' +
       '<button class="btn primary" data-f="all">Saare (' + QUESTIONS.length + ')</button>' +
       '<button class="btn" data-f="bad">Galat (' + S.wrong + ')</button>' +
@@ -1861,6 +1914,8 @@
     var res = $('mt-result');
     res.innerHTML = h;
     res.hidden = false;
+    bindWebShare($('mt-share-res'),
+      'Maine ' + DATA.title + ' me ' + (Math.round(S.score * 100) / 100) + '/' + QUESTIONS.length + ' score kiya! Tum bhi ye free mock test do:');
     function draw(f) {
       var r = '';
       QUESTIONS.forEach(function (q, i) {
@@ -1885,6 +1940,12 @@
     };
   }
   $('mt-start').onclick = startTest;
+  bindWebShare($('mt-share-web'),
+    'Free online mock test — ' + DATA.title + ': timer, instant result aur topic-wise feedback ke saath. Tum bhi do!');
+  window.addEventListener('beforeunload', function () { dropOff('unload'); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden' && !dropVisSent) { dropVisSent = true; dropOff('hidden'); }
+  });
   $('mt-submit-top').onclick = askSubmit;
   $('mt-submit2').onclick = askSubmit;
   $('mt-modal-no').onclick = function () { $('mt-modal').classList.remove('open'); };

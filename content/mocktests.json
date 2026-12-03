@@ -4353,5 +4353,71 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPSSSC Junior Engineer Mains (Advt 24-Exam/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Technical Subject 65, Computer and Information Technology 15, General Information Related to Uttar Pradesh 20 — kul 100 sawal, 100 marks, 120 minute; galat jawab par 0.25 negative. Ye paper <b>Mechanical branch</b> ka hai. Electrical branch (Advt 25-Exam/2026) ka technical section alag hoga — Computer aur UP GK wale hisse dono branches ke liye ek jaise hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "sbi-sco-rajbhasha-model-1",
+  "exam_slug": "sbi-sco-rajbhasha-adhikari-2026",
+  "kind": "model",
+  "title_en": "SBI SCO Rajbhasha Adhikari — Model Paper (Sample Test)",
+  "title_hi": "SBI SCO Rajbhasha Adhikari — मॉडल Paper (Sample Test)",
+  "crumb_en": "SBI SCO Rajbhasha Adhikari",
+  "paper_en": "Model paper (sample test) on the official pattern · Test of Reasoning 25 · General Awareness 25 · English Language 25 · Professional Knowledge (Rajbhasha) 25 · 100 questions · 80 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Test of Reasoning 25 · General Awareness 25 · English Language 25 · Professional Knowledge (Rajbhasha) 25 · 100 सवाल · 80 मिनट · कोई negative marking नहीं",
+  "minutes": 80,
+  "neg": "0",
+  "data": "mock/sbi-sco-rajbhasha-model-1.json",
+  "sections": [
+   [
+    "Test of Reasoning",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "English Language",
+    25
+   ],
+   [
+    "Professional Knowledge",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Rajbhasha Adhikari bharti (Advertisement No. CRPD/SCO/2026-27/32) ke <b>official pattern</b> ke hisaab se khud banaye hain: Test of Reasoning 25 · General Awareness 25 · English Language 25 · Professional Knowledge (Rajbhasha) 25 — kul 100 sawal, 80 minute, koi negative marking nahi. <b>Ye paper sirf Objective Test cover karta hai.</b> Asal exam me Reasoning, General Awareness aur English <b>qualifying only</b> hain (unke marks merit me nahi gine jate) — merit ke liye sirf Professional Knowledge (25 ank) gina jata hai. Descriptive Test (26 sawal, 75 ank, 100 minute — Hindi typing, Inscript/Remington keyboard) aur Interview (100 ank; final merit Written 70% : Interview 30%) is Model paper me shamil NAHI hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Rajbhasha Adhikari bharti (Advertisement No. CRPD/SCO/2026-27/32) ke <b>official pattern</b> ke hisaab se khud banaye hain: Test of Reasoning 25 · General Awareness 25 · English Language 25 · Professional Knowledge (Rajbhasha) 25 — kul 100 sawal, 80 minute, koi negative marking nahi. <b>Ye paper sirf Objective Test cover karta hai.</b> Asal exam me Reasoning, General Awareness aur English <b>sirf qualifying</b> hain — merit ke liye sirf Professional Knowledge (25 ank) gina jata hai. Descriptive Test (26 sawal, 75 ank, 100 minute — Hindi typing) aur Interview (100 ank) is Model paper me shamil NAHI hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice ke liye hai."
+ },
+ {
+  "slug": "csir-igib-technician-model-1",
+  "exam_slug": "csir-igib-technician-2026",
+  "kind": "model",
+  "title_en": "CSIR-IGIB Technician — Model Paper (Sample Test)",
+  "title_hi": "CSIR-IGIB Technician — मॉडल Paper (Sample Test)",
+  "crumb_en": "CSIR-IGIB Technician",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I Mental Ability 50 · Paper-II General Awareness 25 + English 25 · Paper-III Medical Lab Technician 50 · 150 questions · 400 marks (real marking) · 150 minutes · Real marking: Paper-I 2 marks/question with NO negative; Paper-II & III 3 marks/question, −1 per wrong answer (practice test: 1 mark/question, −1/3 per wrong answer)",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-I Mental Ability 50 · Paper-II GA 25 + English 25 · Paper-III Medical Lab Technician 50 · 150 सवाल · 400 अंक (असल marking) · 150 मिनट · असल marking: Paper-I प्रति सवाल 2 अंक, कोई negative नहीं; Paper-II व III प्रति सवाल 3 अंक, −1 प्रति गलत उत्तर (practice test me: प्रति सवाल 1 अंक, −1/3 प्रति गलत उत्तर)",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/csir-igib-technician-model-1.json",
+  "sections": [
+   [
+    "Mental Ability Test (Paper-I)",
+    50
+   ],
+   [
+    "General Awareness (Paper-II)",
+    25
+   ],
+   [
+    "English Language (Paper-II)",
+    25
+   ],
+   [
+    "Medical Lab Technician — Concerned Subject (Paper-III)",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-IGIB Technician (Grade II) (Advt. No. 05/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. <b>Asal marking saaf-saaf:</b> Paper-I Mental Ability = 50 sawal × <b>2 ank</b> = 100 ank aur usme <b>koi negative marking NAHI</b> hai; Paper-II = General Awareness 25 × <b>3 ank</b> + English 25 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; Paper-III Concerned Subject = 50 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; kul <b>150 sawal / 400 ank</b>, 150 minute (Trade Test iske alawa qualifying hai). Final merit Paper-II + Paper-III par banti hai. <b>Practice test ki seema (imaandaari se):</b> hamara engine ek hi negative leta hai, isliye yahan har sawal 1 ank ka mana gaya hai aur negative <b>1/3</b> rakha hai — ye wahi anupaat hai jo asal exam ke 100 sawalon / 300 ankon (Paper-II + III) par lagu hota hai; <b>lekin is practice test me Paper-I ke galat jawabon par bhi 1/3 katega, jabki asal exam me Paper-I par negative hai hi nahi</b> — apna score usi hisaab se samjhein. Dhyaan dein: asal Paper-III har trade ke liye alag hota hai; is model ka Paper-III sirf <b>Medical Lab Technician</b> trade par hai (7/8 posts — sabse bada group); RAC trade ke candidates ke liye Paper-I + Paper-II waisi hi lagegi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "नोट: यह एक <b>मॉडल Paper (Sample Test)</b> है — इसके सारे सवाल ConvertFiles ने CSIR-IGIB Technician (Grade II) (विज्ञापन संख्या 05/2026) के <b>official pattern</b> के हिसाब से खुद बनाए हैं। <b>असल marking साफ-साफ:</b> Paper-I Mental Ability = 50 सवाल × <b>2 अंक</b> = 100 अंक और उसमें <b>कोई negative marking नहीं</b> है; Paper-II = General Awareness 25 × <b>3 अंक</b> + English 25 × <b>3 अंक</b> = 150 अंक, गलत जवाब पर <b>−1</b>; Paper-III Concerned Subject = 50 × <b>3 अंक</b> = 150 अंक, गलत जवाब पर <b>−1</b>; कुल <b>150 सवाल / 400 अंक</b>, 150 मिनट (Trade Test इसके अलावा qualifying है)। Final merit Paper-II + Paper-III पर बनती है। <b>Practice test की सीमा (ईमानदारी से):</b> हमारा engine एक ही negative लेता है, इसलिए यहाँ हर सवाल 1 अंक का माना गया है और negative <b>1/3</b> रखा है — यही अनुपात असल exam के 100 सवालों / 300 अंकों (Paper-II + III) पर लागू होता है; <b>लेकिन इस practice test में Paper-I के गलत जवाबों पर भी 1/3 कटेगा, जबकि असल exam में Paper-I पर negative है ही नहीं</b> — अपना score उसी हिसाब से समझें। ध्यान दें: असल Paper-III हर trade के लिए अलग होता है; इस model का Paper-III सिर्फ <b>Medical Lab Technician</b> trade पर है (7/8 posts — सबसे बड़ा group); RAC trade के candidates के लिए Paper-I + Paper-II वैसी ही लगेगी। ये board के असल (previous-year) सवाल <b>नहीं</b> हैं। Test सिर्फ practice / preparation के लिए है; हम यह दावा नहीं करते कि यही सवाल असल exam में आएँगे।"
  }
 ]

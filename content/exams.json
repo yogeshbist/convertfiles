@@ -54676,7 +54676,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "sbi-sco-rajbhasha-model-1"
  },
  {
   "slug": "csir-igib-technician-2026",
@@ -54897,7 +54898,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "csir-igib-technician-model-1"
  },
  {
   "slug": "iiit-lucknow-faculty-2026",

@@ -454,6 +454,50 @@
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Teacher Screening Test (Advt 14/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: ek hi paper, 120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b>. Official notice me subject-wise bantwara diya hi nahi gaya hai, isliye is paper ka bantwara — Himachal Pradesh GK 25, General Knowledge 25, Child Pedagogy & Teaching Aptitude 25, English 15, Hindi 10, Mathematics 10, Reasoning 10 — <b>ConvertFiles ka apna model-bantwara hai</b>, board ka ghoshit bantwara nahi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "hprca-teacher-model-2",
+  "exam_slug": "hprca-teacher",
+  "kind": "model",
+  "title_en": "HPRCA Teacher Screening Test — Model Paper 2 (Sample Test)",
+  "title_hi": "HPRCA Teacher Screening Test — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "HPRCA Teacher Screening",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · 120 questions · 120 marks · 90 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · 120 सवाल · 120 अंक · 90 मिनट · कोई negative marking नहीं",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/hprca-teacher-model-2.json",
+  "sections": [
+   [
+    "Himachal Pradesh GK",
+    25
+   ],
+   [
+    "General Knowledge",
+    25
+   ],
+   [
+    "Child Pedagogy & Teaching Aptitude",
+    25
+   ],
+   [
+    "English Language",
+    15
+   ],
+   [
+    "Hindi Language",
+    10
+   ],
+   [
+    "Mathematics",
+    10
+   ],
+   [
+    "General Intelligence & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Teacher Screening Test (Advt 14/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: ek hi paper, 120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b>. Official notice me subject-wise bantwara diya hi nahi gaya hai, isliye is paper ka bantwara — Himachal Pradesh GK 25, General Knowledge 25, Child Pedagogy & Teaching Aptitude 25, English 15, Hindi 10, Mathematics 10, Reasoning 10 — <b>ConvertFiles ka apna model-bantwara hai</b>, board ka ghoshit bantwara nahi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "gspcb-je-jeo-model-1",
   "exam_slug": "gspcb-je-jeo-2026",
   "kind": "model",
@@ -684,6 +728,30 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne MP NHM Contract Staff Nurse bharti ke <b>official pattern</b> (NHM MP rulebook: 100 MCQ, har sawal 1 mark, 2 ghante, <b>koi negative marking nahi</b>; qualifying 40% UR / 36% EWS / 35% OBC / 30% SC-ST) ke hisaab se khud banaye hain. Subject-bantwara (Nursing Subjects 75 · General Sections 25) rulebook ke syllabus-pattern ke hisaab se rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "mp-nhm-staff-nurse-model-2",
+  "exam_slug": "mp-nhm-staff-nurse-2026",
+  "kind": "model",
+  "title_en": "MP NHM Contract Staff Nurse — Model Paper 2 (Sample Test)",
+  "title_hi": "MP NHM Contract Staff Nurse — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "MP NHM Staff Nurse",
+  "paper_en": "Model paper 2 (sample test) on the official CBT pattern · Nursing Subjects 75 · General Sections 25 · 100 questions · 120 minutes · No negative marking",
+  "paper_hi": "Official CBT pattern par bana model paper 2 (sample test) · Nursing Subjects 75 · General Sections 25 · 100 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": 0,
+  "data": "mock/mp-nhm-staff-nurse-model-2.json",
+  "sections": [
+   [
+    "Nursing Subjects",
+    75
+   ],
+   [
+    "General Sections",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne MP NHM Contract Staff Nurse bharti ke <b>official pattern</b> (NHM MP rulebook: 100 MCQ, har sawal 1 mark, 2 ghante, <b>koi negative marking nahi</b>; qualifying 40% UR / 36% EWS / 35% OBC / 30% SC-ST) ke hisaab se khud banaye hain. Subject-bantwara (Nursing Subjects 75 · General Sections 25) rulebook ke syllabus-pattern ke hisaab se rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "osssc-ophthalmic-model-1",
@@ -1126,6 +1194,70 @@
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPSSSC Lower PCS (Combined Lower Subordinate, Intermediate Level) Main Exam ke <b>official pattern</b> (Advt 26-Exam/2026 ki exam scheme: ek objective paper — 100 questions, 100 marks, 2 ghante, galat jawab par 0.25 negative) ke hisaab se khud banaye hain. Imaandaari se note: <b>is cycle me koi alag descriptive paper hai hi nahi</b> — poori written exam yahi ek objective paper hai (koi interview bhi nahi), aur ye model use <b>poora cover</b> karta hai. Descriptive Hindi paper purane pattern me hota tha, is vigyapan me lagu nahi hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "upsssc-lower-pcs-model-2",
+  "exam_slug": "upsssc-lower-pcs",
+  "kind": "model",
+  "title_en": "UPSSSC Lower PCS Mains — Model Paper 2 (Sample Test)",
+  "title_hi": "UPSSSC Lower PCS Mains — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UPSSSC Lower PCS Mains",
+  "paper_en": "Model paper 2 (sample test) on the official Mains pattern (Advt 26-Exam/2026, Intermediate level) · Part-1 General Studies, DI & Hindi 65 · Part-2 Computer & IT 15 · Part-3 UP GK 20 · 100 questions · 120 minutes",
+  "paper_hi": "Official Mains pattern (Advt 26-Exam/2026, Intermediate level) par bana model paper 2 (sample test) · Part-1 General Studies, DI & Hindi 65 · Part-2 Computer & IT 15 · Part-3 UP GK 20 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/upsssc-lower-pcs-model-2.json",
+  "sections": [
+   [
+    "History of India & Indian National Movement",
+    5
+   ],
+   [
+    "Indian Polity & Constitution",
+    5
+   ],
+   [
+    "Geography of India & World",
+    5
+   ],
+   [
+    "Indian Economy & Social Development",
+    5
+   ],
+   [
+    "Rural Society & Development",
+    5
+   ],
+   [
+    "Current Events",
+    5
+   ],
+   [
+    "Science & Technology",
+    5
+   ],
+   [
+    "Environment, Ecology & Disaster Management",
+    10
+   ],
+   [
+    "Data Interpretation",
+    10
+   ],
+   [
+    "General Hindi",
+    10
+   ],
+   [
+    "Computer & Information Technology",
+    15
+   ],
+   [
+    "General Knowledge of Uttar Pradesh",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPSSSC Lower PCS (Combined Lower Subordinate, Intermediate Level) Main Exam ke <b>official pattern</b> (Advt 26-Exam/2026 ki exam scheme: ek objective paper — 100 questions, 100 marks, 2 ghante, galat jawab par 0.25 negative) ke hisaab se khud banaye hain. Imaandaari se note: <b>is cycle me koi alag descriptive paper hai hi nahi</b> — poori written exam yahi ek objective paper hai (koi interview bhi nahi), aur ye model use <b>poora cover</b> karta hai. Descriptive Hindi paper purane pattern me hota tha, is vigyapan me lagu nahi hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "cpcl-executive-model-1",
   "exam_slug": "cpcl-executive",
   "kind": "model",
@@ -1148,6 +1280,31 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CPCL Executive bharti (Advt. No. 02 of 2026, CPCL/HRD:03:056) ke <b>official CBT pattern</b> (General Aptitude 50 sawal + Discipline Knowledge 70 sawal; kul 120 sawal, 120 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> is paper ka Discipline section sirf <b>Chemical Engineering</b> ke liye hai — ye sabse bada post-group hai (Engineer Chemical, 41 posts me se 22); Mechanical / Electrical / Civil / Instrumentation / Information Systems / Official Language post codes ke discipline hisse alag honge, unke liye sirf General Aptitude ke 50 sawal common hain. Post code CPCL 08 (Manager/Sr Manager — Secretarial) par CBT hai hi nahi, wahan ye paper lagu nahi. General Aptitude ke andar chaar sub-areas (Verbal Ability, General Knowledge, Reasoning/Logical Deduction, Numerical Ability) ka bantwara model ka apna hai — notification sirf kul 50 sawal aur sub-area ke naam deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CPCL Executive bharti (Advt. No. 02 of 2026, CPCL/HRD:03:056) ke <b>official CBT pattern</b> (General Aptitude 50 sawal + Discipline Knowledge 70 sawal; kul 120 sawal, 120 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> is paper ka Discipline section sirf <b>Chemical Engineering</b> ke liye hai — ye sabse bada post-group hai (Engineer Chemical, 41 posts me se 22); Mechanical / Electrical / Civil / Instrumentation / Information Systems / Official Language post codes ke discipline hisse alag honge, unke liye sirf General Aptitude ke 50 sawal common hain. Post code CPCL 08 (Manager/Sr Manager — Secretarial) par CBT hai hi nahi, wahan ye paper lagu nahi. General Aptitude ke andar chaar sub-areas (Verbal Ability, General Knowledge, Reasoning/Logical Deduction, Numerical Ability) ka bantwara model ka apna hai — notification sirf kul 50 sawal aur sub-area ke naam deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cpcl-executive-model-2",
+  "exam_slug": "cpcl-executive",
+  "kind": "model",
+  "title_en": "CPCL Executive — Model Paper 2 (Sample Test)",
+  "title_hi": "CPCL Executive — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CPCL Executive",
+  "paper_en": "Model paper 2 (sample test) on the official CBT pattern · General Aptitude 50 · Discipline Knowledge (Chemical Engineering) 70 · 120 questions · 120 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official CBT pattern par bana model paper 2 (sample test) · General Aptitude 50 · Discipline Knowledge (Chemical Engineering) 70 · 120 सवाल · 120 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/cpcl-executive-model-2.json",
+  "sections": [
+   [
+    "General Aptitude",
+    50
+   ],
+   [
+    "Discipline Knowledge (Chemical Engineering)",
+    70
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CPCL Executive bharti (Advt. No. 02 of 2026, CPCL/HRD:03:056) ke <b>official CBT pattern</b> (General Aptitude 50 sawal + Discipline Knowledge 70 sawal; kul 120 sawal, 120 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> is paper ka Discipline section sirf <b>Chemical Engineering</b> ke liye hai — ye sabse bada post-group hai (Engineer Chemical, 41 posts me se 22); Mechanical / Electrical / Civil / Instrumentation / Information Systems / Official Language post codes ke discipline hisse alag honge, unke liye sirf General Aptitude ke 50 sawal common hain. Post code CPCL 08 (Manager/Sr Manager — Secretarial) par CBT hai hi nahi, wahan ye paper lagu nahi. General Aptitude ke andar chaar sub-areas (Verbal Ability, General Knowledge, Reasoning/Logical Deduction, Numerical Ability) ka bantwara model ka apna hai — notification sirf kul 50 sawal aur sub-area ke naam deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CPCL Executive bharti (Advt. No. 02 of 2026, CPCL/HRD:03:056) ke <b>official CBT pattern</b> (General Aptitude 50 sawal + Discipline Knowledge 70 sawal; kul 120 sawal, 120 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> is paper ka Discipline section sirf <b>Chemical Engineering</b> ke liye hai — ye sabse bada post-group hai (Engineer Chemical, 41 posts me se 22); Mechanical / Electrical / Civil / Instrumentation / Information Systems / Official Language post codes ke discipline hisse alag honge, unke liye sirf General Aptitude ke 50 sawal common hain. Post code CPCL 08 (Manager/Sr Manager — Secretarial) par CBT hai hi nahi, wahan ye paper lagu nahi. General Aptitude ke andar chaar sub-areas (Verbal Ability, General Knowledge, Reasoning/Logical Deduction, Numerical Ability) ka bantwara model ka apna hai — notification sirf kul 50 sawal aur sub-area ke naam deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
@@ -1181,6 +1338,39 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC <b>Programmer Grade-2</b> Examination 2026 (Advt. No. A-5/E-1/2026, Appendix-4) ke <b>official pattern</b> (Computer Application 50 sawal/100 ank, Logical Ability 15/30, Mathematics (Fundamental concepts) 10/20, English Comprehension (Unseen Passage) 10/20; kul 85 sawal, 170 marks, 120 minute; galat jawab par sawal ke ankon ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> ye paper SIRF Programmer Grade-2 post ke liye hai — isi advertisement ke baaki posts (Assistant Architect Planner aur Sports Officer) ke pattern alag hain aur unme descriptive (conventional) paper bhi shamil hai, isliye ye test un posts par lagu nahi. Is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal paper ke negative ka wahi anupaat (asal paper me har sawal 2 ank ka hota hai). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC <b>Programmer Grade-2</b> Examination 2026 (Advt. No. A-5/E-1/2026, Appendix-4) ke <b>official pattern</b> (Computer Application 50 sawal/100 ank, Logical Ability 15/30, Mathematics (Fundamental concepts) 10/20, English Comprehension (Unseen Passage) 10/20; kul 85 sawal, 170 marks, 120 minute; galat jawab par sawal ke ankon ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> ye paper SIRF Programmer Grade-2 post ke liye hai — isi advertisement ke baaki posts (Assistant Architect Planner aur Sports Officer) ke pattern alag hain aur unme descriptive (conventional) paper bhi shamil hai, isliye ye test un posts par lagu nahi. Is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal paper ke negative ka wahi anupaat (asal paper me har sawal 2 ank ka hota hai). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "uppsc-programmer-grade-2-model-2",
+  "exam_slug": "uppsc-various-posts-2026",
+  "kind": "model",
+  "title_en": "UPPSC Programmer Grade-2 — Model Paper 2 (Sample Test)",
+  "title_hi": "UPPSC Programmer Grade-2 — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UPPSC Programmer Grade-2",
+  "paper_en": "Model paper 2 (sample test) on the official Programmer Grade-2 pattern · Computer Application 50 · Logical Ability 15 · Mathematics 10 · English Comprehension 10 · 85 questions · 170 marks · 120 minutes · −1/3 of the question's marks per wrong answer",
+  "paper_hi": "Official Programmer Grade-2 pattern par bana model paper 2 (sample test) · Computer Application 50 · Logical Ability 15 · Mathematics 10 · English Comprehension 10 · 85 सवाल · 170 अंक · 120 मिनट · प्रति गलत उत्तर सवाल के अंकों का −1/3",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/uppsc-programmer-grade-2-model-2.json",
+  "sections": [
+   [
+    "Computer Application",
+    50
+   ],
+   [
+    "Logical Ability",
+    15
+   ],
+   [
+    "Mathematics",
+    10
+   ],
+   [
+    "English Comprehension",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC <b>Programmer Grade-2</b> Examination 2026 (Advt. No. A-5/E-1/2026, Appendix-4) ke <b>official pattern</b> (Computer Application 50 sawal/100 ank, Logical Ability 15/30, Mathematics (Fundamental concepts) 10/20, English Comprehension (Unseen Passage) 10/20; kul 85 sawal, 170 marks, 120 minute; galat jawab par sawal ke ankon ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> ye paper SIRF Programmer Grade-2 post ke liye hai — isi advertisement ke baaki posts (Assistant Architect Planner aur Sports Officer) ke pattern alag hain aur unme descriptive (conventional) paper bhi shamil hai, isliye ye test un posts par lagu nahi. Is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal paper ke negative ka wahi anupaat (asal paper me har sawal 2 ank ka hota hai). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC <b>Programmer Grade-2</b> Examination 2026 (Advt. No. A-5/E-1/2026, Appendix-4) ke <b>official pattern</b> (Computer Application 50 sawal/100 ank, Logical Ability 15/30, Mathematics (Fundamental concepts) 10/20, English Comprehension (Unseen Passage) 10/20; kul 85 sawal, 170 marks, 120 minute; galat jawab par sawal ke ankon ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> ye paper SIRF Programmer Grade-2 post ke liye hai — isi advertisement ke baaki posts (Assistant Architect Planner aur Sports Officer) ke pattern alag hain aur unme descriptive (conventional) paper bhi shamil hai, isliye ye test un posts par lagu nahi. Is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal paper ke negative ka wahi anupaat (asal paper me har sawal 2 ank ka hota hai). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
@@ -2442,6 +2632,38 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NTA SHRESHTA (NETS) 2027 ke <b>official pattern</b> ke hisaab se khud banaye hain: Mathematics 25 · Science 25 · Social Science 25 · General Awareness 25 — kul 100 sawal, 180 minute. <b>Asal marking saaf:</b> asal exam me har sahi jawab par <b>+4 ank</b> milte hain (kul <b>400 ank</b>) aur koi negative marking nahi hai; is practice test me har sawal 1 ank ka mana gaya hai. Ye paper <b>Class 9 entry (NCERT Class 8 level)</b> par bana hai — Class 11 entry ka syllabus level (Class 10) alag aur uncha hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "nta-shrestha-nets-model-2",
+  "exam_slug": "nta-shrestha-nets-2027",
+  "kind": "model",
+  "title_en": "NTA SHRESHTA (NETS) 2027 — Model Paper 2 (Sample Test)",
+  "title_hi": "NTA SHRESHTA (NETS) 2027 — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "NTA SHRESHTA (NETS) 2027",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Mathematics 25 · Science 25 · Social Science 25 · General Awareness 25 · 100 questions · 400 marks (+4 per question) · 180 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · 100 सवाल · 180 मिनट · koi negative marking nahi",
+  "minutes": 180,
+  "neg": "0",
+  "data": "mock/nta-shrestha-nets-model-2.json",
+  "sections": [
+   [
+    "Mathematics",
+    25
+   ],
+   [
+    "Science",
+    25
+   ],
+   [
+    "Social Science",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NTA SHRESHTA (NETS) 2027 ke <b>official pattern</b> ke hisaab se khud banaye hain: Mathematics 25 · Science 25 · Social Science 25 · General Awareness 25 — kul 100 sawal, 180 minute. <b>Asal marking saaf:</b> asal exam me har sahi jawab par <b>+4 ank</b> milte hain (kul <b>400 ank</b>) aur koi negative marking nahi hai; is practice test me har sawal 1 ank ka mana gaya hai. Ye paper <b>Class 9 entry (NCERT Class 8 level)</b> par bana hai — Class 11 entry ka syllabus level (Class 10) alag aur uncha hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "aees-prt-model-1",

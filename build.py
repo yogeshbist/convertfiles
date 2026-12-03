@@ -394,10 +394,16 @@ for _s in STORIES:
         STORY_MAP[_s['slug']] = (_e, _s)
 if STORY_MAP:
     import re as _re_st
-    import storygen as _storygen
+    try:
+        import storygen as _storygen
+    except ImportError:
+        # CI (GitHub Actions) has no Pillow: the slides are committed
+        # artifacts, so a build there must reuse them, never fail on them.
+        _storygen = None
     _src_mtime = max(os.path.getmtime('content/stories.json'),
                      os.path.getmtime('content/exams.json'),
                      os.path.getmtime(os.path.join(ROOT, 'storygen.py')))
+    _drop = []
     for _slug, (_e, _s) in STORY_MAP.items():
         _facts_txt = ' '.join(_e['en'].get('fees', []) + _e['en'].get('specs', []))
         for _fld in ('fee_big', 'photo_big', 'sign_big', 'photo_sub', 'sign_sub'):
@@ -405,13 +411,24 @@ if STORY_MAP:
                 assert _num in _facts_txt, \
                     'story %s: number %s in %s not found in exams.json fees/specs' % (_slug, _num, _fld)
         _outdir = os.path.join(ROOT, 'assets', 'stories', _slug)
-        _p1 = os.path.join(_outdir, 'p1.jpg')
-        if not (os.path.exists(_p1) and os.path.getmtime(_p1) > _src_mtime):
-            _storygen.make_slides(
-                {'posts': _e['posts'],
-                 'apply_end': datetime.date.fromisoformat(_e['dates']['apply_end']),
-                 'today': datetime.date.today()},
-                _s, _outdir)
+        _slides_ok = all(os.path.exists(os.path.join(_outdir, 'p%d.jpg' % _i)) for _i in range(1, 6))
+        _end = datetime.date.fromisoformat(_e['dates']['apply_end'])
+        # The date slide's wording changes daily inside the last 2 days
+        # (e.g. "2 DIN" -> "KAL" -> "AAJ"), so urgent stories re-render on
+        # every build; the rest re-render only when a source file is newer.
+        _urgent = (_end - datetime.date.today()).days <= 2
+        _fresh = _slides_ok and os.path.getmtime(os.path.join(_outdir, 'p1.jpg')) > _src_mtime
+        if _urgent or not _fresh:
+            if _storygen is not None:
+                _storygen.make_slides(
+                    {'posts': _e['posts'], 'apply_end': _end,
+                     'today': datetime.date.today()},
+                    _s, _outdir)
+            elif not _slides_ok:
+                print('WARNING: story %s has no committed slides and Pillow is unavailable — story skipped' % _slug)
+                _drop.append(_slug)
+    for _slug in _drop:
+        del STORY_MAP[_slug]
 
 GUIDE_TO_EXAMS = {}
 for _e in EXAMS:
@@ -2336,6 +2353,14 @@ _AMP_BOILER = ('<style amp-boilerplate>body{-webkit-animation:-amp-start 8s step
                '@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style>'
                '<noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;'
                '-ms-animation:none;animation:none}</style></noscript>')
+# A story lives only while its exam is open: drop built story folders whose
+# exam has closed (or left stories.json), so a stale story never stays live.
+import glob as _glob_st
+import shutil as _shutil_st
+for _d in _glob_st.glob('stories/*/'):
+    _slug = _d.rstrip('/').split('/')[-1]
+    if _slug not in STORY_MAP:
+        _shutil_st.rmtree(_d, ignore_errors=True)
 for _slug, (_e, _s) in STORY_MAP.items():
     _pages = []
     _alts = ['%s — %s posts, last date aur poori jankari' % (_s['kicker'], '{:,}'.format(_e['posts'])),

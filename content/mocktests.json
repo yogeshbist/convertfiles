@@ -3830,5 +3830,306 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 questions, 200 marks, 3 ghante) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-bantwara notification me fix nahi hai — ye bantwara model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 सवाल, 200 अंक, 3 घंटे) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-बंटवारा notification me fix nahi hai — ye बंटवारा model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rrb-ntpc-graduate-model-2",
+  "exam_slug": "rrb-ntpc-graduate",
+  "kind": "model",
+  "title_en": "RRB NTPC Graduate CBT-1 — Model Paper 2 (Sample Test)",
+  "title_hi": "RRB NTPC Graduate CBT-1 — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "RRB NTPC Graduate CBT-1",
+  "paper_en": "Model paper 2 (sample test) on the official CBT-1 pattern · Mathematics 30 · General Intelligence & Reasoning 30 · General Awareness 40 · 100 questions · 90 minutes",
+  "paper_hi": "Official CBT-1 pattern par bana model paper 2 (sample test) · गणित 30 · सामान्य बुद्धिमत्ता व तर्क 30 · सामान्य जागरूकता 40 · 100 सवाल · 90 मिनट",
+  "minutes": 90,
+  "neg": "1/3",
+  "data": "mock/rrb-ntpc-graduate-model-2.json",
+  "sections": [
+   [
+    "Mathematics",
+    30
+   ],
+   [
+    "General Intelligence & Reasoning",
+    30
+   ],
+   [
+    "General Awareness",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RRB NTPC Graduate CBT-1 ke <b>official pattern</b> (CEN 05/2024: Mathematics 30, General Intelligence & Reasoning 30, General Awareness 40; kul 100 questions, 90 minute; galat jawab par us sawal ke ank ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Isi exam ka asal previous-year paper (6 June 2025, Shift 1) bhi hamare Mock Tests me alag test ke roop me uplabdh hai — dono dekar taiyaari aur pakki karein. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rrb-ministerial-model-2",
+  "exam_slug": "rrb-ministerial-isolated",
+  "kind": "model",
+  "title_en": "RRB Ministerial & Isolated Categories (Junior Translator) — Model Paper 2 (Sample Test)",
+  "title_hi": "RRB Ministerial & Isolated Categories (Junior Translator) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "RRB Ministerial & Isolated",
+  "paper_en": "Model paper 2 (sample test) on the official Junior Translator pattern · Hindi 30 · English 20 · GK, Reasoning, Arithmetic & Computer 50 · 100 questions · 100 marks · 90 minutes · −1/3 per wrong answer",
+  "paper_hi": "Official Junior Translator pattern par bana model paper 2 (sample test) · Hindi 30 · English 20 · GK, Reasoning, Arithmetic व Computer 50 · 100 सवाल · 100 अंक · 90 मिनट · −1/3 प्रति गलत उत्तर",
+  "minutes": 90,
+  "neg": "1/3",
+  "data": "mock/rrb-ministerial-model-2.json",
+  "sections": [
+   [
+    "Hindi",
+    30
+   ],
+   [
+    "English",
+    20
+   ],
+   [
+    "General Knowledge, General Intelligence, Simple Arithmetic and Computer Knowledge",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RRB Ministerial & Isolated Categories (CEN 09/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Hindi 30, English 20, aur General Knowledge / General Intelligence / Simple Arithmetic / Computer Knowledge 50 — kul 100 sawal, 100 marks, 90 minute; galat jawab par 1/3 negative. Ye paper sabse bade post-group <b>Junior Translator (Hindi)</b> (191 posts me se 79) ke pattern par hai. Non-Translator posts ki Professional Ability har post ki alag hoti hai — un candidates ke liye ye paper general sections ki practice ke liye hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "jkssb-class-iv-model-2",
+  "exam_slug": "jkssb-class-iv-mts",
+  "kind": "model",
+  "title_en": "JKSSB Class-IV (MTS) — Model Paper 2 (Sample Test)",
+  "title_hi": "JKSSB Class-IV (MTS) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "JKSSB Class-IV (MTS)",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Basic Mathematics 20 · Basic Reasoning 20 · Basic English 20 · General Awareness and Science 40 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Basic Mathematics 20 · Basic Reasoning 20 · Basic English 20 · General Awareness and Science 40 · 100 सवाल · 100 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/jkssb-class-iv-model-2.json",
+  "sections": [
+   [
+    "Basic Mathematics",
+    20
+   ],
+   [
+    "Basic Reasoning",
+    20
+   ],
+   [
+    "Basic English",
+    20
+   ],
+   [
+    "General Awareness and Science",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Class-IV bharti (Advt Notification No. 09 of 2026, Annexure 'C') ke <b>official pattern</b> ke hisaab se khud banaye hain: Basic Mathematics 20, Basic Reasoning 20, Basic English 20, General Awareness and Science 40 — kul 100 sawal, 100 marks, 120 minute; galat jawab par 0.25 (1/4) negative. Asal test OMR par, sirf English me hota hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ssc-steno-grade-c-ldce-model-2",
+  "exam_slug": "ssc-stenographer-grade-c-ldce-2026",
+  "kind": "model",
+  "title_en": "SSC Grade 'C' Stenographers LDCE — Model Paper 2 (Sample Test)",
+  "title_hi": "SSC Grade 'C' Stenographers LDCE — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "SSC Grade 'C' Stenographers LDCE",
+  "paper_en": "Model paper 2 (sample test) on the official CBT Part-A pattern (Notice No. 4/12/2026-CONF-5) · General Awareness 100 · English Language 100 · 200 questions · 120 minutes",
+  "paper_hi": "Official CBT Part-A pattern (Notice No. 4/12/2026-CONF-5) par bana model paper 2 (sample test) · General Awareness 100 · English Language 100 · 200 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/ssc-steno-grade-c-ldce-model-2.json",
+  "sections": [
+   [
+    "General Awareness",
+    100
+   ],
+   [
+    "Comprehension & Knowledge of English Language",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Grade 'C' Stenographers LDCE ke <b>official CBT Part-A pattern</b> (Notice No. 4/12/2026-CONF-5, Para 36: 200 questions, 200 marks, 2 ghante, galat par −0.25) ke hisaab se khud banaye hain. Ye exam <b>departmental-only</b> hai — sirf serving Stenographer Grade 'D' (CSSS/RBSSS/AFHQ/IFS(B)/ECI/CVC) apply kar sakte hain; aam aspirant eligible nahi hai. Ye model <b>sirf Part-A CBT</b> ka hai — Part-B Shorthand Skill Test (10-minute dictation @ 100 w.p.m.) ka MCQ model nahi banta, isliye woh isme nahi hai. Sections ke andar ka topic-bantwara model ka apna hai (notice sirf 100+100 ginati deta hai). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Grade 'C' Stenographers LDCE ke <b>official CBT Part-A pattern</b> (Notice No. 4/12/2026-CONF-5, Para 36: 200 सवाल, 200 अंक, 2 घंटे, गलत पर −0.25) ke hisaab se khud banaye hain. Ye exam <b>departmental-only</b> hai — sirf serving Stenographer Grade 'D' (CSSS/RBSSS/AFHQ/IFS(B)/ECI/CVC) apply kar sakte hain; aam aspirant eligible nahi hai. Ye model <b>sirf Part-A CBT</b> ka hai — Part-B Shorthand Skill Test (10-minute dictation @ 100 w.p.m.) ka MCQ model nahi banta, isliye woh isme nahi hai. Sections ke andar ka topic-बंटवारा model ka apna hai (notice sirf 100+100 गिनती deta hai). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "uppsc-ro-aro-model-2",
+  "exam_slug": "uppsc-ro-aro",
+  "kind": "model",
+  "title_en": "UPPSC RO/ARO Prelims — Model Paper 2 (Sample Test)",
+  "title_hi": "UPPSC RO/ARO Prelims — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UPPSC RO/ARO Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · General Studies 140 · General Hindi 60 · 200 questions · 320 marks (General Studies 200 + General Hindi 120) · 180 minutes · −1/3 of the question's marks per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · 200 सवाल · 180 मिनट · galat jawab par us sawal ke ankon ka 1/3 katega",
+  "minutes": 180,
+  "neg": "1/3",
+  "data": "mock/uppsc-ro-aro-model-2.json",
+  "sections": [
+   [
+    "General Studies",
+    140
+   ],
+   [
+    "General Hindi",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC RO/ARO Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies 140 · General Hindi 60 — kul 200 sawal, 180 minute. Ye model <b>sirf Prelims</b> ka hai — Mains descriptive (likhit) hai, uska model nahi hai. General Studies ke andar ka topic-bantwara <b>model ka apna</b> hai; official bantwara sirf GS 140 + General Hindi 60 ka hai. Asal marking: GS 140 sawal / 200 ank aur General Hindi 60 sawal / 120 ank (kul 320 ank); galat jawab par us sawal ke ankon ka 1/3 katega. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "jk-bank-po-model-2",
+  "exam_slug": "jk-bank-probationary-officer-2026",
+  "kind": "model",
+  "title_en": "J&K Bank Probationary Officer (Prelims) — Model Paper 2 (Sample Test)",
+  "title_hi": "J&K Bank Probationary Officer (Prelims) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "J&K Bank PO Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official Prelims pattern · English Language 30 · Quantitative Aptitude 35 · Reasoning Ability 35 · 100 questions · 60 minutes",
+  "paper_hi": "Official Prelims pattern par bana model paper 2 (sample test) · English Language 30 · Quantitative Aptitude 35 · Reasoning Ability 35 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/jk-bank-po-model-2.json",
+  "sections": [
+   [
+    "English Language",
+    30
+   ],
+   [
+    "Quantitative Aptitude",
+    35
+   ],
+   [
+    "Reasoning Ability",
+    35
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne J&K Bank PO Prelims ke <b>official pattern</b> (Notification No. JKB/HR/Rectt/2026-492: English 30, Quant 35, Reasoning 35 sawal; kul 100 sawal, 100 marks, 60 minute; galat jawab par us sawal ke marks ka 1/4 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — J&K Bank apne purane papers public nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal exam me har section ka alag 20-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai aur har sawal 1 mark ka mana gaya hai."
+ },
+ {
+  "slug": "cg-power-je-model-2",
+  "exam_slug": "cg-state-power-companies",
+  "kind": "model",
+  "title_en": "Chhattisgarh Power Companies Junior Engineer (Electrical) — Model Paper 2 (Sample Test)",
+  "title_hi": "Chhattisgarh Power Companies Junior Engineer (Electrical) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CG Power Companies JE (Electrical)",
+  "paper_en": "Model paper 2 (sample test) on the official JE CBT pattern · Part I Professional Subject (Electrical) 80 · Part II General Ability 20 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official JE CBT pattern par bana model paper 2 (sample test) · Part I Professional (Electrical) 80 · Part II General Ability 20 · 100 सवाल · 100 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/cg-power-je-model-2.json",
+  "sections": [
+   [
+    "Professional Subject (Electrical Engineering)",
+    80
+   ],
+   [
+    "General Ability (GK, English, Hindi, Reasoning & Quant)",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — saare questions ConvertFiles ne Chhattisgarh Power Companies (CSPDCL/CSPTCL/CSPGCL) JE bharti ke official CBT pattern (Advt 1/2026 & 2/2026: 100 questions, 100 marks, 2 hours, −0.25 negative; Part I Professional 80 + Part II General Ability 20) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Professional section Electrical branch (JE ka sabse bada group) par hai; Civil/Mechanical/Electronics candidates ka Part I alag hoga. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "dsssb-je-electrical-model-2",
+  "exam_slug": "dsssb-advt-06-2026",
+  "kind": "model",
+  "title_en": "DSSSB JE (Electrical) — Model Paper 2 (Sample Test)",
+  "title_hi": "DSSSB JE (Electrical) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "DSSSB JE (Electrical)",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Electrical Engineering 150 · English Language & Comprehension 50 · 200 questions · 120 minutes",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Electrical Engineering 150 · English Language & Comprehension 50 · 200 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/dsssb-je-electrical-model-2.json",
+  "sections": [
+   [
+    "Electrical Engineering (Discipline)",
+    150
+   ],
+   [
+    "English Language & Comprehension",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne DSSSB Junior Engineer (Electrical) ke <b>official pattern</b> (Electrical Engineering 150 questions, English Language & Comprehension 50 questions; kul 200 questions, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Isi exam ka asal previous-year paper bhi hamare Mock Tests me alag test ke roop me uplabdh hai — dono dekar taiyaari aur pakki karein. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ukpsc-lower-pcs-model-2",
+  "exam_slug": "ukpsc-lower-pcs",
+  "kind": "model",
+  "title_en": "UKPSC Lower PCS Prelims — Model Paper 2 (Sample Test)",
+  "title_hi": "UKPSC Lower PCS Prelims — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UKPSC Lower PCS Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · General Studies — General Science & Computer Operation 12 · General Studies — History of India & National Movement 14 · General Studies — Indian Polity & Economy 14 · General Studies — Geography & Demography of India 10 · General Studies — Current Events 10 · General Studies — History of Uttarakhand 8 · General Studies — Culture of Uttarakhand 8 · General Studies — Geography & Demography of Uttarakhand 10 · General Studies — Uttarakhand: Political, Economic & Administrative Background 8 · General Studies — Uttarakhand: Economic & Natural Resources 6 · General Aptitude Test 50 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · 150 सवाल · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ukpsc-lower-pcs-model-2.json",
+  "sections": [
+   [
+    "General Studies — General Science & Computer Operation",
+    12
+   ],
+   [
+    "General Studies — History of India & National Movement",
+    14
+   ],
+   [
+    "General Studies — Indian Polity & Economy",
+    14
+   ],
+   [
+    "General Studies — Geography & Demography of India",
+    10
+   ],
+   [
+    "General Studies — Current Events",
+    10
+   ],
+   [
+    "General Studies — History of Uttarakhand",
+    8
+   ],
+   [
+    "General Studies — Culture of Uttarakhand",
+    8
+   ],
+   [
+    "General Studies — Geography & Demography of Uttarakhand",
+    10
+   ],
+   [
+    "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+    8
+   ],
+   [
+    "General Studies — Uttarakhand: Economic & Natural Resources",
+    6
+   ],
+   [
+    "General Aptitude Test",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKPSC Lower PCS Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies — General Science & Computer Operation 12 · General Studies — History of India & National Movement 14 · General Studies — Indian Polity & Economy 14 · General Studies — Geography & Demography of India 10 · General Studies — Current Events 10 · General Studies — History of Uttarakhand 8 · General Studies — Culture of Uttarakhand 8 · General Studies — Geography & Demography of Uttarakhand 10 · General Studies — Uttarakhand: Political, Economic & Administrative Background 8 · General Studies — Uttarakhand: Economic & Natural Resources 6 · General Aptitude Test 50 — kul 150 sawal, 120 minute. Ye model <b>sirf Prelims</b> ka hai; Mains descriptive hai. Official split pakka hai — Part-1 General Studies 100 sawal + Part-2 General Aptitude Test 50 sawal (kul 150 ank); GS ke andar ka topic-bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "upsssc-je-mains-model-2",
+  "exam_slug": "upsssc-junior-engineer-mains",
+  "kind": "model",
+  "title_en": "UPSSSC Junior Engineer Mains (Mechanical) — Model Paper 2 (Sample Test)",
+  "title_hi": "UPSSSC Junior Engineer Mains (Mechanical) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UPSSSC JE Mains (Mechanical)",
+  "paper_en": "Model paper 2 (sample test) on the official Mains pattern · Technical Subject (Mechanical) 65 · Computer & IT 15 · UP General Information 20 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Mains pattern par bana model paper 2 (sample test) · Technical (Mechanical) 65 · Computer व IT 15 · UP General Information 20 · 100 सवाल · 100 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/upsssc-je-mains-model-2.json",
+  "sections": [
+   [
+    "Mechanical Engineering (Technical)",
+    65
+   ],
+   [
+    "Computer and Information Technology",
+    15
+   ],
+   [
+    "General Information Related to Uttar Pradesh",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPSSSC Junior Engineer Mains (Advt 24-Exam/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Technical Subject 65, Computer and Information Technology 15, General Information Related to Uttar Pradesh 20 — kul 100 sawal, 100 marks, 120 minute; galat jawab par 0.25 negative. Ye paper <b>Mechanical branch</b> ka hai. Electrical branch (Advt 25-Exam/2026) ka technical section alag hoga — Computer aur UP GK wale hisse dono branches ke liye ek jaise hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

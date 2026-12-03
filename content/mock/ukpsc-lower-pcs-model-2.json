@@ -1,0 +1,1952 @@
+[
+ {
+  "src": 1,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "What is the SI unit of electric charge?",
+  "options": [
+   "Ohm",
+   "Volt",
+   "Ampere",
+   "Coulomb"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 2,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "Dry ice is the solid form of which gas?",
+  "options": [
+   "Oxygen",
+   "Hydrogen",
+   "Nitrogen",
+   "Carbon dioxide"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "Which vitamin is synthesised in the human skin with the help of sunlight?",
+  "options": [
+   "Vitamin D",
+   "Vitamin B1",
+   "Vitamin C",
+   "Vitamin A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "Laughing gas is chemically known as:",
+  "options": [
+   "Carbon monoxide",
+   "Sulphur dioxide",
+   "Nitrous oxide",
+   "Nitrogen dioxide"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "Which instrument is used to measure electric current?",
+  "options": [
+   "Ohmmeter",
+   "Voltmeter",
+   "Ammeter",
+   "Barometer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "Acetic acid is the main component of which of the following?",
+  "options": [
+   "Tomato juice",
+   "Vinegar",
+   "Milk",
+   "Curd"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "In which of the following does sound travel the fastest?",
+  "options": [
+   "Vacuum",
+   "Air",
+   "Steel",
+   "Water"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "General Science",
+  "q": "Which organ of the human body filters blood to form urine?",
+  "options": [
+   "Liver",
+   "Pancreas",
+   "Spleen",
+   "Kidney"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "Computer",
+  "q": "ROM in a computer stands for:",
+  "options": [
+   "Random Output Memory",
+   "Read Optional Memory",
+   "Read Only Memory",
+   "Random Only Memory"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "Computer",
+  "q": "One megabyte (MB) is equal to:",
+  "options": [
+   "512 KB",
+   "2048 KB",
+   "1024 KB",
+   "1000 KB"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "Computer",
+  "q": "WWW in a website address stands for:",
+  "options": [
+   "Wide World Web",
+   "Web World Wide",
+   "World Wide Web",
+   "World Web Window"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "General Studies — General Science & Computer Operation",
+  "topic": "Computer",
+  "q": "Which shortcut key is used to paste copied content in most applications?",
+  "options": [
+   "Ctrl + X",
+   "Ctrl + C",
+   "Ctrl + Z",
+   "Ctrl + V"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Ancient History",
+  "q": "Who was the founder of the Maurya Empire?",
+  "options": [
+   "Ashoka",
+   "Bimbisara",
+   "Chandragupta Maurya",
+   "Bindusara"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Ancient History",
+  "q": "The famous Iron Pillar, known for its resistance to rust, is located at:",
+  "options": [
+   "Patna",
+   "Delhi (Mehrauli)",
+   "Sarnath",
+   "Ujjain"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 15,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Ancient History",
+  "q": "Which of the following is regarded as the oldest of the four Vedas?",
+  "options": [
+   "Yajurveda",
+   "Atharvaveda",
+   "Samaveda",
+   "Rigveda"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Ancient History",
+  "q": "The Great Bath is an important structure found at which Indus Valley site?",
+  "options": [
+   "Kalibangan",
+   "Lothal",
+   "Harappa",
+   "Mohenjo-daro"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Medieval History",
+  "q": "The First Battle of Tarain (1191) was fought between Muhammad Ghori and:",
+  "options": [
+   "Prithviraj Chauhan",
+   "Shivaji",
+   "Jaichand",
+   "Rana Pratap"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Medieval History",
+  "q": "Who built the Red Fort (Lal Qila) in Delhi?",
+  "options": [
+   "Humayun",
+   "Akbar",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 19,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Medieval History",
+  "q": "The last Mughal emperor of India was:",
+  "options": [
+   "Bahadur Shah Zafar",
+   "Akbar II",
+   "Shah Alam II",
+   "Aurangzeb"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Modern History",
+  "q": "The Battle of Buxar was fought in the year:",
+  "options": [
+   "1772",
+   "1757",
+   "1764",
+   "1780"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "Modern History",
+  "q": "The Doctrine of Lapse was introduced by:",
+  "options": [
+   "Lord Wellesley",
+   "Lord Dalhousie",
+   "Lord Hastings",
+   "Lord Cornwallis"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "National Movement",
+  "q": "Mahatma Gandhi's first Satyagraha in India was launched at:",
+  "options": [
+   "Kheda",
+   "Bardoli",
+   "Champaran",
+   "Ahmedabad"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "National Movement",
+  "q": "The Dandi March of Mahatma Gandhi took place in the year:",
+  "options": [
+   "1930",
+   "1932",
+   "1928",
+   "1935"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "National Movement",
+  "q": "Who is popularly known as the 'Frontier Gandhi'?",
+  "options": [
+   "Mohammad Ali Jinnah",
+   "Khan Abdul Ghaffar Khan",
+   "Maulana Abul Kalam Azad",
+   "Liaquat Ali Khan"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "National Movement",
+  "q": "The Cabinet Mission came to India in the year:",
+  "options": [
+   "1942",
+   "1944",
+   "1945",
+   "1946"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "General Studies — History of India & National Movement",
+  "topic": "National Movement",
+  "q": "The slogan 'Jai Hind' was popularised by:",
+  "options": [
+   "Lala Lajpat Rai",
+   "Sardar Patel",
+   "Jawaharlal Nehru",
+   "Subhas Chandra Bose"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 27,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "Article 32 of the Indian Constitution is related to:",
+  "options": [
+   "Right to Freedom",
+   "Cultural and Educational Rights",
+   "Right to Constitutional Remedies",
+   "Right to Equality"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "The Constitution of India was adopted by the Constituent Assembly on:",
+  "options": [
+   "26 January 1950",
+   "9 December 1946",
+   "15 August 1947",
+   "26 November 1949"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "The voting age in India was reduced from 21 years to 18 years by the:",
+  "options": [
+   "61st Amendment",
+   "73rd Amendment",
+   "86th Amendment",
+   "52nd Amendment"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "A Money Bill can be introduced only in the:",
+  "options": [
+   "Joint sitting of Parliament",
+   "Rajya Sabha",
+   "Either House of Parliament",
+   "Lok Sabha"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "Who was the first President of India?",
+  "options": [
+   "V. V. Giri",
+   "Dr. Rajendra Prasad",
+   "Dr. Zakir Hussain",
+   "Dr. S. Radhakrishnan"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "The Chief Justice of India is appointed by the:",
+  "options": [
+   "Law Minister",
+   "President of India",
+   "Parliament",
+   "Prime Minister"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "Originally, how many Fundamental Rights were guaranteed by the Indian Constitution?",
+  "options": [
+   "Six",
+   "Seven",
+   "Five",
+   "Eight"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Polity",
+  "q": "The procedure for amendment of the Constitution is given in:",
+  "options": [
+   "Article 352",
+   "Article 368",
+   "Article 360",
+   "Article 370"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Economy",
+  "q": "The Planning Commission of India was set up in the year:",
+  "options": [
+   "1947",
+   "1950",
+   "1951",
+   "1948"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Economy",
+  "q": "Who chairs the GST Council?",
+  "options": [
+   "Union Finance Minister",
+   "Prime Minister",
+   "NITI Aayog CEO",
+   "RBI Governor"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 37,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Economy",
+  "q": "Fourteen major commercial banks were nationalised in India in the year:",
+  "options": [
+   "1991",
+   "1975",
+   "1980",
+   "1969"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Economy",
+  "q": "The Second Five Year Plan was based on the model prepared by:",
+  "options": [
+   "P. C. Mahalanobis",
+   "M. Visvesvaraya",
+   "D. R. Gadgil",
+   "Jawaharlal Nehru"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Economy",
+  "q": "GDP in economics stands for:",
+  "options": [
+   "Gross Domestic Programme",
+   "General Domestic Product",
+   "Gross Development Product",
+   "Gross Domestic Product"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "General Studies — Indian Polity & Economy",
+  "topic": "Economy",
+  "q": "Dr. Verghese Kurien is known as the father of which revolution in India?",
+  "options": [
+   "White Revolution",
+   "Blue Revolution",
+   "Yellow Revolution",
+   "Green Revolution"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 41,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Geography of India",
+  "q": "Which Indian state has the longest coastline?",
+  "options": [
+   "Andhra Pradesh",
+   "Maharashtra",
+   "Tamil Nadu",
+   "Gujarat"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Geography of India",
+  "q": "The Thar Desert is mainly spread over which state?",
+  "options": [
+   "Gujarat",
+   "Haryana",
+   "Rajasthan",
+   "Punjab"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Geography of India",
+  "q": "Which river is known as 'Dakshin Ganga'?",
+  "options": [
+   "Godavari",
+   "Kaveri",
+   "Krishna",
+   "Mahanadi"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 44,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Geography of India",
+  "q": "The highest mountain peak of India is:",
+  "options": [
+   "Kangchenjunga",
+   "Nanda Devi",
+   "Mount Everest",
+   "K2"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Geography of India",
+  "q": "Wular Lake, one of the largest freshwater lakes of India, is located in:",
+  "options": [
+   "Uttarakhand",
+   "Sikkim",
+   "Jammu and Kashmir",
+   "Himachal Pradesh"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Geography of India",
+  "q": "The Tropic of Cancer does NOT pass through which of the following states?",
+  "options": [
+   "Chhattisgarh",
+   "Rajasthan",
+   "Tripura",
+   "Odisha"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Geography of India",
+  "q": "Jog Falls (Gersoppa) are located on which river?",
+  "options": [
+   "Kali",
+   "Kaveri",
+   "Sharavathi",
+   "Tungabhadra"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Demography",
+  "q": "As per Census 2011, which state has the highest literacy rate?",
+  "options": [
+   "Maharashtra",
+   "Tamil Nadu",
+   "Kerala",
+   "Himachal Pradesh"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 49,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Demography",
+  "q": "As per Census 2011, the state with the highest population density is:",
+  "options": [
+   "Kerala",
+   "Uttar Pradesh",
+   "Bihar",
+   "West Bengal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 50,
+  "subject": "General Studies — Geography & Demography of India",
+  "topic": "Demography",
+  "q": "As per Census 2011, the sex ratio of Kerala (females per 1000 males) was:",
+  "options": [
+   "943",
+   "1084",
+   "1041",
+   "990"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "General Studies — Current Events",
+  "topic": "Sports",
+  "q": "Who became the youngest World Chess Champion in December 2024?",
+  "options": [
+   "Arjun Erigaisi",
+   "R. Praggnanandhaa",
+   "D. Gukesh",
+   "Vidit Gujrathi"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "General Studies — Current Events",
+  "topic": "Sports",
+  "q": "Which country won the ICC Champions Trophy 2025?",
+  "options": [
+   "New Zealand",
+   "Australia",
+   "Pakistan",
+   "India"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "General Studies — Current Events",
+  "topic": "National Events",
+  "q": "The Maha Kumbh Mela of 2025 was held at:",
+  "options": [
+   "Prayagraj",
+   "Nashik",
+   "Ujjain",
+   "Haridwar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "General Studies — Current Events",
+  "topic": "Awards",
+  "q": "The Nobel Peace Prize for the year 2024 was awarded to:",
+  "options": [
+   "Maria Ressa",
+   "Narges Mohammadi",
+   "World Food Programme",
+   "Nihon Hidankyo"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "General Studies — Current Events",
+  "topic": "Awards",
+  "q": "The Booker Prize 2024 was won by Samantha Harvey for which novel?",
+  "options": [
+   "Held",
+   "James",
+   "Orbital",
+   "Creation Lake"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "General Studies — Current Events",
+  "topic": "National Events",
+  "q": "India's first indigenous aircraft carrier, commissioned in 2022, is:",
+  "options": [
+   "INS Vikrant",
+   "INS Vikramaditya",
+   "INS Viraat",
+   "INS Vishal"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "General Studies — Current Events",
+  "topic": "National Events",
+  "q": "The new Parliament House of India was inaugurated in the year:",
+  "options": [
+   "2022",
+   "2023",
+   "2024",
+   "2021"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "General Studies — Current Events",
+  "topic": "International Events",
+  "q": "The 16th BRICS Summit (2024) was hosted by which country?",
+  "options": [
+   "Russia",
+   "China",
+   "India",
+   "Brazil"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 59,
+  "subject": "General Studies — Current Events",
+  "topic": "Polity Current",
+  "q": "Who is the Chairman of the 16th Finance Commission of India?",
+  "options": [
+   "C. Rangarajan",
+   "Y. V. Reddy",
+   "Arvind Panagariya",
+   "N. K. Singh"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "General Studies — Current Events",
+  "topic": "Sports",
+  "q": "How many medals did India win at the Paris Paralympics 2024?",
+  "options": [
+   "24",
+   "29",
+   "27",
+   "32"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "Almora was the capital of which dynasty of Kumaon?",
+  "options": [
+   "Katyuri",
+   "Chand",
+   "Gorkha",
+   "Parmar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 62,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "The Garhwal region was unified under which ruler, who made Srinagar his capital?",
+  "options": [
+   "Ajay Pal",
+   "Kanak Pal",
+   "Prithvipati Shah",
+   "Mahipati Shah"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "The Uttarakhand Kranti Dal (UKD), which led the statehood movement, was formed in the year:",
+  "options": [
+   "1979",
+   "1967",
+   "1994",
+   "1988"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "The Rampur Tiraha firing incident, in which statehood activists were killed, took place in the year:",
+  "options": [
+   "1991",
+   "1992",
+   "1996",
+   "1994"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 65,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "The Kuli Begar movement (1921) of Kumaon was against:",
+  "options": [
+   "Forest laws",
+   "Salt tax",
+   "Forced (unpaid) labour",
+   "Land revenue"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 66,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "In 1974, the women of Reni village in Chamoli protected the forest under the leadership of:",
+  "options": [
+   "Gaura Devi",
+   "Madhuri Barthwal",
+   "Kamla Pant",
+   "Bachendri Pal"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 67,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "The town of Nainital was founded by the British in 1841 by:",
+  "options": [
+   "E. T. Atkinson",
+   "Henry Ramsay",
+   "P. Barron",
+   "J. H. Batten"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "General Studies — History of Uttarakhand",
+  "topic": "UK History",
+  "q": "Which is considered the first newspaper of Uttarakhand, started from Almora in 1871?",
+  "options": [
+   "Kumaun Herald",
+   "Almora Akhbar",
+   "Shakti",
+   "Garhwal Samachar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 69,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "The state animal of Uttarakhand is:",
+  "options": [
+   "Snow Leopard",
+   "Elephant",
+   "Barasingha",
+   "Musk Deer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 70,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "Bal Mithai is a famous sweet of which place in Uttarakhand?",
+  "options": [
+   "Pithoragarh",
+   "Almora",
+   "Tehri",
+   "Haridwar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "Harela, the festival of greenery and sowing, is mainly celebrated in:",
+  "options": [
+   "Garhwal",
+   "Terai",
+   "Kumaon",
+   "Jaunsar"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "Langvir Nritya is an acrobatic folk dance of which region?",
+  "options": [
+   "Jaunsar",
+   "Terai",
+   "Garhwal",
+   "Kumaon"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "The Bagwal fair, in which devotees traditionally throw stones at each other, is held at:",
+  "options": [
+   "Gwaldam",
+   "Devidhura (Champawat)",
+   "Baijnath",
+   "Jageshwar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 74,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "Hudka is a traditional folk ___ of Uttarakhand.",
+  "options": [
+   "Dress",
+   "Dance",
+   "Dish",
+   "Musical instrument"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 75,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "The Badrinath temple is dedicated to:",
+  "options": [
+   "Goddess Ganga",
+   "Lord Brahma",
+   "Lord Shiva",
+   "Lord Vishnu"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "General Studies — Culture of Uttarakhand",
+  "topic": "UK Culture",
+  "q": "Jhora is a popular folk dance of:",
+  "options": [
+   "Jaunsar-Bawar",
+   "Kumaon",
+   "Rohilkhand",
+   "Garhwal"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 77,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "The river Alaknanda originates from which glacier?",
+  "options": [
+   "Pindari glacier",
+   "Satopanth glacier",
+   "Gangotri glacier",
+   "Milam glacier"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 78,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "The Pindari glacier is located in which district?",
+  "options": [
+   "Bageshwar",
+   "Chamoli",
+   "Uttarkashi",
+   "Pithoragarh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "Which is the largest national park of Uttarakhand by area?",
+  "options": [
+   "Rajaji National Park",
+   "Gangotri National Park",
+   "Jim Corbett National Park",
+   "Nanda Devi National Park"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "As per Census 2011, the most populous district of Uttarakhand is:",
+  "options": [
+   "Haridwar",
+   "Dehradun",
+   "Udham Singh Nagar",
+   "Nainital"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "As per Census 2011, the least populous district of Uttarakhand is:",
+  "options": [
+   "Tehri Garhwal",
+   "Champawat",
+   "Bageshwar",
+   "Rudraprayag"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 82,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "The literacy rate of Uttarakhand as per Census 2011 was about:",
+  "options": [
+   "78.8%",
+   "84.1%",
+   "69.5%",
+   "74.2%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "The sex ratio of Uttarakhand as per Census 2011 (females per 1000 males) was:",
+  "options": [
+   "963",
+   "990",
+   "940",
+   "908"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "Roopkund, famous as the 'Skeleton Lake', is located in which district?",
+  "options": [
+   "Chamoli",
+   "Bageshwar",
+   "Rudraprayag",
+   "Uttarkashi"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "Vishnuprayag is the confluence of the Alaknanda with which river?",
+  "options": [
+   "Pindar",
+   "Dhauliganga",
+   "Mandakini",
+   "Nandakini"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "General Studies — Geography & Demography of Uttarakhand",
+  "topic": "UK Geography",
+  "q": "Rajaji National Park is especially known for its large population of:",
+  "options": [
+   "One-horned rhinoceros",
+   "Red pandas",
+   "Asian elephants",
+   "Snow leopards"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "Uttarakhand became which number state of the Indian Union at its formation?",
+  "options": [
+   "27th",
+   "26th",
+   "28th",
+   "25th"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "Who was the first woman Governor of Uttarakhand?",
+  "options": [
+   "Anandiben Patel",
+   "Baby Rani Maurya",
+   "Margaret Alva",
+   "Sheila Dikshit"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 89,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "The Uttarakhand High Court was established in the year:",
+  "options": [
+   "2001",
+   "1999",
+   "2000",
+   "2002"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "How many administrative divisions (mandals) are there in Uttarakhand?",
+  "options": [
+   "Three",
+   "Four",
+   "Two",
+   "Five"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "The first general elections to the Uttarakhand Legislative Assembly were held in:",
+  "options": [
+   "2001",
+   "2000",
+   "2003",
+   "2002"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 92,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "The headquarters of the Kumaon division is at:",
+  "options": [
+   "Almora",
+   "Udham Singh Nagar",
+   "Nainital",
+   "Haldwani"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "The Raj Bhavan (Governor's residence) of Uttarakhand is located at:",
+  "options": [
+   "Gairsain",
+   "Haridwar",
+   "Nainital",
+   "Dehradun"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+  "topic": "UK Polity",
+  "q": "The legislature of Uttarakhand is:",
+  "options": [
+   "Tricameral",
+   "Bicameral",
+   "Without any legislature",
+   "Unicameral"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "General Studies — Uttarakhand: Economic & Natural Resources",
+  "topic": "UK Resources",
+  "q": "The installed capacity of the Tehri Hydro Power Project is:",
+  "options": [
+   "800 MW",
+   "1000 MW",
+   "1400 MW",
+   "600 MW"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "General Studies — Uttarakhand: Economic & Natural Resources",
+  "topic": "UK Resources",
+  "q": "The Maneri Bhali hydroelectric project is built on which river?",
+  "options": [
+   "Alaknanda",
+   "Yamuna",
+   "Tons",
+   "Bhagirathi"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "General Studies — Uttarakhand: Economic & Natural Resources",
+  "topic": "UK Resources",
+  "q": "Dehradun is equally famous for its fragrant variety of which crop?",
+  "options": [
+   "Wheat",
+   "Sugarcane",
+   "Basmati rice",
+   "Tea"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "General Studies — Uttarakhand: Economic & Natural Resources",
+  "topic": "UK Resources",
+  "q": "'Mandua', a traditional millet of the Uttarakhand hills, is the local name of:",
+  "options": [
+   "Maize",
+   "Foxtail millet",
+   "Finger millet (Ragi)",
+   "Barley"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "General Studies — Uttarakhand: Economic & Natural Resources",
+  "topic": "UK Resources",
+  "q": "The Char Dham Yatra traditionally begins from which dham?",
+  "options": [
+   "Gangotri",
+   "Yamunotri",
+   "Kedarnath",
+   "Badrinath"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "General Studies — Uttarakhand: Economic & Natural Resources",
+  "topic": "UK Resources",
+  "q": "The SIDCUL industrial estate at Pantnagar is located in which district?",
+  "options": [
+   "Nainital",
+   "Dehradun",
+   "Udham Singh Nagar",
+   "Haridwar"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 101,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "A mother is twice as old as her daughter. If the daughter is 14 years old, what will the mother's age be after 8 years?",
+  "options": [
+   "34 years",
+   "38 years",
+   "42 years",
+   "36 years"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 102,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "A train 240 m long runs at 12 m/s. In how much time will it pass a pole?",
+  "options": [
+   "18 seconds",
+   "20 seconds",
+   "24 seconds",
+   "15 seconds"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 103,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "Find the simple interest on Rs. 8000 at 8% per annum for 3 years.",
+  "options": [
+   "Rs. 2100",
+   "Rs. 1600",
+   "Rs. 1920",
+   "Rs. 1720"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 104,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "An article is bought for Rs. 2400 and sold at a profit of 15%. What is the selling price?",
+  "options": [
+   "Rs. 2880",
+   "Rs. 2760",
+   "Rs. 2700",
+   "Rs. 2640"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 105,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "A shopkeeper buys an item for Rs. 750 and sells it at a loss of 20%. What is the selling price?",
+  "options": [
+   "Rs. 625",
+   "Rs. 650",
+   "Rs. 600",
+   "Rs. 590"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 106,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the area of a triangle with base 14 m and height 9 m?",
+  "options": [
+   "56 sq m",
+   "126 sq m",
+   "63 sq m",
+   "72 sq m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 107,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the value of 27 x 15 + 27?",
+  "options": [
+   "405",
+   "415",
+   "459",
+   "432"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 108,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "The marked price of an article is Rs. 1500. After a discount of 10%, what is the selling price?",
+  "options": [
+   "Rs. 1320",
+   "Rs. 1450",
+   "Rs. 1400",
+   "Rs. 1350"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 109,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "Rs. 9000 is divided between A and B in the ratio 4:5. What is A's share?",
+  "options": [
+   "Rs. 3600",
+   "Rs. 4000",
+   "Rs. 4500",
+   "Rs. 5000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 110,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the HCF of 84 and 126?",
+  "options": [
+   "63",
+   "42",
+   "21",
+   "28"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the average of 45, 38, 52, 41, 29?",
+  "options": [
+   "41",
+   "40",
+   "39",
+   "42"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 112,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the area of a circle of radius 7 cm? (Take pi = 22/7)",
+  "options": [
+   "164 sq cm",
+   "138 sq cm",
+   "154 sq cm",
+   "144 sq cm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 113,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is 45% of 640?",
+  "options": [
+   "288",
+   "296",
+   "320",
+   "272"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 114,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "A vehicle covers 270 km in 6 hours. What is its average speed?",
+  "options": [
+   "40 km/h",
+   "45 km/h",
+   "50 km/h",
+   "36 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 115,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the LCM of 9 and 15?",
+  "options": [
+   "90",
+   "30",
+   "60",
+   "45"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 116,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "A can do a work in 10 days and B can do it in 15 days. Working together, in how many days will they finish it?",
+  "options": [
+   "5 days",
+   "6 days",
+   "8 days",
+   "7 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 117,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the amount on Rs. 5000 at 10% per annum compound interest for 2 years?",
+  "options": [
+   "Rs. 5950",
+   "Rs. 6050",
+   "Rs. 6100",
+   "Rs. 6000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 118,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "A train 200 m long runs at 25 m/s. In how much time will it cross a platform 300 m long?",
+  "options": [
+   "20 seconds",
+   "18 seconds",
+   "25 seconds",
+   "16 seconds"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 119,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "15% of a number is 75. What is the number?",
+  "options": [
+   "500",
+   "550",
+   "450",
+   "600"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 120,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the volume of a cube whose side is 5 cm?",
+  "options": [
+   "75 cu cm",
+   "100 cu cm",
+   "125 cu cm",
+   "150 cu cm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 121,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "The price of an article is first increased by 20% and then decreased by 20%. What is the net change in the price?",
+  "options": [
+   "2% decrease",
+   "4% decrease",
+   "No change",
+   "4% increase"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 122,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the average of the first 10 even numbers?",
+  "options": [
+   "12",
+   "10",
+   "20",
+   "11"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 123,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "Pipe A can fill a tank in 8 hours and pipe B can fill it in 12 hours. Working together, in how much time will they fill the tank?",
+  "options": [
+   "5 hours",
+   "4 hours 48 minutes",
+   "6 hours",
+   "4 hours 30 minutes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 124,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the perimeter of a rectangle with length 18 m and breadth 12 m?",
+  "options": [
+   "216 m",
+   "54 m",
+   "60 m",
+   "72 m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 125,
+  "subject": "General Aptitude Test",
+  "topic": "Quantitative Aptitude",
+  "q": "What is the square root of 1849?",
+  "options": [
+   "43",
+   "41",
+   "39",
+   "47"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 126,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "What comes next in the series: 4, 9, 16, 25, 36, ?",
+  "options": [
+   "49",
+   "64",
+   "45",
+   "42"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 127,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "Find the odd one out.",
+  "options": [
+   "144",
+   "150",
+   "121",
+   "169"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 128,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "What comes next in the series: 100, 90, 81, 73, 66, ?",
+  "options": [
+   "55",
+   "60",
+   "62",
+   "58"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 129,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "Sita is the daughter of Ram. Ram is the brother of Shyam. How is Shyam related to Sita?",
+  "options": [
+   "Brother",
+   "Father",
+   "Uncle",
+   "Grandfather"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 130,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "If DOG is coded as GRJ, how will CAT be coded in the same language?",
+  "options": [
+   "GEX",
+   "FDW",
+   "DBU",
+   "ECW"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 131,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "Statements: Some students are players. All players are tall. Conclusions: I. Some students are tall. II. All tall persons are players. Which conclusion(s) follow?",
+  "options": [
+   "Both follow",
+   "Neither follows",
+   "Only II follows",
+   "Only I follows"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 132,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "If each letter is given its position value in the English alphabet (A=1, B=2, ..., Z=26), what is the total value of the word SUN?",
+  "options": [
+   "50",
+   "48",
+   "60",
+   "54"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 133,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "Statements: All cats are mammals. All mammals are warm-blooded. Conclusions: I. All cats are warm-blooded. II. Some warm-blooded animals are cats. Which conclusion(s) follow?",
+  "options": [
+   "Neither follows",
+   "Only II follows",
+   "Only I follows",
+   "Both I and II follow"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 134,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "On which day of the week was 15 August 2025?",
+  "options": [
+   "Friday",
+   "Thursday",
+   "Saturday",
+   "Sunday"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 135,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "In a row of 50 students, Raj is 18th from the right end. What is his position from the left end?",
+  "options": [
+   "33rd",
+   "32nd",
+   "31st",
+   "34th"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 136,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "A man walks 5 km towards East, then turns left and walks 3 km, then turns left again and walks 5 km. How far is he from the starting point?",
+  "options": [
+   "8 km",
+   "4 km",
+   "5 km",
+   "3 km"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 137,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "If P means +, Q means -, R means x and S means /, what is the value of 20 S 4 R 3 P 5?",
+  "options": [
+   "15",
+   "30",
+   "25",
+   "20"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 138,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "A woman walks 4 km towards North, then turns right and walks 4 km, then turns right again and walks 4 km. Where is she from the starting point?",
+  "options": [
+   "8 km towards East",
+   "At the starting point",
+   "4 km towards West",
+   "4 km towards East"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 139,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "If BAT is coded as 23 by adding the position values of its letters (B=2, A=1, T=20), what is the code for PEN?",
+  "options": [
+   "30",
+   "38",
+   "35",
+   "32"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 140,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "What comes next in the series: 7, 14, 28, 56, ?",
+  "options": [
+   "70",
+   "112",
+   "84",
+   "98"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 141,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "Pointing to a man, a woman says, 'He is the son of my mother's only daughter.' Who is the man to the woman?",
+  "options": [
+   "Her son",
+   "Her nephew",
+   "Her father",
+   "Her brother"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 142,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "What comes next in the series: 5, 11, 20, 32, 47, ?",
+  "options": [
+   "65",
+   "60",
+   "58",
+   "62"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 143,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "If LION is coded as MJPO, how will BEAR be coded in the same language?",
+  "options": [
+   "ADZQ",
+   "CFBS",
+   "CDEA",
+   "DGCT"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 144,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "If each letter is given its position value in the English alphabet (A=1, B=2, ..., Z=26), what is the total value of the word MOON?",
+  "options": [
+   "62",
+   "55",
+   "57",
+   "52"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 145,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "On which day of the week was 26 January 2026?",
+  "options": [
+   "Tuesday",
+   "Sunday",
+   "Monday",
+   "Saturday"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 146,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "A man walks 10 km towards South, then turns left and walks 6 km. In which direction is he from the starting point?",
+  "options": [
+   "North-West",
+   "South-West",
+   "North-East",
+   "South-East"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 147,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "A woman walks 9 km towards West, then turns back and walks 6 km towards East. How far is she from the starting point?",
+  "options": [
+   "3 km towards East",
+   "3 km towards West",
+   "15 km towards West",
+   "9 km towards West"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 148,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "What comes next in the series: 1, 4, 9, 16, 25, ?",
+  "options": [
+   "32",
+   "49",
+   "36",
+   "30"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 149,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "What comes next in the series: AZ, BY, CX, ?",
+  "options": [
+   "EV",
+   "DV",
+   "DY",
+   "DW"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 150,
+  "subject": "General Aptitude Test",
+  "topic": "Reasoning",
+  "q": "Which one is different from the rest?",
+  "options": [
+   "Mango",
+   "Rose",
+   "Marigold",
+   "Lotus"
+  ],
+  "correct": 1
+ }
+]

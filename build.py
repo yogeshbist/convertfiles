@@ -1451,11 +1451,12 @@ def exam_detail(e, lang):
         body.append('<h2>%s</h2><ul>%s</ul>' % (
             'दस्तावेज़ जो लगेंगे' if hi else 'Documents you will need',
             ''.join('<li>%s</li>' % esc(x) for x in c['documents'])))
-    # Exam pages carry NO paper downloads and NO test option cards (Yogesh,
-    # 2 Dec 2026): the tests live in the Mock Tests section. An exam page gets
-    # only one slim button that opens that exam's own test page directly,
-    # ready to start — the PYQ test when the exam has one, otherwise its
-    # Sample (Model) test. Both options remain on the /mock-tests/ hub.
+    # Exam pages carry NO paper downloads (Yogesh, 2 Dec 2026). The page gets
+    # one slim button that opens that exam's own test page directly, ready to
+    # start — the PYQ test when the exam has one, otherwise its Sample
+    # (Model) test. Below it, the exam's full papers list (Yogesh, 3 Dec
+    # 2026): every Sample Paper of this exam (target 5–10 per exam), each
+    # running the same way — same pattern, timing and negative marking.
     _tf = 'mock' if (e.get('mock') and e['mock'] in MOCK_BY_SLUG) else \
         ('model' if (e.get('model') and e['model'] in MOCK_BY_SLUG) else None)
     if _tf:
@@ -1464,6 +1465,37 @@ def exam_detail(e, lang):
         body.append('<p class="mt-examlink"><a class="btn primary" href="/mock-tests/%s/">🎯 %s — %s</a></p>' % (
             _mt['slug'], _lab,
             'शुरू करो · Free' if hi else 'Start · Free'))
+    # Papers list (Yogesh, 3 Dec 2026): every test of THIS exam from
+    # mocktests.json (grouped by exam_slug) — PYQ first, then its Sample
+    # Papers in order, each a card with the exam's own timing/negative.
+    _papers = [m for m in MOCKTESTS if m.get('exam_slug') == e['slug']]
+    if _papers:
+        _papers = sorted(_papers, key=lambda m: 0 if m.get('kind') != 'model' else 1)
+        _pcards = []
+        _pno = 0
+        for _pm in _papers:
+            _pnq = len(load_json(_pm['data'][:-5]))
+            if _pm.get('kind') == 'model':
+                _pno += 1
+                _ptitle = ('Sample Paper %d' % _pno) if not hi else ('सैंपल Paper %d' % _pno)
+                _pchip = 'MODEL · Sample Paper'
+            else:
+                _ptitle = 'Previous Year Paper (PYQ)' if not hi else 'पिछले साल का Paper (PYQ)'
+                _pchip = 'PYQ · Previous Year Paper'
+            _pcards.append('<div class="kitcard"><span class="cat">%s</span><h3>%s</h3>'
+                           '<p>%d %s · %d min · Negative −%s · Free</p>'
+                           '<a class="btn primary" href="/mock-tests/%s/">%s</a></div>' % (
+                               _pchip, _ptitle, _pnq, 'सवाल' if hi else 'questions',
+                               _pm['minutes'], _pm['neg'], _pm['slug'],
+                               'Test शुरू करो' if hi else 'Start Test'))
+        body.append('<h2>%s</h2><p>%s</p><div class="kit">%s</div>' % (
+            ('Mock Tests — PYQ और Sample Papers' if any(m.get('kind') != 'model' for m in _papers)
+             else 'Sample Papers — इसी exam के Model Tests') if hi else
+            ('Mock Tests — PYQ & Sample Papers' if any(m.get('kind') != 'model' for m in _papers)
+             else 'Sample Papers — model tests of this exam'),
+            'सारे papers इसी exam के official pattern पर हैं — वही timing, वही negative marking, वही sections। एक-एक करके सारे दो, हर बार result में topic-wise feedback मिलेगा।' if hi else
+            'Every paper follows this exam\u2019s official pattern — same timing, same negative marking, same sections. Take them one by one; every result gives topic-wise feedback.',
+            ''.join(_pcards)))
     if _stage == 'open':
         # The Form Kit, mistake list and apply steps only make sense while
         # the form can still be filled; a closed exam's page must not
@@ -1926,7 +1958,9 @@ open('sw.js', 'w').write(sw.replace('{{VER}}', VER).replace('{{SHELL}}', json.du
 def _mock_test_card(m, lang):
     hi = lang == 'hi'
     nq = len(load_json(m['data'][:-5]))
-    return ('<article class="ecard mt-testcard"><div class="ecard-head"><span class="advt-chip">%s</span>'
+    _srch = esc((m['title_en'] + ' ' + m['title_hi'] + ' ' + m['crumb_en'] + ' ' +
+                 m['slug'].replace('-', ' ')).lower())
+    return ('<article class="ecard mt-testcard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
             '<span class="status-chip open">%s</span></div>'
             '<h3><a href="/mock-tests/%s/">%s</a></h3><p>%s</p>'
             '<div class="ecard-grid"><div class="ecell"><span>%s</span><b>%d</b></div>'
@@ -1934,6 +1968,7 @@ def _mock_test_card(m, lang):
             '<div class="ecell"><span>Negative</span><b>−%s</b></div>'
             '<div class="ecell"><span>%s</span><b>%s</b></div></div>'
             '<p><a class="btn primary" href="/mock-tests/%s/">%s</a></p></article>' % (
+        _srch,
         'MODEL · Sample Paper' if m.get('kind') == 'model' else 'PYQ · Previous Year Paper', 'TEST LIVE' if not hi else 'TEST LIVE',
         m['slug'], esc(m['title_' + lang]), esc(m['paper_' + lang]),
         'सवाल' if hi else 'Questions', nq,
@@ -2027,28 +2062,28 @@ for _lang in ('en', 'hi'):
     _hb.append('<p class="lead">%s</p>' % (
         'पिछले सालों के असल exam papers, अब online test के रूप में — और जहाँ board paper public नहीं करता, वहाँ official pattern पर बने model papers (साफ़ MODEL लिखा हुआ) — timer, auto-submit और तुरंत result के साथ। नीचे card-wise exams हैं: जिनके form चल रहे हैं वे पहले (सबसे नज़दीक last date सबसे ऊपर), फिर बड़े repeat होने वाले exams (Railway, SSC, DSSSB, UPSC, bank, PSC) के पिछले cycle — जिनके papers से अगले cycle की तैयारी होती है। हर test के बाद topic-wise feedback मिलेगा कि तैयारी कहाँ कमज़ोर है। सब बिल्कुल free, कोई sign-up नहीं।' if _hi else
         'Real previous-year exam papers as online tests — and, where a board never publishes its papers, model papers built on the official pattern (clearly marked MODEL) — with a timer, auto-submit and an instant result. Below, the exams as cards: exams whose forms are still open come first (soonest last date on top), then the previous cycles of the big recurring exams (Railway, SSC, DSSSB, UPSC, banks, PSCs) whose papers the next cycle is prepared from. After every test you get topic-wise feedback on exactly where your preparation is weak. All free, no sign-up.'))
-    _hb.append('<h2>%s</h2>' % ('Taiyaar Mock Tests — abhi do' if _hi else 'Ready Mock Tests — take one now'))
-    _hb.append('<div class="exam-grid">' + ''.join(_mock_test_card(_m, _lang) for _m in MOCKTESTS) + '</div>')
-    _hb.append('<h2>%s</h2>' % ('सारे Exams — Mock Test ki sthiti' if _hi else 'All Exams — Mock Test status'))
-    _hb.append('<p>%s</p>' % (
-        'जिन exams के official पिछले papers हमारे पास verified हैं, उनके test LIVE हैं, aur jin boards ke papers public nahi hote unke liye model papers bhi jud rahe hain। बाकी exams के test ek-ek karke ban rahe hain — pehle un exams ke jin ke form abhi chal rahe hain. Card par click karne se LIVE test wala page ya exam ki jaankari wala page khulega।' if _hi else
-        'Tests are LIVE for the exams whose official previous-year papers we hold verified, and model papers are being added for exams whose boards publish no papers. Tests for the remaining exams are being built one by one — upcoming exams first. Past one-off recruitments are not listed here; they live in the Exam Form Centre. Click a card to open its live test, or the exam\u2019s detail page.'))
     _hb.append('<div class="exam-search"><div class="exam-search-pill"><span class="exam-search-ic" aria-hidden="true"><svg><use href="#i-search"/></svg></span>'
                '<input type="search" id="examSearch" autocomplete="off" placeholder="%s" aria-label="%s">'
                '<button type="button" class="exam-search-btn" id="examGo">%s</button></div>'
                '<p class="exam-count" id="examCount" data-showing="%s">%s</p></div>' % (
-                   esc('खोजें — जैसे NTPC, Police, Bank…' if _hi else 'Search — try NTPC, Police, Bank…'),
+                   esc('अपना exam खोजें — जैसे NTPC, Police, Bank…' if _hi else 'Search your exam — try NTPC, Police, Bank…'),
                    esc('खोजें' if _hi else 'Search'),
                    'खोजें' if _hi else 'Search',
-                   esc(('{n} में से {x} exams दिख रहे हैं') if _hi else 'Showing {x} of {n} exams'),
-                   (('%d में से %d exams दिख रहे हैं' % (len(_all_exams), len(_all_exams)))) if _hi else
-                   ('Showing %d of %d exams' % (len(_all_exams), len(_all_exams)))))
+                   esc(('{n} में से {x} cards दिख रहे हैं') if _hi else 'Showing {x} of {n} cards'),
+                   (('%d में से %d cards दिख रहे हैं' % (len(MOCKTESTS) + len(_all_exams), len(MOCKTESTS) + len(_all_exams)))) if _hi else
+                   ('Showing %d of %d cards' % (len(MOCKTESTS) + len(_all_exams), len(MOCKTESTS) + len(_all_exams)))))
     _hb.append('<div class="exam-none" id="examNone" hidden><p>%s</p>'
                '<button type="button" class="btn" id="examClear">%s</button></div>' % (
                    'आपकी search से कुछ match नहीं हुआ। Board का नाम try करो — जैसे RRB, SSC, IBPS।' if _hi else
                    'Nothing matches your search. Try a board name like RRB, SSC, IBPS.',
                    'Search साफ़ करो' if _hi else 'Clear search'))
-    _hb.append('<div class="exam-grid">' + ''.join(_mock_exam_card(_e, _lang) for _e in _all_exams) + '</div>')
+    _hb.append('<h2>%s</h2>' % ('Taiyaar Mock Tests — abhi do' if _hi else 'Ready Mock Tests — take one now'))
+    _hb.append('<div class="exam-grid" id="mtTestGrid">' + ''.join(_mock_test_card(_m, _lang) for _m in MOCKTESTS) + '</div>')
+    _hb.append('<h2>%s</h2>' % ('सारे Exams — Mock Test ki sthiti' if _hi else 'All Exams — Mock Test status'))
+    _hb.append('<p>%s</p>' % (
+        'जिन exams के official पिछले papers हमारे पास verified हैं, उनके test LIVE हैं, aur jin boards ke papers public nahi hote unke liye model papers bhi jud rahe hain। बाकी exams के test ek-ek karke ban rahe hain — pehle un exams ke jin ke form abhi chal rahe hain. Card par click karne se LIVE test wala page ya exam ki jaankari wala page khulega।' if _hi else
+        'Tests are LIVE for the exams whose official previous-year papers we hold verified, and model papers are being added for exams whose boards publish no papers. Tests for the remaining exams are being built one by one — upcoming exams first. Past one-off recruitments are not listed here; they live in the Exam Form Centre. Click a card to open its live test, or the exam\u2019s detail page.'))
+    _hb.append('<div class="exam-grid" id="mtExamGrid">' + ''.join(_mock_exam_card(_e, _lang) for _e in _all_exams) + '</div>')
     _hb.append('<h2>%s</h2><ul>%s</ul>' % (
         'कैसे चलता है' if _hi else 'How it works',
         ''.join('<li>%s</li>' % x for x in ([

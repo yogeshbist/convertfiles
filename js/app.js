@@ -1622,6 +1622,10 @@
   var clear = document.getElementById('examClear');
   var go = document.getElementById('examGo');
   var cards = grid.querySelectorAll('.ecard');
+  /* Mock Tests hub only: a second grid of exam cards (#mtExamGrid) sits
+     below the ready-test cards; the one search filters both together. */
+  var egrid = document.getElementById('mtExamGrid');
+  var ecards = egrid ? egrid.querySelectorAll('.ecard') : [];
   /* The same hub page also carries an Exam Results block (closed exams);
      the one search filters both groups, each with its own count line and
      empty state. Absent on pages without the block. */
@@ -1646,11 +1650,22 @@
       countEl.textContent = tpl.replace('{x}', shown).replace('{n}', list.length);
     }
     if (noneEl) noneEl.hidden = shown !== 0;
+    return shown;
   }
   function apply() {
     var q = input.value.toLowerCase().replace(/^\s+|\s+$/g, '');
     words = q ? q.split(/\s+/) : [];
-    paint(cards, count, none);
+    if (ecards.length) {
+      var s1 = paint(cards, null, null);
+      var s2 = paint(ecards, null, null);
+      if (count) {
+        var tpl = count.getAttribute('data-showing') || '';
+        count.textContent = tpl.replace('{x}', s1 + s2).replace('{n}', cards.length + ecards.length);
+      }
+      if (none) none.hidden = (s1 + s2) !== 0;
+    } else {
+      paint(cards, count, none);
+    }
     if (rcards.length) paint(rcards, rcount, rnone);
   }
   input.addEventListener('input', apply);

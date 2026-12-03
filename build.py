@@ -1496,6 +1496,16 @@ def exam_detail(e, lang):
             'सारे papers इसी exam के official pattern पर हैं — वही timing, वही negative marking, वही sections। एक-एक करके सारे दो, हर बार result में topic-wise feedback मिलेगा।' if hi else
             'Every paper follows this exam\u2019s official pattern — same timing, same negative marking, same sections. Take them one by one; every result gives topic-wise feedback.',
             ''.join(_pcards)))
+    # Channel join block (Yogesh, 3 Dec): every exam page carries the two
+    # channel buttons near the Form Kit / Apply area, so a one-time visitor
+    # can become a daily follower. Same markup on the mock-test pages.
+    body.append('<h2>%s</h2><div class="chan-join">'
+                '<a class="btn primary" href="https://t.me/convertfilesin" target="_blank" rel="noopener">📢 Telegram Channel Join Karo</a>'
+                '<a class="btn" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">💬 WhatsApp Channel Join Karo</a></div>'
+                '<p class="mt-small">%s</p>' % (
+                    'रोज़ के exam updates — channel join karo' if hi else 'Daily exam updates — join our channels',
+                    'नए forms, last dates, admit cards और results — रोज़ सीधे तुम्हारे phone पर, बिल्कुल free।' if hi else
+                    'New forms, last dates, admit cards and results — daily, straight to your phone, completely free.'))
     if _stage == 'open':
         # The Form Kit, mistake list and apply steps only make sense while
         # the form can still be filled; a closed exam's page must not
@@ -2208,6 +2218,12 @@ for _m in MOCKTESTS:
         '<div class="mt-btnrow"><button class="btn primary" id="mt-submit2" style="width:100%">Submit Test</button></div>'
         '</div></div></section>')
     _tb.append('<section id="mt-result" hidden></section>')
+    _tb.append(
+        '<div class="mt-card"><h3 class="mt-h3" style="margin-top:0">Roz ke exam updates — channel join karo</h3>'
+        '<div class="chan-join">'
+        '<a class="btn primary" href="https://t.me/convertfilesin" target="_blank" rel="noopener">📢 Telegram Channel Join Karo</a>'
+        '<a class="btn" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">💬 WhatsApp Channel Join Karo</a></div>'
+        '<p class="mt-small" style="margin-top:8px">Naye forms, last dates, admit cards aur results — roz seedha tumhare phone par, bilkul free.</p></div>')
     _tb.append(
         '<div class="mt-modal" id="mt-modal"><div class="mt-box">'
         '<h3 class="mt-h3" style="margin-top:0">Submit karein?</h3><p id="mt-modal-text"></p>'

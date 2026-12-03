@@ -1033,6 +1033,7 @@ main:has(.mt-wrap){max-width:1180px}
 .mt-inst li{margin:5px 0}
 .mt-btnrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
 .mt-share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+.chan-join{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
 .mt-more{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .mt-morecard{display:flex;flex-direction:column;gap:7px;align-items:flex-start;padding:13px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface-2);color:var(--ink);text-decoration:none}
 .mt-morecard:hover{border-color:var(--line-2)}

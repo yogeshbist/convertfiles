@@ -273,6 +273,23 @@ def mark_nav(path, text):
     return re.sub(r'<a class="tab" id="nav-([a-z]+)"([^>]*?)>', repl, text)
 
 
+# Floating push-notification bell (Yogesh, 3 Dec): injected into every
+# generated page except the AMP story pages, the 404 and the admin (which
+# build.py does not generate). js/push.js drives it; the subscription lives
+# server-side via the API Worker. Text under the bell as asked.
+BELL_HTML = ('<div class="cf-bell-wrap" id="cfBellWrap">'
+             '<button type="button" class="cf-bell" id="cfBellBtn" aria-label="Exam alerts on karo">🔔'
+             '<span class="cf-bell-dot" id="cfBellDot" hidden></span></button>'
+             '<span class="cf-bell-txt">Exam alerts ke liye ghanti dabao — free hai</span>'
+             '<div class="cf-bell-panel" id="cfBellPanel" hidden>'
+             '<p class="cf-bell-msg" id="cfBellMsg">Kaun se alerts chahiye?</p>'
+             '<label><input type="checkbox" data-topic="new" checked> Naye exams</label>'
+             '<label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label>'
+             '<label><input type="checkbox" data-topic="results" checked> Results</label>'
+             '<button type="button" class="cf-bell-off" id="cfBellOff">Alerts band karo</button>'
+             '</div></div><script src="/js/push.js" defer></script>')
+
+
 def write(path, text):
     text = mark_nav(path, text)
     d = os.path.dirname(path)
@@ -699,6 +716,13 @@ index = index.replace('>Facebook</a></span>',
                       '>Facebook</a>'
                       '<a href="https://t.me/convertfilesin" '
                       'target="_blank" rel="noopener">Telegram</a></span>', 1)
+# The bell rides in the base template itself, so every BASE-derived page
+# (home, tools, exams, tests, hubs) carries exactly one. The guard keeps
+# re-runs idempotent (index.html on disk already contains it after the
+# first build). The embed page strips it again below; AMP stories never
+# use this template.
+if 'cfBellWrap' not in index:
+    index = index.replace('</body>', BELL_HTML + '</body>', 1)
 open('index.html', 'w').write(index)
 GENERATED.append('index.html')
 BASE = index
@@ -1947,6 +1971,7 @@ emb = replace_block(emb, 'page:meta', page_meta('Convert Files widget', 'Embedde
                                               extra_meta='<meta name="robots" content="noindex,nofollow">'))
 emb = replace_block(emb, 'page:body', '<p class="powered">Powered by <a href="%s/?ref=widget" target="_blank" rel="noopener">Convert Files</a> — free file converter, nothing uploaded</p>' % DOMAIN)
 emb = emb.replace(HERO_P, '<p>Pick a file, choose what it should become, download the result. Nothing is uploaded.</p>')
+emb = emb.replace(BELL_HTML, '')      # no bell inside other sites' iframes
 os.makedirs('embed', exist_ok=True)
 open('embed/index.html', 'w').write(strip_home(emb))      # noindex: kept out of the sitemap on purpose
 

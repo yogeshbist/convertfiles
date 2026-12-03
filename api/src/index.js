@@ -13,7 +13,13 @@
              GET  /adsense/summary?days=30  the publisher's own AdSense earnings
              GET  /google/analytics?days=30 GA4 users, sessions, geo, sources, pages
              GET  /google/search?days=30    Search Console clicks, queries, countries
-             GET  /health                                                          */
+             GET  /health
+   Push:     POST /push/subscribe   {endpoint, keys:{p256dh, auth}, topics} (public)
+             POST /push/unsubscribe {endpoint} (public)
+             GET  /push/count         subscriber counts per topic (admin)
+             POST /push/send          {topic, title, body, url} send to a topic (admin)
+             Secrets: VAPID_PRIVATE (base64url raw P-256 private key);
+             vars: VAPID_PUBLIC (base64url uncompressed public point).        */
 
 const CONTENT_FILES = { site: 'site.json', popular: 'content/popular.json', steps: 'content/steps.json', faq: 'content/faq.json',
                         about: 'content/about.json', guides: 'content/guides.json', support: 'content/support.json', sponsor: 'content/sponsor.json' };
@@ -42,6 +48,10 @@ export default {
       else if (url.pathname === '/adsense/summary' && request.method === 'GET') res = await guard(request, env, () => adsenseSummary(url, env));
       else if (url.pathname === '/google/analytics' && request.method === 'GET') res = await guard(request, env, () => googleAnalytics(url, env));
       else if (url.pathname === '/google/search' && request.method === 'GET') res = await guard(request, env, () => googleSearchConsole(url, env));
+      else if (url.pathname === '/push/subscribe' && request.method === 'POST') res = await pushSubscribe(request, env);
+      else if (url.pathname === '/push/unsubscribe' && request.method === 'POST') res = await pushUnsubscribe(request, env);
+      else if (url.pathname === '/push/count' && request.method === 'GET') res = await guard(request, env, () => pushCount(env));
+      else if (url.pathname === '/push/send' && request.method === 'POST') res = await guard(request, env, () => pushSend(request, env));
       else res = json({ error: 'not found' }, 404);
       for (const [k, v] of Object.entries(cors)) res.headers.set(k, v);
       return res;
@@ -697,3 +707,147 @@ async function googleSearchConsole(url, env) {
     return json({ connected: false, reason: 'google_error', message: String(e.message || e) });
   }
 }
+
+/* ------------------------------------------------------------ web push */
+const PUSH_TOPICS = ['new', 'lastdate', 'results'];
+
+async function pushSubscribe(request, env) {
+  const b = await request.json().catch(() => null);
+  if (!b || !b.endpoint || !b.keys || !b.keys.p256dh || !b.keys.auth) return json({ error: 'bad subscription' }, 400);
+  const endpoint = String(b.endpoint).slice(0, 500);
+  if (!/^https:\/\//.test(endpoint)) return json({ error: 'bad endpoint' }, 400);
+  const topics = {};
+  for (const t of PUSH_TOPICS) topics[t] = !b.topics || b.topics[t] !== false;
+  await env.DB.prepare(
+    'INSERT INTO push_subs (endpoint, p256dh, auth, topics, ua, updated) VALUES (?1,?2,?3,?4,?5,?6) ' +
+    'ON CONFLICT(endpoint) DO UPDATE SET p256dh=?2, auth=?3, topics=?4, ua=?5, updated=?6')
+    .bind(endpoint, String(b.keys.p256dh).slice(0, 200), String(b.keys.auth).slice(0, 100),
+          JSON.stringify(topics), clean(request.headers.get('User-Agent') || '', 200), Date.now()).run();
+  return json({ ok: true });
+}
+
+async function pushUnsubscribe(request, env) {
+  const b = await request.json().catch(() => null);
+  if (!b || !b.endpoint) return json({ error: 'bad request' }, 400);
+  await env.DB.prepare('DELETE FROM push_subs WHERE endpoint = ?1').bind(String(b.endpoint).slice(0, 500)).run();
+  return json({ ok: true });
+}
+
+async function pushCount(env) {
+  const rows = await env.DB.prepare('SELECT topics FROM push_subs').all();
+  const counts = { total: 0, new: 0, lastdate: 0, results: 0 };
+  for (const r of rows.results || []) {
+    counts.total++;
+    let t = {};
+    try { t = JSON.parse(r.topics || '{}'); } catch (e) { /* ignore */ }
+    for (const k of PUSH_TOPICS) if (t[k] !== false) counts[k]++;
+  }
+  return json(counts);
+}
+
+async function pushSend(request, env) {
+  const b = await request.json().catch(() => null);
+  if (!b || !PUSH_TOPICS.includes(b.topic) || !b.title) return json({ error: 'topic and title required' }, 400);
+  if (!env.VAPID_PUBLIC || !env.VAPID_PRIVATE) return json({ error: 'vapid keys not configured' }, 503);
+  const payload = JSON.stringify({
+    title: cleanText(b.title, 90), body: cleanText(b.body || '', 240),
+    url: cleanText(b.url || '/', 300), tag: cleanText(b.tag || b.topic, 60),
+  });
+  const rows = await env.DB.prepare('SELECT endpoint, p256dh, auth, topics FROM push_subs').all();
+  let sent = 0, gone = 0, failed = 0;
+  for (const sub of rows.results || []) {
+    let t = {};
+    try { t = JSON.parse(sub.topics || '{}'); } catch (e) { /* ignore */ }
+    if (t[b.topic] === false) continue;
+    try {
+      const status = await webPush(env, sub, payload);
+      if (status >= 200 && status < 300) sent++;
+      else if (status === 404 || status === 410) {
+        gone++;
+        await env.DB.prepare('DELETE FROM push_subs WHERE endpoint = ?1').bind(sub.endpoint).run();
+      } else failed++;
+    } catch (e) { failed++; }
+  }
+  return json({ ok: true, sent, gone, failed });
+}
+
+function b64uToBytes(s) {
+  s = String(s).replace(/-/g, '+').replace(/_/g, '/');
+  while (s.length % 4) s += '=';
+  const bin = atob(s);
+  const u = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+  return u;
+}
+function bytesToB64u(u) {
+  let bin = '';
+  for (const c of u) bin += String.fromCharCode(c);
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function concatBytes(...arrs) {
+  const out = new Uint8Array(arrs.reduce((n, a) => n + a.length, 0));
+  let o = 0;
+  for (const a of arrs) { out.set(a, o); o += a.length; }
+  return out;
+}
+
+async function vapidJwt(env, audience) {
+  const pub = b64uToBytes(env.VAPID_PUBLIC);            // 0x04 || x || y
+  const jwk = {
+    kty: 'EC', crv: 'P-256',
+    x: bytesToB64u(pub.slice(1, 33)), y: bytesToB64u(pub.slice(33, 65)),
+    d: env.VAPID_PRIVATE,
+  };
+  const key = await crypto.subtle.importKey('jwk', jwk, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const enc = (o) => bytesToB64u(new TextEncoder().encode(JSON.stringify(o)));
+  const now = Math.floor(Date.now() / 1000);
+  const signing = enc({ typ: 'JWT', alg: 'ES256' }) + '.' +
+                  enc({ aud: audience, exp: now + 12 * 3600, sub: 'https://convertfiles.in/' });
+  const sig = await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key, new TextEncoder().encode(signing));
+  return signing + '.' + bytesToB64u(new Uint8Array(sig));
+}
+
+async function encryptPayload(sub, payloadStr) {
+  const uaPublic = b64uToBytes(sub.p256dh);
+  const authSecret = b64uToBytes(sub.auth);
+  const eph = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
+  const ephPub = new Uint8Array(await crypto.subtle.exportKey('raw', eph.publicKey));
+  const uaKey = await crypto.subtle.importKey('raw', uaPublic, { name: 'ECDH', namedCurve: 'P-256' }, false, []);
+  const shared = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: uaKey }, eph.privateKey, 256));
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const hkdfKey = async (raw) => crypto.subtle.importKey('raw', raw, 'HKDF', false, ['deriveBits']);
+  const keyInfo = concatBytes(new TextEncoder().encode('WebPush: info\0'), uaPublic, ephPub);
+  const ikm = new Uint8Array(await crypto.subtle.deriveBits(
+    { name: 'HKDF', hash: 'SHA-256', salt: authSecret, info: keyInfo }, await hkdfKey(shared), 256));
+  const derive = async (info, bits) => new Uint8Array(await crypto.subtle.deriveBits(
+    { name: 'HKDF', hash: 'SHA-256', salt, info: new TextEncoder().encode(info) }, await hkdfKey(ikm), bits));
+  const cek = await derive('Content-Encoding: aes128gcm\0', 128);
+  const nonce = await derive('Content-Encoding: nonce\0', 96);
+  const aesKey = await crypto.subtle.importKey('raw', cek, 'AES-GCM', false, ['encrypt']);
+  const plain = concatBytes(new TextEncoder().encode(payloadStr), new Uint8Array([2]));
+  const cipher = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: nonce, tagLength: 128 }, aesKey, plain));
+  const rs = new Uint8Array(4);
+  new DataView(rs.buffer).setUint32(0, 4096);
+  return concatBytes(salt, rs, new Uint8Array([ephPub.length]), ephPub, cipher);
+}
+
+async function webPush(env, sub, payloadStr) {
+  const audience = new URL(sub.endpoint).origin;
+  const jwt = await vapidJwt(env, audience);
+  const body = await encryptPayload(sub, payloadStr);
+  const res = await fetch(sub.endpoint, {
+    method: 'POST',
+    headers: {
+      'Authorization': 'vapid t=' + jwt + ', k=' + env.VAPID_PUBLIC,
+      'Content-Encoding': 'aes128gcm',
+      'Content-Type': 'application/octet-stream',
+      'TTL': '86400',
+    },
+    body,
+  });
+  return res.status;
+}
+
+// Exposed only so the offline test (api/test-push.mjs) can verify the
+// crypto round-trip without a live push service.
+export const _pushCrypto = { vapidJwt, encryptPayload, b64uToBytes, bytesToB64u };

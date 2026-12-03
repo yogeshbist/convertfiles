@@ -23,3 +23,15 @@ CREATE TABLE IF NOT EXISTS feedback (
   iph    TEXT    NOT NULL DEFAULT ''
 );
 CREATE INDEX IF NOT EXISTS feedback_ts ON feedback (ts);
+
+-- Web Push subscriptions (bell on the site). One row per browser endpoint;
+-- topics is a JSON object {new, lastdate, results} of booleans. Dead
+-- endpoints (404/410 from the push service) are deleted by /push/send.
+CREATE TABLE IF NOT EXISTS push_subs (
+  endpoint TEXT PRIMARY KEY,
+  p256dh   TEXT NOT NULL,
+  auth     TEXT NOT NULL,
+  topics   TEXT NOT NULL DEFAULT '{}',
+  ua       TEXT NOT NULL DEFAULT '',
+  updated  INTEGER NOT NULL DEFAULT 0
+);

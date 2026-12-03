@@ -72,3 +72,29 @@ self.addEventListener('fetch', function (e) {
   }
   // everything else (the analytics API) goes straight to the network
 });
+
+// ------------------------------------------------------------- Web Push
+// Exam-alert notifications (subscribed via the bell, js/push.js; sent by
+// the API Worker). Clicking one opens the linked exam/test page.
+self.addEventListener('push', function (e) {
+  var d = { title: 'ConvertFiles — Exam Alert', body: '', url: '/' };
+  try { if (e.data) d = Object.assign(d, e.data.json()); } catch (err) { /* keep defaults */ }
+  e.waitUntil(self.registration.showNotification(d.title, {
+    body: d.body,
+    icon: '/assets/logo.png',
+    badge: '/assets/logo.png',
+    tag: d.tag || undefined,
+    data: { url: d.url || '/' }
+  }));
+});
+
+self.addEventListener('notificationclick', function (e) {
+  e.notification.close();
+  var target = (e.notification.data && e.notification.data.url) || '/';
+  e.waitUntil(clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (cs) {
+    for (var i = 0; i < cs.length; i++) {
+      if ('focus' in cs[i]) { try { cs[i].navigate(target); } catch (err) {} return cs[i].focus(); }
+    }
+    return clients.openWindow(target);
+  }));
+});

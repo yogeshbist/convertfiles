@@ -1034,6 +1034,15 @@ main:has(.mt-wrap){max-width:1180px}
 .mt-btnrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
 .mt-share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
 .chan-join{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
+.cf-bell-wrap{position:fixed;right:14px;bottom:14px;z-index:1200;display:flex;flex-direction:column;align-items:center;gap:3px}
+.cf-bell{position:relative;width:54px;height:54px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;box-shadow:var(--shadow-lg)}
+.cf-bell-dot{position:absolute;top:3px;right:3px;width:11px;height:11px;border-radius:50%;background:var(--ok);border:2px solid var(--surface)}
+.cf-bell-txt{font-size:10px;color:var(--muted);max-width:112px;text-align:center;line-height:1.3}
+.cf-bell-panel{position:absolute;right:0;bottom:92px;width:236px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg);padding:12px 14px;display:flex;flex-direction:column;gap:9px;text-align:left}
+.cf-bell-panel[hidden]{display:none}
+.cf-bell-panel label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink);cursor:pointer}
+.cf-bell-msg{margin:0;font-size:13px;color:var(--muted);line-height:1.45}
+.cf-bell-off{align-self:flex-start;background:none;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:12.5px;padding:5px 10px;cursor:pointer}
 .mt-more{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .mt-morecard{display:flex;flex-direction:column;gap:7px;align-items:flex-start;padding:13px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface-2);color:var(--ink);text-decoration:none}
 .mt-morecard:hover{border-color:var(--line-2)}

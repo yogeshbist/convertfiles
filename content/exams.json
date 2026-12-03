@@ -4501,7 +4501,8 @@
   "photo_kind": "upload",
   "portal": "rrccr.com",
   "posts": 3809,
-  "slug": "rrc-central-railway-apprentice"
+  "slug": "rrc-central-railway-apprentice",
+  "stage": "result-awaited"
  },
  {
   "admit": {
@@ -5589,7 +5590,7 @@
   "portal": "bankofbaroda.bank.in (Careers)",
   "posts": 837,
   "slug": "bob-wealth-management-professionals",
-  "stage": "result-awaited"
+  "stage": "open"
  },
  {
   "admit": {
@@ -22969,7 +22970,8 @@
   "photo_kind": "upload",
   "portal": "sac.gov.in",
   "posts": null,
-  "slug": "isro-sac-apprentice"
+  "slug": "isro-sac-apprentice",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. Rectt./05/2026",
@@ -30653,7 +30655,8 @@
   "portal": "cbes.goa.gov.in",
   "posts": 11,
   "slug": "gspcb-je-jeo-2026",
-  "model": "gspcb-je-jeo-model-1"
+  "model": "gspcb-je-jeo-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. 38/2026",
@@ -48120,7 +48123,8 @@
   "photo_kind": "upload",
   "portal": "nfsu.ac.in",
   "posts": 42,
-  "slug": "nfsu-delhi-campus-contractual-2026"
+  "slug": "nfsu-delhi-campus-contractual-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. 04/2026",
@@ -49945,7 +49949,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "jharkhand-home-guard-bokaro-2026",
@@ -50833,7 +50838,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ipa-it-division-2026",

@@ -702,6 +702,15 @@ a.prow:hover{background:var(--surface-2)}
 @media (max-width:620px){.exam-hub.notice-hub .exam-grid{grid-template-columns:1fr}}
 .result-panel{background:var(--surface);border:1px solid var(--line-2);border-left:4px solid var(--pop);border-radius:var(--r-lg);padding:16px 18px;margin:14px 0}
 .result-panel.out{border-left-color:var(--ok)}
+.rpdf{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-lg);padding:16px 18px;margin:14px 0}
+.rpdf h2{margin-top:0}
+.rpdf-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.rpdf-row input{flex:1 1 240px;padding:11px 12px;border:1px solid var(--line-2);border-radius:var(--r-md);background:var(--surface);color:var(--ink);font-size:15.5px}
+.rpdf-out{margin-top:8px}
+.rpdf-hit{border:1px solid var(--line);border-radius:var(--r-md);padding:8px 12px;margin:6px 0;background:var(--surface-2,var(--surface))}
+.rpdf-hit b{color:var(--pop)}
+.rpdf-miss{border:1px solid var(--line);border-left:4px solid var(--pop);border-radius:var(--r-md);padding:10px 12px;margin:8px 0}
+.rpdf-note{font-size:13.5px;color:var(--muted)}
 .result-panel b{font-size:16.5px;color:var(--ink)}
 .result-panel p{margin:6px 0;color:var(--ink-2)}
 .result-panel p:last-child{margin-bottom:0}

@@ -1444,6 +1444,41 @@ def notice_card(n, kind, lang):
                grid, n['official_url'], btn))
 
 
+def result_pdf_search_html(e, lang):
+    """Result-PDF search box (Yogesh, 4 Dec 2026): when a result is a PDF
+    merit list, the candidate searches their own name / roll number /
+    application number right on this page — pdf.js reads the PDF in the
+    browser and reports the matching lines with page numbers. The box is
+    driven by the exam's `result_pdf` field (an official PDF URL or a
+    site-hosted copy under /assets/results/); with no PDF yet it renders
+    a standby note, so the day the lifecycle run adds `result_pdf` the
+    search switches on with no template change."""
+    hi = lang == 'hi'
+    pdf = e.get('result_pdf')
+    head = 'Result PDF में अपना नाम / Roll Number खोजो' if hi else \
+        'Search your name / roll number in the result PDF'
+    if pdf:
+        return ('<div class="rpdf" id="rpdf" data-pdf="%s" data-hi="%d">'
+                '<h2>%s</h2>'
+                '<p>%s</p>'
+                '<div class="rpdf-row"><input id="rpdf-q" type="text" '
+                'placeholder="%s" autocomplete="off">'
+                '<button class="btn primary" id="rpdf-go" type="button">%s</button></div>'
+                '<div class="rpdf-out" id="rpdf-out"></div>'
+                '<p class="rpdf-note">%s <a href="%s" target="_blank" rel="noopener">%s</a></p></div>'
+                % (esc(pdf), 1 if hi else 0, head,
+                   'अपना नाम, roll number या application number लिखो — poori merit list PDF इसी page पर search hogi, matching lines page number ke saath dikhengi।' if hi else
+                   'Type your name, roll number or application number — the full merit-list PDF is searched right on this page, and matching lines are shown with their page number.',
+                   'Naam / Roll Number / Application Number' if hi else 'Name / Roll Number / Application Number',
+                   'खोजो' if hi else 'Search',
+                   'PDF सीधे खोलना है तो:' if hi else 'To open the PDF directly:',
+                   esc(pdf), 'Result PDF (आधिकारिक)' if hi else 'Result PDF (official)'))
+    return ('<div class="rpdf standby"><h2>%s</h2><p>%s</p></div>' % (
+        head,
+        'Result merit list PDF में आते ही तुम यहीं, इसी page पर अपना नाम / roll number search karke turant check kar sakoge — poori list download karke dhundne ki zaroorat nahi padegi।' if hi else
+        'The day the result merit-list PDF is out, you will be able to search your name / roll number right here on this page and check instantly — no need to download and scan the whole list.'))
+
+
 def exam_detail(e, lang):
     c, d = e[lang], e['dates']
     hi = lang == 'hi'
@@ -1471,17 +1506,30 @@ def exam_detail(e, lang):
     if e.get('note_hi' if hi else 'note_en'):
         body.append('<p class="exam-note"><b>%s</b> %s</p>' % ('ध्यान दो:' if hi else 'Check first:', esc(e['note_hi' if hi else 'note_en'])))
     if _stage == 'result-awaited':
-        body.append('<div class="result-panel"><b>%s</b><p>%s</p><p><a href="/%s#exam-results">%s</a></p></div>' % (
-            'Result का इंतज़ार' if hi else 'Result awaited',
+        _rp = ['<b>%s</b>' % ('Result का इंतज़ार' if hi else 'Result awaited')]
+        _rp.append('<p>%s</p>' % (
             'आवेदन बंद हो गए हैं — result की प्रतीक्षा है। Result यहाँ आधिकारिक website से link किया जाएगा।' if hi else
-            'Applications closed — result awaited. The result will be linked here from the official website.',
+            'Applications closed — result awaited. The result will be linked here from the official website.'))
+        _exp = e.get('result_expected') or {}
+        if _exp.get('hi' if hi else 'en'):
+            _rp.append('<p><b>%s:</b> %s</p>' % ('Expected' if not hi else 'Expected (अनुमान)',
+                                                 esc(_exp['hi' if hi else 'en'])))
+        if e['links'].get('result'):
+            _rp.append('<p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
+                e['links']['result'],
+                'Result यहीं आएगा — Official Result Page →' if hi else
+                'The result will appear here — Official Result Page →'))
+        _rp.append('<p><a href="/%s#exam-results">%s</a></p>' % (
             hub_path, 'सभी Exam Results देखो →' if hi else 'See all Exam Results →'))
+        body.append('<div class="result-panel">%s</div>' % ''.join(_rp))
+        body.append(result_pdf_search_html(e, lang))
     elif _stage == 'result-out':
         body.append('<div class="result-panel out"><b>%s</b><p>%s</p><p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p></div>' % (
             'Result घोषित हो गया' if hi else 'Result declared',
             (('Result %s को घोषित हुआ।' % dstr(d['result'], 'hi')) if d.get('result') else 'Result घोषित हो गया है।') if hi else
             (('The result was declared on %s.' % dstr(d['result'])) if d.get('result') else 'The result has been declared.'),
             e['links']['result'], 'Result देखो (आधिकारिक)' if hi else 'Check Result (official)'))
+        body.append(result_pdf_search_html(e, lang))
     rows = [('फॉर्म शुरू' if hi else 'Form opens', dstr(d['apply_start'], lang)),
             ('आवेदन की अंतिम तिथि' if hi else 'Last date to apply', dstr(d['apply_end'], lang)),
             ('शुल्क भुगतान की अंतिम तिथि' if hi else 'Last date for fee payment', dstr(d['fee_end'], lang))]
@@ -1501,6 +1549,9 @@ def exam_detail(e, lang):
     elif _stage == 'result-awaited':
         _result_txt = 'अभी घोषित नहीं — आते ही आधिकारिक link यहाँ लगेगा' if hi else \
                       'Not declared yet — the official link will be added here the day it is'
+        _exp2 = (e.get('result_expected') or {}).get('hi' if hi else 'en')
+        if _exp2:
+            _result_txt += ' · Expected: %s' % _exp2
     else:
         _result_txt = 'अभी घोषित नहीं — आते ही यहाँ update होगा' if hi else 'Not declared yet — updated here as soon as it is'
     rows.append(('परिणाम (Result)' if hi else 'Result', _result_txt))

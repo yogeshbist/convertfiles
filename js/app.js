@@ -1967,3 +1967,103 @@
   $('mt-modal-yes').onclick = function () { finish(false); };
   document.addEventListener('contextmenu', function (e) { if (!$('mt-screen-test').hidden) e.preventDefault(); });
 })();
+
+/* Result-PDF search (4 Dec 2026): only exam pages carrying #rpdf run
+   this; it no-ops everywhere else. pdf.js is lazy-loaded from cdnjs on
+   the first search. The PDF comes from the box's data-pdf URL (an
+   official PDF or a site-hosted copy); a cross-origin failure falls
+   back to telling the user to open the PDF directly. */
+(function () {
+  var box = document.getElementById('rpdf');
+  if (!box) return;
+  var btn = document.getElementById('rpdf-go');
+  if (!btn) return; /* standby box — no PDF yet */
+  var input = document.getElementById('rpdf-q');
+  var out = document.getElementById('rpdf-out');
+  var HI = box.getAttribute('data-hi') === '1';
+  var url = box.getAttribute('data-pdf');
+  var T = HI ? {
+    empty: 'Pehle apna naam, roll number ya application number likho।',
+    loading: 'PDF load ho raha hai…',
+    searching: 'Dhoondh raha hoon… page %P% / %N%',
+    found: '%C% jagah mila:',
+    page: 'Page',
+    miss: '<b>Nahi mila।</b> Spelling aur number dobara check karke phir try karo — naam waisa hi likho jaisa form me bhara tha, ya sirf roll number se khojo।',
+    fail: 'PDF is page ke andar load nahi ho paya (board ki site ne rok diya hoga)। Neeche wale link se PDF seedha kholkar Ctrl+F se khoj lo।',
+    searchingBtn: 'Dhoondh raha hoon…', searchBtn: 'खोजो'
+  } : {
+    empty: 'Type your name, roll number or application number first.',
+    loading: 'Loading the PDF…',
+    searching: 'Searching… page %P% of %N%',
+    found: 'Found in %C% place(s):',
+    page: 'Page',
+    miss: '<b>Not found.</b> Check the spelling and number and try again — type the name exactly as on your form, or search by roll number alone.',
+    fail: 'The PDF could not be loaded inside this page (the board\u2019s site may have blocked it). Open the PDF from the link below and search with Ctrl+F instead.',
+    searchingBtn: 'Searching…', searchBtn: 'Search'
+  };
+  function norm(s) { return (s || '').toUpperCase().replace(/[^A-Z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function loadLib(cb) {
+    if (window.pdfjsLib) return cb();
+    var s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+    s.onload = function () {
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc =
+        'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      cb();
+    };
+    s.onerror = function () { out.innerHTML = '<div class="rpdf-miss">' + T.fail + '</div>'; done(); };
+    document.head.appendChild(s);
+  }
+  function done() { btn.disabled = false; btn.textContent = T.searchBtn; }
+  btn.addEventListener('click', function () {
+    var q = norm(input.value);
+    if (!q) { out.innerHTML = '<div class="rpdf-miss">' + T.empty + '</div>'; return; }
+    var tokens = q.split(' ').filter(Boolean);
+    btn.disabled = true; btn.textContent = T.searchingBtn;
+    out.innerHTML = '<p>' + T.loading + '</p>';
+    loadLib(function () {
+      window.pdfjsLib.getDocument(url).promise.then(function (pdf) {
+        var hits = [], pageNo = 0;
+        function next() {
+          pageNo++;
+          if (pageNo > pdf.numPages) {
+            if (hits.length) {
+              out.innerHTML = '<p><b>' + T.found.replace('%C%', hits.length) + '</b></p>' +
+                hits.slice(0, 50).map(function (h) {
+                  return '<div class="rpdf-hit"><b>' + T.page + ' ' + h.p + '</b> — ' +
+                    h.t.replace(/</g, '&lt;') + '</div>';
+                }).join('');
+            } else {
+              out.innerHTML = '<div class="rpdf-miss">' + T.miss + '</div>';
+            }
+            return done();
+          }
+          if (pageNo % 25 === 1) {
+            out.innerHTML = '<p>' + T.searching.replace('%P%', pageNo).replace('%N%', pdf.numPages) + '</p>';
+          }
+          pdf.getPage(pageNo).then(function (page) {
+            return page.getTextContent();
+          }).then(function (tc) {
+            var raw = tc.items.map(function (i) { return i.str; }).join(' ');
+            var n = ' ' + norm(raw) + ' ';
+            var ok = tokens.every(function (t) {
+              /* numbers (roll / application no.) match as substrings;
+                 name words must match as whole words */
+              return /\d/.test(t) ? n.indexOf(t) >= 0 : n.indexOf(' ' + t + ' ') >= 0;
+            });
+            if (ok) {
+              var idx = raw.toUpperCase().indexOf(tokens[0]);
+              var snip = idx >= 0 ? raw.slice(Math.max(0, idx - 50), idx + 90) : raw.slice(0, 140);
+              hits.push({ p: pageNo, t: snip });
+            }
+            next();
+          }).catch(function () { next(); });
+        }
+        next();
+      }).catch(function () {
+        out.innerHTML = '<div class="rpdf-miss">' + T.fail + '</div>'; done();
+      });
+    });
+  });
+  input.addEventListener('keydown', function (e) { if (e.key === 'Enter') btn.click(); });
+})();

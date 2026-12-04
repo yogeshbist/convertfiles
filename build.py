@@ -1490,6 +1490,12 @@ def exam_detail(e, lang):
         cls, status = 'result', ('Result का इंतज़ार' if hi else 'Result awaited')
     elif _stage == 'result-out':
         cls, status = 'out', ('Result आ गया' if hi else 'Result out')
+    _admit = e.get('admit') or {}
+    if _admit.get('status') == 'out':
+        cls, status = 'out', ('Admit Card आ गया' if hi else 'Admit card out')
+    elif _admit.get('status') == 'expected':
+        cls = 'soon'
+        status = _admit.get('chip_hi' if hi else 'chip_en') or ('Admit Card जल्द' if hi else 'Admit card soon')
     hub_name = 'परीक्षा फॉर्म केंद्र' if hi else 'Exam Form Centre'
     hub_path = 'hi/exam-forms/' if hi else 'exam-forms/'
     crumb_html, crumb_ld = crumbs([('Home', '/'), (hub_name, '/' + hub_path), (c['name'], None)])
@@ -1505,6 +1511,26 @@ def exam_detail(e, lang):
     body.append('<div class="facts">' + ''.join('<div class="fact"><span>%s</span><b>%s</b></div>' % (esc(k), esc(v)) for k, v in facts) + '</div>')
     if e.get('note_hi' if hi else 'note_en'):
         body.append('<p class="exam-note"><b>%s</b> %s</p>' % ('ध्यान दो:' if hi else 'Check first:', esc(e['note_hi' if hi else 'note_en'])))
+    if _admit:
+        _a_out = _admit.get('status') == 'out'
+        _ap = ['<b>%s</b>' % (('Admit Card आ गया' if hi else 'Admit card out') if _a_out else
+                              ('Admit Card — ' + (_admit.get('chip_hi' if hi else 'chip_en') or 'जल्द आएगा')) if hi else
+                              ('Admit card — ' + (_admit.get('chip_en') or 'expected soon')))]
+        _a_note = _admit.get('note_hi' if hi else 'note_en')
+        if _a_note:
+            _ap.append('<p>%s</p>' % esc(_a_note))
+        if _admit.get('date'):
+            _ap.append('<p><b>%s:</b> %s</p>' % ('तारीख़' if hi else ('Released' if _a_out else 'Expected'),
+                                                 dstr(_admit['date'], lang)))
+        if _a_out and _admit.get('link'):
+            _ap.append('<p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
+                _admit['link'], 'Admit Card Download करो ↗' if hi else 'Download Admit Card ↗'))
+        elif _admit.get('link'):
+            _ap.append('<p><a class="btn" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
+                _admit['link'], 'आधिकारिक Admit Card Page →' if hi else 'Official Admit Card Page →'))
+        _ap.append('<p><a href="/%sadmit-cards/">%s</a></p>' % (
+            'hi/' if hi else '', 'सभी Admit Cards देखो →' if hi else 'See all Admit Cards →'))
+        body.append('<div class="result-panel admit">%s</div>' % ''.join(_ap))
     if _stage == 'result-awaited':
         _rp = ['<b>%s</b>' % ('Result का इंतज़ार' if hi else 'Result awaited')]
         _rp.append('<p>%s</p>' % (
@@ -1736,6 +1762,22 @@ def exam_detail(e, lang):
                ('%s Applications closed on %s. Result updates, the merit list and the official result link — all here, free.' % (c['tagline'], dstr(d['apply_end'])))
         if _stage == 'result-out' and d.get('result'):
             desc += (' Result %s को घोषित हो गया है।' % dstr(d['result'], 'hi')) if hi else (' The result was declared on %s.' % dstr(d['result']))
+    if e.get('admit_page'):
+        # Admit-card section pages only (Yogesh, 4 Dec 2026): the page's
+        # primary stage IS the admit card, so its title/description lead
+        # with that. Form pages that merely carry an admit panel and all
+        # result pages keep their own titles.
+        _nm = c['name']
+        _base = _nm[:-5].rstrip() if _nm.endswith(' 2026') else _nm
+        if any(w in _base for w in ('Admit Card', 'Hall Ticket', 'Call Letter')):
+            _t = _base if '2026' in _base else _base + ' 2026'
+            title = ('%s — Download Link और Exam Date' % _t) if hi else ('%s — Download Link, Exam Date' % _t)
+        elif '2026' in _base:
+            title = '%s Admit Card — Download Link, Exam Date' % _base
+        else:
+            title = '%s Admit Card 2026 — Download Link, Exam Date' % _base
+        desc = c['tagline'] + (' Official admit-card link, exam date, reporting time aur exam-day checklist — bilkul free।' if hi else
+                               ' Official admit-card download link, exam date, reporting time and exam-day checklist — free.')
     page = replace_block(BASE, 'page:meta', page_meta(title, desc, path, extra_meta=exam_hreflang(e), jsonld=[crumb_ld, faq_ld]))
     if hi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)

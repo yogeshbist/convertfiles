@@ -225,7 +225,10 @@
   "slug": "rrb-ntpc-graduate",
   "stage": "result-awaited",
   "mock": "rrb-ntpc-graduate-cbt1-2025",
-  "model": "rrb-ntpc-graduate-model-1"
+  "model": "rrb-ntpc-graduate-model-1",
+  "see_also": [
+   "rrb-ntpc-graduate-2025-cbat-result"
+  ]
  },
  {
   "advt": "CEN 07/2026",
@@ -435,7 +438,10 @@
   "posts": 1688,
   "slug": "rrb-ntpc-undergraduate",
   "stage": "result-awaited",
-  "model": "rrb-ntpc-ug-model-1"
+  "model": "rrb-ntpc-ug-model-1",
+  "see_also": [
+   "rrb-ntpc-undergraduate-2025-result"
+  ]
  },
  {
   "admit": {
@@ -58805,7 +58811,7 @@
    "hi": "Late December 2026 – early January 2027 (expected — koi official date ghoshit nahi hai)"
   },
   "en": {
-   "name": "SSC CGL 2026 Tier-1 Result",
+   "name": "SSC CGL 2026 Tier-1",
    "tagline": "SSC CGL 2026 Tier-1 result is awaited — the exam was held from 30 September to 30 October 2026 for 10,731 posts, and the answer key came on 4 November. See the expected window, the official SSC result link, and search your roll number here the day the merit PDF is out.",
    "qual": "Graduate in any discipline",
    "eligibility": [
@@ -58878,7 +58884,7 @@
    ]
   },
   "hi": {
-   "name": "SSC CGL 2026 Tier-1 Result",
+   "name": "SSC CGL 2026 Tier-1",
    "tagline": "SSC CGL 2026 Tier-1 result ka intezaar hai — exam 30 September se 30 October 2026 tak hua tha, 10,731 posts ke liye, aur answer key 4 November ko aa gayi thi. Expected window, SSC ka official result link dekho, aur merit PDF aate hi apna roll number yahin khoj lo.",
    "qual": "किसी भी विषय में स्नातक (Graduate)",
    "eligibility": [
@@ -58985,7 +58991,7 @@
    "hi": "December 2026 / January 2027 — ye window official CRP RRBs-XV notification me di gayi hai"
   },
   "en": {
-   "name": "IBPS RRB PO Prelims Result 2026 (CRP RRBs-XV)",
+   "name": "IBPS RRB PO Prelims 2026",
    "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result is awaited — the prelims were held on 21–22 November 2026 for 4,256 Scale-I posts. The official notification itself schedules the prelims result for December 2026 / January 2027. Check the official IBPS link and what to keep ready.",
    "qual": "Graduate in any discipline",
    "eligibility": [
@@ -59056,7 +59062,7 @@
    ]
   },
   "hi": {
-   "name": "IBPS RRB PO Prelims Result 2026 (CRP RRBs-XV)",
+   "name": "IBPS RRB PO Prelims 2026",
    "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result ka intezaar hai — prelims 21–22 November 2026 ko hue the, 4,256 Scale-I posts ke liye. Official notification me hi prelims result ka samay December 2026 / January 2027 diya hai. IBPS ka official link aur taiyaari ki jaankari dekho.",
    "qual": "किसी भी विषय में स्नातक (Graduate)",
    "eligibility": [
@@ -59161,7 +59167,7 @@
    "hi": "December 2026 (expected — koi official date ghoshit nahi hai)"
   },
   "en": {
-   "name": "RRB ALP CBT-1 Result 2026 (CEN 01/2026)",
+   "name": "RRB ALP CBT-1 2026",
    "tagline": "RRB ALP CBT-1 result is awaited — the exam was held on 3–5 November 2026 for 14,627 Assistant Loco Pilot posts, and the answer key came on 12 November. See the expected window, the official RRB link, and search your roll number here when the region PDF is out.",
    "qual": "10th + ITI / Act Apprenticeship / Diploma or Degree in a relevant engineering discipline",
    "eligibility": [
@@ -59233,7 +59239,7 @@
    ]
   },
   "hi": {
-   "name": "RRB ALP CBT-1 Result 2026 (CEN 01/2026)",
+   "name": "RRB ALP CBT-1 2026",
    "tagline": "RRB ALP CBT-1 result ka intezaar hai — exam 3–5 November 2026 ko hua tha, 14,627 Assistant Loco Pilot posts ke liye, aur answer key 12 November ko aa gayi thi. Expected window, RRB ka official link dekho, aur region ki PDF aate hi apna roll number yahin khoj lo.",
    "qual": "10th + ITI / Act Apprenticeship / sambandhit engineering me Diploma ya Degree",
    "eligibility": [
@@ -59339,7 +59345,7 @@
    "hi": "Late December 2026 (expected — koi official date ghoshit nahi hai)"
   },
   "en": {
-   "name": "RRB Technician Result 2026 (CEN 02/2026)",
+   "name": "RRB Technician 2026",
    "tagline": "RRB Technician CBT result is awaited — the exam was held on 6–9 October 2026 for 7,325 Technician Grade I Signal and Grade III posts, and the answer key came on 15 October. See the expected window, the official RRB link, and search your roll number here when the region PDF is out.",
    "qual": "10th + ITI / 12th (Physics & Maths) / Diploma, as per the post",
    "eligibility": [
@@ -59411,7 +59417,7 @@
    ]
   },
   "hi": {
-   "name": "RRB Technician Result 2026 (CEN 02/2026)",
+   "name": "RRB Technician 2026",
    "tagline": "RRB Technician CBT result ka intezaar hai — exam 6–9 October 2026 ko hua tha, 7,325 Technician Grade I Signal aur Grade III posts ke liye, aur answer key 15 October ko aa gayi thi. Expected window, RRB ka official link dekho, aur region ki PDF aate hi apna roll number yahin khoj lo.",
    "qual": "Post ke hisaab se 10th + ITI / 12th (Physics aur Maths) / Diploma",
    "eligibility": [
@@ -59517,7 +59523,7 @@
    "hi": "December 2026 (expected — koi official date ghoshit nahi hai)"
   },
   "en": {
-   "name": "SSC JE 2026 Paper-1 Result",
+   "name": "SSC JE 2026 Paper-1",
    "tagline": "SSC JE 2026 Paper-1 result is awaited — the exam was held from 2 to 6 November 2026 (Telecom papers on 30 November – 1 December) for 1,699 Junior Engineer posts, and the answer key came on 19 November. See the expected window and the official SSC result link.",
    "qual": "Diploma or Degree in Civil, Electrical or Mechanical engineering (as per the post)",
    "eligibility": [
@@ -59589,7 +59595,7 @@
    ]
   },
   "hi": {
-   "name": "SSC JE 2026 Paper-1 Result",
+   "name": "SSC JE 2026 Paper-1",
    "tagline": "SSC JE 2026 Paper-1 result ka intezaar hai — exam 2 se 6 November 2026 tak hua tha (Telecom ke papers 30 November – 1 December ko), 1,699 Junior Engineer posts ke liye, aur answer key 19 November ko aa gayi thi. Expected window aur SSC ka official result link dekho.",
    "qual": "Post ke hisaab se Civil, Electrical ya Mechanical engineering me Diploma ya Degree",
    "eligibility": [
@@ -59695,7 +59701,7 @@
    "hi": "December 2026 (expected — koi official date ghoshit nahi hai)"
   },
   "en": {
-   "name": "SSC Selection Post Phase-XIV Result 2026",
+   "name": "SSC Selection Post Phase-XIV 2026",
    "tagline": "SSC Selection Post Phase-XIV result is awaited — the exam was held from 16 to 26 September 2026 for 2,919 posts at 10th, 12th and graduate level, and the answer key came on 9 October. See the expected window and the official SSC result link.",
    "qual": "10th / 12th / Graduate, as per the post applied for",
    "eligibility": [
@@ -59767,7 +59773,7 @@
    ]
   },
   "hi": {
-   "name": "SSC Selection Post Phase-XIV Result 2026",
+   "name": "SSC Selection Post Phase-XIV 2026",
    "tagline": "SSC Selection Post Phase-XIV result ka intezaar hai — exam 16 se 26 September 2026 tak hua tha, 10th, 12th aur graduate level ke 2,919 posts ke liye, aur answer key 9 October ko aa gayi thi. Expected window aur SSC ka official result link dekho.",
    "qual": "Post ke hisaab se 10th / 12th / Graduate",
    "eligibility": [
@@ -59873,7 +59879,7 @@
    "hi": "Late December 2026 – January 2027 (expected — koi official date ghoshit nahi hai)"
   },
   "en": {
-   "name": "SSC Stenographer 2026 Result (Grade C & D)",
+   "name": "SSC Stenographer 2026",
    "tagline": "SSC Stenographer Grade C & D 2026 CBT result is awaited — the exam was held on 9–12 and 15 September 2026 for 1,275 posts, and the answer key came on 23 September. See the expected window and the official SSC result link.",
    "qual": "12th pass, with stenography skill for the skill test",
    "eligibility": [
@@ -59945,7 +59951,7 @@
    ]
   },
   "hi": {
-   "name": "SSC Stenographer 2026 Result (Grade C & D)",
+   "name": "SSC Stenographer 2026",
    "tagline": "SSC Stenographer Grade C aur D 2026 ka CBT result intezaar me hai — exam 9–12 aur 15 September 2026 ko hua tha, 1,275 posts ke liye, aur answer key 23 September ko aa gayi thi. Expected window aur SSC ka official result link dekho.",
    "qual": "12th pass, skill test ke liye stenography kaushal ke saath",
    "eligibility": [
@@ -60051,7 +60057,7 @@
    "hi": "December 2026 – January 2027 (expected — koi official date ghoshit nahi hai)"
   },
   "en": {
-   "name": "SSC CPO 2026 Paper-1 Result (Delhi Police SI & CAPF)",
+   "name": "SSC CPO 2026 Paper-1",
    "tagline": "SSC CPO 2026 Paper-1 result is awaited — the exam was held from 23 to 28 November 2026 for 1,871 Sub-Inspector posts in Delhi Police, CAPFs and CISF, with a re-exam on 2 December for the cancelled shift. See the expected window and the official SSC result link.",
    "qual": "Graduate in any discipline (Delhi Police SI also needs a driving licence for LMV, as per the notice)",
    "eligibility": [
@@ -60123,7 +60129,7 @@
    ]
   },
   "hi": {
-   "name": "SSC CPO 2026 Paper-1 Result (Delhi Police SI & CAPF)",
+   "name": "SSC CPO 2026 Paper-1",
    "tagline": "SSC CPO 2026 Paper-1 result ka intezaar hai — exam 23 se 28 November 2026 tak hua tha, Delhi Police, CAPF aur CISF me 1,871 Sub-Inspector posts ke liye, aur radd hui shift ka re-exam 2 December ko hua. Expected window aur SSC ka official result link dekho.",
    "qual": "Kisi bhi vishay me Graduate (Delhi Police SI ke liye notice ke hisaab se LMV driving licence bhi chahiye)",
    "eligibility": [
@@ -60229,7 +60235,7 @@
    "hi": "Merit List-II early December 2026 me expected hai (expected); official antim seema 31 December 2026"
   },
   "en": {
-   "name": "India Post GDS Schedule-II Result 2026 — Merit List 2 Awaited",
+   "name": "India Post GDS Schedule-II 2026",
    "tagline": "India Post GDS Schedule-II (July 2026) — the first merit list came on 12 October 2026 for 23,757 Gramin Dak Sevak posts, and the next merit list is awaited. Check the official GDS portal link, the expected window, and search your name in the list PDF right here when it is out.",
    "qual": "10th pass with the local language of the circle",
    "eligibility": [
@@ -60301,7 +60307,7 @@
    ]
   },
   "hi": {
-   "name": "India Post GDS Schedule-II Result 2026 — Merit List 2 Awaited",
+   "name": "India Post GDS Schedule-II 2026",
    "tagline": "India Post GDS Schedule-II (July 2026) — 23,757 Gramin Dak Sevak posts ke liye pehli merit list 12 October 2026 ko aa gayi thi, aur agli merit list ka intezaar hai. GDS portal ka official link, expected window dekho, aur list PDF aate hi apna naam yahin khoj lo.",
    "qual": "Circle ki sthaniya bhasha ke saath 10th pass",
    "eligibility": [
@@ -60407,7 +60413,7 @@
    "hi": "Early December 2026 (expected — koi pakki date ghoshit nahi hai)"
   },
   "en": {
-   "name": "IBPS SO Mains Result 2026 (CRP SPL-XVI)",
+   "name": "IBPS SO Mains 2026",
    "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result is awaited — the Main exam was held on 1 November 2026 for 1,035 Specialist Officer posts. See the expected window, the official IBPS link, and what happens next.",
    "qual": "Graduate / PG in the relevant discipline (IT, Agriculture, Law, HR, Marketing, Rajbhasha), as per the post",
    "eligibility": [
@@ -60478,7 +60484,7 @@
    ]
   },
   "hi": {
-   "name": "IBPS SO Mains Result 2026 (CRP SPL-XVI)",
+   "name": "IBPS SO Mains 2026",
    "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result ka intezaar hai — Main exam 1 November 2026 ko hua tha, 1,035 Specialist Officer posts ke liye. Expected window, IBPS ka official link aur aage ki prakriya dekho.",
    "qual": "Post ke hisaab se sambandhit vishay (IT, Agriculture, Law, HR, Marketing, Rajbhasha) me Graduate / PG",
    "eligibility": [
@@ -60583,7 +60589,7 @@
    "hi": "Mains result December 2026 me expected; final result January–February 2027 (expected)"
   },
   "en": {
-   "name": "SBI Clerk Mains Result 2026 (Junior Associates)",
+   "name": "SBI Clerk Mains 2026",
    "tagline": "SBI Clerk (Junior Associates, regular drive) Mains result is awaited — the Main exam was held on 26–27 November 2026 for 9,124 posts. See the expected window, the official SBI careers link, and what happens next. (This is the regular drive, Advertisement CRPD/CR/2026-27/17 — not the backlog special drive, whose result is already out.)",
    "qual": "Graduate in any discipline",
    "eligibility": [
@@ -60654,7 +60660,7 @@
    ]
   },
   "hi": {
-   "name": "SBI Clerk Mains Result 2026 (Junior Associates)",
+   "name": "SBI Clerk Mains 2026",
    "tagline": "SBI Clerk (Junior Associates, regular drive) Mains result ka intezaar hai — Main exam 26–27 November 2026 ko hua tha, 9,124 posts ke liye. Expected window, SBI careers ka official link aur aage ki prakriya dekho. (Ye regular drive hai, Advertisement CRPD/CR/2026-27/17 — backlog special drive nahi, jiska result aa chuka hai.)",
    "qual": "Kisi bhi vishay me Graduate",
    "eligibility": [
@@ -60759,7 +60765,7 @@
    "hi": "Intezaar hai — koi official date ya window ghoshit nahi hai"
   },
   "en": {
-   "name": "SSC JHT 2026 Paper-1 Result (Combined Hindi Translators)",
+   "name": "SSC JHT 2026 Paper-1",
    "tagline": "SSC Combined Hindi Translators (JHT) 2026 Paper-1 result is awaited — Paper-1 was held on 8 and 13 September 2026 for 303 translator posts, and the answer key came on 21 September. See the status and the official SSC result link.",
    "qual": "Master's degree in Hindi / English with the other language as a subject, as per the post (translation diploma / experience where the notice asks)",
    "eligibility": [
@@ -60831,7 +60837,7 @@
    ]
   },
   "hi": {
-   "name": "SSC JHT 2026 Paper-1 Result (Combined Hindi Translators)",
+   "name": "SSC JHT 2026 Paper-1",
    "tagline": "SSC Combined Hindi Translators (JHT) 2026 Paper-1 result ka intezaar hai — Paper-1 8 aur 13 September 2026 ko hua tha, 303 translator posts ke liye, aur answer key 21 September ko aa gayi thi. Sthiti aur SSC ka official result link dekho.",
    "qual": "Post ke hisaab se Hindi / English me Master's degree, dusri bhasha vishay ke roop me (notice ke hisaab se translation diploma / anubhav jahan manga ho)",
    "eligibility": [
@@ -60937,7 +60943,7 @@
    "hi": "Intezaar hai — koi official date ghoshit nahi hai (stage results aam taur par exam ke lagbhag ek mahine me aa jate hain)"
   },
   "en": {
-   "name": "Indian Coast Guard Navik / Yantrik Stage-I Result 2026 (CGEPT 01/2027 & 02/2027)",
+   "name": "Indian Coast Guard Navik / Yantrik Stage-I",
    "tagline": "Indian Coast Guard CGEPT Stage-I result is awaited — the Stage-I exam was held on 17–18 November 2026 for 365 Navik (GD), Navik (DB), Yantrik and Hygienist-I posts of batches 01/2027 and 02/2027. See the status and the official candidate-login link.",
    "qual": "Navik (GD): 12th with Maths & Physics · Navik (DB): 10th · Yantrik: 10th + Diploma in Electrical / Mechanical / Electronics & Telecommunication",
    "eligibility": [
@@ -61008,7 +61014,7 @@
    ]
   },
   "hi": {
-   "name": "Indian Coast Guard Navik / Yantrik Stage-I Result 2026 (CGEPT 01/2027 & 02/2027)",
+   "name": "Indian Coast Guard Navik / Yantrik Stage-I",
    "tagline": "Indian Coast Guard CGEPT Stage-I result ka intezaar hai — Stage-I exam 17–18 November 2026 ko hua tha, batch 01/2027 aur 02/2027 ke 365 Navik (GD), Navik (DB), Yantrik aur Hygienist-I posts ke liye. Sthiti aur official candidate-login link dekho.",
    "qual": "Navik (GD): Maths aur Physics ke saath 12th · Navik (DB): 10th · Yantrik: 10th + Electrical / Mechanical / Electronics & Telecommunication me Diploma",
    "eligibility": [
@@ -61113,7 +61119,7 @@
    "hi": "Intezaar hai — koi official date ghoshit nahi hai (document verification tentatively December 2026 me)"
   },
   "en": {
-   "name": "RRB NTPC CBAT / CBTST Result — CEN 06/2025 (Graduate)",
+   "name": "RRB NTPC Graduate CBAT / CBTST 2025",
    "tagline": "RRB NTPC Graduate (CEN 06/2025) CBAT and CBTST result is awaited — the typing test was held on 24 September 2026 and the aptitude test on 30 September 2026, after the CBT-2 result of 27 August. See the status, the official RRB link, and search your roll number here when the region PDF is out. Note: this is the 2025 cycle — the new CEN 06/2026 cycle's CBT-1 has not been held yet.",
    "qual": "Graduate degree (post-wise conditions in the CEN)",
    "eligibility": [
@@ -61185,7 +61191,7 @@
    ]
   },
   "hi": {
-   "name": "RRB NTPC CBAT / CBTST Result — CEN 06/2025 (Graduate)",
+   "name": "RRB NTPC Graduate CBAT / CBTST 2025",
    "tagline": "RRB NTPC Graduate (CEN 06/2025) ke CBAT aur CBTST result ka intezaar hai — typing test 24 September 2026 ko aur aptitude test 30 September 2026 ko hua tha, 27 August ke CBT-2 result ke baad. Sthiti, RRB ka official link dekho, aur region ki PDF aate hi apna roll number yahin khoj lo. Dhyaan do: ye 2025 wala cycle hai — naye CEN 06/2026 cycle ka CBT-1 abhi hua hi nahi hai.",
    "qual": "Graduate degree (CEN me post-wise shartein)",
    "eligibility": [
@@ -61256,7 +61262,10 @@
     }
    ]
   },
-  "photo_kind": "upload"
+  "photo_kind": "upload",
+  "see_also": [
+   "rrb-ntpc-graduate"
+  ]
  },
  {
   "slug": "rrb-ntpc-undergraduate-2025-result",
@@ -61291,7 +61300,7 @@
    "hi": "CBTST result ka intezaar hai — koi official date ghoshit nahi hai"
   },
   "en": {
-   "name": "RRB NTPC Undergraduate Result — CEN 07/2025 (CBTST Awaited)",
+   "name": "RRB NTPC Undergraduate CBTST 2025",
    "tagline": "RRB NTPC Undergraduate (CEN 07/2025) — the CBT-2 result was declared on 30 October 2026 and the typing skill test (CBTST) followed in late November; its result is awaited. See the status, the official RRB link, and search your roll number here when the region PDF is out. Note: this is the 2025 cycle — the new CEN 07/2026 cycle's CBT-1 has not been held yet.",
    "qual": "12th pass (post-wise conditions in the CEN)",
    "eligibility": [
@@ -61363,7 +61372,7 @@
    ]
   },
   "hi": {
-   "name": "RRB NTPC Undergraduate Result — CEN 07/2025 (CBTST Awaited)",
+   "name": "RRB NTPC Undergraduate CBTST 2025",
    "tagline": "RRB NTPC Undergraduate (CEN 07/2025) — CBT-2 result 30 October 2026 ko aa gaya tha aur typing skill test (CBTST) late November me hua; uske result ka intezaar hai. Sthiti, RRB ka official link dekho, aur region ki PDF aate hi apna roll number yahin khoj lo. Dhyaan do: ye 2025 wala cycle hai — naye CEN 07/2026 cycle ka CBT-1 abhi hua hi nahi hai.",
    "qual": "12th pass (CEN me post-wise shartein)",
    "eligibility": [
@@ -61434,6 +61443,9 @@
     }
    ]
   },
-  "photo_kind": "upload"
+  "photo_kind": "upload",
+  "see_also": [
+   "rrb-ntpc-undergraduate"
+  ]
  }
 ]

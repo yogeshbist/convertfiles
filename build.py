@@ -1669,6 +1669,16 @@ def exam_detail(e, lang):
         links.append('<a class="btn" href="%s" target="_blank" rel="noopener">%s</a>' % (e['links']['notice'], 'Official notification (PDF)' if not hi else 'आधिकारिक अधिसूचना (PDF)'))
     links.append('<a class="btn" href="%s" target="_blank" rel="noopener">%s</a>' % (e['links']['site'], 'Official website' if not hi else 'आधिकारिक website'))
     body.append('<h2>%s</h2><div class="official-links">%s</div>' % ('आधिकारिक लिंक' if hi else 'Official links', ''.join(links)))
+    if e.get('see_also'):
+        _by_slug = {x['slug']: x for x in EXAMS}
+        _sa = []
+        for _s in e['see_also']:
+            _t = _by_slug.get(_s)
+            if _t:
+                _sa.append('<a class="btn" href="/%s">%s</a>' % (exam_path(_t, lang), esc(_t[lang]['name'])))
+        if _sa:
+            body.append('<div class="official-links"><b>%s</b> %s</div>' % (
+                'यह भी देखो:' if hi else 'Also see:', ''.join(_sa)))
     if e.get('no_correction'):
         _corr_txt = 'कोई नहीं — submission के बाद बदलाव नहीं' if hi else 'No correction window — nothing changes after final submission'
     else:

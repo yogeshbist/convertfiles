@@ -32,4 +32,22 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://convertfiles.in/sitemap.xml

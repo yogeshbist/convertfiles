@@ -4677,5 +4677,62 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-IGIB Technician (Grade II) (Advt. No. 05/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. <b>Asal marking saaf-saaf:</b> Paper-I Mental Ability = 50 sawal × <b>2 ank</b> = 100 ank aur usme <b>koi negative marking NAHI</b> hai; Paper-II = General Awareness 25 × <b>3 ank</b> + English 25 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; Paper-III Concerned Subject = 50 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; kul <b>150 sawal / 400 ank</b>, 150 minute (Trade Test iske alawa qualifying hai). Final merit Paper-II + Paper-III par banti hai. <b>Practice test ki seema (imaandaari se):</b> hamara engine ek hi negative leta hai, isliye yahan har sawal 1 ank ka mana gaya hai aur negative <b>1/3</b> rakha hai — ye wahi anupaat hai jo asal exam ke 100 sawalon / 300 ankon (Paper-II + III) par lagu hota hai; <b>lekin is practice test me Paper-I ke galat jawabon par bhi 1/3 katega, jabki asal exam me Paper-I par negative hai hi nahi</b> — apna score usi hisaab se samjhein. Dhyaan dein: asal Paper-III har trade ke liye alag hota hai; is model ka Paper-III sirf <b>Medical Lab Technician</b> trade par hai (7/8 posts — sabse bada group); RAC trade ke candidates ke liye Paper-I + Paper-II waisi hi lagegi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "नोट: यह एक <b>मॉडल Paper (Sample Test)</b> है — इसके सारे सवाल ConvertFiles ने CSIR-IGIB Technician (Grade II) (विज्ञापन संख्या 05/2026) के <b>official pattern</b> के हिसाब से खुद बनाए हैं। <b>असल marking साफ-साफ:</b> Paper-I Mental Ability = 50 सवाल × <b>2 अंक</b> = 100 अंक और उसमें <b>कोई negative marking नहीं</b> है; Paper-II = General Awareness 25 × <b>3 अंक</b> + English 25 × <b>3 अंक</b> = 150 अंक, गलत जवाब पर <b>−1</b>; Paper-III Concerned Subject = 50 × <b>3 अंक</b> = 150 अंक, गलत जवाब पर <b>−1</b>; कुल <b>150 सवाल / 400 अंक</b>, 150 मिनट (Trade Test इसके अलावा qualifying है)। Final merit Paper-II + Paper-III पर बनती है। <b>Practice test की सीमा (ईमानदारी से):</b> हमारा engine एक ही negative लेता है, इसलिए यहाँ हर सवाल 1 अंक का माना गया है और negative <b>1/3</b> रखा है — यही अनुपात असल exam के 100 सवालों / 300 अंकों (Paper-II + III) पर लागू होता है; <b>लेकिन इस practice test में Paper-I के गलत जवाबों पर भी 1/3 कटेगा, जबकि असल exam में Paper-I पर negative है ही नहीं</b> — अपना score उसी हिसाब से समझें। ध्यान दें: असल Paper-III हर trade के लिए अलग होता है; इस model का Paper-III सिर्फ <b>Medical Lab Technician</b> trade पर है (7/8 posts — सबसे बड़ा group); RAC trade के candidates के लिए Paper-I + Paper-II वैसी ही लगेगी। ये board के असल (previous-year) सवाल <b>नहीं</b> हैं। Test सिर्फ practice / preparation के लिए है; हम यह दावा नहीं करते कि यही सवाल असल exam में आएँगे।"
+ },
+ {
+  "slug": "ugc-net-paper1-model-1",
+  "exam_slug": "ugc-net-december-2026",
+  "kind": "model",
+  "title_en": "UGC NET Paper-I — Model Paper 1 (Sample Test)",
+  "title_hi": "UGC NET Paper-I — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "UGC NET Paper-I",
+  "paper_en": "Model paper (sample test) on the official UGC NET Paper-I pattern · Teaching Aptitude, Research Aptitude, Comprehension, Communication, Mathematical & Logical Reasoning, Data Interpretation, ICT, People & Environment, Higher Education · 50 questions · 60 minutes",
+  "paper_hi": "Official UGC NET Paper-I pattern par bana model paper (sample test) · शिक्षण अभिवृत्ति, शोध अभिवृत्ति, बोध, संचार, गणितीय व तार्किक तर्क, आँकड़ा व्याख्या, ICT, लोग व पर्यावरण, उच्च शिक्षा · 50 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/ugc-net-paper1-model-1.json",
+  "sections": [
+   [
+    "Teaching Aptitude",
+    5
+   ],
+   [
+    "Research Aptitude",
+    5
+   ],
+   [
+    "Comprehension",
+    5
+   ],
+   [
+    "Communication",
+    5
+   ],
+   [
+    "Mathematical Reasoning and Aptitude",
+    5
+   ],
+   [
+    "Logical Reasoning",
+    5
+   ],
+   [
+    "Data Interpretation",
+    5
+   ],
+   [
+    "Information and Communication Technology",
+    5
+   ],
+   [
+    "People, Development and Environment",
+    5
+   ],
+   [
+    "Higher Education System",
+    5
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 50 questions are original, written by ConvertFiles on the <b>official UGC NET Paper-I pattern</b> given in the December 2026 Information Bulletin (10 units × 5 questions, 2 marks each, 100 marks, <b>no negative marking</b>). These are <b>NOT</b> previous-year questions: NTA does not publish UGC NET question papers publicly — its answer keys carry only question IDs — so an honestly verified PYQ test cannot be prepared for this exam. In the real exam, Paper-I and Paper-II are taken together in a single 3-hour sitting; this practice test gives Paper-I alone in 60 minutes. For practice and preparation only.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare 50 sawal original hain, ConvertFiles ne December 2026 ke Information Bulletin me diye <b>official UGC NET Paper-I pattern</b> (10 units × 5 sawal, har sawal 2 ank, kul 100 ank, <b>koi negative marking nahi</b>) ke hisaab se banaye hain. Ye pichhle saal ke asal sawal <b>NAHI</b> hain: NTA UGC NET ke question papers publicly publish hi nahi karta — uski answer keys me sirf question IDs hote hain — isliye is exam ka verified PYQ test imaandaari se taiyaar nahi ho sakta. Asal exam me Paper-I aur Paper-II ek hi 3 ghante ki sitting me hote hain; is practice test me Paper-I akela 60 minute me diya gaya hai. Sirf practice / taiyaari ke liye."
  }
 ]

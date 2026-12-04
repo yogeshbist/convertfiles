@@ -61612,7 +61612,8 @@
     }
    ]
   },
-  "admit_page": true
+  "admit_page": true,
+  "model": "ugc-net-paper1-model-1"
  },
  {
   "slug": "ssc-chsl-2026",

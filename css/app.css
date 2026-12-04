@@ -994,9 +994,10 @@ body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-ev
   background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);
   animation:amb-pulse 8s ease-in-out infinite alternate}
 
-/* 10 — Starfield: deep space navy, twinkling stars over soft nebulae,
-   with ringed planets drifting slowly and a meteor every ~11s
-   (Yogesh, 4 Dec 2026). Planets are pure CSS gradients — no images. */
+/* 10 — Starfield: a Milky Way sky (Yogesh, 4 Dec 2026) — a diagonal
+   galactic band with a bright core and a dust lane, dense twinkling
+   stars, a meteor every ~11s, and planets hugging the left/right
+   edges only so the content stays clear. Pure CSS gradients. */
 [data-theme="starfield"]{color-scheme:dark;
   --bg:#060A1D; --surface:#0C1229; --surface-2:#121A3A; --surface-3:#1A2450;
   --ink:#EEF1FF; --ink-2:#D3D9F7; --muted:#9AA5D6;
@@ -1005,8 +1006,8 @@ body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-ev
   --pop:#A78BFA; --pop-d:#C4B5FD; --pop-soft:#251B52; --scrim:rgba(3,5,16,.66); --canvas:#04060F;
   --ok:#3CC98A; --ok-soft:#12362A; --err:#F0796A; --err-soft:#3A1F2E}
 [data-theme="starfield"] body::before{inset:-30px;
-  background-image:radial-gradient(circle,rgba(255,255,255,.85) 1.1px,transparent 1.8px),radial-gradient(circle,rgba(199,210,254,.7) .8px,transparent 1.5px);
-  background-size:260px 260px,180px 180px;background-position:10px 20px,70px 90px;
+  background-image:linear-gradient(115deg,transparent 24%,rgba(165,180,252,.05) 40%,rgba(255,255,255,.09) 50%,rgba(165,180,252,.05) 60%,transparent 76%),radial-gradient(circle,rgba(255,255,255,.85) 1.1px,transparent 1.8px),radial-gradient(circle,rgba(199,210,254,.7) .8px,transparent 1.5px),radial-gradient(circle,rgba(255,255,255,.5) .6px,transparent 1.2px);
+  background-size:100% 100%,260px 260px,180px 180px,120px 120px;background-position:0 0,10px 20px,70px 90px,40px 40px;
   animation:amb-drift 26s ease-in-out infinite alternate}
 [data-theme="starfield"] body::after{
   background-image:linear-gradient(115deg,transparent 0 42%,rgba(255,255,255,.9) 50%,transparent 58%),radial-gradient(circle,rgba(255,255,255,.9) 1.3px,transparent 2px),radial-gradient(circle,rgba(240,171,252,.65) .9px,transparent 1.6px);
@@ -1015,12 +1016,15 @@ body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-ev
   animation:amb-twinkle 5s ease-in-out infinite alternate,amb-shoot 11s linear infinite}
 [data-theme="starfield"] main::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;
   background:
-  radial-gradient(96px 26px at 84% 14%,transparent 46px,rgba(199,210,254,.55) 50px,rgba(165,180,252,.22) 58px,transparent 64px),
-  radial-gradient(circle at 84% 14%,#E0E7FF 0 14px,#A5B4FC 15px 24px,#7C3AED 25px 34px,#312E81 35px 40px,transparent 41px),
-  radial-gradient(circle at 84% 14%,rgba(167,139,250,.28),transparent 90px),
-  radial-gradient(circle at 9% 84%,#ECFEFF 0 8px,#67E8F9 9px 15px,#0284C7 16px 22px,#0C4A6E 23px 27px,transparent 28px),
-  radial-gradient(circle at 16% 18%,#DDD6FE 0 4px,#8B5CF6 5px 7px,transparent 8px),
-  radial-gradient(44% 36% at 82% 12%,rgba(124,58,237,.16),transparent 70%),radial-gradient(40% 32% at 10% 86%,rgba(14,165,233,.12),transparent 70%);
+  radial-gradient(112px 30px at 96% 24%,transparent 52px,rgba(199,210,254,.5) 57px,rgba(165,180,252,.2) 66px,transparent 73px),
+  radial-gradient(circle at 96% 24%,#E0E7FF 0 16px,#A5B4FC 17px 28px,#7C3AED 29px 39px,#312E81 40px 46px,transparent 47px),
+  radial-gradient(circle at 96% 24%,rgba(167,139,250,.26),transparent 96px),
+  radial-gradient(circle at 3% 72%,#ECFEFF 0 9px,#67E8F9 10px 17px,#0284C7 18px 25px,#0C4A6E 26px 30px,transparent 31px),
+  radial-gradient(38% 30% at 22% 26%,rgba(199,210,254,.10),transparent 70%),
+  radial-gradient(36% 28% at 44% 44%,rgba(167,139,250,.12),transparent 70%),
+  radial-gradient(30% 10% at 52% 52%,rgba(2,3,10,.35),transparent 70%),
+  radial-gradient(30% 24% at 62% 60%,rgba(255,255,255,.13),transparent 70%),
+  radial-gradient(34% 26% at 80% 78%,rgba(125,211,252,.10),transparent 70%);
   animation:amb-float 34s ease-in-out infinite alternate}
 
 /* (The old light-theme touch-ups that lived here are gone: since the

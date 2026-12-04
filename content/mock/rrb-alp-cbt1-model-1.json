@@ -1,0 +1,977 @@
+[
+ {
+  "src": 1,
+  "subject": "Mathematics",
+  "topic": "Simplification",
+  "q": "What is the value of 48 ÷ 6 × 3 + 12?",
+  "options": [
+   "36",
+   "28",
+   "40",
+   "24"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Mathematics",
+  "topic": "HCF",
+  "q": "What is the HCF of 84 and 126?",
+  "options": [
+   "21",
+   "14",
+   "63",
+   "42"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Mathematics",
+  "topic": "LCM",
+  "q": "What is the LCM of 15 and 20?",
+  "options": [
+   "120",
+   "30",
+   "40",
+   "60"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Mathematics",
+  "topic": "Squares",
+  "q": "What is the value of 17² − 13²?",
+  "options": [
+   "100",
+   "140",
+   "120",
+   "90"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Mathematics",
+  "topic": "Percentage",
+  "q": "What is 28% of 450?",
+  "options": [
+   "112",
+   "135",
+   "118",
+   "126"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "Mathematics",
+  "topic": "Ratio",
+  "q": "Rs. 640 is divided between A and B in the ratio 3:5. What is the smaller share?",
+  "options": [
+   "Rs. 400",
+   "Rs. 240",
+   "Rs. 320",
+   "Rs. 200"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "Mathematics",
+  "topic": "Percentage",
+  "q": "The price of an article rises from Rs. 400 to Rs. 500. What is the percentage increase?",
+  "options": [
+   "20%",
+   "25%",
+   "30%",
+   "15%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "Mathematics",
+  "topic": "Ratio",
+  "q": "If x : y = 4 : 7 and x = 28, what is the value of y?",
+  "options": [
+   "42",
+   "49",
+   "56",
+   "35"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 9,
+  "subject": "Mathematics",
+  "topic": "Simple Interest",
+  "q": "Find the simple interest on Rs. 12,000 at 8% per annum for 3 years.",
+  "options": [
+   "Rs. 2,400",
+   "Rs. 3,200",
+   "Rs. 2,880",
+   "Rs. 2,640"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Mathematics",
+  "topic": "Compound Interest",
+  "q": "Find the compound interest on Rs. 10,000 at 10% per annum for 2 years, compounded annually.",
+  "options": [
+   "Rs. 2,000",
+   "Rs. 2,200",
+   "Rs. 1,900",
+   "Rs. 2,100"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "Mathematics",
+  "topic": "Profit & Loss",
+  "q": "An article bought for Rs. 800 is sold for Rs. 920. What is the profit percentage?",
+  "options": [
+   "12%",
+   "18%",
+   "15%",
+   "20%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "Mathematics",
+  "topic": "Discount",
+  "q": "The marked price of an article is Rs. 1,500. After a discount of 20%, what is the selling price?",
+  "options": [
+   "Rs. 1,250",
+   "Rs. 1,300",
+   "Rs. 1,150",
+   "Rs. 1,200"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "Mathematics",
+  "topic": "Time & Work",
+  "q": "A can do a work in 12 days and B can do it in 6 days. Working together, in how many days will they finish the work?",
+  "options": [
+   "3 days",
+   "5 days",
+   "6 days",
+   "4 days"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "Mathematics",
+  "topic": "Speed & Distance",
+  "q": "A train 240 m long runs at 20 m/s. In how much time will it pass a pole?",
+  "options": [
+   "10 seconds",
+   "15 seconds",
+   "12 seconds",
+   "20 seconds"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "Mathematics",
+  "topic": "Speed & Distance",
+  "q": "What is 72 km/h expressed in m/s?",
+  "options": [
+   "18 m/s",
+   "20 m/s",
+   "24 m/s",
+   "25 m/s"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 16,
+  "subject": "Mathematics",
+  "topic": "Speed & Distance",
+  "q": "A car travels at 54 km/h for 2.5 hours. How far does it travel?",
+  "options": [
+   "120 km",
+   "140 km",
+   "150 km",
+   "135 km"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "q": "If 3x − 7 = 11, what is the value of x?",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "Mathematics",
+  "topic": "Mensuration",
+  "q": "What is the area of a circle of radius 7 cm? (Take π = 22/7)",
+  "options": [
+   "154 sq cm",
+   "144 sq cm",
+   "164 sq cm",
+   "132 sq cm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Mathematics",
+  "topic": "Mensuration",
+  "q": "What is the volume of a cube of side 6 cm?",
+  "options": [
+   "196 cu cm",
+   "216 cu cm",
+   "256 cu cm",
+   "180 cu cm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 20,
+  "subject": "Mathematics",
+  "topic": "Geometry",
+  "q": "What is the sum of the interior angles of a triangle?",
+  "options": [
+   "90°",
+   "180°",
+   "270°",
+   "360°"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "q": "If a² − b² = 45 and a − b = 3, what is the value of a + b?",
+  "options": [
+   "15",
+   "12",
+   "18",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "Mathematics",
+  "topic": "Average",
+  "q": "What is the average of the first 12 natural numbers?",
+  "options": [
+   "6",
+   "7",
+   "6.5",
+   "5.5"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "Mathematics",
+  "topic": "Age Problems",
+  "q": "A father is 4 times as old as his son. If the son is 12 years old, what will the father's age be after 6 years?",
+  "options": [
+   "48 years",
+   "52 years",
+   "60 years",
+   "54 years"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "Mathematics",
+  "topic": "Calendar",
+  "q": "On which day of the week was 15 August 2026?",
+  "options": [
+   "Sunday",
+   "Friday",
+   "Saturday",
+   "Monday"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 25,
+  "subject": "Mathematics",
+  "topic": "Number System",
+  "q": "What is the smallest 4-digit number divisible by 12?",
+  "options": [
+   "1000",
+   "1012",
+   "1008",
+   "1020"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 26,
+  "subject": "Mental Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 9, 27, 81, ?",
+  "options": [
+   "162",
+   "243",
+   "216",
+   "324"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Mental Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 5, 11, 23, 47, ?",
+  "options": [
+   "91",
+   "99",
+   "93",
+   "95"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "Mental Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "40",
+   "44",
+   "36",
+   "42"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Mental Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 121, 144, 169, 196, ?",
+  "options": [
+   "216",
+   "225",
+   "256",
+   "224"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Mental Ability",
+  "topic": "Coding-Decoding",
+  "q": "If CAT is coded as DBU (each letter shifted one step forward), how will DOG be coded in the same language?",
+  "options": [
+   "DPH",
+   "EOH",
+   "FPH",
+   "EPH"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "Mental Ability",
+  "topic": "Coding-Decoding",
+  "q": "If each letter is given its position value in the English alphabet (A = 1, B = 2, ..., Z = 26), what is the total value of the word GRAPE?",
+  "options": [
+   "46",
+   "47",
+   "48",
+   "52"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "Mental Ability",
+  "topic": "Coding-Decoding",
+  "q": "If FLOWER is coded as REWOLF (the letters are written in reverse order), how is GARDEN coded in the same language?",
+  "options": [
+   "NEDARG",
+   "NEDRAG",
+   "NERDAG",
+   "NEDRGA"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Mental Ability",
+  "topic": "Coding-Decoding",
+  "q": "If CAT is coded as 24 by adding the position values of its letters (C = 3, A = 1, T = 20), what is the code for FOX?",
+  "options": [
+   "44",
+   "46",
+   "45",
+   "43"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "Mental Ability",
+  "topic": "Analogy",
+  "q": "Bird : Fly :: Fish : ?",
+  "options": [
+   "Water",
+   "Swim",
+   "Fins",
+   "Gills"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "Mental Ability",
+  "topic": "Analogy",
+  "q": "Engineer : Bridge :: Author : ?",
+  "options": [
+   "Pen",
+   "Book",
+   "Novel",
+   "Library"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "Mental Ability",
+  "topic": "Odd One Out",
+  "q": "Which one is the odd one out: 121, 144, 169, 190?",
+  "options": [
+   "121",
+   "144",
+   "190",
+   "169"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "Mental Ability",
+  "topic": "Odd One Out",
+  "q": "Which one is the odd one out: Mango, Apple, Banana, Potato?",
+  "options": [
+   "Mango",
+   "Potato",
+   "Apple",
+   "Banana"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 38,
+  "subject": "Mental Ability",
+  "topic": "Syllogism",
+  "q": "Statements: All pens are books. All books are chairs. Conclusions: I. All pens are chairs. II. Some chairs are pens. Which conclusion(s) follow?",
+  "options": [
+   "Only I follows",
+   "Both I and II follow",
+   "Only II follows",
+   "Neither follows"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "Mental Ability",
+  "topic": "Syllogism",
+  "q": "Statements: Some cats are dogs. No dog is a lion. Conclusions: I. Some cats are not lions. II. No cat is a lion. Which conclusion(s) follow?",
+  "options": [
+   "Only conclusion II follows",
+   "Both conclusions follow",
+   "Only conclusion I follows",
+   "Neither conclusion follows"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "Mental Ability",
+  "topic": "Syllogism",
+  "q": "Statements: No book is a bag. All bags are boxes. Conclusions: I. No book is a box. II. Some boxes are books. Which conclusion(s) follow?",
+  "options": [
+   "Neither I nor II follows",
+   "II alone follows",
+   "I alone follows",
+   "I and II both follow"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 41,
+  "subject": "Mental Ability",
+  "topic": "Direction Sense",
+  "q": "A man walks 5 km towards North, then turns right and walks 4 km. In which direction is he from the starting point?",
+  "options": [
+   "North-East",
+   "North-West",
+   "South-East",
+   "South-West"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Mental Ability",
+  "topic": "Direction Sense",
+  "q": "A woman walks 6 km towards East, then turns left and walks 8 km towards North. How far is she from the starting point?",
+  "options": [
+   "10 km",
+   "12 km",
+   "14 km",
+   "8 km"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Mental Ability",
+  "topic": "Blood Relations",
+  "q": "Pointing to a man, Sunita says, 'He is the son of my mother's only brother.' How is the man related to Sunita?",
+  "options": [
+   "Her cousin",
+   "Her brother",
+   "Her nephew",
+   "Her uncle"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 44,
+  "subject": "Mental Ability",
+  "topic": "Blood Relations",
+  "q": "A is the father of B. B is the sister of C. C is the son of D. How is D related to A?",
+  "options": [
+   "Sister",
+   "Mother",
+   "Wife",
+   "Daughter"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 45,
+  "subject": "Mental Ability",
+  "topic": "Ranking",
+  "q": "In a row of 30 students, Rahul is 12th from the left end. What is his position from the right end?",
+  "options": [
+   "18th",
+   "20th",
+   "19th",
+   "17th"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "Mental Ability",
+  "topic": "Seating Arrangement",
+  "q": "Five friends A, B, C, D and E sit in a row. A sits at one end. B sits next to A. C sits between B and D. E sits at the other end. Who sits in the middle?",
+  "options": [
+   "B",
+   "D",
+   "E",
+   "C"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Mental Ability",
+  "topic": "Comparison",
+  "q": "P is taller than Q, Q is taller than R, and R is taller than S. Who is the shortest?",
+  "options": [
+   "P",
+   "Q",
+   "S",
+   "R"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Mental Ability",
+  "topic": "Data Interpretation",
+  "q": "A shop's sales (in units) were: Monday 120, Tuesday 150, Wednesday 90, Thursday 180, Friday 210. What were the total sales over the five days?",
+  "options": [
+   "700",
+   "750",
+   "800",
+   "720"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Mental Ability",
+  "topic": "Data Interpretation",
+  "q": "A shop's sales (in units) were: Monday 120, Tuesday 150, Wednesday 90, Thursday 180, Friday 210. What was the average daily sales?",
+  "options": [
+   "140",
+   "160",
+   "150",
+   "155"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 50,
+  "subject": "Mental Ability",
+  "topic": "Venn Diagram",
+  "q": "In a class of 100 students, 60 like Mathematics, 50 like Science and 20 like both. How many students like neither subject?",
+  "options": [
+   "20",
+   "15",
+   "5",
+   "10"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "General Science",
+  "topic": "Physics - Units",
+  "q": "What is the SI unit of work?",
+  "options": [
+   "Watt",
+   "Pascal",
+   "Newton",
+   "Joule"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 52,
+  "subject": "General Science",
+  "topic": "Physics - Light",
+  "q": "What is the speed of light in vacuum?",
+  "options": [
+   "3 × 10⁸ m/s",
+   "3 × 10⁶ m/s",
+   "3 × 10⁷ m/s",
+   "3 × 10⁵ m/s"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "General Science",
+  "topic": "Physics - Motion",
+  "q": "What is the approximate value of acceleration due to gravity on Earth?",
+  "options": [
+   "8.9 m/s²",
+   "9.8 m/s²",
+   "10.8 m/s²",
+   "6.8 m/s²"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "General Science",
+  "topic": "Physics - Instruments",
+  "q": "Which instrument is used to measure electric current?",
+  "options": [
+   "Voltmeter",
+   "Barometer",
+   "Ammeter",
+   "Thermometer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "General Science",
+  "topic": "Physics - Light",
+  "q": "Which mirror is used as a rear-view mirror in vehicles?",
+  "options": [
+   "Concave mirror",
+   "Plane mirror",
+   "Convex mirror",
+   "Cylindrical mirror"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "General Science",
+  "topic": "Physics - Electricity",
+  "q": "According to Ohm's law, voltage V equals:",
+  "options": [
+   "I/R",
+   "R/I",
+   "I²R",
+   "IR"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "General Science",
+  "topic": "Physics - Units",
+  "q": "What is the SI unit of frequency?",
+  "options": [
+   "Newton",
+   "Hertz",
+   "Joule",
+   "Tesla"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "General Science",
+  "topic": "Physics - Motion",
+  "q": "For a freely falling body near the surface of the Earth (ignoring air resistance), which quantity remains constant?",
+  "options": [
+   "Velocity",
+   "Kinetic energy",
+   "Momentum",
+   "Acceleration"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "General Science",
+  "topic": "Physics - Energy",
+  "q": "One kilowatt-hour (1 kWh) is equal to:",
+  "options": [
+   "3.6 × 10⁵ J",
+   "3.6 × 10⁷ J",
+   "3.6 × 10⁶ J",
+   "360 J"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "General Science",
+  "topic": "Chemistry - Elements",
+  "q": "What is the chemical symbol of silver?",
+  "options": [
+   "Ag",
+   "Fe",
+   "Pb",
+   "Sn"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "General Science",
+  "topic": "Chemistry - Acids & Bases",
+  "q": "What is the pH of a neutral solution at 25°C?",
+  "options": [
+   "0",
+   "7",
+   "14",
+   "1"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 62,
+  "subject": "General Science",
+  "topic": "Chemistry - Compounds",
+  "q": "What is the chemical name of common salt?",
+  "options": [
+   "Sodium chloride",
+   "Potassium chloride",
+   "Calcium carbonate",
+   "Sodium hydroxide"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "General Science",
+  "topic": "Chemistry - Reactions",
+  "q": "Which gas is released when zinc reacts with dilute sulphuric acid?",
+  "options": [
+   "Hydrogen",
+   "Oxygen",
+   "Chlorine",
+   "Carbon dioxide"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "General Science",
+  "topic": "Chemistry - Atomic Structure",
+  "q": "What is the atomic number of carbon?",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "14"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 65,
+  "subject": "General Science",
+  "topic": "Chemistry - Elements",
+  "q": "Which of the following is a noble gas?",
+  "options": [
+   "Argon",
+   "Oxygen",
+   "Nitrogen",
+   "Chlorine"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "General Science",
+  "topic": "Chemistry - Compounds",
+  "q": "What is the chemical formula of water?",
+  "options": [
+   "CO₂",
+   "O₂",
+   "H₂O₂",
+   "H₂O"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "General Science",
+  "topic": "Chemistry - Changes",
+  "q": "Rusting of iron is an example of which type of change?",
+  "options": [
+   "Physical change",
+   "Chemical change",
+   "Both physical and chemical change",
+   "Neither physical nor chemical change"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "General Science",
+  "topic": "Biology - Cell",
+  "q": "Which organelle is known as the control centre of the cell?",
+  "options": [
+   "Nucleus",
+   "Chloroplast",
+   "Ribosome",
+   "Vacuole"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "General Science",
+  "topic": "Biology - Plants",
+  "q": "Photosynthesis in a plant cell takes place mainly in the:",
+  "options": [
+   "Mitochondria",
+   "Nucleus",
+   "Chloroplast",
+   "Vacuole"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "General Science",
+  "topic": "Biology - Human Body",
+  "q": "How many bones are there in an adult human body?",
+  "options": [
+   "206",
+   "196",
+   "216",
+   "186"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "General Science",
+  "topic": "Biology - Nutrition",
+  "q": "Deficiency of vitamin C causes which disease?",
+  "options": [
+   "Scurvy",
+   "Rickets",
+   "Beriberi",
+   "Night blindness"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "General Science",
+  "topic": "Biology - Human Body",
+  "q": "Which organ purifies blood in the human body?",
+  "options": [
+   "Kidney",
+   "Liver",
+   "Heart",
+   "Lung"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "General Science",
+  "topic": "Biology - Human Body",
+  "q": "What is the normal human body temperature?",
+  "options": [
+   "35°C",
+   "39°C",
+   "37°C",
+   "40°C"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "General Science",
+  "topic": "Biology - Human Body",
+  "q": "Which blood cells carry oxygen in the human body?",
+  "options": [
+   "Red blood cells",
+   "White blood cells",
+   "Platelets",
+   "Plasma cells"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "General Science",
+  "topic": "Biology - Plants",
+  "q": "The process by which plants lose water in the form of vapour is called:",
+  "options": [
+   "Transpiration",
+   "Photosynthesis",
+   "Respiration",
+   "Germination"
+  ],
+  "correct": 1
+ }
+]

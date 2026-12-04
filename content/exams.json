@@ -57659,7 +57659,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "rrc-ncr-scouts-guides-model-1"
  },
  {
   "slug": "becil-executive-dmrc-2026",
@@ -58956,7 +58957,8 @@
     }
    ]
   },
-  "photo_kind": "live"
+  "photo_kind": "live",
+  "model": "ssc-cgl-tier1-model-1"
  },
  {
   "slug": "ibps-rrb-po-prelims-result",
@@ -59132,7 +59134,8 @@
     }
    ]
   },
-  "photo_kind": "upload"
+  "photo_kind": "upload",
+  "model": "ibps-rrb-po-prelims-model-1"
  },
  {
   "slug": "rrb-alp-cbt1-result",
@@ -59310,7 +59313,8 @@
     }
    ]
   },
-  "photo_kind": "upload"
+  "photo_kind": "upload",
+  "model": "rrb-alp-cbt1-model-1"
  },
  {
   "slug": "rrb-technician-result",
@@ -59488,7 +59492,8 @@
     }
    ]
   },
-  "photo_kind": "upload"
+  "photo_kind": "upload",
+  "model": "rrb-technician-model-1"
  },
  {
   "slug": "ssc-je-2026-paper1-result",
@@ -59666,7 +59671,8 @@
     }
    ]
   },
-  "photo_kind": "live"
+  "photo_kind": "live",
+  "model": "ssc-je-paper1-model-1"
  },
  {
   "slug": "ssc-selection-post-phase-14-result",
@@ -59844,7 +59850,8 @@
     }
    ]
   },
-  "photo_kind": "live"
+  "photo_kind": "live",
+  "model": "ssc-selection-post-model-1"
  },
  {
   "slug": "ssc-stenographer-2026-result",
@@ -60022,7 +60029,8 @@
     }
    ]
   },
-  "photo_kind": "live"
+  "photo_kind": "live",
+  "model": "ssc-stenographer-model-1"
  },
  {
   "slug": "ssc-cpo-2026-paper1-result",
@@ -60200,7 +60208,8 @@
     }
    ]
   },
-  "photo_kind": "live"
+  "photo_kind": "live",
+  "model": "ssc-cpo-paper1-model-1"
  },
  {
   "slug": "india-post-gds-schedule-2-result",
@@ -60554,7 +60563,8 @@
     }
    ]
   },
-  "photo_kind": "upload"
+  "photo_kind": "upload",
+  "model": "ibps-so-mains-model-1"
  },
  {
   "slug": "sbi-clerk-mains-result",
@@ -60730,7 +60740,8 @@
     }
    ]
   },
-  "photo_kind": "upload"
+  "photo_kind": "upload",
+  "model": "sbi-clerk-mains-model-1"
  },
  {
   "slug": "ssc-jht-2026-paper1-result",
@@ -60908,7 +60919,8 @@
     }
    ]
   },
-  "photo_kind": "live"
+  "photo_kind": "live",
+  "model": "ssc-jht-paper1-model-1"
  },
  {
   "slug": "icg-cgept-stage1-result",
@@ -61084,7 +61096,8 @@
     }
    ]
   },
-  "photo_kind": "live"
+  "photo_kind": "live",
+  "model": "icg-cgept-stage1-model-1"
  },
  {
   "slug": "rrb-ntpc-graduate-2025-cbat-result",
@@ -61779,7 +61792,8 @@
     }
    ]
   },
-  "admit_page": true
+  "admit_page": true,
+  "model": "ssc-chsl-tier1-model-1"
  },
  {
   "slug": "ibps-rrb-clerk-prelims",
@@ -61945,7 +61959,8 @@
     }
    ]
   },
-  "admit_page": true
+  "admit_page": true,
+  "model": "ibps-rrb-clerk-prelims-model-1"
  },
  {
   "slug": "uppsc-pcs-prelims",
@@ -62604,7 +62619,8 @@
     }
    ]
   },
-  "admit_page": true
+  "admit_page": true,
+  "model": "rvunl-junior-assistant-model-1"
  },
  {
   "slug": "rpsc-ras-prelims-2026",
@@ -62770,7 +62786,8 @@
     }
    ]
   },
-  "admit_page": true
+  "admit_page": true,
+  "model": "rpsc-ras-prelims-model-1"
  },
  {
   "slug": "hprca-panchayat-secretary-2026",
@@ -62936,7 +62953,8 @@
     }
    ]
   },
-  "admit_page": true
+  "admit_page": true,
+  "model": "hprca-panchayat-secretary-model-1"
  },
  {
   "slug": "kpsc-assistant-controller-audit-officer-2026",
@@ -63100,6 +63118,7 @@
     }
    ]
   },
-  "admit_page": true
+  "admit_page": true,
+  "model": "kpsc-acao-model-1"
  }
 ]

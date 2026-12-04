@@ -1,0 +1,2472 @@
+[
+ {
+  "src": 1,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The Reserve Bank of India was established on which date?",
+  "options": [
+   "1 April 1935",
+   "1 April 1947",
+   "15 August 1947",
+   "26 January 1950"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The Reserve Bank of India was nationalised in which year?",
+  "options": [
+   "1935",
+   "1949",
+   "1947",
+   "1955"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The State Bank of India was formed in 1955 by nationalising which bank?",
+  "options": [
+   "Bank of Hindustan",
+   "Allahabad Bank",
+   "Imperial Bank of India",
+   "Bank of Bombay"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 4,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "Under the DICGC, bank deposits of a customer are insured up to a maximum of how much per bank?",
+  "options": [
+   "Rs. 3 lakh",
+   "Rs. 7 lakh",
+   "Rs. 10 lakh",
+   "Rs. 5 lakh"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The Cash Reserve Ratio (CRR) is the percentage of a bank's net demand and time liabilities that it must keep with:",
+  "options": [
+   "The Government of India",
+   "The Reserve Bank of India",
+   "NABARD",
+   "Its own vaults"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "Which of the following best defines the Statutory Liquidity Ratio (SLR)?",
+  "options": [
+   "The rate at which the RBI lends to banks overnight",
+   "The maximum interest rate a bank may charge on loans",
+   "The share of deposits a bank must lend to agriculture",
+   "The minimum percentage of deposits a bank must maintain in liquid assets such as cash, gold and approved securities"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "A loan account is generally classified as a Non-Performing Asset (NPA) when interest or principal remains overdue for:",
+  "options": [
+   "90 days",
+   "30 days",
+   "60 days",
+   "180 days"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "Which of the following is NOT included in priority sector lending?",
+  "options": [
+   "Agriculture",
+   "Micro, small and medium enterprises",
+   "Commercial real estate",
+   "Education loans"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The Pradhan Mantri Jan Dhan Yojana (PMJDY), launched in 2014, is primarily aimed at:",
+  "options": [
+   "Giving free health insurance to senior citizens",
+   "Providing housing loans at zero interest",
+   "Providing a zero-balance bank account to every household",
+   "Giving crop insurance to all farmers"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "What is the minimum amount that can be transferred through RTGS?",
+  "options": [
+   "Rs. 2 lakh",
+   "Rs. 10,000",
+   "Rs. 50,000",
+   "Rs. 1 lakh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 11,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The Unified Payments Interface (UPI) was launched by the National Payments Corporation of India in which year?",
+  "options": [
+   "2014",
+   "2018",
+   "2020",
+   "2016"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "What is the validity period of a cheque in India from the date written on it?",
+  "options": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "12 months"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 13,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "What does KYC stand for in banking?",
+  "options": [
+   "Know Your Customer",
+   "Keep Your Credit",
+   "Know Your Credit",
+   "Key Yield Certificate"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The repo rate is best defined as:",
+  "options": [
+   "The rate at which banks lend to each other overnight",
+   "The rate at which the RBI lends short-term funds to commercial banks",
+   "The rate at which the RBI borrows from commercial banks",
+   "The interest rate on savings bank deposits"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 15,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The reverse repo rate is the rate at which:",
+  "options": [
+   "Commercial banks borrow from the RBI",
+   "The Government borrows from the RBI",
+   "The RBI borrows money from commercial banks",
+   "Banks lend to their customers"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The Bank Rate is the rate at which the RBI lends to banks for:",
+  "options": [
+   "Overnight needs against government securities",
+   "Housing loans to bank employees",
+   "Loans to the central government only",
+   "Long-term purposes, without selling or buying securities"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "The Marginal Cost of Funds based Lending Rate (MCLR) is best described as:",
+  "options": [
+   "The maximum rate a bank may pay on fixed deposits",
+   "The minimum interest rate below which a bank cannot lend, except in specified cases",
+   "The rate charged on credit card dues",
+   "The penalty rate charged on delayed EMI payments"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "A Payments Bank in India can accept deposits from a customer up to a maximum of:",
+  "options": [
+   "Rs. 50,000",
+   "Rs. 1 lakh",
+   "Rs. 5 lakh",
+   "Rs. 2 lakh"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "NABARD was established in 1982 mainly to promote and refinance:",
+  "options": [
+   "Agriculture and rural development",
+   "Foreign trade",
+   "Stock markets",
+   "Urban housing"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "General/Financial Awareness",
+  "topic": "Banking Awareness",
+  "q": "Which of the following institutions regulates the securities market in India?",
+  "options": [
+   "IRDAI",
+   "PFRDA",
+   "SEBI",
+   "SIDBI"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "Under the PM-KISAN scheme, an eligible farmer family receives how much income support per year?",
+  "options": [
+   "Rs. 2,000",
+   "Rs. 12,000",
+   "Rs. 6,000",
+   "Rs. 18,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 22,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "Under the Ayushman Bharat Pradhan Mantri Jan Arogya Yojana, the health cover provided per family per year is:",
+  "options": [
+   "Rs. 5 lakh",
+   "Rs. 1 lakh",
+   "Rs. 2 lakh",
+   "Rs. 10 lakh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 23,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) guarantees how many days of wage employment per rural household in a financial year?",
+  "options": [
+   "50 days",
+   "150 days",
+   "200 days",
+   "100 days"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "Under the Stand-Up India scheme, a bank loan of what range is provided to SC/ST and women entrepreneurs for setting up a greenfield enterprise?",
+  "options": [
+   "Rs. 50,000 to Rs. 5 lakh",
+   "Rs. 10 lakh to Rs. 1 crore",
+   "Rs. 1 lakh to Rs. 10 lakh",
+   "Rs. 1 crore to Rs. 5 crore"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "Under the Pradhan Mantri MUDRA Yojana, the maximum loan amount under the 'Shishu' category is:",
+  "options": [
+   "Rs. 50,000",
+   "Rs. 10,000",
+   "Rs. 1 lakh",
+   "Rs. 5 lakh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "The Goods and Services Tax (GST) Council is chaired by:",
+  "options": [
+   "Prime Minister",
+   "Union Finance Minister",
+   "RBI Governor",
+   "President of India"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "Who chairs the GST Council in India?",
+  "options": [
+   "The Prime Minister",
+   "The RBI Governor",
+   "The Union Finance Minister",
+   "The Chief Economic Adviser"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "Fiscal deficit is best defined as:",
+  "options": [
+   "Total revenue minus total expenditure",
+   "Government borrowings minus interest payments",
+   "Total tax revenue minus non-tax revenue",
+   "Total expenditure minus total receipts excluding borrowings"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "Under the Atal Pension Yojana, the minimum guaranteed monthly pension a subscriber can receive after the age of 60 is:",
+  "options": [
+   "Rs. 500",
+   "Rs. 1,000",
+   "Rs. 2,000",
+   "Rs. 3,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "General/Financial Awareness",
+  "topic": "Indian Economy & Govt Schemes",
+  "q": "The Sukanya Samriddhi Yojana account can be opened for a girl child below the age of:",
+  "options": [
+   "5 years",
+   "12 years",
+   "18 years",
+   "10 years"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "Who was the first President of India?",
+  "options": [
+   "Dr. Rajendra Prasad",
+   "Dr. S. Radhakrishnan",
+   "Dr. Zakir Hussain",
+   "Giani Zail Singh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "The Constitution of India was adopted by the Constituent Assembly on:",
+  "options": [
+   "15 August 1947",
+   "26 January 1950",
+   "26 November 1949",
+   "26 November 1950"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "Which Part of the Indian Constitution deals with Fundamental Rights?",
+  "options": [
+   "Part II",
+   "Part IV",
+   "Part III",
+   "Part IX"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "Which state has the largest number of Lok Sabha seats?",
+  "options": [
+   "Uttar Pradesh",
+   "Maharashtra",
+   "Bihar",
+   "Tamil Nadu"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "Which is the smallest state of India by population?",
+  "options": [
+   "Goa",
+   "Mizoram",
+   "Arunachal Pradesh",
+   "Sikkim"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 36,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "The national animal of India is the:",
+  "options": [
+   "Asiatic lion",
+   "Bengal tiger",
+   "Indian elephant",
+   "One-horned rhinoceros"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "The First Battle of Panipat was fought in the year:",
+  "options": [
+   "1526",
+   "1556",
+   "1761",
+   "1857"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "The Quit India Movement was launched in the year:",
+  "options": [
+   "1920",
+   "1942",
+   "1930",
+   "1947"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "The Dandi March led by Mahatma Gandhi took place in the year:",
+  "options": [
+   "1919",
+   "1922",
+   "1930",
+   "1942"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "The Harappan site of Harappa was excavated in 1921 under the supervision of:",
+  "options": [
+   "R. D. Banerji",
+   "John Marshall",
+   "Mortimer Wheeler",
+   "Dayaram Sahni"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "Which of the following rivers flows through the state of Assam?",
+  "options": [
+   "Godavari",
+   "Brahmaputra",
+   "Narmada",
+   "Krishna"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 42,
+  "subject": "General/Financial Awareness",
+  "topic": "Static GK",
+  "q": "The number of members in the Rajya Sabha is a maximum of:",
+  "options": [
+   "238",
+   "245",
+   "552",
+   "250"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "India won the ICC Men's T20 World Cup in 2024 by defeating which team in the final?",
+  "options": [
+   "South Africa",
+   "Australia",
+   "England",
+   "Pakistan"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 44,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "At the Paris Olympics 2024, Neeraj Chopra won which medal in the men's javelin throw?",
+  "options": [
+   "Gold",
+   "Bronze",
+   "Silver",
+   "No medal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 45,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "How many medals did India win in total at the Paris Olympics 2024?",
+  "options": [
+   "4",
+   "7",
+   "6",
+   "10"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "The Nobel Peace Prize for 2024 was awarded to which organisation?",
+  "options": [
+   "Nihon Hidankyo",
+   "World Food Programme",
+   "International Campaign to Abolish Nuclear Weapons",
+   "Amnesty International"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "India held the presidency of the G20 in 2023 and hosted the leaders' summit in which city?",
+  "options": [
+   "Mumbai",
+   "Bengaluru",
+   "Jaipur",
+   "New Delhi"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "Chandrayaan-3 landed on the Moon on 23 August 2023, making India the first country to land near the Moon's:",
+  "options": [
+   "North pole",
+   "South pole",
+   "Equator",
+   "Far side"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "The consecration ceremony of the Ram Temple in Ayodhya was held on:",
+  "options": [
+   "22 January 2024",
+   "22 January 2023",
+   "5 August 2024",
+   "25 December 2023"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "General/Financial Awareness",
+  "topic": "Current Affairs",
+  "q": "Which political party won the largest number of seats in the 2024 Lok Sabha elections?",
+  "options": [
+   "Indian National Congress",
+   "Bharatiya Janata Party",
+   "Trinamool Congress",
+   "Samajwadi Party"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "According to the passage, what was the main difficulty of sending money ten years ago?",
+  "options": [
+   "It required a smartphone and an internet connection",
+   "It was possible only for large amounts",
+   "It required visiting a branch, filling a form and waiting for hours",
+   "It could be done only through a post office"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "According to the passage, the Unified Payments Interface has helped:",
+  "options": [
+   "Banks close their rural branches",
+   "The government collect more income tax",
+   "People avoid paying for goods in cash only",
+   "Small vendors and workers join the formal economy"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "Why do many rural people still distrust digital payments, according to the passage?",
+  "options": [
+   "They find mobile phones too expensive to buy",
+   "They fear fraud and have no help nearby when a transaction fails",
+   "They prefer to keep money at home",
+   "They are not allowed to open bank accounts"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "Which of the following best states the central idea of the passage?",
+  "options": [
+   "Mobile phones have replaced banks completely",
+   "Rural people will never accept digital payments",
+   "Banks should stop investing in new technology",
+   "Digital banking has transformed money transfer, but safety and education are still needed"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "General English",
+  "topic": "Reading Comprehension",
+  "q": "The word 'formal economy' in the passage most nearly means:",
+  "options": [
+   "Economic activity that is recorded and regulated",
+   "Business done only by large companies",
+   "Trade that takes place in cities",
+   "Government spending on infrastructure"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "General English",
+  "topic": "Cloze Test",
+  "q": "Saving money regularly is a habit that grows stronger with time. A person who saves even a small amount every month soon finds that the total becomes (Q) ____.",
+  "options": [
+   "surprisingly small",
+   "completely useless",
+   "surprisingly large",
+   "hardly visible"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "General English",
+  "topic": "Cloze Test",
+  "q": "The first step is to decide how much can be set aside without (Q) ____ daily needs.",
+  "options": [
+   "ignoring",
+   "removing",
+   "affecting",
+   "forgetting"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 58,
+  "subject": "General English",
+  "topic": "Cloze Test",
+  "q": "A recurring deposit is a good choice for beginners because it (Q) ____ discipline without demanding a large sum at once.",
+  "options": [
+   "encourages",
+   "discourages",
+   "forbids",
+   "punishes"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 59,
+  "subject": "General English",
+  "topic": "Cloze Test",
+  "q": "Over the years, the interest earned on such savings adds up and the money begins to (Q) ____ on its own.",
+  "options": [
+   "shrink",
+   "vanish",
+   "freeze",
+   "grow"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 60,
+  "subject": "General English",
+  "topic": "Cloze Test",
+  "q": "Those who start early therefore enjoy a clear (Q) ____ over those who keep postponing the decision.",
+  "options": [
+   "disadvantage",
+   "advantage",
+   "burden",
+   "confusion"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Read the sentence and find the part with an error: (A) Neither of the two clerks / (B) have submitted / (C) their weekly report / (D) on time.",
+  "options": [
+   "have submitted",
+   "Neither of the two clerks",
+   "their weekly report",
+   "on time"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Read the sentence and find the part with an error: (A) The manager, along with / (B) his team members, / (C) were present / (D) at the meeting.",
+  "options": [
+   "The manager, along with",
+   "were present",
+   "his team members,",
+   "at the meeting"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Read the sentence and find the part with an error: (A) She is / (B) more smarter / (C) than her elder brother / (D) in mathematics.",
+  "options": [
+   "She is",
+   "than her elder brother",
+   "more smarter",
+   "in mathematics"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Read the sentence and find the part with an error: (A) One of my friends / (B) are going to appear / (C) for the banking examination / (D) next month.",
+  "options": [
+   "One of my friends",
+   "for the banking examination",
+   "next month",
+   "are going to appear"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 65,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Read the sentence and find the part with an error: (A) The data collected / (B) from all branches / (C) show a steady rise / (D) in digital transactions.",
+  "options": [
+   "The data collected",
+   "No error",
+   "from all branches",
+   "show a steady rise"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 66,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "The bank has decided to _____ the interest rate on fixed deposits for senior citizens.",
+  "options": [
+   "rise",
+   "arise",
+   "lift up",
+   "raise"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "Applicants are advised to read the instructions _____ before filling in the form.",
+  "options": [
+   "carefully",
+   "careful",
+   "careless",
+   "care"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 68,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "He succeeded in the examination _____ hard work and regular practice.",
+  "options": [
+   "by the means of",
+   "because",
+   "through",
+   "in spite"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "The committee will look _____ the complaints received from customers.",
+  "options": [
+   "at",
+   "for",
+   "into",
+   "after"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "General English",
+  "topic": "Fill in the Blanks",
+  "q": "Choose the phrase that best replaces the underlined part: 'The clerk dealt with the customer's problem in a polite manner.'",
+  "options": [
+   "The clerk handled the customer's problem politely.",
+   "The clerk dealt the customer's problem in polite.",
+   "The clerk deal with the customer's problem politely.",
+   "The clerk dealing the customer's problem polite."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "General English",
+  "topic": "Para Jumbles",
+  "q": "Arrange the sentences in a logical order. (A) The farmer then sells the grain in the local market. (B) First, the farmer prepares the field and sows the seeds. (C) Finally, he uses the money to buy seeds for the next season. (D) Over the next few months, he waters the crop and protects it from pests.",
+  "options": [
+   "A-B-D-C",
+   "B-A-D-C",
+   "D-B-A-C",
+   "B-D-A-C"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 72,
+  "subject": "General English",
+  "topic": "Para Jumbles",
+  "q": "Arrange the sentences in a logical order. (A) She opened the book and began to read. (B) Meera went to the library in the evening. (C) She found a quiet corner and sat down. (D) She searched the shelves for a novel she had wanted for weeks.",
+  "options": [
+   "B-C-D-A",
+   "B-D-C-A",
+   "D-B-C-A",
+   "B-A-D-C"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "General English",
+  "topic": "Para Jumbles",
+  "q": "Arrange the sentences in a logical order. (A) The train finally arrived two hours late. (B) Passengers waited on the platform, checking the display board again and again. (C) Heavy rain had flooded the tracks near the station. (D) When it arrived, everyone rushed to board quickly.",
+  "options": [
+   "C-B-A-D",
+   "B-C-A-D",
+   "C-A-B-D",
+   "A-B-C-D"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "General English",
+  "topic": "Para Jumbles",
+  "q": "Arrange the sentences in a logical order. (A) He practised every day for three months. (B) In the end, he cleared the examination in his first attempt. (C) Rohan decided to prepare for the banking examination. (D) He joined a coaching class and made a strict timetable.",
+  "options": [
+   "C-A-D-B",
+   "C-D-A-B",
+   "D-C-A-B",
+   "A-C-D-B"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "General English",
+  "topic": "Para Jumbles",
+  "q": "Arrange the sentences in a logical order. (A) The gardener waters the plants every morning. (B) A small garden grows behind our house. (C) In spring, the garden is full of colourful flowers. (D) He also removes dry leaves and adds manure to the soil.",
+  "options": [
+   "A-B-D-C",
+   "B-D-A-C",
+   "B-A-D-C",
+   "D-A-B-C"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word nearest in meaning to 'ABUNDANT'.",
+  "options": [
+   "Scarce",
+   "Limited",
+   "Costly",
+   "Plentiful"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word nearest in meaning to 'ABANDON'.",
+  "options": [
+   "Keep",
+   "Desert",
+   "Retain",
+   "Cherish"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 78,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word nearest in meaning to 'MAGNIFICENT'.",
+  "options": [
+   "Ordinary",
+   "Dull",
+   "Tiny",
+   "Splendid"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'ANCIENT'.",
+  "options": [
+   "Modern",
+   "Old",
+   "Historic",
+   "Primitive"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 80,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'HUMBLE'.",
+  "options": [
+   "Modest",
+   "Meek",
+   "Proud",
+   "Polite"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 81,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'SCARCE'.",
+  "options": [
+   "Rare",
+   "Short",
+   "Abundant",
+   "Meagre"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 82,
+  "subject": "General English",
+  "topic": "Idioms & Phrases",
+  "q": "Choose the meaning of the idiom 'to beat around the bush'.",
+  "options": [
+   "To avoid coming to the point",
+   "To hit a bush with a stick",
+   "To search for something lost",
+   "To work very hard"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "General English",
+  "topic": "Idioms & Phrases",
+  "q": "Choose the meaning of the idiom 'a blessing in disguise'.",
+  "options": [
+   "A gift that is hidden",
+   "A lucky accident with no benefit",
+   "A secret blessing from elders",
+   "Something good that seemed bad at first"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 84,
+  "subject": "General English",
+  "topic": "Idioms & Phrases",
+  "q": "Choose the meaning of the idiom 'to break the ice'.",
+  "options": [
+   "To shatter frozen water",
+   "To start a conversation in a social setting",
+   "To end a friendship",
+   "To fail an examination"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 85,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Choose the correct sentence.",
+  "options": [
+   "Each of the students has submitted the assignment.",
+   "Each of the students have submitted the assignment.",
+   "Each of the students has submit the assignment.",
+   "Each of the student have submitted the assignment."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Choose the grammatically correct sentence.",
+  "options": [
+   "The news of his success were received with great joy.",
+   "The news of his success was received with great joy.",
+   "The news of his success was received with greatly joy.",
+   "The news of his success are received with great joy."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Improve the sentence: 'He is suffering from fever since yesterday.'",
+  "options": [
+   "He is suffering from fever for yesterday.",
+   "He was suffering from fever since yesterday.",
+   "He has been suffering from fever since yesterday.",
+   "He suffers from fever since yesterday."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Improve the sentence: 'I prefer tea than coffee.'",
+  "options": [
+   "I prefer tea over coffee than.",
+   "I prefer tea more than coffee.",
+   "I prefer tea as coffee.",
+   "I prefer tea to coffee."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Improve the sentence: 'The thief ran away before the police arrived, isn't it?'",
+  "options": [
+   "The thief ran away before the police arrived, wasn't it?",
+   "The thief ran away before the police arrived, didn't he?",
+   "The thief ran away before the police arrived, doesn't he?",
+   "The thief ran away before the police arrived, is it?"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Choose the correctly spelt word.",
+  "options": [
+   "Seperate",
+   "Seperete",
+   "Separete",
+   "Separate"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark in the following series?\n5, 11, 23, 47, 95, ?",
+  "options": [
+   "191",
+   "189",
+   "193",
+   "187"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark in the following series?\n3, 6, 11, 18, 27, ?",
+  "options": [
+   "36",
+   "40",
+   "38",
+   "39"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark in the following series?\n2, 6, 12, 20, 30, ?",
+  "options": [
+   "40",
+   "44",
+   "42",
+   "36"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 94,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark in the following series?\n121, 144, 169, 196, 225, ?",
+  "options": [
+   "256",
+   "240",
+   "264",
+   "289"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "What should come in place of the question mark in the following series?\n4, 9, 19, 39, 79, ?",
+  "options": [
+   "157",
+   "161",
+   "149",
+   "159"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 96,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 35% of 720 + 15% of 560?",
+  "options": [
+   "326",
+   "336",
+   "346",
+   "316"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 3/4 of 480 + 2/5 of 250?",
+  "options": [
+   "460",
+   "450",
+   "470",
+   "440"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 18^2 - 12^2?",
+  "options": [
+   "170",
+   "180",
+   "190",
+   "160"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of (72 / 9) x 6 + 14?",
+  "options": [
+   "52",
+   "72",
+   "62",
+   "58"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 25% of 360 + 40% of 150?",
+  "options": [
+   "140",
+   "160",
+   "135",
+   "150"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 101,
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "q": "I. x^2 - 7x + 12 = 0\nII. y^2 - 9y + 20 = 0\nFind the relationship between x and y.",
+  "options": [
+   "x is greater than y",
+   "x is less than or equal to y",
+   "x is less than y",
+   "x is greater than or equal to y"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 102,
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "q": "I. x^2 - 5x + 6 = 0\nII. y^2 - 7y + 12 = 0\nFind the relationship between x and y.",
+  "options": [
+   "x is less than y",
+   "x is greater than or equal to y",
+   "x is equal to y or no relation can be established",
+   "x is less than or equal to y"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 103,
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "q": "I. x^2 - 11x + 30 = 0\nII. y^2 - 8y + 15 = 0\nFind the relationship between x and y.",
+  "options": [
+   "x is greater than or equal to y",
+   "x is less than or equal to y",
+   "x is equal to y or no relation can be established",
+   "x is greater than y"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 104,
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "q": "I. x^2 - 9x + 18 = 0\nII. y^2 - 10y + 21 = 0\nFind the relationship between x and y.",
+  "options": [
+   "x is less than or equal to y",
+   "x is greater than y",
+   "x is equal to y or no relation can be established",
+   "x is less than y"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 105,
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "q": "I. x^2 - 6x + 8 = 0\nII. y^2 - 5y + 4 = 0\nFind the relationship between x and y.",
+  "options": [
+   "x is greater than y",
+   "x is less than y",
+   "x is equal to y or no relation can be established",
+   "x is greater than or equal to y"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 106,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows the number of units of Product P and Product Q sold by five shops.\nShop A: P = 120, Q = 80 | Shop B: P = 150, Q = 90 | Shop C: P = 100, Q = 110 | Shop D: P = 180, Q = 70 | Shop E: P = 140, Q = 120\nWhat is the total number of units of Product P sold by all five shops together?",
+  "options": [
+   "690",
+   "680",
+   "700",
+   "670"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 107,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows the number of units of Product P and Product Q sold by five shops.\nShop A: P = 120, Q = 80 | Shop B: P = 150, Q = 90 | Shop C: P = 100, Q = 110 | Shop D: P = 180, Q = 70 | Shop E: P = 140, Q = 120\nWhat is the average number of units of Product Q sold per shop?",
+  "options": [
+   "90",
+   "96",
+   "92",
+   "94"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 108,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows the number of units of Product P and Product Q sold by five shops.\nShop A: P = 120, Q = 80 | Shop B: P = 150, Q = 90 | Shop C: P = 100, Q = 110 | Shop D: P = 180, Q = 70 | Shop E: P = 140, Q = 120\nBy how much do the total sales of Product P exceed the total sales of Product Q?",
+  "options": [
+   "210",
+   "220",
+   "230",
+   "200"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 109,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows the number of units of Product P and Product Q sold by five shops.\nShop A: P = 120, Q = 80 | Shop B: P = 150, Q = 90 | Shop C: P = 100, Q = 110 | Shop D: P = 180, Q = 70 | Shop E: P = 140, Q = 120\nWhat is the ratio of the sales of Product P by shop D to the sales of Product P by shop C?",
+  "options": [
+   "9 : 5",
+   "8 : 5",
+   "7 : 4",
+   "10 : 7"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 110,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows the number of units of Product P and Product Q sold by five shops.\nShop A: P = 120, Q = 80 | Shop B: P = 150, Q = 90 | Shop C: P = 100, Q = 110 | Shop D: P = 180, Q = 70 | Shop E: P = 140, Q = 120\nWhich shop sold the highest total number of units of both products together?",
+  "options": [
+   "Shop B",
+   "Shop D",
+   "Shop E",
+   "Shop A"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows a family's monthly income and expenditure (in Rs.).\nJanuary: Income 45,000, Expenditure 32,000 | February: Income 48,000, Expenditure 35,000 | March: Income 52,000, Expenditure 38,000 | April: Income 50,000, Expenditure 41,000 | May: Income 55,000, Expenditure 42,000\nWhat is the family's total savings over the five months?",
+  "options": [
+   "60000",
+   "64000",
+   "62000",
+   "58000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 112,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows a family's monthly income and expenditure (in Rs.).\nJanuary: Income 45,000, Expenditure 32,000 | February: Income 48,000, Expenditure 35,000 | March: Income 52,000, Expenditure 38,000 | April: Income 50,000, Expenditure 41,000 | May: Income 55,000, Expenditure 42,000\nWhat is the family's average monthly income over the five months?",
+  "options": [
+   "48000",
+   "51000",
+   "52000",
+   "50000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 113,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows a family's monthly income and expenditure (in Rs.).\nJanuary: Income 45,000, Expenditure 32,000 | February: Income 48,000, Expenditure 35,000 | March: Income 52,000, Expenditure 38,000 | April: Income 50,000, Expenditure 41,000 | May: Income 55,000, Expenditure 42,000\nIn which month were the family's savings the highest?",
+  "options": [
+   "January",
+   "March",
+   "February",
+   "May"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 114,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows a family's monthly income and expenditure (in Rs.).\nJanuary: Income 45,000, Expenditure 32,000 | February: Income 48,000, Expenditure 35,000 | March: Income 52,000, Expenditure 38,000 | April: Income 50,000, Expenditure 41,000 | May: Income 55,000, Expenditure 42,000\nWhat were the family's savings in the month of April?",
+  "options": [
+   "8000",
+   "10000",
+   "11000",
+   "9000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 115,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The table shows a family's monthly income and expenditure (in Rs.).\nJanuary: Income 45,000, Expenditure 32,000 | February: Income 48,000, Expenditure 35,000 | March: Income 52,000, Expenditure 38,000 | April: Income 50,000, Expenditure 41,000 | May: Income 55,000, Expenditure 42,000\nBy what percentage did the family's income increase from January to May?",
+  "options": [
+   "22.22%",
+   "20%",
+   "25%",
+   "18.18%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 116,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "A pie chart shows the distribution of 7,200 students across five streams: Science 25%, Arts 20%, Commerce 30%, Engineering 15%, Others 10%.\nHow many students are in the Commerce stream?",
+  "options": [
+   "2060",
+   "2260",
+   "2160",
+   "1960"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 117,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "A pie chart shows the distribution of 7,200 students across five streams: Science 25%, Arts 20%, Commerce 30%, Engineering 15%, Others 10%.\nHow many more students are in Science than in Engineering?",
+  "options": [
+   "620",
+   "820",
+   "720",
+   "920"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 118,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "A pie chart shows the distribution of 7,200 students across five streams: Science 25%, Arts 20%, Commerce 30%, Engineering 15%, Others 10%.\nWhat is the total number of students in Arts and Others together?",
+  "options": [
+   "2160",
+   "2060",
+   "2360",
+   "2460"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 119,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "A pie chart shows the distribution of 7,200 students across five streams: Science 25%, Arts 20%, Commerce 30%, Engineering 15%, Others 10%.\nWhat is the ratio of the number of students in Commerce to the number in Arts?",
+  "options": [
+   "4 : 3",
+   "5 : 3",
+   "2 : 1",
+   "3 : 2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 120,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "A pie chart shows the distribution of 7,200 students across five streams: Science 25%, Arts 20%, Commerce 30%, Engineering 15%, Others 10%.\nHow many students are in the Engineering stream?",
+  "options": [
+   "980",
+   "1080",
+   "1180",
+   "1280"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 121,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "What is the simple interest on Rs. 15,000 at 6% per annum for 4 years?",
+  "options": [
+   "3600",
+   "3400",
+   "3800",
+   "3200"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 122,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "What is the compound interest on Rs. 10,000 at 10% per annum for 2 years?",
+  "options": [
+   "2000",
+   "2100",
+   "2200",
+   "1900"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 123,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "A shopkeeper buys an article for Rs. 800 and sells it for Rs. 920. What is his profit percentage?",
+  "options": [
+   "12",
+   "18",
+   "15",
+   "20"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 124,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "An article bought for Rs. 1,500 is sold for Rs. 1,200. What is the loss percentage?",
+  "options": [
+   "15",
+   "25",
+   "30",
+   "20"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 125,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "A can finish a work in 12 days and B can finish the same work in 18 days. In how many days can they finish the work together?",
+  "options": [
+   "6.5",
+   "7.2",
+   "8",
+   "7.5"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 126,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "A car covers 240 km in 4 hours. At the same speed, how many hours will it take to cover 300 km?",
+  "options": [
+   "4",
+   "6",
+   "5.5",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 127,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "Rs. 4,200 is divided among three persons in the ratio 2 : 3 : 5. What is the largest share?",
+  "options": [
+   "2100",
+   "1260",
+   "1680",
+   "2520"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 128,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "What is 35% of 840?",
+  "options": [
+   "284",
+   "304",
+   "294",
+   "274"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 129,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "A vessel contains 40 litres of a mixture of milk and water in the ratio 3 : 1. If 10 litres of water is added, what is the new ratio of milk to water?",
+  "options": [
+   "3 : 1",
+   "2 : 1",
+   "3 : 2",
+   "4 : 3"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 130,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "The sum of the ages of a father and his son is 48 years, and the father is three times as old as his son. What will be the father's age after 6 years?",
+  "options": [
+   "42",
+   "40",
+   "44",
+   "48"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 131,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "Two dice are thrown together. What is the probability of getting a sum of 7?",
+  "options": [
+   "1/9",
+   "5/36",
+   "7/36",
+   "1/6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 132,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "A train of length 240 m runs at 72 km/h. In how many seconds will it cross a pole?",
+  "options": [
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 133,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "What is the average of the first 10 natural numbers?",
+  "options": [
+   "11/2",
+   "5",
+   "6",
+   "4.5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 134,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "A invests Rs. 4,000 for 12 months and B invests Rs. 6,000 for 8 months in a business. If the total profit is Rs. 9,000, what is A's share?",
+  "options": [
+   "4000",
+   "4500",
+   "5000",
+   "6000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 135,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "The marked price of an article is Rs. 2,000. If a discount of 15% is given, what is the selling price?",
+  "options": [
+   "1600",
+   "1800",
+   "1700",
+   "1750"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 136,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "What is the area of a rectangle of length 12 cm and breadth 8 cm?",
+  "options": [
+   "80",
+   "104",
+   "112",
+   "96"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 137,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "6 men can complete a work in 15 days. In how many days can 10 men complete the same work?",
+  "options": [
+   "8",
+   "9",
+   "10",
+   "12"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 138,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+  "options": [
+   "10",
+   "15",
+   "20",
+   "25/2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 139,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "The price of an article rises from Rs. 250 to Rs. 300. What is the percentage increase?",
+  "options": [
+   "20",
+   "10",
+   "25",
+   "30"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 140,
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "q": "At 5% simple interest per annum, a sum gives Rs. 1,000 as interest in 4 years. What is the sum?",
+  "options": [
+   "4500",
+   "5500",
+   "5000",
+   "4000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 141,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Six people P, Q, R, S, T and U live on six different floors (1 to 6) of a building, one person on each floor. R lives on floor 2. Q lives immediately above R. T lives on the top floor. S lives immediately below T. P lives above U.\nWho lives on floor 4?",
+  "options": [
+   "Q",
+   "S",
+   "P",
+   "U"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 142,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Six people P, Q, R, S, T and U live on six different floors (1 to 6) of a building, one person on each floor. R lives on floor 2. Q lives immediately above R. T lives on the top floor. S lives immediately below T. P lives above U.\nWho lives immediately above R?",
+  "options": [
+   "Q",
+   "P",
+   "S",
+   "T"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 143,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Six people P, Q, R, S, T and U live on six different floors (1 to 6) of a building, one person on each floor. R lives on floor 2. Q lives immediately above R. T lives on the top floor. S lives immediately below T. P lives above U.\nWho lives on the topmost floor?",
+  "options": [
+   "S",
+   "P",
+   "R",
+   "T"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 144,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Six people P, Q, R, S, T and U live on six different floors (1 to 6) of a building, one person on each floor. R lives on floor 2. Q lives immediately above R. T lives on the top floor. S lives immediately below T. P lives above U.\nWho lives on the ground floor (floor 1)?",
+  "options": [
+   "R",
+   "U",
+   "P",
+   "Q"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 145,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Six people P, Q, R, S, T and U live on six different floors (1 to 6) of a building, one person on each floor. R lives on floor 2. Q lives immediately above R. T lives on the top floor. S lives immediately below T. P lives above U.\nHow many people live between P and R?",
+  "options": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 146,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Seven people A, B, C, D, E, F and G sit in a row facing north. D sits in the middle of the row. B sits third to the right of D. G sits immediately to the left of B. A sits second to the left of D. C sits immediately to the right of A. E sits at one of the ends of the row.\nWho sits second from the right end?",
+  "options": [
+   "F",
+   "G",
+   "B",
+   "D"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 147,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Seven people A, B, C, D, E, F and G sit in a row facing north. D sits in the middle of the row. B sits third to the right of D. G sits immediately to the left of B. A sits second to the left of D. C sits immediately to the right of A. E sits at one of the ends of the row.\nWho sits immediately to the right of D?",
+  "options": [
+   "G",
+   "C",
+   "F",
+   "B"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 148,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Seven people A, B, C, D, E, F and G sit in a row facing north. D sits in the middle of the row. B sits third to the right of D. G sits immediately to the left of B. A sits second to the left of D. C sits immediately to the right of A. E sits at one of the ends of the row.\nWho sits at the right end of the row?",
+  "options": [
+   "G",
+   "F",
+   "E",
+   "B"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 149,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Seven people A, B, C, D, E, F and G sit in a row facing north. D sits in the middle of the row. B sits third to the right of D. G sits immediately to the left of B. A sits second to the left of D. C sits immediately to the right of A. E sits at one of the ends of the row.\nWho sits third to the left of B?",
+  "options": [
+   "C",
+   "D",
+   "A",
+   "F"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 150,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Seven people A, B, C, D, E, F and G sit in a row facing north. D sits in the middle of the row. B sits third to the right of D. G sits immediately to the left of B. A sits second to the left of D. C sits immediately to the right of A. E sits at one of the ends of the row.\nHow many people sit between A and F?",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 151,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Five people A, B, C, D and E have different professions (Teacher, Doctor, Engineer, Lawyer, Banker) and live in different cities (Delhi, Mumbai, Chennai, Kolkata, Pune). A is the Doctor and lives in Delhi. B is the Teacher and lives in Mumbai. C is the Engineer and lives in Chennai. D is the Lawyer and lives in Kolkata. E is the Banker and lives in Pune.\nWho is the Engineer?",
+  "options": [
+   "C",
+   "A",
+   "B",
+   "D"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 152,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Five people A, B, C, D and E have different professions (Teacher, Doctor, Engineer, Lawyer, Banker) and live in different cities (Delhi, Mumbai, Chennai, Kolkata, Pune). A is the Doctor and lives in Delhi. B is the Teacher and lives in Mumbai. C is the Engineer and lives in Chennai. D is the Lawyer and lives in Kolkata. E is the Banker and lives in Pune.\nIn which city does B live?",
+  "options": [
+   "Delhi",
+   "Chennai",
+   "Mumbai",
+   "Pune"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 153,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Five people A, B, C, D and E have different professions (Teacher, Doctor, Engineer, Lawyer, Banker) and live in different cities (Delhi, Mumbai, Chennai, Kolkata, Pune). A is the Doctor and lives in Delhi. B is the Teacher and lives in Mumbai. C is the Engineer and lives in Chennai. D is the Lawyer and lives in Kolkata. E is the Banker and lives in Pune.\nWhat is E's profession?",
+  "options": [
+   "Teacher",
+   "Doctor",
+   "Banker",
+   "Lawyer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 154,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Five people A, B, C, D and E have different professions (Teacher, Doctor, Engineer, Lawyer, Banker) and live in different cities (Delhi, Mumbai, Chennai, Kolkata, Pune). A is the Doctor and lives in Delhi. B is the Teacher and lives in Mumbai. C is the Engineer and lives in Chennai. D is the Lawyer and lives in Kolkata. E is the Banker and lives in Pune.\nWho lives in Kolkata?",
+  "options": [
+   "D",
+   "C",
+   "E",
+   "A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 155,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Puzzles & Seating",
+  "q": "Five people A, B, C, D and E have different professions (Teacher, Doctor, Engineer, Lawyer, Banker) and live in different cities (Delhi, Mumbai, Chennai, Kolkata, Pune). A is the Doctor and lives in Delhi. B is the Teacher and lives in Mumbai. C is the Engineer and lives in Chennai. D is the Lawyer and lives in Kolkata. E is the Banker and lives in Pune.\nWhich profession belongs to the person from Chennai?",
+  "options": [
+   "Doctor",
+   "Teacher",
+   "Lawyer",
+   "Engineer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 156,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Syllogism",
+  "q": "Statements: All cats are animals. Some animals are black.\nConclusions: I. Some cats are black. II. Some black things are animals.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both conclusions I and II follow",
+   "Neither conclusion I nor II follows"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 157,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Syllogism",
+  "q": "Statements: No pen is a pencil. All pencils are erasers.\nConclusions: I. No pen is an eraser. II. Some erasers are pencils.",
+  "options": [
+   "Only the second conclusion follows",
+   "Only the first conclusion follows",
+   "Both the first and second conclusions follow",
+   "Neither the first nor the second conclusion follows"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 158,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Syllogism",
+  "q": "Statements: Some books are novels. All novels are stories.\nConclusions: I. Some books are stories. II. All stories are novels.",
+  "options": [
+   "Conclusion II alone follows",
+   "Conclusion I alone follows",
+   "Both conclusions follow",
+   "No conclusion follows"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 159,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Syllogism",
+  "q": "Statements: All chairs are tables. All tables are made of wood.\nConclusions: I. All chairs are made of wood. II. Some wood is used for tables.",
+  "options": [
+   "Only the first conclusion follows here",
+   "Only the second conclusion follows here",
+   "Both conclusions follow here",
+   "Neither conclusion follows here"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 160,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Inequality",
+  "q": "Statement: A > B >= C = D\nConclusions: I. A > D II. C < A",
+  "options": [
+   "Only I follows",
+   "Only II follows",
+   "Neither I nor II follows",
+   "Both I and II follow"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 161,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Inequality",
+  "q": "Statement: P <= Q < R = S\nConclusions: I. P < S II. Q > S",
+  "options": [
+   "Only the second conclusion is true",
+   "Only the first conclusion is true",
+   "Both conclusions are true",
+   "Neither conclusion is true"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 162,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Inequality",
+  "q": "Statement: X >= Y > Z\nConclusions: I. X > Z II. Y >= X",
+  "options": [
+   "Conclusion II alone is valid",
+   "Both conclusions are valid",
+   "No conclusion is valid",
+   "Conclusion I alone is valid"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 163,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, CAT is written as DBU. How is DOG written in the same code?",
+  "options": [
+   "EPH",
+   "DPH",
+   "EOH",
+   "FPH"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 164,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, each letter is replaced by its opposite letter in the alphabet (A-Z, B-Y, C-X and so on). How is APPLE written in this code?",
+  "options": [
+   "ZKKOU",
+   "YKKOV",
+   "ZKKOV",
+   "ZKKOW"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 165,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, READ is written as 28 (18 + 5 + 1 + 4) using the positions of letters in the alphabet. How is BOOK written in the same code?",
+  "options": [
+   "41",
+   "45",
+   "43",
+   "39"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 166,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, FLOWER is written as EKNVDQ (each letter shifted one place back). How is GARDEN written in the same code?",
+  "options": [
+   "FZQCDM",
+   "FZQDCM",
+   "EZQCDM",
+   "FZQCDN"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 167,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Blood Relations",
+  "q": "A is the father of B. B is the sister of C. C is the mother of D. How is A related to D?",
+  "options": [
+   "Mother",
+   "Uncle",
+   "Great-grandfather",
+   "Grandfather"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 168,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Blood Relations",
+  "q": "Pointing to a girl, Ravi said, 'She is the daughter of my grandfather's only son.' How is the girl related to Ravi?",
+  "options": [
+   "Mother",
+   "Sister",
+   "Cousin",
+   "Aunt"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 169,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Blood Relations",
+  "q": "P is the brother of Q. Q is the mother of R. R is the son of S. How is S related to P?",
+  "options": [
+   "Brother-in-law",
+   "Brother",
+   "Father",
+   "Uncle"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 170,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Direction Sense",
+  "q": "A man walks 5 km towards the north, then turns right and walks 3 km, then turns right and walks 5 km. How far is he from his starting point?",
+  "options": [
+   "5 km",
+   "3 km",
+   "8 km",
+   "13 km"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 171,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Direction Sense",
+  "q": "A person is facing south. He turns left, then turns right, then turns left. In which direction is he facing now?",
+  "options": [
+   "West",
+   "North",
+   "East",
+   "South"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 172,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Direction Sense",
+  "q": "A is 10 m to the north of B. B is 5 m to the east of C. C is 10 m to the south of D. How far is A from D?",
+  "options": [
+   "10 m",
+   "15 m",
+   "20 m",
+   "5 m"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 173,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Ranking",
+  "q": "In a row of 40 students, Ramesh is 12th from the left end. Suresh is 18th from the right end. How many students are there between Ramesh and Suresh?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 174,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Ranking",
+  "q": "In a class of 50 students, Anita ranks 15th from the top. How many students rank below Anita?",
+  "options": [
+   "34",
+   "36",
+   "15",
+   "35"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 175,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Alphanumeric Series",
+  "q": "What comes next in the series: A, D, I, P, Y, ?",
+  "options": [
+   "J",
+   "K",
+   "I",
+   "L"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 176,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Alphanumeric Series",
+  "q": "What is the 5th letter from the left in the word 'EXAMINATION'?",
+  "options": [
+   "M",
+   "A",
+   "I",
+   "N"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 177,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Alphanumeric Series",
+  "q": "In the word 'EXAMINATION', how many letters are there between the 3rd letter from the left and the 9th letter from the left?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "3"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 178,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Data Sufficiency",
+  "q": "What is the age of Ravi?\nStatement I: Ravi is 5 years older than his brother.\nStatement II: Ravi's brother is 20 years old.",
+  "options": [
+   "Both statements I and II together are sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Neither statement I nor II is sufficient"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 179,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Data Sufficiency",
+  "q": "Is X greater than Y?\nStatement I: X + Y = 10.\nStatement II: X - Y = 2.",
+  "options": [
+   "Statement I alone is enough",
+   "Statement II alone is enough",
+   "Neither statement alone or together is enough",
+   "Both statements together are needed"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 180,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Data Sufficiency",
+  "q": "What is the value of a two-digit number?\nStatement I: The sum of its digits is 9.\nStatement II: The number is divisible by 3.",
+  "options": [
+   "Statement I alone suffices",
+   "The data in the statements are not sufficient",
+   "Statement II alone suffices",
+   "Both statements together suffice"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 181,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "What does CPU stand for?",
+  "options": [
+   "Central Processing Unit",
+   "Central Program Unit",
+   "Computer Processing Unit",
+   "Central Peripheral Unit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 182,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "How many bytes are there in 1 kilobyte (KB)?",
+  "options": [
+   "1000",
+   "1024",
+   "512",
+   "2048"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 183,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "In MS Word, which keyboard shortcut is used to save a document?",
+  "options": [
+   "Ctrl + P",
+   "Ctrl + O",
+   "Ctrl + S",
+   "Ctrl + N"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 184,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "What is the default file extension of a workbook in MS Excel (2007 and later)?",
+  "options": [
+   ".docx",
+   ".pptx",
+   ".xlsm",
+   ".xlsx"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 185,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "Who is credited with inventing the World Wide Web?",
+  "options": [
+   "Bill Gates",
+   "Tim Berners-Lee",
+   "Vint Cerf",
+   "Charles Babbage"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 186,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "Which of the following is an input device?",
+  "options": [
+   "Monitor",
+   "Printer",
+   "Speaker",
+   "Keyboard"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 187,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "Which of the following is NOT an operating system?",
+  "options": [
+   "MS Excel",
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 188,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "What is the main purpose of a firewall in a computer network?",
+  "options": [
+   "To increase internet speed",
+   "To store backup files",
+   "To block unauthorised access to a network",
+   "To print documents remotely"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 189,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "What does HTTP stand for?",
+  "options": [
+   "HyperText Transfer Program",
+   "High Transfer Text Protocol",
+   "HyperText Transfer Protocol",
+   "Hyperlink Text Transfer Process"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 190,
+  "subject": "Reasoning Ability & Computer Aptitude",
+  "topic": "Computer Aptitude",
+  "q": "Which key is used to delete the character to the right of the cursor?",
+  "options": [
+   "Delete",
+   "Backspace",
+   "Enter",
+   "Tab"
+  ],
+  "correct": 1
+ }
+]

@@ -4848,5 +4848,648 @@
   ],
   "note_en": "Note: This is a <b>Model Paper 3 (Sample Test)</b> — all 50 questions are original, written by ConvertFiles on the <b>official UGC NET Paper-I pattern</b> given in the December 2026 Information Bulletin (10 units × 5 questions, 2 marks each, 100 marks, <b>no negative marking</b>). These are <b>NOT</b> previous-year questions: NTA does not publish UGC NET question papers publicly — its answer keys carry only question IDs — so an honestly verified PYQ test cannot be prepared for this exam. In the real exam, Paper-I and Paper-II are taken together in a single 3-hour sitting; this practice test gives Paper-I alone in 60 minutes. For practice and preparation only.",
   "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — saare 50 sawal original hain, ConvertFiles ne December 2026 ke Information Bulletin me diye <b>official UGC NET Paper-I pattern</b> (10 units × 5 sawal, har sawal 2 ank, kul 100 ank, <b>koi negative marking nahi</b>) ke hisaab se banaye hain. Ye pichhle saal ke asal sawal <b>NAHI</b> hain: NTA UGC NET ke question papers publicly publish hi nahi karta — uski answer keys me sirf question IDs hote hain — isliye is exam ka verified PYQ test imaandaari se taiyaar nahi ho sakta. Asal exam me Paper-I aur Paper-II ek hi 3 ghante ki sitting me hote hain; is practice test me Paper-I akela 60 minute me diya gaya hai. Sirf practice / taiyaari ke liye."
+ },
+ {
+  "slug": "ssc-cgl-tier1-model-1",
+  "exam_slug": "ssc-cgl-2026-tier1-result",
+  "kind": "model",
+  "title_en": "SSC CGL 2026 Tier-I — Model Paper (Sample Test)",
+  "title_hi": "SSC CGL 2026 Tier-I — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC CGL Tier-I",
+  "paper_en": "Model paper (sample test) on the official Tier-I pattern · General Intelligence & Reasoning 25 · General Awareness 25 · Quantitative Aptitude 25 · English Comprehension 25 · 100 questions · 60 minutes",
+  "paper_hi": "Official Tier-I pattern par bana model paper (sample test) · General Intelligence & Reasoning 25 · General Awareness 25 · Quantitative Aptitude 25 · English Comprehension 25 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": "0.5",
+  "data": "mock/ssc-cgl-tier1-model-1.json",
+  "sections": [
+   [
+    "General Intelligence & Reasoning",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "English Comprehension",
+    25
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all its questions were written by ConvertFiles on the <b>official Tier-I pattern</b> of the SSC CGL 2026 notification (21 May 2026): General Intelligence & Reasoning 25, General Awareness 25, Quantitative Aptitude 25, English Comprehension 25; 100 questions, 200 marks, 60 minutes; wrong answer −0.50. These are <b>NOT</b> the board's actual (previous-year) questions. The test is only for practice / preparation; we do not claim these questions will appear in the actual exam. In the actual exam every question carries 2 marks and −0.50 is deducted for a wrong answer; in this practice test the engine gives a flat 1 mark per question with the same negative ratio. The actual exam has a separate 15-minute timer for each section; this practice test runs on a single 60-minute timer. Tier-I is only qualifying — the merit list is made from Tier-II.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC CGL 2026 notification (21 May 2026) ke <b>official Tier-I pattern</b> (General Intelligence & Reasoning 25, General Awareness 25, Quantitative Aptitude 25, English Comprehension 25; kul 100 sawal, 200 ank, 60 minute; galat jawab par −0.50) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal exam me har sawal 2 ank ka hota hai aur galat par −0.50 kat-ta hai; is practice test me engine har sawal par flat 1 mark deta hai (wahi negative anupaat). Asal exam me har section ka alag 15-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai. Tier-I sirf qualifying hai — merit Tier-II se banti hai."
+ },
+ {
+  "slug": "ssc-je-paper1-model-1",
+  "exam_slug": "ssc-je-2026-paper1-result",
+  "kind": "model",
+  "title_en": "SSC Junior Engineer (Paper-I) — Model Paper (Sample Test)",
+  "title_hi": "SSC Junior Engineer (Paper-I) — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC JE Paper-I",
+  "paper_en": "Model paper (sample test) on the official Paper-I pattern · General Intelligence & Reasoning 50 · General Awareness 50 · Civil & Structural Engineering 100 · 200 questions · 120 minutes",
+  "paper_hi": "Official Paper-I pattern par bana model paper (sample test) · General Intelligence & Reasoning 50 · General Awareness 50 · Civil & Structural Engineering 100 · 200 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ssc-je-paper1-model-1.json",
+  "sections": [
+   [
+    "General Intelligence & Reasoning",
+    50
+   ],
+   [
+    "General Awareness",
+    50
+   ],
+   [
+    "Civil & Structural Engineering",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Junior Engineer Examination 2026 ke <b>official Paper-I pattern</b> (Notice dated 2 September 2026, para 13: General Intelligence & Reasoning 50, General Awareness 50, Technical 100 sawal; kul 200 sawal, 200 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Technical hissa SIRF Civil & Structural Engineering par hai</b> (sabse bada post-group) — Electrical / Mechanical / Telecom ke technical hisse alag honge. <b>Paper-I sirf qualifying hai</b> — final merit Paper-2 (100 sawal, 300 marks) se banti hai; Paper-2 is model me nahi hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Junior Engineer Examination 2026 ke <b>official Paper-I pattern</b> (Notice dated 2 September 2026, para 13: General Intelligence & Reasoning 50, General Awareness 50, Technical 100 sawal; kul 200 sawal, 200 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Technical hissa SIRF Civil & Structural Engineering par hai</b> (sabse bada post-group) — Electrical / Mechanical / Telecom ke technical hisse alag honge. <b>Paper-I sirf qualifying hai</b> — final merit Paper-2 (100 sawal, 300 marks) se banti hai; Paper-2 is model me nahi hai."
+ },
+ {
+  "slug": "ssc-selection-post-model-1",
+  "exam_slug": "ssc-selection-post-phase-14-result",
+  "kind": "model",
+  "title_en": "SSC Selection Post Phase-XIV 2026 — Model Paper (Sample Test)",
+  "title_hi": "SSC Selection Post Phase-XIV 2026 — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC Selection Post Phase-XIV",
+  "paper_en": "Model paper (sample test) on the official Phase-XIV pattern · General Intelligence 25 · General Awareness 25 · Quantitative Aptitude 25 · English Language 25 · 100 questions · 60 minutes",
+  "paper_hi": "Official Phase-XIV pattern par bana model paper (sample test) · General Intelligence 25 · General Awareness 25 · Quantitative Aptitude 25 · English Language 25 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": "0.5",
+  "data": "mock/ssc-selection-post-model-1.json",
+  "sections": [
+   [
+    "General Intelligence",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "English Language",
+    25
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all its questions were written by ConvertFiles on the <b>official Phase-XIV pattern</b> of the SSC Selection Post Phase-XIV notification (13 Apr 2026): General Intelligence 25, General Awareness 25, Quantitative Aptitude 25, English Language 25; 100 questions, 200 marks, 60 minutes; wrong answer −0.50. These are <b>NOT</b> the board's actual (previous-year) questions. The test is only for practice / preparation; we do not claim these questions will appear in the actual exam. Posts under this recruitment are at Matric, Higher Secondary and Graduate levels, and the paper level depends on the post — this model paper is made at the <b>Graduate & Above level</b>. In the actual exam every question carries 2 marks and −0.50 is deducted for a wrong answer; in this practice test the engine gives a flat 1 mark per question with the same negative ratio. The actual exam has a separate 15-minute timer for each part; this practice test runs on a single 60-minute timer.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Selection Post Phase-XIV notification (13 Apr 2026) ke <b>official pattern</b> (General Intelligence 25, General Awareness 25, Quantitative Aptitude 25, English Language 25; kul 100 sawal, 200 ank, 60 minute; galat jawab par −0.50) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Is bharti ki posts Matric, Higher Secondary aur Graduate — teen levels ki hain aur paper ka level post par depend karta hai — ye model paper <b>Graduate & Above level</b> par bana hai. Asal exam me har sawal 2 ank ka hota hai aur galat par −0.50 kat-ta hai; is practice test me engine har sawal par flat 1 mark deta hai (wahi negative anupaat). Asal exam me har part ka alag 15-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai."
+ },
+ {
+  "slug": "ssc-stenographer-model-1",
+  "exam_slug": "ssc-stenographer-2026-result",
+  "kind": "model",
+  "title_en": "SSC Stenographer Grade C & D 2026 (CBT) — Model Paper (Sample Test)",
+  "title_hi": "SSC Stenographer Grade C & D 2026 (CBT) — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC Stenographer CBT",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · General Intelligence & Reasoning 50 · General Awareness 50 · English Language & Comprehension 100 · 200 questions · 120 minutes",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · General Intelligence & Reasoning 50 · General Awareness 50 · English Language & Comprehension 100 · 200 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ssc-stenographer-model-1.json",
+  "sections": [
+   [
+    "General Intelligence & Reasoning",
+    50
+   ],
+   [
+    "General Awareness",
+    50
+   ],
+   [
+    "English Language & Comprehension",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Stenographer Grade C & D 2026 CBT ke <b>official pattern</b> (SSC Notice F. No. E/13/2026-C-2 dated 24/04/2026: General Intelligence & Reasoning 50, General Awareness 50, English Language & Comprehension 100; kul 200 sawal, 200 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Asal marking: har sawal 1 mark, galat par −0.25. Asal exam me har part ka alag timer hota hai (Part-I 30 min, Part-II 30 min, Part-III 60 min); is practice test me poora test ek 120-minute timer par chalta hai. English ke andar ka bantwara (Reading Comprehension 15, Cloze Test 10, Error Spotting 15, Fill in the Blanks 15, Synonyms 10, Antonyms 10, Idioms 10, One-Word Substitution 5, Sentence Improvement 5, Para Jumbles 5) model ka apna hai. Ye model <b>SIRF CBT ka hai</b> — uske baad stenography Skill Test (qualifying, dictation 80/100 w.p.m.) alag stage hai, jo is model me nahi hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC Stenographer Grade C & D 2026 CBT ke <b>official pattern</b> (SSC Notice F. No. E/13/2026-C-2, dinank 24/04/2026: General Intelligence & Reasoning 50, General Awareness 50, English Language & Comprehension 100; kul 200 sawal, 200 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Asal marking: har sawal 1 mark, galat par −0.25. Asal exam me har part ka alag timer hota hai (Part-I 30 min, Part-II 30 min, Part-III 60 min); is practice test me poora test ek 120-minute timer par chalta hai. English ke andar ka bantwara (Reading Comprehension 15, Cloze Test 10, Error Spotting 15, Fill in the Blanks 15, Synonyms 10, Antonyms 10, Idioms 10, One-Word Substitution 5, Sentence Improvement 5, Para Jumbles 5) model ka apna hai. Ye model <b>SIRF CBT ka hai</b> — uske baad stenography Skill Test (qualifying, dictation 80/100 w.p.m.) alag stage hai, jo is model me nahi hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ssc-cpo-paper1-model-1",
+  "exam_slug": "ssc-cpo-2026-paper1-result",
+  "kind": "model",
+  "title_en": "SSC CPO 2026 Paper-I (Sub-Inspector Delhi Police & CAPFs) — Model Paper (Sample Test)",
+  "title_hi": "SSC CPO 2026 Paper-I (Sub-Inspector Delhi Police & CAPFs) — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC CPO Paper-I",
+  "paper_en": "Model paper (sample test) on the official Paper-I pattern · General Intelligence & Reasoning 50 · General Knowledge & General Awareness 50 · Quantitative Aptitude 50 · English Comprehension 50 · 200 questions · 120 minutes",
+  "paper_hi": "Official Paper-I pattern par bana model paper (sample test) · General Intelligence & Reasoning 50 · General Knowledge & General Awareness 50 · Quantitative Aptitude 50 · English Comprehension 50 · 200 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ssc-cpo-paper1-model-1.json",
+  "sections": [
+   [
+    "General Intelligence & Reasoning",
+    50
+   ],
+   [
+    "General Knowledge & General Awareness",
+    50
+   ],
+   [
+    "Quantitative Aptitude",
+    50
+   ],
+   [
+    "English Comprehension",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC CPO Paper-I (Sub-Inspector Delhi Police & CAPFs) ke <b>official pattern</b> (General Intelligence & Reasoning 50, General Knowledge & General Awareness 50, Quantitative Aptitude 50, English Comprehension 50; kul 200 sawal, 200 marks, 120 minute; galat jawab par 0.25 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — SSC apne CPO papers public nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal marking: har sawal 1 mark, galat par −0.25; asal exam me har section ka alag 30-minute timer hota hai, jabki is practice test me poora test ek 120-minute timer par chalta hai. Ye model <b>sirf Paper-I</b> ka hai — uske baad PST/PET (physical tests), phir Paper-II (English Language & Comprehension, 200 sawal) aur medical hote hain, jo is model me shamil nahi hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC CPO Paper-I (Sub-Inspector Delhi Police & CAPFs) ke <b>official pattern</b> (General Intelligence & Reasoning 50, General Knowledge & General Awareness 50, Quantitative Aptitude 50, English Comprehension 50; kul 200 sawal, 200 marks, 120 minute; galat jawab par 0.25 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — SSC apne CPO papers public nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal marking: har sawal 1 mark, galat par −0.25; asal exam me har section ka alag 30-minute timer hota hai, jabki is practice test me poora test ek 120-minute timer par chalta hai. Ye model <b>sirf Paper-I</b> ka hai — uske baad PST/PET (physical tests), phir Paper-II (English Language & Comprehension, 200 sawal) aur medical hote hain, jo is model me shamil nahi hain."
+ },
+ {
+  "slug": "ssc-jht-paper1-model-1",
+  "exam_slug": "ssc-jht-2026-paper1-result",
+  "kind": "model",
+  "title_en": "SSC JHT 2026 Paper-I (Combined Hindi Translators) — Model Paper (Sample Test)",
+  "title_hi": "SSC JHT 2026 Paper-I (Combined Hindi Translators) — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC JHT Paper-I",
+  "paper_en": "Model paper (sample test) on the official Paper-I pattern · General Hindi 100 · General English 100 · 200 questions · 120 minutes",
+  "paper_hi": "Official Paper-I pattern par bana model paper (sample test) · General Hindi 100 · General English 100 · 200 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ssc-jht-paper1-model-1.json",
+  "sections": [
+   [
+    "General Hindi",
+    100
+   ],
+   [
+    "General English",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC JHT 2026 ke <b>official Paper-I pattern</b> (General Hindi 100, General English 100 sawal; kul 200 sawal, 200 marks, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Asal exam me har part ka alag 1-ghante ka timer hota hai; is practice test me poora test ek 120-minute timer par chalta hai aur har sawal 1 mark ka mana gaya hai. Ye model <b>SIRF Paper-I (objective)</b> ka hai — Paper-II descriptive hai (Translation & Essay, 200 marks, 2 ghante) aur is model me nahi hai. Sections ke andar ka topic-bantwara (jaise Hindi me Vyakaran 20, Paryayvachi 10) hamara model-bantwara hai, board ka ghoshit nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare sawal ConvertFiles ne SSC JHT 2026 ke <b>official Paper-I pattern</b> (General Hindi 100, General English 100 sawal; kul 200 sawal, 200 ank, 120 minute; galat jawab par −0.25) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. Asal exam me har part ka alag 1-ghante ka timer hota hai; is practice test me poora test ek 120-minute timer par chalta hai aur har sawal 1 ank ka mana gaya hai. Ye model <b>SIRF Paper-I (objective)</b> ka hai — Paper-II descriptive hai (Translation & Essay, 200 ank, 2 ghante) aur is model me nahi hai. Sections ke andar ka topic-bantwara (jaise Hindi me Vyakaran 20, Paryayvachi 10) hamara model-bantwara hai, board ka ghoshit nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
+ },
+ {
+  "slug": "ssc-chsl-tier1-model-1",
+  "exam_slug": "ssc-chsl-2026",
+  "kind": "model",
+  "title_en": "SSC CHSL 2026 Tier-I — Model Paper (Sample Test)",
+  "title_hi": "SSC CHSL 2026 Tier-I — मॉडल Paper (Sample Test)",
+  "crumb_en": "SSC CHSL Tier-I",
+  "paper_en": "Model paper (sample test) on the official Tier-I pattern · English Language 25 · General Intelligence 25 · Quantitative Aptitude 25 · General Awareness 25 · 100 questions · 60 minutes",
+  "paper_hi": "Official Tier-I pattern par bana model paper (sample test) · English Language 25 · General Intelligence 25 · Quantitative Aptitude 25 · General Awareness 25 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": "0.5",
+  "data": "mock/ssc-chsl-tier1-model-1.json",
+  "sections": [
+   [
+    "English Language",
+    25
+   ],
+   [
+    "General Intelligence",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne SSC CHSL 2026 ke <b>official Tier-I pattern</b> (Notification F. No. HQ-C1102/5/2026-C-1, 7 September 2026: English 25, General Intelligence 25, Quantitative Aptitude 25, General Awareness 25 sawal; kul 100 sawal, 200 marks, 60 minute; galat jawab par −0.50) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Asal exam me har sawal 2 marks ka hota hai aur har part ka alag 15-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai aur har sawal 1 mark ka mana gaya hai, isliye practice score asal marks se alag hoga. <b>Tier-I sirf screening hai — final merit Tier-2 se banti hai.</b> Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare sawal ConvertFiles ne SSC CHSL 2026 ke <b>official Tier-I pattern</b> (Notification F. No. HQ-C1102/5/2026-C-1, 7 September 2026: English 25, General Intelligence 25, Quantitative Aptitude 25, General Awareness 25 sawal; kul 100 sawal, 200 ank, 60 minute; galat jawab par −0.50) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. Asal exam me har sawal 2 ank ka hota hai aur har part ka alag 15-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai aur har sawal 1 ank ka mana gaya hai, isliye practice score asal ankon se alag hoga. <b>Tier-I sirf screening hai — final merit Tier-2 se banti hai.</b> Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
+ },
+ {
+  "slug": "ibps-rrb-po-prelims-model-1",
+  "exam_slug": "ibps-rrb-po-prelims-result",
+  "kind": "model",
+  "title_en": "IBPS RRB PO Prelims 2026 — Model Paper (Sample Test)",
+  "title_hi": "IBPS RRB PO Prelims 2026 — मॉडल Paper (Sample Test)",
+  "crumb_en": "IBPS RRB PO Prelims 2026",
+  "paper_en": "Model paper (sample test) on the official CRP RRBs-XV Prelims pattern · Reasoning 40 · Quantitative Aptitude 40 · 80 questions · 80 marks · 45 minutes",
+  "paper_hi": "Official CRP RRBs-XV Prelims pattern par bana model paper (sample test) · Reasoning 40 · Quantitative Aptitude 40 · 80 सवाल · 80 अंक · 45 मिनट",
+  "minutes": 45,
+  "neg": "0.25",
+  "data": "mock/ibps-rrb-po-prelims-model-1.json",
+  "sections": [
+   [
+    "Reasoning",
+    40
+   ],
+   [
+    "Quantitative Aptitude",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne IBPS CRP RRBs-XV (Officer Scale-I, 4,256 posts) ke <b>official pattern</b> (Prelims: Reasoning 40 sawal/40 ank/25 minute + Quantitative Aptitude 40 sawal/40 ank/20 minute; kul 80 sawal, 80 ank, 45 minute; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Prelims sirf qualifying hai — iske ank final merit me nahi judte; dono tests me alag cut-off clear karna hota hai. (2) Har test ka apna alag timer hota hai — is practice test me kul 45 minute ka ek timer hai. (3) Asal exam me har sawal ke 5 options hote hain, model me 4. (4) Section ke andar ka topic bantwara hamara model bantwara hai — official notification section-wise topic split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne IBPS CRP RRBs-XV (Officer Scale-I, 4,256 posts) ke <b>official pattern</b> (Prelims: Reasoning 40 sawal/40 ank/25 minute + Quantitative Aptitude 40 sawal/40 ank/20 minute; kul 80 sawal, 80 ank, 45 minute; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Prelims sirf qualifying hai — iske ank final merit me nahi judte; dono tests me alag cut-off clear karna hota hai. (2) Har test ka apna alag timer hota hai — is practice test me kul 45 minute ka ek timer hai. (3) Asal exam me har sawal ke 5 options hote hain, model me 4. (4) Section ke andar ka topic bantwara hamara model bantwara hai — official notification section-wise topic split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ibps-rrb-clerk-prelims-model-1",
+  "exam_slug": "ibps-rrb-clerk-prelims",
+  "kind": "model",
+  "title_en": "IBPS RRB Clerk (Office Assistant) Prelims 2026 — Model Paper (Sample Test)",
+  "title_hi": "IBPS RRB Clerk (Office Assistant) Prelims 2026 — मॉडल Paper (Sample Test)",
+  "crumb_en": "IBPS RRB Clerk Prelims 2026",
+  "paper_en": "Model paper (sample test) on the official CRP RRBs-XV Prelims pattern · Reasoning 40 · Numerical Ability 40 · 80 questions · 80 marks · 45 minutes",
+  "paper_hi": "Official CRP RRBs-XV Prelims pattern par bana model paper (sample test) · Reasoning 40 · Numerical Ability 40 · 80 सवाल · 80 अंक · 45 मिनट",
+  "minutes": 45,
+  "neg": "0.25",
+  "data": "mock/ibps-rrb-clerk-prelims-model-1.json",
+  "sections": [
+   [
+    "Reasoning",
+    40
+   ],
+   [
+    "Numerical Ability",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne IBPS CRP RRBs-XV (Office Assistant / Multipurpose, 8,222 posts) ke <b>official pattern</b> (Prelims: Reasoning 40 sawal/40 ank/25 minute + Numerical Ability 40 sawal/40 ank/20 minute; kul 80 sawal, 80 ank, 45 minute; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Prelims sirf qualifying hai — iske ank final merit me nahi judte; final merit Mains ke ankon se banti hai aur is post par koi interview nahi hota. (2) Har test ka apna alag timer hota hai — is practice test me kul 45 minute ka ek timer hai. (3) Asal exam me har sawal ke 5 options hote hain, model me 4. (4) Section ke andar ka topic bantwara hamara model bantwara hai — official notification section-wise topic split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne IBPS CRP RRBs-XV (Office Assistant / Multipurpose, 8,222 posts) ke <b>official pattern</b> (Prelims: Reasoning 40 sawal/40 ank/25 minute + Numerical Ability 40 sawal/40 ank/20 minute; kul 80 sawal, 80 ank, 45 minute; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Prelims sirf qualifying hai — iske ank final merit me nahi judte; final merit Mains ke ankon se banti hai aur is post par koi interview nahi hota. (2) Har test ka apna alag timer hota hai — is practice test me kul 45 minute ka ek timer hai. (3) Asal exam me har sawal ke 5 options hote hain, model me 4. (4) Section ke andar ka topic bantwara hamara model bantwara hai — official notification section-wise topic split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ibps-so-mains-model-1",
+  "exam_slug": "ibps-so-mains-result",
+  "kind": "model",
+  "title_en": "IBPS SO Mains 2026 (IT Officer) — Model Paper (Sample Test)",
+  "title_hi": "IBPS SO Mains 2026 (IT Officer) — मॉडल Paper (Sample Test)",
+  "crumb_en": "IBPS SO Mains (IT Officer)",
+  "paper_en": "Model paper (sample test) on the official CRP SPL-XVI Mains pattern · Professional Knowledge (IT Officer) 60 · 60 questions · 60 marks · 45 minutes",
+  "paper_hi": "Official CRP SPL-XVI Mains pattern par bana model paper (sample test) · Professional Knowledge (IT Officer) 60 · 60 सवाल · 60 अंक · 45 मिनट",
+  "minutes": 45,
+  "neg": "0.25",
+  "data": "mock/ibps-so-mains-model-1.json",
+  "sections": [
+   [
+    "Professional Knowledge (IT Officer)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne IBPS CRP SPL-XVI (Specialist Officer) ke <b>official pattern</b> (Mains: Professional Knowledge, 60 objective questions, 60 marks, 45 minutes; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>IT Officer (Scale-I)</b> post ke liye hai — IT Officer is cycle ki sabse badi stream hai (376 posts). Agriculture Field Officer, Law Officer, HR/Personnel Officer aur Marketing Officer ke Professional Knowledge syllabus alag hain, aur Rajbhasha Adhikari ka Mains pattern poora alag hai (45 objective + 2 descriptive) — unke liye ye paper NAHI hai. (2) Mains merit-deciding stage hai (Mains + Interview). (3) Professional Knowledge ke andar ka topic bantwara hamara model bantwara hai — official notification topic-wise split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne IBPS CRP SPL-XVI (Specialist Officer) ke <b>official pattern</b> (Mains: Professional Knowledge, 60 objective questions, 60 marks, 45 minutes; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>IT Officer (Scale-I)</b> post ke liye hai — IT Officer is cycle ki sabse badi stream hai (376 posts). Agriculture Field Officer, Law Officer, HR/Personnel Officer aur Marketing Officer ke Professional Knowledge syllabus alag hain, aur Rajbhasha Adhikari ka Mains pattern poora alag hai (45 objective + 2 descriptive) — unke liye ye paper NAHI hai. (2) Mains merit-deciding stage hai (Mains + Interview). (3) Professional Knowledge ke andar ka topic bantwara hamara model bantwara hai — official notification topic-wise split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "sbi-clerk-mains-model-1",
+  "exam_slug": "sbi-clerk-mains-result",
+  "kind": "model",
+  "title_en": "SBI Clerk Mains 2026 — Model Paper (Sample Test)",
+  "title_hi": "SBI Clerk Mains 2026 — मॉडल Paper (Sample Test)",
+  "crumb_en": "SBI Clerk Mains 2026",
+  "paper_en": "Model paper (sample test) on the official SBI Clerk Mains pattern · General/Financial Awareness 50 · General English 40 · Quantitative Aptitude 50 · Reasoning Ability & Computer Aptitude 50 · 190 questions · 200 marks · 160 minutes",
+  "paper_hi": "Official SBI Clerk Mains pattern par bana model paper (sample test) · General/Financial Awareness 50 · General English 40 · Quantitative Aptitude 50 · Reasoning Ability & Computer Aptitude 50 · 190 सवाल · 200 अंक · 160 मिनट",
+  "minutes": 160,
+  "neg": "0.25",
+  "data": "mock/sbi-clerk-mains-model-1.json",
+  "sections": [
+   [
+    "General/Financial Awareness",
+    50
+   ],
+   [
+    "General English",
+    40
+   ],
+   [
+    "Quantitative Aptitude",
+    50
+   ],
+   [
+    "Reasoning Ability & Computer Aptitude",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) Clerk (Junior Associates, Advt. CRPD/CR/2026-27/17, 9,124 posts) ke <b>official pattern</b> (Mains: General/Financial Awareness 50 sawal/50 ank/35 minute + General English 40/40/35 minute + Quantitative Aptitude 50/50/45 minute + Reasoning Ability & Computer Aptitude 50 sawal/60 ank/45 minute; kul 190 sawal, 200 ank, 160 minute; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal paper 200 ank ka hai — Reasoning Ability & Computer Aptitude ke 50 sawal 60 ank ke hote hain (1.2 ank/sawal); is practice test ka engine har sawal par flat 1 mark deta hai, isliye practice kul 190 ank ka hoga. (2) Har section ka apna alag timer hota hai — is practice test me kul 160 minute ka ek timer hai. (3) Section ke andar ka topic bantwara hamara model bantwara hai — official notification andar ka split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) Clerk (Junior Associates, Advt. CRPD/CR/2026-27/17, 9,124 posts) ke <b>official pattern</b> (Mains: General/Financial Awareness 50 sawal/50 ank/35 minute + General English 40/40/35 minute + Quantitative Aptitude 50/50/45 minute + Reasoning Ability & Computer Aptitude 50 sawal/60 ank/45 minute; kul 190 sawal, 200 ank, 160 minute; galat jawab par us sawal ke ank ka one-fourth (1/4) negative) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal paper 200 ank ka hai — Reasoning Ability & Computer Aptitude ke 50 sawal 60 ank ke hote hain (1.2 ank/sawal); is practice test ka engine har sawal par flat 1 mark deta hai, isliye practice kul 190 ank ka hoga. (2) Har section ka apna alag timer hota hai — is practice test me kul 160 minute ka ek timer hai. (3) Section ke andar ka topic bantwara hamara model bantwara hai — official notification andar ka split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rrb-alp-cbt1-model-1",
+  "exam_slug": "rrb-alp-cbt1-result",
+  "kind": "model",
+  "title_en": "RRB ALP CBT-1 2026 — Model Paper (Sample Test)",
+  "title_hi": "RRB ALP CBT-1 2026 — मॉडल Paper (Sample Test)",
+  "crumb_en": "RRB ALP CBT-1 2026",
+  "paper_en": "Model paper (sample test) on the official CEN 01/2026 CBT-1 pattern · Mathematics 25 · Mental Ability 25 · General Science 25 · 75 questions · 75 marks · 60 minutes",
+  "paper_hi": "Official CEN 01/2026 CBT-1 pattern par bana model paper (sample test) · Mathematics 25 · Mental Ability 25 · General Science 25 · 75 सवाल · 75 अंक · 60 मिनट",
+  "minutes": 60,
+  "neg": "1/3",
+  "data": "mock/rrb-alp-cbt1-model-1.json",
+  "sections": [
+   [
+    "Mathematics",
+    25
+   ],
+   [
+    "Mental Ability",
+    25
+   ],
+   [
+    "General Science",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Board ke Centralised Employment Notice (CEN) 01/2026 (Assistant Loco Pilot, 14,627 posts) ke <b>official pattern</b> (CBT-1: 75 questions, 75 marks, 60 minutes; galat jawab par one-third (1/3) mark negative; subjects — Mathematics, Mental Ability, General Science) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) <b>CEN 01/2026 me General Awareness CBT-1 se hata diya gaya hai</b> — purane cycles ke 10 GA sawal is cycle me nahi hain, isliye is paper me GA ka ek bhi sawal nahi hai. (2) CEN subject-wise sawal-ginati nahi deta — 25/25/25 ka bantwara hamara model bantwara hai. (3) CBT-1 sirf screening hai — iske ank final merit me nahi judte (final merit CBT-2 Part A 50% + CBAT 50%). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Board ke Centralised Employment Notice (CEN) 01/2026 (Assistant Loco Pilot, 14,627 posts) ke <b>official pattern</b> (CBT-1: 75 questions, 75 marks, 60 minutes; galat jawab par one-third (1/3) mark negative; subjects — Mathematics, Mental Ability, General Science) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) <b>CEN 01/2026 me General Awareness CBT-1 se hata diya gaya hai</b> — purane cycles ke 10 GA sawal is cycle me nahi hain, isliye is paper me GA ka ek bhi sawal nahi hai. (2) CEN subject-wise sawal-ginati nahi deta — 25/25/25 ka bantwara hamara model bantwara hai. (3) CBT-1 sirf screening hai — iske ank final merit me nahi judte (final merit CBT-2 Part A 50% + CBAT 50%). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rrb-technician-model-1",
+  "exam_slug": "rrb-technician-result",
+  "kind": "model",
+  "title_en": "RRB Technician Grade III CBT 2026 — Model Paper (Sample Test)",
+  "title_hi": "RRB Technician Grade III CBT 2026 — मॉडल Paper (Sample Test)",
+  "crumb_en": "RRB Technician Grade III CBT 2026",
+  "paper_en": "Model paper (sample test) on the official CEN 02/2026 Grade III pattern · Mathematics 25 · General Intelligence & Reasoning 25 · General Science 40 · General Awareness 10 · 100 questions · 100 marks · 90 minutes",
+  "paper_hi": "Official CEN 02/2026 Grade III pattern par bana model paper (sample test) · Mathematics 25 · General Intelligence & Reasoning 25 · General Science 40 · General Awareness 10 · 100 सवाल · 100 अंक · 90 मिनट",
+  "minutes": 90,
+  "neg": "1/3",
+  "data": "mock/rrb-technician-model-1.json",
+  "sections": [
+   [
+    "Mathematics",
+    25
+   ],
+   [
+    "General Intelligence & Reasoning",
+    25
+   ],
+   [
+    "General Science",
+    40
+   ],
+   [
+    "General Awareness",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Board ke Centralised Employment Notice (CEN) 02/2026 (Technician Categories, 7,325 posts) ke <b>official pattern</b> (Technician Grade III CBT: Mathematics 25 + General Intelligence & Reasoning 25 + General Science 40 + General Awareness 10 = 100 questions, 100 marks, 90 minutes; galat jawab par one-third (1/3) mark negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Technician Grade III (7,002 posts)</b> ke liye hai — Technician Grade I Signal (323 posts) ka CBT alag pattern par hota hai (usme Computers aur Basic Science & Engineering hote hain) aur is paper me cover nahi hai. (2) Section ke andar ka topic bantwara hamara model bantwara hai — official notification andar ka split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Board ke Centralised Employment Notice (CEN) 02/2026 (Technician Categories, 7,325 posts) ke <b>official pattern</b> (Technician Grade III CBT: Mathematics 25 + General Intelligence & Reasoning 25 + General Science 40 + General Awareness 10 = 100 questions, 100 marks, 90 minutes; galat jawab par one-third (1/3) mark negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Technician Grade III (7,002 posts)</b> ke liye hai — Technician Grade I Signal (323 posts) ka CBT alag pattern par hota hai (usme Computers aur Basic Science & Engineering hote hain) aur is paper me cover nahi hai. (2) Section ke andar ka topic bantwara hamara model bantwara hai — official notification andar ka split nahi deta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "icg-cgept-stage1-model-1",
+  "exam_slug": "icg-cgept-stage1-result",
+  "kind": "model",
+  "title_en": "Indian Coast Guard CGEPT Stage-I 2026 (Navik GD) — Model Paper (Sample Test)",
+  "title_hi": "Indian Coast Guard CGEPT Stage-I 2026 (Navik GD) — मॉडल Paper (Sample Test)",
+  "crumb_en": "ICG CGEPT Stage-I (Navik GD)",
+  "paper_en": "Model paper (sample test) on the official CGEPT 01/2027 & 02/2027 Stage-I pattern · Section I 60 · Section II 50 · 110 questions · 110 marks · 75 minutes · No negative marking",
+  "paper_hi": "Official CGEPT 01/2027 & 02/2027 Stage-I pattern par bana model paper (sample test) · Section I 60 · Section II 50 · 110 सवाल · 110 अंक · 75 मिनट · कोई negative marking नहीं",
+  "minutes": 75,
+  "neg": "0",
+  "data": "mock/icg-cgept-stage1-model-1.json",
+  "sections": [
+   [
+    "Section I – Mathematics",
+    20
+   ],
+   [
+    "Section I – Science",
+    10
+   ],
+   [
+    "Section I – English",
+    15
+   ],
+   [
+    "Section I – Reasoning",
+    10
+   ],
+   [
+    "Section I – General Knowledge",
+    5
+   ],
+   [
+    "Section II – Mathematics",
+    25
+   ],
+   [
+    "Section II – Physics",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Indian Coast Guard CGEPT 01/2027 & 02/2027 (365 posts) ke <b>official pattern</b> (Stage-I Computer Based Exam, Navik GD: Section I — Mathematics 20 + Science 10 + English 15 + Reasoning 10 + General Knowledge 5 = 60 sawal/60 ank/45 minute, Class 10 level; Section II — Mathematics 25 + Physics 25 = 50 sawal/50 ank/30 minute, Class 11–12 level; kul 110 sawal, 110 ank, 75 minute; <b>koi negative marking nahi</b>; dono sections alag-alag pass karne hote hain) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Navik (General Duty)</b> ke full Stage-I ke liye hai — Navik (Domestic Branch) sirf Section I deta hai aur Yantrik Section I ke saath apna technical section deta hai, unke liye ye paper poora nahi hai. (2) Section I/II ke andar ka topic bantwara hamara model bantwara hai — official notification andar ka split nahi deta. (3) Stage-I ke baad Stage-II (Physical Fitness Test & Adaptability Test), Stage-III (Document Verification & Final Medicals) aur Stage-IV (Final Training Enrollment) hote hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Indian Coast Guard CGEPT 01/2027 & 02/2027 (365 posts) ke <b>official pattern</b> (Stage-I Computer Based Exam, Navik GD: Section I — Mathematics 20 + Science 10 + English 15 + Reasoning 10 + General Knowledge 5 = 60 sawal/60 ank/45 minute, Class 10 level; Section II — Mathematics 25 + Physics 25 = 50 sawal/50 ank/30 minute, Class 11–12 level; kul 110 sawal, 110 ank, 75 minute; <b>koi negative marking nahi</b>; dono sections alag-alag pass karne hote hain) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Navik (General Duty)</b> ke full Stage-I ke liye hai — Navik (Domestic Branch) sirf Section I deta hai aur Yantrik Section I ke saath apna technical section deta hai, unke liye ye paper poora nahi hai. (2) Section I/II ke andar ka topic bantwara hamara model bantwara hai — official notification andar ka split nahi deta. (3) Stage-I ke baad Stage-II (Physical Fitness Test & Adaptability Test), Stage-III (Document Verification & Final Medicals) aur Stage-IV (Final Training Enrollment) hote hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rpsc-ras-prelims-model-1",
+  "exam_slug": "rpsc-ras-prelims-2026",
+  "kind": "model",
+  "title_en": "RPSC RAS Prelims — Model Paper (Sample Test)",
+  "title_hi": "RPSC RAS Prelims — मॉडल Paper (Sample Test)",
+  "crumb_en": "RPSC RAS Prelims",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · General Knowledge & General Science · Rajasthan History, Art & Culture 28 · Indian History 12 · Geography 24 · Constitution & Polity 18 · Rajasthan Polity & Administration 10 · Economy 16 · Science & Technology 14 · Reasoning & Mental Ability 18 · Current Affairs 10 · 150 questions · 180 minutes",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · General Knowledge aur General Science · Rajasthan History, Art & Culture 28 · Indian History 12 · Geography 24 · Constitution & Polity 18 · Rajasthan Polity & Administration 10 · Economy 16 · Science & Technology 14 · Reasoning & Mental Ability 18 · Current Affairs 10 · 150 सवाल · 180 मिनट",
+  "minutes": 180,
+  "neg": "1/3",
+  "data": "mock/rpsc-ras-prelims-model-1.json",
+  "sections": [
+   [
+    "Rajasthan History, Art & Culture",
+    28
+   ],
+   [
+    "Indian History",
+    12
+   ],
+   [
+    "Geography",
+    24
+   ],
+   [
+    "Indian Constitution & Polity",
+    18
+   ],
+   [
+    "Rajasthan Polity & Administration",
+    10
+   ],
+   [
+    "Economy",
+    16
+   ],
+   [
+    "Science & Technology",
+    14
+   ],
+   [
+    "Reasoning & Mental Ability",
+    18
+   ],
+   [
+    "Current Affairs",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RPSC RAS Prelims ke <b>official pattern</b> (Advt. No. 02/Exam/RAS&RTS/RPSC/EP-I/2026-27 dated 27 May 2026 aur RPSC Scheme & Syllabus dated 09-01-2026: ek hi paper 'General Knowledge & General Science', kul 150 sawal, 200 ank, 3 ghante; galat jawab par us sawal ke ankon ka 1/3 negative; Prelims sirf screening hai, iske ank final merit me nahi gine jate) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Board subject-wise sawal-ginati fix nahi karta, isliye is paper ka section bantwara <b>model ka apna bantwara</b> hai. Asal exam me har sawal lagbhag 1.33 ank ka hota hai; is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par 1/3 negative lagta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "नोट: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RPSC RAS Prelims ke <b>official pattern</b> (Advt. No. 02/Exam/RAS&RTS/RPSC/EP-I/2026-27, दिनांक 27 May 2026 aur RPSC Scheme & Syllabus, दिनांक 09-01-2026: ek hi paper 'General Knowledge & General Science', kul 150 sawal, 200 ank, 3 ghante; galat jawab par us sawal ke ankon ka 1/3 negative; Prelims sirf screening hai, iske ank final merit me nahi gine jate) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Board subject-wise sawal-ginati fix nahi karta, isliye is paper ka section bantwara <b>model ka apna bantwara</b> hai. Asal exam me har sawal lagbhag 1.33 ank ka hota hai; is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par 1/3 negative lagta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rvunl-junior-assistant-model-1",
+  "exam_slug": "rvunl-junior-assistant-2026",
+  "kind": "model",
+  "title_en": "RVUNL Junior Assistant / Commercial Assistant-II (Pre-Exam) — Model Paper 1 (Sample Test)",
+  "title_hi": "RVUNL Junior Assistant / Commercial Assistant-II (Pre-Exam) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "RVUNL Junior Assistant Pre-Exam",
+  "paper_en": "Model paper 1 (sample test) on the official Pre-Exam pattern (Scheme of Pre-Examination, 6 Nov 2026) · Reasoning 10 · GK Rajasthan 23 · GK World, India & Everyday Science 7 · Hindi 10 · English 10 · Mathematics 10 · 70 questions · 60 minutes · no negative marking",
+  "paper_hi": "Official Pre-Exam pattern (Scheme of Pre-Examination, 6 Nov 2026) par bana model paper 1 (sample test) · Reasoning 10 · GK Rajasthan 23 · GK World, India aur Everyday Science 7 · Hindi 10 · English 10 · Mathematics 10 · 70 सवाल · 60 मिनट · कोई negative marking नहीं",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/rvunl-junior-assistant-model-1.json",
+  "sections": [
+   [
+    "Reasoning & Mental Ability",
+    10
+   ],
+   [
+    "General Knowledge — Rajasthan",
+    23
+   ],
+   [
+    "General Knowledge — World, India & Everyday Science",
+    7
+   ],
+   [
+    "Hindi General",
+    10
+   ],
+   [
+    "English General",
+    10
+   ],
+   [
+    "Mathematics",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RVUNL Junior Assistant / Commercial Assistant-II ke <b>official Pre-Exam pattern</b> (Scheme of Pre-Examination, Advt. No. RVUN/Rectt.-2026-27/03, dated 6 Nov 2026: kul 70 sawal, 100 marks, 60 minute, koi negative marking nahi) ke hisaab se khud banaye hain. Ye board ke asal sawal <b>NAHI</b> hain. Asal marking: Reasoning, Hindi, English aur Mathematics ke sawal 1-1 mark ke, dono GK tests ke sawal 2-2 marks ke (Rajasthan GK 23×2=46, World/India GK 7×2=14) — is practice test me engine har sawal ko 1 mark ginata hai, isliye score asal marks se alag dikhega. Asal paper omnibus hota hai (koi section nahi banta) aur har sawal ke 5 options hote hain; yahan section sirf practice ke liye dikhaye gaye hain aur 4 options diye gaye hain. Pre-Exam sirf screening ke liye hai — iske marks final merit me nahi ginte (Main Exam 40% + Type Writing Test 60%). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RVUNL Junior Assistant / Commercial Assistant-II ke <b>official Pre-Exam pattern</b> (Scheme of Pre-Examination, Advt. No. RVUN/Rectt.-2026-27/03, 6 Nov 2026: kul 70 सवाल, 100 marks, 60 मिनट, कोई negative marking नहीं) ke hisaab se khud banaye hain. Ye board ke asal sawal <b>NAHI</b> hain. Asal marking: Reasoning, Hindi, English aur Mathematics ke sawal 1-1 mark ke, dono GK tests ke sawal 2-2 marks ke (Rajasthan GK 23×2=46, World/India GK 7×2=14) — is practice test me engine har sawal ko 1 mark ginata hai, isliye score asal marks se alag dikhega. Asal paper omnibus hota hai (koi section nahi banta) aur har sawal ke 5 options hote hain; yahan section sirf practice ke liye dikhaye gaye hain aur 4 options diye gaye hain. Pre-Exam sirf screening ke liye hai — iske marks final merit me nahi ginte (Main Exam 40% + Type Writing Test 60%). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "hprca-panchayat-secretary-model-1",
+  "exam_slug": "hprca-panchayat-secretary-2026",
+  "kind": "model",
+  "title_en": "HPRCA Panchayat Secretary — Model Paper (Sample Test)",
+  "title_hi": "HPRCA Panchayat Secretary — मॉडल Paper (Sample Test)",
+  "crumb_en": "HPRCA Panchayat Secretary",
+  "paper_en": "Model paper (sample test) on the official pattern · 120 questions · 120 marks · 90 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 120 सवाल · 120 अंक · 90 मिनट · कोई negative marking नहीं",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/hprca-panchayat-secretary-model-1.json",
+  "sections": [
+   [
+    "Panchayati Raj & Rural Development",
+    20
+   ],
+   [
+    "Indian Polity & Constitution",
+    10
+   ],
+   [
+    "History",
+    8
+   ],
+   [
+    "Geography",
+    8
+   ],
+   [
+    "Economics",
+    7
+   ],
+   [
+    "Mathematics",
+    10
+   ],
+   [
+    "General Science",
+    8
+   ],
+   [
+    "English Language",
+    10
+   ],
+   [
+    "Hindi Language",
+    10
+   ],
+   [
+    "Computer Knowledge",
+    4
+   ],
+   [
+    "Himachal Pradesh GK & Current Affairs",
+    10
+   ],
+   [
+    "Everyday Science",
+    5
+   ],
+   [
+    "Logical Reasoning",
+    6
+   ],
+   [
+    "Social Science",
+    4
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Panchayat Secretary (Advt 04/2026, Post Code 26005) ke <b>official pattern</b> ke hisaab se khud banaye hain: ek hi paper, 120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b> (notice me negative marking ka zikr nahi hai). Official notice me Part I (85) aur Part II (35) ka bantwara diya hai, lekin Part I ke andar subject-wise bantwara diya hi nahi gaya hai, isliye is paper ka subject-bantwara — Panchayati Raj & Rural Development 20, Polity 10, History 8, Geography 8, Economics 7, Mathematics 10, General Science 8, English 10, Hindi 10, Computer Knowledge 4, HP GK & Current Affairs 10, Everyday Science 5, Logical Reasoning 6, Social Science 4 — <b>ConvertFiles ka apna model-bantwara hai</b>, board ka ghoshit bantwara nahi. Typing test (30 wpm English / 25 wpm Hindi) mandatory hai lekin sirf qualifying hai — merit sirf written test se banti hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Panchayat Secretary (Advt 04/2026, Post Code 26005) ke <b>official pattern</b> ke hisaab se khud banaye hain: ek hi paper, 120 MCQ, 120 ank, 90 minute, <b>koi negative marking nahi</b>. Official notice me Part I (85) aur Part II (35) ka bantwara diya hai, lekin Part I ke andar subject-wise bantwara nahi diya gaya, isliye is paper ka subject-bantwara <b>ConvertFiles ka apna model-bantwara hai</b>, board ka ghoshit bantwara nahi. Typing test (30 wpm English / 25 wpm Hindi) mandatory hai lekin sirf qualifying hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — test sirf practice ke liye hai."
+ },
+ {
+  "slug": "kpsc-acao-model-1",
+  "exam_slug": "kpsc-assistant-controller-audit-officer-2026",
+  "kind": "model",
+  "title_en": "KPSC Assistant Controller & Audit Officer — Model Paper (Sample Test)",
+  "title_hi": "KPSC Assistant Controller & Audit Officer — मॉडल Paper (Sample Test)",
+  "crumb_en": "KPSC Assistant Controller & Audit Officer",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-1 General Studies 100 questions · Paper-2 Commerce & Management 100 questions · 200 questions · 450 marks · 240 minutes (2 hours per paper) · No negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-1 General Studies 100 सवाल · Paper-2 Commerce & Management 100 सवाल · 200 सवाल · 450 अंक · 240 मिनट (प्रति paper 2 घंटे) · Negative marking nahi",
+  "minutes": 240,
+  "neg": "0",
+  "data": "mock/kpsc-acao-model-1.json",
+  "sections": [
+   [
+    "Paper-1: General Studies",
+    100
+   ],
+   [
+    "Paper-2: Commerce & Management",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — board ke asal sawal NAHI hain; saare questions ConvertFiles ne official pattern par banaye hain. Asal Prelims me Paper-1 General Studies 100 questions × 1.5 marks = 150 marks aur Paper-2 Commerce & Management 100 questions × 3 marks = 300 marks hote hain (kul 450 marks, har paper 2 ghante); official 2020 question booklets me koi negative marking nahi di gayi hai. Is test me engine har sawal ko 1 mark deta hai, isliye yahan score sirf practice ke liye hai. Dono papers cover hain — Paper-1 (src 1–100) aur Paper-2 (src 101–200). Section-wise bantwara model bantwara hai — official notification me paper-wise section ginati nahi di gayi.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — board ke asal sawal NAHI hain; saare questions ConvertFiles ne official pattern par banaye hain. Asal Prelims me Paper-1 General Studies 100 सवाल × 1.5 अंक = 150 अंक aur Paper-2 Commerce & Management 100 सवाल × 3 अंक = 300 अंक hote hain (kul 450 अंक, har paper 2 घंटे); official 2020 question booklets me koi negative marking nahi di gayi hai. Is test me engine har sawal ko 1 mark deta hai, isliye yahan score sirf practice ke liye hai. Dono papers cover hain — Paper-1 (src 1–100) aur Paper-2 (src 101–200). Section-wise bantwara model bantwara hai — official notification me paper-wise section ginati nahi di gayi."
+ },
+ {
+  "slug": "rrc-ncr-scouts-guides-model-1",
+  "exam_slug": "rrc-ncr-scouts-guides-quota-2026",
+  "kind": "model",
+  "title_en": "RRC NCR Scouts & Guides Quota — Model Paper (Sample Test)",
+  "title_hi": "RRC NCR Scouts & Guides Quota — मॉडल Paper (Sample Test)",
+  "crumb_en": "RRC NCR Scouts & Guides Quota",
+  "paper_en": "Model paper (sample test) on the official pattern · Scouting & Guiding 28 · General Knowledge 12 · 40 questions · 60 minutes · Negative marking 1/3 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Scouting & Guiding 28 · General Knowledge 12 · 40 सवाल · 60 मिनट · गलत उत्तर पर 1/3 negative marking",
+  "minutes": 60,
+  "neg": "1/3",
+  "data": "mock/rrc-ncr-scouts-guides-model-1.json",
+  "sections": [
+   [
+    "Scouting & Guiding",
+    28
+   ],
+   [
+    "General Knowledge",
+    12
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Cell, North Central Railway (RRC NCR) ki Scouts & Guides Quota bharti (Employment Notice No. S&GQ/03/2026, dated 1 December 2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: written test me <b>40 objective questions (40 ank)</b>, 60 minute, galat objective jawab par <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise aadi, plus General Knowledge. <b>Ye model paper sirf 40 objective questions cover karta hai.</b> Asal written test me ek <b>essay (20 ank)</b> bhi hota hai aur <b>certificates ke 40 ank</b> alag se milte hain (kul 100 ank) — essay aur certificate marks is practice test me shamil NAHI hain. Section bantwara (Scouting & Guiding 28 · General Knowledge 12) hamara <b>model bantwara</b> hai — notice sirf kul 40 objective sawal, 60 minute aur 1/3 negative fix karta hai. Level-2 aur Level-1 ke exams alag hote hain; is paper ke sawal dono levels ke common syllabus par hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai.",
+  "note_hi": "नोट: यह एक <b>मॉडल Paper (Sample Test)</b> है — इसके सारे सवाल ConvertFiles ने Railway Recruitment Cell, North Central Railway (RRC NCR) की Scouts & Guides Quota भर्ती (Employment Notice No. S&GQ/03/2026, दिनांक 1 दिसंबर 2026) के <b>official pattern</b> के हिसाब से खुद बनाए हैं: written test में <b>40 objective questions (40 अंक)</b>, 60 मिनट, गलत objective जवाब पर <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise आदि, plus General Knowledge। <b>यह model paper सिर्फ 40 objective questions cover करता है।</b> असल written test में एक <b>essay (20 अंक)</b> भी होता है और <b>certificates के 40 अंक</b> अलग से मिलते हैं (कुल 100 अंक) — essay और certificate marks इस practice test में शामिल नहीं हैं। Section बंटवारा (Scouting & Guiding 28 · General Knowledge 12) हमारा <b>model बंटवारा</b> है — notice सिर्फ कुल 40 objective सवाल, 60 मिनट और 1/3 negative fix करता है। Level-2 और Level-1 के exams अलग होते हैं; इस paper के सवाल दोनों levels के common syllabus पर हैं। ये board के असल (previous-year) सवाल <b>नहीं</b> हैं। Test सिर्फ practice / preparation के लिए है।"
  }
 ]

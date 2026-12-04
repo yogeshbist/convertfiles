@@ -828,6 +828,8 @@ body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-ev
 @keyframes amb-twinkle{from{opacity:.4}to{opacity:1}}
 @keyframes amb-pulse{from{opacity:.55}to{opacity:1}}
 @keyframes amb-sweep{from{transform:translateX(-38%)}to{transform:translateX(38%)}}
+@keyframes amb-float{from{transform:translate(0,0)}to{transform:translate(-1.2%,1.6%)}}
+@keyframes amb-shoot{0%{background-position:-320px -80px,120px 60px,30px 150px}12%,100%{background-position:calc(100% + 320px) 62%,120px 60px,30px 150px}}
 
 /* 1 — Aurora Flow: deep indigo, drifting aurora blobs, glassy surfaces */
 [data-theme="aurora"]{color-scheme:dark;
@@ -992,7 +994,9 @@ body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-ev
   background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);
   animation:amb-pulse 8s ease-in-out infinite alternate}
 
-/* 10 — Starfield: deep space navy, twinkling stars over soft nebulae */
+/* 10 — Starfield: deep space navy, twinkling stars over soft nebulae,
+   with ringed planets drifting slowly and a meteor every ~11s
+   (Yogesh, 4 Dec 2026). Planets are pure CSS gradients — no images. */
 [data-theme="starfield"]{color-scheme:dark;
   --bg:#060A1D; --surface:#0C1229; --surface-2:#121A3A; --surface-3:#1A2450;
   --ink:#EEF1FF; --ink-2:#D3D9F7; --muted:#9AA5D6;
@@ -1005,11 +1009,19 @@ body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-ev
   background-size:260px 260px,180px 180px;background-position:10px 20px,70px 90px;
   animation:amb-drift 26s ease-in-out infinite alternate}
 [data-theme="starfield"] body::after{
-  background-image:radial-gradient(circle,rgba(255,255,255,.9) 1.3px,transparent 2px),radial-gradient(circle,rgba(240,171,252,.65) .9px,transparent 1.6px);
-  background-size:340px 340px,220px 220px;background-position:120px 60px,30px 150px;
-  animation:amb-twinkle 5s ease-in-out infinite alternate}
+  background-image:linear-gradient(115deg,transparent 0 42%,rgba(255,255,255,.9) 50%,transparent 58%),radial-gradient(circle,rgba(255,255,255,.9) 1.3px,transparent 2px),radial-gradient(circle,rgba(240,171,252,.65) .9px,transparent 1.6px);
+  background-size:300px 300px,340px 340px,220px 220px;background-position:-320px -80px,120px 60px,30px 150px;
+  background-repeat:no-repeat,repeat,repeat;
+  animation:amb-twinkle 5s ease-in-out infinite alternate,amb-shoot 11s linear infinite}
 [data-theme="starfield"] main::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;
-  background:radial-gradient(44% 36% at 82% 12%,rgba(124,58,237,.16),transparent 70%),radial-gradient(40% 32% at 10% 86%,rgba(14,165,233,.12),transparent 70%)}
+  background:
+  radial-gradient(96px 26px at 84% 14%,transparent 46px,rgba(199,210,254,.55) 50px,rgba(165,180,252,.22) 58px,transparent 64px),
+  radial-gradient(circle at 84% 14%,#E0E7FF 0 14px,#A5B4FC 15px 24px,#7C3AED 25px 34px,#312E81 35px 40px,transparent 41px),
+  radial-gradient(circle at 84% 14%,rgba(167,139,250,.28),transparent 90px),
+  radial-gradient(circle at 9% 84%,#ECFEFF 0 8px,#67E8F9 9px 15px,#0284C7 16px 22px,#0C4A6E 23px 27px,transparent 28px),
+  radial-gradient(circle at 16% 18%,#DDD6FE 0 4px,#8B5CF6 5px 7px,transparent 8px),
+  radial-gradient(44% 36% at 82% 12%,rgba(124,58,237,.16),transparent 70%),radial-gradient(40% 32% at 10% 86%,rgba(14,165,233,.12),transparent 70%);
+  animation:amb-float 34s ease-in-out infinite alternate}
 
 /* (The old light-theme touch-ups that lived here are gone: since the
    18 Nov 2026 theme-follow pass, .status-chip.result, .stag.await,

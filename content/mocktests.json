@@ -786,6 +786,38 @@
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne OSSSC Ophthalmic Officer (Advertisement IIE-103/2026) ki <b>official examination scheme</b> ke hisaab se khud banaye hain: ek paper, 100 questions, 100 marks, 2 ghante (Ophthalmic Subjects 60 · Practical Skills 25 · Arithmetic (HSC standard) 10 · English (HSC standard) 5), galat jawab par 0.25 negative. Minimum qualifying marks: 30% (SC/ST/PwD/ESM/Sportsperson) aur 35% (anya). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "osssc-ophthalmic-model-2",
+  "exam_slug": "osssc-ophthalmic-officer",
+  "kind": "model",
+  "title_en": "OSSSC Ophthalmic Officer — Model Paper 2 (Sample Test)",
+  "title_hi": "OSSSC Ophthalmic Officer — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "OSSSC Ophthalmic Officer",
+  "paper_en": "Model paper 2 (sample test) on the official written-test pattern · Ophthalmic Subjects (COA/COSA) 60 · Practical Skills 25 · Arithmetic 10 · English 5 · 100 questions · 120 minutes",
+  "paper_hi": "Official written-test pattern par bana model paper 2 (sample test) · Ophthalmic Subjects (COA/COSA) 60 · Practical Skills 25 · Arithmetic 10 · English 5 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/osssc-ophthalmic-model-2.json",
+  "sections": [
+   [
+    "Ophthalmic Subjects (COA/COSA)",
+    60
+   ],
+   [
+    "Practical Skills",
+    25
+   ],
+   [
+    "Arithmetic",
+    10
+   ],
+   [
+    "English",
+    5
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne OSSSC Ophthalmic Officer (Advertisement IIE-103/2026) ki <b>official examination scheme</b> ke hisaab se khud banaye hain: ek paper, 100 questions, 100 marks, 2 ghante (Ophthalmic Subjects 60 · Practical Skills 25 · Arithmetic (HSC standard) 10 · English (HSC standard) 5), galat jawab par 0.25 negative. Minimum qualifying marks: 30% (SC/ST/PwD/ESM/Sportsperson) aur 35% (anya). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "bihar-vidhan-sabha-jsa-model-1",
   "exam_slug": "bihar-vidhan-sabha-jsa-2026",
   "kind": "model",
@@ -812,6 +844,34 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Bihar Vidhan Sabha Junior Secretariat Assistant (Advt. No. 01/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies 50 · General Science & Maths 20 · Mental Ability & Logical Reasoning 30 — kul 100 questions, 2 ghante. Asal exam me har sawal <b>4 marks</b> ka hota hai (kul 400 marks) aur galat jawab par <b>−1</b> katta hai — yani sawal ke marks ka 1/4; is practice test me har sawal 1 mark ka mana gaya hai aur negative 1/4 rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bihar-vidhan-sabha-jsa-model-2",
+  "exam_slug": "bihar-vidhan-sabha-jsa-2026",
+  "kind": "model",
+  "title_en": "Bihar Vidhan Sabha Junior Secretariat Assistant — Model Paper 2 (Sample Test)",
+  "title_hi": "Bihar Vidhan Sabha Junior Secretariat Assistant — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Bihar Vidhan Sabha JSA",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · General Studies 50 · General Science & Maths 20 · Mental Ability & Logical Reasoning 30 · 100 questions · 400 marks · 120 minutes",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · General Studies 50 · General Science & Maths 20 · Mental Ability & Logical Reasoning 30 · 100 सवाल · 400 अंक · 120 मिनट",
+  "minutes": 120,
+  "neg": "1/4",
+  "data": "mock/bihar-vidhan-sabha-jsa-model-2.json",
+  "sections": [
+   [
+    "General Studies",
+    50
+   ],
+   [
+    "General Science and Mathematics",
+    20
+   ],
+   [
+    "Mental Ability and Logical Reasoning",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Bihar Vidhan Sabha Junior Secretariat Assistant (Advt. No. 01/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies 50 · General Science & Maths 20 · Mental Ability & Logical Reasoning 30 — kul 100 questions, 2 ghante. Asal exam me har sawal <b>4 marks</b> ka hota hai (kul 400 marks) aur galat jawab par <b>−1</b> katta hai — yani sawal ke marks ka 1/4; is practice test me har sawal 1 mark ka mana gaya hai aur negative 1/4 rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "appsc-aee-model-1",
@@ -860,6 +920,54 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Executive Engineer (Notification 27/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model <b>sirf Paper-1 (General Studies & Mental Ability)</b> ka hai, jo sabhi branches ke liye common hai — 150 questions, 150 marks, 150 minute, galat jawab par 1/3 negative. Paper-2 aur Paper-3 branch-specific hain (Civil, Mechanical, Electrical aadi), unpar ye model lagu nahi hota. Paper-1 ke andar ka subject-bantwara (History 20 · Geography 18 · Polity 20 · Economy 15 · Science & Technology 15 · Environment & Disaster Management 10 · Andhra Pradesh Special 22 · Mental Ability 30) <b>model ka apna bantwara</b> hai — notification sirf paper-wise kul ginati deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-aee-model-2",
+  "exam_slug": "appsc-aee-recruitment",
+  "kind": "model",
+  "title_en": "APPSC Assistant Executive Engineer Paper-1 — Model Paper 2 (Sample Test)",
+  "title_hi": "APPSC Assistant Executive Engineer Paper-1 — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "APPSC AEE Paper-1",
+  "paper_en": "Model paper 2 (sample test) on the official Paper-1 pattern (General Studies & Mental Ability — sabhi branches ke liye common) · 150 questions · 150 marks · 150 minutes",
+  "paper_hi": "Official Paper-1 pattern (General Studies & Mental Ability — सभी branches के लिए common) par bana model paper 2 (sample test) · 150 सवाल · 150 अंक · 150 मिनट",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/appsc-aee-model-2.json",
+  "sections": [
+   [
+    "General Studies — History",
+    20
+   ],
+   [
+    "General Studies — Geography",
+    18
+   ],
+   [
+    "General Studies — Polity",
+    20
+   ],
+   [
+    "General Studies — Economy",
+    15
+   ],
+   [
+    "General Studies — Science & Technology",
+    15
+   ],
+   [
+    "General Studies — Environment & Disaster Management",
+    10
+   ],
+   [
+    "General Studies — Andhra Pradesh",
+    22
+   ],
+   [
+    "Mental Ability",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Executive Engineer (Notification 27/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model <b>sirf Paper-1 (General Studies & Mental Ability)</b> ka hai, jo sabhi branches ke liye common hai — 150 questions, 150 marks, 150 minute, galat jawab par 1/3 negative. Paper-2 aur Paper-3 branch-specific hain (Civil, Mechanical, Electrical aadi), unpar ye model lagu nahi hota. Paper-1 ke andar ka subject-bantwara (History 20 · Geography 18 · Polity 20 · Economy 15 · Science & Technology 15 · Environment & Disaster Management 10 · Andhra Pradesh Special 22 · Mental Ability 30) <b>model ka apna bantwara</b> hai — notification sirf paper-wise kul ginati deta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "jkssb-je-mech-model-1",
@@ -1064,6 +1172,46 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Radiographer (Job Trainee) screening test ke <b>official pattern</b> (120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Official notice me subject-wise bantwara diya hi nahi gaya hai, isliye is model ka subject-bantwara (Radiography & Imaging Technology 60 · General Knowledge 15 · Himachal Pradesh GK 15 · English 10 · Hindi 10 · Mathematics & Reasoning 10) <b>model ka apna bantwara</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "hprca-radiographer-model-2",
+  "exam_slug": "hprca-radiographer",
+  "kind": "model",
+  "title_en": "HPRCA Radiographer (Job Trainee) — Model Paper 2 (Sample Test)",
+  "title_hi": "HPRCA Radiographer (Job Trainee) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "HPRCA Radiographer",
+  "paper_en": "Model paper 2 (sample test) on the official screening-test pattern · 120 questions · 120 marks · 90 minutes · No negative marking",
+  "paper_hi": "Official screening-test pattern par bana model paper 2 (sample test) · 120 सवाल · 120 अंक · 90 मिनट · कोई negative marking नहीं",
+  "minutes": 90,
+  "neg": 0,
+  "data": "mock/hprca-radiographer-model-2.json",
+  "sections": [
+   [
+    "Radiography & Imaging Technology",
+    60
+   ],
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "Himachal Pradesh GK",
+    15
+   ],
+   [
+    "English Language",
+    10
+   ],
+   [
+    "Hindi Language",
+    10
+   ],
+   [
+    "Mathematics & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Radiographer (Job Trainee) screening test ke <b>official pattern</b> (120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Official notice me subject-wise bantwara diya hi nahi gaya hai, isliye is model ka subject-bantwara (Radiography & Imaging Technology 60 · General Knowledge 15 · Himachal Pradesh GK 15 · English 10 · Hindi 10 · Mathematics & Reasoning 10) <b>model ka apna bantwara</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "cg-police-fighter-model-1",
@@ -1411,6 +1559,43 @@
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Odisha Livelihoods Mission (OLM) bharti ke <b>official CBT pattern</b> (kul 100 MCQ, 100 marks, 90 minute, English only; galat jawab par −0.33, bina jawab par koi katauti nahi; common syllabus — Logical Reasoning, Quantitative Abilities, General Knowledge, General English — ke saath post ka domain-specific syllabus) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Official pattern section-wise sawal bantwara publish nahi karta — is test ka 20×5 bantwara (har section 20 sawal) model ka apna hai. (2) 57 alag posts ke domain syllabus alag-alag hain; is paper ka Domain section sabse bade vacancy cluster — <b>Block Manager (453) + Block Mission Manager (174)</b> — ke Rural Development / DAY-NRLM / SHG syllabus par hai. Common 80 sawal sabhi posts ke liye lagu hain, lekin Block Accountant cum MIS jaise vishesh posts ke domain hisse ko ye paper cover nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "olm-odisha-model-2",
+  "exam_slug": "olm-odisha-recruitment-2026",
+  "kind": "model",
+  "title_en": "OLM Odisha — Model Paper 2 (Sample Test)",
+  "title_hi": "OLM Odisha — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "OLM Odisha",
+  "paper_en": "Model paper 2 (sample test) on the official CBT pattern · Logical Reasoning 20 · Quantitative Abilities 20 · General Knowledge 20 · General English 20 · Domain: Rural Development & Livelihoods 20 · 100 questions · 100 marks · 90 minutes · −0.33 per wrong answer",
+  "paper_hi": "Official CBT pattern par bana model paper 2 (sample test) · Logical Reasoning 20 · Quantitative Abilities 20 · General Knowledge 20 · General English 20 · Domain: Rural Development & Livelihoods 20 · 100 सवाल · 100 अंक · 90 मिनट · −0.33 प्रति गलत उत्तर",
+  "minutes": 90,
+  "neg": "0.33",
+  "data": "mock/olm-odisha-model-2.json",
+  "sections": [
+   [
+    "Logical Reasoning",
+    20
+   ],
+   [
+    "Quantitative Abilities",
+    20
+   ],
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "General English",
+    20
+   ],
+   [
+    "Domain: Rural Development & Livelihoods",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Odisha Livelihoods Mission (OLM) bharti ke <b>official CBT pattern</b> (kul 100 MCQ, 100 marks, 90 minute, English only; galat jawab par −0.33, bina jawab par koi katauti nahi; common syllabus — Logical Reasoning, Quantitative Abilities, General Knowledge, General English — ke saath post ka domain-specific syllabus) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Official pattern section-wise sawal bantwara publish nahi karta — is test ka 20×5 bantwara (har section 20 sawal) model ka apna hai. (2) 57 alag posts ke domain syllabus alag-alag hain; is paper ka Domain section sabse bade vacancy cluster — <b>Block Manager (453) + Block Mission Manager (174)</b> — ke Rural Development / DAY-NRLM / SHG syllabus par hai. Common 80 sawal sabhi posts ke liye lagu hain, lekin Block Accountant cum MIS jaise vishesh posts ke domain hisse ko ye paper cover nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Odisha Livelihoods Mission (OLM) bharti ke <b>official CBT pattern</b> (kul 100 MCQ, 100 marks, 90 minute, English only; galat jawab par −0.33, bina jawab par koi katauti nahi; common syllabus — Logical Reasoning, Quantitative Abilities, General Knowledge, General English — ke saath post ka domain-specific syllabus) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Official pattern section-wise sawal bantwara publish nahi karta — is test ka 20×5 bantwara (har section 20 sawal) model ka apna hai. (2) 57 alag posts ke domain syllabus alag-alag hain; is paper ka Domain section sabse bade vacancy cluster — <b>Block Manager (453) + Block Mission Manager (174)</b> — ke Rural Development / DAY-NRLM / SHG syllabus par hai. Common 80 sawal sabhi posts ke liye lagu hain, lekin Block Accountant cum MIS jaise vishesh posts ke domain hisse ko ye paper cover nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "appsc-diet-lecturer-model-1",
   "exam_slug": "appsc-diet-lecturer",
   "kind": "model",
@@ -1482,6 +1667,79 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Senior Lecturer / Lecturer (DIET & SCERT) bharti (Notification No. 30/2026) ke <b>official pattern</b> (Paper-I: General Studies & Mental Ability 150 sawal / 150 ank / 150 minute; Paper-II: 150 sawal / 300 ank / 150 minute; kul 300 sawal, 450 ank, 300 minute; galat jawab par sawal ke ank ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal exam me Paper-II candidate ke apne <b>PG subject (concerned subject)</b> par hota hai, jo candidate ke hisaab se badalta hai (Telugu, English, Maths, Sciences, Social Studies aadi). Is model paper ka Paper-II <b>Education & Pedagogy ke common core</b> par banaya gaya hai (Foundations & Policy, Psychology & Learning, Teaching-Learning & Pedagogy, Assessment & Evaluation, Research & Statistics, ICT & Teacher Education) — kisi ek subject-specialisation ka Paper-II isme NAHI hai. (2) Paper-I aur Paper-II ke andar ka sub-section bantwara model ka apna hai — notification sirf kul ginati deta hai. (3) Asal Paper-II me har sawal 2 ank ka hota hai (isliye wahan galat jawab par −2/3 katega); is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal negative ka wahi anupaat. Ye test dono duplicate entries (APPSC DIET Lecturer aur APPSC Senior Lecturer & Lecturer DIET/SCERT) par shared hai — dono ek hi Notification 30/2026 ki bharti hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Senior Lecturer / Lecturer (DIET & SCERT) bharti (Notification No. 30/2026) ke <b>official pattern</b> (Paper-I: General Studies & Mental Ability 150 sawal / 150 ank / 150 minute; Paper-II: 150 sawal / 300 ank / 150 minute; kul 300 sawal, 450 ank, 300 minute; galat jawab par sawal ke ank ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal exam me Paper-II candidate ke apne <b>PG subject (concerned subject)</b> par hota hai, jo candidate ke hisaab se badalta hai (Telugu, English, Maths, Sciences, Social Studies aadi). Is model paper ka Paper-II <b>Education & Pedagogy ke common core</b> par banaya gaya hai (Foundations & Policy, Psychology & Learning, Teaching-Learning & Pedagogy, Assessment & Evaluation, Research & Statistics, ICT & Teacher Education) — kisi ek subject-specialisation ka Paper-II isme NAHI hai. (2) Paper-I aur Paper-II ke andar ka sub-section bantwara model ka apna hai — notification sirf kul ginati deta hai. (3) Asal Paper-II me har sawal 2 ank ka hota hai (isliye wahan galat jawab par −2/3 katega); is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal negative ka wahi anupaat. Ye test dono duplicate entries (APPSC DIET Lecturer aur APPSC Senior Lecturer & Lecturer DIET/SCERT) par shared hai — dono ek hi Notification 30/2026 ki bharti hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-diet-lecturer-model-2",
+  "exam_slug": "appsc-diet-lecturer",
+  "kind": "model",
+  "title_en": "APPSC DIET Lecturer (Senior Lecturer / Lecturer, DIET & SCERT) — Model Paper 2 (Sample Test)",
+  "title_hi": "APPSC DIET Lecturer (Senior Lecturer / Lecturer, DIET & SCERT) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "APPSC DIET Lecturer",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Paper-I: General Studies & Mental Ability 150 · Paper-II: Education & Pedagogy (Common Core) 150 · 300 questions · 450 marks · 300 minutes · −1/3 of the question's marks per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Paper-I: General Studies & Mental Ability 150 · Paper-II: Education & Pedagogy (Common Core) 150 · 300 सवाल · 450 अंक · 300 मिनट · प्रति गलत उत्तर सवाल के अंकों का −1/3",
+  "minutes": 300,
+  "neg": "1/3",
+  "data": "mock/appsc-diet-lecturer-model-2.json",
+  "sections": [
+   [
+    "General Studies — Current Affairs",
+    20
+   ],
+   [
+    "General Studies — History",
+    20
+   ],
+   [
+    "General Studies — Polity & Governance",
+    20
+   ],
+   [
+    "General Studies — Geography",
+    15
+   ],
+   [
+    "General Studies — Economy",
+    15
+   ],
+   [
+    "General Studies — Science & Technology",
+    15
+   ],
+   [
+    "General Studies — Andhra Pradesh",
+    15
+   ],
+   [
+    "Mental Ability",
+    30
+   ],
+   [
+    "Education — Foundations & Policy",
+    30
+   ],
+   [
+    "Education — Psychology & Learning",
+    30
+   ],
+   [
+    "Education — Teaching-Learning & Pedagogy",
+    30
+   ],
+   [
+    "Education — Assessment & Evaluation",
+    20
+   ],
+   [
+    "Education — Research & Statistics",
+    20
+   ],
+   [
+    "Education — ICT & Teacher Education",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Senior Lecturer / Lecturer (DIET & SCERT) bharti (Notification No. 30/2026) ke <b>official pattern</b> (Paper-I: General Studies & Mental Ability 150 sawal / 150 ank / 150 minute; Paper-II: 150 sawal / 300 ank / 150 minute; kul 300 sawal, 450 ank, 300 minute; galat jawab par sawal ke ank ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal exam me Paper-II candidate ke apne <b>PG subject (concerned subject)</b> par hota hai, jo candidate ke hisaab se badalta hai (Telugu, English, Maths, Sciences, Social Studies aadi). Is model paper ka Paper-II <b>Education & Pedagogy ke common core</b> par banaya gaya hai (Foundations & Policy, Psychology & Learning, Teaching-Learning & Pedagogy, Assessment & Evaluation, Research & Statistics, ICT & Teacher Education) — kisi ek subject-specialisation ka Paper-II isme NAHI hai. (2) Paper-I aur Paper-II ke andar ka sub-section bantwara model ka apna hai — notification sirf kul ginati deta hai. (3) Asal Paper-II me har sawal 2 ank ka hota hai (isliye wahan galat jawab par −2/3 katega); is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal negative ka wahi anupaat. Ye test dono duplicate entries (APPSC DIET Lecturer aur APPSC Senior Lecturer & Lecturer DIET/SCERT) par shared hai — dono ek hi Notification 30/2026 ki bharti hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Senior Lecturer / Lecturer (DIET & SCERT) bharti (Notification No. 30/2026) ke <b>official pattern</b> (Paper-I: General Studies & Mental Ability 150 sawal / 150 ank / 150 minute; Paper-II: 150 sawal / 300 ank / 150 minute; kul 300 sawal, 450 ank, 300 minute; galat jawab par sawal ke ank ka one-third (1/3) negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Asal exam me Paper-II candidate ke apne <b>PG subject (concerned subject)</b> par hota hai, jo candidate ke hisaab se badalta hai (Telugu, English, Maths, Sciences, Social Studies aadi). Is model paper ka Paper-II <b>Education & Pedagogy ke common core</b> par banaya gaya hai (Foundations & Policy, Psychology & Learning, Teaching-Learning & Pedagogy, Assessment & Evaluation, Research & Statistics, ICT & Teacher Education) — kisi ek subject-specialisation ka Paper-II isme NAHI hai. (2) Paper-I aur Paper-II ke andar ka sub-section bantwara model ka apna hai — notification sirf kul ginati deta hai. (3) Asal Paper-II me har sawal 2 ank ka hota hai (isliye wahan galat jawab par −2/3 katega); is practice test me har sawal 1 mark ka mana gaya hai aur galat jawab par −1/3 katega — asal negative ka wahi anupaat. Ye test dono duplicate entries (APPSC DIET Lecturer aur APPSC Senior Lecturer & Lecturer DIET/SCERT) par shared hai — dono ek hi Notification 30/2026 ki bharti hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "appsc-forensic-ad-model-1",

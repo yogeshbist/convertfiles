@@ -638,6 +638,26 @@
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne MPSC State Services (Rajyaseva) Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model <b>sirf Paper-I (General Studies)</b> ka hai — 100 questions, 200 marks, 2 ghante; Paper-II CSAT (80 questions, qualifying — 33% zaroori) ek alag paper hai aur isme shaamil nahi hai. Official syllabus me vishayon ki ginati bandhi hui nahi hai, isliye is model ka subject-bantwara (Itihaas 15 · Bhugol 15 · Rajyashastra 15 · Arthavyavastha 12 · Samanya Vigyaan 15 · Paryavaran 8 · Chaloo Ghatna 12 · Maharashtra Vishesh 8) <b>model ka apna bantwara</b> hai. Asal exam me har sawal 2 marks ka hota hai aur galat jawab par us sawal ke marks ka 1/4 katta hai; is practice test me har sawal 1 mark ka mana gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "mpsc-state-services-model-2",
+  "exam_slug": "mpsc-state-services-2026",
+  "kind": "model",
+  "title_en": "MPSC State Services (Rajyaseva) Prelims Paper-I — Model Paper 2 (Sample Test)",
+  "title_hi": "MPSC State Services (Rajyaseva) Prelims Paper-I — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "MPSC Rajyaseva Prelims Paper-I",
+  "paper_en": "Model paper 2 (sample test) on the official Prelims Paper-I (General Studies) pattern · 100 questions · 200 marks · 120 minutes · Marathi + English",
+  "paper_hi": "Official Prelims Paper-I (General Studies) pattern par bana model paper 2 (sample test) · 100 सवाल · 200 अंक · 120 मिनट · मराठी + English",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/mpsc-state-services-model-2.json",
+  "sections": [
+   [
+    "सामान्य अध्ययन — पेपर १ (General Studies — Paper I)",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne MPSC State Services (Rajyaseva) Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model <b>sirf Paper-I (General Studies)</b> ka hai — 100 questions, 200 marks, 2 ghante; Paper-II CSAT (80 questions, qualifying — 33% zaroori) ek alag paper hai aur isme shaamil nahi hai. Official syllabus me vishayon ki ginati bandhi hui nahi hai, isliye is model ka subject-bantwara (Itihaas 15 · Bhugol 15 · Rajyashastra 15 · Arthavyavastha 12 · Samanya Vigyaan 15 · Paryavaran 8 · Chaloo Ghatna 12 · Maharashtra Vishesh 8) <b>model ka apna bantwara</b> hai. Asal exam me har sawal 2 marks ka hota hai aur galat jawab par us sawal ke marks ka 1/4 katta hai; is practice test me har sawal 1 mark ka mana gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "appsc-group-2-model-1",
   "exam_slug": "appsc-group-2-services",
   "kind": "model",
@@ -704,6 +724,38 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne AFCAT 01/2027 ke <b>official pattern</b> (100 questions, 300 marks, 2 ghante, English only) ke hisaab se khud banaye hain. Asal exam me har sahi jawab par <b>+3</b> aur galat par <b>−1</b> milta hai — yani galat jawab par sawal ke marks ka 1/3 katta hai, isliye is practice test me negative 1/3 rakha gaya hai aur har sawal 1 mark ka mana gaya hai. Official notification me vishay-war ginati bandhi hui nahi hai, isliye subject-bantwara (General Awareness 25 · Verbal Ability 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32) <b>model ka apna</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "afcat-model-2",
+  "exam_slug": "afcat-01-2027",
+  "kind": "model",
+  "title_en": "AFCAT 01/2027 — Model Paper 2 (Sample Test)",
+  "title_hi": "AFCAT 01/2027 — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "AFCAT 01/2027",
+  "paper_en": "Model paper 2 (sample test) on the official AFCAT pattern · General Awareness 25 · Verbal Ability in English 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32 · 100 questions · 300 marks · 120 minutes · English only",
+  "paper_hi": "Official AFCAT pattern par bana model paper 2 (sample test) · General Awareness 25 · Verbal Ability in English 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32 · 100 सवाल · 300 अंक · 120 मिनट · English only",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/afcat-model-2.json",
+  "sections": [
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "Verbal Ability in English",
+    25
+   ],
+   [
+    "Numerical Ability",
+    18
+   ],
+   [
+    "Reasoning and Military Aptitude",
+    32
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne AFCAT 01/2027 ke <b>official pattern</b> (100 questions, 300 marks, 2 ghante, English only) ke hisaab se khud banaye hain. Asal exam me har sahi jawab par <b>+3</b> aur galat par <b>−1</b> milta hai — yani galat jawab par sawal ke marks ka 1/3 katta hai, isliye is practice test me negative 1/3 rakha gaya hai aur har sawal 1 mark ka mana gaya hai. Official notification me vishay-war ginati bandhi hui nahi hai, isliye subject-bantwara (General Awareness 25 · Verbal Ability 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32) <b>model ka apna</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "mp-nhm-staff-nurse-model-1",
@@ -1836,6 +1888,47 @@
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Agricultural University (AAU), Jorhat ki CSS-ATMA bharti (Advertisement No. 05/2026, Directorate of Agriculture, Assam) ke <b>official pattern</b> (100 objective sawal, 100 ank, 180 minute, OMR-based; koi negative marking nahi) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sabse bade group <b>BTM (Block Technology Manager, 33) + ATM (Assistant Technology Manager, 257) = 290/310 posts</b> ke liye hai — in dono posts ka syllabus notification me ek hi hai. Deputy Project Director, Accountant-cum-Clerk aur Computer Programmer ke syllabus alag hain — un par ye paper lagu nahi. (2) Notification sirf vishay (subjects) deta hai, prati-vishay sawal ginati nahi — is test ka section-bantwara (Quantitative Aptitude 15, Reasoning 15, General Awareness & Current Affairs 15, General English 10, Computer Knowledge 10, General Agriculture 35) model ka apna hai; General Agriculture ko sabse zyada wazan isliye diya gaya hai ki ATM/BTM ka core kaam agriculture extension hai. (3) Asal test OMR par hota hai; ye practice test online format me hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "aau-atma-model-2",
+  "exam_slug": "aau-atma-recruitment-2026",
+  "kind": "model",
+  "title_en": "AAU ATMA (BTM / ATM, Assam) — Model Paper 2 (Sample Test)",
+  "title_hi": "AAU ATMA (BTM / ATM, असम) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "AAU ATMA (Assam)",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Quantitative Aptitude 15 · Reasoning 15 · General Awareness & Current Affairs 15 · General English 10 · Computer Knowledge 10 · General Agriculture 35 · 100 questions · 100 marks · 180 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Quantitative Aptitude 15 · Reasoning 15 · General Awareness & Current Affairs 15 · General English 10 · Computer Knowledge 10 · General Agriculture 35 · 100 सवाल · 100 अंक · 180 मिनट · कोई negative marking नहीं",
+  "minutes": 180,
+  "neg": "0",
+  "data": "mock/aau-atma-model-2.json",
+  "sections": [
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "Reasoning",
+    15
+   ],
+   [
+    "General Awareness & Current Affairs",
+    15
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "Computer Knowledge",
+    10
+   ],
+   [
+    "General Agriculture",
+    35
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Agricultural University (AAU), Jorhat ki CSS-ATMA bharti (Advertisement No. 05/2026, Directorate of Agriculture, Assam) ke <b>official pattern</b> (100 objective sawal, 100 ank, 180 minute, OMR-based; koi negative marking nahi) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sabse bade group <b>BTM (Block Technology Manager, 33) + ATM (Assistant Technology Manager, 257) = 290/310 posts</b> ke liye hai — in dono posts ka syllabus notification me ek hi hai. Deputy Project Director, Accountant-cum-Clerk aur Computer Programmer ke syllabus alag hain — un par ye paper lagu nahi. (2) Notification sirf vishay (subjects) deta hai, prati-vishay sawal ginati nahi — is test ka section-bantwara (Quantitative Aptitude 15, Reasoning 15, General Awareness & Current Affairs 15, General English 10, Computer Knowledge 10, General Agriculture 35) model ka apna hai; General Agriculture ko sabse zyada wazan isliye diya gaya hai ki ATM/BTM ka core kaam agriculture extension hai. (3) Asal test OMR par hota hai; ye practice test online format me hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Agricultural University (AAU), Jorhat ki CSS-ATMA bharti (Advertisement No. 05/2026, Directorate of Agriculture, Assam) ke <b>official pattern</b> (100 objective sawal, 100 ank, 180 minute, OMR-based; koi negative marking nahi) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sabse bade group <b>BTM (Block Technology Manager, 33) + ATM (Assistant Technology Manager, 257) = 290/310 posts</b> ke liye hai — in dono posts ka syllabus notification me ek hi hai. Deputy Project Director, Accountant-cum-Clerk aur Computer Programmer ke syllabus alag hain — un par ye paper lagu nahi. (2) Notification sirf vishay (subjects) deta hai, prati-vishay sawal ginati nahi — is test ka section-bantwara (Quantitative Aptitude 15, Reasoning 15, General Awareness & Current Affairs 15, General English 10, Computer Knowledge 10, General Agriculture 35) model ka apna hai; General Agriculture ko sabse zyada wazan isliye diya gaya hai ki ATM/BTM ka core kaam agriculture extension hai. (3) Asal test OMR par hota hai; ye practice test online format me hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "cg-police-narayanpur-model-1",
   "exam_slug": "cg-police-narayanpur-bastar-fighter-2026",
   "kind": "model",
@@ -1943,6 +2036,47 @@
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab Agricultural University (PAU), Ludhiana ki bharti (Advertisement No. 03/2026) me <b>Sanitary Inspector (Sr. No. 14)</b> post ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Asal marking dhyaan se padhein:</b> asal exam me 120 MCQ hote hain, har sawal <b>4 ank</b> ka (kul <b>480 ank</b>), galat jawab par <b>−1</b> katega, samay 2 ghante, paper sirf English me, aur minimum qualifying <b>40%</b> hai (Punjab ke SC/BC ke liye 35%). Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−0.25</b> katega — asal marking (+4 / −1) ka wahi anupaat (1/4). <b>Dhyaan dein:</b> (1) Ye paper is panel bharti ke 15 posts me se <b>SIRF Sanitary Inspector (Sr. No. 14)</b> ke liye hai — baaki posts (Teaching/Scientist, Additional Director, Deputy Controller, Medical Officer, Packer aadi) ka selection interview / shortlisting / practical test se hai, un par ye paper lagu nahi. (2) Advertisement pattern deta hai lekin subject-wise bantwara ya vistaarit syllabus NAHI deta — is test ka subject-bantwara model ka apna hai, Sanitary Inspector diploma course ke standard syllabus par aadharit. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "pau-sanitary-inspector-model-2",
+  "exam_slug": "pau-teaching-non-teaching-2026",
+  "kind": "model",
+  "title_en": "PAU Sanitary Inspector — Model Paper 2 (Sample Test)",
+  "title_hi": "PAU Sanitary Inspector — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "PAU Sanitary Inspector",
+  "paper_en": "Model paper 2 (sample test) on the official Sanitary Inspector pattern · 120 questions · 120 minutes · Real exam marking: +4 / −1 per question, 480 marks, 40% qualifying (practice test: 1 mark per question, −0.25 per wrong answer — same ratio)",
+  "paper_hi": "Official Sanitary Inspector pattern par bana model paper 2 (sample test) · 120 सवाल · 120 मिनट · Asal exam marking: प्रति सवाल +4 / −1, कुल 480 अंक, 40% qualifying (practice test me: प्रति सवाल 1 अंक, −0.25 प्रति गलत उत्तर — वही अनुपात)",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/pau-sanitary-inspector-model-2.json",
+  "sections": [
+   [
+    "Environmental Sanitation & Public Health",
+    18
+   ],
+   [
+    "Water Supply, Treatment & Quality",
+    20
+   ],
+   [
+    "Waste Management, Sewage & Excreta Disposal",
+    20
+   ],
+   [
+    "Communicable Diseases, Immunization & Epidemiology",
+    22
+   ],
+   [
+    "Food Sanitation, Housing & Occupational Health",
+    20
+   ],
+   [
+    "Health Administration, Acts & Programmes",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab Agricultural University (PAU), Ludhiana ki bharti (Advertisement No. 03/2026) me <b>Sanitary Inspector (Sr. No. 14)</b> post ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Asal marking dhyaan se padhein:</b> asal exam me 120 MCQ hote hain, har sawal <b>4 ank</b> ka (kul <b>480 ank</b>), galat jawab par <b>−1</b> katega, samay 2 ghante, paper sirf English me, aur minimum qualifying <b>40%</b> hai (Punjab ke SC/BC ke liye 35%). Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−0.25</b> katega — asal marking (+4 / −1) ka wahi anupaat (1/4). <b>Dhyaan dein:</b> (1) Ye paper is panel bharti ke 15 posts me se <b>SIRF Sanitary Inspector (Sr. No. 14)</b> ke liye hai — baaki posts (Teaching/Scientist, Additional Director, Deputy Controller, Medical Officer, Packer aadi) ka selection interview / shortlisting / practical test se hai, un par ye paper lagu nahi. (2) Advertisement pattern deta hai lekin subject-wise bantwara ya vistaarit syllabus NAHI deta — is test ka subject-bantwara model ka apna hai, Sanitary Inspector diploma course ke standard syllabus par aadharit. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab Agricultural University (PAU), Ludhiana ki bharti (Advertisement No. 03/2026) me <b>Sanitary Inspector (Sr. No. 14)</b> post ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Asal marking dhyaan se padhein:</b> asal exam me 120 MCQ hote hain, har sawal <b>4 ank</b> ka (kul <b>480 ank</b>), galat jawab par <b>−1</b> katega, samay 2 ghante, paper sirf English me, aur minimum qualifying <b>40%</b> hai (Punjab ke SC/BC ke liye 35%). Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−0.25</b> katega — asal marking (+4 / −1) ka wahi anupaat (1/4). <b>Dhyaan dein:</b> (1) Ye paper is panel bharti ke 15 posts me se <b>SIRF Sanitary Inspector (Sr. No. 14)</b> ke liye hai — baaki posts (Teaching/Scientist, Additional Director, Deputy Controller, Medical Officer, Packer aadi) ka selection interview / shortlisting / practical test se hai, un par ye paper lagu nahi. (2) Advertisement pattern deta hai lekin subject-wise bantwara ya vistaarit syllabus NAHI deta — is test ka subject-bantwara model ka apna hai, Sanitary Inspector diploma course ke standard syllabus par aadharit. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "sbi-sco-data-scientist-model-1",
   "exam_slug": "sbi-sco-data-scientist-2026",
   "kind": "model",
@@ -1974,6 +2108,39 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Data Scientist bharti (Advertisement No. CRPD/SCO/2026-27/31) ke <b>official pattern</b> (General Aptitude: Test of Reasoning 15 + Quantitative Aptitude 15 + English Language 20 = 50 sawal, 45 minute composite; Professional Knowledge 60 sawal / 100 ank, 75 minute; kul 110 sawal, 150 ank, 120 minute; galat jawab par koi negative marking nahi) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Manager (MMGS-III) aur Deputy Manager (MMGS-II)</b> posts ke written test ke liye hai — <b>Chief Manager (SMGS-IV) ki selection sirf shortlisting + interview se hai</b>, us par koi written test nahi. (2) General Aptitude ke teeno hisse <b>qualifying</b> hain — asal exam me unke ank merit me NAHI judte; merit Professional Knowledge par banti hai (final merit = written test 70 : interview 30). Is practice test me saare 110 sawal ek hi test ke roop me diye gaye hain. (3) Professional Knowledge ka andar ka bantwara Manager post ke notified breakup par hai; Deputy Manager ka notified breakup kuch alag hai. (4) Bank ne advertisement me adhikar rakha hai ki woh written test hata kar shortlisting + interview bhi apna sakta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Data Scientist bharti (Advertisement No. CRPD/SCO/2026-27/31) ke <b>official pattern</b> (General Aptitude: Test of Reasoning 15 + Quantitative Aptitude 15 + English Language 20 = 50 sawal, 45 minute composite; Professional Knowledge 60 sawal / 100 ank, 75 minute; kul 110 sawal, 150 ank, 120 minute; galat jawab par koi negative marking nahi) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Manager (MMGS-III) aur Deputy Manager (MMGS-II)</b> posts ke written test ke liye hai — <b>Chief Manager (SMGS-IV) ki selection sirf shortlisting + interview se hai</b>, us par koi written test nahi. (2) General Aptitude ke teeno hisse <b>qualifying</b> hain — asal exam me unke ank merit me NAHI judte; merit Professional Knowledge par banti hai (final merit = written test 70 : interview 30). Is practice test me saare 110 sawal ek hi test ke roop me diye gaye hain. (3) Professional Knowledge ka andar ka bantwara Manager post ke notified breakup par hai; Deputy Manager ka notified breakup kuch alag hai. (4) Bank ne advertisement me adhikar rakha hai ki woh written test hata kar shortlisting + interview bhi apna sakta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "sbi-sco-data-scientist-model-2",
+  "exam_slug": "sbi-sco-data-scientist-2026",
+  "kind": "model",
+  "title_en": "SBI SCO Data Scientist (Manager / Deputy Manager) — Model Paper 2 (Sample Test)",
+  "title_hi": "SBI SCO Data Scientist (Manager / Deputy Manager) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "SBI SCO Data Scientist",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Test of Reasoning 15 · Quantitative Aptitude 15 · English Language 20 · Professional Knowledge 60 · 110 questions · 150 marks · 120 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Test of Reasoning 15 · Quantitative Aptitude 15 · English Language 20 · Professional Knowledge 60 · 110 सवाल · 150 अंक · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/sbi-sco-data-scientist-model-2.json",
+  "sections": [
+   [
+    "Test of Reasoning",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "English Language",
+    20
+   ],
+   [
+    "Professional Knowledge",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Data Scientist bharti (Advertisement No. CRPD/SCO/2026-27/31) ke <b>official pattern</b> (General Aptitude: Test of Reasoning 15 + Quantitative Aptitude 15 + English Language 20 = 50 sawal, 45 minute composite; Professional Knowledge 60 sawal / 100 ank, 75 minute; kul 110 sawal, 150 ank, 120 minute; galat jawab par koi negative marking nahi) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Manager (MMGS-III) aur Deputy Manager (MMGS-II)</b> posts ke written test ke liye hai — <b>Chief Manager (SMGS-IV) ki selection sirf shortlisting + interview se hai</b>, us par koi written test nahi. (2) General Aptitude ke teeno hisse <b>qualifying</b> hain — asal exam me unke ank merit me NAHI judte; merit Professional Knowledge par banti hai (final merit = written test 70 : interview 30). Is practice test me saare 110 sawal ek hi test ke roop me diye gaye hain. (3) Professional Knowledge ka andar ka bantwara Manager post ke notified breakup par hai; Deputy Manager ka notified breakup kuch alag hai. (4) Bank ne advertisement me adhikar rakha hai ki woh written test hata kar shortlisting + interview bhi apna sakta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne State Bank of India (SBI) ki Specialist Cadre Officer — Data Scientist bharti (Advertisement No. CRPD/SCO/2026-27/31) ke <b>official pattern</b> (General Aptitude: Test of Reasoning 15 + Quantitative Aptitude 15 + English Language 20 = 50 sawal, 45 minute composite; Professional Knowledge 60 sawal / 100 ank, 75 minute; kul 110 sawal, 150 ank, 120 minute; galat jawab par koi negative marking nahi) ke hisaab se khud banaye hain. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Ye paper sirf <b>Manager (MMGS-III) aur Deputy Manager (MMGS-II)</b> posts ke written test ke liye hai — <b>Chief Manager (SMGS-IV) ki selection sirf shortlisting + interview se hai</b>, us par koi written test nahi. (2) General Aptitude ke teeno hisse <b>qualifying</b> hain — asal exam me unke ank merit me NAHI judte; merit Professional Knowledge par banti hai (final merit = written test 70 : interview 30). Is practice test me saare 110 sawal ek hi test ke roop me diye gaye hain. (3) Professional Knowledge ka andar ka bantwara Manager post ke notified breakup par hai; Deputy Manager ka notified breakup kuch alag hai. (4) Bank ne advertisement me adhikar rakha hai ki woh written test hata kar shortlisting + interview bhi apna sakta hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "assam-rifles-tradesman-model-1",
@@ -4211,6 +4378,39 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Delhi University Senior Assistant & Assistant ke <b>official Prelims pattern</b> (Advt R&P/323/2026 aur R&P/325/2026 ki Scheme of Examination: ek MCQ paper — 100 questions, 200 marks, 2 ghante 30 minute) ke hisaab se khud banaye hain. Ye model <b>sirf Preliminary Test (Stage 1, shortlisting)</b> ka hai — Main Examination descriptive hai (200 marks, merit usi par) aur Skill Test qualifying hai (100 marks, 50 pass); dono is test me nahi hain. Asal marking: har sawal 2 ank (kul 200), galat par −0.5; practice engine flat +1/−0.25 deta hai (wahi 1/4 anupaat). Pehle section ka naam Senior Assistant ke liye 'General Knowledge' aur Assistant ke liye 'General Studies' hai — syllabus ek hi hai. Prelim ki cut-off fixed nahi hoti (top-5% ke average score ki 50%). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Delhi University Senior Assistant & Assistant ke <b>official Prelims pattern</b> (Advt R&P/323/2026 aur R&P/325/2026 ki Scheme of Examination: ek MCQ paper — 100 सवाल, 200 अंक, 2 घंटे 30 मिनट) ke hisaab se khud banaye hain. Ye model <b>sirf Preliminary Test (Stage 1, shortlisting)</b> ka hai — Main Examination descriptive hai (200 अंक, merit usi par) aur Skill Test qualifying hai (100 अंक, 50 pass); dono is test me nahi hain. Asal marking: har sawal 2 अंक (kul 200), galat par −0.5; practice engine flat +1/−0.25 deta hai (wahi 1/4 अनुपात). Pehle section ka naam Senior Assistant ke liye 'General Knowledge' aur Assistant ke liye 'General Studies' hai — syllabus ek hi hai. Prelim ki cut-off fixed nahi hoti (top-5% ke average score ki 50%). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "du-assistant-prelims-model-2",
+  "exam_slug": "du-senior-assistant-assistant-2026",
+  "kind": "model",
+  "title_en": "DU Senior Assistant & Assistant Prelims — Model Paper 2 (Sample Test)",
+  "title_hi": "DU Senior Assistant & Assistant Prelims — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "DU Senior Assistant & Assistant Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official Prelims pattern (Advt R&P/323/2026 & R&P/325/2026) · General Knowledge 20 · Reasoning 20 · General Mathematical Ability 20 · Administration of Higher Educational Institutions 40 · 100 questions · 150 minutes",
+  "paper_hi": "Official Prelims pattern (Advt R&P/323/2026 aur R&P/325/2026) par bana model paper 2 (sample test) · General Knowledge 20 · Reasoning 20 · General Mathematical Ability 20 · Administration of Higher Educational Institutions 40 · 100 सवाल · 150 मिनट",
+  "minutes": 150,
+  "neg": 0.25,
+  "data": "mock/du-assistant-prelims-model-2.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "Reasoning",
+    20
+   ],
+   [
+    "General Mathematical Ability",
+    20
+   ],
+   [
+    "Administration of Higher Educational Institutions",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Delhi University Senior Assistant & Assistant ke <b>official Prelims pattern</b> (Advt R&P/323/2026 aur R&P/325/2026 ki Scheme of Examination: ek MCQ paper — 100 questions, 200 marks, 2 ghante 30 minute) ke hisaab se khud banaye hain. Ye model <b>sirf Preliminary Test (Stage 1, shortlisting)</b> ka hai — Main Examination descriptive hai (200 marks, merit usi par) aur Skill Test qualifying hai (100 marks, 50 pass); dono is test me nahi hain. Asal marking: har sawal 2 ank (kul 200), galat par −0.5; practice engine flat +1/−0.25 deta hai (wahi 1/4 anupaat). Pehle section ka naam Senior Assistant ke liye 'General Knowledge' aur Assistant ke liye 'General Studies' hai — syllabus ek hi hai. Prelim ki cut-off fixed nahi hoti (top-5% ke average score ki 50%). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Delhi University Senior Assistant & Assistant ke <b>official Prelims pattern</b> (Advt R&P/323/2026 aur R&P/325/2026 ki Scheme of Examination: ek MCQ paper — 100 सवाल, 200 अंक, 2 घंटे 30 मिनट) ke hisaab se khud banaye hain. Ye model <b>sirf Preliminary Test (Stage 1, shortlisting)</b> ka hai — Main Examination descriptive hai (200 अंक, merit usi par) aur Skill Test qualifying hai (100 अंक, 50 pass); dono is test me nahi hain. Asal marking: har sawal 2 अंक (kul 200), galat par −0.5; practice engine flat +1/−0.25 deta hai (wahi 1/4 अनुपात). Pehle section ka naam Senior Assistant ke liye 'General Knowledge' aur Assistant ke liye 'General Studies' hai — syllabus ek hi hai. Prelim ki cut-off fixed nahi hoti (top-5% ke average score ki 50%). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "ssc-steno-grade-c-ldce-model-1",

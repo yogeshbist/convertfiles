@@ -140,7 +140,9 @@ def make_slides(facts, fields, outdir):
     # P2 — last date (derived from exams.json)
     end = facts['apply_end']
     delta = (end - facts['today']).days
-    if delta <= 0:
+    if delta < 0:
+        big, line = 'BAND', 'Form band ho gaya hai — ab result dekho!'
+    elif delta == 0:
         big, line = 'AAJ', 'Aaj hi akhiri din hai — abhi bharo!'
     elif delta == 1:
         big, line = 'KAL', 'Kal akhiri din — aaj hi bhar do!'

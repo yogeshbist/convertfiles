@@ -1882,7 +1882,8 @@
   "portal": "upsssc.gov.in",
   "posts": 1536,
   "slug": "upsssc-junior-engineer-mains",
-  "model": "upsssc-je-mains-model-1"
+  "model": "upsssc-je-mains-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notice 04/2026 (NWR/AA)",
@@ -19599,7 +19600,8 @@
   "portal": "jkssb.nic.in",
   "posts": 2863,
   "slug": "jkssb-class-iv-mts",
-  "model": "jkssb-class-iv-model-1"
+  "model": "jkssb-class-iv-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. ACDM-13015/1/2026-ACAD-VMMC",
@@ -20464,7 +20466,8 @@
   "photo_kind": "upload",
   "portal": "recruitment.jharkhand.gov.in",
   "posts": 637,
-  "slug": "jshps-various-posts-2026"
+  "slug": "jshps-various-posts-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Recruitment No. 24/2026",
@@ -21943,7 +21946,7 @@
   "dates": {
    "apply_end": "2026-12-04",
    "apply_start": "2026-11-04",
-   "correction_end": null,
+   "correction_end": "2026-12-11",
    "correction_start": null,
    "exam": null,
    "exam_hi": null,
@@ -26250,7 +26253,8 @@
   "photo_kind": "upload",
   "portal": "upsconline.nic.in",
   "posts": 13,
-  "slug": "upsc-advt-13-2026"
+  "slug": "upsc-advt-13-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 84/UKSSSC/2026",
@@ -36393,7 +36397,8 @@
   "portal": "exams.nta.nic.in",
   "posts": 2400,
   "slug": "nta-shrestha-nets-2027",
-  "model": "nta-shrestha-nets-model-1"
+  "model": "nta-shrestha-nets-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD dated 17.11.2026",
@@ -38630,7 +38635,8 @@
   "photo_kind": "upload",
   "portal": "iprcl.in",
   "posts": 2,
-  "slug": "iprcl-deputy-manager-2026"
+  "slug": "iprcl-deputy-manager-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement dated 13/11/2026 (no advertisement number printed)",
@@ -47683,7 +47689,8 @@
   "photo_kind": "upload",
   "portal": "esic.gov.in",
   "posts": 110,
-  "slug": "esic-asansol-faculty-senior-junior-resident-2026"
+  "slug": "esic-asansol-faculty-senior-junior-resident-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. NCL/HRD/Apprentice-PMIS/2026-27/890",
@@ -49054,7 +49061,8 @@
   "photo_kind": "upload",
   "portal": "zpwardha.maharashtra.gov.in",
   "posts": 4,
-  "slug": "zp-wardha-nam-ayush-2026"
+  "slug": "zp-wardha-nam-ayush-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. Mu.Chi.A./N.H.M./Walk-in-Interview/2026-27/644",
@@ -52874,7 +52882,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "gsvm-medical-college-kanpur-faculty-2026",
@@ -53091,7 +53100,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "esic-joka-junior-resident-tutor-2026",

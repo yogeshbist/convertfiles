@@ -5691,5 +5691,137 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Cell, North Central Railway (RRC NCR) ki Scouts & Guides Quota bharti (Employment Notice No. S&GQ/03/2026, dated 1 December 2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: written test me <b>40 objective questions (40 ank)</b>, 60 minute, galat objective jawab par <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise aadi, plus General Knowledge. <b>Ye model paper sirf 40 objective questions cover karta hai.</b> Asal written test me ek <b>essay (20 ank)</b> bhi hota hai aur <b>certificates ke 40 ank</b> alag se milte hain (kul 100 ank) — essay aur certificate marks is practice test me shamil NAHI hain. Section bantwara (Scouting & Guiding 28 · General Knowledge 12) hamara <b>model bantwara</b> hai — notice sirf kul 40 objective sawal, 60 minute aur 1/3 negative fix karta hai. Level-2 aur Level-1 ke exams alag hote hain; is paper ke sawal dono levels ke common syllabus par hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai.",
   "note_hi": "नोट: यह एक <b>मॉडल Paper (Sample Test)</b> है — इसके सारे सवाल ConvertFiles ने Railway Recruitment Cell, North Central Railway (RRC NCR) की Scouts & Guides Quota भर्ती (Employment Notice No. S&GQ/03/2026, दिनांक 1 दिसंबर 2026) के <b>official pattern</b> के हिसाब से खुद बनाए हैं: written test में <b>40 objective questions (40 अंक)</b>, 60 मिनट, गलत objective जवाब पर <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise आदि, plus General Knowledge। <b>यह model paper सिर्फ 40 objective questions cover करता है।</b> असल written test में एक <b>essay (20 अंक)</b> भी होता है और <b>certificates के 40 अंक</b> अलग से मिलते हैं (कुल 100 अंक) — essay और certificate marks इस practice test में शामिल नहीं हैं। Section बंटवारा (Scouting & Guiding 28 · General Knowledge 12) हमारा <b>model बंटवारा</b> है — notice सिर्फ कुल 40 objective सवाल, 60 मिनट और 1/3 negative fix करता है। Level-2 और Level-1 के exams अलग होते हैं; इस paper के सवाल दोनों levels के common syllabus पर हैं। ये board के असल (previous-year) सवाल <b>नहीं</b> हैं। Test सिर्फ practice / preparation के लिए है।"
+ },
+ {
+  "slug": "rbi-grade-a-model-1",
+  "exam_slug": "rbi-officers-grade-a-2026",
+  "kind": "model",
+  "title_en": "RBI Grade 'A' 2026 — Model Paper 1 (Paper-I)",
+  "title_hi": "RBI Grade 'A' 2026 — मॉडल Paper 1 (Paper-I)",
+  "crumb_en": "RBI Grade 'A'",
+  "paper_en": "Model paper (sample test) on the official Paper-I pattern · Reasoning 50 · Quantitative Aptitude 50 · English 20 · General Awareness 50 · 170 questions · 135 minutes",
+  "paper_hi": "Official Paper-I pattern par bana model paper (sample test) · Reasoning 50 · Quantitative Aptitude 50 · English 20 · General Awareness 50 · 170 सवाल · 135 मिनट",
+  "minutes": 135,
+  "neg": "1/3",
+  "data": "mock/rbi-grade-a-model-1.json",
+  "sections": [
+   [
+    "Reasoning",
+    50
+   ],
+   [
+    "Quantitative Aptitude",
+    50
+   ],
+   [
+    "English",
+    20
+   ],
+   [
+    "General Awareness",
+    50
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — these are NOT the board's actual questions. This is a Paper-I (Objective) model only: 170 questions, 170 marks, 135 minutes, with 1/3 negative marking. Paper-II (Descriptive English — essays and precis, 30 marks) and the Personal Interaction stage are not part of this model. In the real exam each section has its own time limit (Reasoning 45 min, Quantitative Aptitude 45 min, English 15 min, General Awareness 30 min).",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Paper-I (Objective) ka model hai: 170 sawal, 170 ank, 135 minute, galat jawab par 1/3 ank katenge. Paper-II (Descriptive English — nibandh aur precis, 30 ank) aur Personal Interaction is model me nahi hain. Asal exam me har section ki apni time limit hoti hai (Reasoning 45, Quantitative Aptitude 45, English 15, General Awareness 30 minute)."
+ },
+ {
+  "slug": "up-police-si-model-1",
+  "exam_slug": "up-police-sub-inspector-2026",
+  "kind": "model",
+  "title_en": "UP Police Sub Inspector (SI) — Model Paper 1 (Sample Test)",
+  "title_hi": "UP पुलिस सब इंस्पेक्टर (SI) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "UP Police SI",
+  "paper_en": "Model paper (sample test) on the official written-exam pattern · General Hindi 40 · Law, Constitution and General Knowledge 40 · Numerical and Mental Ability 40 · Mental Aptitude, Intelligence and Reasoning 40 · 160 questions · 120 minutes · no negative marking",
+  "paper_hi": "Official written-exam pattern par bana model paper (sample test) · General Hindi 40 · Law, Constitution and General Knowledge 40 · Numerical and Mental Ability 40 · Mental Aptitude, Intelligence and Reasoning 40 · 160 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/up-police-si-model-1.json",
+  "sections": [
+   [
+    "General Hindi",
+    40
+   ],
+   [
+    "Law, Constitution and General Knowledge",
+    40
+   ],
+   [
+    "Numerical and Mental Ability",
+    40
+   ],
+   [
+    "Mental Aptitude, Intelligence and Reasoning",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Sub Inspector (SI) Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notification No. PRPB-B (Sub-Inspector Cadre)-25/2026, dated 4 December 2026: 4 sections × 40 questions / 100 marks each — General Hindi; Law/Constitution/General Knowledge; Numerical and Mental Ability; Mental Aptitude/Intelligence/Reasoning; kul 160 questions, 400 marks, 120 minutes; har sawal 2.5 marks) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notification me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain. Written exam me har subject me minimum <b>35%</b> aur kul <b>50%</b> chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Sub Inspector (SI) Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notification No. PRPB-B (Sub-Inspector Cadre)-25/2026, dated 4 December 2026: 4 sections × 40 questions / 100 marks — General Hindi; Law/Constitution/General Knowledge; Numerical and Mental Ability; Mental Aptitude/Intelligence/Reasoning; kul 160 questions, 400 marks, 120 minutes; har sawal 2.5 marks) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notification me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain. Written exam me har subject me minimum <b>35%</b> aur kul <b>50%</b> chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "kerala-hc-assistant-model-1",
+  "exam_slug": "kerala-high-court-assistant-2026",
+  "kind": "model",
+  "title_en": "Kerala High Court Assistant — Model Paper (Sample Test)",
+  "title_hi": "केरल उच्च न्यायालय Assistant — मॉडल Paper (Sample Test)",
+  "crumb_en": "Kerala HC Assistant",
+  "paper_en": "Model paper (sample test) on the official Objective Test pattern · General English 50 · General Knowledge 40 · Basic Mathematics & Reasoning 10 · 100 questions · 75 minutes",
+  "paper_hi": "Official Objective Test pattern par bana model paper (sample test) · General English 50 · General Knowledge 40 · Basic Mathematics & Reasoning 10 · 100 सवाल · 75 मिनट",
+  "minutes": 75,
+  "neg": "0.25",
+  "data": "mock/kerala-hc-assistant-model-1.json",
+  "sections": [
+   [
+    "General English",
+    50
+   ],
+   [
+    "General Knowledge",
+    40
+   ],
+   [
+    "Basic Mathematics & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> for the <b>Objective Test only</b> — all 100 questions were written by ConvertFiles from the <b>official pattern</b> (Rec. No. 16/2026, Notification No. HCKL/6457/2026-REC1-HC KERALA dated 30 November 2026: General English 50, General Knowledge 40, Basic Mathematics & Reasoning 10; 100 questions, 100 marks, 75 minutes; 1/4 mark deducted per wrong answer). These are <b>NOT</b> the High Court's actual (previous-year) questions. The <b>Descriptive Test (60 marks)</b> and <b>Interview (10 marks)</b> are separate stages and are <b>not</b> covered by this model paper. You need a minimum of <b>40% in the Objective Test</b> to be shortlisted for the Descriptive Test. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> SIRF <b>Objective Test</b> ke liye hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> (Rec. No. 16/2026, Notification No. HCKL/6457/2026-REC1-HC KERALA dated 30 November 2026: General English 50, General Knowledge 40, Basic Mathematics & Reasoning 10; 100 सवाल, 100 marks, 75 मिनट; galat jawab par 1/4 mark negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Descriptive Test (60 marks)</b> aur <b>Interview (10 marks)</b> alag stages hain aur is model paper me <b>nahi</b> hain. Descriptive Test ke liye shortlist hone ke liye Objective Test me kam se kam <b>40%</b> chahiye. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "npc-technical-assistant-model-1",
+  "exam_slug": "npc-technical-assistant-2026",
+  "kind": "model",
+  "title_en": "NPC Technical Assistant (Accounts) — Model Paper 1 (Phase-I)",
+  "title_hi": "NPC तकनीकी सहायक (लेखा) — मॉडल पेपर 1 (Phase-I)",
+  "crumb_en": "NPC Technical Assistant",
+  "paper_en": "Model paper (sample test) on the official Phase-I pattern · General Awareness 20 · Mental Ability & Reasoning 20 · Numerical Ability, DI & Basic Computer 20 · English Language 20 · Domain Knowledge (Accounts) 40 · 120 questions · 120 minutes",
+  "paper_hi": "Official Phase-I pattern par bana model paper (sample test) · General Awareness 20 · Mental Ability & Reasoning 20 · Numerical Ability, DI & Basic Computer 20 · English Language 20 · Domain Knowledge (Accounts) 40 · 120 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/npc-technical-assistant-model-1.json",
+  "sections": [
+   [
+    "General Awareness",
+    20
+   ],
+   [
+    "Mental Ability & Reasoning",
+    20
+   ],
+   [
+    "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+    20
+   ],
+   [
+    "English Language",
+    20
+   ],
+   [
+    "Domain Knowledge (Accounts)",
+    40
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — these are NOT the board's actual questions. This is a practice paper for the Phase-I (Preliminary) screening test of Technical Assistant (Accounts) only, based on the official pattern in Advt. No. NPC/TA/1/2026: 120 MCQs, 120 marks, 120 minutes, −0.25 per wrong answer. Phase-I is screening only — final merit is based on the Phase-II Descriptive Examination. The Technical Assistant (general/admin) post has a separate Phase-I paper with a different Domain section (office procedure and service rules), so this paper's Domain section does not apply to it.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Technical Assistant (Accounts) ke Phase-I (प्रारंभिक) स्क्रीनिंग टेस्ट की प्रैक्टिस के लिए है, Advt. No. NPC/TA/1/2026 के official pattern par: 120 MCQ, 120 अंक, 120 मिनट, गलत जवाब पर −0.25। Phase-I सिर्फ स्क्रीनिंग है — अंतिम मेरिट Phase-II वर्णनात्मक परीक्षा पर बनती है। Technical Assistant (सामान्य/प्रशासन) पद का Phase-I पेपर अलग होता है (Domain हिस्सा अलग — कार्यालय प्रक्रिया और सेवा नियम), इसलिए इस पेपर का Domain हिस्सा उस पर लागू नहीं होता।"
  }
 ]

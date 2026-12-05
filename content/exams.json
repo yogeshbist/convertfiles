@@ -63346,7 +63346,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "rbi-grade-a-model-1"
  },
  {
   "slug": "up-police-sub-inspector-2026",
@@ -63575,7 +63576,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "up-police-si-model-1"
  },
  {
   "slug": "kerala-high-court-assistant-2026",
@@ -63796,7 +63798,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "kerala-hc-assistant-model-1"
  },
  {
   "slug": "npc-technical-assistant-2026",
@@ -64021,7 +64024,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "npc-technical-assistant-model-1"
  },
  {
   "slug": "iocl-panipat-apprentice-cycle-2-2026",

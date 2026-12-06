@@ -2879,6 +2879,7 @@ for _m in MOCKTESTS:
                   for _s in _more_slugs]
     _payload = json.dumps({'minutes': _m['minutes'], 'neg': _m['neg'], 'questions': _qs,
                            'slug': _m['slug'], 'title': _m['title_en'],
+                           'exam': _m.get('exam_slug'),
                            'kind': _m.get('kind', 'pyq'),
                            'sibling': _SIBLING.get(_m['slug']), 'more': _more_meta},
                           ensure_ascii=False).replace('</', '<\\/')

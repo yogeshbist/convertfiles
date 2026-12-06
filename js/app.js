@@ -475,6 +475,21 @@
     function finish() {
       $('#bar').style.width = '100%';
       var ok = results.filter(function (r) { return r.rec; });
+      // GA4 conversion event (Master Fix Plan, 6 Dec 2026): exactly ONE
+      // event per completed conversion job — single or batch — and only
+      // when at least one file actually converted. Guarded like the
+      // mock-test track() so analytics can never break a conversion.
+      if (ok.length) {
+        try {
+          if (typeof window.gtag === 'function') {
+            var toolSlug = (window.location.pathname || '').replace(/^\/+|\/+$/g, '');
+            window.gtag('event', 'file_convert_complete', {
+              tool_name: toolSlug || ((state.from ? state.from + '-to-' : '') + to),
+              page_path: window.location.pathname
+            });
+          }
+        } catch (e) {}
+      }
       state.fresh = ok.length ? ok[ok.length - 1].rec.id || null : null;
       if (total === 1) {
         if (ok.length) { state.last = ok[0].rec; paintDone(ok[0].rec); adUnit('ad-result', 'result'); toast(ok[0].rec.id ? 'Saved to My files' : 'Converted', 'check'); }
@@ -1953,6 +1968,11 @@
       'Maine ' + DATA.title + ' me ' + (Math.round(S.score * 100) / 100) + '/' + QUESTIONS.length + ' score kiya! Tum bhi ye free mock test do:');
     h += '<div class="mt-btnrow"><button class="btn primary" onclick="location.reload()">Dobara Test Do</button>' +
       '<a class="btn" href="/mock-tests/">Saare Mock Tests</a></div></div>';
+    // Tool strip (Master Fix Plan, 6 Dec 2026): result screen only —
+    // this exam's form help + the admit-card merge tool.
+    h += '<div class="mt-card"><h3 class="mt-h3" style="margin-top:0">Form ki taiyaari — kaam ke tools</h3><div class="mt-btnrow" style="margin-top:0">' +
+      '<a class="btn primary" href="' + (DATA.exam ? '/exam-forms/' + DATA.exam + '/' : '/exam-forms/') + '">Applying for this exam? Resize Photo/Sign to Exact KB</a>' +
+      '<a class="btn" href="/merge-pdf/">Merge Admit Card + ID Proof into 1 PDF</a></div></div>';
     if (DATA.more && DATA.more.length) {
       h += '<div class="mt-card"><h3 class="mt-h3" style="margin-top:0">Aur tests do — taiyaari jaari rakho</h3><div class="mt-more">';
       DATA.more.forEach(function (t) {

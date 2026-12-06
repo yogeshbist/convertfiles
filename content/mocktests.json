@@ -6042,5 +6042,75 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain.",
   "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain."
+ },
+ {
+  "slug": "nlc-paramedical-nurse-model-1",
+  "exam_slug": "nlc-paramedical-2026",
+  "kind": "model",
+  "title_en": "NLC Paramedical (Nurse) — Model Paper 1 (Sample Test)",
+  "title_hi": "एनएलसी पैरामेडिकल (नर्स) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "NLC Paramedical Nurse",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · General Knowledge 10 · Logical Reasoning 10 · Numerical Ability 10 · Nursing 70 · 100 questions · 120 minutes",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · General Knowledge 10 · Logical Reasoning 10 · Numerical Ability 10 · Nursing 70 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/nlc-paramedical-nurse-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "Logical Reasoning",
+    10
+   ],
+   [
+    "Numerical Ability",
+    10
+   ],
+   [
+    "Nursing",
+    70
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> for the <b>Nurse post only</b> — all 100 questions were written by ConvertFiles from the <b>official pattern</b> (Advt. No. 09/2026: CBT of 100 objective questions, 100 marks, 120 minutes — General Knowledge / Logical Reasoning / Numerical Ability 30 marks + Nursing subject 70 marks; <b>no negative marking</b>; qualifying marks UR/EWS 50%, OBC/SC/PwBD 40%, ST 50%). These are <b>NOT</b> NLC's actual (previous-year) questions. The 10/10/10 split inside the 30-mark General section is our <b>model division</b> — the official pattern fixes only the 30-mark total. The other posts (Radiographer, Lab Technician, Dialysis Technician, Emergency Care Technician, Physiotherapist, Nursing/Maternity Assistants) have a <b>different subject section</b> and need a separate paper. Each question carries <b>1 mark</b> and there is <b>no negative marking</b> in the actual exam. Selection is <b>CBT → Document Verification → Medical Examination</b>; Project Affected Persons get <b>20 bonus marks</b>. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> SIRF <b>Nurse post</b> ke liye hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> (Advt. No. 09/2026: CBT — 100 objective questions, 100 marks, 120 minutes — General Knowledge / Logical Reasoning / Numerical Ability 30 marks + Nursing subject 70 marks; <b>koi negative marking nahi</b>; qualifying marks UR/EWS 50%, OBC/SC/PwBD 40%, ST 50%) ke hisaab se khud banaye hain. Ye NLC ke asal (previous-year) questions <b>NAHI</b> hain. General section ke 30 marks ke andar ka 10/10/10 bantwara hamara <b>model division</b> hai — official pattern sirf kul 30 marks fix karta hai. Baaki posts (Radiographer, Lab Technician, Dialysis Technician, Emergency Care Technician, Physiotherapist, Nursing/Maternity Assistants) ka subject section <b>alag</b> hai, unke liye alag paper chahiye. Har sawal <b>1 mark</b> ka hai aur asal exam me <b>koi negative marking nahi</b> hai. Selection <b>CBT → Document Verification → Medical Examination</b> hai; Project Affected Persons ko <b>20 bonus marks</b> milte hain. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rcf-technician-electrical-model-1",
+  "exam_slug": "rcf-various-posts-2026",
+  "kind": "model",
+  "title_en": "RCF Technician (Electrical) Trainee — Model Paper (Sample Test)",
+  "title_hi": "RCF Technician (Electrical) Trainee — मॉडल Paper (Sample Test)",
+  "crumb_en": "RCF Technician (Electrical) Trainee",
+  "paper_en": "Model paper (sample test) on the official pattern · Electrical Engineering 80 · General (English 5 · Quantitative Aptitude 5 · Reasoning 5 · General Knowledge 5) · 100 questions · 90 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Electrical Engineering 80 · General (English 5 · Quantitative Aptitude 5 · Reasoning 5 · General Knowledge 5) · 100 सवाल · 90 मिनट",
+  "minutes": 90,
+  "neg": "0.125",
+  "data": "mock/rcf-technician-electrical-model-1.json",
+  "sections": [
+   [
+    "Electrical Engineering",
+    80
+   ],
+   [
+    "English",
+    5
+   ],
+   [
+    "Quantitative Aptitude",
+    5
+   ],
+   [
+    "Reasoning",
+    5
+   ],
+   [
+    "General Knowledge",
+    5
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all questions were written by ConvertFiles from RCF Ltd's <b>official pattern</b> (Revised Advt. No. 15072026 dated 4 December 2026): 100 questions in 90 minutes — 80 discipline (Electrical Engineering, diploma level) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); the 5/5/5/5 split inside the General 20 and the topic-wise split inside the 80 discipline questions are our model's own division, the notification fixes only the totals. These are <b>NOT</b> the board's actual (previous-year) questions. This paper is <b>only for the Technician (Electrical) Trainee</b> post (20 posts) — Mechanical, Instrumentation and Equipment Attendant candidates have a different discipline section. <b>Real marking:</b> +2 marks per question, −0.25 per wrong answer, 200 marks total; in this practice test each question carries 1 mark with −0.125 for a wrong answer (the same 1/8 ratio). The real test medium is Marathi / Hindi / English; this model paper is in English. The Skill Test (100 marks, 60 to pass) is qualifying and is <b>not</b> part of this model; final merit is 100% on the online test and there is no interview. RCF here is Rashtriya Chemicals and Fertilizers Ltd (Trombay/Thal), not Rail Coach Factory. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RCF Ltd ke <b>official pattern</b> (Revised Advt. No. 15072026, dinank 4 December 2026) ke hisaab se khud banaye hain: 90 minute me 100 sawal — 80 discipline (Electrical Engineering, diploma star) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); General 20 ke andar 5/5/5/5 aur discipline 80 ke andar topic-wise bantwara hamare model ka apna hai, notification sirf kul ginati deta hai. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. Ye paper <b>sirf Technician (Electrical) Trainee</b> post (20 posts) ke liye hai — Mechanical, Instrumentation aur Equipment Attendant ke discipline hisse alag hain. <b>Asal marking:</b> har sawal +2 ank, galat par −0.25, kul 200 ank; is practice test me har sawal 1 mark aur galat par −0.125 (wahi 1/8 anupaat). Asal test ka medium Marathi / Hindi / English hai; ye model paper English me hai. Skill Test (100 ank, 60 pass) qualifying hai aur is model me <b>NAHI</b> hai; final merit 100% online test par hai aur koi interview nahi hai. RCF yahan Rashtriya Chemicals and Fertilizers Ltd hai (Trombay/Thal), Rail Coach Factory NAHI. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
  }
 ]

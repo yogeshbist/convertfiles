@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Electrical Engineering",
+  "topic": "Units",
+  "q": "What is the SI unit of electric flux?",
+  "options": [
+   "Tesla",
+   "Volt-metre (V·m)",
+   "Weber",
+   "Coulomb"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "Electrical Engineering",
+  "topic": "Resistance",
+  "q": "A copper wire 100 m long has a cross-sectional area of 2 mm². Taking the resistivity of copper as 1.72 × 10⁻⁸ Ω·m, the resistance of the wire is:",
+  "options": [
+   "0.43 Ω",
+   "0.86 Ω",
+   "1.72 Ω",
+   "3.44 Ω"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "Electrical Engineering",
+  "topic": "Energy",
+  "q": "A 100 W electric bulb is used for 10 hours a day. The electrical energy consumed in one day is:",
+  "options": [
+   "1 unit",
+   "100 units",
+   "0.1 unit",
+   "10 units"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "Electrical Engineering",
+  "topic": "Parallel Circuits",
+  "q": "Two resistors of 10 Ω each are connected in parallel across a battery. Their equivalent resistance is:",
+  "options": [
+   "10 Ω",
+   "2.5 Ω",
+   "5 Ω",
+   "20 Ω"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Electrical Engineering",
+  "topic": "Kirchhoff's Laws",
+  "q": "According to Kirchhoff's Current Law, at any junction of an electric circuit:",
+  "options": [
+   "The algebraic sum of the voltages around any closed loop is zero",
+   "The sum of the resistances in parallel is zero",
+   "The current entering a junction is always greater than the current leaving it",
+   "The algebraic sum of the currents meeting at the junction is zero"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "Electrical Engineering",
+  "topic": "Temperature Coefficient",
+  "q": "The temperature coefficient of resistance of copper is:",
+  "options": [
+   "Negative",
+   "Zero",
+   "Positive",
+   "Infinite"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "Electrical Engineering",
+  "topic": "Conductance",
+  "q": "The reciprocal of the resistance of a conductor is called its:",
+  "options": [
+   "Conductance",
+   "Inductance",
+   "Impedance",
+   "Capacitance"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "Electrical Engineering",
+  "topic": "Charge and Current",
+  "q": "A current of 2 A flows through a conductor for 5 minutes. The total charge that flows is:",
+  "options": [
+   "600 C",
+   "300 C",
+   "10 C",
+   "150 C"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 9,
+  "subject": "Electrical Engineering",
+  "topic": "Power",
+  "q": "The power dissipated in a 5 Ω resistor when 10 V is applied across it is:",
+  "options": [
+   "100 W",
+   "20 W",
+   "2 W",
+   "50 W"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 10,
+  "subject": "Electrical Engineering",
+  "topic": "Resistivity",
+  "q": "The resistivity of a material depends on:",
+  "options": [
+   "The length of the conductor only",
+   "The nature of the material and its temperature",
+   "The current flowing through the conductor",
+   "The cross-sectional area of the conductor only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "Electrical Engineering",
+  "topic": "AC Fundamentals",
+  "q": "The RMS value of a sinusoidal voltage having a peak value of 282.8 V is:",
+  "options": [
+   "400 V",
+   "141.4 V",
+   "200 V",
+   "282.8 V"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "Electrical Engineering",
+  "topic": "AC Circuits",
+  "q": "A series circuit has a resistance of 3 Ω and an inductive reactance of 4 Ω. Its impedance is:",
+  "options": [
+   "5 Ω",
+   "12 Ω",
+   "7 Ω",
+   "1 Ω"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "Electrical Engineering",
+  "topic": "Power Factor",
+  "q": "A load consumes 3 kW of active power and 5 kVA of apparent power. Its power factor is:",
+  "options": [
+   "1.0",
+   "0.8",
+   "0.5",
+   "0.6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "Electrical Engineering",
+  "topic": "Resonance",
+  "q": "A series RLC circuit has L = 0.1 H and C = 100 µF. Its resonant frequency is approximately:",
+  "options": [
+   "159 Hz",
+   "15.9 Hz",
+   "50.3 Hz",
+   "503 Hz"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "Electrical Engineering",
+  "topic": "Resonance",
+  "q": "At series resonance, the power factor of the RLC circuit becomes:",
+  "options": [
+   "0.5 lagging",
+   "0.5 leading",
+   "Zero",
+   "Unity"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Electrical Engineering",
+  "topic": "Q Factor",
+  "q": "In a series RLC circuit, R = 10 Ω and L = 0.1 H. At 50 Hz supply frequency, the quality factor Q of the circuit is approximately:",
+  "options": [
+   "0.314",
+   "31.4",
+   "6.28",
+   "3.14"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "Electrical Engineering",
+  "topic": "AC Circuits",
+  "q": "In a purely inductive circuit, the reactive power is:",
+  "options": [
+   "Equal to VI/2",
+   "Equal to VI",
+   "Zero",
+   "Equal to I²R"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "Electrical Engineering",
+  "topic": "AC Circuits",
+  "q": "The average power absorbed by a pure capacitor over a complete cycle is:",
+  "options": [
+   "Maximum",
+   "Zero",
+   "VI",
+   "VI/2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "Electrical Engineering",
+  "topic": "Three-Phase Systems",
+  "q": "In a balanced star-connected three-phase system, if the line voltage is 400 V, the phase voltage is approximately:",
+  "options": [
+   "231 V",
+   "400 V",
+   "200 V",
+   "692 V"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "Electrical Engineering",
+  "topic": "AC Circuits",
+  "q": "The capacitive reactance of a 200 µF capacitor at 50 Hz supply is approximately:",
+  "options": [
+   "31.8 Ω",
+   "15.9 Ω",
+   "159.2 Ω",
+   "7.96 Ω"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "Electrical Engineering",
+  "topic": "Capacitors",
+  "q": "Two capacitors of 4 µF and 6 µF are connected in series. Their equivalent capacitance is:",
+  "options": [
+   "1.5 µF",
+   "10 µF",
+   "5 µF",
+   "2.4 µF"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "Electrical Engineering",
+  "topic": "Network Theorems",
+  "q": "The superposition theorem states that in a linear network, the response in any element is:",
+  "options": [
+   "Equal to the response of the largest source only",
+   "The product of the responses of all the sources",
+   "Always zero when more than one source is present",
+   "The algebraic sum of the responses caused by each source acting alone"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "Electrical Engineering",
+  "topic": "Induction Motors",
+  "q": "The synchronous speed of a 4-pole induction motor supplied at 50 Hz is:",
+  "options": [
+   "1500 rpm",
+   "750 rpm",
+   "3000 rpm",
+   "1000 rpm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "Electrical Engineering",
+  "topic": "Induction Motors",
+  "q": "A 4-pole, 50 Hz induction motor runs at 1440 rpm on full load. Its slip is:",
+  "options": [
+   "10%",
+   "2%",
+   "6%",
+   "4%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "Electrical Engineering",
+  "topic": "DC Motors",
+  "q": "The speed of a DC shunt motor is most commonly controlled by varying the:",
+  "options": [
+   "Number of poles",
+   "Supply frequency",
+   "Commutator segments",
+   "Field flux"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "Electrical Engineering",
+  "topic": "DC Machines",
+  "q": "A 4-pole DC generator has a flux per pole of 0.02 Wb, 400 armature conductors and runs at 1500 rpm. With wave winding, its generated EMF is:",
+  "options": [
+   "800 V",
+   "400 V",
+   "200 V",
+   "100 V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Electrical Engineering",
+  "topic": "DC Motors",
+  "q": "The electromagnetic torque of a DC machine is directly proportional to the product of:",
+  "options": [
+   "Armature resistance and current",
+   "Applied voltage and speed",
+   "Pole flux and armature current",
+   "Speed and pole flux"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "Electrical Engineering",
+  "topic": "Induction Motors",
+  "q": "For a 50 Hz induction motor running at 5% slip, the frequency of the rotor currents is:",
+  "options": [
+   "50 Hz",
+   "2.5 Hz",
+   "47.5 Hz",
+   "5 Hz"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 29,
+  "subject": "Electrical Engineering",
+  "topic": "Induction Motors",
+  "q": "When a three-phase induction motor is started by a star-delta starter, its starting torque as compared to direct-on-line starting is:",
+  "options": [
+   "One-third",
+   "One-half",
+   "Three times",
+   "The same"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "Electrical Engineering",
+  "topic": "Synchronous Machines",
+  "q": "A 4-pole alternator running at 1500 rpm generates an EMF of frequency:",
+  "options": [
+   "50 Hz",
+   "25 Hz",
+   "100 Hz",
+   "60 Hz"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Electrical Engineering",
+  "topic": "Single-Phase Motors",
+  "q": "A ceiling fan normally uses a:",
+  "options": [
+   "Synchronous motor",
+   "DC series motor",
+   "Universal motor",
+   "Capacitor-start capacitor-run single-phase induction motor"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 32,
+  "subject": "Electrical Engineering",
+  "topic": "Special Machines",
+  "q": "A stepper motor has 200 steps per revolution. Its step angle is:",
+  "options": [
+   "0.9°",
+   "1.8°",
+   "3.6°",
+   "7.2°"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Electrical Engineering",
+  "topic": "Special Machines",
+  "q": "A universal motor can work on:",
+  "options": [
+   "DC supply only",
+   "Both AC and DC supply",
+   "Three-phase AC supply only",
+   "AC supply only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "Electrical Engineering",
+  "topic": "Losses and Efficiency",
+  "q": "The copper loss in an electrical machine varies with load current as:",
+  "options": [
+   "The current itself",
+   "It remains constant",
+   "Square of the current",
+   "Cube of the current"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 35,
+  "subject": "Electrical Engineering",
+  "topic": "Losses and Efficiency",
+  "q": "A machine delivers 9 kW output and its total losses are 1 kW. Its efficiency is:",
+  "options": [
+   "80%",
+   "90%",
+   "85%",
+   "95%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "Electrical Engineering",
+  "topic": "DC Motors",
+  "q": "A DC motor is supplied at 220 V and draws 10 A through an armature resistance of 2 Ω. Its back EMF is:",
+  "options": [
+   "20 V",
+   "220 V",
+   "200 V",
+   "240 V"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "A transformer has 500 turns in the primary and 100 turns in the secondary. If 220 V is applied to the primary, the secondary voltage is:",
+  "options": [
+   "22 V",
+   "1100 V",
+   "44 V",
+   "220 V"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 38,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "A transformer works on the principle of mutual induction and therefore:",
+  "options": [
+   "Works better on DC than on AC",
+   "Requires slip rings",
+   "Cannot work on a DC supply",
+   "Needs a rotating magnetic field"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "A transformer delivers 9.5 kW to the load and its total losses are 0.5 kW. Its efficiency is:",
+  "options": [
+   "99%",
+   "95%",
+   "90%",
+   "85%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "All-day efficiency is an important performance measure for:",
+  "options": [
+   "Auto-transformers used for starting motors",
+   "Current transformers",
+   "Distribution transformers",
+   "Power transformers at full load only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "The core loss of a transformer depends mainly on:",
+  "options": [
+   "Load power factor",
+   "Load current",
+   "Ambient temperature only",
+   "Supply voltage and frequency"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Electrical Engineering",
+  "topic": "Transformer Testing",
+  "q": "In transformer testing, the open-circuit test gives the ________ and the short-circuit test gives the ________.",
+  "options": [
+   "Core loss; copper loss",
+   "Copper loss; copper loss",
+   "Copper loss; core loss",
+   "Core loss; core loss"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "A transformer has a no-load secondary voltage of 240 V and a full-load secondary voltage of 230 V. Its voltage regulation is approximately:",
+  "options": [
+   "4.35%",
+   "8.7%",
+   "2.35%",
+   "10 V"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 44,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "Compared with a two-winding transformer of the same rating, an auto-transformer uses:",
+  "options": [
+   "More copper",
+   "No copper at all",
+   "The same amount of copper",
+   "Less copper"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Electrical Engineering",
+  "topic": "Transformer Protection",
+  "q": "The Buchholz relay is used to protect a transformer against:",
+  "options": [
+   "External short circuits only",
+   "Lightning surges on the line",
+   "Internal faults producing gas",
+   "Overloading of the cooling fans"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "Electrical Engineering",
+  "topic": "Transformers",
+  "q": "A single-phase transformer delivers 25 A at 400 V on the secondary side. Its kVA rating is:",
+  "options": [
+   "10 kVA",
+   "16 kVA",
+   "25 kVA",
+   "40 kVA"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "q": "Which of the following is an extra-high-voltage (EHV) transmission level in India?",
+  "options": [
+   "400 kV",
+   "230 V",
+   "33 kV",
+   "11 kV"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 48,
+  "subject": "Electrical Engineering",
+  "topic": "Transmission Lines",
+  "q": "The skin effect in a transmission conductor:",
+  "options": [
+   "Is independent of frequency",
+   "Increases with the supply frequency",
+   "Decreases with the supply frequency",
+   "Occurs only in DC lines"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Electrical Engineering",
+  "topic": "Transmission Lines",
+  "q": "Corona loss in a transmission line increases with:",
+  "options": [
+   "Length of the line only",
+   "Load power factor",
+   "Conductor diameter",
+   "Supply frequency and operating voltage"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Electrical Engineering",
+  "topic": "Transmission Lines",
+  "q": "A transmission line has a span of 200 m, conductor weight 1 kg/m and tension 2000 kg. The sag of the conductor is:",
+  "options": [
+   "2.5 m",
+   "10 m",
+   "5 m",
+   "1.25 m"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Electrical Engineering",
+  "topic": "Transmission Lines",
+  "q": "The Ferranti effect is the phenomenon in which:",
+  "options": [
+   "The sending-end voltage falls below the receiving-end voltage on full load",
+   "The power factor becomes unity at no load",
+   "The receiving-end voltage rises above the sending-end voltage at no load",
+   "The line current becomes zero at resonance"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Electrical Engineering",
+  "topic": "Protection",
+  "q": "Which relay is most commonly used for the protection of a transmission line?",
+  "options": [
+   "Distance relay",
+   "Differential relay for the generator",
+   "Buchholz relay",
+   "Overcurrent relay only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Electrical Engineering",
+  "topic": "Switchgear",
+  "q": "SF6 in an SF6 circuit breaker stands for:",
+  "options": [
+   "Sulphur hexafluoride gas",
+   "Silicon fluoride gas",
+   "Sodium hexafluoride gas",
+   "Sulphur fluoride liquid"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "q": "A power station has an average load of 400 MW and a maximum demand of 800 MW. Its load factor is:",
+  "options": [
+   "0.25",
+   "0.8",
+   "2.0",
+   "0.5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "q": "The diversity factor of a power system is always:",
+  "options": [
+   "Less than 1",
+   "Equal to zero",
+   "Greater than or equal to 1",
+   "Equal to the load factor"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Electrical Engineering",
+  "topic": "Per-Unit System",
+  "q": "A load of 25 MVA expressed on a base of 100 MVA is:",
+  "options": [
+   "0.25 pu",
+   "2.5 pu",
+   "0.025 pu",
+   "4.0 pu"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "Electrical Engineering",
+  "topic": "Measuring Instruments",
+  "q": "Which instrument checks the insulation condition of a cable by applying a high DC voltage?",
+  "options": [
+   "Frequency meter",
+   "Wattmeter",
+   "Megger",
+   "Tong tester"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 58,
+  "subject": "Electrical Engineering",
+  "topic": "Energy Meters",
+  "q": "An energy meter has a meter constant of 1000 revolutions per kWh. If its disc makes 500 revolutions in 30 minutes, the load is:",
+  "options": [
+   "2 kW",
+   "0.5 kW",
+   "4 kW",
+   "1 kW"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Electrical Engineering",
+  "topic": "Measuring Instruments",
+  "q": "A wattmeter measures:",
+  "options": [
+   "Reactive power only",
+   "Apparent power only",
+   "Active power",
+   "Energy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "Electrical Engineering",
+  "topic": "Measuring Instruments",
+  "q": "A moving-coil meter has a full-scale current of 1 mA and a resistance of 100 Ω. To use it as a 10 A ammeter, the shunt resistance required is approximately:",
+  "options": [
+   "0.01 Ω",
+   "10 Ω",
+   "100 Ω",
+   "1 Ω"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Electrical Engineering",
+  "topic": "Measuring Instruments",
+  "q": "A voltmeter is connected ________ across the circuit and has ________ resistance.",
+  "options": [
+   "In series; low",
+   "In series; high",
+   "In parallel; low",
+   "In parallel; high"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "Electrical Engineering",
+  "topic": "Measuring Instruments",
+  "q": "A cathode-ray oscilloscope (CRO) can be used to measure:",
+  "options": [
+   "Energy consumption",
+   "Only resistance",
+   "The frequency and time period of a waveform",
+   "Only DC voltage"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 63,
+  "subject": "Electrical Engineering",
+  "topic": "Measurement Errors",
+  "q": "The true value of a voltage is 100 V but a voltmeter reads 102 V. The percentage error is:",
+  "options": [
+   "0.2%",
+   "20%",
+   "1%",
+   "2%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "Electrical Engineering",
+  "topic": "Instrument Transformers",
+  "q": "In a current transformer, the secondary winding must never be left open-circuited while the primary is energised because:",
+  "options": [
+   "The meter reads zero safely",
+   "The primary current becomes zero",
+   "A dangerously high voltage is induced in the secondary",
+   "The core gets demagnetised permanently"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Electrical Engineering",
+  "topic": "Semiconductor Devices",
+  "q": "In a silicon PN junction diode at room temperature, the barrier potential is approximately:",
+  "options": [
+   "0.3 V",
+   "0.7 V",
+   "1.1 V",
+   "0.2 V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 66,
+  "subject": "Electrical Engineering",
+  "topic": "Semiconductor Devices",
+  "q": "In a simple shunt regulator circuit, the component that holds the output voltage nearly constant in reverse breakdown is the:",
+  "options": [
+   "Varactor diode",
+   "Photodiode",
+   "Tunnel diode",
+   "Zener diode"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Electrical Engineering",
+  "topic": "Transistors",
+  "q": "A transistor has a current gain β = 100 and a base current of 20 µA. Its collector current is:",
+  "options": [
+   "0.2 mA",
+   "2 mA",
+   "20 mA",
+   "200 mA"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "Electrical Engineering",
+  "topic": "Semiconductor Devices",
+  "q": "A light-emitting diode (LED) emits light when it is:",
+  "options": [
+   "Connected with no supply",
+   "Reverse biased",
+   "Forward biased",
+   "Heated above 200°C"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Electrical Engineering",
+  "topic": "Digital Electronics",
+  "q": "The binary number 1011 is equal to the decimal number:",
+  "options": [
+   "11",
+   "13",
+   "7",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "Electrical Engineering",
+  "topic": "Operational Amplifiers",
+  "q": "An inverting amplifier uses Rf = 100 kΩ and R1 = 10 kΩ. The magnitude of its voltage gain is:",
+  "options": [
+   "100",
+   "1",
+   "0.1",
+   "10"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "Electrical Engineering",
+  "topic": "Rectifiers",
+  "q": "In a full-wave rectifier supplied at 50 Hz, the ripple frequency of the output is:",
+  "options": [
+   "100 Hz",
+   "25 Hz",
+   "50 Hz",
+   "200 Hz"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "q": "Once triggered, a silicon-controlled rectifier (SCR) remains ON until:",
+  "options": [
+   "The supply voltage doubles",
+   "The anode current falls below the holding current",
+   "The gate pulse is removed immediately",
+   "The gate current is increased further"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "q": "The transfer function of a system is defined as the Laplace transform of the output divided by the Laplace transform of the input, with:",
+  "options": [
+   "All initial conditions zero",
+   "The input held constant",
+   "The feedback removed",
+   "All initial conditions at maximum"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "q": "Negative feedback in a control system is used mainly to:",
+  "options": [
+   "Make the system unstable",
+   "Reduce sensitivity to parameter variations",
+   "Remove the need for a sensor",
+   "Increase the gain to infinity"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "q": "A first-order system reaches about 63.2% of its final value in:",
+  "options": [
+   "Four time constants",
+   "Half a time constant",
+   "Two time constants",
+   "One time constant"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "q": "Without finding the roots of the characteristic equation, the number of poles in the right half of the s-plane can be found from the:",
+  "options": [
+   "Routh-Hurwitz criterion",
+   "Bode plot only",
+   "Root locus only",
+   "Nyquist plot only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 77,
+  "subject": "Electrical Engineering",
+  "topic": "Illumination",
+  "q": "A lamp of luminous intensity 100 candela is placed 2 m above a surface. The illumination directly below the lamp is:",
+  "options": [
+   "100 lux",
+   "200 lux",
+   "50 lux",
+   "25 lux"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "Electrical Engineering",
+  "topic": "Electric Heating",
+  "q": "Induction heating is used mainly for heating:",
+  "options": [
+   "Non-conducting ceramics",
+   "Metals, by eddy currents induced in them",
+   "Water in a kettle",
+   "Air in a room heater"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "Electrical Engineering",
+  "topic": "Welding",
+  "q": "An arc-welding transformer is designed to give an output of:",
+  "options": [
+   "High voltage and high current",
+   "Low voltage and high current",
+   "Low voltage and low current",
+   "High voltage and low current"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "Electrical Engineering",
+  "topic": "Electric Traction",
+  "q": "The DC series motor is preferred for electric traction mainly because it provides:",
+  "options": [
+   "High starting torque",
+   "Unity power factor",
+   "Constant speed at all loads",
+   "Low starting current"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "English",
+  "topic": "Vocabulary",
+  "q": "Choose the word nearest in meaning to “Industrious”.",
+  "options": [
+   "Hardworking",
+   "Careless",
+   "Idle",
+   "Lazy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "English",
+  "topic": "Spelling",
+  "q": "Select the word that is spelt correctly.",
+  "options": [
+   "Saprate",
+   "Separete",
+   "Seperate",
+   "Separate"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "English",
+  "topic": "Vocabulary",
+  "q": "Select the antonym of “Frugal”.",
+  "options": [
+   "Extravagant",
+   "Careful",
+   "Thrifty",
+   "Economical"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "English",
+  "topic": "Voice",
+  "q": "Choose the correct passive form of: “The gardener waters the plants every morning.”",
+  "options": [
+   "The plants have watered by the gardener every morning.",
+   "The plants were watered by the gardener every morning.",
+   "The plants are watered by the gardener every morning.",
+   "The plants are being watered by the gardener every morning."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "English",
+  "topic": "Prepositions",
+  "q": "Fill in the blank: “The cat is hiding ___ the bed.”",
+  "options": [
+   "under",
+   "at",
+   "in",
+   "on"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Quantitative Aptitude",
+  "topic": "Average",
+  "q": "The average of 18, 24, 30, 36 and 42 is:",
+  "options": [
+   "45",
+   "30",
+   "40",
+   "35"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "The simple interest on Rs. 6000 at 8% per annum for 4 years is:",
+  "options": [
+   "Rs. 2400",
+   "Rs. 1600",
+   "Rs. 1920",
+   "Rs. 1200"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "30% of 450 is:",
+  "options": [
+   "120",
+   "135",
+   "150",
+   "165"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 89,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time, Speed and Distance",
+  "q": "A train covers 270 km in 3 hours. Its average speed is:",
+  "options": [
+   "80 km/h",
+   "100 km/h",
+   "60 km/h",
+   "90 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 90,
+  "subject": "Quantitative Aptitude",
+  "topic": "LCM",
+  "q": "The least common multiple (LCM) of 12 and 18 is:",
+  "options": [
+   "72",
+   "108",
+   "24",
+   "36"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next term in the series: 4, 10, 22, 46, 94, ?",
+  "options": [
+   "186",
+   "190",
+   "192",
+   "188"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If PEN is coded as QFO, then INK is coded as:",
+  "options": [
+   "KOL",
+   "JOK",
+   "JOL",
+   "HOL"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "Reasoning",
+  "topic": "Blood Relations",
+  "q": "Ravi's mother is the sister of Shyam. How is Shyam related to Ravi?",
+  "options": [
+   "Father",
+   "Brother",
+   "Maternal uncle",
+   "Paternal uncle"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 94,
+  "subject": "Reasoning",
+  "topic": "Direction Sense",
+  "q": "A woman walks 6 km towards the west and then 8 km towards the south. How far is she from her starting point?",
+  "options": [
+   "48 km",
+   "2 km",
+   "14 km",
+   "10 km"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 16, 25, 36, 50",
+  "options": [
+   "16",
+   "50",
+   "36",
+   "25"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "General Knowledge",
+  "topic": "PSUs",
+  "q": "Rashtriya Chemicals and Fertilizers Ltd (RCF Ltd) operates its fertiliser plants at:",
+  "options": [
+   "Kota and Gorakhpur",
+   "Panipat and Mathura",
+   "Trombay and Thal",
+   "Vijaypur and Nangal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 97,
+  "subject": "General Knowledge",
+  "topic": "International Organisations",
+  "q": "The headquarters of the International Solar Alliance is located at:",
+  "options": [
+   "Nairobi, Kenya",
+   "New Delhi",
+   "Geneva, Switzerland",
+   "Gurugram, Haryana"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 98,
+  "subject": "General Knowledge",
+  "topic": "Indian Constitution",
+  "q": "Which Article of the Indian Constitution provides for the Finance Commission?",
+  "options": [
+   "Article 370",
+   "Article 280",
+   "Article 356",
+   "Article 324"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "General Knowledge",
+  "topic": "Chemistry in Industry",
+  "q": "In the Haber process for manufacturing ammonia, nitrogen is reacted with:",
+  "options": [
+   "Methane",
+   "Oxygen",
+   "Hydrogen",
+   "Carbon dioxide"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "General Knowledge",
+  "topic": "States of India",
+  "q": "The state animal of Maharashtra is the:",
+  "options": [
+   "One-horned rhinoceros",
+   "Bengal tiger",
+   "Indian giant squirrel",
+   "Asiatic lion"
+  ],
+  "correct": 3
+ }
+]

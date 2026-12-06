@@ -64725,7 +64725,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "nlc-paramedical-nurse-model-1"
  },
  {
   "slug": "cihts-sarnath-advt-03-2026",
@@ -65412,7 +65413,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "rcf-technician-electrical-model-1"
  },
  {
   "slug": "ippb-cyber-security-expert-2026",

@@ -434,6 +434,14 @@ ADMIT_ITEMS = (
             if (e.get('admit') or {}).get('status') == 'expected'),
            key=lambda it: it['date'] or '9999'))
 
+# Spotlight pin (SEO blueprint 7.1, 6 Dec 2026): during the UGC NET
+# admit-card rush the exam's page is pinned first on /admit-cards/ and as
+# a strip above the homepage exam cards. Build-date guarded — a build
+# after SPOTLIGHT_UNTIL simply stops pinning, no data edit needed.
+SPOTLIGHT_SLUG = 'ugc-net-december-2026'
+SPOTLIGHT_UNTIL = datetime.date(2026, 12, 14)
+SPOTLIGHT_ACTIVE = datetime.date.today() <= SPOTLIGHT_UNTIL
+
 OPEN_EXAMS = [e for e in EXAMS if exam_stage(e) == 'open']
 RESULT_EXAMS = sorted((e for e in EXAMS if exam_stage(e) != 'open'),
                       key=exam_closed_date, reverse=True)
@@ -779,6 +787,25 @@ for _e in [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO][:4]
                '<h3>%s</h3><p>%s</p><span class="rt">%s</span></a>'
                % (_e['slug'], esc(_e['advt']), _cls, esc(_status), esc(_c['name']), esc(_c['tagline']), ' \u00b7 '.join(_facts)))
 index = replace_block(index, 'home:exams', ''.join(_ec))
+# Homepage spotlight strip (SEO blueprint 7.1): the UGC NET admit page
+# pinned directly above the exam cards during the admit-card rush. It is
+# an addition beside the sorted cards — the A1 date filter and the card
+# order above are untouched. Build-date guarded: after SPOTLIGHT_UNTIL
+# the strip renders empty and disappears on its own. The copy flips with
+# the exam's admit status, so the day the card releases (status 'out')
+# the strip starts saying so without an edit here.
+_spot_html = ''
+if SPOTLIGHT_ACTIVE:
+    _ugc = _EXAM_BY_SLUG.get(SPOTLIGHT_SLUG)
+    if _ugc and (_ugc.get('admit') or {}).get('status') in ('expected', 'out'):
+        if _ugc['admit'].get('status') == 'out':
+            _spot_txt = 'Admit Card OUT: UGC NET December 2026 — download now · exam-day checklist'
+        else:
+            _spot_txt = 'Admit Card: UGC NET December 2026 — expected today, download link + exam-day checklist'
+        _spot_html = ('<a class="spot-strip" href="/exam-forms/%s/">'
+                      '<span class="spot-strip-tag">🎫 Admit Card</span><span>%s →</span></a>'
+                      % (SPOTLIGHT_SLUG, _spot_txt))
+index = replace_block(index, 'home:spot', _spot_html)
 # Evergreen Govt Portal Kits strip (SEO blueprint, 6 Dec 2026): five
 # dedicated pre-set pages for the portals people use all year — PAN, EPFO,
 # Sarathi DL, Passport Seva and Scholarships. The section shell is inserted
@@ -1563,12 +1590,15 @@ def admit_card(e, lang):
     if out and a.get('link'):
         dbtn = '<a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a>' % (
             a['link'], 'Admit Card Download करो ↗' if hi else 'Download Admit Card ↗')
-    return ('<article class="ecard acard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
-            '<span class="status-chip %s">%s</span></div>'
+    _spot = SPOTLIGHT_ACTIVE and e['slug'] == SPOTLIGHT_SLUG
+    return ('<article class="ecard acard%s" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
+            '<span class="status-chip %s">%s</span></div>%s'
             '<span class="cat">%s</span><h3><a href="/%s">%s</a></h3>'
             '<div class="ecard-grid">%s</div>'
             '<div class="ecard-foot"><a class="btn" href="/%s">%s</a>%s</div></article>'
-            % (_search_text(e), esc(e['advt']), cls, esc(status), esc(e['board_hi' if hi else 'board_en']),
+            % (' spot' if _spot else '', _search_text(e), esc(e['advt']), cls, esc(status),
+               '<p class="spot-tag">📌 Spotlight</p>' if _spot else '',
+               esc(e['board_hi' if hi else 'board_en']),
                path, esc(c['name']), grid, path,
                'पूरी जानकारी →' if hi else 'Full details →', dbtn))
 
@@ -1843,6 +1873,79 @@ def exams_for_tool(t):
     return out
 
 
+def _stamp_today():
+    """'6 Dec 2026' — the build date, for 'Updated:' stamps."""
+    t = datetime.date.today()
+    return '%d %s %d' % (t.day, t.strftime('%b'), t.year)
+
+
+def admit_hero(e, lang):
+    """Top-of-page status badge + official download CTA for admit-card
+    pages (SEO blueprint 7.1). Driven entirely by the exam's admit dict:
+    while the status is 'expected', the entry's hero_en / hero_hi line
+    shows (a computed line is the fallback); the day the lifecycle flips
+    the status to 'out' and sets the direct link, the same block becomes
+    'Admit Card OUT — Download Now' with the primary download button —
+    no template change. The stamp is the build date, so every rebuild
+    refreshes it."""
+    a = e.get('admit') or {}
+    hi = lang == 'hi'
+    out = a.get('status') == 'out'
+    link = a.get('link') or e['links'].get('site') or ''
+    if out:
+        cls = 'out'
+        chip = 'Admit Card आ गया' if hi else 'Admit card out'
+        line = 'Admit Card आ गया — अभी Download करो' if hi else 'Admit Card OUT — Download Now'
+        btn = 'Admit Card Download करो ↗' if hi else 'Download Admit Card ↗'
+    else:
+        cls = 'soon'
+        chip = a.get('chip_hi' if hi else 'chip_en') or ('Admit Card जल्द' if hi else 'Admit card soon')
+        line = a.get('hero_hi' if hi else 'hero_en')
+        if not line:
+            line = (('Admit Card: Expected %s — Direct Link जल्द आ रहा है' % dstr(a['date'], 'hi')) if a.get('date') else
+                    'Admit Card जल्द आ रहा है — Direct Link Coming') if hi else \
+                   (('Admit Card: Expected %s — Direct Link Coming' % dstr(a['date'])) if a.get('date') else
+                    'Admit Card: Expected Soon — Direct Link Coming')
+        btn = 'आधिकारिक Admit Card Page →' if hi else 'Official Admit Card Page →'
+    return ('<div class="admit-hero"><p class="admit-hero-line"><span class="status-chip %s">%s</span> '
+            '<b>%s</b></p>'
+            '<p><a class="btn primary lg" href="%s" target="_blank" rel="noopener">%s</a></p>'
+            '<p class="admit-hero-meta">Updated: %s · %s: %s</p></div>'
+            % (cls, esc(chip), esc(line), esc(link), btn, _stamp_today(),
+               'आधिकारिक site' if hi else 'Official site', esc(e['portal'])))
+
+
+def exam_hall_strip(lang):
+    """Exam Hall Utility Strip (SEO blueprint 7.1): two high-contrast
+    tool buttons under the download block of every admit-card page — the
+    two things a candidate scrambles for the night before the exam.
+    Reusable by design; not tied to any one exam."""
+    hi = lang == 'hi'
+    return ('<div class="hall-strip"><b>%s</b>'
+            '<div class="hall-btns"><a class="btn primary" href="/passport-photo/">%s</a>'
+            '<a class="btn primary" href="/mask-aadhaar/">%s</a></div>'
+            '<p>%s</p></div>' % (
+                'Exam Hall Utility — exam से पहले तैयार रखो' if hi else 'Exam Hall Utility — be ready before exam day',
+                '📸 8-Photo A4 Print Sheet बनाओ' if hi else '📸 Make 8-Photo A4 Print Sheet',
+                '🪪 Masked Aadhaar PDF बनाओ' if hi else '🪪 Create Masked Aadhaar PDF',
+                '100% Browser-Based, Nothing Uploaded — file तुम्हारे device से बाहर नहीं जाती।' if hi else
+                '100% Browser-Based, Nothing Uploaded — your files never leave your device.'))
+
+
+def hall_docs_box(e, lang):
+    """Exam-day documents checklist box. Data-driven: renders only where
+    the exam entry carries an en/hi 'hall_docs' list, so any exam can
+    opt in by adding the data."""
+    docs = e[lang].get('hall_docs') or []
+    if not docs:
+        return ''
+    hi = lang == 'hi'
+    return ('<div class="hall-docs"><h2>%s</h2><ul>%s</ul></div>' % (
+        'Exam Day Documents Checklist — ये साथ लेकर जाना है' if hi else
+        'Exam-day documents checklist — carry these',
+        ''.join('<li>%s</li>' % esc(x) for x in docs)))
+
+
 def exam_detail(e, lang):
     c, d = e[lang], e['dates']
     hi = lang == 'hi'
@@ -1866,6 +1969,15 @@ def exam_detail(e, lang):
     body = ['<section class="seo exam">', crumb_html]
     body.append('<p class="lead">%s</p>' % esc(c['tagline']))
     body.append('<p><span class="status-chip %s">%s</span></p>' % (cls, esc(status)))
+    if e.get('admit_page') and _admit:
+        # Admit-card pages lead with the download block (blueprint 7.1):
+        # status badge + official CTA, the exam-hall utility strip and,
+        # where the data exists, the exam-day documents checklist.
+        body.append(admit_hero(e, lang))
+        body.append(exam_hall_strip(lang))
+        _hd = hall_docs_box(e, lang)
+        if _hd:
+            body.append(_hd)
     facts = []
     if e.get('posts'):
         facts.append(('कुल पद' if hi else 'Posts', '{:,}'.format(e['posts'])))
@@ -1891,12 +2003,17 @@ def exam_detail(e, lang):
         if _admit.get('date'):
             _ap.append('<p><b>%s:</b> %s</p>' % ('तारीख़' if hi else ('Released' if _a_out else 'Expected'),
                                                  dstr(_admit['date'], lang)))
+        # Admit-card pages carry the CTA in the top download block
+        # (admit_hero) — the panel below keeps the note, date and the
+        # all-cards link, without repeating the same button.
         if _a_out and _admit.get('link'):
-            _ap.append('<p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
-                _admit['link'], 'Admit Card Download करो ↗' if hi else 'Download Admit Card ↗'))
+            if not e.get('admit_page'):
+                _ap.append('<p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
+                    _admit['link'], 'Admit Card Download करो ↗' if hi else 'Download Admit Card ↗'))
         elif _admit.get('link'):
-            _ap.append('<p><a class="btn" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
-                _admit['link'], 'आधिकारिक Admit Card Page →' if hi else 'Official Admit Card Page →'))
+            if not e.get('admit_page'):
+                _ap.append('<p><a class="btn" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
+                    _admit['link'], 'आधिकारिक Admit Card Page →' if hi else 'Official Admit Card Page →'))
         _ap.append('<p><a href="/%sadmit-cards/">%s</a></p>' % (
             'hi/' if hi else '', 'सभी Admit Cards देखो →' if hi else 'See all Admit Cards →'))
         body.append('<div class="result-panel admit">%s</div>' % ''.join(_ap))
@@ -2284,6 +2401,13 @@ for _lang in ('en', 'hi'):
 for _kind in ('result', 'admit'):
     _is_res = _kind == 'result'
     _items_all = RESULT_ITEMS if _is_res else ADMIT_ITEMS
+    if not _is_res and SPOTLIGHT_ACTIVE:
+        # Spotlight pin (blueprint 7.1): the pinned exam's card leads the
+        # admit-cards hub while the pin is active; every other card keeps
+        # its normal order, and the ItemList schema follows the same loop.
+        _pin = [it for it in _items_all if (it.get('exam') or {}).get('slug') == SPOTLIGHT_SLUG]
+        if _pin:
+            _items_all = _pin + [it for it in _items_all if it is not _pin[0]]
     for _lang in ('en', 'hi'):
         _hi = _lang == 'hi'
         _base = 'hi/' if _hi else ''

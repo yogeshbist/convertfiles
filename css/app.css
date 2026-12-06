@@ -715,6 +715,29 @@ a.prow:hover{background:var(--surface-2)}
 .result-panel b{font-size:16.5px;color:var(--ink)}
 .result-panel p{margin:6px 0;color:var(--ink-2)}
 .result-panel p:last-child{margin-bottom:0}
+/* Admit-card download block, exam-hall utility strip and documents
+   checklist (SEO blueprint 7.1, 6 Dec 2026). Theme variables only. */
+.admit-hero{background:var(--surface);border:1px solid var(--line-2);border-left:4px solid var(--accent);border-radius:var(--r-lg);padding:16px 18px;margin:14px 0}
+.admit-hero-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.admit-hero-line b{font-size:17px;color:var(--ink);line-height:1.35}
+.admit-hero p{margin:6px 0;color:var(--ink-2)}
+.admit-hero p:last-child{margin-bottom:0}
+.admit-hero-meta{font-size:13px;color:var(--muted)}
+.hall-strip{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-lg);padding:16px 18px;margin:14px 0}
+.hall-strip b{font-size:16.5px;color:var(--ink)}
+.hall-btns{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 8px}
+.hall-strip p{margin:0;font-size:13.5px;color:var(--muted)}
+.hall-docs{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-lg);padding:16px 18px;margin:14px 0}
+.hall-docs h2{margin-top:0}
+.hall-docs ul{margin:0;padding-left:22px;color:var(--ink-2);line-height:1.65}
+.hall-docs li{margin:5px 0}
+/* Spotlight pin (blueprint 7.1): highlighted hub card + homepage strip,
+   rendered only while the build-date guard in build.py is active. */
+.ecard.spot{border:2px solid var(--accent);box-shadow:var(--shadow-lg)}
+.spot-tag{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-d)}
+.spot-strip{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--accent-soft);border:1px solid var(--accent);border-radius:12px;padding:12px 16px;margin:0 0 16px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
+.spot-strip:hover{border-color:var(--accent-d);color:var(--accent-d)}
+.spot-strip-tag{background:var(--accent);color:var(--accent-ink);border-radius:99px;padding:3px 11px;font-size:12.5px;font-weight:700;white-space:nowrap}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:4px 0 6px}
 .fact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);min-width:0}
 .fact span{display:block;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}

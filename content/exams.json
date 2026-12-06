@@ -61512,7 +61512,9 @@
    "chip_en": "Admit card 7 Dec",
    "chip_hi": "Admit card 7 Dec",
    "note_en": "City intimation slip is out since 25 November 2026. The admit card — with your centre, date and shift — is scheduled for 7 December 2026 on this portal.",
-   "note_hi": "City intimation slip 25 November 2026 se uplabdh hai. Admit card — jisme tumhara centre, date aur shift hoga — 7 December 2026 ko isi portal par aayega।"
+   "note_hi": "City intimation slip 25 November 2026 se uplabdh hai. Admit card — jisme tumhara centre, date aur shift hoga — 7 December 2026 ko isi portal par aayega।",
+   "hero_en": "Admit Card: Expected Today (7 Dec) — Direct Link Coming",
+   "hero_hi": "Admit Card: आज (7 Dec) expected है — Direct Link जल्द आ रहा है"
   },
   "en": {
    "name": "UGC NET December 2026",
@@ -61574,7 +61576,25 @@
     {
      "q": "Is the city intimation slip enough to enter the exam hall?",
      "a": "No. The city slip only tells you the exam city. Entry is with the printed admit card and a photo ID only."
+    },
+    {
+     "q": "UGC NET Admit Card PDF not opening / blank page — how to fix it?",
+     "a": "This usually happens on release day, when the NTA portal is under heavy load, or when a download was interrupted midway. Fix it step by step: (1) Download again from the official portal only — ugcnet.nta.nic.in — with your application number and password. (2) If the page keeps loading or opens blank, try Chrome or a private/incognito window, and a different network if your office or college Wi-Fi blocks downloads. (3) If the downloaded PDF itself opens blank, delete it and download again on a stable connection — a cut download is the most common cause. (4) Still stuck? Wait 30–60 minutes and retry; the link stays live till the exam. Never pay any website or agent for the admit card — it is free, and only on the NTA portal."
+    },
+    {
+     "q": "Admit Card + Self-Declaration ko 1 print-ready PDF kaise banayein",
+     "a": "Pehle admit card NTA portal se download karo — self-declaration / undertaking usi PDF ka hissa hota hai. Agar declaration ya ID proof alag file me hai, to teeno ko ek print-ready PDF me jodne ke liye isi page ka Merge tool use karo: /merge-pdf/ kholo, pehle admit card file add karo, phir self-declaration, Merge dabao — ek hi PDF ban jayegi. Tool browser me hi chalta hai, file kahin upload nahi hoti. Print A4 size par nikalo, aur self-declaration ghar se hi bharkar sign kar lo — exam hall me time bachega."
+    },
+    {
+     "q": "Passport photo size & A4 print sheet kaise banayein",
+     "a": "Exam hall ke liye wahi passport photo chahiye jo application form me upload ki thi. Ghar baithe A4 print sheet banane ke liye /passport-photo/ tool kholo aur apni photo add karo — tool ek A4 sheet par 8 passport-size (35 × 45 mm) photos bana deta hai. Phir sheet ka ek A4 print kisi bhi photo studio ya digital seva kendra se nikalwa lo — 8 photos taiyaar, alag se studio photo ki zaroorat nahi. File browser me hi banti hai, kahin upload nahi hoti."
     }
+   ],
+   "hall_docs": [
+    "Printed admit card (2 copies) with the self-declaration / undertaking page filled, signed and your photo pasted",
+    "2 passport-size photographs — the same as uploaded in the application form",
+    "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID",
+    "Transparent ballpoint pen"
    ]
   },
   "hi": {
@@ -61637,7 +61657,25 @@
     {
      "q": "Kya city intimation slip se exam hall me entry mil jayegi?",
      "a": "Nahi. City slip sirf exam city batati hai. Entry sirf printed admit card aur photo ID se milti hai।"
+    },
+    {
+     "q": "UGC NET Admit Card PDF नहीं खुल रहा / blank page आ रहा है — कैसे ठीक करें?",
+     "a": "यह आमतौर पर release वाले दिन होता है, जब NTA portal पर भीड़ ज्यादा होती है, या download बीच में रुक गया हो। Step by step ठीक करो: (1) सिर्फ official portal — ugcnet.nta.nic.in — से application number और password के साथ दोबारा download करो। (2) Page blank आ रहा है तो Chrome या private/incognito window में खोलो, और office/college Wi-Fi downloads block कर रहा हो तो network बदल कर देखो। (3) Download हुई PDF blank खुले तो उसे delete करके stable connection पर दोबारा download करो — आधा download ही सबसे आम कारण है। (4) फिर भी न हो तो 30–60 minute रुक कर दोबारा try करो; link exam तक live रहता है। Admit card के लिए किसी website या agent को पैसे बिल्कुल मत दो — यह free है और सिर्फ NTA portal पर मिलता है।"
+    },
+    {
+     "q": "Admit Card + Self-Declaration को 1 print-ready PDF कैसे बनाएं?",
+     "a": "पहले admit card NTA portal से download करो — self-declaration / undertaking उसी PDF का हिस्सा होता है। अगर declaration या ID proof अलग file में है, तो उन्हें एक print-ready PDF में जोड़ने के लिए इसी page का Merge tool use करो: /merge-pdf/ खोलो, पहले admit card file add करो, फिर self-declaration, Merge दबाओ — एक ही PDF बन जाएगी। Tool browser में ही चलता है, file कहीं upload नहीं होती। Print A4 size पर निकालो, और self-declaration घर से ही भरकर sign कर लो — exam hall में time बचेगा।"
+    },
+    {
+     "q": "Passport photo size और A4 print sheet कैसे बनाएं?",
+     "a": "Exam hall के लिए वही passport photo चाहिए जो application form में upload की थी। घर बैठे A4 print sheet बनाने के लिए /passport-photo/ tool खोलो और अपनी photo add करो — tool एक A4 sheet पर 8 passport-size (35 × 45 mm) photos बना देता है। फिर sheet का एक A4 print किसी भी photo studio या digital seva kendra से निकलवा लो — 8 photos तैयार। File browser में ही बनती है, कहीं upload नहीं होती।"
     }
+   ],
+   "hall_docs": [
+    "Print हुआ admit card (2 copies) — self-declaration / undertaking page भरकर sign किया हुआ, photo चिपकाया हुआ",
+    "2 passport-size photographs — वही जो application form में upload किए थे",
+    "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID",
+    "Transparent ballpoint pen"
    ]
   },
   "admit_page": true,

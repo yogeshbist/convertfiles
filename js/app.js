@@ -9,6 +9,18 @@
   var FAM_VAR = { image: 'var(--f-image)', doc: 'var(--f-doc)', table: 'var(--f-table)', data: 'var(--f-data)',
                   audio: 'var(--f-audio)', video: 'var(--f-video)', archive: 'var(--f-archive)', model3d: 'var(--f-model3d)', any: 'var(--f-any)' };
   var IMG_PREVIEW = /^(png|jpg|jpeg|jfif|webp|gif|bmp|svg|ico|avif)$/;
+  /* Low-memory devices (navigator.deviceMemory <= 4 — mostly budget Android
+     phones): a 600 MB video or an 800 MB archive cannot be held in one tab,
+     so the effective cap for those two families drops to 150 MB and the
+     visitor is warned up front, instead of the tab dying out-of-memory
+     mid-conversion. Other families keep their normal caps. */
+  var LOWMEM = navigator.deviceMemory !== undefined && navigator.deviceMemory <= 4;
+  var LOWMEM_CAP = 150 * 1024 * 1024;
+  function effCap(f) {
+    var cap = F.capFor(fileExt(f)), fam = famOf(fileExt(f));
+    if (LOWMEM && (fam === 'video' || fam === 'archive')) cap = Math.min(cap, LOWMEM_CAP);
+    return cap;
+  }
 
   /* ------------------------------------------------------------- helpers */
   function el(tag, cls, text) {
@@ -40,6 +52,19 @@
     clearTimeout(toast._t);
     toast._t = setTimeout(function () { t.classList.remove('on'); }, 2400);
   }
+  /* Last-resort error surface: a failure that escapes its local handler (a
+     WASM, worker or CDN load dying mid-conversion) should tell the visitor
+     something instead of leaving a silently dead button. Throttled, so a
+     cascade of errors shows one toast rather than twenty. */
+  var _errToastAt = 0;
+  function globalFail() {
+    var now = Date.now();
+    if (now - _errToastAt < 5000) return;
+    _errToastAt = now;
+    try { toast('Something went wrong — please try again', 'lock'); } catch (e) {}
+  }
+  window.addEventListener('error', globalFail);
+  window.addEventListener('unhandledrejection', globalFail);
   function when(ts) {
     var diff = (Date.now() - ts) / 1000;
     if (diff < 60) return 'just now';
@@ -280,7 +305,7 @@
       : (n === 1 ? 'Convert to .' + state.to : 'Convert ' + n + ' files to .' + state.to);
     $('#go-label').textContent = label;
     $('#sticky-label').textContent = label;
-    $('#go').disabled = !n || !state.to || state.files.some(function (f) { return f.size > F.capFor(fileExt(f)); });
+    $('#go').disabled = !n || !state.to || state.files.some(function (f) { return f.size > effCap(f); });
     $('#sticky').hidden = !(n && TOUCH);
   }
 
@@ -368,7 +393,7 @@
     $('#warn').hidden = true;
     if (!state.files.length) { paintTiles(); return; }
     var over = [], big = 0;
-    state.files.forEach(function (f) { var cap = F.capFor(fileExt(f)); if (f.size > cap) over.push(f); else if (f.size > 100 * 1024 * 1024) big++; });
+    state.files.forEach(function (f) { var cap = effCap(f); if (f.size > cap) over.push(f); else if (f.size > 100 * 1024 * 1024) big++; });
     var list = el('div', 'picked-list' + (state.files.length > 4 ? ' many' : ''));
     state.files.forEach(function (f) {
       var row = el('div', 'picked-row');
@@ -379,8 +404,8 @@
       row.appendChild(th);
       var info = el('div', 'info');
       info.appendChild(el('div', 'name', f.name));
-      var bad = f.size > F.capFor(fileExt(f));
-      var meta = el('div', 'meta' + (bad ? ' bad' : ''), F.bytes(f.size) + (bad ? '  —  over the ' + F.bytes(F.capFor(fileExt(f))) + ' limit' : ''));
+      var bad = f.size > effCap(f);
+      var meta = el('div', 'meta' + (bad ? ' bad' : ''), F.bytes(f.size) + (bad ? '  —  over the ' + F.bytes(effCap(f)) + ' limit' : ''));
       info.appendChild(meta);
       row.appendChild(info);
       var rm = el('button', 'btn icon'); rm.type = 'button'; rm.setAttribute('aria-label', 'Remove ' + f.name); rm.title = 'Remove'; rm.appendChild(icon('trash'));
@@ -402,6 +427,9 @@
     } else if (big) {
       warn.hidden = false; warn.className = 'warn soft';
       warn.textContent = big + ' large file' + (big === 1 ? '' : 's') + ' — this will work, but it may take a while since everything runs in your browser.';
+    } else if (LOWMEM && state.files.some(function (f) { var fam = famOf(fileExt(f)); return fam === 'video' || fam === 'archive'; })) {
+      warn.hidden = false; warn.className = 'warn soft';
+      warn.textContent = 'This device has limited memory, so video and archive files are capped at ' + F.bytes(LOWMEM_CAP) + ' here — everything is converted inside this browser tab, and a bigger file could crash it. Other file types keep their usual limits.';
     }
     paintTiles();
   }
@@ -705,9 +733,16 @@
     formatsBuilt = true;
     var sources = C.sourcesList(), allTargets = {};
     sources.forEach(function (f) { C.targetsFor(f).forEach(function (t) { if (t !== '*') allTargets[t] = 1; }); });
-    $('#m-pairs').textContent = C.pairCount();
-    $('#m-sources').textContent = sources.length;
-    $('#m-targets').textContent = Object.keys(allTargets).length;
+    // The static HTML carries build-stamped site stats — the conversion
+    // pages that actually exist, the same numbers /formats/ prints. Prefer
+    // those so the count matches everywhere; fall back to this browser's
+    // own graph only if the stamp is somehow missing.
+    var stampedPairs = parseInt($('#m-pairs').textContent, 10),
+        stampedSources = parseInt($('#m-sources').textContent, 10),
+        stampedTargets = parseInt($('#m-targets').textContent, 10);
+    $('#m-pairs').textContent = stampedPairs > 0 ? stampedPairs : C.pairCount();
+    $('#m-sources').textContent = stampedSources > 0 ? stampedSources : sources.length;
+    $('#m-targets').textContent = stampedTargets > 0 ? stampedTargets : Object.keys(allTargets).length;
     var wrap = $('#matrix');
     wrap.innerHTML = '';
     sources.forEach(function (f) {
@@ -946,7 +981,8 @@
     var convTile = globalTotals
       ? [fmtInt(globalTotals.conv), 'files converted', here ? fmtInt(here) + ' of them by you on this device' : 'by everyone using Convert Files']
       : [fmtInt(here), 'files converted here', since ? 'on this device since ' + new Date(since).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : 'on this device'];
-    [[fmtInt(C.pairCount()), 'conversions available', 'in this browser, right now'],
+    var stampedEl = document.getElementById('m-pairs'), stampedN = stampedEl ? parseInt(stampedEl.textContent, 10) : 0;
+    [[fmtInt(stampedN > 0 ? stampedN : C.pairCount()), 'conversions available', 'every one free — nothing is uploaded'],
      [fmtInt(sources.length - 1) + ' / ' + fmtInt(Object.keys(targets).length), 'formats in / out', 'plus any file to zip, tar or gz'],
      convTile,
      ['0', 'files uploaded', 'everything runs on your computer']
@@ -991,36 +1027,18 @@
   }
 
   /* ------------------------------------------------- support & sponsor */
-  function isPhone() { return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent); }
   function renderSupport() {
     var S = K.SUPPORT, box = $('#support-box');
     box.innerHTML = '';
     var left = el('div');
     S.blurb.forEach(function (t) { left.appendChild(el('p', null, t)); });
-    var upi = el('div', 'upi');
-    upi.appendChild(el('span', 'upi-k', 'UPI ID'));
-    upi.appendChild(el('span', 'upi-id', S.upiId));
-    var copy = btn('Copy', 'sm', 'copy');
-    copy.onclick = function () {
-      var done = function () { toast('UPI ID copied', 'check'); };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(S.upiId).then(done, done); else done();
-    };
-    upi.appendChild(copy);
-    if (isPhone()) {
-      var pay = btn('Open in UPI app', 'primary sm', 'heart');
-      pay.onclick = function () {
-        location.href = 'upi://pay?pa=' + encodeURIComponent(S.upiId) + '&pn=' + encodeURIComponent(S.payeeName) + '&cu=INR';
-      };
-      upi.appendChild(pay);
-    }
-    left.appendChild(upi);
-    left.appendChild(el('div', 'apps', 'Works with Google Pay, PhonePe, Paytm, BHIM and every other UPI app.'));
+    // The UPI details themselves live only on the standalone support page,
+    // so the personal VPA is not shipped in the JS every visitor downloads.
+    var go = el('a', 'btn primary', 'Support Convert Files');
+    go.href = '/support.html';
+    left.appendChild(go);
+    left.appendChild(el('div', 'apps', 'Leave a small tip with any UPI app — the UPI ID and QR code are on the support page.'));
     box.appendChild(left);
-    var qr = el('div', 'qr'), frame = el('div', 'frame'), img = el('img');
-    img.src = S.qr; img.alt = 'UPI QR code for ' + S.upiId; img.width = 200; img.height = 200;
-    frame.appendChild(img); qr.appendChild(frame);
-    qr.appendChild(el('div', 'cap', 'Scan with any UPI app'));
-    box.appendChild(qr);
 
     var SP = K.SPONSOR, sp = $('#sponsor-box');
     sp.innerHTML = '';
@@ -1125,7 +1143,9 @@
     var box = $('#' + containerId);
     if (!box || !ADS || !ADS.slots || !ADS.slots[slotKey] || box.dataset.filled) return;
     box.dataset.filled = '1';
-    box.hidden = false;
+    // The container stays hidden until Google reports the unit filled, so
+    // an empty "Advertisement" box never shows. If no fill status arrives
+    // within ~4 s, it stays hidden for good.
     box.innerHTML = '';
     box.appendChild(el('span', 'ad-label', 'Advertisement'));
     var ins = document.createElement('ins');
@@ -1135,13 +1155,21 @@
     ins.setAttribute('data-ad-format', 'auto');
     ins.setAttribute('data-full-width-responsive', 'true');
     box.appendChild(ins);
-    // Fallback for browsers without :has — hide the slot once Google marks
-    // the unit unfilled, so its white iframe never shows on the dark theme.
+    var settled = false, watch = null;
+    var timer = setTimeout(function () { settle(false); }, 4000);
+    function settle(filled) {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      if (watch) watch.disconnect();
+      box.hidden = !filled;
+      if (!filled) box.classList.add('ad-empty');
+    }
     if (root.MutationObserver) {
-      var watch = new MutationObserver(function () {
+      watch = new MutationObserver(function () {
         var st = ins.getAttribute('data-ad-status');
-        if (st === 'unfilled') { box.classList.add('ad-empty'); watch.disconnect(); }
-        else if (st) { watch.disconnect(); }
+        if (st === 'filled') settle(true);
+        else if (st === 'unfilled') settle(false);
       });
       watch.observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
     }
@@ -1275,12 +1303,27 @@
     return box;
   }
   function pageLabel(p) { return (p || '').replace(/^\/|\/$/g, '').replace(/-/g, ' ') || 'home page'; }
+  function hideFeedbackSection() {
+    var sec = $('#feedback');
+    if (sec) sec.hidden = true;
+  }
   function loadFeedback() {
     var box = $('#fb-summary');
-    if (!box || !SITE.api) return;
+    if (!box || !SITE.api) { hideFeedbackSection(); return; }
     $('#fb-form').appendChild(feedbackForm({ page: '/' }));
-    fetch(SITE.api + '/feedback', { credentials: 'omit' }).then(function (r) { return r.json(); })
-      .then(function (d) { FB.data = d; renderFeedback(); }, function () { box.innerHTML = ''; box.appendChild(el('p', 'fb-empty', 'Ratings are not available right now.')); });
+    // Any failure — network, a non-OK status, a non-JSON or wrong-shaped
+    // body — hides the whole section. An error message in a visible
+    // "What people say" block helps nobody.
+    fetch(SITE.api + '/feedback', { credentials: 'omit' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('feedback ' + r.status);
+        return r.json();
+      })
+      .then(function (d) {
+        if (!d || typeof d.count !== 'number') throw new Error('bad feedback payload');
+        FB.data = d; renderFeedback();
+      })
+      .catch(hideFeedbackSection);
   }
   function renderFeedback() {
     var d = FB.data, box = $('#fb-summary'), list = $('#fb-list'), cnt = $('#fb-count');

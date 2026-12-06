@@ -195,7 +195,7 @@
   ],
   [
    "What is the file size limit?",
-   "It depends on the type, because everything has to fit in the browser’s memory: images 80 MB, documents 60 MB, spreadsheets 60 MB, audio 250 MB, 3D models 250 MB, video 600 MB and archives 800 MB. Video re-encoding is limited to 15 minutes of footage."
+   "It depends on the type, because everything has to fit in the browser’s memory: images 80 MB, documents 60 MB, spreadsheets 60 MB, audio 250 MB, 3D models 250 MB, video 600 MB and archives 800 MB. Video re-encoding is limited to 15 minutes of footage. On phones with little memory, the video and archive limits are lower (150 MB) so the browser tab does not run out of memory and crash."
   ],
   [
    "Where do converted files go?",
@@ -225,7 +225,7 @@
  "ABOUT": {
   "intro": [
    "Convert Files is a free file converter that runs entirely in your browser. There is no server doing the work, no upload, no queue and no account — the page you are looking at is the whole product.",
-   "Most online converters send your file to a machine you will never see, convert it there and keep a copy for a while. This one does the opposite: it brings the converter to you. Images are decoded and re-encoded by your browser’s own engines, documents are rebuilt from their structure, audio and video are re-encoded with the codecs already inside Chrome, and every result is written straight to your disk.",
+   "Most online converters send your file to a machine you will never see, convert it there and keep a copy for a while. This one does the opposite: it brings the converter to you. Images are decoded and re-encoded by your browser’s own engines, documents are rebuilt from their structure, audio and video are re-encoded with the codecs already built into your browser (video encoding support varies by browser, so a few video pairs are offered only where the browser can do them), and every result is written straight to your disk.",
    "That design is the reason it can be free and public. Nothing is stored, nothing is metered, and there is no cost that has to be recovered from you."
   ],
   "points": [
@@ -1899,8 +1899,6 @@
   }
  ],
  "SUPPORT": {
-  "upiId": "yogi1206@ptyes",
-  "payeeName": "YOGESH BISHT",
   "qr": "/assets/upi-qr.png",
   "blurb": [
    "Convert Files is free, has no account and never uploads your files. It is built and kept running by one person.",

@@ -569,8 +569,19 @@ def exam_path(e, lang):
 
 
 # ------------------------------------------------------------ index.html base
+# Real site stats, stamped into the static HTML below so crawlers (and
+# visitors before JS runs) see true numbers instead of the placeholder 0 —
+# one definition everywhere: the conversion pages that actually exist.
+# js/app.js reads these stamped values back from the DOM at runtime.
+_STATS_PAIR_LIST = SEO.seo_pairs(json.load(open('content/pairs.json'))['graph'])
+STATS_PAIRS = len(_STATS_PAIR_LIST)
+STATS_SOURCES = len({f for f, _t in _STATS_PAIR_LIST})
+STATS_TARGETS = len({_t for _f, _t in _STATS_PAIR_LIST})
 index = open('index.html').read()
 index = re.sub(r'\?v=[0-9a-f]+', '?v=' + VER, index)
+index = re.sub(r'<b id="m-pairs">[^<]*</b>', '<b id="m-pairs">%d</b>' % STATS_PAIRS, index)
+index = re.sub(r'<b id="m-sources">[^<]*</b>', '<b id="m-sources">%d</b>' % STATS_SOURCES, index)
+index = re.sub(r'<b id="m-targets">[^<]*</b>', '<b id="m-targets">%d</b>' % STATS_TARGETS, index)
 index = replace_block(index, 'site:head', site_head())
 home_jsonld = [{
     '@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Convert Files', 'url': DOMAIN + '/',
@@ -645,15 +656,54 @@ while _ci < len(_conv) or _ti < len(_tools):
                        '<div><b>%s</b><p>%s &mdash; free, nothing uploaded</p></div></a>'
                        % (' on' if not _slides else '', sl, TOOLPAGES.GROUP_FAM[tool['group']], _icon, esc(tool['name']), esc(_hint)))
 index = replace_block(index, 'promo:slides', ''.join(_slides))
+# Homepage guides: skip a guide whose linked exam has closed (stage flipped
+# or last date passed) so a finished form never leads the homepage; fall
+# back to plain file order when fewer than three guides remain.
+_EN_GUIDES = [g for g in CONTENT['GUIDES'] if g.get('lang') != 'hi']
+_GUIDE_SLUGS_SUFFIXES = ('-photo-signature-size', '-photo-signature-hindi', '-photo-signature', '-form-guide')
+
+
+def _guide_exams(g):
+    """The exam(s) a guide belongs to: strip the guide slug's trailing
+    '-photo-signature-size'-style suffix, then match exams by that base
+    ('rrb-station-master-photo-signature-size' -> rrb-station-master;
+    'jk-bank-po-...' -> jk-bank-po-banking-associate)."""
+    base = g['slug']
+    for _suf in _GUIDE_SLUGS_SUFFIXES:
+        if base.endswith(_suf):
+            base = base[:-len(_suf)]
+            break
+    return [e for e in EXAMS if e['slug'] == base or e['slug'].startswith(base + '-')]
+
+
+_TODAY_ISO = datetime.date.today().isoformat()
+_home_guides = []
+for _g in _EN_GUIDES:
+    _ges = _guide_exams(_g)
+    if _ges and all(exam_stage(_ge) != 'open' or _ge['dates']['apply_end'] < _TODAY_ISO for _ge in _ges):
+        continue
+    _home_guides.append(_g)
+_home_guides = _home_guides[:3]
+if len(_home_guides) < 3:
+    for _g in _EN_GUIDES:
+        if len(_home_guides) >= 3:
+            break
+        if _g not in _home_guides:
+            _home_guides.append(_g)
 _gc = []
-for _g in [g for g in CONTENT['GUIDES'] if g.get('lang') != 'hi'][:3]:
+for _g in _home_guides:
     _words = len(re.sub(r'<[^>]+>', '', ' '.join(_g['body'])).split())
     _gc.append('<a class="gcard rv" href="/guides/%s/"><span class="cat" style="--fam:var(--f-%s)">%s</span>'
                '<h3>%s</h3><p>%s</p><span class="rt">%d min read</span></a>'
                % (_g['slug'], _g['fam'], esc(_g['cat']), esc(_g['title']), esc(_g['teaser']), max(2, round(_words / 200))))
 index = replace_block(index, 'home:guides', ''.join(_gc))
 _ec = []
-for _e in EXAMS_SORTED[:4]:
+# Homepage cards only: never lead with a form whose last date has passed —
+# the stage field can lag while a correction window runs, and EXAMS_SORTED
+# is ascending by apply_end, so the most-overdue would otherwise come
+# first. Filtering keeps the nearest upcoming deadlines; the hub listing
+# is untouched.
+for _e in [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO][:4]:
     _c = _e['en']
     _cls, _status, _ = exam_status(_e)
     _facts = []
@@ -898,7 +948,7 @@ for f, t in SEO_PAIRS:
                      jsonld=[crumb_ld, howto_ld, faq_ld])
     page = replace_block(BASE, 'page:meta', meta)
     page = replace_block(page, 'page:body', '\n'.join(body))
-    page = page.replace('<h1>Free Online File Converter</h1>', '<h1>%s</h1>' % esc(h1))
+    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % esc(h1))
     page = page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                         '<p>Convert %s to %s free, in your browser, in seconds &mdash; nothing uploaded anywhere.</p>' % (esc(fname), esc(tname)))
     write(path + 'index.html', strip_home(page))
@@ -927,7 +977,7 @@ hub_page = replace_block(BASE, 'page:meta', page_meta(
     'Free File Converters \u2014 All %d Conversions, Nothing Uploaded' % len(SEO_PAIRS),
     'Every conversion Convert Files supports — PNG to JPG, PDF to Word, MOV to MP4 and 396 more, each with its own guide. Free, nothing uploaded.', 'formats/', jsonld=[hub_crumb_ld]))
 hub_page = replace_block(hub_page, 'page:body', '\n'.join(hub))
-hub_page = hub_page.replace('<h1>Free Online File Converter</h1>', '<h1>All free conversions</h1>')
+hub_page = hub_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>All free conversions — nothing uploaded</h1>')
 hub_page = hub_page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                             '<p>%d conversions, each with its own page. Pick the one you need and convert it there.</p>' % len(SEO_PAIRS))
 write('formats/index.html', hide_converter(strip_home(hub_page)))
@@ -1023,7 +1073,7 @@ for gd in CONTENT['GUIDES']:
                                                        extra_meta='<meta name="cf-guide" content="%s">' % gd['slug'] + hreflang_links(gd), jsonld=jsonld))
     if hindi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
-    page = page.replace('<h1>Free Online File Converter</h1>',
+    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>',
                         '<p class="lede">Convert any file, right here.</p>')
     page = replace_block(page, 'page:body', '')
     # pre-render the article for crawlers; the app takes over on load
@@ -1056,7 +1106,7 @@ gi_page = replace_block(BASE, 'page:meta', page_meta(
     'privacy when converting files online.', 'guides/', jsonld=[gi_crumb_ld],
     extra_meta='<link rel="alternate" hreflang="en" href="%s/guides/"><link rel="alternate" hreflang="hi" href="%s/hi/guides/"><link rel="alternate" hreflang="x-default" href="%s/guides/">' % (DOMAIN, DOMAIN, DOMAIN)))
 gi_page = replace_block(gi_page, 'page:body', '\n'.join(gi))
-gi_page = gi_page.replace('<h1>Free Online File Converter</h1>', '<h1>Guides</h1>')
+gi_page = gi_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Guides</h1>')
 gi_page = gi_page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                           '<p>%d guides to the formats people ask about most.</p>' % len(EN_GUIDES))
 write('guides/index.html', hide_converter(strip_home(gi_page)))
@@ -1076,7 +1126,7 @@ hg_page = replace_block(BASE, 'page:meta', page_meta('हिन्दी गा�
                                                     extra_meta='<link rel="alternate" hreflang="en" href="%s/guides/"><link rel="alternate" hreflang="hi" href="%s/hi/guides/"><link rel="alternate" hreflang="x-default" href="%s/guides/">' % (DOMAIN, DOMAIN, DOMAIN)))
 hg_page = hg_page.replace('<html lang="en">', '<html lang="hi">', 1)
 hg_page = replace_block(hg_page, 'page:body', '\n'.join(hg))
-hg_page = hg_page.replace('<h1>Free Online File Converter</h1>', '<h1>हिन्दी गाइड</h1>')
+hg_page = hg_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>हिन्दी गाइड</h1>')
 hg_page = hg_page.replace(HERO_P, '<p>%d गाइड, आसान हिन्दी में।</p>' % len(HI_GUIDES))
 write('hi/guides/index.html', hide_converter(strip_home(hg_page)))
 
@@ -1782,7 +1832,7 @@ def exam_detail(e, lang):
     if hi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
     page = replace_block(page, 'page:body', '\n'.join(body))
-    page = page.replace('<h1>Free Online File Converter</h1>', '<h1>%s</h1>' % esc(c['name']))
+    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % esc(c['name']))
     page = page.replace(HERO_P, '<p>%s \u00b7 %s \u00b7 <b>%s</b> \u00b7 %s %s</p>' % (
         esc(e['board_hi' if hi else 'board_en']), esc(e['advt']), esc(status),
         'अंतिम तिथि' if hi else 'Last date', dstr(d['apply_end'], lang)) + cd_chip(e, lang))
@@ -1854,7 +1904,7 @@ for _lang in ('en', 'hi'):
            exam_tabs('forms', _lang),
            '<p class="lead">%s</p>' % (
                'अभी खुले हुए सभी सरकारी परीक्षा फॉर्म एक ही जगह — हर सरकारी भर्ती के लिए online form की अंतिम तिथि, शुल्क, correction window, सही फोटो-हस्ताक्षर size और आधिकारिक apply link, साथ में apply करने से पहले फाइलें तैयार करने के फ्री टूल। बिना sign-up, बिल्कुल फ्री। किसी भी परीक्षा पर click करो — उसका पूरा पेज खुलेगा।' if _hi else
-               'Every sarkari exam form open right now, in one place — for each sarkari bharti: the online form\u2019s last date, fees, correction window, exact photo-signature size and the official apply link, plus free tools to prepare your files before you apply. No sign-up, nothing to pay. Click any exam for its full page.'),
+               'Every sarkari exam form open right now, in one place — the Indian Exam Form Kit: for each sarkari bharti, the online form\u2019s last date, fees, correction window, exact photo-signature size and the official apply link, plus free tools to prepare your files before you apply. No sign-up, nothing to pay. Click any exam for its full page.'),
            _trust,
            '<p class="mt-note"><b>%s</b> %s <a href="/%smock-tests/">%s</a></p>' % (
                'Naya: ' if _hi else 'New: ',
@@ -1883,7 +1933,7 @@ for _lang in ('en', 'hi'):
     if _hi:
         _hp = _hp.replace('<html lang="en">', '<html lang="hi">', 1)
     _hp = replace_block(_hp, 'page:body', '\n'.join(_hb))
-    _hp = _hp.replace('<h1>Free Online File Converter</h1>', '<h1>%s</h1>' % _hub_name)
+    _hp = _hp.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % _hub_name)
     _hp = _hp.replace(HERO_P, ('<p>%s</p>' % (
         '%d परीक्षाएँ, अंतिम तिथि के क्रम में — फॉर्म, correction और result, सबके update यहीं।' % len(OPEN_EXAMS) if _hi else
         '%d exams, sorted by last date — forms, corrections and results, all tracked here.' % len(OPEN_EXAMS))) + cd_chip(None, _lang))
@@ -1973,7 +2023,7 @@ for _kind in ('result', 'admit'):
         if _hi:
             _lp = _lp.replace('<html lang="en">', '<html lang="hi">', 1)
         _lp = replace_block(_lp, 'page:body', '\n'.join(_lb))
-        _lp = _lp.replace('<h1>Free Online File Converter</h1>', '<h1>%s</h1>' % (
+        _lp = _lp.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % (
             'परीक्षा परिणाम' if _hi and _is_res else _page_name))
         _lp = _lp.replace(HERO_P, '<p>%s</p>' % (
             ('%d results — घोषित और प्रतीक्षित, सब एक जगह।' % len(_items_all)) if _hi and _is_res else
@@ -2045,7 +2095,7 @@ for t in TOOLPAGES.all_pages():
             '</section>']
     page = replace_block(BASE, 'page:meta', page_meta(t['title'], t['desc'], path, extra_meta=extra, jsonld=[crumb_ld, howto_ld, faq_ld, app_ld]))
     page = replace_block(page, 'page:body', '\n'.join(body))
-    page = page.replace('<h1>Free Online File Converter</h1>', '<h1>%s</h1>' % esc(t['h1']))
+    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % esc(t['h1']))
     page = page.replace(HERO_P, '<p>%s</p>' % esc(tool_hero_answer(t)))
     page = page.replace('<div class="section">', '<div class="section" hidden>', 1)          # the format chooser is the converter's, not ours
     page = page.replace('</body>', TOOL_JS + '\n</body>')
@@ -2077,7 +2127,7 @@ th_page = replace_block(BASE, 'page:meta', page_meta(
     'Free browser tools: compress an image or PDF to a size, passport photo, merge and split PDF, OCR, trim video, cut MP3, QR codes, unzip. Nothing uploaded.',
     'tools/', jsonld=[th_crumb_ld]))
 th_page = replace_block(th_page, 'page:body', '\n'.join(th))
-th_page = th_page.replace('<h1>Free Online File Converter</h1>', '<h1>Free online tools</h1>')
+th_page = th_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Free online tools</h1>')
 th_page = th_page.replace(HERO_P, '<p>%d tools that work on your device. Pick one below.</p>' % len(TOOLPAGES.TOOLS))
 write('tools/index.html', hide_converter(strip_home(th_page)))
 
@@ -2116,7 +2166,7 @@ wd_page = replace_block(BASE, 'page:meta', page_meta('Free File Converter Widget
                                                     'Embed a free, private file converter on your website with one iframe. Files never leave the visitor’s browser. No cost, no sign-up.',
                                                     'widget/', jsonld=[wd_crumb_ld]))
 wd_page = replace_block(wd_page, 'page:body', '\n'.join(wd))
-wd_page = wd_page.replace('<h1>Free Online File Converter</h1>', '<h1>Put a free file converter on your website</h1>')
+wd_page = wd_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Put a free file converter on your website</h1>')
 wd_page = wd_page.replace(HERO_P, '<p>One line of HTML. Free. Your visitors’ files stay in their browser.</p>')
 write('widget/index.html', hide_converter(strip_home(wd_page)))
 
@@ -2311,7 +2361,7 @@ for _lang in ('en', 'hi'):
     _hpage = replace_block(_hpage, 'page:body', '\n'.join(_hb))
     if _hi:
         _hpage = _hpage.replace('<html lang="en">', '<html lang="hi">', 1)
-    _hpage = _hpage.replace('<h1>Free Online File Converter</h1>', '<h1>Mock Tests</h1>')
+    _hpage = _hpage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Mock Tests</h1>')
     _hpage = _hpage.replace(HERO_P, '<p>%s</p>' % (
         'पिछले papers और official pattern पर बने model papers के free online test — timer, auto-submit और topic-wise feedback के साथ।' if _hi else
         'Free online tests from real previous-year papers and official-pattern model papers — timer, auto-submit and topic-wise feedback.'))
@@ -2436,7 +2486,7 @@ for _m in MOCKTESTS:
         _mt_title, _mt_desc,
         'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld, _quiz_ld]))
     _tpage = replace_block(_tpage, 'page:body', '\n'.join(_tb))
-    _tpage = _tpage.replace('<h1>Free Online File Converter</h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
+    _tpage = _tpage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
     _tpage = _tpage.replace(HERO_P, ('<p>Official pattern par bana model (sample) paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']) if _is_model else
         ('<p>Asal previous-year paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']))
     write('mock-tests/' + _m['slug'] + '/index.html', hide_converter(strip_home(_tpage)))
@@ -2525,7 +2575,7 @@ if STORY_MAP:
         'Bade sarkari exams ki web stories: posts, last date, eligibility, fee aur photo-signature size — 5 slides me, seedha apply link ke saath.',
         'stories/', jsonld=[_sc_ld]))
     _spage = replace_block(_spage, 'page:body', '\n'.join(_shb))
-    _spage = _spage.replace('<h1>Free Online File Converter</h1>', '<h1>Web Stories</h1>')
+    _spage = _spage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Web Stories</h1>')
     _spage = _spage.replace(HERO_P, '<p>Har exam, 5 slides me — tap karke dekho, aakhir me poori jankari aur apply link.</p>')
     write('stories/index.html', hide_converter(strip_home(_spage)))
 
@@ -2539,7 +2589,7 @@ if _ink:
 
 # -------------------------------------------------------------- legal pages
 shell = open('pages/_shell.html').read()
-for name in ['about', 'privacy', 'terms', 'contact']:
+for name in ['about', 'privacy', 'terms', 'contact', 'support']:
     raw = open('pages/%s.html' % name).read()
     title = re.search(r'<!-- title: (.*?) -->', raw).group(1)
     desc = re.search(r'<!-- description: (.*?) -->', raw).group(1)
@@ -2570,10 +2620,39 @@ open('admin/index.html', 'w').write(adm)
 
 # --------------------------------------------------- sitemap, robots, ads, CNAME
 today = datetime.date.today().isoformat()
-urls = [DOMAIN + '/'] + [DOMAIN + '/' + p.replace('index.html', '') for p in GENERATED if p != 'index.html' and p != '404.html']
+
+
+def _src_lastmod(path):
+    """Sitemap lastmod from the mtime of the source file(s) behind a
+    generated page, so a rebuild does not claim every URL changed today.
+    Falls back to the build date only when no source file maps."""
+    if path == 'index.html':
+        cands = ['index.html']
+    elif '/' not in path and path.endswith('.html'):
+        cands = ['pages/' + path, 'pages/_shell.html']
+    elif path.startswith(('exam-forms/', 'hi/exam-forms/', 'exam-results/', 'hi/exam-results/',
+                           'admit-cards/', 'hi/admit-cards/')):
+        cands = ['content/exams.json', 'content/notices.json']
+    elif path.startswith(('guides/', 'hi/guides/')):
+        cands = ['content/guides.json']
+    elif path.startswith(('mock-tests/', 'hi/mock-tests/')):
+        cands = ['content/mocktests.json']
+    elif path.startswith('stories/'):
+        cands = ['content/stories.json', 'content/exams.json']
+    elif path.startswith('formats/'):
+        cands = ['content/pairs.json']
+    else:
+        cands = ['content/pairs.json', 'seo/toolpages.py']
+    mts = [os.path.getmtime(c) for c in cands if os.path.exists(c)]
+    return datetime.date.fromtimestamp(max(mts)).isoformat() if mts else today
+
+
 sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for u in urls:
-    sitemap.append('  <url><loc>%s</loc><lastmod>%s</lastmod></url>' % (esc(u), today))
+for p in GENERATED:
+    if p == '404.html':
+        continue
+    u = DOMAIN + '/' if p == 'index.html' else DOMAIN + '/' + p.replace('index.html', '')
+    sitemap.append('  <url><loc>%s</loc><lastmod>%s</lastmod></url>' % (esc(u), _src_lastmod(p)))
 sitemap.append('</urlset>')
 write('sitemap.xml', '\n'.join(sitemap) + '\n')
 # Everything is open, and the assistants are named explicitly rather than left

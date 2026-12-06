@@ -17,7 +17,7 @@
   },
   {
     "q": "What is the file size limit?",
-    "a": "It depends on the type, because everything has to fit in the browser’s memory: images 80 MB, documents 60 MB, spreadsheets 60 MB, audio 250 MB, 3D models 250 MB, video 600 MB and archives 800 MB. Video re-encoding is limited to 15 minutes of footage."
+    "a": "It depends on the type, because everything has to fit in the browser’s memory: images 80 MB, documents 60 MB, spreadsheets 60 MB, audio 250 MB, 3D models 250 MB, video 600 MB and archives 800 MB. Video re-encoding is limited to 15 minutes of footage. On phones with little memory, the video and archive limits are lower (150 MB) so the browser tab does not run out of memory and crash."
   },
   {
     "q": "Where do converted files go?",

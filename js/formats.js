@@ -97,9 +97,13 @@
     pdfjs: { g: 'pdfjsLib',
       u: ['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
           'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js'],
-      after: function () {
-        root.pdfjsLib.GlobalWorkerOptions.workerSrc =
-          'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      after: function (src) {
+        // The worker must come from the same CDN that actually served the
+        // library — pinning it to cdnjs alone broke PDF conversion whenever
+        // the library itself had to fall back to jsDelivr.
+        root.pdfjsLib.GlobalWorkerOptions.workerSrc = (src && src.indexOf('jsdelivr') > -1)
+          ? 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js'
+          : 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
       } },
     jspdf:    { g: 'jspdf',   u: ['https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',
                                   'https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js'] },
@@ -167,7 +171,7 @@
         if (i >= spec.u.length) return Promise.reject(new Error(name + ' is unavailable — check your internet connection'));
         return inject(spec.u[i++]).then(function () {
           if (!root[spec.g]) throw new Error('loaded but missing global');
-          if (spec.after) spec.after();
+          if (spec.after) spec.after(spec.u[i - 1]);
           return root[spec.g];
         }, attempt);
       }

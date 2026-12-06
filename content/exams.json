@@ -2321,7 +2321,7 @@
   "dates": {
    "apply_end": "2026-12-05",
    "apply_start": "2026-11-10",
-   "correction_end": null,
+   "correction_end": "2026-12-12",
    "correction_start": null,
    "exam": null,
    "fee_end": "2026-12-05"
@@ -6904,6 +6904,7 @@
   "portal": "osssc.gov.in",
   "posts": 238,
   "slug": "osssc-ophthalmic-officer",
+  "stage": "result-awaited",
   "model": "osssc-ophthalmic-model-1"
  },
  {
@@ -8042,7 +8043,8 @@
   "photo_kind": "upload",
   "portal": "plapps.indianoilpipelines.in",
   "posts": 500,
-  "slug": "iocl-pipelines-apprentice"
+  "slug": "iocl-pipelines-apprentice",
+  "stage": "result-awaited"
  },
  {
   "advt": "SDSC SHAR/SCF/P&GA-II/Apprentice/2026",
@@ -9396,6 +9398,7 @@
   "portal": "missionshakti.odisha.gov.in",
   "posts": 1115,
   "slug": "olm-odisha-recruitment-2026",
+  "stage": "result-awaited",
   "model": "olm-odisha-model-1"
  },
  {
@@ -37287,7 +37290,8 @@
   "photo_kind": "upload",
   "portal": "careers.gujaratmetrorail.com",
   "posts": 12,
-  "slug": "gmrc-rolling-stock-2026"
+  "slug": "gmrc-rolling-stock-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. MRVC/E/PE(S&T)/29/2026 dated 16.11.2026",
@@ -51304,6 +51308,7 @@
  },
  {
   "slug": "aiims-madurai-project-technical-support-2026",
+  "stage": "result-awaited",
   "advt": "File No. AIIMS-MDU/IRC/EM-Funded/ICMR/2024/08",
   "board_en": "All India Institute of Medical Sciences Madurai (AIIMS Madurai)",
   "board_hi": "अखिल भारतीय आयुर्विज्ञान संस्थान मदुरै (AIIMS Madurai)",

@@ -639,6 +639,99 @@ def dpi_page(base, dpi):
     return d
 
 
+PORTAL_PAGES = [
+    {'slug': 'pan-card-photo-signature-size', 'group': 'image', 'parent': 'compress-image', 'preset': {'kb': 30},
+     'name': 'PAN Card Photo & Signature Size',
+     'title': 'PAN Card Photo & Signature Size \u2014 213\u00d7213 px, under 30 KB (NSDL & UTIITSL)',
+     'h1': 'PAN card photo & signature size maker',
+     'desc': 'Make a PAN card photo (213\u00d7213 px, 300 DPI, under 30 KB) and signature (400\u00d7200 px) for the Protean (NSDL) and UTIITSL portals. Free, in your browser, nothing uploaded.',
+     'intro': ('Both PAN portals reject files that miss their size checks. On UTIITSL the photo must be 213 \u00d7 213 pixels at 300 DPI and '
+               'at most 30 KB, and the signature 400 \u00d7 200 pixels and at most 60 KB. Protean (NSDL) allows up to 50 KB on its e-Sign route, '
+               'but its DSC route is stricter \u2014 photo at most 20 KB, signature at most 10 KB, at 200 DPI. The compressor above is set to '
+               '30 KB, which passes UTIITSL and Protean e-Sign; if you apply through Protean with a DSC, type 20 into the target for the photo '
+               'and 10 for the signature instead. ' + NOTHING),
+     'steps': [('Add the photo', 'A recent colour photo facing the camera on a white or light background. JPG, PNG, WebP and HEIC all work.'),
+               ('Check the target', '30 KB is filled in \u2014 right for UTIITSL and Protean e-Sign. For a Protean DSC application, change the target to 20 KB for the photo or 10 KB for the signature.'),
+               ('Crop and save', 'Crop the photo square (213 \u00d7 213 px) and download. Then do the signature the same way: black ink on plain white paper, cropped wide (400 \u00d7 200 px).')],
+     'faq': [('What is the PAN card photo size for UTIITSL?', '213 \u00d7 213 pixels at 300 DPI, JPG, at most 30 KB. The signature is 400 \u00d7 200 pixels and at most 60 KB. These are the limits in UTIITSL\u2019s published upload guidelines, and its form rejects anything larger.'),
+             ('What is the PAN photo size on Protean (NSDL)?', 'Protean\u2019s e-Sign guide allows up to 50 KB for both photo and signature (photo 2.5 \u00d7 3.5 cm). Its DSC route is stricter: photo at most 20 KB and signature at most 10 KB at 200 DPI. A photo made at 20 KB passes every route, so when in doubt, make it at 20 KB.'),
+             ('Why was my PAN photo rejected?', 'Usually one of three things: the file is over the portal\u2019s KB limit, the photo is not the pixel size the portal expects (213 \u00d7 213 on UTIITSL), or the DPI in the file header is not what the guide states. Make the file on this page, then check its size before uploading.'),
+             ('Can I use a phone photo?', 'Yes. Take it in daylight against a plain white wall, keep the face straight and centred, and compress it here. Do not use a selfie with a tilted head or a busy background \u2014 PAN photos are matched against records later.')],
+     'related': ['epfo-passbook-pdf', 'driving-licence-photo-signature', 'passport-photo-india', 'compress-image', 'passport-photo', 'change-dpi']},
+    {'slug': 'epfo-passbook-pdf', 'group': 'pdf', 'parent': 'compress-pdf', 'preset': {'kb': 500},
+     'name': 'EPFO Passbook PDF (under 500 KB)',
+     'title': 'EPFO Claim PDF under 500 KB \u2014 Passbook & Cancelled Cheque Compressor',
+     'h1': 'EPFO passbook PDF compressor (under 500 KB)',
+     'desc': 'Compress the bank passbook or cancelled cheque PDF for an EPFO online claim (Form 19, 10C, 31) to under 500 KB, as the Unified Member Portal requires. Free, nothing uploaded.',
+     'intro': ('For an online claim on the EPFO Unified Member Portal \u2014 Form 19 (final settlement), Form 10C (pension withdrawal) or '
+               'Form 31 (advance) \u2014 you upload a scanned copy of your bank passbook\u2019s first page or a cancelled cheque as a PDF of '
+               'at most 500 KB. The compressor above is already set to 500 KB. Your name, account number and IFSC code must stay readable '
+               'after compression, because the claim is verified from this file. ' + NOTHING),
+     'steps': [('Add the PDF', 'The scanned passbook first page or cancelled cheque. If you only have a photo of it, use our Images to PDF tool first, then come back here.'),
+               ('Compress to 500 KB', '500 KB is already filled in as the target. The Light mode keeps text sharp while it shrinks the scans inside.'),
+               ('Check, then upload', 'Open the result and zoom into the account number and IFSC \u2014 if you can read them, the EPFO verifier can too. Then upload it on the portal.')],
+     'faq': [('What is the EPFO claim document size limit?', 'The Unified Member Portal asks for the bank passbook or cancelled cheque as a PDF of at most 500 KB for online claims (Form 19, 10C and 31). Some older claim routes and joint-declaration uploads allow up to 1 MB, but 500 KB passes everywhere.'),
+             ('Passbook or cancelled cheque \u2014 which should I upload?', 'Either works: the first page of the bank passbook (with your name, account number and IFSC printed) or a cancelled cheque with the same details printed. A cheque with nothing printed on it is a common reason for claim rejection.'),
+             ('My scan is a JPG, not a PDF. What do I do?', 'EPFO claim uploads ask for PDF. Convert the photo with our Images to PDF tool, then compress the PDF here to under 500 KB and upload that.'),
+             ('Why was my EPFO claim rejected?', 'The most common reasons are an unreadable passbook scan, a name that does not match the UAN record, and a file over the size limit. Fix the size here, and check the name spelling against your UAN profile before resubmitting.')],
+     'related': ['pan-card-photo-signature-size', 'compress-pdf-to-500kb', 'images-to-pdf', 'compress-pdf', 'merge-pdf', 'scholarship-photo-documents']},
+    {'slug': 'driving-licence-photo-signature', 'group': 'image', 'parent': 'compress-image', 'preset': {'kb': 20},
+     'name': 'Driving Licence Photo & Signature (Sarathi)',
+     'title': 'Driving Licence Photo & Signature Size \u2014 Sarathi Parivahan (420\u00d7525 px, 10\u201320 KB)',
+     'h1': 'Driving licence photo & signature maker (Sarathi)',
+     'desc': 'Make the Sarathi Parivahan photo (420\u00d7525 px, 10\u201320 KB) and signature (256\u00d764 px, 10\u201320 KB) for a learner\u2019s or driving licence application. Free, nothing uploaded.',
+     'intro': ('Sarathi\u2019s own upload guideline \u2014 \u201cPhoto and Signature Scan & Upload Process\u201d on parivahan.gov.in \u2014 asks for a '
+               'recent colour photo of 35 \u00d7 45 mm, at least 420 \u00d7 525 pixels, as a JPG between 10 and 20 KB, scanned at 300 DPI on a '
+               'light background. The signature is 256 \u00d7 64 pixels, also 10\u201320 KB, signed in black ink on white paper. The compressor '
+               'above is set to 20 KB; crop the photo tall (420 \u00d7 525) and the signature wide (256 \u00d7 64). Some states take the photo at '
+               'the RTO instead \u2014 if your state does, the portal will not show you an upload step. ' + NOTHING),
+     'steps': [('Add the photo', 'A colour photo from the last 6 months, facing the camera, on a light background. JPG, PNG, WebP and HEIC all work.'),
+               ('Crop to the Sarathi frame', 'Crop the photo to 420 \u00d7 525 pixels (35 \u00d7 45 mm) and keep the target at 20 KB \u2014 the result lands inside the 10\u201320 KB window.'),
+               ('Do the signature too', 'Sign in black ink on plain white paper, photograph it, crop to 256 \u00d7 64 pixels and compress to under 20 KB the same way.')],
+     'faq': [('What is the photo size for a driving licence on Sarathi?', '35 \u00d7 45 mm, at least 420 \u00d7 525 pixels, JPG between 10 KB and 20 KB, in colour on a light background, taken within the last 6 months \u2014 from Sarathi\u2019s official Photo and Signature Scan & Upload Process guideline.'),
+             ('What is the signature size for Sarathi?', '256 \u00d7 64 pixels, JPG between 10 KB and 20 KB. Sign with a black pen on plain white paper and scan or photograph it straight, without shadows.'),
+             ('The portal for my state has no photo upload. Why?', 'In some states the photo and signature are captured at the RTO during your visit, so the online form skips the upload. The application itself is still filed online on Sarathi.'),
+             ('My photo is under 10 KB. Is that a problem?', 'Sarathi\u2019s window is 10\u201320 KB, so a file under 10 KB can also be refused. If your result comes out under 10 KB, export it at a higher quality or larger pixel size so it lands inside the window.')],
+     'related': ['pan-card-photo-signature-size', 'passport-photo-india', 'passport-photo', 'compress-image-to-20kb', 'compress-image', 'resize-image']},
+    {'slug': 'passport-photo-india', 'group': 'image', 'parent': 'passport-photo',
+     'name': 'Passport Photo (India / Passport Seva)',
+     'title': 'Indian Passport Photo Maker \u2014 2\u00d72 inch, White Background (Passport Seva Spec)',
+     'h1': 'Indian passport photo maker (2 \u00d7 2 inch)',
+     'desc': 'Make an Indian passport photo to the MEA specification: 2\u00d72 inch (51\u00d751 mm), white background, digital file 20\u2013100 KB, 200\u2013300 DPI. Free, in your browser, nothing uploaded.',
+     'intro': ('The Ministry of External Affairs photograph specification for Indian passports: colour, 2 inch \u00d7 2 inch (51 \u00d7 51 mm), '
+               'plain white or off-white background, full face front view with eyes open. The digital file should be between 20 KB and '
+               '100 KB, between 350 \u00d7 350 and 1000 \u00d7 1000 pixels, at 200\u2013300 DPI. In the tool above, choose the '
+               '\u201c2\u00d72 in (51\u00d751 mm)\u201d size \u2014 it is the square frame in the size list \u2014 and the sheet option prints copies '
+               'for your Passport Seva Kendra visit. ' + NOTHING),
+     'steps': [('Add a straight-on photo', 'Face the camera in daylight with a plain white wall behind you. No glasses, no cap, no shadow on the face.'),
+               ('Pick the 2 \u00d7 2 inch size', 'Choose \u201c2\u00d72 in (51\u00d751 mm)\u201d in the size list and 300 DPI. Centre the head so the face fills most of the square, chin to crown.'),
+               ('Save the file and the sheet', 'Download the single photo for any online upload (keep it between 20 KB and 100 KB) and the 4\u00d76 sheet to print copies for the PSK.')],
+     'faq': [('What is the Indian passport photo size?', '2 inch \u00d7 2 inch (51 \u00d7 51 mm), in colour, on a plain white background \u2014 the MEA photograph specification used by Passport Seva. It is a square photo, not the 35 \u00d7 45 mm rectangle most exam forms use.'),
+             ('What file size and resolution should the digital photo be?', 'Between 20 KB and 100 KB, with the picture between 350 \u00d7 350 and 1000 \u00d7 1000 pixels and a DPI between 200 and 300, as per the MEA specification. The tool above at 300 DPI and 51 mm lands at 602 \u00d7 602 pixels, inside that window.'),
+             ('Can I wear glasses in the passport photo?', 'No. The specification expects the eyes clearly visible, and Passport Seva does not accept photos with spectacles. Head coverings are allowed only for religious reasons, with the full face visible.'),
+             ('Do I upload the photo online or carry prints?', 'For most fresh applications the photo is captured or taken at the Passport Seva Kendra, and you carry printed 2 \u00d7 2 inch copies. Where an online upload is asked, use the digital file made here within the 20\u2013100 KB window.')],
+     'related': ['driving-licence-photo-signature', 'pan-card-photo-signature-size', 'passport-photo', 'compress-image-to-100kb', 'change-dpi', '300-dpi-converter']},
+    {'slug': 'scholarship-photo-documents', 'group': 'image', 'parent': 'compress-image', 'preset': {'kb': 20},
+     'name': 'Scholarship Photo & Documents (UP / NSP)',
+     'title': 'Scholarship Photo Size \u2014 UP Scholarship (under 20 KB) & NSP Documents (under 200 KB)',
+     'h1': 'Scholarship photo & document resizer (UP + NSP)',
+     'desc': 'Make the UP Scholarship photo (JPG, at most 20 KB) and keep NSP documents under 200 KB each. Free, in your browser, nothing uploaded.',
+     'intro': ('Two portals, two different checks. On the UP Scholarship portal (scholarship.up.gov.in) the student\u2019s photograph must '
+               'be a JPG of at most 20 KB \u2014 you upload it after logging in again once the form is filled. On the National Scholarship '
+               'Portal (scholarships.gov.in), the uploaded documents \u2014 marksheet, income and caste certificates, bank passbook \u2014 must '
+               'be PDF or JPEG and readable; the scheme FAQs and manuals put each document at not more than 200 KB. The compressor above '
+               'is set to 20 KB for the photo; for documents, make each file with the PDF tools linked below and keep it under 200 KB. ' + NOTHING),
+     'steps': [('Add the photo', 'A recent passport-style photo, face straight and clear. JPG, PNG, WebP and HEIC all work.'),
+               ('Compress to 20 KB', '20 KB is already filled in \u2014 the UP Scholarship limit, and safely inside every NSP photo limit too.'),
+               ('Upload after re-login', 'On the UP portal, log out and log in again, then upload the photo. For NSP documents, prepare each certificate as a readable PDF or JPG under 200 KB.')],
+     'faq': [('What is the photo size for UP Scholarship?', 'A JPG photograph of at most 20 KB, uploaded on scholarship.up.gov.in after you log out and log in again following the form fill. Keep the face clear and the background plain \u2014 the institute verifies this photo.'),
+             ('What is the document size limit on NSP?', 'Each uploaded document should be a PDF or JPEG that is clearly readable; NSP scheme FAQs and the user manual state not more than 200 KB per document. Some schemes show a higher window on the live form, but a file under 200 KB is accepted everywhere.'),
+             ('Which documents does NSP ask for?', 'It depends on the scheme, but usually: previous year\u2019s marksheet, income certificate, caste/category certificate if applicable, bank passbook first page, and a bonafide certificate from your institute. Each one is a separate upload with its own size check.'),
+             ('My certificate scan is over 200 KB. What do I do?', 'If it is a PDF, run it through our Compress PDF tool set to 200 KB. If it is a photo of the certificate, use Images to PDF and then compress \u2014 and check the result is still readable before uploading, because NSP rejects unreadable documents.')],
+     'related': ['epfo-passbook-pdf', 'compress-pdf-to-200kb', 'images-to-pdf', 'compress-image-to-20kb', 'compress-image', 'pan-card-photo-signature-size']},
+]
+
+
 def all_pages():
     out = []
     by = {t['slug']: t for t in TOOLS}
@@ -649,4 +742,8 @@ def all_pages():
         if t['slug'] == 'change-dpi':
             for dpi in DPI_PAGES:
                 out.append(dpi_page(t, dpi))
+    for p in PORTAL_PAGES:
+        d = dict(by[p['parent']])
+        d.update(p)
+        out.append(d)
     return out

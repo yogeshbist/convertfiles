@@ -779,6 +779,34 @@ for _e in [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO][:4]
                '<h3>%s</h3><p>%s</p><span class="rt">%s</span></a>'
                % (_e['slug'], esc(_e['advt']), _cls, esc(_status), esc(_c['name']), esc(_c['tagline']), ' \u00b7 '.join(_facts)))
 index = replace_block(index, 'home:exams', ''.join(_ec))
+# Evergreen Govt Portal Kits strip (SEO blueprint, 6 Dec 2026): five
+# dedicated pre-set pages for the portals people use all year — PAN, EPFO,
+# Sarathi DL, Passport Seva and Scholarships. The section shell is inserted
+# once right after the Exam Form Centre section (inside home:only, so
+# strip_home keeps it homepage-only); the cards are static, so they are
+# written once with the shell and never refreshed.
+if '<!-- home:kits -->' not in index:
+    _kits = ''.join(
+        '<a class="gcard rv xmini" href="/%s/"><span class="cat">Govt Portal Kit</span><h3>%s</h3><p>%s</p></a>' % k
+        for k in [
+            ('pan-card-photo-signature-size', 'PAN Card Photo & Signature',
+             '213 \u00d7 213 px photo under 30 KB and 400 \u00d7 200 signature for Protean (NSDL) and UTIITSL.'),
+            ('epfo-passbook-pdf', 'EPFO Passbook PDF under 500 KB',
+             'Passbook or cancelled-cheque PDF for EPFO online claims (Form 19, 10C, 31), sized to the portal limit.'),
+            ('driving-licence-photo-signature', 'Driving Licence Photo & Signature',
+             'Sarathi Parivahan photo 420 \u00d7 525 px and signature 256 \u00d7 64 px, both 10\u201320 KB.'),
+            ('passport-photo-india', 'Indian Passport Photo',
+             '2 \u00d7 2 inch (51 \u00d7 51 mm) photo on a white background, to the MEA specification Passport Seva uses.'),
+            ('scholarship-photo-documents', 'Scholarship Photo & Documents',
+             'UP Scholarship photo under 20 KB and NSP documents under 200 KB each, ready to upload.'),
+        ])
+    index = index.replace('<!-- /home:exams --></div>\n    </section>',
+        '<!-- /home:exams --></div>\n    </section>\n\n'
+        '    <section class="home rv">\n'
+        '      <div class="home-h"><h2>Evergreen Govt Portal Kits</h2></div>\n'
+        '      <p class="lead">The portals that run all year, not just in exam season \u2014 each kit is the portal\u2019s own photo, signature and document sizes with the right tool already set.</p>\n'
+        '      <div class="guides" id="home-kits"><!-- home:kits -->\n' + _kits + '\n<!-- /home:kits --></div>\n'
+        '    </section>', 1)
 # Mock Tests promo section on the homepage (added 1 Dec 2026, SEO internal
 # linking — the hub was reachable from the body of no page, only the nav).
 # The section shell is inserted once, right before the About section and

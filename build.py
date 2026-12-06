@@ -279,6 +279,25 @@ def strip_home(page):
     return page.replace('<div class="convert-grid two">', '<div class="convert-grid">', 1)
 
 
+def lazy_content(page):
+    """Skip js/content.js (~310 KB of editorial data, mostly guide bodies) on
+    pages that never read it at load. app.js touches Content in exactly two
+    places: renderHome (which returns at once when #kpis is absent — only
+    the home page carries it) and openGuide, reachable solely through a
+    #guide:<slug> URL hash (route()). So on exam pages, the hubs, mock
+    tests and the stories index the deferred tag is swapped for a guard
+    that pulls content.js in synchronously — before the deferred app.js
+    executes — only when such a hash is present; every other visit skips
+    the download and the parse entirely. Guide detail pages keep the plain
+    tag: pagePreset() opens their guide from Content on every load (the
+    cf-guide meta). Home and tool pages are untouched."""
+    tag = '<script defer src="/js/content.js?v=%s"></script>' % VER
+    stub = ('<script>if(/^#guide:/.test(location.hash))document.write('
+            "'<script src=\"/js/content.js?v=%s\"><\\/script>')</script>") % VER
+    assert tag in page, 'content.js script tag not found'
+    return page.replace(tag, stub, 1)
+
+
 # ------------------------------------------------------- active nav tab
 # The shared header is stamped from the home page, where Convert carries
 # aria-current="page". Without this, EVERY page would show Convert as the
@@ -1022,7 +1041,7 @@ hub_page = replace_block(hub_page, 'page:body', '\n'.join(hub))
 hub_page = hub_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>All free conversions — nothing uploaded</h1>')
 hub_page = hub_page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                             '<p>%d conversions, each with its own page. Pick the one you need and convert it there.</p>' % len(SEO_PAIRS))
-write('formats/index.html', hide_converter(strip_home(hub_page)))
+write('formats/index.html', lazy_content(hide_converter(strip_home(hub_page))))
 
 # ------------------------------------------------------------- guide pages
 def render_body(lines):
@@ -1151,7 +1170,7 @@ gi_page = replace_block(gi_page, 'page:body', '\n'.join(gi))
 gi_page = gi_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Guides</h1>')
 gi_page = gi_page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                           '<p>%d guides to the formats people ask about most.</p>' % len(EN_GUIDES))
-write('guides/index.html', hide_converter(strip_home(gi_page)))
+write('guides/index.html', lazy_content(hide_converter(strip_home(gi_page))))
 
 # ---- /hi/guides/: the Hindi index
 hg = ['<section class="seo">']
@@ -1170,7 +1189,7 @@ hg_page = hg_page.replace('<html lang="en">', '<html lang="hi">', 1)
 hg_page = replace_block(hg_page, 'page:body', '\n'.join(hg))
 hg_page = hg_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>हिन्दी गाइड</h1>')
 hg_page = hg_page.replace(HERO_P, '<p>%d गाइड, आसान हिन्दी में।</p>' % len(HI_GUIDES))
-write('hi/guides/index.html', hide_converter(strip_home(hg_page)))
+write('hi/guides/index.html', lazy_content(hide_converter(strip_home(hg_page))))
 
 # --------------------------------------------- Exam Form Centre: hubs + pages
 def exam_hreflang(e):
@@ -1878,7 +1897,7 @@ def exam_detail(e, lang):
     page = page.replace(HERO_P, '<p>%s \u00b7 %s \u00b7 <b>%s</b> \u00b7 %s %s</p>' % (
         esc(e['board_hi' if hi else 'board_en']), esc(e['advt']), esc(status),
         'अंतिम तिथि' if hi else 'Last date', dstr(d['apply_end'], lang)) + cd_chip(e, lang))
-    write(path + 'index.html', hide_converter(strip_home(page)))
+    write(path + 'index.html', lazy_content(hide_converter(strip_home(page))))
 
 
 for _e in EXAMS:
@@ -1979,7 +1998,7 @@ for _lang in ('en', 'hi'):
     _hp = _hp.replace(HERO_P, ('<p>%s</p>' % (
         '%d परीक्षाएँ, अंतिम तिथि के क्रम में — फॉर्म, correction और result, सबके update यहीं।' % len(OPEN_EXAMS) if _hi else
         '%d exams, sorted by last date — forms, corrections and results, all tracked here.' % len(OPEN_EXAMS))) + cd_chip(None, _lang))
-    write(_hub_path + 'index.html', hide_converter(strip_home(_hp)))
+    write(_hub_path + 'index.html', lazy_content(hide_converter(strip_home(_hp))))
 
 # ------------------------------------------- Exam Results + Admit Card pages
 # The two full lists behind the hub sidebar's View-all links. Same hub
@@ -2072,7 +2091,7 @@ for _kind in ('result', 'admit'):
             ('%d results — declared and awaited, all in one place.' % len(_items_all)) if _is_res else
             ('%d परीक्षाओं के admit card — आए हुए और आने वाले, सब एक जगह।' % len(_items_all)) if _hi else
             ('Admit cards for %d exams — out now and expected, all in one place.' % len(_items_all))))
-        write(_path + 'index.html', hide_converter(strip_home(_lp)))
+        write(_path + 'index.html', lazy_content(hide_converter(strip_home(_lp))))
 
 # ------------------------------------------------------------- tool pages
 # /compress-image/, /merge-pdf/ and friends: the converter's shell, the drop
@@ -2407,7 +2426,7 @@ for _lang in ('en', 'hi'):
     _hpage = _hpage.replace(HERO_P, '<p>%s</p>' % (
         'पिछले papers और official pattern पर बने model papers के free online test — timer, auto-submit और topic-wise feedback के साथ।' if _hi else
         'Free online tests from real previous-year papers and official-pattern model papers — timer, auto-submit and topic-wise feedback.'))
-    write(_base + 'mock-tests/index.html', hide_converter(strip_home(_hpage)))
+    write(_base + 'mock-tests/index.html', lazy_content(hide_converter(strip_home(_hpage))))
 
 # Sibling-test map (Yogesh, 2 Dec): when an exam has BOTH a PYQ test and a
 # Sample test, each test page links to the other, so a student who lands on
@@ -2531,7 +2550,7 @@ for _m in MOCKTESTS:
     _tpage = _tpage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
     _tpage = _tpage.replace(HERO_P, ('<p>Official pattern par bana model (sample) paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']) if _is_model else
         ('<p>Asal previous-year paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']))
-    write('mock-tests/' + _m['slug'] + '/index.html', hide_converter(strip_home(_tpage)))
+    write('mock-tests/' + _m['slug'] + '/index.html', lazy_content(hide_converter(strip_home(_tpage))))
 
 
 # ------------------------------------------------------------- Web Stories
@@ -2619,7 +2638,7 @@ if STORY_MAP:
     _spage = replace_block(_spage, 'page:body', '\n'.join(_shb))
     _spage = _spage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Web Stories</h1>')
     _spage = _spage.replace(HERO_P, '<p>Har exam, 5 slides me — tap karke dekho, aakhir me poori jankari aur apply link.</p>')
-    write('stories/index.html', hide_converter(strip_home(_spage)))
+    write('stories/index.html', lazy_content(hide_converter(strip_home(_spage))))
 
 
 # ------------------------------------------------------------- IndexNow key

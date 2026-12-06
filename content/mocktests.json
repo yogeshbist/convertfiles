@@ -5823,5 +5823,224 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — these are NOT the board's actual questions. This is a practice paper for the Phase-I (Preliminary) screening test of Technical Assistant (Accounts) only, based on the official pattern in Advt. No. NPC/TA/1/2026: 120 MCQs, 120 marks, 120 minutes, −0.25 per wrong answer. Phase-I is screening only — final merit is based on the Phase-II Descriptive Examination. The Technical Assistant (general/admin) post has a separate Phase-I paper with a different Domain section (office procedure and service rules), so this paper's Domain section does not apply to it.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Technical Assistant (Accounts) ke Phase-I (प्रारंभिक) स्क्रीनिंग टेस्ट की प्रैक्टिस के लिए है, Advt. No. NPC/TA/1/2026 के official pattern par: 120 MCQ, 120 अंक, 120 मिनट, गलत जवाब पर −0.25। Phase-I सिर्फ स्क्रीनिंग है — अंतिम मेरिट Phase-II वर्णनात्मक परीक्षा पर बनती है। Technical Assistant (सामान्य/प्रशासन) पद का Phase-I पेपर अलग होता है (Domain हिस्सा अलग — कार्यालय प्रक्रिया और सेवा नियम), इसलिए इस पेपर का Domain हिस्सा उस पर लागू नहीं होता।"
+ },
+ {
+  "slug": "appsc-group-2-model-2",
+  "exam_slug": "appsc-group-2-services",
+  "kind": "model",
+  "title_en": "APPSC Group-2 Services Screening Test — Model Paper 2 (Sample Test)",
+  "title_hi": "APPSC Group-2 Services Screening Test — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "APPSC Group-2 Screening Test",
+  "paper_en": "Model paper 2 (sample test) on the official Screening Test pattern (General Studies & Mental Ability) · Indian History 30 · Geography 30 · Indian Society 30 · Current Affairs 30 · Mental Ability 30 · 150 questions · 150 minutes",
+  "paper_hi": "Official Screening Test pattern (General Studies & Mental Ability) par bana model paper (sample test) · Indian History 30 · Geography 30 · Indian Society 30 · Current Affairs 30 · Mental Ability 30 · 150 सवाल · 150 मिनट",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/appsc-group-2-model-2.json",
+  "sections": [
+   [
+    "Indian History",
+    30
+   ],
+   [
+    "Geography",
+    30
+   ],
+   [
+    "Indian Society",
+    30
+   ],
+   [
+    "Current Affairs",
+    30
+   ],
+   [
+    "Mental Ability",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Group-2 Services (Notification No. 37/2026) ke <b>official Screening Test pattern</b> ke hisaab se khud banaye hain: ek paper 'General Studies & Mental Ability', 150 questions, 150 marks, 150 minute, paanch barabar hisse (Indian History 30 · Geography 30 · Indian Society 30 · Current Affairs 30 · Mental Ability 30), galat jawab par 1/3 negative. Dhyaan dein: Screening Test ke marks merit me <b>nahi</b> judte — ye sirf Mains ke liye shortlisting hai; merit sirf Mains se banti hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "sidbi-grade-a-model-2",
+  "exam_slug": "sidbi-grade-a-b-2026",
+  "kind": "model",
+  "title_en": "SIDBI Grade A — Phase I Model Paper 2 (Sample Test)",
+  "title_hi": "SIDBI Grade A — Phase I मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "SIDBI Grade A Phase I",
+  "paper_en": "Model paper 2 (sample test) on the official Phase I pattern · Reasoning Aptitude 15 · English Language 15 · Quantitative Aptitude 15 · General Awareness 15 · 60 questions · 60 marks · 60 minutes · −1/4 per wrong answer",
+  "paper_hi": "Official Phase I pattern par bana model paper (sample test) · Reasoning 15 · English 15 · Quant 15 · General Awareness 15 · 60 सवाल · 60 अंक · 60 मिनट · −1/4 प्रति गलत उत्तर",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/sidbi-grade-a-model-2.json",
+  "sections": [
+   [
+    "Reasoning Aptitude",
+    15
+   ],
+   [
+    "English Language",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "General Awareness",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne SIDBI Grade 'A' Phase I (Advt. No. 8/Grade 'A' and 'B'/2026-27) ke <b>official pattern</b> ke hisaab se khud banaye hain: Reasoning Aptitude 15, English Language 15, Quantitative Aptitude 15, General Awareness (Banking/Financial, Economic/Social aur Computer topics) 15 — kul 60 sawal, 60 marks, 60 minute; galat jawab par us sawal ke marks ka 1/4 negative. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cg-police-narayanpur-model-2",
+  "exam_slug": "cg-police-narayanpur-bastar-fighter-2026",
+  "kind": "model",
+  "title_en": "CG Police Narayanpur Bastar Fighter Constable — Model Paper 2 (Sample Test)",
+  "title_hi": "CG Police नारायणपुर बस्तर फाइटर कांस्टेबल — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CG Bastar Fighter (Narayanpur)",
+  "paper_en": "Model paper 2 (sample test) on the Bastar Fighter pattern · General Knowledge 15 · Local Knowledge — Bastar & Narayanpur 15 · Reasoning & Analytical Ability 10 · Arithmetic 10 · 50 questions · 50 marks · 60 minutes",
+  "paper_hi": "Bastar Fighter pattern par bana model paper (sample test) · General Knowledge 15 · Local Knowledge — Bastar & Narayanpur 15 · Reasoning & Analytical Ability 10 · Arithmetic 10 · 50 सवाल · 50 अंक · 60 मिनट",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/cg-police-narayanpur-model-2.json",
+  "sections": [
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "Local Knowledge — Bastar & Narayanpur",
+    15
+   ],
+   [
+    "Reasoning & Analytical Ability",
+    10
+   ],
+   [
+    "Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cg-police-fighter-model-2",
+  "exam_slug": "cg-police-sukma-fighter-constable",
+  "kind": "model",
+  "title_en": "CG Police Sukma Bastar Fighter Constable — Model Paper 2 (Sample Test)",
+  "title_hi": "CG Police Sukma Bastar Fighter Constable — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CG Police Bastar Fighter",
+  "paper_en": "Model paper 2 (sample test) on the official written-exam pattern · 50 questions · 50 marks · 60 minutes",
+  "paper_hi": "Official written-exam pattern par bana model paper (sample test) · 50 सवाल · 50 अंक · 60 मिनट",
+  "minutes": 60,
+  "neg": 0,
+  "data": "mock/cg-police-fighter-model-2.json",
+  "sections": [
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "Local Knowledge — Bastar & Sukma",
+    15
+   ],
+   [
+    "Reasoning & Analytical Ability",
+    10
+   ],
+   [
+    "Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CG Police Sukma Bastar Fighter Constable bharti ke <b>official written-exam pattern</b> (50 objective questions, 50 marks; vishay: Samanya Gyan, Buddhi Kshamata, Sthaniya Gyan — Bastar/Sukma, Ganit) ke hisaab se khud banaye hain. Official niyamon me negative marking ka ullekh nahi hai, isliye is test me negative marking nahi rakhi gayi hai. Subject-bantwara (General Knowledge 15 · Local Knowledge 15 · Reasoning 10 · Arithmetic 10) <b>model ka apna</b> hai, aur samay 60 minute model ke hisaab se rakha hai. Ye sirf written hissa hai — asal chayan me sharirik pariksha (PET), interview aur bonus marks bhi shaamil hain. Paper ka star 10th/5th kaksha ke hisaab se rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "appsc-forensic-ad-model-2",
+  "exam_slug": "appsc-assistant-director-forensic-2026",
+  "kind": "model",
+  "title_en": "APPSC Assistant Director (Forensic Science) Paper-I — Model Paper 2 (Sample Test)",
+  "title_hi": "APPSC Assistant Director (Forensic Science) Paper-I — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "APPSC Asst Director (Forensic) Paper-I",
+  "paper_en": "Model paper 2 (sample test) — Paper-I only · General Studies & Mental Ability · 150 questions · 150 marks · 150 minutes · −1/3 per wrong answer",
+  "paper_hi": "Model paper 2 (sample test) — sirf Paper-I · General Studies & Mental Ability · 150 सवाल · 150 अंक · 150 मिनट · −1/3 प्रति गलत उत्तर",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/appsc-forensic-ad-model-2.json",
+  "sections": [
+   [
+    "Indian History",
+    20
+   ],
+   [
+    "Geography",
+    20
+   ],
+   [
+    "Indian Polity & Governance",
+    20
+   ],
+   [
+    "Indian Economy",
+    15
+   ],
+   [
+    "General Science & Technology",
+    15
+   ],
+   [
+    "Environment & Disaster Management",
+    10
+   ],
+   [
+    "Andhra Pradesh Special",
+    10
+   ],
+   [
+    "Current Affairs",
+    10
+   ],
+   [
+    "Mental Ability",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Director (Forensic Science Service) bharti (Notification No. 38/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein: ye model SIRF Paper-I (General Studies & Mental Ability — 150 sawal, 150 ank, 150 minute; galat jawab par 1/3 negative) ka hai</b>, jo chaaron post codes ke liye common hai. <b>Paper-II isme shaamil NAHI hai</b> — Paper-II post-specific hota hai (Forensic Engineering, Physics, Chemistry, Biology — har subject ke liye alag) aur uske liye alag model lagega. Paper-I ke andar ka subject-bantwara (History 20, Geography 20, Polity 20, Economy 15, Science & Technology 15, Environment & Disaster Management 10, Andhra Pradesh Special 10, Current Affairs 10, Mental Ability 30) model ka apna hai — notification sirf Paper-I ki kul ginati deta hai. Paper-I ke baad qualifying Computer Proficiency Test (CPT) bhi hota hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Director (Forensic Science Service) bharti (Notification No. 38/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein: ye model SIRF Paper-I (General Studies & Mental Ability — 150 sawal, 150 ank, 150 minute; galat jawab par 1/3 negative) ka hai</b>, jo chaaron post codes ke liye common hai. <b>Paper-II isme shaamil NAHI hai</b> — Paper-II post-specific hota hai (Forensic Engineering, Physics, Chemistry, Biology — har subject ke liye alag) aur uske liye alag model lagega. Paper-I ke andar ka subject-bantwara (History 20, Geography 20, Polity 20, Economy 15, Science & Technology 15, Environment & Disaster Management 10, Andhra Pradesh Special 10, Current Affairs 10, Mental Ability 30) model ka apna hai — notification sirf Paper-I ki kul ginati deta hai. Paper-I ke baad qualifying Computer Proficiency Test (CPT) bhi hota hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "assam-rifles-tradesman-model-2",
+  "exam_slug": "assam-rifles-technical-tradesman-rally",
+  "kind": "model",
+  "title_en": "Assam Rifles Technical & Tradesman Rally — Model Paper 2 (Sample Test)",
+  "title_hi": "Assam Rifles Technical & Tradesman Rally — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Assam Rifles Tradesman Rally",
+  "paper_en": "Model paper 2 (sample test) on the current-notification CBT pattern · English Language 25 · Reasoning Ability 25 · Quantitative Aptitude 25 · General Awareness 25 · 100 questions · 120 minutes · No negative marking",
+  "paper_hi": "Current notification ke CBT pattern par bana model paper (sample test) · English Language 25 · Reasoning Ability 25 · Quantitative Aptitude 25 · General Awareness 25 · 100 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/assam-rifles-tradesman-model-2.json",
+  "sections": [
+   [
+    "English Language",
+    25
+   ],
+   [
+    "Reasoning Ability",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain."
  }
 ]

@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'CALM'.",
+  "options": [
+   "Noisy",
+   "Peaceful",
+   "Angry",
+   "Restless"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'SUCCESS'.",
+  "options": [
+   "Victory",
+   "Achievement",
+   "Triumph",
+   "Failure"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Neither of the boys ___ come yet.",
+  "options": [
+   "has",
+   "have",
+   "are",
+   "was"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: I have been waiting here ___ 9 o'clock.",
+  "options": [
+   "from",
+   "for",
+   "since",
+   "at"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "The idiom 'to hit the nail on the head' means:",
+  "options": [
+   "To injure oneself with a hammer",
+   "To say exactly the right thing",
+   "To do hard physical work",
+   "To fail badly in an exam"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "One word for 'a book containing maps':",
+  "options": [
+   "Diary",
+   "Dictionary",
+   "Globe",
+   "Atlas"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Which of the following words is spelt correctly?",
+  "options": [
+   "Occurrence",
+   "Occurence",
+   "Ocurrence",
+   "Occurrance"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: She is good ___ mathematics.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "with"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'ANGRY'.",
+  "options": [
+   "Calm",
+   "Furious",
+   "Happy",
+   "Gentle"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 10,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Neither the teacher nor the students ___ in the class.",
+  "options": [
+   "was",
+   "is",
+   "has been",
+   "were"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: ___ honest man is respected everywhere.",
+  "options": [
+   "An",
+   "A",
+   "The",
+   "One"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 12,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'WEALTHY'.",
+  "options": [
+   "Rich",
+   "Healthy",
+   "Poor",
+   "Strong"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "Read the following passage and answer the questions that follow.\n\nMeera lived in a small village in Assam. The village had no library, and the children had almost no books to read. Meera loved reading, and she decided to change this. She collected old books from her friends and neighbours, and with the help of a few generous villagers she opened a small free library in one room of her house. At first only a handful of children came, but soon the room was full every evening. The children read storybooks, school books and newspapers, and many of them began to do better in their studies. Meera's little library became the happiest place in the village.\n\nWhy did Meera start the library?",
+  "options": [
+   "To earn money from the villagers",
+   "Because the village children had almost no books to read",
+   "To become famous in her district",
+   "To open a bookshop in the village"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 14,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "According to the passage, what did Meera do first to start the library?",
+  "options": [
+   "She built a big new building",
+   "She bought new books from a city shop",
+   "She asked the government for money",
+   "She collected old books from her friends and neighbours"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "In the passage, the word 'generous' means:",
+  "options": [
+   "Kind and willing to give",
+   "Angry and rude",
+   "Proud and boastful",
+   "Careless and lazy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "What is the main idea of the passage?",
+  "options": [
+   "A girl who loved travelling to big cities",
+   "How to build a school in a village",
+   "One girl's effort brought books to the children of her village",
+   "The history of a village in Assam"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 17,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "Which title suits the passage best?",
+  "options": [
+   "The Big City",
+   "Meera's Little Library",
+   "A Journey by Train",
+   "My Favourite Game"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to SCARCE.",
+  "options": [
+   "Plentiful",
+   "Abundant",
+   "Common",
+   "Rare"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'EXPAND'.",
+  "options": [
+   "Contract",
+   "Grow",
+   "Increase",
+   "Widen"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: The committee ___ taken its decision.",
+  "options": [
+   "have",
+   "had been",
+   "has",
+   "are"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "One word for 'a person who can use both hands equally well':",
+  "options": [
+   "Bilingual",
+   "Ambidextrous",
+   "Versatile",
+   "Skilful"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: He has been studying ___ three hours.",
+  "options": [
+   "since",
+   "from",
+   "by",
+   "for"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "The idiom 'to break the ice' means:",
+  "options": [
+   "To start a conversation in a social situation",
+   "To break something made of ice",
+   "To feel very cold in winter",
+   "To end a friendship suddenly"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Select the word with the correct spelling:",
+  "options": [
+   "Seperate",
+   "Seprate",
+   "Separate",
+   "Saprate"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 25,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Either Ram or his friends ___ coming tomorrow.",
+  "options": [
+   "is",
+   "are",
+   "has",
+   "was"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 6, 12, 24, ?",
+  "options": [
+   "48",
+   "36",
+   "40",
+   "44"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If DOG is coded as EPH (each letter moved one step forward), how will CAT be coded in the same language?",
+  "options": [
+   "DBV",
+   "ECV",
+   "DBU",
+   "DCU"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "Reasoning Ability",
+  "topic": "Direction Sense",
+  "q": "A man walks 4 km towards South, then turns left and walks 3 km. In which direction is he from the starting point?",
+  "options": [
+   "South-West",
+   "South-East",
+   "North-East",
+   "North-West"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 29,
+  "subject": "Reasoning Ability",
+  "topic": "Blood Relations",
+  "q": "Pointing to a man, Sita says, 'He is the son of my mother's only brother.' How is the man related to Sita?",
+  "options": [
+   "Her brother",
+   "Her uncle",
+   "Her nephew",
+   "Her cousin"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 1, 4, 9, 16, 25, ?",
+  "options": [
+   "36",
+   "30",
+   "32",
+   "49"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Reasoning Ability",
+  "topic": "Syllogism",
+  "q": "Statements: All cats are animals. Some animals are black. Conclusions: I. Some cats are black. II. Some black things are animals. Which conclusion(s) follow?",
+  "options": [
+   "Only I follows",
+   "Both I and II follow",
+   "Only II follows",
+   "Neither I nor II follows"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "Reasoning Ability",
+  "topic": "Odd One Out",
+  "q": "Which number is different from the others?",
+  "options": [
+   "8",
+   "100",
+   "27",
+   "64"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Reasoning Ability",
+  "topic": "Calendar",
+  "q": "On which day of the week was 15 August 2024?",
+  "options": [
+   "Monday",
+   "Tuesday",
+   "Friday",
+   "Thursday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 34,
+  "subject": "Reasoning Ability",
+  "topic": "Ranking",
+  "q": "In a row of 45 students, Ritu is 12th from the right end. What is her position from the left end?",
+  "options": [
+   "34th",
+   "33rd",
+   "35th",
+   "32nd"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If APPLE is coded as BQQMF (each letter moved one step forward), how will MANGO be coded in the same language?",
+  "options": [
+   "NBOIP",
+   "MBOHP",
+   "NBOHP",
+   "NBOGP"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Reasoning Ability",
+  "topic": "Mathematical Operations",
+  "q": "If P means ×, Q means ÷, R means + and S means −, what is the value of 18 R 6 Q 3 S 4?",
+  "options": [
+   "14",
+   "16",
+   "20",
+   "12"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "Reasoning Ability",
+  "topic": "Direction Sense",
+  "q": "A girl walks 10 km towards West, then turns right and walks 4 km. In which direction is she from the starting point?",
+  "options": [
+   "North-East",
+   "South-West",
+   "South-East",
+   "North-West"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 2, 5, 11, 23, 47, ?",
+  "options": [
+   "95",
+   "94",
+   "93",
+   "96"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "Reasoning Ability",
+  "topic": "Blood Relations",
+  "q": "A is the father of B. B is the sister of C. C is the son of D. How is D related to A?",
+  "options": [
+   "Sister",
+   "Mother",
+   "Wife",
+   "Daughter"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "Reasoning Ability",
+  "topic": "Odd One Out",
+  "q": "Which of these does not belong to the group?",
+  "options": [
+   "Apple",
+   "Potato",
+   "Mango",
+   "Banana"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "Add the alphabet positions of the letters in the word SUN (A=1, B=2, C=3, and so on). What is the total?",
+  "options": [
+   "52",
+   "56",
+   "50",
+   "54"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 7, 15, 31, 63, ?",
+  "options": [
+   "127",
+   "125",
+   "126",
+   "129"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Reasoning Ability",
+  "topic": "Syllogism",
+  "q": "Statements: All cats are animals. Some animals are dogs. Conclusions: I. Some cats are dogs. II. Some animals are cats. Which conclusion(s) follow?",
+  "options": [
+   "Only I follows",
+   "Both I and II follow",
+   "Only II follows",
+   "Neither I nor II follows"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Reasoning Ability",
+  "topic": "Direction Sense",
+  "q": "A man walks 8 km towards North, then turns left and walks 6 km. How far is he from the starting point?",
+  "options": [
+   "14 km",
+   "10 km",
+   "12 km",
+   "8 km"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 45,
+  "subject": "Reasoning Ability",
+  "topic": "Calendar",
+  "q": "On which day of the week was 26 January 2025?",
+  "options": [
+   "Monday",
+   "Saturday",
+   "Friday",
+   "Sunday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 100, 90, 80, 70, ?",
+  "options": [
+   "60",
+   "55",
+   "65",
+   "50"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If WATER is coded as XBUFS (each letter moved one step forward), how will RIVER be coded in the same language?",
+  "options": [
+   "SJWFT",
+   "RIWFS",
+   "SJWFS",
+   "SJXFS"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Reasoning Ability",
+  "topic": "Odd One Out",
+  "q": "Pick the odd one out from the following:",
+  "options": [
+   "Chair",
+   "Fan",
+   "Table",
+   "Bed"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Reasoning Ability",
+  "topic": "Mathematical Operations",
+  "q": "If @ means +, # means −, $ means × and % means ÷, what is the value of 10 $ 2 @ 8 % 4?",
+  "options": [
+   "20",
+   "24",
+   "18",
+   "22"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Reasoning Ability",
+  "topic": "Ranking",
+  "q": "In a class of 60 students, Amit is 18th from the top. How many students are below him?",
+  "options": [
+   "42",
+   "41",
+   "43",
+   "40"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Quantitative Aptitude",
+  "topic": "HCF & LCM",
+  "q": "What is the LCM of 8 and 12?",
+  "options": [
+   "36",
+   "48",
+   "24",
+   "12"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Quantitative Aptitude",
+  "topic": "Averages",
+  "q": "What is the average of 20, 30, 40, 50 and 60?",
+  "options": [
+   "40",
+   "35",
+   "45",
+   "50"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Quantitative Aptitude",
+  "topic": "Pipes & Cisterns",
+  "q": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 18 hours. Working together, in how many hours will they fill the tank?",
+  "options": [
+   "6 hours",
+   "8 hours",
+   "7 hours 30 minutes",
+   "7 hours 12 minutes"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 54,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "What is 35% of 400?",
+  "options": [
+   "120",
+   "140",
+   "150",
+   "160"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 55,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the perimeter of a rectangle with length 24 m and breadth 16 m?",
+  "options": [
+   "70 m",
+   "90 m",
+   "80 m",
+   "384 sq m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Quantitative Aptitude",
+  "topic": "Discount",
+  "q": "The marked price of an article is Rs. 900. After a discount of 20%, what is the selling price?",
+  "options": [
+   "Rs. 720",
+   "Rs. 700",
+   "Rs. 740",
+   "Rs. 680"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "Find the simple interest on Rs. 8000 at 5% per annum for 4 years.",
+  "options": [
+   "Rs. 1400",
+   "Rs. 1800",
+   "Rs. 1200",
+   "Rs. 1600"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 58,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time, Speed & Distance",
+  "q": "A car covers 360 km in 5 hours. What is its average speed?",
+  "options": [
+   "60 km/h",
+   "72 km/h",
+   "80 km/h",
+   "90 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "Quantitative Aptitude",
+  "topic": "Trains",
+  "q": "A train 180 m long runs at 20 m/s. In how much time will it pass a pole?",
+  "options": [
+   "8 seconds",
+   "10 seconds",
+   "9 seconds",
+   "12 seconds"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "Quantitative Aptitude",
+  "topic": "HCF & LCM",
+  "q": "What is the HCF of 36 and 54?",
+  "options": [
+   "18",
+   "12",
+   "9",
+   "27"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit & Loss",
+  "q": "A shopkeeper buys an item for Rs. 500 and sells it at a profit of 10%. What is the selling price?",
+  "options": [
+   "Rs. 540",
+   "Rs. 560",
+   "Rs. 600",
+   "Rs. 550"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "Quantitative Aptitude",
+  "topic": "Problems on Ages",
+  "q": "A mother is 3 times as old as her daughter. If the daughter is 16 years old, what will the mother's age be after 8 years?",
+  "options": [
+   "54 years",
+   "56 years",
+   "48 years",
+   "60 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the area of a circle with radius 7 cm? (Take π = 22/7)",
+  "options": [
+   "144 sq cm",
+   "164 sq cm",
+   "154 sq cm",
+   "132 sq cm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 18 x 15 + 30?",
+  "options": [
+   "300",
+   "270",
+   "320",
+   "280"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 65,
+  "subject": "Quantitative Aptitude",
+  "topic": "Averages",
+  "q": "What is the average of the first five odd numbers (1, 3, 5, 7, 9)?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 66,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time & Work",
+  "q": "A can do a work in 12 days and B is twice as efficient as A. Working together, in how many days will they finish the work?",
+  "options": [
+   "3 days",
+   "4 days",
+   "5 days",
+   "6 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "What is 40% of 250?",
+  "options": [
+   "90",
+   "110",
+   "100",
+   "80"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit & Loss",
+  "q": "An article is bought for Rs. 1200 and sold at a loss of 15%. What is the selling price?",
+  "options": [
+   "Rs. 1020",
+   "Rs. 1000",
+   "Rs. 1050",
+   "Rs. 980"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the perimeter of a square whose side is 15 cm?",
+  "options": [
+   "45 cm",
+   "75 cm",
+   "225 cm",
+   "60 cm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 70,
+  "subject": "Quantitative Aptitude",
+  "topic": "Discount",
+  "q": "The marked price of an article is Rs. 1200. After a discount of 25%, what is the selling price?",
+  "options": [
+   "Rs. 850",
+   "Rs. 900",
+   "Rs. 950",
+   "Rs. 800"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "Find the simple interest on Rs. 15000 at 8% per annum for 2 years.",
+  "options": [
+   "Rs. 2200",
+   "Rs. 2600",
+   "Rs. 2400",
+   "Rs. 2000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time, Speed & Distance",
+  "q": "A train covers 540 km in 9 hours. What is its average speed?",
+  "options": [
+   "60 km/h",
+   "50 km/h",
+   "70 km/h",
+   "55 km/h"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "Quantitative Aptitude",
+  "topic": "Trains",
+  "q": "A train 240 m long runs at 12 m/s. In how much time will it pass a pole?",
+  "options": [
+   "18 seconds",
+   "22 seconds",
+   "24 seconds",
+   "20 seconds"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 74,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit & Loss",
+  "q": "A shopkeeper buys an item for Rs. 900 and sells it at a profit of 20%. What is the selling price?",
+  "options": [
+   "Rs. 1000",
+   "Rs. 1080",
+   "Rs. 1100",
+   "Rs. 1050"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Quantitative Aptitude",
+  "topic": "Problems on Ages",
+  "q": "A father is 6 times as old as his son. If the son is 9 years old, what will the father's age be after 6 years?",
+  "options": [
+   "58 years",
+   "62 years",
+   "60 years",
+   "66 years"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which is the longest river of India?",
+  "options": [
+   "Yamuna",
+   "Godavari",
+   "Narmada",
+   "Ganga"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who is the constitutional head of a state in India?",
+  "options": [
+   "The Chief Minister",
+   "The Governor",
+   "The President",
+   "The Speaker"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 78,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who was the first President of India?",
+  "options": [
+   "Dr. Rajendra Prasad",
+   "Dr. S. Radhakrishnan",
+   "Dr. A.P.J. Abdul Kalam",
+   "Giani Zail Singh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which gas do plants absorb from the air for photosynthesis?",
+  "options": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "Which institution regulates the Indian stock market?",
+  "options": [
+   "RBI",
+   "IRDAI",
+   "NABARD",
+   "SEBI"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "q": "The term 'LBW' is associated with which game?",
+  "options": [
+   "Hockey",
+   "Cricket",
+   "Football",
+   "Badminton"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which is the largest desert in India?",
+  "options": [
+   "Thar Desert",
+   "Kutch Desert",
+   "Sahara Desert",
+   "Gobi Desert"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "How many members of the Rajya Sabha are nominated by the President of India?",
+  "options": [
+   "10",
+   "2",
+   "12",
+   "6"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "What is the chemical symbol of silver?",
+  "options": [
+   "Si",
+   "Sl",
+   "Sr",
+   "Ag"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who wrote the national anthem 'Jana Gana Mana'?",
+  "options": [
+   "Bankim Chandra Chatterjee",
+   "Rabindranath Tagore",
+   "Sarojini Naidu",
+   "Subhas Chandra Bose"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which state is known as the 'Land of Five Rivers'?",
+  "options": [
+   "Punjab",
+   "Haryana",
+   "Gujarat",
+   "Bihar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "In which year was the Goods and Services Tax (GST) implemented in India?",
+  "options": [
+   "2015",
+   "2016",
+   "2017",
+   "2018"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which organ of the human body helps us to breathe?",
+  "options": [
+   "Heart",
+   "Liver",
+   "Stomach",
+   "Lungs"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "How many members are elected to the Lok Sabha?",
+  "options": [
+   "552",
+   "543",
+   "545",
+   "530"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "General Awareness",
+  "topic": "Awards",
+  "q": "Who was the first recipient of the Bharat Ratna?",
+  "options": [
+   "C. Rajagopalachari",
+   "Jawaharlal Nehru",
+   "Sardar Patel",
+   "Dr. B.R. Ambedkar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 91,
+  "subject": "General Awareness",
+  "topic": "Defence",
+  "q": "What is the motto of the Indian Army?",
+  "options": [
+   "Victory or Death",
+   "Duty First",
+   "Service Before Self",
+   "Honour and Glory"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 92,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The Quit India Movement was launched in which year?",
+  "options": [
+   "1930",
+   "1920",
+   "1935",
+   "1942"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which planet is known as the 'Blue Planet'?",
+  "options": [
+   "Mars",
+   "Earth",
+   "Venus",
+   "Jupiter"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who presides over the meetings of the Lok Sabha?",
+  "options": [
+   "The Speaker",
+   "The President",
+   "The Prime Minister",
+   "The Vice-President"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "Who is known as the 'Father of the Indian Constitution'?",
+  "options": [
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru",
+   "Dr. B.R. Ambedkar",
+   "Sardar Patel"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 96,
+  "subject": "General Awareness",
+  "topic": "Defence",
+  "q": "In which year was the Assam Rifles raised?",
+  "options": [
+   "1857",
+   "1901",
+   "1947",
+   "1835"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which is the capital of Arunachal Pradesh?",
+  "options": [
+   "Dispur",
+   "Itanagar",
+   "Kohima",
+   "Shillong"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "How many Schedules are there in the Indian Constitution at present?",
+  "options": [
+   "12",
+   "8",
+   "10",
+   "14"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 99,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "What is the SI unit of electric resistance?",
+  "options": [
+   "Volt",
+   "Watt",
+   "Ohm",
+   "Ampere"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who founded the Maurya Empire?",
+  "options": [
+   "Ashoka",
+   "Bindusara",
+   "Harshavardhana",
+   "Chandragupta Maurya"
+  ],
+  "correct": 4
+ }
+]

@@ -11,6 +11,12 @@ Reads site.json and:
   - writes one static page per popular conversion (/heic-to-jpg/) and per guide (/guides/<slug>/)
   - writes sitemap.xml, robots.txt, ads.txt and CNAME
 Everything is idempotent: run it again after any edit, then commit.
+
+    python3 build.py --minify <dir>
+
+Minifies the JS/CSS of an assembled site copy (the deploy pipeline's _site
+folder) with esbuild and exits — the readable sources in js/ and css/ are
+never minified in place.
 """
 import datetime, hashlib, json, os, re, sys, html
 from urllib.parse import quote as _urlquote
@@ -23,6 +29,42 @@ import toolpages as TOOLPAGES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
+
+
+# --------------------------------------------------------------- minify
+# `python3 build.py --minify <dir>` minifies the JS/CSS of an ASSEMBLED site
+# copy (the GitHub Actions _site folder) with esbuild, then exits. The
+# readable sources in js/ and css/ are never touched — only the shipped
+# copies are. JS gets whitespace+syntax minification only, never identifier
+# renaming: the app files are classic scripts that share globals across
+# files, so renaming would break cross-file references. --charset=utf8
+# keeps the Hindi text as UTF-8 instead of \uXXXX escapes, which would
+# inflate the files. Set CF_ESBUILD to the esbuild binary path if it is
+# not on PATH.
+def minify_site(site_dir):
+    import subprocess
+    esbuild = os.environ.get('CF_ESBUILD', 'esbuild')
+    targets = []
+    for sub, ext, flags in (('js', '.js', ['--minify-whitespace', '--minify-syntax']),
+                            ('css', '.css', ['--minify']),
+                            ('admin', '.css', ['--minify'])):
+        d = os.path.join(site_dir, sub)
+        if os.path.isdir(d):
+            targets += [(os.path.join(d, f), flags) for f in sorted(os.listdir(d)) if f.endswith(ext)]
+    for path, flags in targets:
+        tmp = path + '.min.tmp'
+        subprocess.run([esbuild, path, '--charset=utf8', '--outfile=' + tmp] + flags, check=True)
+        os.replace(tmp, path)
+    print('minified %d files in %s' % (len(targets), site_dir))
+
+
+if '--minify' in sys.argv:
+    _i = sys.argv.index('--minify')
+    if _i + 1 >= len(sys.argv):
+        sys.exit('usage: python3 build.py --minify <assembled-site-dir>')
+    minify_site(sys.argv[_i + 1])
+    sys.exit(0)
+
 SITE = json.load(open('site.json'))
 DOMAIN = SITE['domain'].rstrip('/')
 HOST = re.sub(r'^https?://', '', DOMAIN)

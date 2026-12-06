@@ -1037,7 +1037,7 @@ for f, t in SEO_PAIRS:
                      jsonld=[crumb_ld, howto_ld, faq_ld])
     page = replace_block(BASE, 'page:meta', meta)
     page = replace_block(page, 'page:body', '\n'.join(body))
-    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % esc(h1))
+    page = page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s</h1>' % esc(h1))
     page = page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                         '<p>Convert %s to %s free, in your browser, in seconds &mdash; nothing uploaded anywhere.</p>' % (esc(fname), esc(tname)))
     write(path + 'index.html', strip_home(page))
@@ -1080,7 +1080,7 @@ hub_page = replace_block(BASE, 'page:meta', page_meta(
     'Free File Converters \u2014 All %d Conversions, Nothing Uploaded' % len(SEO_PAIRS),
     'Every conversion Convert Files supports — PNG to JPG, PDF to Word, MOV to MP4 and 396 more, each with its own guide. Free, nothing uploaded.', 'formats/', jsonld=[hub_crumb_ld]))
 hub_page = replace_block(hub_page, 'page:body', '\n'.join(hub))
-hub_page = hub_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>All free conversions — nothing uploaded</h1>')
+hub_page = hub_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>All free conversions — nothing uploaded</h1>')
 hub_page = hub_page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                             '<p>%d conversions, each with its own page. Pick the one you need and convert it there.</p>' % len(SEO_PAIRS))
 write('formats/index.html', lazy_content(hide_converter(strip_home(hub_page))))
@@ -1176,7 +1176,7 @@ for gd in CONTENT['GUIDES']:
                                                        extra_meta='<meta name="cf-guide" content="%s">' % gd['slug'] + hreflang_links(gd), jsonld=jsonld))
     if hindi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
-    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>',
+    page = page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>',
                         '<p class="lede">Convert any file, right here.</p>')
     page = replace_block(page, 'page:body', '')
     # pre-render the article for crawlers; the app takes over on load
@@ -1209,7 +1209,7 @@ gi_page = replace_block(BASE, 'page:meta', page_meta(
     'privacy when converting files online.', 'guides/', jsonld=[gi_crumb_ld],
     extra_meta='<link rel="alternate" hreflang="en" href="%s/guides/"><link rel="alternate" hreflang="hi" href="%s/hi/guides/"><link rel="alternate" hreflang="x-default" href="%s/guides/">' % (DOMAIN, DOMAIN, DOMAIN)))
 gi_page = replace_block(gi_page, 'page:body', '\n'.join(gi))
-gi_page = gi_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Guides</h1>')
+gi_page = gi_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Guides</h1>')
 gi_page = gi_page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                           '<p>%d guides to the formats people ask about most.</p>' % len(EN_GUIDES))
 write('guides/index.html', lazy_content(hide_converter(strip_home(gi_page))))
@@ -1229,7 +1229,7 @@ hg_page = replace_block(BASE, 'page:meta', page_meta('हिन्दी गा�
                                                     extra_meta='<link rel="alternate" hreflang="en" href="%s/guides/"><link rel="alternate" hreflang="hi" href="%s/hi/guides/"><link rel="alternate" hreflang="x-default" href="%s/guides/">' % (DOMAIN, DOMAIN, DOMAIN)))
 hg_page = hg_page.replace('<html lang="en">', '<html lang="hi">', 1)
 hg_page = replace_block(hg_page, 'page:body', '\n'.join(hg))
-hg_page = hg_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>हिन्दी गाइड</h1>')
+hg_page = hg_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>हिन्दी गाइड</h1>')
 hg_page = hg_page.replace(HERO_P, '<p>%d गाइड, आसान हिन्दी में।</p>' % len(HI_GUIDES))
 write('hi/guides/index.html', lazy_content(hide_converter(strip_home(hg_page))))
 
@@ -2168,7 +2168,7 @@ def exam_detail(e, lang):
     if hi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
     page = replace_block(page, 'page:body', '\n'.join(body))
-    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % esc(c['name']))
+    page = page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s</h1>' % esc(c['name']))
     page = page.replace(HERO_P, '<p>%s \u00b7 %s \u00b7 <b>%s</b> \u00b7 %s %s</p>' % (
         esc(e['board_hi' if hi else 'board_en']), esc(e['advt']), esc(status),
         'अंतिम तिथि' if hi else 'Last date', dstr(d['apply_end'], lang)) + cd_chip(e, lang))
@@ -2269,7 +2269,7 @@ for _lang in ('en', 'hi'):
     if _hi:
         _hp = _hp.replace('<html lang="en">', '<html lang="hi">', 1)
     _hp = replace_block(_hp, 'page:body', '\n'.join(_hb))
-    _hp = _hp.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % _hub_name)
+    _hp = _hp.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s</h1>' % _hub_name)
     _hp = _hp.replace(HERO_P, ('<p>%s</p>' % (
         '%d परीक्षाएँ, अंतिम तिथि के क्रम में — फॉर्म, correction और result, सबके update यहीं।' % len(OPEN_EXAMS) if _hi else
         '%d exams, sorted by last date — forms, corrections and results, all tracked here.' % len(OPEN_EXAMS))) + cd_chip(None, _lang))
@@ -2359,7 +2359,7 @@ for _kind in ('result', 'admit'):
         if _hi:
             _lp = _lp.replace('<html lang="en">', '<html lang="hi">', 1)
         _lp = replace_block(_lp, 'page:body', '\n'.join(_lb))
-        _lp = _lp.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % (
+        _lp = _lp.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s</h1>' % (
             'परीक्षा परिणाम' if _hi and _is_res else _page_name))
         _lp = _lp.replace(HERO_P, '<p>%s</p>' % (
             ('%d results — घोषित और प्रतीक्षित, सब एक जगह।' % len(_items_all)) if _hi and _is_res else
@@ -2438,7 +2438,7 @@ for t in TOOLPAGES.all_pages():
             '</section>']
     page = replace_block(BASE, 'page:meta', page_meta(t['title'], t['desc'], path, extra_meta=extra, jsonld=[crumb_ld, howto_ld, faq_ld, app_ld]))
     page = replace_block(page, 'page:body', '\n'.join(body))
-    page = page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s</h1>' % esc(t['h1']))
+    page = page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s</h1>' % esc(t['h1']))
     page = page.replace(HERO_P, '<p>%s</p>' % esc(tool_hero_answer(t)))
     page = page.replace('<div class="section">', '<div class="section" hidden>', 1)          # the format chooser is the converter's, not ours
     page = page.replace('</body>', TOOL_JS + '\n</body>')
@@ -2470,7 +2470,7 @@ th_page = replace_block(BASE, 'page:meta', page_meta(
     'Free browser tools: compress an image or PDF to a size, passport photo, merge and split PDF, OCR, trim video, cut MP3, QR codes, unzip. Nothing uploaded.',
     'tools/', jsonld=[th_crumb_ld]))
 th_page = replace_block(th_page, 'page:body', '\n'.join(th))
-th_page = th_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Free online tools</h1>')
+th_page = th_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Free online tools</h1>')
 th_page = th_page.replace(HERO_P, '<p>%d tools that work on your device. Pick one below.</p>' % len(TOOLPAGES.TOOLS))
 write('tools/index.html', hide_converter(strip_home(th_page)))
 
@@ -2518,7 +2518,7 @@ wd_page = replace_block(BASE, 'page:meta', page_meta('Free File Converter Widget
                                                     'Embed a free, private file converter on your website with one iframe. Files never leave the visitor’s browser. No cost, no sign-up.',
                                                     'widget/', jsonld=[wd_crumb_ld]))
 wd_page = replace_block(wd_page, 'page:body', '\n'.join(wd))
-wd_page = wd_page.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Put a free file converter on your website</h1>')
+wd_page = wd_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Put a free file converter on your website</h1>')
 wd_page = wd_page.replace(HERO_P, '<p>One line of HTML. Free. Your visitors’ files stay in their browser.</p>')
 write('widget/index.html', hide_converter(strip_home(wd_page)))
 
@@ -2713,7 +2713,7 @@ for _lang in ('en', 'hi'):
     _hpage = replace_block(_hpage, 'page:body', '\n'.join(_hb))
     if _hi:
         _hpage = _hpage.replace('<html lang="en">', '<html lang="hi">', 1)
-    _hpage = _hpage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Mock Tests</h1>')
+    _hpage = _hpage.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Mock Tests</h1>')
     _hpage = _hpage.replace(HERO_P, '<p>%s</p>' % (
         'पिछले papers और official pattern पर बने model papers के free online test — timer, auto-submit और topic-wise feedback के साथ।' if _hi else
         'Free online tests from real previous-year papers and official-pattern model papers — timer, auto-submit and topic-wise feedback.'))
@@ -2838,7 +2838,7 @@ for _m in MOCKTESTS:
         _mt_title, _mt_desc,
         'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld, _quiz_ld]))
     _tpage = replace_block(_tpage, 'page:body', '\n'.join(_tb))
-    _tpage = _tpage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
+    _tpage = _tpage.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
     _tpage = _tpage.replace(HERO_P, ('<p>Official pattern par bana model (sample) paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']) if _is_model else
         ('<p>Asal previous-year paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']))
     write('mock-tests/' + _m['slug'] + '/index.html', lazy_content(hide_converter(strip_home(_tpage))))
@@ -2927,7 +2927,7 @@ if STORY_MAP:
         'Bade sarkari exams ki web stories: posts, last date, eligibility, fee aur photo-signature size — 5 slides me, seedha apply link ke saath.',
         'stories/', jsonld=[_sc_ld]))
     _spage = replace_block(_spage, 'page:body', '\n'.join(_shb))
-    _spage = _spage.replace('<h1>Free Online File Converter — Nothing Uploaded</h1>', '<h1>Web Stories</h1>')
+    _spage = _spage.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Web Stories</h1>')
     _spage = _spage.replace(HERO_P, '<p>Har exam, 5 slides me — tap karke dekho, aakhir me poori jankari aur apply link.</p>')
     write('stories/index.html', lazy_content(hide_converter(strip_home(_spage))))
 

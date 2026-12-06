@@ -79,6 +79,7 @@ main{max-width:1040px;margin-inline:auto;padding:0 24px 96px}
 .eyebrow{display:inline-flex;align-items:center;gap:7px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase;padding:9px 14px 9px 11px;border-radius:20px;border:1px solid color-mix(in srgb,var(--accent) 10%,transparent);margin-bottom:18px}
 .eyebrow svg{width:15px;height:15px}
 .hero h1,.hero .lede{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-.015em;margin:0;text-wrap:balance}
+.hero h1 .h1-accent{color:var(--accent)}
 .hero p{margin:14px auto 0;max-width:46ch;color:var(--ink-2);font-size:15px;line-height:1.7}
 .drop{margin:24px auto 0;max-width:760px;background:var(--surface);border:2px dashed var(--line-2);border-radius:14px;padding:44px 36px 36px;text-align:center;cursor:pointer;box-shadow:var(--shadow);transition:border-color .15s,transform .15s,box-shadow .15s}
 .drop:hover,.drop.over{border-color:var(--accent);box-shadow:var(--shadow-lg);transform:translateY(-1px)}

@@ -351,7 +351,22 @@ BELL_HTML = ('<div class="cf-bell-wrap" id="cfBellWrap">'
              '</div></div><script src="/js/push.js" defer></script>')
 
 
+# A URL whose path contains a bare null/undefined/None segment is always a
+# bug: some null data field got stringified into a link (this is how
+# /exam-forms/<slug>/null 404s showed up in Cloudflare's data). No page may
+# ever ship one — write() refuses, so the build fails at the generation
+# point instead of the bad URL reaching a crawler.
+_BAD_URL_SEG = re.compile(
+    r'(?:href|src|action|data-pdf)\s*=\s*"[^"]*/(null|undefined|None)(?:[/?#"]|$)')
+
 def write(path, text):
+    if path.endswith('.html'):
+        _bad = _BAD_URL_SEG.search(text)
+        if _bad:
+            sys.exit('build aborted: %s would ship a URL with a %r path '
+                     'segment (%s...) — a null/empty field was stringified '
+                     'into a link; fix the data or guard the template'
+                     % (path, _bad.group(1), _bad.group(0)[:100]))
     text = mark_nav(path, text)
     d = os.path.dirname(path)
     if d:
@@ -2877,12 +2892,18 @@ for _m in MOCKTESTS:
                    'kind': MOCK_BY_SLUG[_s].get('kind', 'pyq'),
                    'nq': _NQ[_s], 'minutes': MOCK_BY_SLUG[_s]['minutes']}
                   for _s in _more_slugs]
-    _payload = json.dumps({'minutes': _m['minutes'], 'neg': _m['neg'], 'questions': _qs,
-                           'slug': _m['slug'], 'title': _m['title_en'],
-                           'exam': _m.get('exam_slug'),
-                           'kind': _m.get('kind', 'pyq'),
-                           'sibling': _SIBLING.get(_m['slug']), 'more': _more_meta},
-                          ensure_ascii=False).replace('</', '<\\/')
+    # Never emit a null into the payload: 'exam'/'sibling' are URL material
+    # for the result screen (app.js builds /exam-forms/<exam>/ from 'exam'),
+    # so a missing value must omit the key, not ship JSON null — a consumer
+    # that stringifies it produces /exam-forms/<slug>/null-style 404s.
+    _payload_d = {'minutes': _m['minutes'], 'neg': _m['neg'], 'questions': _qs,
+                  'slug': _m['slug'], 'title': _m['title_en'],
+                  'kind': _m.get('kind', 'pyq'), 'more': _more_meta}
+    if _m.get('exam_slug'):
+        _payload_d['exam'] = _m['exam_slug']
+    if _SIBLING.get(_m['slug']):
+        _payload_d['sibling'] = _SIBLING[_m['slug']]
+    _payload = json.dumps(_payload_d, ensure_ascii=False).replace('</', '<\\/')
     _secrows = ''.join('<tr><td><b>%s</b></td><td>%d</td></tr>' % (esc(s), n) for s, n in _m['sections'])
     _tc, _tc_ld = crumbs([('Home', '/'), ('Mock Tests', '/mock-tests/'), (_m['crumb_en'], None)])
     _tb = ['<div class="mt-wrap">', _tc]

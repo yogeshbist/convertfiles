@@ -1590,6 +1590,217 @@ def result_pdf_search_html(e, lang):
         'The day the result merit-list PDF is out, you will be able to search your name / roll number right here on this page and check instantly — no need to download and scan the whole list.'))
 
 
+def _kb_ranges_in(text):
+    """KB constraints named in a spec line, as (lo, hi) pairs in KB: a stated
+    range stays a range; a lone size counts as a cap when the line words it
+    as one (max / under / up to), otherwise as that exact size."""
+    out = []
+    for m in re.finditer(r'(\d+(?:\.\d+)?)\s*(KB|MB)\s*to\s*(\d+(?:\.\d+)?)\s*(KB|MB)', text, re.I):
+        f1 = 1024 if m.group(2).upper() == 'MB' else 1
+        f2 = 1024 if m.group(4).upper() == 'MB' else 1
+        out.append((int(float(m.group(1)) * f1), int(float(m.group(3)) * f2)))
+        text = text[:m.start()] + ' ' + text[m.end():]
+    ranged = list(re.finditer(r'(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)\s*(KB|MB)', text, re.I))
+    for m in ranged:
+        f = 1024 if m.group(3).upper() == 'MB' else 1
+        out.append((int(float(m.group(1)) * f), int(float(m.group(2)) * f)))
+    rest = text
+    for m in reversed(ranged):
+        rest = rest[:m.start()] + ' ' + rest[m.end():]
+    for m in re.finditer(r'(\d+(?:\.\d+)?)\s*(KB|MB)', rest, re.I):
+        f = 1024 if m.group(2).upper() == 'MB' else 1
+        n = int(float(m.group(1)) * f)
+        before = rest[max(0, m.start() - 14):m.start()]
+        out.append((0, n) if re.search(r'(max|under|up to|below|अधिकतम|से कम)\s*$', before, re.I) else (n, n))
+    return out
+
+
+def _spec_lines(e):
+    """The exam's own photo and signature spec lines (EN text — the numbers
+    are the same in every language). 'Photo and signature:' lines serve as
+    both. Documents lines are the fallback when specs carry neither."""
+    specs = e['en']['specs']
+    photo = sign = None
+    for s in specs:
+        low = s.lower()
+        if low.startswith('photo and signature'):
+            photo = photo or s
+            sign = sign or s
+        elif low.startswith('photo'):
+            photo = photo or s
+        elif low.startswith('signature'):
+            sign = sign or s
+    if photo is None or sign is None:
+        for s in e['en'].get('documents', []):
+            low = s.lower()
+            if photo is None and low.startswith('photo'):
+                photo = s
+            if sign is None and low.startswith('signature'):
+                sign = s
+    return photo, sign
+
+
+def _kb_phrase(ranges):
+    """A compact '20–50 KB' / 'under 1 MB' phrase for the first range."""
+    if not ranges:
+        return None
+    lo, hi = ranges[0]
+
+    def lab(n):
+        return ('%d MB' % (n // 1024)) if n >= 1024 and n % 1024 == 0 else ('%d KB' % n)
+    if lo and hi and lo != hi:
+        return '%s \u2013 %s' % (lab(lo), lab(hi))
+    if lo == 0 and hi:
+        return 'under %s' % lab(hi)
+    return lab(hi or lo)
+
+
+_SPEC_INFO = {}
+
+
+def exam_spec_info(e):
+    """Parsed photo/signature/PDF constraints for one exam, cached — shared
+    by the exam page's Quick Spec Table and the tool pages' exam blocks."""
+    if e['slug'] in _SPEC_INFO:
+        return _SPEC_INFO[e['slug']]
+    photo, sign = _spec_lines(e)
+    all_lines = e['en']['specs'] + e['en'].get('documents', [])
+    info = {
+        'photo_line': photo, 'sign_line': sign,
+        'img_ranges': _kb_ranges_in(' '.join(x for x in (photo, sign) if x)),
+        'pdf_ranges': _kb_ranges_in(' '.join(x for x in all_lines if 'pdf' in x.lower())),
+        'dpi': {int(m.group(1)) for x in all_lines for m in re.finditer(r'(\d+)\s*DPI', x, re.I)},
+        'dims': bool(re.search(r'\d+\s*[x×]\s*\d+\s*(px|pixels|mm)', ' '.join(x for x in (photo, sign) if x), re.I)),
+    }
+    _SPEC_INFO[e['slug']] = info
+    return info
+
+
+def quick_spec_rows(e, lang):
+    """The 4-row Quick Spec Table for the top of an exam page, from the
+    exam's own spec text. Rows with nothing behind them are omitted."""
+    hi = lang == 'hi'
+    info = exam_spec_info(e)
+    rows = []
+    kind = e.get('photo_kind')
+    if kind == 'live':
+        rows.append(('फोटो' if hi else 'Photo',
+                     'Form पर live capture — कोई upload नहीं' if hi else 'Captured live on the form — no upload'))
+    elif kind == 'autofetch':
+        rows.append(('फोटो' if hi else 'Photo',
+                     'पुराने record से auto-fetch — कोई upload नहीं' if hi else 'Auto-fetched from your earlier record — no upload'))
+    else:
+        p = _kb_phrase(_kb_ranges_in(info['photo_line'] or ''))
+        if p:
+            rows.append(('फोटो' if hi else 'Photo', p))
+    s = _kb_phrase(_kb_ranges_in(info['sign_line'] or ''))
+    if s:
+        rows.append(('हस्ताक्षर' if hi else 'Signature', s))
+    dims = []
+    for line in (info['photo_line'], info['sign_line']):
+        if not line:
+            continue
+        for m in re.finditer(r'(\d+)\s*[x×]\s*(\d+)\s*(px|pixels|mm)', line, re.I):
+            d = '%s × %s %s' % (m.group(1), m.group(2), 'px' if m.group(3).lower().startswith('p') else 'mm')
+            if d not in dims:
+                dims.append(d)
+        for m in re.finditer(r'(\d+)\s*DPI', line, re.I):
+            d = '%s DPI' % m.group(1)
+            if d not in dims:
+                dims.append(d)
+    if dims:
+        rows.append(('Dimensions / DPI', ' · '.join(dims[:3])))
+    fmts = []
+    for line in (info['photo_line'], info['sign_line']):
+        if not line:
+            continue
+        for f in ('JPG', 'JPEG', 'PNG'):
+            if re.search(r'\b%s\b' % f, line, re.I) and f not in fmts:
+                fmts.append(f)
+    if fmts:
+        rows.append(('Format', ' / '.join(fmts)))
+    return rows
+
+
+def preset_tool_btn(e, lang):
+    """One direct pre-set tool button under the spec section: the exact-size
+    compress-image page this exam's own photo (or signature) band maps to,
+    via the same mapping the Form Kit uses."""
+    hi = lang == 'hi'
+    info = exam_spec_info(e)
+    target = None
+    if e.get('photo_kind') == 'upload' and _kb_ranges_in(info['photo_line'] or ''):
+        target = ('Photo', info['photo_line'])
+    elif _kb_ranges_in(info['sign_line'] or ''):
+        target = ('Signature', info['sign_line'])
+    if not target:
+        return ''
+    what, line = target
+    slug = kit_tool_slug('compress-image', what, line)
+    band = _kb_phrase(_kb_ranges_in(line))
+    if not band:
+        return ''
+    if hi:
+        lab = 'इस Exam के लिए %s %s में तैयार करो' % (what, band.replace('under ', ''))
+        if band.startswith('under '):
+            lab = 'इस Exam के लिए %s %s से कम में तैयार करो' % (what, band[6:])
+    else:
+        lab = 'Resize %s to %s for this Exam' % (what, band)
+    return '<p class="mt-examlink"><a class="btn primary" href="/%s/">📐 %s</a></p>' % (slug, esc(lab))
+
+
+_OPEN_BY_DEADLINE = None
+
+
+def exams_for_tool(t):
+    """Currently-open exams (nearest last date first) whose own spec text
+    asks for what this tool page makes — for the 'Used in active exams'
+    block. Empty when nothing can be derived honestly for the tool."""
+    global _OPEN_BY_DEADLINE
+    slug = t['slug']
+    m = re.match(r'compress-image-to-(\d+)(kb|mb)$', slug)
+    if m:
+        kind, target = 'img', int(m.group(1)) * (1024 if m.group(2) == 'mb' else 1)
+    elif slug == 'compress-image':
+        kind, target = 'img', None
+    elif re.match(r'compress-pdf-to-(\d+)(kb|mb)$', slug):
+        mm = re.match(r'compress-pdf-to-(\d+)(kb|mb)$', slug)
+        kind, target = 'pdf', int(mm.group(1)) * (1024 if mm.group(2) == 'mb' else 1)
+    elif slug in ('compress-pdf', 'images-to-pdf'):
+        kind, target = 'pdf', None
+    elif slug == 'passport-photo':
+        kind, target = 'photo', None
+    elif slug == 'change-dpi':
+        kind, target = 'dpi', None
+    elif re.match(r'(\d+)-dpi-converter$', slug):
+        kind, target = 'dpi', int(re.match(r'(\d+)-dpi-converter$', slug).group(1))
+    elif slug in ('resize-image', 'crop-image'):
+        kind, target = 'dims', None
+    else:
+        return []
+    if _OPEN_BY_DEADLINE is None:
+        _OPEN_BY_DEADLINE = sorted((e for e in EXAMS if exam_stage(e) == 'open'),
+                                   key=lambda e: e['dates']['apply_end'])
+    out = []
+    for e in _OPEN_BY_DEADLINE:
+        info = exam_spec_info(e)
+        if kind == 'img':
+            ok = any(lo <= target <= hi for lo, hi in info['img_ranges']) if target else bool(info['img_ranges'])
+        elif kind == 'pdf':
+            ok = any(lo <= target <= hi for lo, hi in info['pdf_ranges']) if target else bool(info['pdf_ranges'])
+        elif kind == 'photo':
+            ok = e.get('photo_kind') == 'upload' and bool(info['photo_line'])
+        elif kind == 'dpi':
+            ok = target in info['dpi'] if target else bool(info['dpi'])
+        else:
+            ok = info['dims']
+        if ok:
+            out.append(e)
+        if len(out) >= 4:
+            break
+    return out
+
+
 def exam_detail(e, lang):
     c, d = e[lang], e['dates']
     hi = lang == 'hi'
@@ -1620,6 +1831,11 @@ def exam_detail(e, lang):
     facts.append(('शुल्क की अंतिम तिथि' if hi else 'Fee last date', dstr(d['fee_end'], lang)))
     facts.append(('विज्ञापन' if hi else 'Advertisement', e['advt']))
     body.append('<div class="facts">' + ''.join('<div class="fact"><span>%s</span><b>%s</b></div>' % (esc(k), esc(v)) for k, v in facts) + '</div>')
+    _qs = quick_spec_rows(e, lang)
+    if _qs:
+        body.append('<h2>%s</h2><table class="dates">%s</table>' % (
+            'Quick Specs — फोटो और हस्ताक्षर' if hi else 'Quick specs — photo & signature',
+            ''.join('<tr><th>%s</th><td>%s</td></tr>' % (esc(k), esc(v)) for k, v in _qs)))
     if e.get('note_hi' if hi else 'note_en'):
         body.append('<p class="exam-note"><b>%s</b> %s</p>' % ('ध्यान दो:' if hi else 'Check first:', esc(e['note_hi' if hi else 'note_en'])))
     if _admit:
@@ -1642,6 +1858,11 @@ def exam_detail(e, lang):
         _ap.append('<p><a href="/%sadmit-cards/">%s</a></p>' % (
             'hi/' if hi else '', 'सभी Admit Cards देखो →' if hi else 'See all Admit Cards →'))
         body.append('<div class="result-panel admit">%s</div>' % ''.join(_ap))
+        if _a_out:
+            body.append('<p>🧾 <a href="/merge-pdf/">%s</a> — %s</p>' % (
+                'Admit Card + ID Proof को एक PDF मे Merge करो' if hi else 'Merge Admit Card + ID Proof into 1 PDF',
+                'कई centres दोनों साथ मांगते हैं — एक ही PDF तैयार रखो, free, browser मे ही बनता है।' if hi else
+                'Many centres ask for both together — keep one ready PDF, free, made in your browser.'))
     if _stage == 'result-awaited':
         _rp = ['<b>%s</b>' % ('Result का इंतज़ार' if hi else 'Result awaited')]
         _rp.append('<p>%s</p>' % (
@@ -1659,6 +1880,10 @@ def exam_detail(e, lang):
         _rp.append('<p><a href="/%s#exam-results">%s</a></p>' % (
             hub_path, 'सभी Exam Results देखो →' if hi else 'See all Exam Results →'))
         body.append('<div class="result-panel">%s</div>' % ''.join(_rp))
+        body.append('<p>📄 <a href="/images-to-pdf/">%s</a> — %s</p>' % (
+            'Scorecard का Screenshot PDF बनाओ' if hi else 'Convert Scorecard Screenshot to PDF',
+            'Result आते ही scorecard का screenshot PDF बनाकर रख लो — free, browser मे ही।' if hi else
+            'When the result lands, turn the scorecard screenshot into a PDF and keep it safe — free, in your browser.'))
         body.append(result_pdf_search_html(e, lang))
     elif _stage == 'result-out':
         body.append('<div class="result-panel out"><b>%s</b><p>%s</p><p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p></div>' % (
@@ -1666,6 +1891,10 @@ def exam_detail(e, lang):
             (('Result %s को घोषित हुआ।' % dstr(d['result'], 'hi')) if d.get('result') else 'Result घोषित हो गया है।') if hi else
             (('The result was declared on %s.' % dstr(d['result'])) if d.get('result') else 'The result has been declared.'),
             e['links']['result'], 'Result देखो (आधिकारिक)' if hi else 'Check Result (official)'))
+        body.append('<p>📄 <a href="/images-to-pdf/">%s</a> — %s</p>' % (
+            'Scorecard का Screenshot PDF बनाओ' if hi else 'Convert Scorecard Screenshot to PDF',
+            'Scorecard का screenshot PDF बनाकर रख लो — counselling और document verification मे काम आएगा, free।' if hi else
+            'Turn the scorecard screenshot into a PDF and keep it safe — you will need it for counselling and document verification. Free.'))
         body.append(result_pdf_search_html(e, lang))
     rows = [('फॉर्म शुरू' if hi else 'Form opens', dstr(d['apply_start'], lang)),
             ('आवेदन की अंतिम तिथि' if hi else 'Last date to apply', dstr(d['apply_end'], lang)),
@@ -1698,6 +1927,10 @@ def exam_detail(e, lang):
                 ''.join('<li>%s</li>' % esc(x) for x in c['eligibility'] + c.get('fees', []))))
     body.append('<h2>%s</h2><ul>%s</ul>' % ('फोटो और हस्ताक्षर — क्या चाहिए' if hi else 'Photo & signature — what the form asks',
                 ''.join('<li>%s</li>' % esc(x) for x in c['specs'])))
+    if _stage == 'open':
+        _pb = preset_tool_btn(e, lang)
+        if _pb:
+            body.append(_pb)
     if c.get('dos') or c.get('donts'):
         dd = []
         if c.get('dos'):
@@ -2144,13 +2377,20 @@ for t in TOOLPAGES.all_pages():
               'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'INR'}, 'description': t['desc']}
     body = ['<section class="tool" id="tool" aria-label="%s"></section>' % esc(t['h1']),
             '<section class="seo">', crumb_html,
-            '<p class="lead">%s</p>' % esc(t['intro'])]
+            '<p class="lead">%s</p>' % esc(t['intro']),
+            '<p>🔒 <b>100% browser-based, nothing uploaded.</b> This tool runs entirely on your own device — '
+            'your file is never sent, stored or seen by anyone, and there is no server copy to delete afterwards.</p>']
     if t.get('uses'):
         body.append('<h2>%s</h2><dl class="faq-list">%s</dl>' % (
             esc(t.get('uses_h', 'Where you need it')),
             ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(u[0]), esc(u[1])) for u in t['uses'])))
-    body += ['<h2>How to use it</h2><ol class="howto">' + ''.join('<li><b>%s</b>%s</li>' % (esc(s[0]), (' ' + esc(s[1])) if s[1] else '') for s in steps) + '</ol>',
-            '<h2>Questions</h2><dl class="faq-list">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in t['faq']) + '</dl>',
+    body += ['<h2>How to use it</h2><ol class="howto">' + ''.join('<li><b>%s</b>%s</li>' % (esc(s[0]), (' ' + esc(s[1])) if s[1] else '') for s in steps) + '</ol>']
+    _ue = exams_for_tool(t)
+    if _ue:
+        body.append('<h2>Used in active exam forms</h2><p>These open forms ask for exactly what this tool makes — '
+                    'prepare your file here first, then apply:</p><div class="rel">%s</div>' % ''.join(
+                        '<a href="/%s">%s</a>' % (exam_path(e, 'en'), esc(e['en']['name'])) for e in _ue))
+    body += ['<h2>Questions</h2><dl class="faq-list">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in t['faq']) + '</dl>',
             '<h2>Related tools</h2><div class="rel">%s</div>' % related_links(t.get('related', [])),
             '<p class="seo-more"><a href="/tools/">All tools</a> &middot; <a href="/formats/">All %d conversions</a></p>' % len(SEO_PAIRS),
             '</section>']
@@ -2216,6 +2456,15 @@ wd.append('<p class="lead">Put a working file converter on your own website with
           'and your visitors’ files never leave their browser — they are not sent to you, and not to us.</p>')
 wd.append('<h2>The code</h2><p>Paste this where you want the converter to appear:</p><pre class="snippet">%s</pre>' % esc(snippet))
 wd.append('<h2>What it looks like</h2><div class="widget-demo">%s</div>' % snippet)
+exam_snippet = snippet + '\n<p>Free Exam Photo &amp; Signature Resizer by <a href="https://convertfiles.in/">ConvertFiles.in</a></p>'
+wd.append('<h2>For exam &amp; job blogs: the photo / signature resizer</h2>'
+          '<p>Run a Sarkari result, job-alert or cyber-café blog? Give your readers the exam photo and signature '
+          'resizer they keep leaving your site to find — the same converter, with the exam presets (SSC, bank, railway, '
+          'PAN, passport sizes) built in. Paste this where the resizer should appear; the “Powered by” line under it '
+          'is part of the deal, please keep it as it is:</p>'
+          '<pre class="snippet">%s</pre>' % esc(exam_snippet))
+wd.append('<h2>Live preview of the resizer embed</h2><div class="widget-demo">%s'
+          '<p>Free Exam Photo &amp; Signature Resizer by <a href="https://convertfiles.in/">ConvertFiles.in</a></p></div>' % snippet)
 wd.append('<h2>Questions</h2><dl class="faq-list">'
           '<dt>Does it cost anything?</dt><dd>No. Use it on any site, commercial or not.</dd>'
           '<dt>Do my visitors’ files go through your server?</dt><dd>No. The widget is the same browser-side converter as the site: files are read, converted and downloaded on the visitor’s own device.</dd>'

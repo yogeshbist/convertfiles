@@ -45,3 +45,23 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  indexnow:
+    # After the deploy is live, hand the sitemap URLs to IndexNow (Bing,
+    # Yandex, Seznam, Naver — and through Bing, DuckDuckGo and Yahoo) so new
+    # and changed pages are picked up in minutes. seo/indexnow.py reads the
+    # key from site.json and refuses to submit until the key file is live on
+    # the domain, hence the short retry loop.
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regenerate the sitemap this deploy just shipped
+        run: python3 build.py
+      - name: Ping IndexNow with the sitemap URLs
+        run: |
+          for i in 1 2 3; do
+            python3 seo/indexnow.py && break || sleep 60
+          done

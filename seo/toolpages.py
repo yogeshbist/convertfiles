@@ -732,6 +732,45 @@ PORTAL_PAGES = [
 ]
 
 
+FIX_PAGES = [
+    {'slug': 'photo-3-5-x-4-5-cm', 'group': 'image', 'parent': 'passport-photo',
+     'name': '3.5 cm \u00d7 4.5 cm Photo (Error Fix)',
+     'title': 'Photo Rejected? Make a 3.5 cm \u00d7 4.5 cm Photo \u2014 413\u00d7531 px at 300 DPI',
+     'h1': '\u201cPhoto must be 3.5 cm \u00d7 4.5 cm\u201d \u2014 fix it here',
+     'desc': 'Fix the \u201cphoto size should be 3.5 cm x 4.5 cm\u201d error: make a 3.5\u00d74.5 cm photo (413\u00d7531 px at 300 DPI, 276\u00d7354 px at 200 DPI) in JPG, inside your form\u2019s KB limit. Free, nothing uploaded.',
+     'intro': ('That error only means the portal measured your photo and it was not 3.5 cm wide and 4.5 cm tall at the resolution it '
+               'expects. In pixels that size is 413 \u00d7 531 at 300 DPI, or 276 \u00d7 354 at 200 DPI \u2014 most Indian forms work at one of '
+               'those two. The maker above is already set to 35 \u00d7 45 mm: add your photo, centre the face, pick the DPI your form states, '
+               'and set the KB limit the form gives (SSC-style forms usually want the photo inside 20\u201350 KB). ' + NOTHING),
+     'steps': [('Add your photo', 'Any recent photo with the face straight and clear. JPG, PNG, WebP and HEIC all work.'),
+               ('Size: 35 \u00d7 45 mm is already chosen', 'That is the 3.5 \u00d7 4.5 cm frame. Pick 300 DPI unless your form says 200 DPI, and type the form\u2019s KB limit into the maximum file size box.'),
+               ('Download and re-upload', 'The result is a JPG of exactly 3.5 \u00d7 4.5 cm at the DPI you picked. Upload it in place of the rejected file.')],
+     'faq': [('How many pixels is 3.5 cm \u00d7 4.5 cm?', 'At 300 DPI it is 413 \u00d7 531 pixels; at 200 DPI it is 276 \u00d7 354 pixels. Centimetres only become pixels through a DPI, which is why the same photo can pass on one portal and fail on another \u2014 match the DPI your form states.'),
+             ('Meri photo baar-baar reject kyun ho rahi hai?', 'Teen wajah aam hain: photo ka frame 3.5 \u00d7 4.5 cm nahi hai, file form ki KB limit se badi hai, ya DPI form wali nahi hai. Is page par teeno ek saath set ho jate hain \u2014 size 35 \u00d7 45 mm, DPI form ke hisaab se, aur KB limit box me form ki limit.'),
+             ('Which DPI should I choose, 200 or 300?', 'Jo form bole. Kuch form sirf centimetre likhte hain aur 200 DPI par check karte hain, kuch saaf 300 DPI mangte hain. Agar form kuch na bole, 300 DPI par banao \u2014 413 \u00d7 531 px sabse zyada portals par chalta hai.'),
+             ('Photo ke saath KB limit bhi hai. Dono saath ho sakte hain?', 'Haan. Maximum file size box me limit daal do (jaise 50), aur tool 3.5 \u00d7 4.5 cm frame aur DPI barkarar rakhte hue file ko us limit ke andar compress kar dega.')],
+     'related': ['passport-photo', 'driving-licence-photo-signature', 'change-dpi', '200-dpi-converter', '300-dpi-converter', 'resize-image']},
+    {'slug': 'encrypted-pdf-upload-error', 'group': 'pdf', 'parent': 'compress-pdf',
+     'name': 'PDF Encrypted Upload Error (Fix)',
+     'title': '\u201cPDF is Encrypted\u201d Upload Error? Re-save the PDF Without Encryption',
+     'h1': '\u201cPDF is encrypted\u201d upload error \u2014 fix it here',
+     'desc': 'A portal says your PDF is encrypted and refuses the upload? Re-save it here: PDFs protected with an empty password open and save without the encryption flag. Free, nothing uploaded.',
+     'intro': ('Most \u201cencrypted\u201d PDFs are not locked with a real password. Scanner apps, bank statements and certificate generators '
+               'often save PDFs with an encryption flag whose user password is empty \u2014 the file opens everywhere, but strict government '
+               'portals refuse it at upload. The compressor above reads such PDFs and writes them back as a plain PDF, so the flag is gone. '
+               'It is honest about the limit, though: if your PDF asks for a password before it opens at all, that password has to be removed '
+               'first in the app that made it \u2014 no tool can open a file it cannot read. ' + NOTHING),
+     'steps': [('Add the PDF', 'The file the portal refused. If it opens here without asking for a password, it is the empty-password kind and this page can fix it.'),
+               ('Re-save it', 'Press the button \u2014 even at a generous size target, the PDF is rewritten page by page and saved without the encryption flag.'),
+               ('Upload the new file', 'Use the downloaded copy on the portal. The content is unchanged; only the encryption wrapper is removed.')],
+     'faq': [('Why does the portal say my PDF is encrypted when it opens fine?', 'Because the file carries an encryption flag with an empty user password \u2014 common in scanner-app and bank-generated PDFs. Viewers open it silently, but upload checkers test the flag itself and reject the file. Re-saving the PDF here writes it without the flag.'),
+             ('Portal par \u201cfile is password protected\u201d aa raha hai. Kya karun?', 'Pehle yahan file daal kar dekho \u2014 agar bina password khul jaye, to naya saved version portal par chal jayega. Agar file khulte hi password mange, to woh asal password hai: jahan se file bani hai (bank app, scanner app) wahan se bina password wali copy nikalo, phir yahan compress karke upload karo.'),
+             ('Will re-saving change my document?', 'The pages, text and images stay the same. The PDF\u2019s internal structure is rewritten (that is what removes the flag), and if you also pick a size target the embedded scans are compressed to fit \u2014 check the result once before uploading.'),
+             ('Is it safe to do this with a bank statement or certificate?', 'The whole process runs inside your browser on your own device \u2014 the file is never sent to a server, so there is no copy of it anywhere else. That is also why a real open-password cannot be removed here: nothing leaves your device, and the file itself cannot be read without it.')],
+     'related': ['epfo-passbook-pdf', 'compress-pdf', 'merge-pdf', 'images-to-pdf', 'compress-pdf-to-500kb', 'photo-3-5-x-4-5-cm']},
+]
+
+
 def all_pages():
     out = []
     by = {t['slug']: t for t in TOOLS}
@@ -743,6 +782,10 @@ def all_pages():
             for dpi in DPI_PAGES:
                 out.append(dpi_page(t, dpi))
     for p in PORTAL_PAGES:
+        d = dict(by[p['parent']])
+        d.update(p)
+        out.append(d)
+    for p in FIX_PAGES:
         d = dict(by[p['parent']])
         d.update(p)
         out.append(d)

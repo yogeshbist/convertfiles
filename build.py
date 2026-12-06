@@ -1061,6 +1061,20 @@ for group_title, fam, members in SEO.GROUPS:
         hub.append('<div class="hub-row"><b>From .%s</b><div class="rel">%s</div></div>' % (
             src, ''.join('<a href="/%s-to-%s/">%s to %s</a>' % (src, tt, src.upper(), tt.upper())
                          for tt in sorted(by_source[src]))))
+# Upload-error fix pages (SEO blueprint Batch C, 6 Dec 2026): the two
+# dedicated fix pages plus the exact-size pages people land on from the
+# same errors, linked from the foot of the formats hub.
+hub.append('<h2 id="fix">Fix a rejected upload</h2>')
+hub.append('<div class="hub-row"><b>Form errors</b><div class="rel">'
+           '<a href="/photo-3-5-x-4-5-cm/">Photo must be 3.5 cm \u00d7 4.5 cm</a>'
+           '<a href="/encrypted-pdf-upload-error/">PDF is encrypted \u2014 upload error</a>'
+           '<a href="/compress-image-to-20kb/">Compress image to 20 KB</a>'
+           '<a href="/compress-image-to-50kb/">Compress image to 50 KB</a>'
+           '<a href="/compress-image-to-100kb/">Compress image to 100 KB</a>'
+           '<a href="/200-dpi-converter/">200 DPI converter</a>'
+           '<a href="/300-dpi-converter/">300 DPI converter</a>'
+           '<a href="/mask-aadhaar/">Mask Aadhaar number</a>'
+           '</div></div>')
 hub.append('</section>')
 hub_page = replace_block(BASE, 'page:meta', page_meta(
     'Free File Converters \u2014 All %d Conversions, Nothing Uploaded' % len(SEO_PAIRS),

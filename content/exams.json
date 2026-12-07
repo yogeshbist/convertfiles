@@ -65923,7 +65923,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "cmat-model-1"
  },
  {
   "slug": "union-bank-cro-2026",

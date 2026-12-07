@@ -6325,5 +6325,42 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Senior Technical Assistant (Vacancy Nos. RG/48/26 to RG/49/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) <b>Section-wise bantwara official notice me ghoshit NAHI hai</b> — notice sirf kul 125 sawal aur trade + general awareness/aptitude ka zikr karta hai; is test ka 75/20/15/15 bantwara <b>model ka apna</b> hai. (2) Discipline hissa <b>Civil/Architecture (RG/48/26)</b> ke liye hai; <b>Electrical (RG/49/26)</b> candidates ke discipline sawal alag honge — unke liye is paper ke sirf non-discipline sawal (General Awareness, Reasoning, Quantitative Aptitude — 50 sawal) common hain.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Senior Technical Assistant (Vacancy Nos. RG/48/26 to RG/49/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) <b>Section-wise bantwara official notice me ghoshit NAHI hai</b> — notice sirf kul 125 sawal aur trade + general awareness/aptitude ka zikr karta hai; is test ka 75/20/15/15 bantwara <b>model ka apna</b> hai. (2) Discipline hissa <b>Civil/Architecture (RG/48/26)</b> ke liye hai; <b>Electrical (RG/49/26)</b> candidates ke discipline sawal alag honge — unke liye is paper ke sirf non-discipline sawal (General Awareness, Reasoning, Quantitative Aptitude — 50 sawal) common hain."
+ },
+ {
+  "slug": "cmat-model-1",
+  "exam_slug": "cmat-2027",
+  "kind": "model",
+  "title_en": "CMAT 2027 — Model Paper 1 (Sample Test)",
+  "title_hi": "CMAT 2027 — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "CMAT 2027",
+  "paper_en": "Model paper (sample test) on the official CMAT-2027 pattern · Quantitative Techniques & Data Interpretation 20 · Logical Reasoning 20 · Language Comprehension 20 · General Awareness 20 · Innovation & Entrepreneurship 20 · 100 questions · 180 minutes",
+  "paper_hi": "Official CMAT-2027 pattern par bana model paper (sample test) · Quantitative Techniques & Data Interpretation 20 · Logical Reasoning 20 · Language Comprehension 20 · General Awareness 20 · Innovation & Entrepreneurship 20 · 100 सवाल · 180 मिनट",
+  "minutes": 180,
+  "neg": "0.25",
+  "data": "mock/cmat-model-1.json",
+  "sections": [
+   [
+    "Quantitative Techniques & Data Interpretation",
+    20
+   ],
+   [
+    "Logical Reasoning",
+    20
+   ],
+   [
+    "Language Comprehension",
+    20
+   ],
+   [
+    "General Awareness",
+    20
+   ],
+   [
+    "Innovation & Entrepreneurship",
+    20
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles from the <b>official CMAT-2027 pattern</b> (Information Bulletin, cmat.nta.nic.in: CBT, English only, 180 minutes, 100 questions, 400 marks — Quantitative Techniques & Data Interpretation 20, Logical Reasoning 20, Language Comprehension 20, General Awareness 20, Innovation & Entrepreneurship 20; marking <b>+4 for a correct answer, −1 for a wrong answer, 0 for unattempted</b>). These are <b>NOT</b> NTA's actual (previous-year) questions. The topic-wise split inside each section is our <b>model division</b> — the official pattern fixes only the 20 questions per section. Innovation & Entrepreneurship is CMAT's own 5th section. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam. In this practice test each question is scored as 1 mark with 0.25 negative marking, which keeps the same 1:4 ratio as the real +4/−1 marking.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official CMAT-2027 pattern</b> (Information Bulletin, cmat.nta.nic.in: CBT, sirf English, 180 minute, 100 questions, 400 marks — Quantitative Techniques & Data Interpretation 20, Logical Reasoning 20, Language Comprehension 20, General Awareness 20, Innovation & Entrepreneurship 20; marking <b>sahi jawab par +4, galat par −1, bina jawab par 0</b>) ke hisaab se khud banaye hain. Ye NTA ke asal (previous-year) questions <b>NAHI</b> hain. Har section ke andar ka topic-bantwara hamara <b>model division</b> hai — official pattern sirf har section me 20 questions fix karta hai. Innovation & Entrepreneurship CMAT ka apna 5th section hai. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Is practice test me har sawal 1 mark ka hai aur negative marking 0.25 dikhayi gayi hai, jo asal +4/−1 ke 1:4 anupaat ke barabar hai."
  }
 ]

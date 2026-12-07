@@ -65682,5 +65682,467 @@
     }
    ]
   }
+ },
+ {
+  "slug": "cmat-2027",
+  "advt": "Public Notice dated 23 November 2026",
+  "board_en": "National Testing Agency (NTA)",
+  "board_hi": "राष्ट्रीय परीक्षा एजेंसी (NTA)",
+  "posts": null,
+  "dates": {
+   "apply_start": "2026-11-23",
+   "apply_end": "2026-12-20",
+   "fee_end": "2026-12-21",
+   "correction_start": "2026-12-26",
+   "correction_end": "2026-12-28",
+   "exam": "11 February 2027",
+   "exam_hi": "11 फरवरी 2027"
+  },
+  "links": {
+   "apply": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611231540740915.pdf",
+   "site": "https://cmat.nta.nic.in"
+  },
+  "portal": "examinationservices.nic.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "CMAT 2027 — Common Management Admission Test (NTA)",
+   "tagline": "National-level MBA entrance test by NTA for admission to management programmes at AICTE-approved institutions for 2027–28; apply online 23 November–20 December 2026 (late window 22–25 December with ₹500 late fee); CBT on 11 February 2027; 100 questions, 400 marks, +4/−1.",
+   "qual": "Bachelor's degree in any discipline; final-year Bachelor's students (result before admissions for 2027–28 begin) can also apply; no age limit; Indian citizen",
+   "specs": [
+    "CMAT-2027 is a national-level entrance examination conducted by the National Testing Agency (NTA) for admission to management programmes offered by AICTE-approved and participating institutions for the academic year 2027–28. The public notice is dated 23 November 2026 and the Information Bulletin is published on cmat.nta.nic.in.",
+    "Exam: Computer-Based Test (CBT), English medium only, 11 February 2027, 180 minutes (possibly multiple shifts). 100 questions, 400 marks — Quantitative Techniques & Data Interpretation 20, Logical Reasoning 20, Language Comprehension 20, General Awareness 20, Innovation & Entrepreneurship 20. Marking: +4 for a correct answer, −1 for a wrong answer, 0 for unattempted.",
+    "Eligibility: Bachelor's degree in any discipline. Final-year Bachelor's students whose result will be declared before admissions for 2027–28 begin can also apply. No age restriction. The candidate must be an Indian citizen.",
+    "Fee (online only — credit/debit card, net banking, UPI): General (UR) Male ₹2,500, Female ₹1,250; Gen-EWS / SC / ST / PwD / OBC-NCL Male ₹1,250, Female ₹1,250; Third gender ₹1,250 — plus applicable service/processing charges and GST. Late submission (22–25 December 2026) carries an extra late fee of ₹500.",
+    "Dates (Information Bulletin): online registration 23 November–20 December 2026 (up to 11:50 PM); last date for fee payment 21 December 2026 (11:50 PM); late submission 22–25 December 2026; fee with late fee by 25 December 2026; correction window 26–28 December 2026; exam city intimation 21 January 2027; admit card download from 4 February 2027; exam 11 February 2027; recorded responses & provisional answer keys 19–21 February 2027; result 25 February 2027.",
+    "Photo/signature (bulletin): live photograph at the time of filling the form + a recent scanned passport-size colour photograph (80% face, white background, no mask), JPG/JPEG, 10–200 KB; signature JPG/JPEG, 10–50 KB; disability/UDID certificate (if applicable) PDF, 50–300 KB.",
+    "How to apply: online only at cmat.nta.nic.in — registration is enabled through the MeriPehchaan single sign-on; the live application form link is verified (portal headed 'Common Management Admission Test — CMAT 2027', with New Registration and Login). Choose up to 4 exam cities in order of preference (limited to the state of permanent/present address, unless fewer than 4 are available). The confirmation page is generated only after successful fee payment.",
+    "Result & merit: an All India Rank (National Merit Ranking) is prepared on the total score; ties are broken by older age, then by shared merit. Answer keys can be challenged 19–21 February 2027; dropped questions give full marks to all candidates."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Bachelor's degree in any discipline from a recognised university/institution.",
+    "Final-year Bachelor's students can also apply, if their result will be declared before admissions for academic year 2027–28 begin.",
+    "No age restriction for appearing in CMAT-2027.",
+    "Category (Gen-EWS / OBC-NCL / SC / ST / PwD) claimed must match the central-list certificate, verified at admission."
+   ],
+   "fees": [
+    "General (UR) Male: ₹2,500; General (UR) Female: ₹1,250.",
+    "Gen-EWS / SC / ST / PwD / OBC-NCL Male: ₹1,250; Female: ₹1,250.",
+    "Third gender: ₹1,250.",
+    "Service/processing charges and GST extra, as charged by the bank/payment gateway.",
+    "Late fee ₹500 extra for applications submitted 22–25 December 2026.",
+    "Fee payable online only (credit/debit card, net banking, UPI); no offline payment."
+   ],
+   "fees_short": "₹2,500 · ₹1,250",
+   "dos": [
+    "Read the CMAT-2027 Information Bulletin on cmat.nta.nic.in before applying — check the fee for your category and the photo rules.",
+    "Apply only at cmat.nta.nic.in before 20 December 2026 (11:50 PM); pay the fee by 21 December 2026. With late fee, the last date is 25 December 2026.",
+    "Keep a live photograph ready at form-filling time, plus a scanned passport photo (10–200 KB, white background, 80% face) and signature (10–50 KB).",
+    "Choose your 4 exam cities carefully in order of preference — allotment is limited to your permanent/present address state.",
+    "Save the system-generated Application Number and password — you will need them for the admit card, answer-key challenge and result."
+   ],
+   "donts": [
+    "Do not wait for the late window — it costs an extra ₹500 and closes on 25 December 2026.",
+    "Do not upload a masked or old photograph — the bulletin needs a recent colour photo with 80% face against a white background, plus a live photo at form time.",
+    "Do not treat CMAT as a job exam — it is an MBA admission entrance test; admission depends on each institute's own counselling.",
+    "Do not send corrections by post, fax, WhatsApp, email or by hand — NTA accepts corrections only in the 26–28 December 2026 online window."
+   ],
+   "checklist": [
+    "Bachelor's degree certificate / mark sheets (or final-year proof)",
+    "Recent scanned passport-size colour photograph (JPG/JPEG, 10–200 KB, white background)",
+    "Scanned signature (JPG/JPEG, 10–50 KB)",
+    "Category certificate (Gen-EWS / OBC-NCL / SC / ST, if applicable) and disability/UDID certificate (if applicable, PDF 50–300 KB)",
+    "Aadhaar / valid photo ID for MeriPehchaan registration",
+    "Fee payment method ready (credit/debit card, net banking or UPI)"
+   ],
+   "documents": [
+    "Bachelor's degree certificate and mark sheets",
+    "Recent photograph and signature",
+    "Category certificate, if applicable",
+    "Disability/UDID certificate, if applicable",
+    "Fee payment receipt / confirmation page"
+   ],
+   "steps": [
+    "cmat.nta.nic.in par CMAT-2027 Information Bulletin padhen — eligibility, fee aur photo rules check karen.",
+    "CMAT-2027 application form link par New Registration karen (MeriPehchaan single sign-on se) aur Application Number + password banayen.",
+    "Form bharen — personal details, qualification, 4 exam cities preference order me — aur live photo + scanned photo/signature upload karen.",
+    "Fee online pay karen (₹2,500 ya ₹1,250, category ke hisaab se) — 20 December 2026 (11:50 PM) tak form, 21 December tak fee.",
+    "Confirmation Page download karke save karen; correction window 26–28 December 2026 me galti sudharen.",
+    "Admit card 4 February 2027 se download karen; exam 11 February 2027 ko dein; result 25 February 2027 ko dekhen."
+   ],
+   "mistakes": [
+    "Bina late fee wali 20 December ki deadline miss karke ₹500 extra dena",
+    "Purani ya mask wali photo upload karna (live photo + recent white-background photo dono chahiye)",
+    "Exam cities galat state ki chunna — allotment permanent/present address state tak seemit hai",
+    "Application Number/password bhool jana — admit card aur result ke liye wahi chahiye"
+   ],
+   "extra_faq": [
+    {
+     "q": "What is the last date to apply for CMAT 2027 without a late fee?",
+     "a": "20 December 2026 (up to 11:50 PM) for the form, and 21 December 2026 for the fee payment. With a ₹500 late fee, applications are accepted 22–25 December 2026."
+    },
+    {
+     "q": "Can final-year graduation students apply for CMAT 2027?",
+     "a": "Yes — candidates appearing for the final year of a Bachelor's degree can apply, provided their result is declared before admissions for the academic year 2027–28 begin."
+    },
+    {
+     "q": "Is there an age limit for CMAT 2027?",
+     "a": "No — the Information Bulletin states there is no age restriction for appearing in CMAT-2027."
+    },
+    {
+     "q": "What is the CMAT 2027 exam pattern and marking scheme?",
+     "a": "CBT, English only, 180 minutes: 100 questions (5 sections × 20), 400 marks total — +4 for a correct answer, −1 for a wrong answer, 0 for unattempted."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "CMAT 2027 — कॉमन मैनेजमेंट एडमिशन टेस्ट (NTA)",
+   "tagline": "NTA ki national-level MBA entrance परीक्षा — 2027–28 ke liye AICTE-approved संस्थानों में management programmes me admission ke liye; online apply 23 नवंबर–20 दिसंबर 2026 (late window 22–25 दिसंबर, ₹500 late fee); CBT 11 फरवरी 2027; 100 सवाल, 400 अंक, +4/−1।",
+   "qual": "किसी भी विषय में Bachelor's degree; final-year Bachelor's students (result 2027–28 admission shuru hone se pehle aa jaye) bhi apply kar sakte hain; koi age limit nahi; भारतीय नागरिक",
+   "specs": [
+    "CMAT-2027 National Testing Agency (NTA) ki national-level entrance परीक्षा hai — 2027–28 academic year ke liye AICTE-approved aur participating संस्थानों ke management programmes me admission ke liye. Public notice 23 नवंबर 2026 ka hai aur Information Bulletin cmat.nta.nic.in par hai।",
+    "परीक्षा: Computer-Based Test (CBT), sirf English medium, 11 फरवरी 2027, 180 मिनट (shayad multiple shifts)। 100 सवाल, 400 अंक — Quantitative Techniques & Data Interpretation 20, Logical Reasoning 20, Language Comprehension 20, General Awareness 20, Innovation & Entrepreneurship 20। Marking: sahi jawab +4, galat jawab −1, bina jawab 0।",
+    "Eligibility: किसी भी विषय में Bachelor's degree। Final-year Bachelor's students jinka result 2027–28 admission shuru hone se pehle aa jayega, wo bhi apply kar sakte hain। Koi age limit nahi। Candidate ko भारतीय नागरिक hona chahiye।",
+    "Fee (sirf online — credit/debit card, net banking, UPI): General (UR) Male ₹2,500, Female ₹1,250; Gen-EWS / SC / ST / PwD / OBC-NCL Male ₹1,250, Female ₹1,250; Third gender ₹1,250 — upar se service/processing charges aur GST। Late submission (22–25 दिसंबर 2026) par ₹500 extra late fee।",
+    "Dates (Information Bulletin): online registration 23 नवंबर–20 दिसंबर 2026 (11:50 PM tak); fee payment ki last date 21 दिसंबर 2026 (11:50 PM); late submission 22–25 दिसंबर 2026; late fee ke saath fee 25 दिसंबर 2026 tak; correction window 26–28 दिसंबर 2026; exam city intimation 21 जनवरी 2027; admit card 4 फरवरी 2027 se; exam 11 फरवरी 2027; recorded responses aur provisional answer keys 19–21 फरवरी 2027; result 25 फरवरी 2027।",
+    "Photo/signature (bulletin): form bharte samay live photograph + recent scanned passport-size colour photo (80% face, white background, bina mask), JPG/JPEG, 10–200 KB; signature JPG/JPEG, 10–50 KB; disability/UDID certificate (agar lage) PDF, 50–300 KB।",
+    "Apply kaise karen: sirf online, cmat.nta.nic.in par — registration MeriPehchaan single sign-on se hoti hai; live application form link verify hua hai (portal par 'Common Management Admission Test — CMAT 2027' heading, New Registration aur Login)। Preference order me 4 exam cities chunen (permanent/present address wale state tak seemit, jab tak 4 available na hon)। Confirmation Page sirf fee payment ke baad banta hai।",
+    "Result aur merit: kul score par All India Rank (National Merit Ranking) banti hai; tie me pehle badi umar, phir shared merit। Answer keys 19–21 फरवरी 2027 ko challenge kar sakte hain; drop hue sawal par sabko poore marks milte hain।"
+   ],
+   "eligibility": [
+    "भारतीय नागरिक।",
+    "किसी मान्यता प्राप्त university/institution se किसी भी विषय में Bachelor's degree।",
+    "Final-year Bachelor's students bhi apply kar sakte hain, agar unka result 2027–28 academic year ki admissions shuru hone se pehle aa jaye।",
+    "CMAT-2027 me baithne ke liye koi age limit nahi।",
+    "Dawa kiya gaya category (Gen-EWS / OBC-NCL / SC / ST / PwD) central-list certificate se match hona chahiye — admission ke samay verify hoga।"
+   ],
+   "fees": [
+    "General (UR) Male: ₹2,500; General (UR) Female: ₹1,250।",
+    "Gen-EWS / SC / ST / PwD / OBC-NCL Male: ₹1,250; Female: ₹1,250।",
+    "Third gender: ₹1,250।",
+    "Bank/payment gateway ke service/processing charges aur GST alag se lagenge।",
+    "22–25 दिसंबर 2026 ko apply karne par ₹500 extra late fee।",
+    "Fee sirf online (credit/debit card, net banking, UPI); offline payment nahi।"
+   ],
+   "fees_short": "₹2,500 · ₹1,250",
+   "dos": [
+    "Apply karne se pehle cmat.nta.nic.in par CMAT-2027 Information Bulletin padhen — apni category ki fee aur photo rules check karen।",
+    "Sirf cmat.nta.nic.in par 20 दिसंबर 2026 (11:50 PM) se pehle apply karen; fee 21 दिसंबर 2026 tak pay karen। Late fee ke saath last date 25 दिसंबर 2026 hai।",
+    "Form bharte samay live photograph ke liye taiyaar rahen, saath me scanned passport photo (10–200 KB, white background, 80% face) aur signature (10–50 KB) rakhen।",
+    "4 exam cities preference order me dhyaan se chunen — allotment permanent/present address wale state tak seemit hai।",
+    "System-generated Application Number aur password sambhal kar rakhen — admit card, answer-key challenge aur result ke liye wahi chahiye।"
+   ],
+   "donts": [
+    "Late window ka intezaar mat karen — usme ₹500 extra lagta hai aur wo 25 दिसंबर 2026 ko band ho jati hai।",
+    "Mask wali ya purani photo upload mat karen — bulletin ko recent colour photo (80% face, white background) + form ke samay live photo dono chahiye।",
+    "CMAT ko naukri ki परीक्षा mat samjhen — ye MBA admission entrance test hai; admission har institute ki apni counselling par nirbhar hai।",
+    "Correction post, fax, WhatsApp, email ya haath se mat bhejen — NTA sirf 26–28 दिसंबर 2026 ki online window me correction leta hai।"
+   ],
+   "checklist": [
+    "Bachelor's degree certificate / mark sheets (ya final-year ka proof)",
+    "Recent scanned passport-size colour photograph (JPG/JPEG, 10–200 KB, white background)",
+    "Scanned signature (JPG/JPEG, 10–50 KB)",
+    "Category certificate (Gen-EWS / OBC-NCL / SC / ST, agar lage) aur disability/UDID certificate (agar lage, PDF 50–300 KB)",
+    "MeriPehchaan registration ke liye Aadhaar / valid photo ID",
+    "Fee payment ka tareeka taiyaar (credit/debit card, net banking ya UPI)"
+   ],
+   "documents": [
+    "Bachelor's degree certificate aur mark sheets",
+    "Recent photograph aur signature",
+    "Category certificate, agar lage",
+    "Disability/UDID certificate, agar lage",
+    "Fee payment receipt / confirmation page"
+   ],
+   "steps": [
+    "cmat.nta.nic.in par CMAT-2027 Information Bulletin padhen — eligibility, fee aur photo rules check karen।",
+    "CMAT-2027 application form link par New Registration karen (MeriPehchaan single sign-on se) aur Application Number + password banayen।",
+    "Form bharen — personal details, qualification, preference order me 4 exam cities — aur live photo + scanned photo/signature upload karen।",
+    "Fee online pay karen (category ke hisaab se ₹2,500 ya ₹1,250) — form 20 दिसंबर 2026 (11:50 PM) tak, fee 21 दिसंबर tak।",
+    "Confirmation Page download karke save karen; correction window 26–28 दिसंबर 2026 me galti sudharen।",
+    "Admit card 4 फरवरी 2027 se download karen; exam 11 फरवरी 2027 ko dein; result 25 फरवरी 2027 ko dekhen।"
+   ],
+   "mistakes": [
+    "Bina late fee wali 20 दिसंबर ki deadline miss karke ₹500 extra dena",
+    "Purani ya mask wali photo upload karna (live photo + recent white-background photo dono chahiye)",
+    "Galat state ke exam cities chunna — allotment permanent/present address state tak seemit hai",
+    "Application Number/password bhool jana — admit card aur result ke liye wahi chahiye"
+   ],
+   "extra_faq": [
+    {
+     "q": "CMAT 2027 ke liye bina late fee ke apply karne ki last date kya hai?",
+     "a": "Form ke liye 20 दिसंबर 2026 (11:50 PM tak) aur fee payment ke liye 21 दिसंबर 2026। ₹500 late fee ke saath 22–25 दिसंबर 2026 tak apply kar sakte hain।"
+    },
+    {
+     "q": "Kya final-year graduation students CMAT 2027 ke liye apply kar sakte hain?",
+     "a": "Haan — Bachelor's degree ke final year me padh rahe candidates apply kar sakte hain, bas unka result 2027–28 academic year ki admissions shuru hone se pehle aa jana chahiye।"
+    },
+    {
+     "q": "Kya CMAT 2027 ke liye koi age limit hai?",
+     "a": "Nahi — Information Bulletin me saaf likha hai ki CMAT-2027 me baithne ke liye koi age limit nahi hai।"
+    },
+    {
+     "q": "CMAT 2027 ka exam pattern aur marking scheme kya hai?",
+     "a": "CBT, sirf English, 180 मिनट: 100 सवाल (5 sections × 20), kul 400 अंक — sahi jawab +4, galat jawab −1, bina jawab 0।"
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "union-bank-cro-2026",
+  "advt": "Notification dated 30 November 2026",
+  "board_en": "Union Bank of India",
+  "board_hi": "यूनियन बैंक ऑफ इंडिया",
+  "posts": 1,
+  "dates": {
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-21",
+   "fee_end": "2026-12-21",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": null,
+   "exam_hi": null
+  },
+  "links": {
+   "apply": "https://ekam.unionbankofindia.bank.in/career/recruitment/applicanttracker",
+   "notice": null,
+   "site": "https://www.unionbankofindia.co.in/"
+  },
+  "portal": "ekam.unionbankofindia.bank.in",
+  "photo_kind": "upload",
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "en": {
+   "name": "Union Bank of India Chief Risk Officer (CRO) Recruitment 2026 — 1 Post on Contract",
+   "tagline": "1 Chief Risk Officer post on a 3-year contract (extendable to 5 years) at Union Bank of India, Central Office, Mumbai; apply online 1–21 December 2026; graduate + FRM/PRM or 2 years as CRO; 5 years' credit & risk experience at AGM level or above; age 35–55.",
+   "qual": "Graduate degree + FRM (GARP) or PRM (PRMIA) certification, OR minimum 2 years as CRO in a regulated lender; 5 years' experience in corporate credit and risk management at AGM level or above (minimum 1 year each in corporate credit and risk management); age 35–55 as on 1 December 2026",
+   "specs": [
+    "1 Chief Risk Officer (CRO) post, UR category, on a contractual basis at Union Bank of India (Human Resources Vertical, Central Office, Mumbai), notification dated 30 November 2026. The post is equivalent to Chief General Manager (TEGS-VIII) and reports to the Managing Director & CEO / Risk Management Committee of the Board.",
+    "CONTRACTUAL — initial engagement for a fixed term of 3 years, extendable by 1 year at a time up to a maximum of 5 years, subject to annual performance review. The engagement is purely contractual and confers no right to claim regular employment or absorption in the Bank's services.",
+    "Eligibility (cut-off 1 December 2026): graduate degree from a recognised university/institution + FRM certification (GARP) or PRM certification (PRMIA), OR a minimum of 2 years' experience as CRO in a regulated lender. Plus 5 years' experience in corporate credit and risk management at the level of Assistant General Manager (AGM) or above in one or more public sector banks or similar roles in a regulated lending entity — with a minimum of 1 year each in corporate credit and risk management.",
+    "Age: 35–55 years as on 1 December 2026.",
+    "Pay: no fixed amount in the notification — remuneration on a CTC basis, fixed through negotiation based on qualification, experience and suitability; the Bank says pay will not be a limiting factor for a suitable candidate. CTC is inclusive of any statutory payments the Bank must make on behalf of the appointee; tax deducted at source.",
+    "Fee (non-refundable, incl. GST, online only): UR/EWS/OBC ₹1,180; SC/ST/PwBD ₹177. Registration is complete only when the fee reaches the Bank online by 21 December 2026.",
+    "Selection: shortlisting and/or another assessment and/or personal interview; the final choice rests on interview marks.",
+    "How to apply: online only through the Bank's recruitment portal https://ekam.unionbankofindia.bank.in/career — verified live (the Current Opportunities list shows 'Chief Risk Officer on Contractual Basis', Mumbai, with Apply Now; the login page opens for the CRO post, job_id 603). Note: the .co.in version of the ekam portal does NOT open (SSL error) — use the .bank.in address only. Sign up with correct name, mobile and email (cannot be changed later), upload a recent passport-size colour photograph, signature, resume/CV and education/professional certificates, and pay the fee by 21 December 2026 (11:59:59 PM)."
+   ],
+   "eligibility": [
+    "Indian citizen.",
+    "Graduate degree from a university/institution recognised by the Government of India or its regulatory bodies.",
+    "FRM certification (GARP) or PRM certification (PRMIA) — OR a minimum of 2 years' experience as Chief Risk Officer in a regulated lender.",
+    "5 years' experience in corporate credit and risk management at AGM level or above in one or more public sector banks or a regulated lending entity, with a minimum of 1 year each in corporate credit and in risk management.",
+    "Age 35–55 years as on 1 December 2026. Age, qualification, certification and experience are all counted as on 1 December 2026."
+   ],
+   "fees": [
+    "UR/EWS/OBC: ₹1,180 (inclusive of GST).",
+    "SC/ST/PwBD: ₹177 (inclusive of GST).",
+    "Fee is non-refundable and payable online only, by 21 December 2026 (11:59:59 PM)."
+   ],
+   "fees_short": "₹1,180 · ₹177 (SC/ST/PwBD)",
+   "dos": [
+    "Read the official notification dated 30 November 2026 on the Union Bank recruitment portal before applying — check the FRM/PRM-or-CRO-experience condition and the 5-year AGM-level experience rule.",
+    "Apply only at ekam.unionbankofindia.bank.in/career before 21 December 2026 (11:59:59 PM) — the .co.in address of the portal does not open.",
+    "Remember this is a CONTRACTUAL post for 3 years (extendable to 5) — not a permanent bank job and no claim to regularisation.",
+    "Sign up with your correct name, mobile number and email ID — these cannot be changed after sign-up.",
+    "Keep your FRM/PRM certificate (or CRO experience proof), CV and AGM-level experience proof ready before you start."
+   ],
+   "donts": [
+    "Do not use ekam.unionbankofindia.co.in — it fails with an SSL error; use the .bank.in address.",
+    "Do not apply without the FRM/PRM certification or 2 years as CRO — one of the two is mandatory.",
+    "Do not treat this as a permanent Union Bank job — it is a fixed-term contract with no absorption right.",
+    "Do not pay the fee on any unofficial website — the fee is collected only on the Bank's ekam portal."
+   ],
+   "checklist": [
+    "Graduate degree certificate and mark sheets",
+    "FRM (GARP) or PRM (PRMIA) certificate — or proof of minimum 2 years as CRO in a regulated lender",
+    "Experience proof: 5 years in corporate credit and risk management at AGM level or above (minimum 1 year each side)",
+    "Recent passport-size colour photograph and signature",
+    "Resume/CV and education + professional qualification certificates",
+    "Fee payment receipt (₹1,180 or ₹177)"
+   ],
+   "documents": [
+    "Graduate degree certificate",
+    "FRM/PRM certificate or CRO experience proof",
+    "AGM-level experience certificates",
+    "Recent photograph and signature",
+    "Resume/CV",
+    "Fee payment receipt"
+   ],
+   "steps": [
+    "Union Bank ke recruitment portal ekam.unionbankofindia.bank.in/career par 'Chief Risk Officer on Contractual Basis' wali notification padhen — eligibility aur experience ki shartein check karen.",
+    "Portal par sign up karen — sahi naam, mobile number aur email ID ke saath (baad me badal nahi sakte).",
+    "Login karke form bharen — personal, qualification, certification aur experience details.",
+    "Recent passport-size colour photo, signature, resume/CV aur education/professional certificates upload karen.",
+    "Fee online pay karen (₹1,180 ya ₹177) aur form 21 December 2026 (11:59:59 PM) se pehle submit karen.",
+    "Shortlisting/interview ki updates ke liye portal dekhte rahen."
+   ],
+   "mistakes": [
+    "ekam.unionbankofindia.co.in kholne ki koshish karna (SSL error aata hai — .bank.in use karen)",
+    "FRM/PRM ya CRO experience ke bina apply karna (dono me se ek lazmi hai)",
+    "Contractual post ko permanent naukri samajhna",
+    "Sign-up me galat naam/mobile/email bharna (baad me badal nahi sakte)"
+   ],
+   "extra_faq": [
+    {
+     "q": "Is the Union Bank CRO post a permanent job?",
+     "a": "No — it is a fixed-term contract for 3 years, extendable by 1 year at a time up to a maximum of 5 years, subject to annual performance review. It confers no right to regular employment or absorption in the Bank."
+    },
+    {
+     "q": "What is the last date to apply for Union Bank CRO 2026?",
+     "a": "21 December 2026, 11:59:59 PM — for both the online application and the fee payment, through the ekam portal only."
+    },
+    {
+     "q": "What qualification is needed for the Union Bank CRO post?",
+     "a": "A graduate degree plus FRM (GARP) or PRM (PRMIA) certification, OR a minimum of 2 years' experience as CRO in a regulated lender — plus 5 years' experience in corporate credit and risk management at AGM level or above."
+    },
+    {
+     "q": "What is the salary for the Union Bank Chief Risk Officer?",
+     "a": "No fixed amount is given in the notification — remuneration is on a CTC basis, fixed through negotiation based on qualification, experience and suitability. The post is equivalent to Chief General Manager (TEGS-VIII)."
+    }
+   ],
+   "kit": [
+    {
+     "text": "Nayi safed-background wali colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  },
+  "hi": {
+   "name": "यूनियन बैंक ऑफ इंडिया चीफ रिस्क ऑफिसर (CRO) भर्ती 2026 — 1 पद, कॉन्ट्रैक्ट पर",
+   "tagline": "यूनियन बैंक ऑफ इंडिया, Central Office, Mumbai me Chief Risk Officer ka 1 पद — 3 साल के कॉन्ट्रैक्ट पर (5 साल तक बढ़ सकता है); online apply 1–21 दिसंबर 2026; graduate + FRM/PRM ya 2 साल CRO अनुभव; corporate credit और risk management me AGM level ya upar 5 साल का अनुभव; उम्र 35–55।",
+   "qual": "Graduate degree + FRM (GARP) ya PRM (PRMIA) certification, YA regulated lender me minimum 2 साल CRO का अनुभव; corporate credit और risk management me AGM level ya upar 5 साल का अनुभव (dono me minimum 1-1 साल); उम्र 35–55 (1 दिसंबर 2026 ko)",
+   "specs": [
+    "Chief Risk Officer (CRO) ka 1 पद, UR category, contractual basis par — Union Bank of India (Human Resources Vertical, Central Office, Mumbai), notification 30 नवंबर 2026। Ye pad Chief General Manager (TEGS-VIII) ke barabar hai aur Managing Director & CEO / Risk Management Committee of the Board ko report karta hai।",
+    "CONTRACTUAL — pehle 3 साल के fixed term par, phir 1-1 साल karke maximum 5 साल tak badh sakta hai (saalana performance review par)। Ye engagement poori tarah contractual hai — isse regular naukri ya bank ki service me absorption ka koi haq nahi milta।",
+    "Eligibility (cut-off 1 दिसंबर 2026): मान्यता प्राप्त university/institution se graduate degree + FRM certification (GARP) ya PRM certification (PRMIA), YA regulated lender me minimum 2 साल CRO ka अनुभव। Uske saath corporate credit और risk management me Assistant General Manager (AGM) level ya upar 5 साल ka अनुभव — ek ya zyada public sector banks ya regulated lending entity me — jisme corporate credit aur risk management dono me minimum 1-1 साल ho।",
+    "उम्र: 1 दिसंबर 2026 ko 35–55 साल।",
+    "Pay: notification me koi fixed rakam nahi — CTC basis par, qualification, experience aur suitability ke hisaab se negotiation se tay hogi; bank ka kehna hai ki yogya candidate ke liye pay koi rok nahi hogi। CTC me bank ki taraf se appointee ke liye deni wali statutory payments bhi shamil hain; tax source par katega।",
+    "Fee (non-refundable, GST sahit, sirf online): UR/EWS/OBC ₹1,180; SC/ST/PwBD ₹177। Registration tabhi poora mana jayega jab fee 21 दिसंबर 2026 tak bank ko online mil jaye।",
+    "Selection: shortlisting aur/ya koi aur assessment aur/ya personal interview; final selection interview marks par hogi।",
+    "Apply kaise karen: sirf online, bank ke recruitment portal https://ekam.unionbankofindia.bank.in/career par — live verify hua hai (Current Opportunities list me 'Chief Risk Officer on Contractual Basis', Mumbai, Apply Now ke saath; login page CRO post ke liye khulta hai, job_id 603)। Dhyaan rahe: ekam portal ka .co.in version KHULTA HI NAHI (SSL error) — sirf .bank.in address use karen। Sahi naam, mobile aur email se sign up karen (baad me badal nahi sakte), recent passport-size colour photo, signature, resume/CV aur education/professional certificates upload karen, aur fee 21 दिसंबर 2026 (11:59:59 PM) tak pay karen।"
+   ],
+   "eligibility": [
+    "भारतीय नागरिक।",
+    "भारत सरकार ya uske regulator se मान्यता प्राप्त university/institution se graduate degree।",
+    "FRM certification (GARP) ya PRM certification (PRMIA) — YA regulated lender me minimum 2 साल Chief Risk Officer ka अनुभव।",
+    "Corporate credit और risk management me AGM level ya upar 5 साल ka अनुभव — ek ya zyada public sector banks ya regulated lending entity me, jisme corporate credit aur risk management dono me minimum 1-1 साल ho।",
+    "उम्र 1 दिसंबर 2026 ko 35–55 साल। उम्र, qualification, certification aur experience — sab 1 दिसंबर 2026 ko gine jayenge।"
+   ],
+   "fees": [
+    "UR/EWS/OBC: ₹1,180 (GST sahit)।",
+    "SC/ST/PwBD: ₹177 (GST sahit)।",
+    "Fee non-refundable hai aur sirf online pay hogi — 21 दिसंबर 2026 (11:59:59 PM) tak।"
+   ],
+   "fees_short": "₹1,180 · ₹177 (SC/ST/PwBD)",
+   "dos": [
+    "Apply karne se pehle Union Bank recruitment portal par 30 नवंबर 2026 wali official notification padhen — FRM/PRM-ya-CRO-experience ki shart aur 5 साल ke AGM-level experience ka niyam check karen।",
+    "Sirf ekam.unionbankofindia.bank.in/career par 21 दिसंबर 2026 (11:59:59 PM) se pehle apply karen — portal ka .co.in address khulta hi nahi।",
+    "Yaad rakhen ye CONTRACTUAL pad hai — 3 साल (5 साल tak badh sakta hai) — permanent bank naukri nahi aur regularisation ka koi haq nahi।",
+    "Sahi naam, mobile number aur email ID se sign up karen — ye baad me badle nahi jayenge।",
+    "FRM/PRM certificate (ya CRO experience proof), CV aur AGM-level experience proof pehle se taiyaar rakhen।"
+   ],
+   "donts": [
+    "ekam.unionbankofindia.co.in mat kholen — uspar SSL error aata hai; .bank.in address use karen।",
+    "FRM/PRM certification ya 2 साल ke CRO experience ke bina apply mat karen — dono me se ek lazmi hai।",
+    "Is contractual pad ko permanent Union Bank naukri mat samjhen — isme absorption ka koi haq nahi।",
+    "Fee kisi unofficial website par mat pay karen — fee sirf bank ke ekam portal par li jati hai।"
+   ],
+   "checklist": [
+    "Graduate degree certificate aur mark sheets",
+    "FRM (GARP) ya PRM (PRMIA) certificate — ya regulated lender me minimum 2 साल CRO ka proof",
+    "Experience proof: corporate credit और risk management me AGM level ya upar 5 साल (dono taraf minimum 1-1 साल)",
+    "Recent passport-size colour photograph aur signature",
+    "Resume/CV aur education + professional qualification certificates",
+    "Fee payment receipt (₹1,180 ya ₹177)"
+   ],
+   "documents": [
+    "Graduate degree certificate",
+    "FRM/PRM certificate ya CRO experience proof",
+    "AGM-level experience certificates",
+    "Recent photograph aur signature",
+    "Resume/CV",
+    "Fee payment receipt"
+   ],
+   "steps": [
+    "Union Bank ke recruitment portal ekam.unionbankofindia.bank.in/career par 'Chief Risk Officer on Contractual Basis' wali notification padhen — eligibility aur experience ki shartein check karen।",
+    "Portal par sign up karen — sahi naam, mobile number aur email ID ke saath (baad me badal nahi sakte)।",
+    "Login karke form bharen — personal, qualification, certification aur experience details।",
+    "Recent passport-size colour photo, signature, resume/CV aur education/professional certificates upload karen।",
+    "Fee online pay karen (₹1,180 ya ₹177) aur form 21 दिसंबर 2026 (11:59:59 PM) se pehle submit karen।",
+    "Shortlisting/interview ki updates ke liye portal dekhte rahen।"
+   ],
+   "mistakes": [
+    "ekam.unionbankofindia.co.in kholne ki koshish karna (SSL error aata hai — .bank.in use karen)",
+    "FRM/PRM ya CRO experience ke bina apply karna (dono me se ek lazmi hai)",
+    "Contractual pad ko permanent naukri samajhna",
+    "Sign-up me galat naam/mobile/email bharna (baad me badal nahi sakte)"
+   ],
+   "extra_faq": [
+    {
+     "q": "Kya Union Bank CRO ka pad permanent naukri hai?",
+     "a": "Nahi — ye 3 साल ka fixed-term contract hai, 1-1 साल karke maximum 5 साल tak badh sakta hai (saalana performance review par)। Isse regular naukri ya bank me absorption ka koi haq nahi milta।"
+    },
+    {
+     "q": "Union Bank CRO 2026 ke liye apply karne ki last date kya hai?",
+     "a": "21 दिसंबर 2026, 11:59:59 PM — online application aur fee payment dono ke liye, sirf ekam portal se।"
+    },
+    {
+     "q": "Union Bank CRO pad ke liye kya qualification chahiye?",
+     "a": "Graduate degree + FRM (GARP) ya PRM (PRMIA) certification, YA regulated lender me minimum 2 साल CRO ka अनुभव — saath me corporate credit aur risk management me AGM level ya upar 5 साल ka अनुभव।"
+    },
+    {
+     "q": "Union Bank Chief Risk Officer ki salary kitni hai?",
+     "a": "Notification me koi fixed rakam nahi di — pay CTC basis par negotiation se tay hogi (qualification, experience aur suitability ke hisaab se)। Ye pad Chief General Manager (TEGS-VIII) ke barabar hai।"
+    }
+   ],
+   "kit": [
+    {
+     "text": "नई सफेद-background वाली colour photo scan karke rakho; badi file ko yahin chhoti kar sakte ho.",
+     "title": "Passport photo ready rakho",
+     "tool": "compress-image"
+    },
+    {
+     "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
+     "title": "Certificates ek PDF me jodo",
+     "tool": "compress-pdf"
+    }
+   ]
+  }
  }
 ]

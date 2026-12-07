@@ -6112,5 +6112,218 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all questions were written by ConvertFiles from RCF Ltd's <b>official pattern</b> (Revised Advt. No. 15072026 dated 4 December 2026): 100 questions in 90 minutes — 80 discipline (Electrical Engineering, diploma level) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); the 5/5/5/5 split inside the General 20 and the topic-wise split inside the 80 discipline questions are our model's own division, the notification fixes only the totals. These are <b>NOT</b> the board's actual (previous-year) questions. This paper is <b>only for the Technician (Electrical) Trainee</b> post (20 posts) — Mechanical, Instrumentation and Equipment Attendant candidates have a different discipline section. <b>Real marking:</b> +2 marks per question, −0.25 per wrong answer, 200 marks total; in this practice test each question carries 1 mark with −0.125 for a wrong answer (the same 1/8 ratio). The real test medium is Marathi / Hindi / English; this model paper is in English. The Skill Test (100 marks, 60 to pass) is qualifying and is <b>not</b> part of this model; final merit is 100% on the online test and there is no interview. RCF here is Rashtriya Chemicals and Fertilizers Ltd (Trombay/Thal), not Rail Coach Factory. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RCF Ltd ke <b>official pattern</b> (Revised Advt. No. 15072026, dinank 4 December 2026) ke hisaab se khud banaye hain: 90 minute me 100 sawal — 80 discipline (Electrical Engineering, diploma star) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); General 20 ke andar 5/5/5/5 aur discipline 80 ke andar topic-wise bantwara hamare model ka apna hai, notification sirf kul ginati deta hai. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. Ye paper <b>sirf Technician (Electrical) Trainee</b> post (20 posts) ke liye hai — Mechanical, Instrumentation aur Equipment Attendant ke discipline hisse alag hain. <b>Asal marking:</b> har sawal +2 ank, galat par −0.25, kul 200 ank; is practice test me har sawal 1 mark aur galat par −0.125 (wahi 1/8 anupaat). Asal test ka medium Marathi / Hindi / English hai; ye model paper English me hai. Skill Test (100 ank, 60 pass) qualifying hai aur is model me <b>NAHI</b> hai; final merit 100% online test par hai aur koi interview nahi hai. RCF yahan Rashtriya Chemicals and Fertilizers Ltd hai (Trombay/Thal), Rail Coach Factory NAHI. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
+ },
+ {
+  "slug": "nsic-am-fa-model-2",
+  "exam_slug": "nsic-hr-01-2026",
+  "kind": "model",
+  "title_en": "NSIC Assistant Manager (F&A) — Model Paper 2 (Sample Test)",
+  "title_hi": "NSIC Assistant Manager (F&A) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "NSIC Assistant Manager (F&A)",
+  "paper_en": "Model paper 2 (sample test) on the official Assistant Manager (F&A) CBT pattern · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 questions · 90 minutes · −0.25",
+  "paper_hi": "Official Assistant Manager (F&A) CBT pattern par bana model paper 2 (sample test) · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 सवाल · 90 मिनट · −0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/nsic-am-fa-model-2.json",
+  "sections": [
+   [
+    "Quantitative Aptitude",
+    10
+   ],
+   [
+    "Reasoning Ability",
+    10
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "General Awareness",
+    10
+   ],
+   [
+    "Finance & Accounts (Core)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/01/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) post ke CBT ke liye hai</b> — is bharti ka yahi ekmatra objective written test hai. Baaki posts (GM se Deputy Manager) ka selection scrutiny + interview se hai aur Assistant Manager (Technical) ka GATE score + interview se — un par ye paper lagu NAHI hota.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/01/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) post ke CBT ke liye hai</b> — is bharti ka yahi ekmatra objective written test hai. Baaki posts (GM se Deputy Manager) ka selection scrutiny + interview se hai aur Assistant Manager (Technical) ka GATE score + interview se — un par ye paper lagu NAHI hota."
+ },
+ {
+  "slug": "nsic-hr02-am-fa-model-2",
+  "exam_slug": "nsic-hr-02-2026",
+  "kind": "model",
+  "title_en": "NSIC Assistant Manager (F&A) [HR/02/2026] — Model Paper 2 (Sample Test)",
+  "title_hi": "NSIC Assistant Manager (F&A) [HR/02/2026] — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "NSIC Assistant Manager (F&A) — HR/02",
+  "paper_en": "Model paper 2 (sample test) on the official Assistant Manager (F&A) CBT pattern · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 questions · 90 minutes · −0.25",
+  "paper_hi": "Official Assistant Manager (F&A) CBT pattern par bana model paper 2 (sample test) · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 सवाल · 90 मिनट · −0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/nsic-hr02-am-fa-model-2.json",
+  "sections": [
+   [
+    "Quantitative Aptitude",
+    10
+   ],
+   [
+    "Reasoning Ability",
+    10
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "General Awareness",
+    10
+   ],
+   [
+    "Finance & Accounts (Core)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/02/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) (E-0) post ke CBT ke liye hai.</b> Baaki posts (CGM se Deputy Manager) scrutiny + interview se aur Assistant Manager (Technical) GATE + interview se bhare jayenge — un par ye paper lagu NAHI hota. Pattern HR/01/2026 jaisa hi hai, lekin is paper ke saare sawal usse alag hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/02/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) (E-0) post ke CBT ke liye hai.</b> Baaki posts (CGM se Deputy Manager) scrutiny + interview se aur Assistant Manager (Technical) GATE + interview se bhare jayenge — un par ye paper lagu NAHI hota. Pattern HR/01/2026 jaisa hi hai, lekin is paper ke saare sawal usse alag hain."
+ },
+ {
+  "slug": "oil-india-executive-model-2",
+  "exam_slug": "oil-india-executive",
+  "kind": "model",
+  "title_en": "Oil India Executive — Model Paper 2 (Sample Test)",
+  "title_hi": "Oil India Executive — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Oil India Executive",
+  "paper_en": "Model paper 2 (sample test) on the official CBT pattern · Section-I: General English 15 · Reasoning 15 · Numerical Aptitude 10 · Section-II: Mechanical Engineering 60 · 100 questions · 100 marks · 90 minutes · Negative marking not stated in the official notification (model: none)",
+  "paper_hi": "Official CBT pattern par bana model paper 2 (sample test) · Section-I: General English 15 · Reasoning 15 · Numerical Aptitude 10 · Section-II: Mechanical Engineering 60 · 100 सवाल · 100 अंक · 90 मिनट · Negative marking official notification me stated नहीं (model me: कोई नहीं)",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/oil-india-executive-model-2.json",
+  "sections": [
+   [
+    "General English",
+    15
+   ],
+   [
+    "Reasoning",
+    15
+   ],
+   [
+    "Numerical Aptitude",
+    10
+   ],
+   [
+    "Mechanical Engineering (Discipline)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Oil India Limited ki Executive bharti (Advt. No. HRAQ/REC-EX-B/2026-03) ke <b>official CBT pattern</b> (Section-I: General English, Reasoning & Numerical Aptitude — 40 ank; Section-II: Subject Knowledge — 60 ank; kul 100 sawal, 100 ank, 90 minute; qualifying 50% UR/OBC/EWS, 40% SC/ST/PwBD) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Imaandaari se khaas note — negative marking:</b> Oil India ke official notification / syllabus me <b>negative marking ka koi ullekh hi nahi hai</b>, isliye is model me negative marking <b>0</b> rakhi gayi hai. Asal exam me board ka niyam isse alag ho sakta hai — candidate asal notification dhyaan se padhe. <b>Dhyaan dein:</b> (1) Section-II sirf <b>Mechanical Engineering (ME-02)</b> ke liye hai — ye sabse bada post-group hai (32 posts me se 14); baaki post codes (CH-01, PE-03, AC-04, HO-05, CS-06) ke Section-II alag honge, unke liye is paper ka sirf Section-I (40 sawal) common hai. (2) Section-I ke andar ka bantwara (English 15, Reasoning 15, Numerical 10) model ka apna hai — official pattern sirf kul 40 ank deta hai. (3) Grade A posts (HO-05, CS-06) par CBT ke baad qualifying Proficiency / Skill Test bhi hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Oil India Limited ki Executive bharti (Advt. No. HRAQ/REC-EX-B/2026-03) ke <b>official CBT pattern</b> (Section-I: General English, Reasoning & Numerical Aptitude — 40 ank; Section-II: Subject Knowledge — 60 ank; kul 100 sawal, 100 ank, 90 minute; qualifying 50% UR/OBC/EWS, 40% SC/ST/PwBD) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Imaandaari se khaas note — negative marking:</b> Oil India ke official notification / syllabus me <b>negative marking ka koi ullekh hi nahi hai</b>, isliye is model me negative marking <b>0</b> rakhi gayi hai. Asal exam me board ka niyam isse alag ho sakta hai — candidate asal notification dhyaan se padhe. <b>Dhyaan dein:</b> (1) Section-II sirf <b>Mechanical Engineering (ME-02)</b> ke liye hai — ye sabse bada post-group hai (32 posts me se 14); baaki post codes (CH-01, PE-03, AC-04, HO-05, CS-06) ke Section-II alag honge, unke liye is paper ka sirf Section-I (40 sawal) common hai. (2) Section-I ke andar ka bantwara (English 15, Reasoning 15, Numerical 10) model ka apna hai — official pattern sirf kul 40 ank deta hai. (3) Grade A posts (HO-05, CS-06) par CBT ke baad qualifying Proficiency / Skill Test bhi hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "jkssb-je-mech-model-2",
+  "exam_slug": "jkssb-je-mechanical-2026",
+  "kind": "model",
+  "title_en": "JKSSB Junior Engineer (Mechanical) — Model Paper 2 (Sample Test)",
+  "title_hi": "JKSSB Junior Engineer (Mechanical) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "JKSSB JE Mechanical",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Sirf Mechanical Engineering subject · 120 questions · 120 marks · 120 minutes · English, OMR",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · सिर्फ Mechanical Engineering subject · 120 सवाल · 120 अंक · 120 मिनट · English, OMR",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/jkssb-je-mech-model-2.json",
+  "sections": [
+   [
+    "Production Engineering and Manufacturing Technology",
+    20
+   ],
+   [
+    "Thermal Engineering, Thermodynamics and IC Engines",
+    20
+   ],
+   [
+    "Theory of Machines and Machine Design",
+    20
+   ],
+   [
+    "Fluid Mechanics and Hydraulic Machinery",
+    15
+   ],
+   [
+    "Strength of Materials and Engineering Mechanics",
+    15
+   ],
+   [
+    "Material Science and Engineering Materials",
+    10
+   ],
+   [
+    "Industrial Management and CAD/CAM",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Junior Engineer (Mechanical) (Notification No. 10 of 2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: sirf concerned subject (Mechanical Engineering) ka ek paper — 120 questions, 120 marks, 120 minute, English medium, OMR-based, galat jawab par 0.25 negative. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "psb-specialist-officer-model-2",
+  "exam_slug": "punjab-sind-bank-specialist-officer-2026",
+  "kind": "model",
+  "title_en": "Punjab & Sind Bank Specialist Officer — Model Paper 2 (Sample Test)",
+  "title_hi": "Punjab & Sind Bank Specialist Officer — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Punjab & Sind Bank Specialist Officer",
+  "paper_en": "Model paper 2 (sample test) on the official online test pattern · English Language 20 · General Awareness 20 · Professional Knowledge (IT) 60 · 100 questions · 105 minutes",
+  "paper_hi": "Official online test pattern par bana model paper 2 (sample test) · English Language 20 · General Awareness 20 · Professional Knowledge (IT) 60 · 100 सवाल · 105 मिनट",
+  "minutes": 105,
+  "neg": 0,
+  "data": "mock/psb-specialist-officer-model-2.json",
+  "sections": [
+   [
+    "English Language",
+    20
+   ],
+   [
+    "General Awareness",
+    20
+   ],
+   [
+    "Professional Knowledge (Information Technology)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab & Sind Bank Specialist Officer ke <b>official online test pattern</b> (notification Section 6: English 20 · General Awareness 20 · Professional Knowledge 60 = 100 questions, 100 marks, 105 minutes) ke hisaab se khud banaye hain. Professional Knowledge section <b>sirf Manager – IT (46 posts, sabse bada specialization)</b> ki discipline par hai — Forex, Credit, Cyber Security, Agriculture, Treasury, AI aur baaki specializations ke candidates ka PK alag discipline ka hoga, unhe ye paper cover nahi karta. <b>Negative marking notification me specified nahi hai</b>, isliye is test me galat jawab par koi katauti nahi rakhi gayi hai. Sectional timing (English 15 min · GA 30 min · PK 60 min) notification se li gayi hai — engine me ek hi kul timer hota hai. Sirf Professional Knowledge ke marks shortlisting/rank list ke liye gine jate hain. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Punjab & Sind Bank Specialist Officer ke <b>official online test pattern</b> (notification Section 6: English 20 · General Awareness 20 · Professional Knowledge 60 = 100 सवाल, 100 अंक, 105 मिनट) ke hisaab se khud banaye hain. Professional Knowledge section <b>sirf Manager – IT (46 posts, sabse bada specialization)</b> ki discipline par hai — Forex, Credit, Cyber Security, Agriculture, Treasury, AI aur baaki specializations ke candidates ka PK alag discipline ka hoga, unhe ye paper cover nahi karta. <b>Negative marking notification me specified nahi hai</b>, isliye is test me galat jawab par koi katauti nahi rakhi gayi hai. Sectional timing (English 15 min · GA 30 min · PK 60 min) notification se li gayi hai — engine me ek hi kul timer hota hai. Sirf Professional Knowledge ke marks shortlisting/rank list ke liye gine jate hain. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rites-sr-technical-assistant-model-2",
+  "exam_slug": "rites-sr-technical-assistant-2026",
+  "kind": "model",
+  "title_en": "RITES Senior Technical Assistant — Model Paper 2 (Sample Test)",
+  "title_hi": "RITES Senior Technical Assistant — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "RITES Sr Technical Assistant",
+  "paper_en": "Model paper 2 (sample test) on the official written-test pattern · Discipline (Civil/Architecture & AutoCAD) 75 · General Awareness 20 · Reasoning Ability 15 · Quantitative Aptitude 15 · 125 questions · 150 minutes · No negative marking",
+  "paper_hi": "Official written-test pattern par bana model paper 2 (sample test) · Discipline (Civil/Architecture & AutoCAD) 75 · General Awareness 20 · Reasoning Ability 15 · Quantitative Aptitude 15 · 125 सवाल · 150 मिनट · कोई negative marking नहीं",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/rites-sr-technical-assistant-model-2.json",
+  "sections": [
+   [
+    "Discipline (Civil/Architecture & AutoCAD)",
+    75
+   ],
+   [
+    "General Awareness",
+    20
+   ],
+   [
+    "Reasoning Ability",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Senior Technical Assistant (Vacancy Nos. RG/48/26 to RG/49/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) <b>Section-wise bantwara official notice me ghoshit NAHI hai</b> — notice sirf kul 125 sawal aur trade + general awareness/aptitude ka zikr karta hai; is test ka 75/20/15/15 bantwara <b>model ka apna</b> hai. (2) Discipline hissa <b>Civil/Architecture (RG/48/26)</b> ke liye hai; <b>Electrical (RG/49/26)</b> candidates ke discipline sawal alag honge — unke liye is paper ke sirf non-discipline sawal (General Awareness, Reasoning, Quantitative Aptitude — 50 sawal) common hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Senior Technical Assistant (Vacancy Nos. RG/48/26 to RG/49/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) <b>Section-wise bantwara official notice me ghoshit NAHI hai</b> — notice sirf kul 125 sawal aur trade + general awareness/aptitude ka zikr karta hai; is test ka 75/20/15/15 bantwara <b>model ka apna</b> hai. (2) Discipline hissa <b>Civil/Architecture (RG/48/26)</b> ke liye hai; <b>Electrical (RG/49/26)</b> candidates ke discipline sawal alag honge — unke liye is paper ke sirf non-discipline sawal (General Awareness, Reasoning, Quantitative Aptitude — 50 sawal) common hain."
  }
 ]

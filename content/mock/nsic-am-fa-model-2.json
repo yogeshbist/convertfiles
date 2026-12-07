@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 47 × 13 + 47?",
+  "options": [
+   "658",
+   "705",
+   "664",
+   "611"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Quantitative Aptitude",
+  "topic": "Compound Interest",
+  "q": "A sum of Rs. 20,000 is invested at 10% per annum compound interest. What is the compound interest earned in 2 years?",
+  "options": [
+   "Rs. 3,800",
+   "Rs. 4,000",
+   "Rs. 4,400",
+   "Rs. 4,200"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Quantitative Aptitude",
+  "topic": "Ratio & Proportion",
+  "q": "Rs. 4,000 is divided among A, B and C in the ratio 2 : 3 : 5. What is B's share?",
+  "options": [
+   "Rs. 1,500",
+   "Rs. 1,200",
+   "Rs. 800",
+   "Rs. 2,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 4,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time & Work",
+  "q": "A can finish a work in 12 days and B in 18 days. Working together, in how many days will they finish the work?",
+  "options": [
+   "9 days",
+   "8 days",
+   "7.2 days",
+   "6 days"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit & Loss",
+  "q": "An article bought for Rs. 800 is sold for Rs. 920. What is the profit percentage?",
+  "options": [
+   "20%",
+   "15%",
+   "12%",
+   "18%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "Quantitative Aptitude",
+  "topic": "Trains",
+  "q": "A train 240 m long runs at 72 km/h. In how much time will it cross a pole?",
+  "options": [
+   "10 seconds",
+   "14 seconds",
+   "12 seconds",
+   "16 seconds"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "Quantitative Aptitude",
+  "topic": "Problems on Ages",
+  "q": "A mother is 4 times as old as her daughter. The sum of their ages is 45 years. What will be the mother's age after 6 years?",
+  "options": [
+   "44 years",
+   "42 years",
+   "48 years",
+   "40 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "What is 18% of 650?",
+  "options": [
+   "126",
+   "99",
+   "117",
+   "108"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the area of a circle of radius 14 cm? (Use π = 22/7)",
+  "options": [
+   "308 sq cm",
+   "616 sq cm",
+   "440 sq cm",
+   "154 sq cm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 10,
+  "subject": "Quantitative Aptitude",
+  "topic": "Averages",
+  "q": "What is the average of the first 7 multiples of 9?",
+  "options": [
+   "33",
+   "39",
+   "27",
+   "36"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 3, 9, 27, 81, ?",
+  "options": [
+   "162",
+   "324",
+   "216",
+   "243"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "Reasoning Ability",
+  "topic": "Number Series",
+  "q": "What comes next in the series: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "42",
+   "40",
+   "44",
+   "36"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If PEN is coded as 35 by adding the position values of its letters (P=16, E=5, N=14), what is the code for BAG?",
+  "options": [
+   "11",
+   "9",
+   "12",
+   "10"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "If SUN is coded as TVO (each letter shifted one place forward), how will MOON be coded?",
+  "options": [
+   "MPPN",
+   "NPOO",
+   "NPPO",
+   "NOOP"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "Reasoning Ability",
+  "topic": "Odd One Out",
+  "q": "Which of the following is different from the other three?",
+  "options": [
+   "Circle",
+   "Triangle",
+   "Square",
+   "Rectangle"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "Reasoning Ability",
+  "topic": "Analogy",
+  "q": "Book : Read :: Pen : ?",
+  "options": [
+   "Write",
+   "Read",
+   "Draw",
+   "Speak"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 17,
+  "subject": "Reasoning Ability",
+  "topic": "Blood Relations",
+  "q": "Ravi is the son of Meena. Meena is the sister of Karan. How is Karan related to Ravi?",
+  "options": [
+   "Brother",
+   "Maternal uncle",
+   "Paternal uncle",
+   "Father"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "Reasoning Ability",
+  "topic": "Direction Sense",
+  "q": "A man faces North, turns right and walks 5 km, then turns right again and walks 5 km. Which direction is he facing now?",
+  "options": [
+   "South",
+   "North",
+   "East",
+   "West"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Reasoning Ability",
+  "topic": "Syllogism",
+  "q": "Statements: All cats are animals. Some animals are black. Conclusions: I. Some cats are black. II. Some animals are cats. Which conclusion(s) follow?",
+  "options": [
+   "Neither follows",
+   "Only II follows",
+   "Only I follows",
+   "Both I and II follow"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 20,
+  "subject": "Reasoning Ability",
+  "topic": "Mathematical Operations",
+  "q": "If '+' means '×', '×' means '−', '−' means '÷' and '÷' means '+', what is the value of 8 + 4 × 6 − 3 ÷ 2?",
+  "options": [
+   "30",
+   "34",
+   "28",
+   "32"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'OBSCURE'.",
+  "options": [
+   "Famous",
+   "Vague",
+   "Clear",
+   "Bright"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'SCARCE'.",
+  "options": [
+   "Rare",
+   "Short",
+   "Meagre",
+   "Abundant"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Each of the students ___ given a certificate.",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "have been"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: He is good ___ mathematics.",
+  "options": [
+   "in",
+   "on",
+   "with",
+   "at"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "The idiom 'to hit the nail on the head' means:",
+  "options": [
+   "To say exactly the right thing",
+   "To injure oneself",
+   "To work very hard",
+   "To miss a chance"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "One word for 'a person who can use both hands equally well':",
+  "options": [
+   "Bilingual",
+   "Ambiguous",
+   "Ambidextrous",
+   "Versatile"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Select the word with the correct spelling:",
+  "options": [
+   "Acommodate",
+   "Accmodate",
+   "Accommodate",
+   "Accomodate"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "General English",
+  "topic": "Sentence Correction",
+  "q": "Select the grammatically correct sentence:",
+  "options": [
+   "The number of students are increasing.",
+   "The numbers of students is increasing.",
+   "The number of student is increasing.",
+   "The number of students is increasing."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "General English",
+  "topic": "Vocabulary",
+  "q": "Choose the word closest in meaning to 'ZEAL'.",
+  "options": [
+   "Calmness",
+   "Enthusiasm",
+   "Laziness",
+   "Hatred"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: I have been waiting for you ___ two hours.",
+  "options": [
+   "since",
+   "from",
+   "by",
+   "for"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The Right to Education is guaranteed under which Article of the Indian Constitution?",
+  "options": [
+   "Article 21A",
+   "Article 19",
+   "Article 32",
+   "Article 370"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which is the smallest state of India by area?",
+  "options": [
+   "Manipur",
+   "Goa",
+   "Sikkim",
+   "Tripura"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "Who founded the Maurya Empire?",
+  "options": [
+   "Ashoka",
+   "Bindusara",
+   "Harshavardhana",
+   "Chandragupta Maurya"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 34,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "Who is known as the Father of Indian Economics?",
+  "options": [
+   "Dadabhai Naoroji",
+   "Amartya Sen",
+   "Manmohan Singh",
+   "Raghuram Rajan"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which vitamin is produced in the skin by exposure to sunlight?",
+  "options": [
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin C"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "What is the normal term of the Lok Sabha?",
+  "options": [
+   "4 years",
+   "6 years",
+   "3 years",
+   "5 years"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "q": "Which country hosted the ICC Cricket World Cup 2023?",
+  "options": [
+   "Australia",
+   "England",
+   "Pakistan",
+   "India"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "The repo rate is the rate at which:",
+  "options": [
+   "Banks lend to RBI",
+   "RBI lends to commercial banks",
+   "Banks lend to customers",
+   "The government borrows from RBI"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "General Awareness",
+  "topic": "Awards",
+  "q": "Who among the following won the Nobel Prize in Economics in 2024?",
+  "options": [
+   "Esther Duflo",
+   "Daron Acemoglu",
+   "Amartya Sen",
+   "Abhijit Banerjee"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "q": "The SI unit of electric current is:",
+  "options": [
+   "Ampere",
+   "Volt",
+   "Ohm",
+   "Watt"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 41,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Concepts",
+  "q": "Under the matching concept, expenses of a period are matched with:",
+  "options": [
+   "the revenues earned in the same period",
+   "the assets purchased in that period",
+   "the capital introduced in that period",
+   "the cash paid in that period"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Concepts",
+  "q": "The business entity concept implies that:",
+  "options": [
+   "the owner and the business are the same person",
+   "the business will never close down",
+   "the owner and the business are treated as separate entities",
+   "all assets are valued at market price"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Journal & Ledger",
+  "q": "Which of the following is a real account?",
+  "options": [
+   "Rent Account",
+   "Capital Account",
+   "Machinery Account",
+   "Salary Account"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Journal & Ledger",
+  "q": "Which of the following is a nominal account?",
+  "options": [
+   "Rent Account",
+   "Cash Account",
+   "Machinery Account",
+   "Debtors Account"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Trial Balance",
+  "q": "If the two sides of a trial balance differ by Rs. 900, an amount divisible by 9, the difference is most likely due to:",
+  "options": [
+   "a transposition error",
+   "an error of omission",
+   "an error of principle",
+   "a compensating error"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Depreciation",
+  "q": "A machine costing Rs. 50,000 is depreciated at 10% per annum on the Written Down Value method. What is the depreciation for the second year?",
+  "options": [
+   "Rs. 5,000",
+   "Rs. 4,000",
+   "Rs. 5,500",
+   "Rs. 4,500"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Depreciation",
+  "q": "An asset costs Rs. 80,000, has a scrap value of Rs. 8,000 and a useful life of 8 years. What is the annual depreciation under the Straight Line Method?",
+  "options": [
+   "Rs. 8,000",
+   "Rs. 11,000",
+   "Rs. 9,000",
+   "Rs. 10,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Financial Statements",
+  "q": "If sales are Rs. 2,00,000 and the cost of goods sold is Rs. 1,40,000, the gross profit is:",
+  "options": [
+   "Rs. 40,000",
+   "Rs. 1,40,000",
+   "Rs. 2,00,000",
+   "Rs. 60,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Financial Statements",
+  "q": "Gross profit is Rs. 60,000 and total expenses are Rs. 25,000. What is the net profit?",
+  "options": [
+   "Rs. 85,000",
+   "Rs. 25,000",
+   "Rs. 60,000",
+   "Rs. 35,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Ratio Analysis",
+  "q": "Current assets are Rs. 1,20,000 (including stock of Rs. 40,000) and current liabilities are Rs. 50,000. What is the quick ratio?",
+  "options": [
+   "0.8 : 1",
+   "2 : 1",
+   "1.6 : 1",
+   "2.4 : 1"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 51,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Ratio Analysis",
+  "q": "Cost of goods sold is Rs. 3,00,000 and average stock is Rs. 60,000. What is the inventory turnover ratio?",
+  "options": [
+   "6 times",
+   "4 times",
+   "3 times",
+   "5 times"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 52,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Ratio Analysis",
+  "q": "Net profit is Rs. 40,000 and sales are Rs. 4,00,000. What is the net profit ratio?",
+  "options": [
+   "12%",
+   "15%",
+   "10%",
+   "8%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cash Flow",
+  "q": "As per AS-3, dividend received by a non-financial enterprise is classified under:",
+  "options": [
+   "Investing activities",
+   "Operating activities",
+   "Financing activities",
+   "Cash equivalents"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cash Flow",
+  "q": "Cash received from the issue of shares is shown in the cash flow statement under:",
+  "options": [
+   "Financing activities",
+   "Operating activities",
+   "Investing activities",
+   "It is not shown"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 55,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Working Capital",
+  "q": "Current assets are Rs. 2,50,000 and current liabilities are Rs. 1,00,000. What is the working capital?",
+  "options": [
+   "Rs. 2,50,000",
+   "Rs. 1,50,000",
+   "Rs. 3,50,000",
+   "Rs. 1,00,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cost Accounting",
+  "q": "Factory cost is equal to:",
+  "options": [
+   "Prime cost + Factory overheads",
+   "Prime cost + Selling overheads",
+   "Total cost − Selling expenses",
+   "Direct material only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Cost Accounting",
+  "q": "Under the LIFO method, in a period of rising prices, the closing stock is valued at:",
+  "options": [
+   "The average purchase price",
+   "The standard price",
+   "The earliest purchase prices",
+   "The latest purchase prices"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 58,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Marginal Costing",
+  "q": "Contribution is Rs. 60,000 and sales are Rs. 2,00,000. What is the Profit-Volume ratio?",
+  "options": [
+   "40%",
+   "20%",
+   "30%",
+   "25%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Marginal Costing",
+  "q": "Fixed cost is Rs. 1,20,000 and contribution per unit is Rs. 40. What is the break-even point in units?",
+  "options": [
+   "5,000 units",
+   "3,000 units",
+   "4,000 units",
+   "2,000 units"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Budgeting",
+  "q": "A budget prepared for different levels of activity is called a:",
+  "options": [
+   "Master budget",
+   "Flexible budget",
+   "Fixed budget",
+   "Cash budget"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Budgeting",
+  "q": "The summary of all functional budgets of a business is called the:",
+  "options": [
+   "Cash budget",
+   "Master budget",
+   "Sales budget",
+   "Production budget"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 62,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Companies Act",
+  "q": "Under the Companies Act, 2013, the minimum number of directors in a public company is:",
+  "options": [
+   "7",
+   "3",
+   "2",
+   "5"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Companies Act",
+  "q": "Under the Companies Act, 2013, the minimum number of members required to form a private company is:",
+  "options": [
+   "7",
+   "2",
+   "1",
+   "3"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 64,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Companies Act",
+  "q": "Under the Companies Act, 2013, a company can have a maximum of how many directors without passing a special resolution?",
+  "options": [
+   "15",
+   "10",
+   "12",
+   "20"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 65,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Audit",
+  "q": "Internal audit is conducted by:",
+  "options": [
+   "The Reserve Bank of India",
+   "An internal auditor appointed by the management",
+   "The Comptroller and Auditor General",
+   "SEBI"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 66,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Audit",
+  "q": "The first auditor of a company is appointed by the Board of Directors, and subsequent auditors are appointed by the:",
+  "options": [
+   "Board of Directors",
+   "Registrar of Companies",
+   "Comptroller and Auditor General",
+   "Shareholders in the Annual General Meeting"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Income Tax",
+  "q": "Income earned during the financial year 2025-26 is assessed in the assessment year:",
+  "options": [
+   "2024-25",
+   "2027-28",
+   "2026-27",
+   "2025-26"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Income Tax",
+  "q": "TDS on fees for professional services is deducted under which section of the Income-tax Act, 1961?",
+  "options": [
+   "Section 194C",
+   "Section 194H",
+   "Section 192",
+   "Section 194J"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 69,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Income Tax",
+  "q": "An individual is treated as a resident of India if he stays in India for at least how many days during the previous year?",
+  "options": [
+   "365 days",
+   "182 days",
+   "60 days",
+   "120 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "GST",
+  "q": "IGST is levied on which type of supply?",
+  "options": [
+   "Exports only",
+   "Imports only",
+   "Inter-state supply",
+   "Intra-state supply"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 71,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "GST",
+  "q": "The GST Council is chaired by the:",
+  "options": [
+   "Union Finance Minister",
+   "Prime Minister",
+   "RBI Governor",
+   "SEBI Chairman"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "GST",
+  "q": "An e-way bill is required for movement of goods when the value of the consignment exceeds:",
+  "options": [
+   "Rs. 50,000",
+   "Rs. 10,000",
+   "Rs. 25,000",
+   "Rs. 1,00,000"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Banking",
+  "q": "A cheque becomes a stale cheque after how many months from its date of issue?",
+  "options": [
+   "1 year",
+   "1 month",
+   "3 months",
+   "6 months"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Banking",
+  "q": "What is the minimum amount that can be transferred through RTGS?",
+  "options": [
+   "Rs. 1,00,000",
+   "Rs. 5,00,000",
+   "Rs. 2,00,000",
+   "Rs. 50,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 75,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Banking",
+  "q": "The cash book shows a debit balance of Rs. 12,000. A cheque of Rs. 2,500 issued has not been presented for payment, and a cheque of Rs. 1,000 deposited has not been cleared. What is the balance as per the pass book?",
+  "options": [
+   "Rs. 15,500",
+   "Rs. 12,000",
+   "Rs. 13,500",
+   "Rs. 10,500"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Partnership",
+  "q": "On the retirement of a partner, the retiring partner's share of goodwill is:",
+  "options": [
+   "Credited to his capital account",
+   "Debited to his capital account",
+   "Ignored in the books",
+   "Shown as a liability"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 77,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Partnership",
+  "q": "In the absence of a partnership agreement, interest on partners' capital is:",
+  "options": [
+   "Allowed at 6% per annum",
+   "Allowed at 12% per annum",
+   "Allowed at bank rate",
+   "Not allowed"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Bills of Exchange",
+  "q": "The person to whom the payment of a bill of exchange is to be made is called the:",
+  "options": [
+   "Drawer",
+   "Drawee",
+   "Endorsee",
+   "Payee"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Bills of Exchange",
+  "q": "A bill of exchange is said to be dishonoured when:",
+  "options": [
+   "It is endorsed to another person",
+   "The drawee fails to pay it on the due date",
+   "It is accepted by the drawee",
+   "It is paid before the due date"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "MSME Definition",
+  "q": "As per the revised MSME definition (2025), the turnover limit for a small enterprise is:",
+  "options": [
+   "Rs. 25 crore",
+   "Rs. 100 crore",
+   "Rs. 250 crore",
+   "Rs. 500 crore"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "MSME & NSIC",
+  "q": "As per the revised MSME definition (2025), a medium enterprise is one whose investment does not exceed Rs. 125 crore and turnover does not exceed:",
+  "options": [
+   "Rs. 50 crore",
+   "Rs. 500 crore",
+   "Rs. 100 crore",
+   "Rs. 250 crore"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "MSME & NSIC",
+  "q": "NSIC works under the administrative control of which ministry?",
+  "options": [
+   "Ministry of Micro, Small and Medium Enterprises",
+   "Ministry of Finance",
+   "Ministry of Commerce and Industry",
+   "Ministry of Corporate Affairs"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Finance Management",
+  "q": "The payback period of a project is the time taken to:",
+  "options": [
+   "Recover the initial investment",
+   "Complete the project",
+   "Pay the first dividend",
+   "Earn the first profit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Finance Management",
+  "q": "The Internal Rate of Return (IRR) of a project is the discount rate at which the NPV of the project is:",
+  "options": [
+   "Positive",
+   "Negative",
+   "Maximum",
+   "Zero"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Finance Management",
+  "q": "The main objective of working capital management is to ensure:",
+  "options": [
+   "Minimum sales",
+   "Maximum long-term debt",
+   "Adequate liquidity with profitability",
+   "Maximum fixed assets"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 86,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Interest & Loans",
+  "q": "What is the compound interest on Rs. 10,000 at 10% per annum for 2 years?",
+  "options": [
+   "Rs. 2,100",
+   "Rs. 2,000",
+   "Rs. 2,200",
+   "Rs. 1,900"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Interest & Loans",
+  "q": "If a sum of money triples itself in 16 years at simple interest, the rate of interest per annum is:",
+  "options": [
+   "10%",
+   "15%",
+   "20%",
+   "12.5%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 88,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Standards",
+  "q": "Accounting Standard AS-1 deals with:",
+  "options": [
+   "Cash Flow Statements",
+   "Disclosure of Accounting Policies",
+   "Valuation of Inventories",
+   "Depreciation Accounting"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 89,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Standards",
+  "q": "Accounting Standard AS-2 deals with:",
+  "options": [
+   "Borrowing Costs",
+   "Revenue Recognition",
+   "Valuation of Inventories",
+   "Cash Flow Statements"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Accounting Standards",
+  "q": "Accounting Standard AS-10 deals with:",
+  "options": [
+   "Intangible Assets",
+   "Leases",
+   "Investments",
+   "Property, Plant and Equipment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Inventory Management",
+  "q": "Annual demand is 10,000 units, ordering cost is Rs. 100 per order and carrying cost is Rs. 2 per unit per year. The Economic Order Quantity (EOQ) is:",
+  "options": [
+   "500 units",
+   "2,000 units",
+   "1,000 units",
+   "1,414 units"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 92,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Reserves",
+  "q": "Dividend Equalisation Reserve is an example of a:",
+  "options": [
+   "Secret reserve",
+   "Specific reserve",
+   "Revenue reserve",
+   "Capital reserve"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Reserves",
+  "q": "A sinking fund is created primarily for the:",
+  "options": [
+   "Payment of dividends",
+   "Meeting unforeseen contingencies",
+   "Expansion of the business",
+   "Redemption of debentures or loans"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Debentures",
+  "q": "Discount on the issue of debentures is treated as a:",
+  "options": [
+   "Current asset",
+   "Income",
+   "Capital loss",
+   "Revenue loss"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 95,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Shares",
+  "q": "The face value of an equity share in India is most commonly:",
+  "options": [
+   "Rs. 1,000",
+   "Rs. 5",
+   "Rs. 10",
+   "Rs. 100"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 96,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Shares",
+  "q": "Preference shareholders get priority over equity shareholders in respect of:",
+  "options": [
+   "Payment of dividend and repayment of capital",
+   "Voting rights",
+   "Management control",
+   "Bonus shares"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 97,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Rectification",
+  "q": "Purchase of furniture for Rs. 8,000 debited to the Purchases Account is an error of:",
+  "options": [
+   "Commission",
+   "Compensating error",
+   "Principle",
+   "Omission"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Rectification",
+  "q": "A one-sided error in the books is rectified through the:",
+  "options": [
+   "Trading Account",
+   "Suspense Account",
+   "Profit & Loss Account",
+   "Capital Account"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Provident Fund & Payroll",
+  "q": "The Employees' Provident Funds Act applies to establishments employing how many or more persons?",
+  "options": [
+   "100",
+   "20",
+   "10",
+   "50"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "Finance & Accounts (Core)",
+  "topic": "Provident Fund & Payroll",
+  "q": "Under the Payment of Gratuity Act, an employee becomes eligible for gratuity after completing how many years of continuous service?",
+  "options": [
+   "3 years",
+   "10 years",
+   "1 year",
+   "5 years"
+  ],
+  "correct": 4
+ }
+]

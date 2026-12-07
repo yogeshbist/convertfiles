@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Pick the word nearest in meaning to 'RESILIENT'.",
+  "options": [
+   "Fragile",
+   "Able to recover quickly from difficulties",
+   "Rigid",
+   "Stubborn"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Which word is most nearly the opposite of 'SCARCE'?",
+  "options": [
+   "Abundant",
+   "Rare",
+   "Limited",
+   "Few"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 3,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Which word comes closest in meaning to 'METICULOUS'?",
+  "options": [
+   "Careless",
+   "Hasty",
+   "Rough",
+   "Very careful and precise"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "The idiom 'to let the cat out of the bag' means:",
+  "options": [
+   "To free a pet",
+   "To buy a bag",
+   "To reveal a secret",
+   "To hide something"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A person who can use both hands equally well is called",
+  "options": [
+   "Ambivalent",
+   "Ambidextrous",
+   "Ambiguous",
+   "Amphibian"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: Each of the students ______ given a copy of the notice.",
+  "options": [
+   "has been",
+   "have been",
+   "were",
+   "are"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 7,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Which of the following words is spelt correctly?",
+  "options": [
+   "Millenium",
+   "Milennium",
+   "Millennium",
+   "Milinium"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Fill in the blank: The news ______ not good this morning.",
+  "options": [
+   "are",
+   "were",
+   "have",
+   "was"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "General English",
+  "topic": "Voice",
+  "q": "Choose the correct passive voice of: 'The committee will announce the results tomorrow.'",
+  "options": [
+   "The results will announce by the committee tomorrow.",
+   "The results will be announced by the committee tomorrow.",
+   "The results are announced by the committee tomorrow.",
+   "The results have been announced by the committee tomorrow."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 10,
+  "subject": "General English",
+  "topic": "Narration",
+  "q": "Choose the correct indirect speech: She said, 'I will finish the work today.'",
+  "options": [
+   "She said that she would finish the work that day.",
+   "She said that she will finish the work today.",
+   "She said that she would finished the work that day.",
+   "She told that she will finish the work today."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 11,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "Fill in the blank: She is fond ______ classical music.",
+  "options": [
+   "in",
+   "for",
+   "of",
+   "at"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Which word is nearest in meaning to 'EPHEMERAL'?",
+  "options": [
+   "Eternal",
+   "Permanent",
+   "Long-lasting",
+   "Short-lived"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Which word is the opposite of 'BRAVERY'?",
+  "options": [
+   "Cowardice",
+   "Courage",
+   "Valour",
+   "Heroism"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A place where birds are kept is called an",
+  "options": [
+   "Apiary",
+   "Aviary",
+   "Aquarium",
+   "Stable"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 15,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Which of these sentences is grammatically correct?",
+  "options": [
+   "Neither the teacher nor the students was present.",
+   "Neither the teacher or the students were present.",
+   "Neither the teacher nor the students were present.",
+   "Neither the teacher nor the students are being present."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next: 3, 6, 11, 18, 27, ?",
+  "options": [
+   "38",
+   "36",
+   "40",
+   "44"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 17,
+  "subject": "Reasoning",
+  "topic": "Number Series",
+  "q": "Find the missing number: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "38",
+   "42",
+   "40",
+   "46"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If 'PEN' is coded as 'QFO' (each letter shifted one step forward), then 'BOOK' is coded as",
+  "options": [
+   "CQQK",
+   "BOOJ",
+   "CPPL",
+   "DPPM"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 19,
+  "subject": "Reasoning",
+  "topic": "Alphabet Series",
+  "q": "What comes next in the series: B, E, H, K, N, ?",
+  "options": [
+   "P",
+   "O",
+   "R",
+   "Q"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 20,
+  "subject": "Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: Rose, Lotus, Jasmine, Mango",
+  "options": [
+   "Mango",
+   "Rose",
+   "Lotus",
+   "Jasmine"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 21,
+  "subject": "Reasoning",
+  "topic": "Blood Relations",
+  "q": "Pointing to a photograph, Ravi said, 'She is the daughter of my father's only son.' Who is she to Ravi?",
+  "options": [
+   "His sister",
+   "His daughter",
+   "His niece",
+   "His mother"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Reasoning",
+  "topic": "Direction Sense",
+  "q": "A man walks 4 km North, then turns right and walks 3 km, then turns right and walks 4 km. How far is he from the starting point?",
+  "options": [
+   "7 km",
+   "11 km",
+   "3 km",
+   "4 km"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "Reasoning",
+  "topic": "Ranking",
+  "q": "In a class of 52 students, Rahul is 17th from the top. His rank from the bottom is",
+  "options": [
+   "34th",
+   "35th",
+   "37th",
+   "36th"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "Reasoning",
+  "topic": "Syllogism",
+  "q": "Statements: All pens are pencils. Some pencils are erasers. Conclusion: Some pens are erasers. The conclusion",
+  "options": [
+   "Does not follow",
+   "Definitely follows",
+   "Is always true",
+   "Cannot be decided"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "Reasoning",
+  "topic": "Analogy",
+  "q": "Book is to Reading as Pen is to",
+  "options": [
+   "Ink",
+   "Writing",
+   "Paper",
+   "Drawing"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next: 2, 5, 10, 17, 26, ?",
+  "options": [
+   "35",
+   "39",
+   "37",
+   "41"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If 'CAT' is coded as 'XZG' (each letter replaced by its opposite letter in the alphabet: A-Z, B-Y, C-X), then 'DOG' is coded as",
+  "options": [
+   "WLU",
+   "XLT",
+   "VLS",
+   "WLT"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "Reasoning",
+  "topic": "Calendar",
+  "q": "15 August 2026 falls on a Saturday. On which day of the week does 15 August 2027 fall?",
+  "options": [
+   "Sunday",
+   "Monday",
+   "Saturday",
+   "Friday"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 8, 27, 64, 100, 125",
+  "options": [
+   "8",
+   "100",
+   "64",
+   "125"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Reasoning",
+  "topic": "Logical Reasoning",
+  "q": "A is taller than B. B is taller than C. C is shorter than D. D is shorter than A. Who is the tallest?",
+  "options": [
+   "B",
+   "C",
+   "D",
+   "A"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "Numerical Aptitude",
+  "topic": "Percentage",
+  "q": "28% of 450 is",
+  "options": [
+   "126",
+   "128",
+   "124",
+   "130"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "Numerical Aptitude",
+  "topic": "Average",
+  "q": "The average of 9, 17, 23, 31 and 40 is",
+  "options": [
+   "22",
+   "24",
+   "23",
+   "25"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Numerical Aptitude",
+  "topic": "Profit & Loss",
+  "q": "A shopkeeper buys an article for ₹800 and sells it for ₹960. What is his profit percentage?",
+  "options": [
+   "15%",
+   "18%",
+   "20%",
+   "25%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "Numerical Aptitude",
+  "topic": "Simple Interest",
+  "q": "Find the simple interest on ₹3,500 lent at 6% per annum for 4 years.",
+  "options": [
+   "₹800",
+   "₹820",
+   "₹860",
+   "₹840"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "Numerical Aptitude",
+  "topic": "Time & Distance",
+  "q": "A car running at 54 km/h covers how much distance in 2.5 hours?",
+  "options": [
+   "135 km",
+   "130 km",
+   "140 km",
+   "145 km"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "Numerical Aptitude",
+  "topic": "Time & Work",
+  "q": "A can complete a work in 10 days and B in 15 days. Working together, they will complete the work in",
+  "options": [
+   "5 days",
+   "6 days",
+   "7 days",
+   "8 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "Numerical Aptitude",
+  "topic": "Simplification",
+  "q": "(72 ÷ 8) × 5 − 6 equals",
+  "options": [
+   "36",
+   "40",
+   "39",
+   "45"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 38,
+  "subject": "Numerical Aptitude",
+  "topic": "Ratio & Proportion",
+  "q": "Two numbers are in the ratio 5:7 and their sum is 84. The larger number is",
+  "options": [
+   "42",
+   "35",
+   "45",
+   "49"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 39,
+  "subject": "Numerical Aptitude",
+  "topic": "Mensuration",
+  "q": "The area of a rectangle 12 cm long and 9 cm wide is",
+  "options": [
+   "108 cm²",
+   "102 cm²",
+   "112 cm²",
+   "98 cm²"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "Numerical Aptitude",
+  "topic": "Compound Interest",
+  "q": "What is the compound interest earned on ₹1,000 in 2 years at 10% per annum, compounded annually?",
+  "options": [
+   "₹200",
+   "₹210",
+   "₹220",
+   "₹205"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "A Carnot engine operates between a hot reservoir at 900 K and a cold reservoir at 360 K. Its thermal efficiency is",
+  "options": [
+   "60%",
+   "55%",
+   "65%",
+   "50%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "The air-standard Otto cycle efficiency with compression ratio 8 and γ = 1.4 is approximately",
+  "options": [
+   "52%",
+   "56.5%",
+   "60%",
+   "48%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "In a reversible adiabatic process, the entropy of the system",
+  "options": [
+   "Increases",
+   "Decreases",
+   "Remains constant",
+   "Becomes zero"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "A gas turbine power plant works on the",
+  "options": [
+   "Otto cycle",
+   "Diesel cycle",
+   "Rankine cycle",
+   "Brayton cycle"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration & AC",
+  "q": "A refrigerator produces a refrigerating effect of 180 kJ with a work input of 60 kJ. Its COP is",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Water (density 1000 kg/m³) flows at 2 m/s through a 50 mm diameter pipe. Its dynamic viscosity is 0.001 Pa·s. The Reynolds number is",
+  "options": [
+   "50,000",
+   "1,00,000",
+   "2,00,000",
+   "10,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "The velocity head of water flowing at 6 m/s is approximately (g = 9.81 m/s²)",
+  "options": [
+   "1.5 m",
+   "2.1 m",
+   "1.83 m",
+   "0.92 m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Water flows at 3 m/s through a pipe of 100 mm diameter. The discharge is approximately",
+  "options": [
+   "0.018 m³/s",
+   "0.031 m³/s",
+   "0.012 m³/s",
+   "0.0236 m³/s"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Which quantity does a venturimeter measure in a pipeline?",
+  "options": [
+   "Discharge",
+   "Pressure",
+   "Viscosity",
+   "Density"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Pascal's law states that pressure applied to an enclosed fluid is",
+  "options": [
+   "Zero at the bottom",
+   "Transmitted equally in all directions",
+   "Greater at the top",
+   "Lost due to friction"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "Heat conducted through a wall of thermal conductivity 0.8 W/mK, area 4 m², thickness 0.25 m and temperature difference 50 K is",
+  "options": [
+   "600 W",
+   "700 W",
+   "640 W",
+   "560 W"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "Heat lost by convection from a surface of area 2 m² with convective coefficient 25 W/m²K and temperature difference 40 K is",
+  "options": [
+   "1500 W",
+   "2500 W",
+   "1000 W",
+   "2000 W"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "The Stefan-Boltzmann constant has the value",
+  "options": [
+   "5.67 × 10⁻⁸ W/m²K⁴",
+   "1.38 × 10⁻²³ J/K",
+   "9.81 m/s²",
+   "6.02 × 10²³ mol⁻¹"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A steel rod of 25 mm diameter carries an axial tensile load of 25 kN. The tensile stress is approximately",
+  "options": [
+   "45 MPa",
+   "50.9 MPa",
+   "60 MPa",
+   "40 MPa"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 55,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A thin cylindrical vessel of diameter 500 mm and thickness 5 mm carries internal pressure of 1.5 MPa. The hoop stress is",
+  "options": [
+   "60 MPa",
+   "90 MPa",
+   "75 MPa",
+   "150 MPa"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A steel rod 2 m long expands when heated by 50°C. Taking α = 12 × 10⁻⁶/°C, the increase in length is",
+  "options": [
+   "0.6 mm",
+   "2.4 mm",
+   "1.8 mm",
+   "1.2 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A steel bar is prevented from expanding when its temperature rises by 40°C. Taking E = 200 GPa and α = 12 × 10⁻⁶/°C, the thermal stress developed is",
+  "options": [
+   "96 MPa",
+   "80 MPa",
+   "120 MPa",
+   "64 MPa"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A solid shaft of 40 mm diameter transmits a torque of 800 N·m. The maximum shear stress is approximately",
+  "options": [
+   "58 MPa",
+   "63.7 MPa",
+   "70 MPa",
+   "52 MPa"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A cantilever beam 1 m long carries a point load of 1000 N at its free end. With E = 200 GPa and I = 4.17 × 10⁻⁶ m⁴, the deflection at the free end is approximately",
+  "options": [
+   "0.8 mm",
+   "0.2 mm",
+   "0.4 mm",
+   "1.2 mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A rectangular beam 50 mm wide and 100 mm deep carries a bending moment of 5 kN·m. The maximum bending stress is",
+  "options": [
+   "50 MPa",
+   "75 MPa",
+   "45 MPa",
+   "60 MPa"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "A driver gear with 24 teeth runs at 720 rpm and meshes with a driven gear of 72 teeth. The speed of the driven gear is",
+  "options": [
+   "240 rpm",
+   "360 rpm",
+   "180 rpm",
+   "480 rpm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "A gear has a pitch circle diameter of 120 mm and 30 teeth. Its module is",
+  "options": [
+   "3 mm",
+   "4 mm",
+   "5 mm",
+   "6 mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "A flywheel has a mass moment of inertia of 50 kg·m² and rotates at 20 rad/s. Its kinetic energy is",
+  "options": [
+   "8 kJ",
+   "12 kJ",
+   "10 kJ",
+   "20 kJ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "A mass of 4 kg is attached to a spring of stiffness 400 N/m. The natural frequency of the system is approximately",
+  "options": [
+   "2.5 Hz",
+   "3.18 Hz",
+   "1.0 Hz",
+   "1.59 Hz"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 65,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "Two springs of stiffness 100 N/m and 200 N/m are connected in series. The equivalent stiffness is approximately",
+  "options": [
+   "66.7 N/m",
+   "300 N/m",
+   "150 N/m",
+   "50 N/m"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "A shaft rotating at 300 rpm transmits a torque of 200 N·m. The power transmitted is approximately",
+  "options": [
+   "5.5 kW",
+   "6.28 kW",
+   "7.2 kW",
+   "4.9 kW"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Engineering",
+  "q": "A pump delivers 0.02 m³/s of water against a head of 30 m with an efficiency of 75%. The power required is approximately",
+  "options": [
+   "6.5 kW",
+   "9.2 kW",
+   "5.9 kW",
+   "7.85 kW"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 68,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "A workpiece of 50 mm diameter is turned on a lathe at 600 rpm. The cutting speed is approximately",
+  "options": [
+   "88 m/min",
+   "102 m/min",
+   "94.2 m/min",
+   "75 m/min"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Engineering",
+  "q": "A turbine runs at 600 rpm, develops 1000 kW under a head of 25 m. Its specific speed is approximately",
+  "options": [
+   "339",
+   "280",
+   "410",
+   "190"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "In a Rankine cycle, heat is added to the working fluid at",
+  "options": [
+   "Constant volume",
+   "Constant pressure",
+   "Constant temperature",
+   "Constant entropy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "In a diesel engine, the fuel is ignited by",
+  "options": [
+   "A spark plug",
+   "A hot bulb only",
+   "Compression of air",
+   "A carburettor"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "A compression ignition engine normally uses",
+  "options": [
+   "Petrol",
+   "Kerosene",
+   "CNG",
+   "Diesel"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 73,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "A turbocharger in an engine is driven by",
+  "options": [
+   "Exhaust gases",
+   "The crankshaft",
+   "An electric motor",
+   "The camshaft"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Engineering",
+  "q": "In a boiler, a superheater is used to",
+  "options": [
+   "Increase the pressure",
+   "Increase the steam temperature above saturation",
+   "Remove impurities from water",
+   "Condense the steam"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Engineering",
+  "q": "The function of an economiser in a boiler is to",
+  "options": [
+   "Generate steam",
+   "Superheat the steam",
+   "Heat the feedwater using heat from the flue gases",
+   "Remove ash from the furnace"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Engineering",
+  "q": "A Kaplan turbine is suitable for",
+  "options": [
+   "High head, low discharge",
+   "Medium head, medium discharge",
+   "Impulse operation only",
+   "Low head, high discharge"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration & AC",
+  "q": "One tonne of refrigeration is equal to",
+  "options": [
+   "3.517 kW",
+   "1 kW",
+   "5 kW",
+   "2.5 kW"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration & AC",
+  "q": "In a vapour compression refrigeration cycle, the expansion valve serves to",
+  "options": [
+   "Increase the pressure of the refrigerant",
+   "Reduce the pressure and temperature of the refrigerant",
+   "Compress the vapour",
+   "Condense the vapour"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration & AC",
+  "q": "Relative humidity is the ratio of",
+  "options": [
+   "Dry bulb temperature to wet bulb temperature",
+   "Specific humidity to absolute humidity",
+   "Actual vapour pressure to saturation vapour pressure at the same temperature",
+   "Dew point temperature to dry bulb temperature"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration & AC",
+  "q": "The wet bulb temperature is measured with a",
+  "options": [
+   "Ordinary thermometer",
+   "Mercury barometer",
+   "Anemometer",
+   "Thermometer with a wet wick"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "In arc welding, the electrode is used to",
+  "options": [
+   "Provide filler metal and sustain the arc",
+   "Cool the joint",
+   "Clean the surface",
+   "Measure the temperature"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "The pattern allowance provided to compensate for the contraction of metal on cooling is called",
+  "options": [
+   "Draft allowance",
+   "Shrinkage allowance",
+   "Machining allowance",
+   "Rapping allowance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 83,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Hot working of metals is carried out",
+  "options": [
+   "Below the recrystallisation temperature",
+   "At room temperature",
+   "Above the recrystallisation temperature",
+   "Below the melting point only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "The point angle of a standard twist drill is",
+  "options": [
+   "90°",
+   "60°",
+   "135°",
+   "118°"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Grinding is generally used for",
+  "options": [
+   "Finishing operations with close tolerances",
+   "Rough heavy material removal",
+   "Drilling deep holes",
+   "Bending sheet metal"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Metrology",
+  "q": "The difference between the maximum and minimum limits of size is called",
+  "options": [
+   "Allowance",
+   "Tolerance",
+   "Deviation",
+   "Clearance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Metrology",
+  "q": "Which of these is measured with a micrometer?",
+  "options": [
+   "Angles",
+   "Surface roughness",
+   "External dimensions accurately to 0.01 mm",
+   "Hardness"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Metrology",
+  "q": "In a clearance fit, the",
+  "options": [
+   "Shaft is larger than the hole",
+   "Hole and shaft are of equal size",
+   "Interference exists between hole and shaft",
+   "Hole is larger than the shaft"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "The main alloying element in stainless steel is",
+  "options": [
+   "Chromium",
+   "Nickel only",
+   "Molybdenum only",
+   "Copper"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "Annealing of steel is done to",
+  "options": [
+   "Increase the hardness",
+   "Relieve internal stresses and soften the metal",
+   "Increase brittleness",
+   "Case harden the surface"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 91,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "Quenching of steel in water produces mainly",
+  "options": [
+   "Pearlite",
+   "Ferrite",
+   "Martensite",
+   "Austenite"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 92,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "Ball bearings are generally used to support",
+  "options": [
+   "Only axial loads",
+   "Only radial loads",
+   "Heavy shock loads",
+   "Radial loads with low friction"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "The function of a clutch in a vehicle is to",
+  "options": [
+   "Connect and disconnect engine power to the gearbox",
+   "Change the gear ratio",
+   "Increase the torque",
+   "Reduce the speed"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "In a disc brake, braking is achieved by",
+  "options": [
+   "Hydraulic pressure alone",
+   "Friction between the brake pads and the disc",
+   "Magnetic force",
+   "Air pressure alone"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 95,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "The critical speed of a shaft is the speed at which",
+  "options": [
+   "Maximum power is transmitted",
+   "The bearing fails",
+   "Resonance occurs",
+   "The shaft yields"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 96,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "Damping in a vibrating system",
+  "options": [
+   "Increases the amplitude",
+   "Stores energy",
+   "Causes resonance",
+   "Dissipates energy and reduces the vibration amplitude"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "The first law of thermodynamics is a statement of the",
+  "options": [
+   "Conservation of energy",
+   "Conservation of mass",
+   "Increase of entropy",
+   "Zeroth law"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "The Kelvin-Planck statement of the second law deals with the",
+  "options": [
+   "COP of a refrigerator",
+   "Impossibility of a heat engine converting all the heat supplied into work",
+   "Decrease of entropy of the universe",
+   "Attainment of absolute zero"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The volumetric efficiency of an engine is the ratio of",
+  "options": [
+   "Power output to fuel energy",
+   "Exhaust volume to intake volume",
+   "Actual air drawn in to the swept volume of the cylinder",
+   "Fuel consumed to air consumed"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Industrial Engineering",
+  "q": "The break-even point is the point where",
+  "options": [
+   "Profit is maximum",
+   "Cost is minimum",
+   "Production is maximum",
+   "Total revenue equals total cost"
+  ],
+  "correct": 4
+ }
+]

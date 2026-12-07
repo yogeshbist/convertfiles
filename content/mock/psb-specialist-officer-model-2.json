@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Which word is written with the correct spelling?",
+  "options": [
+   "Embarass",
+   "Embarras",
+   "Embarrass",
+   "Embarruss"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 2,
+  "subject": "English Language",
+  "topic": "Vocabulary - Synonym",
+  "q": "Choose the synonym of RELUCTANT.",
+  "options": [
+   "Eager",
+   "Unwilling",
+   "Willing",
+   "Keen"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "English Language",
+  "topic": "Vocabulary - Antonym",
+  "q": "Choose the antonym of VIGILANT.",
+  "options": [
+   "Watchful",
+   "Alert",
+   "Attentive",
+   "Careless"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to cut corners' mean?",
+  "options": [
+   "To do something cheaply or quickly by skipping proper steps",
+   "To take a shortcut through a field",
+   "To trim the edges of paper",
+   "To divide work equally"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 5,
+  "subject": "English Language",
+  "topic": "One-word Substitution",
+  "q": "A person who compiles dictionaries is called:",
+  "options": [
+   "Cartographer",
+   "Calligrapher",
+   "Bibliographer",
+   "Lexicographer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "English Language",
+  "topic": "Error Spotting",
+  "q": "Find the part with an error: 'One of the boys / have finished / his work / No error'.",
+  "options": [
+   "One of the boys",
+   "have finished",
+   "his work",
+   "No error"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "He succeeded ___ hard work.",
+  "options": [
+   "with",
+   "by",
+   "from",
+   "through"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "English Language",
+  "topic": "Voice",
+  "q": "Choose the correct passive form of 'The committee will announce the results tomorrow.'",
+  "options": [
+   "The results will be announced by the committee tomorrow.",
+   "The results are announced by the committee tomorrow.",
+   "The results will announce by the committee tomorrow.",
+   "The results have been announced by the committee tomorrow."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 9,
+  "subject": "English Language",
+  "topic": "Narration",
+  "q": "Choose the correct indirect speech of: She said, 'I am going to Delhi today.'",
+  "options": [
+   "She said that she is going to Delhi today.",
+   "She said that she had gone to Delhi that day.",
+   "She said that she was going to Delhi that day.",
+   "She said that she goes to Delhi today."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "English Language",
+  "topic": "Vocabulary - Synonym",
+  "q": "Choose the synonym of PRUDENT.",
+  "options": [
+   "Careless",
+   "Cautious",
+   "Rash",
+   "Foolish"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "English Language",
+  "topic": "Vocabulary - Antonym",
+  "q": "Choose the antonym of OBSCURE.",
+  "options": [
+   "Clear",
+   "Hidden",
+   "Vague",
+   "Dim"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 12,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to burn the midnight oil' mean?",
+  "options": [
+   "To waste oil at night",
+   "To light a lamp",
+   "To work late into the night",
+   "To sleep early"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "He is afraid ___ dogs.",
+  "options": [
+   "in",
+   "at",
+   "with",
+   "of"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Identify the correctly spelt word.",
+  "options": [
+   "Occurence",
+   "Ocurrence",
+   "Occurrence",
+   "Occurrance"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "English Language",
+  "topic": "One-word Substitution",
+  "q": "A government by a small group of people is called:",
+  "options": [
+   "Oligarchy",
+   "Democracy",
+   "Monarchy",
+   "Anarchy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "English Language",
+  "topic": "Articles",
+  "q": "Choose the sentence with the correct use of the article:",
+  "options": [
+   "He is a honest man.",
+   "He is the honest man.",
+   "He is honest man.",
+   "He is an honest man."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "English Language",
+  "topic": "Subject-Verb Agreement",
+  "q": "Neither the teacher nor the students ___ present.",
+  "options": [
+   "was",
+   "were",
+   "has",
+   "is"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "English Language",
+  "topic": "Vocabulary - Antonym",
+  "q": "Choose the antonym of HUMBLE.",
+  "options": [
+   "Proud",
+   "Modest",
+   "Meek",
+   "Simple"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "English Language",
+  "topic": "Vocabulary - Synonym",
+  "q": "Choose the synonym of ADVERSITY.",
+  "options": [
+   "Prosperity",
+   "Fortune",
+   "Comfort",
+   "Hardship"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 20,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to cry over spilt milk' mean?",
+  "options": [
+   "To cry unnecessarily",
+   "To waste milk",
+   "To regret something that cannot be undone",
+   "To feel sorry for others"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "General Awareness",
+  "topic": "Banking - Punjab & Sind Bank",
+  "q": "What is the tagline of Punjab & Sind Bank?",
+  "options": [
+   "Where Service is a Way of Life",
+   "Good People to Grow With",
+   "The Banker to Every Indian",
+   "Together We Prosper"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "General Awareness",
+  "topic": "Banking - Punjab & Sind Bank",
+  "q": "Punjab & Sind Bank was nationalised in the year:",
+  "options": [
+   "1969",
+   "1980",
+   "1975",
+   "1991"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "General Awareness",
+  "topic": "Banking - Punjab & Sind Bank",
+  "q": "Punjab & Sind Bank was founded in Amritsar in 1908 by:",
+  "options": [
+   "Lala Lajpat Rai",
+   "G. D. Birla",
+   "Bhai Vir Singh, Sir Sunder Singh Majithia and Sardar Tarlochan Singh",
+   "Jamnalal Bajaj"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 24,
+  "subject": "General Awareness",
+  "topic": "Banking - RBI",
+  "q": "The Cash Reserve Ratio (CRR) is the share of a bank's deposits that must be kept with:",
+  "options": [
+   "SEBI",
+   "The Government of India",
+   "NABARD",
+   "The Reserve Bank of India"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "General Awareness",
+  "topic": "Banking - Institutions",
+  "q": "NABARD was established in the year:",
+  "options": [
+   "1975",
+   "1982",
+   "1990",
+   "1969"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "General Awareness",
+  "topic": "Banking - Regulators",
+  "q": "The headquarters of the Insurance Regulatory and Development Authority of India (IRDAI) is in:",
+  "options": [
+   "Mumbai",
+   "New Delhi",
+   "Hyderabad",
+   "Chennai"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "General Awareness",
+  "topic": "Banking - History",
+  "q": "The first bank established in India was:",
+  "options": [
+   "Bank of Bengal",
+   "Bank of Hindustan",
+   "Punjab National Bank",
+   "State Bank of India"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "General Awareness",
+  "topic": "Banking - Financial Inclusion",
+  "q": "The Pradhan Mantri MUDRA Yojana was launched in:",
+  "options": [
+   "2014",
+   "2016",
+   "2015",
+   "2018"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 29,
+  "subject": "General Awareness",
+  "topic": "Economy - Government Schemes",
+  "q": "The Digital India programme was launched in:",
+  "options": [
+   "2014",
+   "2016",
+   "2017",
+   "2015"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "General Awareness",
+  "topic": "Economy - Budget",
+  "q": "India's first paperless Union Budget was presented in:",
+  "options": [
+   "2021",
+   "2019",
+   "2020",
+   "2022"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "General Awareness",
+  "topic": "Banking - Deposit Insurance",
+  "q": "The Deposit Insurance and Credit Guarantee Corporation (DICGC) was established in the year:",
+  "options": [
+   "1961",
+   "1971",
+   "1956",
+   "1981"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "General Awareness",
+  "topic": "Banking - Institutions",
+  "q": "Which institution is the apex body for rural credit in India?",
+  "options": [
+   "SIDBI",
+   "EXIM Bank",
+   "NABARD",
+   "National Housing Bank"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "General Awareness",
+  "topic": "Economy - International Institutions",
+  "q": "The headquarters of the World Bank is located in:",
+  "options": [
+   "New York",
+   "Geneva",
+   "London",
+   "Washington D.C."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 34,
+  "subject": "General Awareness",
+  "topic": "Banking - Digital Payments",
+  "q": "The first ATM in India was installed by HSBC in Mumbai in:",
+  "options": [
+   "1987",
+   "1991",
+   "1995",
+   "1982"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "General Awareness",
+  "topic": "Banking - Payments",
+  "q": "Which committee recommended the setting up of Payments Banks in India?",
+  "options": [
+   "Narasimham Committee",
+   "Nachiket Mor Committee",
+   "Rangarajan Committee",
+   "Kelkar Committee"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 36,
+  "subject": "General Awareness",
+  "topic": "Banking - RBI",
+  "q": "The Banking Ombudsman Scheme was introduced by the RBI in:",
+  "options": [
+   "2000",
+   "1990",
+   "2005",
+   "1995"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "General Awareness",
+  "topic": "Banking - Institutions",
+  "q": "Which of the following is a Small Finance Bank?",
+  "options": [
+   "HDFC Bank",
+   "ICICI Bank",
+   "AU Small Finance Bank",
+   "Axis Bank"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 38,
+  "subject": "General Awareness",
+  "topic": "Current Affairs - Summits",
+  "q": "Which country hosted the G20 Summit in 2024?",
+  "options": [
+   "India",
+   "Brazil",
+   "Indonesia",
+   "Italy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "General Awareness",
+  "topic": "Economy - Markets",
+  "q": "The Bombay Stock Exchange (BSE) was established in the year:",
+  "options": [
+   "1875",
+   "1901",
+   "1956",
+   "1980"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "q": "Who was the first Indian woman to win an Olympic medal?",
+  "options": [
+   "P. V. Sindhu",
+   "Mary Kom",
+   "Saina Nehwal",
+   "Karnam Malleswari"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "Professional Knowledge",
+  "topic": "DBMS - Normalization",
+  "q": "Which normal form removes transitive dependencies?",
+  "options": [
+   "1NF",
+   "2NF",
+   "3NF",
+   "BCNF"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 42,
+  "subject": "Professional Knowledge",
+  "topic": "SQL - Clauses",
+  "q": "Which clause is used to filter groups after GROUP BY?",
+  "options": [
+   "WHERE",
+   "ORDER BY",
+   "LIMIT",
+   "HAVING"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "Professional Knowledge",
+  "topic": "SQL - Joins",
+  "q": "Which join returns all rows from the left table and only the matched rows from the right table?",
+  "options": [
+   "INNER JOIN",
+   "RIGHT JOIN",
+   "LEFT JOIN",
+   "CROSS JOIN"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Professional Knowledge",
+  "topic": "DBMS - ACID Properties",
+  "q": "In the ACID properties of a transaction, 'Isolation' means:",
+  "options": [
+   "Transactions are either fully completed or rolled back",
+   "Data is always stored in one table",
+   "A transaction always sees the latest data",
+   "Concurrent transactions do not interfere with each other"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Professional Knowledge",
+  "topic": "SQL - Commands",
+  "q": "The TRUNCATE command:",
+  "options": [
+   "Removes all rows but keeps the table structure",
+   "Deletes the table permanently",
+   "Removes only one row",
+   "Renames the table"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Professional Knowledge",
+  "topic": "DBMS - Keys",
+  "q": "A candidate key is:",
+  "options": [
+   "A key shared by all tables",
+   "A key that can contain NULL values",
+   "A key used only for indexing",
+   "A minimal set of attributes that uniquely identifies a tuple"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Professional Knowledge",
+  "topic": "SQL - Commands",
+  "q": "Which SQL statement is used to modify existing rows in a table?",
+  "options": [
+   "ALTER",
+   "CREATE",
+   "UPDATE",
+   "GRANT"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Professional Knowledge",
+  "topic": "DBMS - ER Model",
+  "q": "In ER modelling, a weak entity:",
+  "options": [
+   "Has no primary key at all",
+   "Is stored in a separate database",
+   "Has only one attribute",
+   "Depends on another entity for its existence"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "Professional Knowledge",
+  "topic": "SQL - Commands",
+  "q": "The Data Control Language (DCL) command used to give privileges to a user is:",
+  "options": [
+   "GRANT",
+   "REVOKE",
+   "COMMIT",
+   "SAVEPOINT"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Professional Knowledge",
+  "topic": "SQL - Commands",
+  "q": "Which of the following is a Data Manipulation Language (DML) command?",
+  "options": [
+   "CREATE",
+   "DROP",
+   "ALTER",
+   "INSERT"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - Scheduling",
+  "q": "Which CPU scheduling algorithm can cause starvation of low-priority processes?",
+  "options": [
+   "First Come First Serve",
+   "Round Robin",
+   "Priority scheduling",
+   "Multilevel feedback queue"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - Memory Management",
+  "q": "A page fault occurs when:",
+  "options": [
+   "The referenced page is not in main memory",
+   "The disk is full",
+   "The CPU overheats",
+   "Two processes share a file"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - System Calls",
+  "q": "Which system call is used to create a new process in Unix?",
+  "options": [
+   "exec()",
+   "wait()",
+   "start()",
+   "fork()"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 54,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - Deadlock",
+  "q": "The Banker's algorithm is used for:",
+  "options": [
+   "Deadlock detection",
+   "Deadlock recovery",
+   "Process scheduling",
+   "Deadlock avoidance"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - Memory Management",
+  "q": "External fragmentation occurs in:",
+  "options": [
+   "Paging",
+   "Segmentation",
+   "Fixed partitioning",
+   "Virtual memory"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - Scheduling",
+  "q": "The ready queue contains:",
+  "options": [
+   "Processes waiting for the CPU",
+   "Processes waiting for I/O",
+   "Terminated processes",
+   "New processes only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - Basics",
+  "q": "Which of the following is NOT an operating system?",
+  "options": [
+   "Linux",
+   "Windows",
+   "Oracle",
+   "macOS"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 58,
+  "subject": "Professional Knowledge",
+  "topic": "Operating System - Process Management",
+  "q": "Context switching is:",
+  "options": [
+   "Switching between open windows",
+   "Changing the desktop theme",
+   "Restarting the computer",
+   "Saving and restoring process state when the CPU switches processes"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - OSI Model",
+  "q": "Which layer of the OSI model handles encryption and compression of data?",
+  "options": [
+   "Session layer",
+   "Presentation layer",
+   "Transport layer",
+   "Application layer"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - Protocols",
+  "q": "The default port number of FTP is:",
+  "options": [
+   "21",
+   "22",
+   "23",
+   "25"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - Protocols",
+  "q": "Which protocol is used to send emails?",
+  "options": [
+   "POP3",
+   "FTP",
+   "SMTP",
+   "HTTP"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - Addressing",
+  "q": "A MAC address is:",
+  "options": [
+   "32 bits",
+   "48 bits",
+   "64 bits",
+   "128 bits"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - Addressing",
+  "q": "The IPv4 address range 192.168.0.0 belongs to which class?",
+  "options": [
+   "Class A",
+   "Class B",
+   "Class C",
+   "Class D"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - Devices",
+  "q": "Which device operates at the Data Link layer of the OSI model?",
+  "options": [
+   "Router",
+   "Hub",
+   "Switch",
+   "Repeater"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - Addressing",
+  "q": "An IPv6 address is:",
+  "options": [
+   "32 bits",
+   "64 bits",
+   "48 bits",
+   "128 bits"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 66,
+  "subject": "Professional Knowledge",
+  "topic": "Computer Networks - Protocols",
+  "q": "Which protocol automatically assigns IP addresses to devices on a network?",
+  "options": [
+   "DHCP",
+   "DNS",
+   "FTP",
+   "HTTP"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 67,
+  "subject": "Professional Knowledge",
+  "topic": "Data Structures - Traversal",
+  "q": "Which data structure is used in Breadth First Search (BFS) traversal?",
+  "options": [
+   "Stack",
+   "Queue",
+   "Tree",
+   "Graph"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "Professional Knowledge",
+  "topic": "Data Structures - Trees",
+  "q": "In a binary tree, what is the maximum number of nodes at level 3 (root at level 0)?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "3"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 69,
+  "subject": "Professional Knowledge",
+  "topic": "Algorithms - Sorting",
+  "q": "The worst-case time complexity of merge sort is:",
+  "options": [
+   "O(n)",
+   "O(n^2)",
+   "O(n log n)",
+   "O(log n)"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "Professional Knowledge",
+  "topic": "Data Structures - Linked List",
+  "q": "A node in a singly linked list contains:",
+  "options": [
+   "Data and a pointer to the next node",
+   "Only data",
+   "Only an address",
+   "Data and a pointer to the previous node only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "Professional Knowledge",
+  "topic": "Algorithms - Searching",
+  "q": "The worst-case time complexity of linear search is:",
+  "options": [
+   "O(1)",
+   "O(log n)",
+   "O(n log n)",
+   "O(n)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 72,
+  "subject": "Professional Knowledge",
+  "topic": "Data Structures - Traversal",
+  "q": "Which tree traversal visits the root node first?",
+  "options": [
+   "Inorder",
+   "Preorder",
+   "Postorder",
+   "Level order"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "Professional Knowledge",
+  "topic": "OOP - Concepts",
+  "q": "Which OOP concept focuses on showing only the essential features and hiding implementation details?",
+  "options": [
+   "Encapsulation",
+   "Inheritance",
+   "Abstraction",
+   "Polymorphism"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "Professional Knowledge",
+  "topic": "Programming - Java",
+  "q": "In Java, which keyword is used to inherit a class?",
+  "options": [
+   "extends",
+   "inherits",
+   "implements",
+   "derives"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "Professional Knowledge",
+  "topic": "Programming - C",
+  "q": "In C, which header file is needed for the printf() function?",
+  "options": [
+   "conio.h",
+   "stdio.h",
+   "math.h",
+   "string.h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 76,
+  "subject": "Professional Knowledge",
+  "topic": "Programming - Basics",
+  "q": "Which of the following is a valid variable name in most programming languages?",
+  "options": [
+   "1value",
+   "total-count",
+   "_value1",
+   "my value"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Professional Knowledge",
+  "topic": "Software Engineering - Testing",
+  "q": "Black-box testing is based on:",
+  "options": [
+   "Internal code structure",
+   "Functionality without knowledge of the internal code",
+   "Database design",
+   "Network topology"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "Professional Knowledge",
+  "topic": "Software Engineering - SDLC",
+  "q": "In the Spiral model, risk analysis is performed:",
+  "options": [
+   "Only at the start",
+   "In every iteration",
+   "Only before delivery",
+   "Never"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "Professional Knowledge",
+  "topic": "Software Engineering - UML",
+  "q": "Which UML diagram shows the interaction between objects over time?",
+  "options": [
+   "Class diagram",
+   "Use-case diagram",
+   "Sequence diagram",
+   "ER diagram"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "Professional Knowledge",
+  "topic": "Software Engineering - Testing",
+  "q": "White-box testing is also called:",
+  "options": [
+   "Glass-box testing",
+   "Functional testing",
+   "Acceptance testing",
+   "Beta testing"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Malware",
+  "q": "A virus that attaches itself to executable files is called a:",
+  "options": [
+   "Boot sector virus",
+   "File infector virus",
+   "Macro virus",
+   "Worm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Threats",
+  "q": "Which attack floods a server with traffic to make it unavailable?",
+  "options": [
+   "Phishing",
+   "Spyware",
+   "Trojan",
+   "DDoS attack"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Cryptography",
+  "q": "In asymmetric encryption, the public key is used to:",
+  "options": [
+   "Encrypt data",
+   "Decrypt data",
+   "Generate the private key",
+   "Compress data"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Authentication",
+  "q": "Which of the following is a strong password practice?",
+  "options": [
+   "Using your birth date as the password",
+   "Using the same password for all accounts",
+   "Using a mix of letters, numbers and symbols",
+   "Writing the password on the desk"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Cryptography",
+  "q": "A digital certificate is issued by a:",
+  "options": [
+   "Internet Service Provider",
+   "Certificate Authority",
+   "Web browser",
+   "DNS server"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Protocols",
+  "q": "Which protocol secures web browsing?",
+  "options": [
+   "TLS/SSL",
+   "FTP",
+   "Telnet",
+   "UDP"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Threats",
+  "q": "SQL injection attacks target:",
+  "options": [
+   "The operating system kernel",
+   "Network cables",
+   "User passwords stored in files",
+   "Databases through poorly validated input fields"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 88,
+  "subject": "Professional Knowledge",
+  "topic": "Cyber Security - Malware",
+  "q": "Which malware replicates itself across networks without any user action?",
+  "options": [
+   "Trojan",
+   "Worm",
+   "Spyware",
+   "Adware"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 89,
+  "subject": "Professional Knowledge",
+  "topic": "Cloud - Service Models",
+  "q": "Which of the following is an example of Software as a Service (SaaS)?",
+  "options": [
+   "Gmail",
+   "Amazon EC2",
+   "Docker",
+   "Kubernetes"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "Professional Knowledge",
+  "topic": "Cloud - Deployment Models",
+  "q": "Which cloud model is shared by organisations with common concerns?",
+  "options": [
+   "Public cloud",
+   "Private cloud",
+   "Community cloud",
+   "Hybrid cloud"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Payments",
+  "q": "RTGS is used for:",
+  "options": [
+   "Small retail payments",
+   "High-value fund transfers settled in real time",
+   "Cheque clearing",
+   "Only international transfers"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Payments",
+  "q": "IMPS transactions are settled:",
+  "options": [
+   "Only on working days",
+   "Within 2 hours",
+   "On the next working day",
+   "Instantly, 24x7"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Payments",
+  "q": "The full form of CTS in banking is:",
+  "options": [
+   "Cheque Truncation System",
+   "Centralised Transfer System",
+   "Cash Transaction Service",
+   "Cheque Tracking System"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Authentication",
+  "q": "Which of the following is a biometric authentication method?",
+  "options": [
+   "Retinal scan",
+   "Fingerprint recognition",
+   "Magnetic stripe",
+   "Smart chip"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 95,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Core Banking",
+  "q": "A bank's core banking system enables:",
+  "options": [
+   "Only ATM services",
+   "Any-branch banking with centralised account access",
+   "Only cheque clearing",
+   "Only locker facility"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Compliance",
+  "q": "The full form of KYC is:",
+  "options": [
+   "Know Your Client",
+   "Know Your Creditor",
+   "Know Your Company",
+   "Know Your Customer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Payments",
+  "q": "Which technology allows contactless card payments?",
+  "options": [
+   "NFC",
+   "Bluetooth",
+   "Wi-Fi",
+   "Infrared"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Basics",
+  "q": "The full form of ATM is:",
+  "options": [
+   "Automatic Transaction Machine",
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Advanced Teller Mechanism"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Authentication",
+  "q": "In internet banking, OTP stands for:",
+  "options": [
+   "One-Time PIN",
+   "Online Transaction Password",
+   "One-Time Password",
+   "Official Transfer Protocol"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Professional Knowledge",
+  "topic": "Banking IT - Payments",
+  "q": "Which of these is used for bulk electronic fund transfer in India?",
+  "options": [
+   "NEFT",
+   "Cheque",
+   "Cash",
+   "Demand Draft"
+  ],
+  "correct": 1
+ }
+]

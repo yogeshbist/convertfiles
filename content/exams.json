@@ -14447,7 +14447,8 @@
   "photo_kind": "upload",
   "portal": "blasrecruit.in",
   "posts": 20,
-  "slug": "bihar-vidhan-sabha-jsa-office-attendant"
+  "slug": "bihar-vidhan-sabha-jsa-office-attendant",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 01/2027",
@@ -15071,7 +15072,8 @@
   "photo_kind": "upload",
   "portal": "dvc.gov.in",
   "posts": 108,
-  "slug": "dvc-executive-trainee"
+  "slug": "dvc-executive-trainee",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 10/2026",
@@ -28666,7 +28668,8 @@
   "photo_kind": "upload",
   "portal": "dvc.gov.in",
   "posts": 18,
-  "slug": "dvc-bpscl-management-trainee-2026"
+  "slug": "dvc-bpscl-management-trainee-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 10/2026",
@@ -43596,7 +43599,8 @@
   "portal": "vidhansabha.bihar.gov.in",
   "posts": 15,
   "slug": "bihar-vidhan-sabha-jsa-2026",
-  "model": "bihar-vidhan-sabha-jsa-model-1"
+  "model": "bihar-vidhan-sabha-jsa-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 02/2026",
@@ -43809,7 +43813,8 @@
   "photo_kind": "upload",
   "portal": "vidhansabha.bihar.gov.in",
   "posts": 5,
-  "slug": "bihar-vidhan-sabha-office-attendant-2026"
+  "slug": "bihar-vidhan-sabha-office-attendant-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "No. A-A8/12/2024-PE1 (7837)",
@@ -47921,7 +47926,8 @@
   "photo_kind": "upload",
   "portal": "pminternship.mca.gov.in",
   "posts": 52,
-  "slug": "ncl-pmis-internship-2026"
+  "slug": "ncl-pmis-internship-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. NFSU_DC/2497/Admin/2025-26(Part-III)",
@@ -53335,7 +53341,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "cmho-raigarh-nhm-recruitment-2026",
@@ -55878,7 +55885,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "andaman-nicobar-mazdoor-2026",
@@ -58569,7 +58577,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "indian-army-havildar-naib-subedar-sports-2026",

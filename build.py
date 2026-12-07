@@ -2099,6 +2099,9 @@ def exam_detail(e, lang):
                 ''.join('<tr><th>%s</th><td>%s</td></tr>' % (esc(k), esc(v)) for k, v in rows)))
     body.append('<h2>%s</h2><ul>%s</ul>' % ('पात्रता और शुल्क' if hi else 'Eligibility & fees',
                 ''.join('<li>%s</li>' % esc(x) for x in c['eligibility'] + c.get('fees', []))))
+    body.append('<p class="mt-examlink"><a class="btn sm" href="/age-calculator-for-govt-exams/">%s</a></p>'
+                % ('📅 अपनी जन्मतिथि से उम्र की पात्रता check करो — Age Calculator' if hi else
+                   '📅 Check your age eligibility from your date of birth — Age Calculator'))
     body.append('<h2>%s</h2><ul>%s</ul>' % ('फोटो और हस्ताक्षर — क्या चाहिए' if hi else 'Photo & signature — what the form asks',
                 ''.join('<li>%s</li>' % esc(x) for x in c['specs'])))
     if _stage == 'open':
@@ -2603,6 +2606,7 @@ for gid, gname in TOOLPAGES.GROUPS:
 th.append('<div class="tools-foot"><p>%d tools available &bull; No signup required &bull; No file limits</p><a class="btn primary" href="/">Start converting <span>&rarr;</span></a></div>' % len(TOOLPAGES.TOOLS))
 th.append('<h2>Fixed sizes</h2><div class="rel">%s</div>' % ''.join(
     '<a href="/%s/">%s</a>' % (p['slug'], esc(p['h1'])) for p in TOOLPAGES.all_pages() if p.get('parent')))
+th.append('<h2>Exam form help</h2><div class="rel"><a href="/age-calculator-for-govt-exams/">Age &amp; Eligibility Calculator for Govt Exams</a></div>')
 th.append('</section>')
 th_page = replace_block(BASE, 'page:meta', page_meta(
     'Free Online Tools \u2014 Compress, PDF, OCR, QR, Nothing Uploaded',
@@ -2660,6 +2664,128 @@ wd_page = replace_block(wd_page, 'page:body', '\n'.join(wd))
 wd_page = wd_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Put a free file converter on your website</h1>')
 wd_page = wd_page.replace(HERO_P, '<p>One line of HTML. Free. Your visitors’ files stay in their browser.</p>')
 write('widget/index.html', hide_converter(strip_home(wd_page)))
+
+# ---- /age-calculator-for-govt-exams/: standalone Age & Eligibility
+# Calculator (Master Fix Plan 9.2 item 5). Per-exam age limits live only
+# in free-text eligibility strings in exams.json (no structured
+# age_min/age_max, and 24 exams carry several post-wise ranges), so an
+# on-page verdict box would be guessing. Instead the student copies the
+# min age, max age and "as on" date from the notification (every exam
+# page here quotes them under Eligibility & fees) and gets an instant
+# verdict with the standard central relaxation on the maximum age:
+# OBC +3, SC/ST +5, PwBD +10. All client-side; nothing is sent anywhere.
+AGECALC_CSS = ('<style>'
+               '.agecalc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow);margin:14px 0}'
+               '.agecalc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}'
+               '.agecalc label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:13.5px;color:var(--ink-2)}'
+               '.agecalc input,.agecalc select{background:var(--surface-2);border:1px solid var(--line-2);border-radius:9px;padding:9px 10px;font-weight:600;color:var(--ink)}'
+               '.agecalc input:focus,.agecalc select:focus{border-color:var(--accent);outline:none}'
+               '.agecalc-out{margin-top:14px;border-radius:var(--r);padding:12px 14px;font-size:15px;line-height:1.55;display:none}'
+               '.agecalc-out.ok{display:block;background:var(--ok-soft);border:1px solid var(--ok)}'
+               '.agecalc-out.bad{display:block;background:var(--err-soft);border:1px solid var(--err)}'
+               '.agecalc-note{font-size:13px;color:var(--muted);margin:10px 0 0}'
+               '</style>')
+AGECALC_FAQ = [
+    ('Where do I find the minimum and maximum age?',
+     'In the official notification\u2019s eligibility section \u2014 look for a line like \u201cAge limit: 18\u201327 years as on 1 January 2027\u201d. '
+     'Every exam page in our Exam Form Centre quotes the same line under \u201cEligibility & fees\u201d, so you can copy the three numbers from there.'),
+    ('What is the \u201cas on\u201d date?',
+     'The date on which your age is counted, printed in the notification \u2014 often 1 January or 1 August of the exam year, sometimes the closing date of the form. '
+     'If the notification gives one, enter it exactly; if it does not, leave the field as today.'),
+    ('Does category relaxation change the minimum age?',
+     'No. In the standard central-government pattern the relaxation (OBC +3 years, SC/ST +5 years, PwBD +10 years) applies only to the maximum age. '
+     'A few state boards and specific posts count differently \u2014 the notification\u2019s own age rule is always final.'),
+    ('Is my date of birth uploaded or stored?',
+     'No. This calculator runs entirely in your browser \u2014 your date of birth never leaves your device and is not saved anywhere.'),
+]
+AGECALC_JS = """<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var asonEl=$('ac-ason');
+  if(asonEl && !asonEl.value){ asonEl.value=new Date().toISOString().slice(0,10); }
+  function parse(v){ var p=(v||'').split('-'); if(p.length!==3) return null;
+    var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d.getTime())?null:d; }
+  function ageOn(dob,on){ var y=on.getFullYear()-dob.getFullYear(), m=on.getMonth()-dob.getMonth(), d=on.getDate()-dob.getDate();
+    if(d<0){ m--; d+=new Date(on.getFullYear(),on.getMonth(),0).getDate(); }
+    if(m<0){ y--; m+=12; }
+    return {y:y,m:m,d:d}; }
+  function iso(d){ return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
+  $('ac-go').addEventListener('click', function(){
+    var out=$('ac-out'); out.className='agecalc-out';
+    function fail(msg){ out.classList.add('bad'); out.textContent=msg; }
+    var dob=parse($('ac-dob').value), on=parse($('ac-ason').value);
+    var mn=parseInt($('ac-min').value,10), mx=parseInt($('ac-max').value,10);
+    var relax=parseInt($('ac-cat').value,10)||0;
+    if(!dob||!on||isNaN(mn)||isNaN(mx)){ fail('Please fill all the fields: date of birth, the \\u201cas on\\u201d date, minimum age and maximum age.'); return; }
+    if(on<dob){ fail('The \\u201cas on\\u201d date is before the date of birth \\u2014 please check the dates.'); return; }
+    var a=ageOn(dob,on), eff=mx+relax;
+    var ageTxt=a.y+' years, '+a.m+' months, '+a.d+' days';
+    var base='Your age on '+iso(on)+' is '+ageTxt+'. ';
+    if(a.y<mn){
+      var reach=new Date(dob.getFullYear()+mn, dob.getMonth(), dob.getDate());
+      fail('\\u274c Not eligible yet. '+base+'This exam needs at least '+mn+' years on that date \\u2014 you complete '+mn+' years on '+iso(reach)+'.');
+    } else if(a.y>eff){
+      fail('\\u274c Over the age limit. '+base+'The maximum for your category is '+eff+' years'+(relax?' ('+mx+' + '+relax+' years relaxation)':'')+'.');
+    } else {
+      out.classList.add('ok');
+      var msg='\\u2705 Eligible on age. '+base+'The limit for your category is '+mn+'\\u2013'+eff+' years'+(relax?' (maximum '+mx+' + '+relax+' years relaxation)':'')+'.';
+      if(relax && a.y>mx){ msg+=' Without your category relaxation (limit '+mx+') you would have been over age.'; }
+      msg+=' Age is only one condition \\u2014 also check the qualification and other rules in the notification.';
+      out.textContent=msg;
+    }
+  });
+})();
+</script>"""
+ac = ['<section class="seo">']
+ac_crumb, ac_crumb_ld = crumbs([('Home', '/'), ('Tools', '/tools/'), ('Age Calculator for Govt Exams', None)])
+ac.append(ac_crumb)
+ac.append('<p class="lead">Every government exam notification prints an age limit \u2014 a minimum age, a maximum age, and the date your age is counted on. '
+          'Type in your date of birth, copy those three numbers from the notification, pick your category, and see instantly whether you fit \u2014 '
+          'with the standard relaxation on the maximum age counted for you.</p>')
+ac.append('<p>🔒 <b>100% browser-based, nothing uploaded.</b> Your date of birth is never sent, stored or seen by anyone \u2014 the calculation happens on your own device.</p>')
+ac.append('<div class="agecalc" id="agecalc"><div class="agecalc-grid">'
+          '<label>Date of birth <input type="date" id="ac-dob"></label>'
+          '<label>Age counted as on <input type="date" id="ac-ason"></label>'
+          '<label>Minimum age (years) <input type="number" id="ac-min" min="0" max="60" inputmode="numeric" placeholder="e.g. 18"></label>'
+          '<label>Maximum age (years) <input type="number" id="ac-max" min="0" max="80" inputmode="numeric" placeholder="e.g. 27"></label>'
+          '<label>Category <select id="ac-cat">'
+          '<option value="0">General / EWS \u2014 no relaxation</option>'
+          '<option value="3">OBC \u2014 +3 years</option>'
+          '<option value="5">SC \u2014 +5 years</option>'
+          '<option value="5">ST \u2014 +5 years</option>'
+          '<option value="10">PwBD \u2014 +10 years</option>'
+          '</select></label></div>'
+          '<p style="margin:14px 0 0"><button type="button" class="btn primary" id="ac-go">Check eligibility</button></p>'
+          '<div class="agecalc-out" id="ac-out" aria-live="polite"></div>'
+          '<p class="agecalc-note">Where to find the three numbers: the notification\u2019s eligibility section \u2014 a line like \u201cAge 18\u201327 years as on 1 January 2027\u201d. '
+          'Every exam page in the <a href="/exam-forms/">Exam Form Centre</a> quotes that line under \u201cEligibility &amp; fees\u201d.</p></div>')
+ac.append('<h2>How to use it</h2><ol class="howto">'
+          '<li><b>Find the age limit</b> in the official notification (or on the exam\u2019s page here) \u2014 minimum age, maximum age and the \u201cas on\u201d date.</li>'
+          '<li><b>Enter your date of birth</b> exactly as on your Class 10 certificate \u2014 that is the document the board checks it against.</li>'
+          '<li><b>Copy the three numbers</b> \u2014 minimum age, maximum age, and the \u201cas on\u201d date (leave it as today only if the notification gives no date).</li>'
+          '<li><b>Pick your category</b> \u2014 the relaxation on the maximum age is added automatically.</li>'
+          '<li><b>Read the result</b> \u2014 your exact age on that date, and whether you are inside the limit.</li></ol>')
+ac.append('<h2>Standard age relaxation (central pattern)</h2>'
+          '<table class="dates">'
+          '<tr><th>General / EWS</th><td>No relaxation</td></tr>'
+          '<tr><th>OBC</th><td>+3 years on the maximum age</td></tr>'
+          '<tr><th>SC / ST</th><td>+5 years on the maximum age</td></tr>'
+          '<tr><th>PwBD</th><td>+10 years on the maximum age</td></tr></table>'
+          '<p>This is the pattern most SSC, UPSC, railway, bank and PSU notifications follow. A few boards count age differently, and ex-servicemen get a separate rule. '
+          'The official notification is always final \u2014 if its text and this calculator ever disagree, follow the notification.</p>')
+ac.append('<h2>Questions</h2><dl class="faq-list">' + ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in AGECALC_FAQ) + '</dl>')
+ac.append('<h2>Related</h2><div class="rel"><a href="/exam-forms/">Exam Form Centre</a><a href="/mock-tests/">Free Mock Tests</a><a href="/tools/">All tools</a></div>')
+ac.append('</section>')
+ac_faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
+             'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in AGECALC_FAQ]}
+ac_page = replace_block(BASE, 'page:meta', page_meta('Age Calculator for Govt Exam Forms \u2014 Check Eligibility by DOB & Category',
+                                                     'Enter your date of birth, the exam\u2019s minimum and maximum age and your category \u2014 instantly see your exact age on the notification\u2019s cutoff date and whether you are eligible, with OBC (+3), SC/ST (+5) and PwBD (+10) relaxation. Free, in your browser, nothing uploaded.',
+                                                     'age-calculator-for-govt-exams/', extra_meta=AGECALC_CSS, jsonld=[ac_crumb_ld, ac_faq_ld]))
+ac_page = replace_block(ac_page, 'page:body', '\n'.join(ac))
+ac_page = ac_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Age &amp; eligibility calculator for govt exams</h1>')
+ac_page = ac_page.replace(HERO_P, '<p>Your date of birth, the exam\u2019s age limit, your category \u2014 one instant answer, with relaxation counted.</p>')
+ac_page = ac_page.replace('</body>', AGECALC_JS + '\n</body>')
+write('age-calculator-for-govt-exams/index.html', hide_converter(strip_home(ac_page)))
 
 # ---- PWA: manifest and service worker (the shell is precached with this build's version)
 manifest = {

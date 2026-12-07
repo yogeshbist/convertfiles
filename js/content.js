@@ -1898,34 +1898,34 @@
    ]
   },
   {
-   "slug": "smallpdf-alternative",
+   "slug": "pdf-tools-no-daily-limit",
    "cat": "documents",
    "fam": "doc",
-   "title": "Smallpdf alternative: free PDF tools with no daily task limit and no uploads",
-   "teaser": "Smallpdf's free plan stops after a couple of tasks a day. Here is a browser-based alternative that counts nothing: merge, split, compress and convert PDFs free, with no sign-up and no file ever uploaded.",
-   "alt": "smallpdf-alternative-hindi",
-   "seo_title": "Smallpdf alternative — free, no daily limit, no upload",
+   "title": "Free PDF tools with no daily limit: merge, split, compress and convert as often as you need",
+   "teaser": "Many popular online PDF tools let free users run only a few tasks a day, then stop them mid-job. Here are the same everyday jobs — merge, split, compress, convert — with no daily counter, no sign-up, and no file ever uploaded.",
+   "alt": "pdf-tools-no-daily-limit-hindi",
+   "seo_title": "Free PDF tools with no daily limit — no sign-up, no upload",
    "tryTool": "merge-pdf",
    "tryLabel": "Try it: merge two PDFs — free, in your browser, nothing uploaded.",
    "body": [
-    "p:Smallpdf is one of the best-known PDF toolboxes on the web, and for a file or two it works well. Most people go looking for an alternative at a predictable moment: a form needs three jobs in a row &mdash; compress this, merge that, convert the third &mdash; and the free plan&rsquo;s daily counter runs out in the middle of the second one.",
-    "h:What Smallpdf&rsquo;s free plan actually allows",
-    "p:Smallpdf&rsquo;s own pricing page shows a daily download limit on most of its free tools, and its help centre puts the free allowance at up to 2 conversions a day. Once those are used, the choices are to wait for the counter to reset or to pay for Pro. Your files are also uploaded to Smallpdf&rsquo;s servers to be processed, which is how nearly every big PDF service works.",
-    "h:The two differences that matter",
-    "p:Convert Files changes both of those things. Nothing here counts your tasks, because there is no server doing the work and therefore no per-file cost to recover: the tools run in your browser, on your device, and the file never leaves it. There is no daily limit, no hourly limit, no download limit and no account &mdash; the practical ceiling is your device&rsquo;s memory, not a counter.",
-    "t:What|Smallpdf (free plan)|Convert Files||Tasks a day|Up to 2 conversions a day|No counter &mdash; nothing counts your tasks||Downloads|Daily download limit on most tools|Every result downloads, no limit||Where your file goes|Uploaded to Smallpdf&rsquo;s servers|Nowhere &mdash; processed in your browser||Sign-up|Not needed for basic tools|Never needed||Removing the limits|Pro subscription|Nothing to remove",
-    "h:Doing the same jobs here",
+    "p:You know the moment. A form needs three jobs in a row &mdash; compress this, merge that, convert the third &mdash; and somewhere in the middle of the second one the free tool stops and asks you to wait until tomorrow, or to pay. Daily task limits are the most common wall in online PDF tools, and they tend to appear exactly when a job is half done.",
+    "h:Why free PDF tools count your tasks",
+    "p:The reason is arithmetic, not meanness. A typical online converter uploads your file to a server, does the work there and stores the result for you to download &mdash; and servers, bandwidth and storage are billed per file. A free plan that let everyone run unlimited jobs would be expensive to run, so most services ration it: some popular tools allow only a couple of free tasks a day, others a few tasks an hour, and downloads are often capped the same way. The counter is how the free tier pays for itself.",
+    "h:What changes when there is no server",
+    "p:Convert Files does the work in your browser instead. The tool loads as a web page, your file is read into your browser&rsquo;s memory on your own device, and the result is saved straight back to it. With no server doing the work there is no per-file cost to recover &mdash; and nothing to ration. There is no daily limit, no hourly limit, no download limit and no account. The practical ceiling is your device&rsquo;s memory, not a counter.",
+    "t:What|Typical free online tools|Convert Files||Tasks|Free allowance of a few tasks a day or an hour, then wait or pay|No counter &mdash; nothing counts your tasks||Downloads|Often capped per day on free plans|Every result downloads, no limit||Where your file goes|Uploaded to a server to be processed|Nowhere &mdash; processed in your browser||Sign-up|Often asked for before the result downloads|Never needed||Removing the limits|Paid subscription|Nothing to remove",
+    "h:Doing the everyday jobs here",
     "ul:<a href=\"/merge-pdf/\">Merge PDF</a> &mdash; combine up to 200 files in the order you choose|<a href=\"/split-pdf/\">Split PDF</a> &mdash; every page as its own file, or page ranges such as 2, 5-7|<a href=\"/compress-pdf/\">Compress PDF</a> &mdash; type the size a portal asks for (100 KB, 200 KB, 1 MB) and get a file under it|<a href=\"/organize-pdf/\">Organise pages</a>, <a href=\"/rotate-pdf/\">Rotate PDF</a> and <a href=\"/delete-pdf-pages/\">Delete pages</a> &mdash; reorder, rotate or remove pages from thumbnails|<a href=\"/sign-pdf/\">Sign PDF</a> &mdash; draw, type or upload a signature and place it on any page|<a href=\"/pdf-to-docx/\">PDF to Word</a>, <a href=\"/pdf-to-jpg/\">PDF to JPG</a>, <a href=\"/docx-to-pdf/\">Word to PDF</a> and <a href=\"/images-to-pdf/\">Images to PDF</a> &mdash; the common conversions in both directions",
-    "h:How to switch, step by step",
+    "h:How it works, step by step",
     "ul:Open the tool you need from the list above &mdash; no account, nothing to install|Choose your file; it is read into your browser&rsquo;s memory, not sent anywhere|Run the job and download the result straight back to your device|Repeat as often as you like &mdash; there is no counter watching",
-    "h:When Smallpdf is still the better choice",
-    "p:Being straight about this saves you a wasted trip. Smallpdf Pro does things Convert Files does not: editing the text already inside a PDF, OCR straight into Word and Excel, and phone and desktop apps. Convert Files also cannot password-protect or unlock a PDF, add watermarks or repair a damaged file. If you need those, a full service is the right tool &mdash; just think about whether that particular document should be uploaded at all.",
-    "p:Limits and prices change, so check Smallpdf&rsquo;s own pricing page for the current ones before you rely on them. For everything else &mdash; the everyday merging, splitting, compressing and converting &mdash; the tools above do it free, with nothing uploaded. The method for checking that yourself is in <a href=\"/guides/is-it-safe/\">Is it safe to convert files online?</a>"
+    "h:When a big online service is still the better choice",
+    "p:Being straight about this saves you a wasted trip. Full online services and desktop editors do things Convert Files does not: editing the text already inside a PDF, OCR straight into Word and Excel, and phone and desktop apps. Convert Files also cannot password-protect or unlock a PDF, add watermarks or repair a damaged file. If you need those, a full service is the right tool &mdash; just think about whether that particular document should be uploaded at all.",
+    "p:Free limits change often, so check any service&rsquo;s own pricing page for the current ones before you rely on them. For everything else &mdash; the everyday merging, splitting, compressing and converting &mdash; the tools above do it free, with no counter and nothing uploaded. The method for checking that yourself is in <a href=\"/guides/is-it-safe/\">Is it safe to convert files online?</a>"
    ],
    "faq": [
     [
-     "What is Smallpdf's free limit?",
-     "Smallpdf's help centre puts the free allowance at up to 2 conversions a day, and its pricing page shows a daily download limit on most free tools. Once the allowance is used up, you wait for it to reset or pay for Pro, which removes the limits."
+     "Why do free PDF tools limit how many tasks I can do each day?",
+     "Because most of them process your file on a server, and servers cost money per file. A daily or hourly allowance — a couple of tasks a day on some popular tools, a few an hour on others — keeps the free tier affordable for the service. Paid plans remove the cap."
     ],
     [
      "Is Convert Files really unlimited and free?",
@@ -1936,41 +1936,41 @@
      "No. The page loads the tool, your file is read into the browser's memory on your own device, and the result is saved back to your device. You can check this in your browser's Network tab while you convert, or load the page and convert with your wi-fi switched off."
     ],
     [
-     "Can I edit the text inside a PDF here, like Smallpdf Pro?",
-     "No — that is an honest gap. Convert Files merges, splits, compresses, rotates, signs and converts PDFs, but it does not rewrite the text inside one. For that you need a PDF editor such as Smallpdf Pro or a desktop editor."
+     "Can I edit the text inside a PDF here?",
+     "No — that is an honest gap. Convert Files merges, splits, compresses, rotates, signs and converts PDFs, but it does not rewrite the text inside one. For that you need a PDF editor or a desktop program."
     ]
    ]
   },
   {
-   "slug": "smallpdf-alternative-hindi",
+   "slug": "pdf-tools-no-daily-limit-hindi",
    "lang": "hi",
    "cat": "PDF",
    "fam": "doc",
-   "title": "Smallpdf का फ्री विकल्प: बिना रोज़ की टास्क सीमा और बिना अपलोड के PDF टूल",
-   "seo_title": "Smallpdf का विकल्प — फ्री PDF टूल, कोई daily limit नहीं, कोई अपलोड नहीं",
-   "teaser": "Smallpdf का फ्री प्लान दिन में कुछ ही टास्क के बाद रुक जाता है। यहां एक ब्राउज़र-आधारित विकल्प है जो कुछ गिनता ही नहीं: PDF मर्ज, स्प्लिट, कंप्रेस और कन्वर्ट — फ्री, बिना साइन-अप, और आपकी फाइल कभी अपलोड नहीं होती।",
-   "alt": "smallpdf-alternative",
+   "title": "बिना रोज़ की सीमा के फ्री PDF टूल: मर्ज, स्प्लिट, कंप्रेस और कन्वर्ट — जितनी बार चाहें",
+   "seo_title": "बिना daily limit के फ्री PDF टूल — न साइन-अप, न अपलोड",
+   "teaser": "कई मशहूर ऑनलाइन PDF टूल फ्री उपयोगकर्ताओं को दिन में कुछ ही टास्क करने देते हैं, फिर काम के बीच में रोक देते हैं। यहां वही रोज़ के काम हैं — मर्ज, स्प्लिट, कंप्रेस, कन्वर्ट — बिना रोज़ के काउंटर, बिना साइन-अप, और आपकी फाइल कभी अपलोड नहीं होती।",
+   "alt": "pdf-tools-no-daily-limit",
    "tryTool": "merge-pdf",
    "tryLabel": "आज़मा कर देखें: दो PDF जोड़िए — फ्री, आपके ब्राउज़र में, कुछ भी अपलोड नहीं होता।",
    "body": [
-    "p:Smallpdf वेब पर सबसे जाने-पहचाने PDF टूलबॉक्स में से एक है, और एक-दो फाइल के लिए यह अच्छा काम करता है। ज़्यादातर लोग विकल्प तब खोजते हैं जब एक ही काम में तीन काम एक साथ आ जाएं — इसे कंप्रेस करो, उसे मर्ज करो, तीसरे को कन्वर्ट करो — और फ्री प्लान का रोज़ वाला काउंटर दूसरे काम के बीच में ही खत्म हो जाए।",
-    "h:Smallpdf का फ्री प्लान असल में क्या देता है",
-    "p:Smallpdf के अपने pricing page पर ज़्यादातर फ्री टूल के साथ रोज़ की डाउनलोड सीमा दिखती है, और उसका help centre फ्री सीमा दिन में 2 कन्वर्ज़न तक बताता है। ये खत्म हो जाएं तो या तो काउंटर reset होने का इंतज़ार कीजिए, या Pro का पैसा दीजिए। आपकी फाइलें प्रोसेस होने के लिए Smallpdf के सर्वर पर अपलोड भी होती हैं — लगभग हर बड़ी PDF सर्विस ऐसे ही काम करती है।",
-    "h:असली अंतर दो ही हैं",
-    "p:Convert Files ये दोनों चीज़ें बदल देता है। यहां कोई आपके टास्क नहीं गिनता, क्योंकि काम कोई सर्वर कर ही नहीं रहा, इसलिए हर फाइल का कोई खर्च वसूलना ही नहीं है: टूल आपके ब्राउज़र में, आपके डिवाइस पर चलते हैं, और फाइल उससे बाहर जाती ही नहीं। न रोज़ की सीमा, न घंटे की, न डाउनलोड की, और न कोई अकाउंट — असली सीमा सिर्फ़ आपके डिवाइस की मेमोरी है, कोई काउंटर नहीं।",
-    "t:क्या|Smallpdf (फ्री प्लान)|Convert Files||दिन के टास्क|फ्री प्लान पर दिन में 2 कन्वर्ज़न तक|कोई काउंटर नहीं — कोई आपके टास्क नहीं गिनता||डाउनलोड|ज़्यादातर टूल पर रोज़ की डाउनलोड सीमा|हर नतीजा डाउनलोड करें, कोई सीमा नहीं||आपकी फाइल कहां जाती है|Smallpdf के सर्वर पर अपलोड होती है|कहीं नहीं — आपके ब्राउज़र में ही प्रोसेस होती है||साइन-अप|बेसिक टूल के लिए ज़रूरी नहीं|कभी ज़रूरी नहीं||सीमा हटानी हो तो|Pro सब्सक्रिप्शन|हटाने को कुछ है ही नहीं",
+    "p:वह पल आप पहचानते हैं। किसी फॉर्म के लिए तीन काम एक साथ चाहिए — इसे कंप्रेस करो, उसे मर्ज करो, तीसरे को कन्वर्ट करो — और दूसरे काम के बीच में ही फ्री टूल रुककर कहता है: कल तक इंतज़ार कीजिए, या पैसे दीजिए। रोज़ की टास्क सीमा ऑनलाइन PDF टूल की सबसे आम दीवार है, और यह ठीक उसी समय आती है जब काम आधा हो चुका होता है।",
+    "h:फ्री PDF टूल आपके टास्क क्यों गिनते हैं",
+    "p:कारण हिसाब-किताब है, बुराई नहीं। आम ऑनलाइन कन्वर्टर आपकी फाइल अपने सर्वर पर अपलोड करता है, वहीं काम करता है और नतीजा डाउनलोड के लिए रखता है — और सर्वर, bandwidth और storage का खर्च हर फाइल पर आता है। अगर फ्री प्लान सबको बिना सीमा काम करने दे, तो उसे चलाना महंगा पड़ेगा, इसलिए ज़्यादातर सर्विसें राशन करती हैं: कुछ मशहूर टूल दिन में सिर्फ़ दो-चार फ्री टास्क देते हैं, कुछ हर घंटे कुछ टास्क, और डाउनलोड पर भी अक्सर ऐसी ही सीमा होती है। काउंटर ही वह तरीका है जिससे फ्री सेवा अपना खर्च निकालती है।",
+    "h:जब कोई सर्वर ही न हो, तो क्या बदलता है",
+    "p:Convert Files काम आपके ब्राउज़र में करता है। टूल एक वेब पेज की तरह लोड होता है, आपकी फाइल आपके अपने डिवाइस पर ब्राउज़र की मेमोरी में पढ़ी जाती है, और नतीजा सीधे वहीं सेव हो जाता है। जब काम कोई सर्वर कर ही नहीं रहा, तो हर फाइल का कोई खर्च वसूलना ही नहीं है — और राशन करने को कुछ है ही नहीं। न रोज़ की सीमा, न घंटे की, न डाउनलोड की, और न कोई अकाउंट। असली सीमा सिर्फ़ आपके डिवाइस की मेमोरी है, कोई काउंटर नहीं।",
+    "t:क्या|आम फ्री ऑनलाइन टूल|Convert Files||टास्क|दिन या घंटे में कुछ फ्री टास्क, फिर इंतज़ार या भुगतान|कोई काउंटर नहीं — कोई आपके टास्क नहीं गिनता||डाउनलोड|फ्री प्लान पर अक्सर रोज़ की सीमा|हर नतीजा डाउनलोड करें, कोई सीमा नहीं||आपकी फाइल कहां जाती है|प्रोसेस होने के लिए सर्वर पर अपलोड होती है|कहीं नहीं — आपके ब्राउज़र में ही प्रोसेस होती है||साइन-अप|अक्सर नतीजा डाउनलोड करने से पहले मांगा जाता है|कभी ज़रूरी नहीं||सीमा हटानी हो तो|सशुल्क सब्सक्रिप्शन|हटाने को कुछ है ही नहीं",
     "h:वही काम यहां कैसे करें",
     "ul:<a href=\"/merge-pdf/\">PDF मर्ज करें</a> — 200 तक फाइलें, आपके चुने क्रम में जोड़ें|<a href=\"/split-pdf/\">PDF स्प्लिट करें</a> — हर पन्ना अलग फाइल, या 2, 5-7 जैसी पेज रेंज|<a href=\"/compress-pdf/\">PDF कंप्रेस करें</a> — पोर्टल जो साइज़ मांगे (100 KB, 200 KB, 1 MB) वही लिखें और उससे छोटी फाइल पाएं|<a href=\"/organize-pdf/\">पन्ने व्यवस्थित करें</a>, <a href=\"/rotate-pdf/\">PDF घुमाएं</a> और <a href=\"/delete-pdf-pages/\">पन्ने हटाएं</a> — थंबनेल देखकर क्रम बदलें, घुमाएं या हटाएं|<a href=\"/sign-pdf/\">PDF साइन करें</a> — हस्ताक्षर बनाएं, टाइप करें या अपलोड करें, और किसी भी पन्ने पर लगाएं|<a href=\"/pdf-to-docx/\">PDF से Word</a>, <a href=\"/pdf-to-jpg/\">PDF से JPG</a>, <a href=\"/docx-to-pdf/\">Word से PDF</a> और <a href=\"/images-to-pdf/\">तस्वीरों से PDF</a> — आम कन्वर्ज़न, दोनों दिशाओं में",
     "h:कदम-दर-कदम",
     "ul:ऊपर की सूची से जो टूल चाहिए, वह खोलिए — न अकाउंट, न कुछ install|अपनी फाइल चुनिए; वह आपके ब्राउज़र की मेमोरी में पढ़ी जाती है, कहीं भेजी नहीं जाती|काम चलाइए और नतीजा सीधे अपने डिवाइस पर डाउनलोड कीजिए|जितनी बार चाहें दोहराइए — कोई काउंटर नहीं देख रहा",
-    "h:कब Smallpdf फिर भी बेहतर है",
-    "p:यह साफ़ कहना आपका एक बेकार चक्कर बचाता है। Smallpdf Pro कुछ काम करता है जो Convert Files नहीं करता: PDF के अंदर पहले से लिखे टेक्स्ट को बदलना, सीधे Word और Excel में OCR, और फोन व डेस्कटॉप ऐप। Convert Files PDF पर पासवर्ड भी नहीं लगा सकता, न खोल सकता है, न watermark डाल सकता है, न खराब फाइल ठीक कर सकता है। अगर आपको ये चाहिए, तो पूरी सर्विस ही सही टूल है — बस इतना सोच लीजिए कि वह दस्तावेज़ अपलोड करना चाहिए भी या नहीं।",
-    "p:सीमाएं और कीमतें बदलती रहती हैं, इसलिए भरोसा करने से पहले Smallpdf के अपने pricing page पर ताज़ा जानकारी देख लीजिए। बाकी रोज़ के काम — मर्ज, स्प्लिट, कंप्रेस और कन्वर्ट — ऊपर के टूल फ्री में करते हैं, बिना कुछ अपलोड किए। खुद जांचने का तरीका यहां है — <a href=\"/hi/guides/is-it-safe-hindi/\">क्या ऑनलाइन फाइल बदलना सुरक्षित है?</a>"
+    "h:कब कोई बड़ी ऑनलाइन सर्विस फिर भी बेहतर है",
+    "p:यह साफ़ कहना आपका एक बेकार चक्कर बचाता है। पूरी ऑनलाइन सर्विसें और डेस्कटॉप editor कुछ काम करते हैं जो Convert Files नहीं करता: PDF के अंदर पहले से लिखे टेक्स्ट को बदलना, सीधे Word और Excel में OCR, और फोन व डेस्कटॉप ऐप। Convert Files PDF पर पासवर्ड भी नहीं लगा सकता, न खोल सकता है, न watermark डाल सकता है, न खराब फाइल ठीक कर सकता है। अगर आपको ये चाहिए, तो पूरी सर्विस ही सही टूल है — बस इतना सोच लीजिए कि वह दस्तावेज़ अपलोड करना चाहिए भी या नहीं।",
+    "p:फ्री सीमाएं अक्सर बदलती रहती हैं, इसलिए भरोसा करने से पहले किसी भी सर्विस के अपने pricing page पर ताज़ा जानकारी देख लीजिए। बाकी रोज़ के काम — मर्ज, स्प्लिट, कंप्रेस और कन्वर्ट — ऊपर के टूल फ्री में करते हैं, बिना काउंटर और बिना कुछ अपलोड किए। खुद जांचने का तरीका यहां है — <a href=\"/hi/guides/is-it-safe-hindi/\">क्या ऑनलाइन फाइल बदलना सुरक्षित है?</a>"
    ],
    "faq": [
     [
-     "Smallpdf की फ्री सीमा क्या है?",
-     "Smallpdf का help centre फ्री सीमा दिन में 2 कन्वर्ज़न तक बताता है, और उसके pricing page पर ज़्यादातर फ्री टूल के साथ रोज़ की डाउनलोड सीमा दिखती है। सीमा खत्म हो जाए तो या reset का इंतज़ार कीजिए, या Pro लीजिए, जो सारी सीमाएं हटा देता है।"
+     "फ्री PDF टूल हर दिन मेरे टास्क की सीमा क्यों लगाते हैं?",
+     "क्योंकि ज़्यादातर टूल आपकी फाइल सर्वर पर प्रोसेस करते हैं, और सर्वर का खर्च हर फाइल पर आता है। रोज़ या घंटे की सीमा — कुछ मशहूर टूल पर दिन में दो-चार टास्क, कुछ पर हर घंटे कुछ टास्क — फ्री सेवा को चलाने लायक रखती है। सशुल्क प्लान यह सीमा हटा देते हैं।"
     ],
     [
      "क्या Convert Files सच में बिना सीमा के फ्री है?",
@@ -1981,118 +1981,122 @@
      "नहीं। पेज टूल लोड करता है, आपकी फाइल आपके अपने डिवाइस पर ब्राउज़र की मेमोरी में पढ़ी जाती है, और नतीजा आपके डिवाइस पर ही सेव होता है। आप इसे कन्वर्ट करते समय ब्राउज़र के Network tab में देखकर जांच सकते हैं, या पेज लोड करके wi-fi बंद करके भी कन्वर्ट कर सकते हैं।"
     ],
     [
-     "क्या यहां Smallpdf Pro की तरह PDF के अंदर का टेक्स्ट बदला जा सकता है?",
-     "नहीं — यह एक ईमानदार कमी है। Convert Files PDF को मर्ज, स्प्लिट, कंप्रेस, रोटेट, साइन और कन्वर्ट करता है, लेकिन उसके अंदर लिखा टेक्स्ट दोबारा नहीं लिखता। उसके लिए आपको Smallpdf Pro जैसा PDF editor या डेस्कटॉप editor चाहिए।"
+     "क्या यहां PDF के अंदर का टेक्स्ट बदला जा सकता है?",
+     "नहीं — यह एक ईमानदार कमी है। Convert Files PDF को मर्ज, स्प्लिट, कंप्रेस, रोटेट, साइन और कन्वर्ट करता है, लेकिन उसके अंदर लिखा टेक्स्ट दोबारा नहीं लिखता। उसके लिए आपको कोई PDF editor या डेस्कटॉप प्रोग्राम चाहिए।"
     ]
    ]
   },
   {
-   "slug": "sejda-alternative",
+   "slug": "pdf-tools-without-signup",
    "cat": "documents",
    "fam": "doc",
-   "title": "Sejda alternative: PDF tools with no 3-tasks-per-hour cap and no uploads",
-   "teaser": "Sejda's free plan allows 3 tasks an hour, then makes you wait. Here is a browser-based alternative with no hourly cap, no sign-up and no uploads — plus an honest note on the one job Sejda still does better.",
-   "alt": "sejda-alternative-hindi",
-   "seo_title": "Sejda alternative — free PDF tools, no hourly cap, no upload",
+   "title": "Convert PDF files without an account or sign-up: no registration, no email, no upload",
+   "teaser": "On many PDF sites the download button sits behind a registration wall: email, password, a verification link, sometimes a 'free trial' that wants your card. Here the same jobs need none of that — open the tool, pick your file, download the result. Nothing is uploaded either.",
+   "alt": "pdf-tools-without-signup-hindi",
+   "seo_title": "PDF tools without sign-up — no account, no email, no upload",
    "tryTool": "merge-pdf",
    "tryLabel": "Try it: merge two PDFs — free, in your browser, nothing uploaded.",
    "body": [
-    "p:Sejda is a clean, capable PDF toolbox, and it is unusually honest about its limits: they are printed before you start. The wall arrives on the fourth job. Sejda&rsquo;s free plan counts tasks by the hour, so a piece of work that needs several steps in a row &mdash; merge the pages, compress the result, convert a copy &mdash; stops halfway and waits for the clock.",
-    "h:What Sejda&rsquo;s free plan actually allows",
-    "p:On its own pages Sejda states the free terms plainly: 3 tasks per hour, documents up to 200 pages or 50 MB, and files uploaded to its servers and deleted after 2 hours. Three tasks is plenty for one signature or one split. It runs out quickly when the jobs are small but chained together, because the counter treats each step as a separate task.",
-    "h:What changes here",
-    "p:Convert Files has no counter at all &mdash; not per hour, not per day. The tools run in your browser, on your device, so there is no server bill for anyone to recover by rationing your tasks. Your file is never uploaded either, which removes the other half of Sejda&rsquo;s arrangement: there is no copy sitting on a server waiting to be deleted after 2 hours, because there is no copy. Once a tool page has loaded, it even works with the connection switched off.",
-    "t:What|Sejda (free plan)|Convert Files||Tasks|3 per hour, then you wait|No hourly or daily cap||File limits|Up to 200 pages or 50 MB per file|Set by your device&rsquo;s memory, not a fixed cap||Where your file goes|Uploaded; deleted after 2 hours|Never uploaded &mdash; processed in your browser||Editing text in a PDF|Yes &mdash; its editor can change existing text|No &mdash; the honest gap (see below)||Sign-up|Not needed|Never needed",
-    "h:Doing the same jobs here",
+    "p:It usually happens at the worst point in the job. You found a tool, chose your file, waited for the conversion &mdash; and then the download asks you to create an account. Email address, password, a verification link in your inbox, and on some sites a &lsquo;free trial&rsquo; that wants card details before it will hand over the file you just made. If all you wanted was one merged PDF, the account is the most expensive part of the job.",
+    "h:Why so many tools want you to register",
+    "p:An account is worth money to a service even when you never pay. It ties your free tasks to one identity, so the daily limit cannot be dodged; it gives the service an email address for upgrade offers; and a registered user is far more likely to drift into a subscription than a passing visitor. None of that is sinister, but none of it is for your benefit either. The file itself, meanwhile, is usually uploaded to the service&rsquo;s servers to be processed.",
+    "h:What &lsquo;no sign-up&rsquo; means here",
+    "p:Convert Files has no accounts at all &mdash; not &lsquo;free account&rsquo;, not &lsquo;sign in with Google&rsquo;, nothing. There is no registration because there is nothing to register for: the tools run in your browser, your file never leaves your device, and the result downloads straight back to it. There is no password to remember, no verification email to wait for, no trial quietly turning into a subscription, and no inbox filling with offers afterwards. The fiftieth visit works exactly like the first.",
+    "t:What|Tools with registration|Convert Files||Before you start|Create an account: email, password, verification link|Nothing &mdash; open the tool and begin||Downloading your result|Often behind the account, or a trial that asks for card details|Straight to your device||Your email address|Collected, and used for upgrade offers|Never asked for||Trials and renewals|Free trials can roll into paid subscriptions|No trials, nothing to cancel||Where your file goes|Uploaded to a server to be processed|Never uploaded &mdash; processed in your browser",
+    "h:Doing the everyday jobs here",
     "ul:<a href=\"/merge-pdf/\">Merge PDF</a> &mdash; combine up to 200 files in the order you choose|<a href=\"/split-pdf/\">Split PDF</a> &mdash; every page as its own file, or page ranges such as 2, 5-7|<a href=\"/compress-pdf/\">Compress PDF</a> &mdash; type the size a portal asks for (100 KB, 200 KB, 1 MB) and get a file under it|<a href=\"/organize-pdf/\">Organise pages</a>, <a href=\"/rotate-pdf/\">Rotate PDF</a> and <a href=\"/delete-pdf-pages/\">Delete pages</a> &mdash; reorder, rotate or remove pages from thumbnails|<a href=\"/sign-pdf/\">Sign PDF</a> &mdash; draw, type or upload a signature and place it on any page|<a href=\"/pdf-to-docx/\">PDF to Word</a>, <a href=\"/pdf-to-jpg/\">PDF to JPG</a>, <a href=\"/docx-to-pdf/\">Word to PDF</a> and <a href=\"/images-to-pdf/\">Images to PDF</a> &mdash; the common conversions in both directions",
-    "h:When Sejda is still the better choice",
-    "p:One job, mainly: editing the words already inside a PDF. Sejda&rsquo;s editor can click into existing text and change it, and Convert Files cannot do that at all. Sejda is also a reasonable pick if you want a desktop app that keeps files on your computer. For the everyday jobs &mdash; merging, splitting, compressing, converting, signing &mdash; the tools above do them without a clock running.",
-    "p:Limits change, so check Sejda&rsquo;s own pages for the current ones before you rely on them. And if your document is private, remember the other difference: a file that is never uploaded does not need a deletion promise. How to verify that yourself is in <a href=\"/guides/is-it-safe/\">Is it safe to convert files online?</a>"
+    "h:Step by step",
+    "ul:Open the tool you need from the list above &mdash; no account, nothing to install|Choose your file; it is read into your browser&rsquo;s memory, not sent anywhere|Run the job and download the result straight back to your device|Close the tab &mdash; there is nothing to log out of, and nothing about you or your file stays behind",
+    "h:When an account-based service is still the better choice",
+    "p:An account does buy real things, and it is fair to name them: a cloud library where your documents wait for you on every device, a history of past jobs, sharing links for other people, and team features. Convert Files deliberately keeps none of that &mdash; nothing is stored, so there is nothing to sign in to &mdash; and it also cannot edit the text inside a PDF, password-protect or unlock one, or add watermarks. If you need a document library or those editing jobs, a full service is the right tool.",
+    "p:Registration terms change, so check a service&rsquo;s own pages for the current ones before you sign up anywhere. For the everyday jobs &mdash; merging, splitting, compressing, converting, signing &mdash; the tools above ask for nothing: no account, no email, no upload. How private conversion works under the hood is explained in <a href=\"/guides/convert-without-uploading/\">Convert files without uploading them</a>."
    ],
    "faq": [
     [
-     "What is Sejda's free limit?",
-     "On the web, 3 tasks per hour, with documents up to 200 pages or 50 MB. Files are uploaded to Sejda's servers and deleted after 2 hours. Paid plans remove the hourly cap."
+     "Do I need to create an account to convert a PDF here?",
+     "No. There are no accounts on Convert Files at all. Open a tool, choose your file, run the job and download the result — no registration, no email address, no password, and no verification link to wait for."
     ],
     [
-     "What happens when I run out of free tasks?",
-     "On Sejda, the next task waits until the hour resets. On Convert Files there is no counter to run out of: the tools run in your browser, so you can merge, compress and convert one after another."
+     "Why do other PDF sites make me sign up before I can download?",
+     "An account lets a service enforce its free task limit, collect an email address for upgrade offers, and turn visitors into subscribers. The download is the moment you are most likely to agree, which is why the wall usually appears there and not at the start."
     ],
     [
-     "Can Convert Files edit the text inside a PDF?",
-     "No. That is the one job Sejda genuinely does better — its editor can change existing text in a PDF. Convert Files works on pages and formats: merge, split, compress, rotate, sign and convert."
+     "If there is no account, where does my file go?",
+     "Nowhere. Your file is read into your browser's memory and processed on your own device, and the result is saved back to your device. There is no server copy, and with no account there is no profile holding your files or your details either."
     ],
     [
-     "Does anything get uploaded here?",
-     "No. Your file is read into your browser's memory and processed on your device, and the result is saved back to your device. There is no server copy to delete after 2 hours, because there is no server copy at all."
+     "Can I get a converted file back later, like a job history?",
+     "No — that is the honest trade-off of having no account and no uploads. Nothing you convert is stored anywhere, so download the result and keep your own copy. If you need a stored library of documents across devices, an account-based service does that and we do not."
     ]
    ]
   },
   {
-   "slug": "sejda-alternative-hindi",
+   "slug": "pdf-tools-without-signup-hindi",
    "lang": "hi",
    "cat": "PDF",
    "fam": "doc",
-   "title": "Sejda का फ्री विकल्प: बिना 3-टास्क-प्रति-घंटा सीमा और बिना अपलोड के PDF टूल",
-   "seo_title": "Sejda का विकल्प — फ्री PDF टूल, कोई hourly cap नहीं, कोई अपलोड नहीं",
-   "teaser": "Sejda का फ्री प्लान घंटे में 3 टास्क देता है, फिर इंतज़ार कराता है। यहां एक ब्राउज़र-आधारित विकल्प है जिसमें न घंटे की सीमा है, न साइन-अप, न अपलोड — और एक ईमानदार नोट उस एक काम पर भी, जो Sejda अब भी बेहतर करता है।",
-   "alt": "sejda-alternative",
+   "title": "बिना अकाउंट और साइन-अप के PDF बदलें: न रजिस्ट्रेशन, न ईमेल, न अपलोड",
+   "seo_title": "बिना साइन-अप के PDF टूल — न अकाउंट, न ईमेल, न अपलोड",
+   "teaser": "कई PDF साइटों पर डाउनलोड बटन रजिस्ट्रेशन की दीवार के पीछे होता है: ईमेल, पासवर्ड, पुष्टि वाला link, कभी-कभी कार्ड मांगने वाला 'फ्री trial'। यहां वही काम इन सबके बिना होता है — टूल खोलिए, फाइल चुनिए, नतीजा डाउनलोड कीजिए। कुछ अपलोड भी नहीं होता।",
+   "alt": "pdf-tools-without-signup",
    "tryTool": "merge-pdf",
    "tryLabel": "आज़मा कर देखें: दो PDF जोड़िए — फ्री, आपके ब्राउज़र में, कुछ भी अपलोड नहीं होता।",
    "body": [
-    "p:Sejda एक साफ़-सुथरा, काबिल PDF टूलबॉक्स है, और अपनी सीमाओं के बारे में असामान्य रूप से ईमानदार भी: वे शुरू करने से पहले ही लिखी होती हैं। दीवार चौथे काम पर आती है। Sejda का फ्री प्लान टास्क घंटे के हिसाब से गिनता है, इसलिए जिस काम में कई कदम एक साथ चाहिए — पन्ने मर्ज करो, नतीजा कंप्रेस करो, एक कॉपी कन्वर्ट करो — वह आधे में रुककर घड़ी का इंतज़ार करता है।",
-    "h:Sejda का फ्री प्लान असल में क्या देता है",
-    "p:Sejda अपने पेजों पर फ्री शर्तें साफ़ लिखता है: घंटे में 3 टास्क, 200 पन्नों या 50 MB तक के दस्तावेज़, और फाइलें उसके सर्वर पर अपलोड होकर 2 घंटे बाद हटा दी जाती हैं। एक साइन या एक स्प्लिट के लिए 3 टास्क काफी हैं। लेकिन जब काम छोटे-छोटे और एक-दूसरे से जुड़े हों, तो काउंटर हर कदम को अलग टास्क गिनता है और सीमा जल्दी खत्म हो जाती है।",
-    "h:यहां क्या बदलता है",
-    "p:Convert Files में कोई काउंटर है ही नहीं — न घंटे का, न दिन का। टूल आपके ब्राउज़र में, आपके डिवाइस पर चलते हैं, इसलिए किसी सर्वर का खर्च वसूलने के लिए आपके टास्क राशन करने की ज़रूरत ही नहीं। आपकी फाइल अपलोड भी कभी नहीं होती, जिससे Sejda वाली व्यवस्था का दूसरा हिस्सा भी खत्म हो जाता है: सर्वर पर पड़ी कोई कॉपी 2 घंटे बाद हटने का इंतज़ार नहीं करती, क्योंकि कोई कॉपी बनती ही नहीं। टूल का पेज एक बार लोड हो जाए, तो कनेक्शन बंद करके भी काम चलता है।",
-    "t:क्या|Sejda (फ्री प्लान)|Convert Files||टास्क|घंटे में 3, फिर इंतज़ार|न घंटे की सीमा, न दिन की||फाइल सीमा|हर फाइल 200 पन्ने या 50 MB तक|आपके डिवाइस की मेमोरी तय करती है, कोई तय cap नहीं||आपकी फाइल कहां जाती है|अपलोड होती है; 2 घंटे बाद हटाई जाती है|कभी अपलोड नहीं — आपके ब्राउज़र में ही प्रोसेस होती है||PDF में टेक्स्ट बदलना|हां — उसका editor पहले से लिखा टेक्स्ट बदल सकता है|नहीं — ईमानदार कमी (नीचे देखिए)||साइन-अप|ज़रूरी नहीं|कभी ज़रूरी नहीं",
+    "p:यह आमतौर पर काम के सबसे बुरे मोड़ पर होता है। आपने टूल खोजा, फाइल चुनी, कन्वर्ज़न का इंतज़ार किया — और फिर डाउनलोड कहता है: अकाउंट बनाइए। ईमेल पता, पासवर्ड, inbox में पुष्टि वाला link, और कुछ साइटों पर 'फ्री trial' जो आपकी बनाई फाइल देने से पहले कार्ड की जानकारी मांगता है। अगर आपको सिर्फ़ एक मर्ज की हुई PDF चाहिए थी, तो अकाउंट ही उस काम का सबसे महंगा हिस्सा बन जाता है।",
+    "h:इतने सारे टूल रजिस्ट्रेशन क्यों मांगते हैं",
+    "p:अकाउंट सर्विस के लिए कीमती होता है, भले आप कभी पैसा न दें। यह आपके फ्री टास्क को एक पहचान से बांध देता है, ताकि रोज़ की सीमा टाली न जा सके; सर्विस को upgrade के प्रस्ताव भेजने के लिए आपका ईमेल मिल जाता है; और रजिस्टर्ड उपयोगकर्ता के सब्सक्रिप्शन तक पहुंचने की संभावना गुज़रने वाले आगंतुक से कहीं ज़्यादा होती है। इसमें कुछ भी गुप्त नहीं है, लेकिन इसमें से कुछ भी आपके फायदे के लिए नहीं है। और इस बीच, आपकी फाइल आमतौर पर प्रोसेस होने के लिए सर्विस के सर्वर पर अपलोड होती है।",
+    "h:यहां 'साइन-अप नहीं' का मतलब क्या है",
+    "p:Convert Files पर अकाउंट है ही नहीं — न 'फ्री अकाउंट', न 'Google से साइन इन', कुछ नहीं। रजिस्ट्रेशन इसलिए नहीं है, क्योंकि रजिस्टर करने को कुछ है ही नहीं: टूल आपके ब्राउज़र में चलते हैं, आपकी फाइल आपके डिवाइस से बाहर जाती ही नहीं, और नतीजा सीधे वहीं डाउनलोड हो जाता है। न याद रखने को पासवर्ड, न इंतज़ार करने को पुष्टि वाला ईमेल, न चुपके से सब्सक्रिप्शन बन जाने वाला trial, और न बाद में प्रस्तावों से भरता inbox। पचासवां उपयोग ठीक पहले जैसा ही होता है।",
+    "t:क्या|रजिस्ट्रेशन मांगने वाले टूल|Convert Files||शुरू करने से पहले|अकाउंट बनाइए: ईमेल, पासवर्ड, पुष्टि link|कुछ नहीं — टूल खोलिए और शुरू कीजिए||नतीजा डाउनलोड करना|अक्सर अकाउंट के पीछे, या कार्ड मांगने वाले trial के बाद|सीधे आपके डिवाइस पर||आपका ईमेल पता|लिया जाता है, upgrade प्रस्तावों के लिए इस्तेमाल होता है|कभी मांगा ही नहीं जाता||Trial और renewal|फ्री trial सशुल्क सब्सक्रिप्शन में बदल सकता है|न trial, न रद्द करने को कुछ||आपकी फाइल कहां जाती है|प्रोसेस होने के लिए सर्वर पर अपलोड होती है|कभी अपलोड नहीं होती — आपके ब्राउज़र में प्रोसेस होती है",
     "h:वही काम यहां कैसे करें",
     "ul:<a href=\"/merge-pdf/\">PDF मर्ज करें</a> — 200 तक फाइलें, आपके चुने क्रम में जोड़ें|<a href=\"/split-pdf/\">PDF स्प्लिट करें</a> — हर पन्ना अलग फाइल, या 2, 5-7 जैसी पेज रेंज|<a href=\"/compress-pdf/\">PDF कंप्रेस करें</a> — पोर्टल जो साइज़ मांगे (100 KB, 200 KB, 1 MB) वही लिखें और उससे छोटी फाइल पाएं|<a href=\"/organize-pdf/\">पन्ने व्यवस्थित करें</a>, <a href=\"/rotate-pdf/\">PDF घुमाएं</a> और <a href=\"/delete-pdf-pages/\">पन्ने हटाएं</a> — थंबनेल देखकर क्रम बदलें, घुमाएं या हटाएं|<a href=\"/sign-pdf/\">PDF साइन करें</a> — हस्ताक्षर बनाएं, टाइप करें या अपलोड करें, और किसी भी पन्ने पर लगाएं|<a href=\"/pdf-to-docx/\">PDF से Word</a>, <a href=\"/pdf-to-jpg/\">PDF से JPG</a>, <a href=\"/docx-to-pdf/\">Word से PDF</a> और <a href=\"/images-to-pdf/\">तस्वीरों से PDF</a> — आम कन्वर्ज़न, दोनों दिशाओं में",
-    "h:कब Sejda फिर भी बेहतर है",
-    "p:मुख्य रूप से एक काम: PDF के अंदर पहले से लिखे शब्दों को बदलना। Sejda का editor मौजूदा टेक्स्ट में क्लिक करके उसे बदल सकता है, और Convert Files यह बिल्कुल नहीं कर सकता। अगर आपको ऐसा डेस्कटॉप ऐप चाहिए जो फाइलें आपके कंप्यूटर पर ही रखे, तो भी Sejda ठीक चुनाव है। रोज़ के कामों — मर्ज, स्प्लिट, कंप्रेस, कन्वर्ट, साइन — के लिए ऊपर के टूल बिना घड़ी चले वही काम करते हैं।",
-    "p:सीमाएं बदलती रहती हैं, इसलिए भरोसा करने से पहले Sejda के अपने पेजों पर ताज़ा जानकारी देख लीजिए। और अगर दस्तावेज़ निजी है, तो दूसरा अंतर याद रखिए: जो फाइल कभी अपलोड ही न हो, उसे हटाने के वादे की ज़रूरत नहीं पड़ती। खुद जांचने का तरीका यहां है — <a href=\"/hi/guides/is-it-safe-hindi/\">क्या ऑनलाइन फाइल बदलना सुरक्षित है?</a>"
+    "h:कदम-दर-कदम",
+    "ul:ऊपर की सूची से जो टूल चाहिए, वह खोलिए — न अकाउंट, न कुछ install|अपनी फाइल चुनिए; वह आपके ब्राउज़र की मेमोरी में पढ़ी जाती है, कहीं भेजी नहीं जाती|काम चलाइए और नतीजा सीधे अपने डिवाइस पर डाउनलोड कीजिए|Tab बंद कर दीजिए — न log out करने को कुछ है, न आपकी या आपकी फाइल की कोई चीज़ पीछे रहती है",
+    "h:कब अकाउंट वाली सर्विस फिर भी बेहतर है",
+    "p:अकाउंट असली चीज़ें भी खरीदता है, और उन्हें नाम लेना ठीक है: एक cloud library जहां आपके दस्तावेज़ हर डिवाइस पर आपका इंतज़ार करते हैं, पुराने कामों का इतिहास, दूसरों के लिए sharing link, और team सुविधाएं। Convert Files जानबूझकर इनमें से कुछ नहीं रखता — कुछ संग्रहीत ही नहीं होता, इसलिए साइन इन करने को कुछ है ही नहीं — और यह PDF के अंदर का टेक्स्ट भी नहीं बदल सकता, न पासवर्ड लगा या खोल सकता है, न watermark डाल सकता है। अगर आपको दस्तावेज़ों की library या वे editing वाले काम चाहिए, तो पूरी सर्विस ही सही टूल है।",
+    "p:रजिस्ट्रेशन की शर्तें बदलती रहती हैं, इसलिए कहीं भी साइन-अप करने से पहले उस सर्विस के अपने पेज पर ताज़ा जानकारी देख लीजिए। रोज़ के कामों — मर्ज, स्प्लिट, कंप्रेस, कन्वर्ट, साइन — के लिए ऊपर के टूल कुछ नहीं मांगते: न अकाउंट, न ईमेल, न अपलोड। प्राइवेट कन्वर्ज़न अंदर से कैसे काम करता है, यह यहां समझाया गया है — <a href=\"/hi/guides/convert-without-uploading-hindi/\">बिना अपलोड किए फाइलें बदलें</a>"
    ],
    "faq": [
     [
-     "Sejda की फ्री सीमा क्या है?",
-     "वेब पर घंटे में 3 टास्क, और दस्तावेज़ 200 पन्नों या 50 MB तक। फाइलें Sejda के सर्वर पर अपलोड होती हैं और 2 घंटे बाद हटा दी जाती हैं। पेड प्लान घंटे वाली सीमा हटा देते हैं।"
+     "क्या यहां PDF बदलने के लिए अकाउंट बनाना पड़ेगा?",
+     "नहीं। Convert Files पर अकाउंट है ही नहीं। टूल खोलिए, फाइल चुनिए, काम चलाइए और नतीजा डाउनलोड कीजिए — न रजिस्ट्रेशन, न ईमेल पता, न पासवर्ड, और न इंतज़ार करने को पुष्टि link।"
     ],
     [
-     "फ्री टास्क खत्म हो जाएं तो क्या होता है?",
-     "Sejda पर अगला टास्क घंटे के reset होने तक रुकता है। Convert Files में खत्म होने वाला कोई काउंटर ही नहीं है: टूल आपके ब्राउज़र में चलते हैं, इसलिए आप एक के बाद एक मर्ज, कंप्रेस और कन्वर्ट कर सकते हैं।"
+     "दूसरी PDF साइटें डाउनलोड से पहले साइन-अप क्यों मांगती हैं?",
+     "अकाउंट से सर्विस अपनी फ्री टास्क सीमा लागू कर पाती है, upgrade प्रस्तावों के लिए ईमेल पता इकट्ठा करती है, और आगंतुकों को सब्सक्राइबर बनाती है। डाउनलोड ही वह पल है जब आप सबसे आसानी से मान जाते हैं, इसलिए दीवार आमतौर पर वहीं आती है, शुरुआत में नहीं।"
     ],
     [
-     "क्या Convert Files PDF के अंदर का टेक्स्ट बदल सकता है?",
-     "नहीं। यही वह एक काम है जो Sejda सच में बेहतर करता है — उसका editor PDF के मौजूदा टेक्स्ट को बदल सकता है। Convert Files पन्नों और फॉर्मेट पर काम करता है: मर्ज, स्प्लिट, कंप्रेस, रोटेट, साइन और कन्वर्ट।"
+     "अगर अकाउंट नहीं है, तो मेरी फाइल कहां जाती है?",
+     "कहीं नहीं। आपकी फाइल आपके ब्राउज़र की मेमोरी में पढ़ी जाती है और आपके अपने डिवाइस पर प्रोसेस होती है, और नतीजा आपके डिवाइस पर ही सेव होता है। न सर्वर पर कोई कॉपी है, और अकाउंट न होने से आपकी फाइलें या जानकारी रखने वाली कोई profile भी नहीं है।"
     ],
     [
-     "क्या यहां कुछ अपलोड होता है?",
-     "नहीं। आपकी फाइल आपके ब्राउज़र की मेमोरी में पढ़ी जाती है और आपके डिवाइस पर ही प्रोसेस होती है, और नतीजा आपके डिवाइस पर ही सेव होता है। 2 घंटे बाद हटाने वाली कोई सर्वर-कॉपी है ही नहीं, क्योंकि कोई सर्वर-कॉपी बनती ही नहीं।"
+     "क्या बदली हुई फाइल बाद में वापस मिल सकती है, जैसे कामों का इतिहास?",
+     "नहीं — अकाउंट और अपलोड न होने की यही ईमानदार कीमत है। आप जो बदलते हैं वह कहीं संग्रहीत नहीं होता, इसलिए नतीजा डाउनलोड करके अपनी कॉपी अपने पास रखिए। अगर आपको डिवाइसों के बीच दस्तावेज़ों की संग्रहीत library चाहिए, तो अकाउंट वाली सर्विस वह देती है, हम नहीं।"
     ]
    ]
   },
   {
-   "slug": "camscanner-alternative",
+   "slug": "scan-documents-without-app",
    "cat": "documents",
    "fam": "doc",
-   "title": "CamScanner alternative: scan documents to PDF in your browser — no app, no account, no watermark",
-   "teaser": "CamScanner means installing an app, and its free version stamps a watermark on your scans. Here is how to scan a page to a clean PDF from your phone's browser instead — no install, no account, nothing uploaded.",
-   "alt": "camscanner-alternative-hindi",
-   "seo_title": "CamScanner alternative — scan to PDF free, no app or watermark",
+   "title": "Scan documents online without any app: turn a photo into a clean PDF in your browser",
+   "teaser": "Scanning apps take storage space, push an account for syncing, and stamp their name on free scans. Your phone's browser can do the same job: photograph a page, straighten it, and download a clean PDF — nothing installed, nothing uploaded.",
+   "alt": "scan-documents-without-app-hindi",
+   "seo_title": "Scan documents online without an app — free, no account, no watermark",
    "tryTool": "scan-document",
    "tryLabel": "Try it: scan a page — free, in your browser, nothing uploaded.",
    "body": [
-    "p:CamScanner turned the phone into a scanner, and it scans well. The friction is everything around the scan: an app to install, an account if you want your scans on more than one device, adverts in the free version, and a &lsquo;Scanned by CamScanner&rsquo; mark stamped on what you export. If you scan a page now and then &mdash; a form, a certificate, a signed agreement &mdash; most of that machinery is more than the job needs.",
-    "h:What the free CamScanner app actually involves",
-    "p:CamScanner is an app first: you install it from the Play Store or App Store before you can scan anything. Its own store listing describes the free version as ad-supported, with scanned documents generated with a watermark; removing the watermark and the ads is part of its Premium subscription. Syncing scans between your phone and a computer means signing up for an account, and synced scans are stored on CamScanner&rsquo;s servers.",
+    "p:The phone became a scanner through apps, and they scan well. The friction is everything around the scan: an app to install before you can do anything, adverts in the free version, an account if you want your scans on more than one device, and a &lsquo;scanned by&rsquo; watermark stamped on what free users export. If you scan a page now and then &mdash; a form, a certificate, a signed agreement &mdash; most of that machinery is more than the job needs.",
+    "h:What a typical scanning app asks of you",
+    "p:First, the install: a scanning app has to be downloaded and given storage and camera permissions before the first page. Free versions are commonly ad-supported, and the app&rsquo;s own store listing will usually say that free exports carry a watermark, with removing it &mdash; and the ads &mdash; reserved for the paid subscription. Syncing scans between your phone and a computer means an account, and synced scans are stored on the app maker&rsquo;s servers. Each piece is understandable; together they are a lot of commitment for one page.",
     "h:Scanning without the app",
     "p:The <a href=\"/scan-document/\">document scanner</a> here runs in the browser you already have. Open the page on your phone, photograph the page, and the corners are found for you, the shadow is cleaned up, and you get a straight scan back as a PDF or a JPG. Nothing is installed, there is no account, no watermark is added, and the photo is processed in your browser &mdash; it is never uploaded.",
     "h:How to scan a document, step by step",
     "ul:Open the <a href=\"/scan-document/\">Document scanner</a> in your phone&rsquo;s browser &mdash; nothing to install|Photograph the page; the corners are found and the shadow removed automatically|Check the straightened scan, then download it as a PDF (or a JPG)|For several pages, scan each one and join them with <a href=\"/images-to-pdf/\">Images to PDF</a> or <a href=\"/merge-pdf/\">Merge PDF</a>|If a portal wants a smaller file, finish with <a href=\"/compress-pdf/\">Compress PDF</a> &mdash; type the exact KB it asks for",
-    "t:What|CamScanner (free app)|Convert Files||Getting started|Install the app first|Open a web page &mdash; nothing to install||Account|Needed to sync scans across devices|No account, ever||Watermark|Free exports carry a &lsquo;Scanned by CamScanner&rsquo; mark|No watermark on anything||Where scans are kept|In the app; on CamScanner&rsquo;s servers when you sync|On your device &mdash; the photo is never uploaded||Cost|Free app with ads; Premium removes ads and the watermark|Free",
-    "h:When CamScanner is still the better choice",
-    "p:If you scan all day, every day, a dedicated app earns its place: CamScanner&rsquo;s batch mode, book and ID-card modes and its searchable cloud library are built for volume, and its text recognition is part of the same app. Here, OCR is a separate tool (<a href=\"/pdf-ocr/\">PDF OCR</a>, up to 50 pages) and there is no cloud library at all &mdash; deliberately, since nothing is uploaded. For the occasional scan that has to be clean and private, the browser is enough.",
-    "p:App terms change, so check CamScanner&rsquo;s own pages for the current ones. For a form, a certificate or a signed page, the scan above takes a minute, leaves no watermark, and the only copy of your document is the one on your phone."
+    "t:What|Typical free scanning app|Convert Files||Getting started|Install the app first|Open a web page &mdash; nothing to install||Account|Needed to sync scans across devices|No account, ever||Watermark|Free exports commonly carry the app&rsquo;s name|No watermark on anything||Where scans are kept|In the app; on the maker&rsquo;s servers when you sync|On your device &mdash; the photo is never uploaded||Cost|Free app with ads; a subscription removes ads and the watermark|Free",
+    "h:When a dedicated scanning app is still the better choice",
+    "p:If you scan all day, every day, a dedicated app earns its place: batch mode, book and ID-card modes and a searchable cloud library are built for volume, and text recognition is often part of the same app. Here, OCR is a separate tool (<a href=\"/pdf-ocr/\">PDF OCR</a>, up to 50 pages) and there is no cloud library at all &mdash; deliberately, since nothing is uploaded. For the occasional scan that has to be clean and private, the browser is enough.",
+    "p:App terms change, so check the store listing of any app you use for the current ones. For a form, a certificate or a signed page, the scan above takes a minute, leaves no watermark, and the only copy of your document is the one on your phone."
    ],
    "faq": [
     [
@@ -2101,7 +2105,7 @@
     ],
     [
      "Will my scan have a watermark?",
-     "No. Nothing is stamped on scans or on any other result here. CamScanner's free version, by contrast, adds a 'Scanned by CamScanner' mark to exports; removing it is a Premium feature."
+     "No. Nothing is stamped on scans or on any other result here. Many free scanning apps, by contrast, add their name to free exports; removing it is usually a paid feature."
     ],
     [
      "Where do my scanned documents go?",
@@ -2114,28 +2118,28 @@
    ]
   },
   {
-   "slug": "camscanner-alternative-hindi",
+   "slug": "scan-documents-without-app-hindi",
    "lang": "hi",
    "cat": "PDF",
    "fam": "doc",
-   "title": "CamScanner का विकल्प: ब्राउज़र में ही दस्तावेज़ scan करके PDF बनाएं — न ऐप, न अकाउंट, न watermark",
-   "seo_title": "CamScanner का विकल्प — फ्री scan से PDF, न ऐप न watermark",
-   "teaser": "CamScanner का मतलब है एक ऐप install करना, और उसका फ्री version आपके scan पर watermark लगाता है। जानिए फोन के ब्राउज़र से ही किसी पन्ने को साफ़ PDF में कैसे scan करें — न install, न अकाउंट, और कुछ भी अपलोड नहीं होता।",
-   "alt": "camscanner-alternative",
+   "title": "बिना किसी ऐप के ऑनलाइन दस्तावेज़ scan करें: फोटो को ब्राउज़र में ही साफ़ PDF बनाएं",
+   "seo_title": "बिना ऐप के ऑनलाइन दस्तावेज़ scan करें — फ्री, न अकाउंट न watermark",
+   "teaser": "Scanning ऐप storage घेरते हैं, sync के लिए अकाउंट दबाते हैं, और फ्री scan पर अपना नाम छाप देते हैं। आपके फोन का ब्राउज़र वही काम कर सकता है: पन्ने की फोटो लीजिए, उसे सीधा कीजिए, और साफ़ PDF डाउनलोड कीजिए — कुछ install नहीं, कुछ अपलोड नहीं।",
+   "alt": "scan-documents-without-app",
    "tryTool": "scan-document",
    "tryLabel": "आज़मा कर देखें: एक पन्ना scan कीजिए — फ्री, आपके ब्राउज़र में, कुछ भी अपलोड नहीं होता।",
    "body": [
-    "p:CamScanner ने फोन को scanner बना दिया, और वह scan अच्छा करता है। दिक्कत scan के आसपास की हर चीज़ में है: install करने को एक ऐप, अगर scan एक से ज़्यादा डिवाइस पर चाहिए तो एक अकाउंट, फ्री version में विज्ञापन, और export किए गए scan पर लगा ‘Scanned by CamScanner’ का निशान। अगर आप कभी-कभार एक पन्ना scan करते हैं — कोई फॉर्म, प्रमाण पत्र, दस्तखत किया करार — तो इस सारी मशीनरी की ज़रूरत उस काम से कहीं ज़्यादा है।",
-    "h:फ्री CamScanner ऐप में असल में क्या-क्या शामिल है",
-    "p:CamScanner सबसे पहले एक ऐप है: कुछ भी scan करने से पहले आपको उसे Play Store या App Store से install करना पड़ता है। उसकी अपनी store listing फ्री version को विज्ञापन-समर्थित बताती है, जिसमें scan किए दस्तावेज़ watermark के साथ बनते हैं; watermark और विज्ञापन हटाना उसके Premium subscription का हिस्सा है। फोन और कंप्यूटर के बीच scan sync करने के लिए अकाउंट बनाना पड़ता है, और sync किए गए scan CamScanner के सर्वर पर रखे जाते हैं।",
+    "p:फोन ऐप्स के ज़रिए scanner बना, और वे scan अच्छा करते हैं। दिक्कत scan के आसपास की हर चीज़ में है: कुछ भी करने से पहले install करने को एक ऐप, फ्री version में विज्ञापन, अगर scan एक से ज़्यादा डिवाइस पर चाहिए तो एक अकाउंट, और फ्री उपयोगकर्ताओं के export पर छपा 'scanned by' का निशान। अगर आप कभी-कभार एक पन्ना scan करते हैं — कोई फॉर्म, प्रमाण पत्र, दस्तखत किया करार — तो इस सारी मशीनरी की ज़रूरत उस काम से कहीं ज़्यादा है।",
+    "h:एक आम scanning ऐप आपसे असल में क्या मांगता है",
+    "p:सबसे पहले install: किसी scanning ऐप को पहले पन्ने से पहले डाउनलोड करके storage और camera की अनुमति देनी पड़ती है। फ्री version आमतौर पर विज्ञापन-समर्थित होते हैं, और ऐप की अपनी store listing आमतौर पर बताती है कि फ्री export पर watermark आता है, और उसे — और विज्ञापनों को — हटाना सशुल्क subscription का हिस्सा है। फोन और कंप्यूटर के बीच scan sync करने का मतलब है एक अकाउंट, और sync किए गए scan ऐप बनाने वालों के सर्वर पर रखे जाते हैं। हर हिस्सा समझ में आता है; एक साथ मिलकर ये एक पन्ने के लिए बहुत बड़ी प्रतिबद्धता है।",
     "h:बिना ऐप के scan करना",
     "p:यहां का <a href=\"/scan-document/\">डॉक्यूमेंट स्कैनर</a> उसी ब्राउज़र में चलता है जो आपके पास पहले से है। फोन पर पेज खोलिए, पन्ने की फोटो लीजिए — कोने अपने आप मिल जाते हैं, परछाई साफ़ हो जाती है, और आपको सीधा scan PDF या JPG के रूप में मिल जाता है। कुछ install नहीं होता, कोई अकाउंट नहीं, कोई watermark नहीं जुड़ता, और फोटो आपके ब्राउज़र में ही प्रोसेस होती है — वह कभी अपलोड नहीं होती।",
     "h:दस्तावेज़ scan कैसे करें, कदम-दर-कदम",
     "ul:फोन के ब्राउज़र में <a href=\"/scan-document/\">डॉक्यूमेंट स्कैनर</a> खोलिए — कुछ install नहीं करना|पन्ने की फोटो लीजिए; कोने अपने आप मिलते हैं और परछाई हट जाती है|सीधा हुआ scan देखिए, फिर उसे PDF (या JPG) के रूप में डाउनलोड कीजिए|कई पन्ने हों तो हर पन्ना scan करके <a href=\"/images-to-pdf/\">तस्वीरों से PDF</a> या <a href=\"/merge-pdf/\">PDF मर्ज करें</a> से जोड़ दीजिए|अगर किसी पोर्टल को छोटी फाइल चाहिए, तो अंत में <a href=\"/compress-pdf/\">PDF कंप्रेस करें</a> — जितने KB मांगे गए हों, ठीक उतने लिखिए",
-    "t:क्या|CamScanner (फ्री ऐप)|Convert Files||शुरुआत|पहले ऐप install करना पड़ता है|एक वेब पेज खोलिए — कुछ install नहीं||अकाउंट|डिवाइसों के बीच scan sync करने के लिए चाहिए|कोई अकाउंट नहीं, कभी नहीं||Watermark|फ्री export पर ‘Scanned by CamScanner’ का निशान|किसी चीज़ पर कोई watermark नहीं||Scan कहां रहते हैं|ऐप में; sync करने पर CamScanner के सर्वर पर|आपके डिवाइस पर — फोटो कभी अपलोड नहीं होती||कीमत|विज्ञापनों के साथ फ्री ऐप; Premium विज्ञापन और watermark हटाता है|फ्री",
-    "h:कब CamScanner फिर भी बेहतर है",
-    "p:अगर आप रोज़ दिन भर scan करते हैं, तो एक समर्पित ऐप अपनी जगह बनाता है: CamScanner का batch mode, book और ID-card mode और उसकी खोजी जा सकने वाली cloud library ज़्यादा मात्रा के लिए बनी है, और उसका text recognition उसी ऐप का हिस्सा है। यहां OCR एक अलग टूल है (<a href=\"/pdf-ocr/\">PDF OCR</a>, 50 पन्नों तक) और कोई cloud library है ही नहीं — जानबूझकर, क्योंकि कुछ अपलोड ही नहीं होता। कभी-कभार के उस scan के लिए जो साफ़ और निजी होना चाहिए, ब्राउज़र काफी है।",
-    "p:ऐप की शर्तें बदलती रहती हैं, इसलिए ताज़ा जानकारी के लिए CamScanner के अपने पेज देख लीजिए। किसी फॉर्म, प्रमाण पत्र या दस्तखत किए पन्ने के लिए ऊपर वाला scan एक मिनट में हो जाता है, कोई watermark नहीं छोड़ता, और आपके दस्तावेज़ की इकलौती कॉपी आपके फोन वाली ही रहती है।"
+    "t:क्या|आम फ्री scanning ऐप|Convert Files||शुरुआत|पहले ऐप install करना पड़ता है|एक वेब पेज खोलिए — कुछ install नहीं||अकाउंट|डिवाइसों के बीच scan sync करने के लिए चाहिए|कोई अकाउंट नहीं, कभी नहीं||Watermark|फ्री export पर आमतौर पर ऐप का नाम छपा होता है|किसी चीज़ पर कोई watermark नहीं||Scan कहां रहते हैं|ऐप में; sync करने पर बनाने वालों के सर्वर पर|आपके डिवाइस पर — फोटो कभी अपलोड नहीं होती||कीमत|विज्ञापनों के साथ फ्री ऐप; सब्सक्रिप्शन विज्ञापन और watermark हटाता है|फ्री",
+    "h:कब एक समर्पित scanning ऐप फिर भी बेहतर है",
+    "p:अगर आप रोज़ दिन भर scan करते हैं, तो एक समर्पित ऐप अपनी जगह बनाता है: batch mode, book और ID-card mode और खोजी जा सकने वाली cloud library ज़्यादा मात्रा के लिए बनी है, और text recognition अक्सर उसी ऐप का हिस्सा होता है। यहां OCR एक अलग टूल है (<a href=\"/pdf-ocr/\">PDF OCR</a>, 50 पन्नों तक) और कोई cloud library है ही नहीं — जानबूझकर, क्योंकि कुछ अपलोड ही नहीं होता। कभी-कभार के उस scan के लिए जो साफ़ और निजी होना चाहिए, ब्राउज़र काफी है।",
+    "p:ऐप की शर्तें बदलती रहती हैं, इसलिए जिस ऐप का उपयोग करें उसकी store listing पर ताज़ा जानकारी देख लीजिए। किसी फॉर्म, प्रमाण पत्र या दस्तखत किए पन्ने के लिए ऊपर वाला scan एक मिनट में हो जाता है, कोई watermark नहीं छोड़ता, और आपके दस्तावेज़ की इकलौती कॉपी आपके फोन वाली ही रहती है।"
    ],
    "faq": [
     [
@@ -2144,7 +2148,7 @@
     ],
     [
      "क्या मेरे scan पर watermark आएगा?",
-     "नहीं। यहां scan पर या किसी और नतीजे पर कुछ भी नहीं छपता। इसके उलट, CamScanner का फ्री version export पर ‘Scanned by CamScanner’ का निशान लगाता है; उसे हटाना Premium की सुविधा है।"
+     "नहीं। यहां scan पर या किसी और नतीजे पर कुछ भी नहीं छपता। इसके उलट, कई फ्री scanning ऐप फ्री export पर अपना नाम छाप देते हैं; उसे हटाना आमतौर पर सशुल्क सुविधा होती है।"
     ],
     [
      "मेरे scan किए दस्तावेज़ कहां जाते हैं?",

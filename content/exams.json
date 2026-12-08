@@ -1317,7 +1317,8 @@
   "posts": 1265,
   "slug": "rrb-station-master",
   "mock": "rrb-ntpc-graduate-cbt1-2025",
-  "model": "rrb-ntpc-graduate-model-1"
+  "model": "rrb-ntpc-graduate-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt 26-Exam/2026",
@@ -5598,7 +5599,7 @@
   "portal": "bankofbaroda.bank.in (Careers)",
   "posts": 837,
   "slug": "bob-wealth-management-professionals",
-  "stage": "open"
+  "stage": "result-awaited"
  },
  {
   "admit": {
@@ -6251,7 +6252,8 @@
   "portal": "psc.ap.gov.in (OTPR)",
   "posts": 503,
   "slug": "appsc-aee-recruitment",
-  "model": "appsc-aee-model-1"
+  "model": "appsc-aee-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt 15 of 2026-27",
@@ -13403,7 +13405,8 @@
   "portal": "hprca.hp.gov.in",
   "posts": 43,
   "slug": "hprca-radiographer",
-  "model": "hprca-radiographer-model-1"
+  "model": "hprca-radiographer-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt BOB/HRM/REC/ADVT/2026/18",
@@ -27571,7 +27574,8 @@
   "photo_kind": "upload",
   "portal": "recruitment.dtu.ac.in",
   "posts": 219,
-  "slug": "dtu-assistant-professor-2026"
+  "slug": "dtu-assistant-professor-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Engagement of Apprentices 2026–27",
@@ -35522,7 +35526,8 @@
   "photo_kind": "upload",
   "portal": "nabard.org",
   "posts": 24,
-  "slug": "nabard-project-associate-2026"
+  "slug": "nabard-project-associate-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement dated 11 November 2026",
@@ -39089,7 +39094,8 @@
   "photo_kind": "upload",
   "portal": "ednnet.bhel.in",
   "posts": 64,
-  "slug": "bhel-project-engineer-supervisor-fta-2026"
+  "slug": "bhel-project-engineer-supervisor-fta-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. Nos. GPRB/202627/1, GPRB/202627/2, GPRB/202627/3 & GPRB/202627/4",
@@ -41805,7 +41811,8 @@
   "photo_kind": "upload",
   "portal": "mti.shipindia.com",
   "posts": 37,
-  "slug": "mti-powai-faculty-instructors-empanelment-2026"
+  "slug": "mti-powai-faculty-instructors-empanelment-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 12/2026",
@@ -56561,7 +56568,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "upsc-specialist-advt-14-2026",

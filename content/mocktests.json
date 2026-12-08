@@ -6641,5 +6641,38 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RSSB Junior Engineer (Advt No. 10/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Part A — Rajasthan ka Samanya Gyan 40 · Part B — sambandhit subject 80 — kul 120 questions, 120 marks, 2 ghante, galat jawab par 1/3 negative, minimum qualifying 40%. Ye model <b>Civil branch</b> ka hai (Civil hi sabse bada group hai); Mechanical/Electrical ke liye Part B alag hoga, Part A common rahega. Dhyaan dein: asal RSSB exam me har sawal ke <b>5 options (A–E)</b> hote hain — E 'not attempted' ke liye hota hai; is site ke format me 4 options hain, isliye model me 4 hi options rakhe gaye hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "pspcl-lineman-model-1",
+  "exam_slug": "pspcl-lineman-apprentice-2026",
+  "kind": "model",
+  "title_en": "PSPCL Lineman Apprentice — Model Paper 1 (Sample Test)",
+  "title_hi": "PSPCL लाइनमैन अप्रेंटिस — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "PSPCL Lineman Apprentice",
+  "paper_en": "Model paper (sample test) on the official pattern · Trade (Wireman/Electrician) 70 · Punjabi Grammar 10 · General Knowledge 10 · Reasoning & Arithmetic 10 · 100 questions · 120 minutes · no negative marking",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Trade (Wireman/Electrician) 70 · Punjabi Grammar 10 · General Knowledge 10 · Reasoning & Arithmetic 10 · 100 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/pspcl-lineman-model-1.json",
+  "sections": [
+   [
+    "Trade (Wireman / Electrician, ITI level)",
+    70
+   ],
+   [
+    "Punjabi Grammar",
+    10
+   ],
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "Reasoning & Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all questions were written by ConvertFiles from PSPCL's <b>official pattern</b> (Notification No. 01/Apprenticelineman/2026-27 dated 30 November 2026: 100 objective questions, 1 mark each, 120 minutes — Trade (Wireman/Electrician) 70, Punjabi Grammar 10, General Knowledge 10, Reasoning & Arithmetic 10; <b>no negative marking</b>; minimum qualifying marks <b>20%</b> for all categories; normalisation across shifts; the paper is bilingual English/Punjabi except Punjabi Grammar, which is in Punjabi only). These are <b>NOT</b> the board's actual (previous-year) questions. <b>This is a 1-year apprenticeship under the Apprentices Act, 1961 — NOT a permanent job:</b> the notification states it 'does not assure and [is not] considered as any kind of Job/appointment under PSPCL/PSTCL'; stipend is ₹10,560 per month. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne PSPCL ke <b>official pattern</b> (Notification No. 01/Apprenticelineman/2026-27, 30 November 2026: 100 objective sawal, har sawal 1 ank, 120 minute — Trade (Wireman/Electrician) 70, Punjabi Grammar 10, General Knowledge 10, Reasoning & Arithmetic 10; <b>koi negative marking nahi</b>; minimum qualifying marks sab categories ke liye <b>20%</b>; alag shifts me normalisation; paper bilingual English/Punjabi hai, Punjabi Grammar sirf Punjabi me hoti hai) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Ye Apprentices Act, 1961 ke tehat 1 saal ki apprenticeship hai — permanent naukri NAHI:</b> notification saaf kehta hai ki ye 'does not assure and [is not] considered as any kind of Job/appointment under PSPCL/PSTCL'; stipend ₹10,560 prati mahina hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
  }
 ]

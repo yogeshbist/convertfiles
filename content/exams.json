@@ -5603,12 +5603,13 @@
  },
  {
   "admit": {
-   "chip_en": "Before exam",
-   "chip_hi": "परीक्षा से पहले",
-   "date": "2026-12-11",
-   "note_en": "CBT 11 Dec 2026 (tentative) · card before the exam",
-   "note_hi": "CBT 11 Dec 2026 (संभावित) · card परीक्षा से पहले",
-   "status": "expected"
+   "status": "out",
+   "date": "2026-12-08",
+   "link": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html",
+   "chip_en": "Admit card out",
+   "chip_hi": "Admit card आ गया",
+   "note_en": "The admit card is OUT since 8 December 2026 — log in with your email, date of birth and password to download it. CBE on 11 December 2026, 9:00–10:30 AM; report by 8:30 AM.",
+   "note_hi": "Admit card 8 December 2026 se AA GAYA hai — email, date of birth aur password se login karke download karo. CBE 11 December 2026, subah 9:00–10:30; 8:30 tak pahuncho."
   },
   "advt": "Advt 01/2026",
   "board_en": "Bharat Heavy Electricals Limited (BHEL)",
@@ -5618,8 +5619,8 @@
    "apply_start": "2026-10-21",
    "correction_end": null,
    "correction_start": null,
-   "exam": "11 December 2026 (tentative)",
-   "exam_hi": "11 December 2026 (tentative)",
+   "exam": "CBE: 11 December 2026, 9:00–10:30 AM · Admit card: 8 December 2026 (OUT)",
+   "exam_hi": "CBE: 11 December 2026, subah 9:00–10:30 · Admit card: 8 December 2026 (AA GAYA)",
    "fee_end": "2026-11-18"
   },
   "en": {
@@ -5714,7 +5715,7 @@
     "Pay the fee online and submit before 18 November 2026, 11:45 PM.",
     "Save the application and prepare for the Computer Based Exam, tentatively on 11 December 2026."
    ],
-   "tagline": "660 Artisan posts — Fitter, Welder, Machinist, Electrician and more across 9 BHEL units. Last date 18 November 2026."
+   "tagline": "660 Artisan posts — Fitter, Welder, Machinist, Electrician and more across 9 BHEL units. Admit card OUT since 8 December 2026; CBE on 11 December 2026."
   },
   "guide": {
    "en": null,
@@ -5812,7 +5813,7 @@
     "Fee online do aur 18 November 2026, raat 11:45 se pehle submit karo.",
     "Application sambhalo aur Computer Based Exam (sambhavit 11 December 2026) ki taiyaari karo."
    ],
-   "tagline": "660 Artisan pad — BHEL ki 9 units me Fitter, Welder, Machinist, Electrician aur anya trades. Antim tithi 18 November 2026."
+   "tagline": "660 Artisan pad — BHEL ki 9 units me Fitter, Welder, Machinist, Electrician aur anya trades. Admit card 8 December 2026 se AA GAYA hai; CBE 11 December 2026 ko hai."
   },
   "links": {
    "apply": "https://careers.bhel.in/",
@@ -10463,13 +10464,13 @@
   "board_en": "State Bank of India (SBI)",
   "board_hi": "भारतीय स्टेट बैंक (SBI)",
   "dates": {
-   "apply_end": "2026-11-25",
+   "apply_end": "2026-12-12",
    "apply_start": "2026-11-04",
    "correction_end": null,
    "correction_start": null,
    "exam": "December 2026–January 2027 (tentative)",
    "exam_hi": "दिसंबर 2026–जनवरी 2027 (संभावित)",
-   "fee_end": "2026-11-25"
+   "fee_end": "2026-12-12"
   },
   "en": {
    "checklist": [
@@ -10503,7 +10504,7 @@
     "Keep your discharge book / service record ready — your SHAPE-1 (or equivalent) medical category must be uploaded.",
     "Upload the photo (20–50 KB), signature (10–20 KB), thumb impression and handwritten declaration in the exact sizes.",
     "Capture the live photograph through webcam or mobile phone when the form asks for it.",
-    "Submit and pay before 25 November 2026 — editing is allowed only until fee payment, not after."
+    "Submit and pay before 12 December 2026 (last date extended) — editing is allowed only until fee payment, not after."
    ],
    "eligibility": [
     "60 regular Specialist Cadre Officer vacancies — Manager (Security) in MMGS-III and Deputy Manager (Security) in MMGS-II, combined total (UR 25, OBC 16, SC 9, EWS 6, ST 4). The number is provisional.",
@@ -10572,7 +10573,7 @@
     "Pay the fee online (₹750; SC/ST exempt) and submit before 25 November 2026",
     "Download and save the submitted application form and payment receipt"
    ],
-   "tagline": "60 Specialist Cadre Officer posts at State Bank of India — Manager (Security) and Deputy Manager (Security) for ex-armed-forces and paramilitary officers, online test + interview, last date 25 November 2026."
+   "tagline": "60 Specialist Cadre Officer posts at State Bank of India — Manager (Security) and Deputy Manager (Security) for ex-armed-forces and paramilitary officers, online test + interview, last date extended to 12 December 2026."
   },
   "guide": {
    "en": null,
@@ -10610,7 +10611,7 @@
     "discharge book / सेवा रिकॉर्ड तैयार रखो — तुम्हारी SHAPE-1 (या समकक्ष) चिकित्सा श्रेणी upload करनी होगी।",
     "फोटो (20–50 KB), हस्ताक्षर (10–20 KB), अँगूठे का निशान और हस्तलिखित घोषणा ठीक sizes में upload करो।",
     "फॉर्म माँगे तो webcam या mobile phone से live फोटो capture करो।",
-    "25 नवंबर 2026 से पहले submit करो और शुल्क भरो — editing सिर्फ़ शुल्क भुगतान तक ही मुमकिन है, उसके बाद नहीं।"
+    "12 दिसंबर 2026 (अंतिम तिथि बढ़ी) से पहले submit करो और शुल्क भरो — editing सिर्फ़ शुल्क भुगतान तक ही मुमकिन है, उसके बाद नहीं।"
    ],
    "eligibility": [
     "60 नियमित स्पेशलिस्ट कैडर ऑफिसर पद — MMGS-III में मैनेजर (सुरक्षा) और MMGS-II में डिप्टी मैनेजर (सुरक्षा), कुल मिलाकर (UR 25, OBC 16, SC 9, EWS 6, ST 4)। संख्या अनंतिम है।",
@@ -10679,7 +10680,7 @@
     "शुल्क ऑनलाइन भरो (₹750; SC/ST छूट) और 25 नवंबर 2026 से पहले submit करो",
     "submit किया गया आवेदन फॉर्म और भुगतान रसीद download करके संभालो"
    ],
-   "tagline": "भारतीय स्टेट बैंक में स्पेशलिस्ट कैडर ऑफिसर के 60 पद — मैनेजर (सुरक्षा) और डिप्टी मैनेजर (सुरक्षा) भूतपूर्व सशस्त्र बल और अर्धसैनिक अधिकारियों के लिए, ऑनलाइन test + साक्षात्कार, अंतिम तिथि 25 नवंबर 2026।"
+   "tagline": "भारतीय स्टेट बैंक में स्पेशलिस्ट कैडर ऑफिसर के 60 पद — मैनेजर (सुरक्षा) और डिप्टी मैनेजर (सुरक्षा) भूतपूर्व सशस्त्र बल और अर्धसैनिक अधिकारियों के लिए, ऑनलाइन test + साक्षात्कार, अंतिम तिथि 12 दिसंबर 2026 तक बढ़ी।"
   },
   "links": {
    "apply": "https://ibpsreg.ibps.in/sbirscooct26/",
@@ -10691,7 +10692,7 @@
   "portal": "sbi.bank.in",
   "posts": 60,
   "slug": "sbi-sco-security-officer",
-  "stage": "result-awaited",
+  "stage": null,
   "model": "sbi-sco-security-officer-model-1"
  },
  {
@@ -63044,8 +63045,8 @@
    "fee_end": "2026-09-26",
    "correction_start": null,
    "correction_end": null,
-   "exam": "Prelims: 5 December 2026 (Audit Officer HK) & 6 December 2026 (Asst Controller + Audit Officer RPC) · Hall ticket out",
-   "exam_hi": "Prelims: 5 December 2026 (Audit Officer HK) aur 6 December 2026 (Asst Controller + Audit Officer RPC) · Hall ticket aa gaya"
+   "exam": "Prelims: 5 December 2026 (Audit Officer HK) & 6 December 2026 (Asst Controller + Audit Officer RPC) · Hall ticket out · Answer key: 7 December 2026 (key charts 673/674/675/676) · Objections till 9 December 2026, 10:30 AM (₹50/question, online)",
+   "exam_hi": "Prelims: 5 December 2026 (Audit Officer HK) aur 6 December 2026 (Asst Controller + Audit Officer RPC) · Hall ticket aa gaya · Answer key: 7 December 2026 (key chart 673/674/675/676) · Objections 9 December 2026, subah 10:30 tak (₹50/prashn, online)"
   },
   "guide": {
    "en": null,
@@ -63070,7 +63071,7 @@
   },
   "en": {
    "name": "KPSC Assistant Controller / Audit Officer Hall Ticket 2026",
-   "tagline": "KPSC Assistant Controller and Audit Officer prelims hall tickets are out — the Audit Officer (HK cadre) prelims are on 5 December 2026 and the Assistant Controller + Audit Officer (RPC) prelims on 6 December 2026, for 83 posts in the Karnataka State Audit and Accounts Department. Download yours through the official KPSC portal linked here.",
+   "tagline": "KPSC Assistant Controller and Audit Officer prelims hall tickets are out — the Audit Officer (HK cadre) prelims are on 5 December 2026 and the Assistant Controller + Audit Officer (RPC) prelims on 6 December 2026, for 83 posts in the Karnataka State Audit and Accounts Department. Download yours through the official KPSC portal linked here. Answer key out on 7 December 2026; objections till 9 December, 10:30 AM.",
    "qual": "M.Com / MBA (Finance) / Master's with Finance, or ICAI / ICMAI membership, as per the notification",
    "eligibility": [
     "Posts: 83 — Assistant Controller (Group A, RPC) 15, Audit Officer (Group B, RPC) 53, Audit Officer (HK cadre) 13 and Audit Officer (HK backlog) 2 — in the Karnataka State Audit and Accounts Department.",
@@ -63132,7 +63133,7 @@
   },
   "hi": {
    "name": "KPSC Assistant Controller / Audit Officer Hall Ticket 2026",
-   "tagline": "KPSC Assistant Controller aur Audit Officer prelims ke hall tickets aa gaye hain — Audit Officer (HK cadre) ke prelims 5 December 2026 ko aur Assistant Controller + Audit Officer (RPC) ke prelims 6 December 2026 ko hain, Karnataka State Audit and Accounts Department me 83 posts ke liye. Apna hall ticket yahan diye official KPSC portal se download karo.",
+   "tagline": "KPSC Assistant Controller aur Audit Officer prelims ke hall tickets aa gaye hain — Audit Officer (HK cadre) ke prelims 5 December 2026 ko aur Assistant Controller + Audit Officer (RPC) ke prelims 6 December 2026 ko hain, Karnataka State Audit and Accounts Department me 83 posts ke liye. Apna hall ticket yahan diye official KPSC portal se download karo. Answer key 7 December 2026 ko aa gayi hai; objections 9 December, subah 10:30 tak.",
    "qual": "Notification ke hisaab se M.Com / MBA (Finance) / Finance ke saath Master's, ya ICAI / ICMAI membership",
    "eligibility": [
     "Posts: 83 — Assistant Controller (Group A, RPC) 15, Audit Officer (Group B, RPC) 53, Audit Officer (HK cadre) 13 aur Audit Officer (HK backlog) 2 — Karnataka State Audit and Accounts Department me।",
@@ -66619,5 +66620,181 @@
     }
    ]
   }
+ },
+ {
+  "slug": "rrb-paramedical-cbt-result",
+  "advt": "CEN 05/2026",
+  "board_en": "Railway Recruitment Board (RRB)",
+  "board_hi": "रेलवे भर्ती बोर्ड (RRB)",
+  "portal": "rrb.indianrailways.gov.in",
+  "posts": 590,
+  "stage": "result-awaited",
+  "dates": {
+   "apply_start": "2026-09-15",
+   "apply_end": "2026-10-14",
+   "fee_end": "2026-10-16",
+   "correction_start": "2026-10-17",
+   "correction_end": "2026-10-26",
+   "exam": "CBT: 23 & 25 November 2026 · Answer key: 8 December 2026 (objections till 14 December 2026)",
+   "exam_hi": "CBT: 23 aur 25 November 2026 · Answer key: 8 December 2026 (objections 14 December 2026 tak)"
+  },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "papers": [],
+  "links": {
+   "apply": "https://rrbapply.gov.in/",
+   "notice": null,
+   "site": "https://rrb.indianrailways.gov.in/",
+   "result": "https://rrb.indianrailways.gov.in/"
+  },
+  "result_expected": {
+   "en": "To be announced — after the final answer key (no official date yet)",
+   "hi": "Ghoshna baaki hai — final answer key ke baad (koi official date nahi hai)"
+  },
+  "en": {
+   "name": "RRB Paramedical CBT 2026",
+   "tagline": "RRB Paramedical CBT answer key is out — the exam was held on 23 & 25 November 2026 for 590 Paramedical posts, and objections are open till 14 December 2026. See the official RRB link and the result window here.",
+   "qual": "Nursing / Pharmacy / Lab Technology / allied medical qualification as per the post",
+   "eligibility": [
+    "Posts: 590 Paramedical posts across 9 categories — Nursing Superintendent, Pharmacist, Health & Malaria Inspector Grade II, Lab Assistant Grade II, Radiographer, ECG Technician, Dialysis Technician, Optometrist and Audiologist & Speech Therapist.",
+    "CBT was held on 23 and 25 November 2026 (100 questions, 100 marks, +1 for a correct answer and −1/3 for a wrong one). The provisional answer key and response sheet were released on 8 December 2026 — objections till 14 December 2026, 11:59 PM, ₹50 per question plus bank charges.",
+    "Selection: single-stage CBT, then document verification and medical examination, as per CEN 05/2026."
+   ],
+   "fees": [
+    "Application fee was ₹500 for General / OBC / EWS (₹400 refundable on appearing in CBT) and ₹250 for SC / ST / PwBD / Ex-Servicemen / women / transgender / minorities / EBC (fully refundable), as per CEN 05/2026."
+   ],
+   "fees_short": "₹500 · ₹250 (reserved)",
+   "specs": [
+    "Keep the registration number and date of birth from your RRB application — the answer key and scorecard open with them.",
+    "RRB results come as region-wise PDFs of shortlisted roll numbers — search this page's PDF box when yours is out."
+   ],
+   "steps": [
+    "Open the official RRB page from the button on this page and choose the RRB you applied to.",
+    "Open the link 'View Question Paper, Responses & Keys and Raising of Objections' for CEN 05/2026.",
+    "Log in with your registration number and date of birth / password to see your question paper, responses and the provisional key.",
+    "To object, select the question, pay ₹50 per question and submit before 14 December 2026, 11:59 PM.",
+    "Save the response sheet and the final key for the result day."
+   ],
+   "kit": [
+    {
+     "title": "Registration number and password",
+     "text": "The answer-key login needs the same registration number and password / date of birth you got while applying — find them before the objection deadline."
+    },
+    {
+     "title": "Keep the admit card safe",
+     "text": "Your roll number is on the admit card — that is the number you will search in the PDF merit list."
+    },
+    {
+     "title": "Save the response sheet",
+     "text": "Download your question paper, responses and key now — the objection window closes on 14 December 2026."
+    }
+   ],
+   "checklist": [
+    "Registration number and password / date of birth ready",
+    "Response sheet and provisional key downloaded",
+    "Objections filed before 14 December 2026, 11:59 PM, if any answer looks wrong",
+    "Original documents ready for the next stage: document verification and medical"
+   ],
+   "documents": [
+    "Qualification certificates and marksheets for your post",
+    "10th certificate (date of birth proof)",
+    "Caste / EWS / PwBD certificate, if claimed in the form",
+    "Admit card and response sheet of this exam"
+   ],
+   "dos": [
+    "Check the answer key and result only on the official page linked here.",
+    "Read the objection notice fully — the fee, deadline and procedure are inside it.",
+    "Save the response sheet the same day; links can move later."
+   ],
+   "donts": [
+    "Do not trust result dates or links shared on social media — boards announce only on their own website.",
+    "Do not pay anyone for a result or a scorecard — checking is free on the official site.",
+    "Do not miss the 14 December objection deadline — no representation is accepted after it."
+   ],
+   "extra_faq": [
+    {
+     "q": "When will this result be declared?",
+     "a": "RRB has announced no official date. The provisional answer key is out on 8 December 2026 and objections close on 14 December; the result follows after the final answer key, as region-wise PDFs on the RRB websites."
+    },
+    {
+     "q": "How do I check the answer key and raise an objection?",
+     "a": "Open the CEN 05/2026 objection link on your RRB's website, log in with your registration number and date of birth / password, view your question paper, responses and key, and raise objections online before 14 December 2026, 11:59 PM (₹50 per question plus bank charges)."
+    }
+   ]
+  },
+  "hi": {
+   "name": "RRB Paramedical CBT 2026",
+   "tagline": "RRB Paramedical CBT ki answer key AA GAYI hai — exam 23 aur 25 November 2026 ko hua tha, 590 Paramedical posts ke liye, aur objections 14 December 2026 tak khule hain. Official RRB link aur result window yahan dekho.",
+   "qual": "Post ke hisaab se Nursing / Pharmacy / Lab Technology / allied medical yogyata",
+   "eligibility": [
+    "Posts: 9 categories me 590 Paramedical posts — Nursing Superintendent, Pharmacist, Health & Malaria Inspector Grade II, Lab Assistant Grade II, Radiographer, ECG Technician, Dialysis Technician, Optometrist aur Audiologist & Speech Therapist।",
+    "CBT 23 aur 25 November 2026 ko hua (100 sawal, 100 ank, sahi par +1 aur galat par −1/3)। Provisional answer key aur response sheet 8 December 2026 ko aayi — objections 14 December 2026, raat 11:59 tak, ₹50 prati sawal + bank charges।",
+    "Chayan: ek hi CBT, phir document verification aur medical examination, CEN 05/2026 ke hisaab se।"
+   ],
+   "fees": [
+    "Application fee General / OBC / EWS ke liye ₹500 thi (CBT me baithne par ₹400 wapas) aur SC / ST / PwBD / Ex-Servicemen / mahila / transgender / minorities / EBC ke liye ₹250 (poori wapas), CEN 05/2026 ke hisaab se।"
+   ],
+   "fees_short": "₹500 · ₹250 (reserved)",
+   "specs": [
+    "Apne RRB application ka registration number aur janm tithi taiyaar rakho — answer key aur scorecard unhi se khulenge।",
+    "RRB result region-wise PDF me aata hai jisme shortlist hue roll numbers hote hain — tumhara aane par is page ke PDF box me khoj lena।"
+   ],
+   "steps": [
+    "Is page ke button se official RRB page kholo aur jis RRB me form bhara tha use chuno।",
+    "CEN 05/2026 ke liye 'View Question Paper, Responses & Keys and Raising of Objections' wala link kholo।",
+    "Registration number aur janm tithi / password se login karke apna question paper, responses aur provisional key dekho।",
+    "Objection ke liye sawal chuno, ₹50 prati sawal bhugtan karo aur 14 December 2026, raat 11:59 se pehle submit karo।",
+    "Response sheet aur final key result wale din ke liye save karke rakho।"
+   ],
+   "kit": [
+    {
+     "title": "Registration number aur password",
+     "text": "Answer-key login ke liye wahi registration number aur password / janm tithi chahiye jo form ke samay mila tha — objection deadline se pehle dhundh kar rakho।"
+    },
+    {
+     "title": "Admit card sambhal kar rakho",
+     "text": "Roll number admit card par hota hai — PDF merit list me khojne ke liye wahi number lagega।"
+    },
+    {
+     "title": "Response sheet save karo",
+     "text": "Apna question paper, responses aur key abhi download karo — objection window 14 December 2026 ko band ho jayegi।"
+    }
+   ],
+   "checklist": [
+    "Registration number aur password / janm tithi taiyaar",
+    "Response sheet aur provisional key download ki",
+    "Koi jawab galat lage to 14 December 2026, raat 11:59 se pehle objection darj kiya",
+    "Agle stage ke liye asal documents taiyaar: document verification aur medical"
+   ],
+   "documents": [
+    "Apne post ki yogyata ke certificates aur marksheets",
+    "10th certificate (janm tithi ka saboot)",
+    "Jaati / EWS / PwBD certificate, agar form me claim kiya tha",
+    "Is exam ka admit card aur response sheet"
+   ],
+   "dos": [
+    "Answer key aur result sirf yahan diye official page par hi check karo।",
+    "Objection notice poora padho — fee, deadline aur prakriya usi me hoti hai।",
+    "Response sheet usi din save kar lo; links baad me hat sakte hain।"
+   ],
+   "donts": [
+    "Social media par ghum rahi result dates ya links par bharosa mat karo — board sirf apni website par ghoshna karta hai।",
+    "Result ya scorecard ke liye kisi ko paise mat do — official site par check karna free hai।",
+    "14 December ki objection deadline mat chhodo — uske baad koi objection nahi liya jata।"
+   ],
+   "extra_faq": [
+    {
+     "q": "Ye result kab aayega?",
+     "a": "RRB ne koi official date nahi di hai. Provisional answer key 8 December 2026 ko aa gayi hai aur objections 14 December ko band honge; result final answer key ke baad, RRB websites par region-wise PDF me aayega।"
+    },
+    {
+     "q": "Answer key kaise check karun aur objection kaise darj karun?",
+     "a": "Apne RRB ki website par CEN 05/2026 ka objection link kholo, registration number aur janm tithi / password se login karo, apna question paper, responses aur key dekho, aur 14 December 2026, raat 11:59 se pehle online objection darj karo (₹50 prati sawal + bank charges)।"
+    }
+   ]
+  },
+  "photo_kind": "upload"
  }
 ]

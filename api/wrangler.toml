@@ -8,6 +8,7 @@ database_name = "convertfiles"
 database_id = "57b6d275-abaf-4981-8cd7-94e26607c318"
 
 [vars]
+VAPID_PUBLIC = "BMCEhpBzxBBxnCNNAgA7KND8XnctyIh_N7inW18f4DLLuFl8cBIFnmXnnEulewRHxwwjZaIZ-mG_RbfQIdWpk4I"
 ALLOWED_ORIGINS = "https://convertfiles.in,https://www.convertfiles.in,http://localhost:8777"
 GITHUB_REPO = "yogeshbist/convertfiles"
 GITHUB_BRANCH = "main"

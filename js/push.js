@@ -6,7 +6,7 @@
    api/PUSH_SETUP.md. While it is a placeholder the bell explains that
    alerts are starting soon instead of failing. */
 (function () {
-  var VAPID_PUBLIC_KEY = '__CF_VAPID_PUBLIC__';
+  var VAPID_PUBLIC_KEY = 'BMCEhpBzxBBxnCNNAgA7KND8XnctyIh_N7inW18f4DLLuFl8cBIFnmXnnEulewRHxwwjZaIZ-mG_RbfQIdWpk4I';
   var wrap = document.getElementById('cfBellWrap');
   if (!wrap) return;
   if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) {

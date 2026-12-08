@@ -18509,7 +18509,8 @@
   "posts": 16717,
   "slug": "mpsc-group-c-2026",
   "stage": "result-awaited",
-  "model": "mpsc-group-c-model-1"
+  "model": "mpsc-group-c-model-1",
+  "mock": "mpsc-group-c-pyq-2025"
  },
  {
   "advt": "Advt No. HRM/MT/M/2026-27/05",

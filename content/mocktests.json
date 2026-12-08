@@ -78,6 +78,25 @@
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne J&K Bank PO Prelims ke <b>official pattern</b> (Notification No. JKB/HR/Rectt/2026-492: English 30, Quant 35, Reasoning 35 sawal; kul 100 sawal, 100 marks, 60 minute; galat jawab par us sawal ke marks ka 1/4 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain — J&K Bank apne purane papers public nahi karta. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. Asal exam me har section ka alag 20-minute timer hota hai; is practice test me poora test ek 60-minute timer par chalta hai aur har sawal 1 mark ka mana gaya hai."
  },
  {
+  "slug": "mpsc-group-c-pyq-2025",
+  "exam_slug": "mpsc-group-c-2026",
+  "title_en": "MPSC Group-C Combined Prelims — Previous Year Paper Mock Test",
+  "title_hi": "MPSC Group-C Combined Prelims — पिछला Paper Mock Test",
+  "crumb_en": "MPSC Group-C Prelims",
+  "paper_en": "Real previous-year paper: Maharashtra Group-C Services Combined Preliminary Examination 2025 (Advt. 124/2025) · Set A · held 11 January 2026 · 99 questions · 60 minutes · +1 / −0.25",
+  "paper_hi": "असल पिछला paper: महाराष्ट्र गट-क सेवा संयुक्त पूर्व परीक्षा 2025 (जाहिरात 124/2025) · Set A · 11 जनवरी 2026 · 99 सवाल · 60 मिनट · +1 / −0.25",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/mpsc-group-c-pyq-2025.json",
+  "sections": [
+   [
+    "सामान्य क्षमता चाचणी (General Ability Test)",
+    99
+   ]
+  ],
+  "note_en": "Note: Ye questions MPSC Group-C Combined Prelims 2025 (Advt. 124/2025, exam 11 January 2026, Set A) ke <b>asal paper</b> se liye gaye hain aur <b>sirf practice / preparation ke liye</b> hain. Original paper me 100 questions the — <b>Q.20 ko Commission ne apni official final answer key (5 March 2026) me cancel kar diya tha</b>, isliye is test me 99 questions rakhe gaye hain. MPSC ka paper scanned print me aata hai, isliye har question <b>original print ki image</b> ke roop me dikhaya gaya hai — options image se padh kar neeche sahi number chunein. Saare answers Commission ki <b>official final answer key (Set A)</b> se liye gaye hain."
+ },
+ {
   "slug": "mpsc-group-c-model-1",
   "exam_slug": "mpsc-group-c-2026",
   "kind": "model",

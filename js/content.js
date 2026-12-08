@@ -238,99 +238,6 @@
  },
  "GUIDES": [
   {
-   "slug": "rrb-station-master-photo-signature-size",
-   "cat": "Photos",
-   "fam": "image",
-   "title": "RRB Station Master form: photo and signature size — live photo rules, signature 30-49 KB",
-   "seo_title": "RRB Station Master Photo & Signature Size 2026 — CEN 08/2026 Live Photo Rules, 30-49 KB Signature",
-   "teaser": "Filling the RRB Station Master form (CEN 08/2026, 27 Oct – 25 Nov 2026)? The photo is captured live, and the signature band is 30-49 KB. Here is how to get both right, from the detailed notification.",
-   "alt": "rrb-station-master-photo-signature-hindi",
-   "tryTool": "compress-image",
-   "tryLabel": "Set your signature to exactly 40 KB — free, in your browser.",
-   "body": [
-    "p:Station Master has its own notification this year — CEN 08/2026, separate from RRB NTPC. The detailed notification came out on 26 October 2026, applications run from 27 October to 25 November 2026 (fee till 27 November), and two things trip up applicants. First, the photograph: it is captured live through the camera during the application — there is no photo file to upload. Second, the signature: Railways ask for a JPG between 30 KB and 49 KB, a different band from the 10-20 KB that SSC and bank exams use. People who reuse their bank-exam signature file get rejected on size alone.",
-    "t:What|How it is taken|Size||Photo|Captured live inside the form — there is no upload box|No file; nothing is uploaded||Signature|JPG upload, in running hand, minimum 140 × 60 px|30–49 KB — aim for about 40 KB||Class 10 certificate|PDF upload of the marksheet or certificate|Scanned PDF||Caste certificate (SC/ST only)|PDF upload|Under 400 KB",
-    "h:The live photo — what to do",
-    "p:Because the photo is captured live, preparation means you, not a file. Sit facing a plain white background, in dark-coloured clothing, with the light on your face, not behind you. No cap, no mask, no spectacles, and keep the camera at eye level so your head covers at least half the frame and your face is sharp. A photograph of a printed or on-screen photo is rejected — the portal wants your live face, captured by webcam or your phone's front camera.",
-    "h:The signature — 30 to 49 KB, running hand",
-    "p:Sign in running handwriting (not block capital letters) with a black pen on plain white paper, and scan or photograph just the signature, cropped tight, at 100 DPI or more. The file must be a JPG or JPEG of at least 140 x 60 pixels and between 30 KB and 49 KB. If your scan is bigger than 49 KB, compress it to a target of about 40 KB — the middle of the band is the safe place to land, because a file that slips under 30 KB is rejected just as firmly as one over the limit. That is the whole trick with Railway forms: not just smaller, but inside the band. SC/ST candidates claiming the free sleeper-class travel pass also upload their caste certificate as a PDF under 400 KB.",
-    "h:Before you press submit",
-    "p:Check four things. One, the signature file size reads between 30 and 49 KB. Two, your name and date of birth in Aadhaar match your Class 10 certificate 100% — the short notice itself warns to get Aadhaar updated before applying if they differ. Three, apply to only one RRB: the board you choose cannot be changed later, not even in the correction window. Four, remember the correction window itself: 28 November to 7 December 2026, ₹250 per change, but account-creation details and the chosen RRB stay locked. Eligibility is graduation in any stream, age 20 to 33 years as on 1 January 2027 (relaxations apply). Everything above is free to prepare in your browser — the files never leave your device.",
-    "p:Photo and signature sorted? Finish on the <a href=\"/exam-forms/rrb-station-master/\">RRB Station Master online form page — dates, fees, form kit and the official apply link</a>."
-   ],
-   "hot": true,
-   "tryUrl": "/compress-image-to-40kb/",
-   "faq": [
-    [
-     "What photo and signature does the Station Master form need?",
-     "The photograph is captured live inside the form — there is no photo upload box. The signature is uploaded as a scanned JPG between 30 and 49 KB, at least 140 × 60 pixels, in running hand and not block letters. Aim for the middle of the band, around 40 KB, because files below 30 KB are rejected too."
-    ],
-    [
-     "Which RRB should I apply to for Station Master?",
-     "Only one. Under CEN 08/2026 you may apply to a single RRB for Station Master, and applying to more than one gets both applications rejected. Choose the RRB whose zone you actually want before you start, because the choice cannot be changed after submission."
-    ],
-    [
-     "My Aadhaar name does not match my Class 10 certificate. Can I still apply?",
-     "The form cross-checks your Aadhaar name and date of birth against your Class 10 certificate, and a mismatch stops the application. Correct whichever document is wrong first — Aadhaar details can be updated at an Aadhaar centre, a certificate error goes through the board — and only then fill the form."
-    ],
-    [
-     "What documents do I need as PDFs, and what size?",
-     "The Class 10 marksheet or certificate goes as a PDF, and SC and ST candidates also upload the caste certificate as a PDF under 400 KB. If the caste certificate PDF is bigger, compress it to 400 KB or below before you start — on this site that compression happens in your browser, with nothing uploaded."
-    ],
-    [
-     "Can I correct the form after submitting?",
-     "Yes. The correction window for CEN 08/2026 runs from 28 November to 7 December 2026 and costs ₹250, and it covers most fields. Some things cannot be changed at all, so treat the first submission as final and use the window only for genuine mistakes."
-    ]
-   ]
-  },
-  {
-   "slug": "rrb-station-master-photo-signature-hindi",
-   "lang": "hi",
-   "cat": "फोटो",
-   "fam": "image",
-   "title": "RRB Station Master फॉर्म: फोटो और हस्ताक्षर का साइज़ — live photo नियम, हस्ताक्षर 30-49 KB",
-   "seo_title": "RRB Station Master Photo Signature Size 2026 — Live Photo नियम, Signature 30-49 KB (CEN 08/2026)",
-   "teaser": "सीधा जवाब: RRB Station Master (CEN 08/2026) में फोटो upload नहीं होता — फॉर्म भरते समय live photo लिया जाता है; हस्ताक्षर JPG में 30-49 KB चाहिए। फॉर्म 27 अक्टूबर – 25 नवंबर 2026 तक खुला है — दोनों चीज़ें सही तैयार करने का पूरा तरीका, विस्तृत अधिसूचना के अनुसार।",
-   "alt": "rrb-station-master-photo-signature-size",
-   "tryTool": "compress-image",
-   "tryLabel": "अपने हस्ताक्षर को ठीक 40 KB पर सेट करें — फ्री, ब्राउज़र में।",
-   "body": [
-    "p:इस साल Station Master की अपनी अलग अधिसूचना है — CEN 08/2026, RRB NTPC से अलग। विस्तृत अधिसूचना 26 अक्टूबर 2026 को आई, आवेदन 27 अक्टूबर से 25 नवंबर 2026 तक चलेंगे (फीस 27 नवंबर तक), और दो बातें सबसे ज़्यादा लोगों को फंसाती हैं। पहली, फोटो: आवेदन के समय कैमरे से live ली जाती है — upload करने के लिए कोई फोटो फाइल नहीं है। दूसरी, हस्ताक्षर: रेलवे को JPG फाइल 30 KB से 49 KB के बीच चाहिए, जबकि SSC और बैंक परीक्षाओं में 10-20 KB चलता है। जो लोग बैंक वाली signature फाइल ही लगा देते हैं, उनका फॉर्म सिर्फ size की वजह से अटक जाता है।",
-    "t:क्या|कैसे लिया जाता है|साइज़||फोटो|फॉर्म के अंदर लाइव कैप्चर — अपलोड का कोई बॉक्स नहीं|कोई फाइल नहीं; कुछ अपलोड नहीं होता||सिग्नेचर|JPG अपलोड, रनिंग हैंड में, न्यूनतम 140 × 60 पिक्सल|30–49 KB — करीब 40 KB का लक्ष्य रखें||कक्षा 10 प्रमाण पत्र|मार्कशीट या सर्टिफिकेट की PDF अपलोड|स्कैन की हुई PDF||जाति प्रमाण पत्र (सिर्फ़ SC/ST)|PDF अपलोड|400 KB से कम",
-    "h:Live फोटो — क्या करें",
-    "p:फोटो live ली जाएगी, इसलिए तैयारी फाइल की नहीं, आपकी है। सादी सफेद पृष्ठभूमि के सामने, गहरे रंग के कपड़ों में बैठें, रोशनी चेहरे पर पड़े, पीछे से नहीं। टोपी, मास्क या चश्मा नहीं, कैमरा आंखों के बराबर रखें ताकि सिर फ्रेम का कम से कम आधा हिस्सा घेरे और चेहरा साफ़ दिखे। छपी हुई या स्क्रीन पर दिखती फोटो की फोटो reject हो जाती है — पोर्टल को webcam या फोन के front camera से आपका live चेहरा चाहिए।",
-    "h:हस्ताक्षर — 30 से 49 KB, चलती हुई लिखावट में",
-    "p:सफेद सादे कागज़ पर काले पेन से अपने आम हस्ताक्षर (बड़े-बड़े block अक्षरों में नहीं) करें, और सिर्फ हस्ताक्षर को 100 DPI या उससे ज़्यादा पर scan या फोटो लें, आसपास की जगह काटकर। फाइल JPG या JPEG हो, कम से कम 140 x 60 pixels हो, और size 30 KB से 49 KB के बीच हो। अगर scan 49 KB से बड़ा है, तो उसे करीब 40 KB के target पर छोटा करें — band के बीच में रहना सबसे सुरक्षित है, क्योंकि 30 KB से नीचे गई फाइल भी उतनी ही पक्की तरह reject होती है जितनी ऊपर गई हुई। रेलवे फॉर्म की असली चाल यही है: सिर्फ छोटा नहीं, band के अंदर। मुफ्त sleeper-class यात्रा पास का दावा करने वाले SC/ST उम्मीदवार जाति प्रमाणपत्र PDF में 400 KB से कम में upload करें।",
-    "h:Submit करने से पहले",
-    "p:चार बातें जांच लें। एक, signature फाइल का size 30 से 49 KB के बीच दिखे। दो, Aadhaar में आपका नाम और जन्मतिथि Class 10 के certificate से 100% मिले — short notice में ही कहा गया है कि फर्क हो तो आवेदन से पहले Aadhaar update करा लें। तीन, सिर्फ एक RRB को चुनें: चुना हुआ बोर्ड बाद में बदला नहीं जा सकता, correction window में भी नहीं। चार, correction window याद रखें: 28 नवंबर से 7 दिसंबर 2026, हर बदलाव पर ₹250, लेकिन account बनाने की जानकारी और चुना हुआ RRB locked रहेंगे। पात्रता: किसी भी stream में graduation, उम्र 1 जनवरी 2027 को 20 से 33 साल (छूट लागू)। ये सारी तैयारी आपके ब्राउज़र में फ्री में हो जाती है — फाइलें आपके फोन से बाहर जाती ही नहीं।",
-    "p:फोटो और हस्ताक्षर तैयार हैं? अब <a href=\"/hi/exam-forms/rrb-station-master/\">RRB Station Master ऑनलाइन फॉर्म पेज — तारीखें, शुल्क, form kit और आधिकारिक apply link</a> पर जाकर फॉर्म पूरा करें।"
-   ],
-   "hot": true,
-   "tryUrl": "/compress-image-to-40kb/",
-   "faq": [
-    [
-     "स्टेशन मास्टर फॉर्म में फोटो और सिग्नेचर क्या चाहिए?",
-     "फोटो फॉर्म के अंदर लाइव कैप्चर होती है — फोटो अपलोड का कोई बॉक्स नहीं है। सिग्नेचर स्कैन की हुई JPG के रूप में 30 से 49 KB के बीच, कम से कम 140 × 60 पिक्सल, रनिंग हैंड में अपलोड होता है, ब्लॉक अक्षरों में नहीं। सीमा के बीच का लक्ष्य रखें, करीब 40 KB, क्योंकि 30 KB से नीचे की फाइल भी रिजेक्ट होती है।"
-    ],
-    [
-     "स्टेशन मास्टर के लिए किस RRB में आवेदन करूं?",
-     "सिर्फ़ एक में। CEN 08/2026 के तहत आप स्टेशन मास्टर के लिए एक ही RRB में आवेदन कर सकते हैं, और एक से ज़्यादा में आवेदन करने पर दोनों आवेदन रिजेक्ट हो जाते हैं। शुरू करने से पहले वही RRB चुनें जिसका ज़ोन आप सच में चाहते हैं, क्योंकि जमा करने के बाद चुनाव बदला नहीं जा सकता।"
-    ],
-    [
-     "मेरे आधार में नाम कक्षा 10 के सर्टिफिकेट से मेल नहीं खाता। क्या मैं फिर भी आवेदन कर सकता हूं?",
-     "फॉर्म आपके आधार के नाम और जन्मतिथि की जांच कक्षा 10 के सर्टिफिकेट से करता है, और मेल न खाने पर आवेदन रुक जाता है। पहले जो दस्तावेज़ गलत है उसे ठीक कराएं — आधार की जानकारी आधार केंद्र पर अपडेट हो सकती है, सर्टिफिकेट की गलती बोर्ड से ठीक होती है — और उसके बाद ही फॉर्म भरें।"
-    ],
-    [
-     "मुझे कौन-से दस्तावेज़ PDF में चाहिए, और किस साइज़ में?",
-     "कक्षा 10 की मार्कशीट या सर्टिफिकेट PDF में जाता है, और SC व ST उम्मीदवार जाति प्रमाण पत्र भी 400 KB से कम की PDF में अपलोड करते हैं। अगर जाति प्रमाण पत्र की PDF बड़ी है, तो शुरू करने से पहले उसे 400 KB या उससे कम में कंप्रेस कर लें — इस साइट पर यह कंप्रेसन आपके ब्राउज़र में होता है, बिना कुछ अपलोड किए।"
-    ],
-    [
-     "क्या जमा करने के बाद फॉर्म में सुधार कर सकता हूं?",
-     "हां। CEN 08/2026 के लिए सुधार विंडो 28 नवंबर से 7 दिसंबर 2026 तक है और इसकी फीस ₹250 है; यह ज़्यादातर फ़ील्ड कवर करती है। कुछ चीज़ें बिल्कुल नहीं बदली जा सकतीं, इसलिए पहले सबमिशन को ही अंतिम मानें और विंडो का इस्तेमाल सिर्फ़ असली गलतियों के लिए करें।"
-    ]
-   ]
-  },
-  {
    "slug": "jk-bank-po-photo-signature-size",
    "cat": "Photos",
    "fam": "image",
@@ -458,7 +365,7 @@
     "h:Do it without uploading anything",
     "p:Exam documents are identity documents, and uploading them to a random converter is exactly the kind of thing you should not do. Everything here runs inside your browser: the photo never leaves your device, there is no account, and nothing is stored. Compress, download, upload to the portal, done.",
     "p:Applying this season? The <a href=\"/exam-forms/\">Exam Form Centre — sarkari exam forms, last dates and photo-signature sizes</a> lists every open government exam form in one place, sorted by last date — check your exam’s exact photo-signature size, fees and deadline there before you start.",
-    "p:Live forms right now: the <a href=\"/guides/rrb-station-master-photo-signature-size/\">RRB Station Master guide</a> covers the live-photo rules, and the <a href=\"/exam-forms/opsc-aso-recruitment/\">OPSC ASO page</a> settles the computer-certificate question — every open form is listed in the <a href=\"/exam-forms/\">Exam Form Centre</a>."
+    "p:Live forms right now: the <a href=\"/exam-forms/opsc-aso-recruitment/\">OPSC ASO page</a> settles the computer-certificate question — every open form is listed in the <a href=\"/exam-forms/\">Exam Form Centre</a>."
    ],
    "tryUrl": "/compress-image-to-50kb/",
    "faq": [
@@ -508,7 +415,7 @@
     "h:बिना अपलोड किए करें",
     "p:परीक्षा के दस्तावेज़ पहचान के दस्तावेज़ होते हैं — इन्हें किसी अनजान कन्वर्टर पर अपलोड करना ठीक नहीं। यहां सब कुछ आपके ब्राउज़र में होता है: फोटो आपके डिवाइस से बाहर नहीं जाती, कोई अकाउंट नहीं, कुछ स्टोर नहीं होता। कंप्रेस करें, डाउनलोड करें, पोर्टल पर अपलोड करें — हो गया।",
     "p:इस season form भर रहे हो? <a href=\"/hi/exam-forms/\">परीक्षा फॉर्म केंद्र — सरकारी परीक्षा फॉर्म, अंतिम तिथि और फोटो-हस्ताक्षर size</a> पर हर खुला सरकारी परीक्षा फॉर्म एक जगह, अंतिम तिथि के क्रम में मिलता है — शुरू करने से पहले अपनी परीक्षा का सही size, शुल्क और अंतिम तिथि वहाँ देख लो।",
-    "p:अभी खुले फॉर्म: <a href=\"/hi/guides/rrb-station-master-photo-signature-hindi/\">RRB Station Master गाइड</a> में live photo के नियम हैं, और <a href=\"/hi/exam-forms/opsc-aso-recruitment/\">OPSC ASO पेज</a> पर कंप्यूटर प्रमाणपत्र वाला सवाल साफ़ किया गया है — सभी खुले फॉर्म <a href=\"/hi/exam-forms/\">परीक्षा फॉर्म केंद्र</a> में हैं।"
+    "p:अभी खुले फॉर्म: <a href=\"/hi/exam-forms/opsc-aso-recruitment/\">OPSC ASO पेज</a> पर कंप्यूटर प्रमाणपत्र वाला सवाल साफ़ किया गया है — सभी खुले फॉर्म <a href=\"/hi/exam-forms/\">परीक्षा फॉर्म केंद्र</a> में हैं।"
    ],
    "tryUrl": "/compress-image-to-50kb/",
    "faq": [

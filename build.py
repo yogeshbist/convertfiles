@@ -348,7 +348,7 @@ BELL_HTML = ('<div class="cf-bell-wrap" id="cfBellWrap">'
              '<label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label>'
              '<label><input type="checkbox" data-topic="results" checked> Results</label>'
              '<button type="button" class="cf-bell-off" id="cfBellOff">Alerts band karo</button>'
-             '</div></div><script src="/js/push.js" defer></script>')
+             '</div></div><script src="/js/push.js?v=%s" defer></script>') % VER
 
 
 # A URL whose path contains a bare null/undefined/None segment is always a
@@ -921,6 +921,12 @@ index = index.replace('>Facebook</a></span>',
 # use this template.
 if 'cfBellWrap' not in index:
     index = index.replace('</body>', BELL_HTML + '</body>', 1)
+# The on-disk template already carries the bell, so the guard above never
+# re-injects it — normalize the push.js tag to the current asset version on
+# every build, or browsers/SW/Cloudflare keep serving the first cached copy
+# forever (this is why the placeholder-key push.js survived the key deploy).
+index = re.sub(r'<script src="/js/push\.js(\?v=[0-9a-f]+)?" defer></script>',
+               '<script src="/js/push.js?v=%s" defer></script>' % VER, index)
 open('index.html', 'w').write(index)
 GENERATED.append('index.html')
 BASE = index

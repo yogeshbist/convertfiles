@@ -60431,15 +60431,16 @@
   "board_hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS)",
   "portal": "ibps.in",
   "posts": 1035,
-  "stage": "result-awaited",
+  "stage": "result-out",
   "dates": {
    "apply_start": "2026-07-01",
    "apply_end": "2026-07-21",
    "fee_end": "2026-07-21",
    "correction_start": "2026-07-29",
    "correction_end": "2026-07-30",
-   "exam": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026",
-   "exam_hi": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026"
+   "exam": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026",
+   "exam_hi": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026",
+   "result": "2026-12-08"
   },
   "guide": {
    "en": null,
@@ -60458,7 +60459,7 @@
   },
   "en": {
    "name": "IBPS SO Mains 2026",
-   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result is awaited — the Main exam was held on 1 November 2026 for 1,035 Specialist Officer posts. See the expected window, the official IBPS link, and what happens next.",
+   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result is OUT — declared on 8 December 2026. The Main exam was held on 1 November 2026 for 1,035 Specialist Officer posts. Check your interview shortlist status on the official IBPS result login.",
    "qual": "Graduate / PG in the relevant discipline (IT, Agriculture, Law, HR, Marketing, Rajbhasha), as per the post",
    "eligibility": [
     "Posts: 1,035 Specialist Officer (Scale-I) posts — IT Officer, Agricultural Field Officer, Rajbhasha Adhikari, Law Officer, HR/Personnel Officer and Marketing Officer — in participating public-sector banks (raised from 745 during the cycle).",
@@ -60529,7 +60530,7 @@
   },
   "hi": {
    "name": "IBPS SO Mains 2026",
-   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result ka intezaar hai — Main exam 1 November 2026 ko hua tha, 1,035 Specialist Officer posts ke liye. Expected window, IBPS ka official link aur aage ki prakriya dekho.",
+   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result AA GAYA hai — 8 December 2026 ko ghoshit. Main exam 1 November 2026 ko hua tha, 1,035 Specialist Officer posts ke liye. Interview shortlist ki sthiti official IBPS result login par dekho.",
    "qual": "Post ke hisaab se sambandhit vishay (IT, Agriculture, Law, HR, Marketing, Rajbhasha) me Graduate / PG",
    "eligibility": [
     "Posts: 1,035 Specialist Officer (Scale-I) posts — IT Officer, Agricultural Field Officer, Rajbhasha Adhikari, Law Officer, HR/Personnel Officer aur Marketing Officer — bhag lene wale public-sector bankon me (cycle ke dauraan 745 se badhaye gaye)।",
@@ -61510,8 +61511,8 @@
    "fee_end": "2026-10-31",
    "correction_start": "2026-11-02",
    "correction_end": "2026-11-04",
-   "exam": "CBT: 14–18 & 21 December 2026 · City slip: 25 November 2026 · Admit card: 7 December 2026",
-   "exam_hi": "CBT: 14–18 aur 21 December 2026 · City slip: 25 November 2026 · Admit card: 7 December 2026"
+   "exam": "CBT: 14–18 & 21 December 2026 · City slip: 25 November 2026 · Admit card: 8 December 2026 (OUT — all exam days)",
+   "exam_hi": "CBT: 14–18 aur 21 December 2026 · City slip: 25 November 2026 · Admit card: 8 December 2026 (AA GAYA — saare exam days)"
   },
   "guide": {
    "en": null,
@@ -61526,19 +61527,19 @@
    "result": null
   },
   "admit": {
-   "status": "expected",
-   "date": "2026-12-07",
-   "link": "https://ugcnet.nta.nic.in/",
-   "chip_en": "Admit card 7 Dec",
-   "chip_hi": "Admit card 7 Dec",
-   "note_en": "City intimation slip is out since 25 November 2026. The admit card — with your centre, date and shift — is scheduled for 7 December 2026 on this portal.",
-   "note_hi": "City intimation slip 25 November 2026 se uplabdh hai. Admit card — jisme tumhara centre, date aur shift hoga — 7 December 2026 ko isi portal par aayega।",
-   "hero_en": "Admit Card: Expected Today (7 Dec) — Direct Link Coming",
-   "hero_hi": "Admit Card: आज (7 Dec) expected है — Direct Link जल्द आ रहा है"
+   "status": "out",
+   "date": "2026-12-08",
+   "link": "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
+   "chip_en": "Admit card out",
+   "chip_hi": "Admit card आ गया",
+   "note_en": "The admit card is OUT since 8 December 2026 for all exam days (14–18 & 21 December). Log in with your application number and password + security pin to download it with the undertaking. Alternate link (Link 2): https://cnr.nic.in/AdmitCard/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg= — same login.",
+   "note_hi": "Admit card 8 December 2026 se AA GAYA hai — saare exam days (14–18 aur 21 December) ke liye. Application number aur password + security pin se login karke admit card aur undertaking download karo. Dusra link (Link 2): https://cnr.nic.in/AdmitCard/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg= — wahi login.",
+   "hero_en": "Admit Card OUT (8 Dec) — Download Now",
+   "hero_hi": "Admit Card आ गया (8 Dec) — अभी Download करो"
   },
   "en": {
    "name": "UGC NET December 2026",
-   "tagline": "UGC NET December 2026 admit card comes on 7 December 2026 — the city intimation slip is already out (25 November) and the exam runs on 14–18 and 21 December in 87 subjects. Download your hall ticket from the official NTA portal linked here.",
+   "tagline": "UGC NET December 2026 admit card is OUT since 8 December 2026 — the city intimation slip is already out (25 November) and the exam runs on 14–18 and 21 December in 87 subjects. Download your hall ticket from the official NTA login linked here.",
    "qual": "Master's degree with 55% marks (50% for OBC-NCL / EWS / SC / ST / PwD)",
    "eligibility": [
     "UGC NET decides eligibility for Junior Research Fellowship (JRF), appointment as Assistant Professor, and admission to Ph.D. programmes — it is an eligibility test, not a job recruitment, so there are no 'posts'.",
@@ -61619,7 +61620,7 @@
   },
   "hi": {
    "name": "UGC NET December 2026",
-   "tagline": "UGC NET December 2026 ka admit card 7 December 2026 ko aayega — city intimation slip aa chuki hai (25 November) aur exam 14–18 aur 21 December ko 87 subjects me hoga. Apna hall ticket yahan diye official NTA portal se download karo.",
+   "tagline": "UGC NET December 2026 ka admit card 8 December 2026 se AA GAYA hai — city intimation slip aa chuki hai (25 November) aur exam 14–18 aur 21 December ko 87 subjects me hoga. Apna hall ticket yahan diye official NTA login se download karo.",
    "qual": "Master's degree me 55% ank (OBC-NCL / EWS / SC / ST / PwD ke liye 50%)",
    "eligibility": [
     "UGC NET se Junior Research Fellowship (JRF), Assistant Professor ki niyukti, aur Ph.D. me pravesh ki yogyata tay hoti hai — ye ek eligibility test hai, koi naukri bharti nahi, isliye isme 'posts' nahi hote।",

@@ -3854,7 +3854,18 @@
   "posts": 350,
   "slug": "bel-probationary-engineer",
   "stage": "result-awaited",
-  "model": "bel-probationary-engineer-model-1"
+  "model": "bel-probationary-engineer-model-1",
+  "admit": {
+   "status": "out",
+   "date": "2026-12-09",
+   "link": "https://cdn.digialm.com//EForms/configuredHtml/33192/103061/uPVtXzjwivanf3RWlN/login.html",
+   "chip_en": "Admit card out",
+   "chip_hi": "Admit card आ गया",
+   "note_en": "The admit card is OUT since 9 December 2026 — log in with your User ID and password on DigiALM to download it. CBT tentatively on 22 December 2026.",
+   "note_hi": "Admit card 9 December 2026 se AA GAYA hai — DigiALM par User ID aur password se login karke download karo. CBT sambhavtah 22 December 2026 ko hai.",
+   "hero_en": "Admit Card OUT (9 Dec) — Download Now",
+   "hero_hi": "Admit Card आ गया (9 Dec) — अभी Download करो"
+  }
  },
  {
   "advt": "CWC/I-Manpower/DR/Rectt/2026/01",

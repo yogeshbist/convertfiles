@@ -3144,9 +3144,15 @@ for _d in _glob_st.glob('stories/*/'):
     _slug = _d.rstrip('/').split('/')[-1]
     if _slug not in STORY_MAP:
         _shutil_st.rmtree(_d, ignore_errors=True)
+for _d in _glob_st.glob('assets/stories/*/'):
+    _slug = _d.rstrip('/').split('/')[-1]
+    if _slug not in STORY_MAP:
+        _shutil_st.rmtree(_d, ignore_errors=True)
 for _slug, (_e, _s) in STORY_MAP.items():
     _pages = []
-    _alts = ['%s — %s posts, last date aur poori jankari' % (_s['kicker'], '{:,}'.format(_e['posts'])),
+    # Panel-recruitment exams (posts None) carry no vacancy count.
+    _posts_txt = '{:,} posts'.format(_e['posts']) if _e.get('posts') else 'panel recruitment'
+    _alts = ['%s — %s, last date aur poori jankari' % (_s['kicker'], _posts_txt),
              '%s — last date' % _s['kicker'], '%s — eligibility aur fee' % _s['kicker'],
              '%s — photo aur signature size' % _s['kicker'], '%s — poori jankari aur apply link' % _s['kicker']]
     for _i in range(1, 6):
@@ -3172,8 +3178,8 @@ for _slug, (_e, _s) in STORY_MAP.items():
         'publisher-logo-src="%s/assets/logo.png" poster-portrait-src="%s/assets/stories/%s/p1.jpg">'
         '%s</amp-story></body></html>'
         % (esc(_e['en']['name']), DOMAIN, _slug,
-           esc('%s: %s posts, last date %s — eligibility, fee, photo-signature size aur apply link, 5 slides me.' % (
-               _e['en']['name'], '{:,}'.format(_e['posts']), dstr(_e['dates']['apply_end'], 'en'))),
+           esc('%s: %s, last date %s — eligibility, fee, photo-signature size aur apply link, 5 slides me.' % (
+               _e['en']['name'], _posts_txt, dstr(_e['dates']['apply_end'], 'en'))),
            _AMP_BOILER, esc(_e['en']['name']), DOMAIN, DOMAIN, _slug, ''.join(_pages)))
     write('stories/' + _slug + '/index.html', _story_html)
 
@@ -3186,6 +3192,7 @@ if STORY_MAP:
     for _e in EXAMS_SORTED:
         if _e['slug'] not in STORY_MAP:
             continue
+        _card_posts = '{:,}'.format(_e['posts']) if _e.get('posts') else 'Panel'
         _scards.append('<article class="ecard"><div class="ecard-head"><span class="advt-chip">%s</span>'
                        '<span class="status-chip open">WEB STORY</span></div>'
                        '<a href="/stories/%s/"><img src="/assets/stories/%s/p1.jpg" alt="%s" '
@@ -3196,7 +3203,7 @@ if STORY_MAP:
                        '<p><a class="btn primary" href="/stories/%s/">Story Dekho</a> '
                        '<a class="btn" href="/exam-forms/%s/">Exam Page</a></p></article>'
                        % (esc(_e['advt']), _e['slug'], _e['slug'], esc(_e['en']['name']),
-                          _e['slug'], esc(_e['en']['name']), '{:,}'.format(_e['posts']),
+                          _e['slug'], esc(_e['en']['name']), _card_posts,
                           dstr(_e['dates']['apply_end'], 'en'), _e['slug'], _e['slug']))
     _shb.append('<div class="exam-grid">' + ''.join(_scards) + '</div>')
     _shb.append('</section>')

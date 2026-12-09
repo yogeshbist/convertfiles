@@ -122,7 +122,7 @@ def _center(d, y, text, font, fill, x0=70, x1=1010):
 
 
 def make_slides(facts, fields, outdir):
-    """facts: {posts:int, apply_end:date, today:date}; fields: stories.json row."""
+    """facts: {posts:int|None, apply_end:date, today:date}; fields: stories.json row."""
     os.makedirs(outdir, exist_ok=True)
     logo = Image.open(_LOGO).convert('RGBA')
     badge = fields.get('badge') or None
@@ -131,9 +131,14 @@ def make_slides(facts, fields, outdir):
     img = _base(0, badge, logo)
     img, d = _card(img)
     _center(d, 700, fields['kicker'], fit(fields['kicker'], 76), GREY)
-    posts = '{:,}'.format(facts['posts'])
+    if facts.get('posts'):
+        posts, posts_label = '{:,}'.format(facts['posts']), 'POSTS'
+    else:
+        # Panel recruitment (e.g. PAU Advt 03/2026): the notice gives no
+        # vacancy count, so the cover says PANEL instead of a number.
+        posts, posts_label = 'PANEL', 'RECRUITMENT'
     _center(d, 830, posts, fit(posts, 330), BLUE)
-    _center(d, 1220, 'POSTS', F(_fb, 140), INK)
+    _center(d, 1220, posts_label, F(_fb, 140), INK)
     _center(d, 1440, fields['cover_sub'], fit(fields['cover_sub'], 52, bold=False), GREY)
     img.convert('RGB').save(os.path.join(outdir, 'p1.jpg'), quality=86)
 

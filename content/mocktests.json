@@ -27,6 +27,34 @@
   "note_en": "Note: Ye questions pichle saal ke asal RRB NTPC exam se liye gaye hain aur <b>sirf practice / preparation ke liye</b> hain. Hum ye dawa nahi karte ki yehi questions aane wale exam me aayenge. Original paper me 100 questions the — 2 questions (Q.27, Q.75) ke official print me hi text adhoora tha, isliye is test me 98 rakhe gaye hain."
  },
  {
+  "slug": "rrb-ntpc-graduate-cbt1-2025-shift3",
+  "exam_slug": "rrb-ntpc-graduate",
+  "title_en": "RRB NTPC Graduate CBT-1 — 5 June 2025 Shift 3 Previous Year Paper Mock Test",
+  "title_hi": "RRB NTPC Graduate CBT-1 — 5 जून 2025 Shift 3 पिछला Paper Mock Test",
+  "paper_en": "Real paper: 5 June 2025, Shift 3 (4:30–6:00 PM) · CEN 05/2024 · Graduate Level",
+  "paper_hi": "असल paper: 5 जून 2025, Shift 3 (शाम 4:30–6:00) · CEN 05/2024 · Graduate Level",
+  "minutes": 90,
+  "neg": "1/3",
+  "data": "mock/rrb-ntpc-graduate-cbt1-2025-shift3.json",
+  "sections": [
+   [
+    "Mathematics",
+    28
+   ],
+   [
+    "General Intelligence & Reasoning",
+    30
+   ],
+   [
+    "General Awareness",
+    40
+   ]
+  ],
+  "crumb_en": "RRB NTPC Graduate CBT-1 Shift 3",
+  "note_en": "Note: Ye questions pichle saal ke asal RRB NTPC exam se liye gaye hain aur <b>sirf practice / preparation ke liye</b> hain. Hum ye dawa nahi karte ki yehi questions aane wale exam me aayenge. Original paper me 100 questions the — 2 questions (Q.28, Q.65) ke official print me hi text adhoora tha, isliye is test me 98 rakhe gaye hain.",
+  "note_hi": "नोट: ये सवाल पिछले साल के असल RRB NTPC exam से लिए गए हैं और <b>सिर्फ practice / preparation के लिए</b> हैं। हम ये दावा नहीं करते कि यही सवाल आने वाले exam में आएँगे। Original paper में 100 सवाल थे — 2 सवालों (Q.28, Q.65) का official print में ही text अधूरा था, इसलिए इस test में 98 रखे गए हैं।"
+ },
+ {
   "slug": "dsssb-je-electrical-pyq",
   "exam_slug": "dsssb-advt-06-2026",
   "title_en": "DSSSB JE (Electrical) — Previous Year Paper Mock Test",

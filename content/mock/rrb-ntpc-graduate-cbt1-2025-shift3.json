@@ -1,0 +1,1276 @@
+[
+ {
+  "src": 1,
+  "subject": "Reasoning",
+  "topic": "Puzzles & Seating",
+  "q": "Each of C, D, E, F, S, T and U has an exam on a different day of the week, starting from Monday and ending on Sunday of the same week. F has the exam on Friday. Only two people have their exams between T and F. Only four people have their exams between E and T. S has the exam immediately after U. D does not have the exam on Monday. How many people have their exams before D and after C?",
+  "options": [
+   "Four",
+   "Three",
+   "One",
+   "Two"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Maths",
+  "topic": "Time & Work, Pipes",
+  "q": "Robin and Varun together can paint a hall in 6 days. Robin alone can paint it in 42 days. In how many days can Varun alone paint it?",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "8"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 3,
+  "subject": "Maths",
+  "topic": "Ratio & Proportion",
+  "q": "In a bag containing red, green, and pink tokens, the ratio of red to green tokens was 7 : 20, while the ratio of pink to red tokens was 15 : 12. What was the ratio of green to pink tokens?",
+  "options": [
+   "16 : 7",
+   "19 : 12",
+   "11 : 5",
+   "25 : 7"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "General Awareness",
+  "topic": "Computer",
+  "q": "What happens when you press the Delete key after selecting a file in File Explorer in Windows OS?",
+  "options": [
+   "The file is opened.",
+   "The file is sent to the Recycle Bin.",
+   "The file is renamed.",
+   "The file is permanently deleted."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 5,
+  "subject": "Reasoning",
+  "topic": "Direction Sense",
+  "q": "Rajendra starts from point A and drives 9 km towards the north. He then takes a left turn, drives 7 km, turns left and drives 11 km. He then takes a left turn and drives 10 km. He takes a final left turn, drives 2 km and stops at point P. How far (shortest distance) and towards which direction should he drive in order to reach point A again? (All turns are 90 degree turns only unless specified.)",
+  "options": [
+   "3 km to the west",
+   "1 km to the west",
+   "2 km to the west",
+   "3 km to the east"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "Maths",
+  "topic": "Interest (SI & CI)",
+  "q": "Akshat invested ₹90,625 at 8% p.a. for 1 year at compound interest, compounded half-yearly. The amount received by him is:",
+  "options": [
+   "₹98,837",
+   "₹98,020",
+   "₹98,802",
+   "₹98,984"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who succeeded Chandragupta I as the ruler of the Gupta Empire?",
+  "options": [
+   "Skandagupta",
+   "Ramagupta",
+   "Samudragupta",
+   "Kumaragupta"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "What is the target number of houses to be built under the Pradhan Mantri Awas Yojana (Urban) by 2023-2024?",
+  "options": [
+   "3.32 crore",
+   "2.67 crore",
+   "1.89 crore",
+   "4.41 crore"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "Maths",
+  "topic": "HCF & LCM",
+  "q": "If the ratio of two numbers is 17 : 6 and the product of their LCM and their HCF is 102, then the sum of the reciprocals of the LCM and the HCF is:",
+  "options": [
+   "103/102",
+   "103/132",
+   "103/109",
+   "103/105"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The Shakas were defeated by which tribal group before entering India?",
+  "options": [
+   "The Parthians",
+   "The Yueh-chis",
+   "The Greeks",
+   "The Huns"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "A body of mass 10 kg is moving with a uniform velocity of 5 m/s. What is the net force acting on it?",
+  "options": [
+   "10 N",
+   "2 N",
+   "50 N",
+   "0 N"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "Maths",
+  "topic": "Statistics & Average",
+  "q": "A group of people consists of men, women and children. Among them, 20% are men, 50% are women and the rest are children, and their average weights are 45 kg, 50 kg and 50 kg, respectively. The average weight (in kg) of the group is.",
+  "options": [
+   "51",
+   "50",
+   "49",
+   "48"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "q": "Which criticism highlights the parliamentary system's departure from the principle of separation of powers?",
+  "options": [
+   "The President has absolute control over the Prime Minister.",
+   "The executive and legislature operate independently.",
+   "Ministers are appointed based on expertise rather than political affiliation.",
+   "The cabinet simultaneously leads the executive and legislature, creating a fusion of powers."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "Maths",
+  "topic": "Speed, Time & Distance",
+  "q": "A boat takes 51 minutes to go 10.2 km upstream. The ratio of the speed of the boat in still water to that of the stream is 7 : 6. How much total time (in hours) will the boat take to go 17.7 km upstream and 66.3 km downstream?",
+  "options": [
+   "0.3",
+   "2.1",
+   "1.9",
+   "3.4"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "Maths",
+  "topic": "Speed, Time & Distance",
+  "q": "From a taxi stand, two cabs start at a speed of 54 km/hr at an interval of 29 minutes, both cabs travelling in the same direction. A man coming in the opposite direction towards the taxi stand meets the cabs at an interval of 12 minutes. Find the speed (in km/hr) of the man.",
+  "options": [
+   "76.5",
+   "74.8",
+   "82.1",
+   "80.4"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "q": "Eklavya Model Residential Schools (EMRSs), the Government of India's education initiatives for tribal communities, were introduced in which year?",
+  "options": [
+   "1974-75",
+   "1997-98",
+   "2014-15",
+   "2018-19"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Reasoning",
+  "topic": "Series & Sequences",
+  "q": "What should come in place of the question mark (?) in the given series based on the English alphabetical order? JGM KHN LIO MJP ?",
+  "options": [
+   "NKR",
+   "NLQ",
+   "NKQ",
+   "NLR"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 18,
+  "subject": "Maths",
+  "topic": "Statistics & Average",
+  "q": "Following are the marks obtained by 5 students in a test: 45, 67, 80, 56 and 72. What is the range of the marks?",
+  "options": [
+   "35",
+   "45",
+   "80",
+   "40"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Reasoning",
+  "topic": "Series & Sequences",
+  "q": "What should come in place of the question mark (?) in the given series? 1001 1000 997 992 985 ?",
+  "options": [
+   "977",
+   "975",
+   "978",
+   "976"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 20,
+  "subject": "General Awareness",
+  "topic": "Computer",
+  "q": "What type of memory is used to store data temporarily while a computer is running?",
+  "options": [
+   "Cache",
+   "RAM",
+   "ROM",
+   "Hard Disk"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "Under the Bharatmala Pariyojana, how many kilometres of roads are slated for development to improve border and international connectivity?",
+  "options": [
+   "5,000 km",
+   "9,000 km",
+   "2,000 km",
+   "7,000 km"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 22,
+  "subject": "Maths",
+  "topic": "Geometry & Mensuration",
+  "q": "AB is parallel to CD. A transversal PQ intersects AB and CD at E and F, respectively, and ∠PEB = 59°. G is a point between AB and CD such that ∠BEG = 50° and ∠GFE = 33°. What is the measure of ∠EGF?",
+  "options": [
+   "76°",
+   "74°",
+   "80°",
+   "88°"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 23,
+  "subject": "Reasoning",
+  "topic": "Puzzles & Seating",
+  "q": "Study the given Venn diagram carefully and answer the questions. In the Venn diagram, three overlapping circles represent dentists, architects and electricians. The numbers in the sections are: dentists only - 22; architects only - 25; electricians only - 29; dentists and architects only - 4; dentists and electricians only - 5; architects and electricians only - 9; all three - 2. The numbers in different sections indicate the number of persons. How many electricians are there who are also architects but not dentists?",
+  "options": [
+   "5",
+   "9",
+   "2",
+   "4"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "Maths",
+  "topic": "Statistics & Average",
+  "q": "What is the mean of the following distribution? Marks: 19, 36, 60, 69, 85; No. of Students: 63, 62, 59, 17, 70.",
+  "options": [
+   "34",
+   "54",
+   "77",
+   "52"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "Reasoning",
+  "topic": "Puzzles & Seating",
+  "q": "A, B, C, D, E and F live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 6. The product of floors on which C and E live is 15. C lives immediately above B. The sum of floors on which D and E live is 7. How many people live between B and D?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Reasoning",
+  "topic": "Puzzles & Seating",
+  "q": "Seven people, I, J, K, L, O, P and Q are sitting in a row, facing north. Only five people sit between L and Q. P sits to the immediate left of Q. Only one person sits between P and I. O sits at some place to the left of K but at some place to the right of J. Who sits third from the left end of the line?",
+  "options": [
+   "J",
+   "O",
+   "Q",
+   "P"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "On 26 March 2025, where was the 8th State Level Coordination Committee (SLCC) meeting conducted by the Reserve Bank of India (RBI)?",
+  "options": [
+   "Guwahati",
+   "Kolkata",
+   "Gangtok",
+   "Imphal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 29,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The term 'complementary' in the context of DNA refers to which of the following properties?",
+  "options": [
+   "Identical chemical composition of both strands",
+   "Hydrogen bonding potential based on base specificity",
+   "Matching number of sugar-phosphate units",
+   "Parallel orientation of nucleotide chains"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Reasoning",
+  "topic": "Digit & Number Operations",
+  "q": "This question is based on the five, three-digit numbers given below. (Left) 662 268 547 409 909 (Right) (Example: 697 - First digit = 6, second digit = 9 and third digit = 7) (NOTE: All operations to be done from left to right.) What will be the resultant if the third digit of the highest number is subtracted from the first digit of the lowest number?",
+  "options": [
+   "-8",
+   "-4",
+   "-7",
+   "-6"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 31,
+  "subject": "Maths",
+  "topic": "Time & Work, Pipes",
+  "q": "Two pipes, A and B, can fill a tank of 7800 litres in 12 hours and 10 hours, respectively. If they are opened together, how many hours will they take to fill an empty tank of 8800 litres?",
+  "options": [
+   "70/13 hours",
+   "88/13 hours",
+   "80/13 hours",
+   "89/13 hours"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "General Awareness",
+  "topic": "Art & Culture",
+  "q": "What popular title is used to refer to the Bengali poet Jibanananda Das?",
+  "options": [
+   "Kobiraj of Kolkata",
+   "Rupashi Banglar Kabi",
+   "Bhasha Shaheed Kabi",
+   "Jibon Kobi"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which period in India's demographic history is marked by a sharp decline in mortality and persistently high fertility rates?",
+  "options": [
+   "Phase I (1901–1921)",
+   "Phase II (1921–1951)",
+   "Phase III (1951–1981)",
+   "Phase IV (1981–2001)"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "Reasoning",
+  "topic": "Digit & Number Operations",
+  "q": "If 2 is added to each even digit and 1 is subtracted from each odd digit in the number 6435127, what will be the sum of the second digit from the left and the third digit from the right in the new number thus formed?",
+  "options": [
+   "4",
+   "8",
+   "10",
+   "6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "Maths",
+  "topic": "Algebra",
+  "q": "If x - 1/x = 10, then the value of x^3 - 1/x^3 is:",
+  "options": [
+   "1386",
+   "986",
+   "992",
+   "1030"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 36,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which of the following regions in India is known for the Shola forests?",
+  "options": [
+   "Thar Desert",
+   "Sundarbans",
+   "Eastern Ghats",
+   "Western Ghats"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "A group of numbers and symbols is coded using letter codes as per the codes given below and the conditions that follow. Study the given codes and conditions and answer the question that follows. Note: If none of the conditions apply, then codes for the respective number/symbol are to be followed directly as given in the table. Table - Number/symbol to Code: 4-H, @-A, 7-J, #-B, 3-K, &-C, 8-L, *-D, 2-M, ^-E, 9-N, $-F, 6-P, +-G. Conditions: If the first element is a number and the last a symbol, the codes for these two (the first and the last elements) are to be interchanged. If the first element is an even number and the last an odd number, the first and last elements are to be coded as '('. If both second and third elements are perfect squares, the code of the third element will be the code for the second element. What will be the code for the following group? 4739",
+  "options": [
+   "(KJ(",
+   "HJKN",
+   "HKJN",
+   "(JK("
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "What was the theme of the 18th Pravasi Bharatiya Divas (PBD) Convention held in January 2025?",
+  "options": [
+   "Redefining Engagement with the Indian Diaspora",
+   "Engaging Diaspora for a Self-Reliant India",
+   "Strengthening Bonds: The Indian Diaspora and India@75",
+   "Diaspora's contribution to a Viksit Bharat"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 39,
+  "subject": "Reasoning",
+  "topic": "Analogy & Odd One Out",
+  "q": "54 is related to 59 following a certain logic. Following the same logic, 30 is related to 35. To which of the following is 11 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+  "options": [
+   "16",
+   "15",
+   "17",
+   "18"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "q": "When was the Protection of Human Rights Act passed in India?",
+  "options": [
+   "2006",
+   "2003",
+   "1996",
+   "1993"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "Maths",
+  "topic": "Statistics & Average",
+  "q": "Given are the ages (in years) of five people: 20, 30, 35, 40 and 45. Calculate the average age in years.",
+  "options": [
+   "30",
+   "32.5",
+   "34",
+   "35"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 42,
+  "subject": "Maths",
+  "topic": "Ratio & Proportion",
+  "q": "Which of the following ratios is greatest?",
+  "options": [
+   "40 : 70",
+   "50 : 59",
+   "41 : 64",
+   "26 : 90"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "General Awareness",
+  "topic": "Computer",
+  "q": "How many unique characters can be represented using the standard ASCII code?",
+  "options": [
+   "512",
+   "256",
+   "128",
+   "64"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "MILK is related to TPSR in a certain way based on the English alphabetical order. In the same way, POT is related to WVA. To which of the given options is NATION related, following the same logic?",
+  "options": [
+   "UHAAUV",
+   "UHAPUV",
+   "UHAPUU",
+   "UHAPVU"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "q": "Which Article of the Indian Constitution explicitly declares laws violating Fundamental Rights as void?",
+  "options": [
+   "Article 143",
+   "Article 32",
+   "Article 226",
+   "Article 13"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "PM Modi's visit to which country in November 2024 marked the first by an Indian Prime Minister in 17 years?",
+  "options": [
+   "Nigeria",
+   "Ethiopia",
+   "Tanzania",
+   "Ghana"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "General Awareness",
+  "topic": "Computer",
+  "q": "What is the fundamental difference between a 'cold boot' and a 'warm boot' of a computer system?",
+  "options": [
+   "A cold boot is initiated by the user, while a warm boot is initiated by the operating system due to an error.",
+   "A cold boot preserves the current state of applications, while a warm boot closes them.",
+   "A cold boot only reloads the kernel, while a warm boot reinitializes all hardware components.",
+   "A cold boot restarts the operating system from a powered-off state, while a warm boot restarts it from a running state."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "In 2025, which Indian state initiated scientific coal mining after a decade-long ban on unscientific mining practices?",
+  "options": [
+   "Odisha",
+   "Jharkhand",
+   "Chhattisgarh",
+   "Meghalaya"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "Reasoning",
+  "topic": "Direction Sense",
+  "q": "Sudeep starts from Point A and drives 3 km towards south. He then takes a left turn, drives 4 km, turns right and drives 4 km. He then takes a left turn and drives 3 km. He takes a final left turn, drives 7 km and stops at Point B. How far (shortest distance) and towards which direction should he drive in order to reach Point A again (all turns are 90° turns only unless specified)?",
+  "options": [
+   "7 km; West",
+   "7 km; East",
+   "6 km; East",
+   "6 km; West"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Reasoning",
+  "topic": "Series & Sequences",
+  "q": "Refer to the following number and symbol series and answer the question that follows. Counting to be done from left to right only. All numbers are single-digit numbers. (Left) 2 * 3 & @ @ 6 4 $ @ 3 * % 6 2 1 3 9 7 8 2 € (Right) How many such numbers are there each of which is immediately preceded by a number and also immediately followed by a symbol?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "4"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 51,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Bhawani Pathak and Devi Choudhurani were famous leaders associated with which of the following?",
+  "options": [
+   "Chuar Rebellion",
+   "Indigo Rebellion",
+   "Munda Rebellion",
+   "Fakir and Sanyasi Rebellion"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 52,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "In March 2025, the Indian government sought parliamentary approval for additional spending. Which sector was allocated funds for upgrading networks in underserved areas?",
+  "options": [
+   "Education",
+   "Transportation",
+   "Healthcare",
+   "Telecommunications"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which state has the longest coastline in mainland India?",
+  "options": [
+   "Andhra Pradesh",
+   "Tamil Nadu",
+   "Gujarat",
+   "Maharashtra"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 54,
+  "subject": "Reasoning",
+  "topic": "Analogy & Odd One Out",
+  "q": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+  "options": [
+   "UT - WV",
+   "NM - PO",
+   "NQ - RM",
+   "SR - UT"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "Reasoning",
+  "topic": "Blood Relations",
+  "q": "In a certain code language, A + B means 'A is the mother of B', A - B means 'A is the brother of B', A × B means 'A is the wife of B' and A ÷ B means 'A is the father of B'. How is M related to Q if 'M + N × O - P ÷ Q'?",
+  "options": [
+   "Mother's brother's wife's sister",
+   "Father's brother's wife's sister",
+   "Mother's brother's wife's mother",
+   "Father's brother's wife's mother"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 56,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "In India, irrigation projects with a Cultivable Command Area (CCA) of more than 10,000 hectares are classified as:",
+  "options": [
+   "Minor Projects",
+   "Major Projects",
+   "Micro Projects",
+   "Local Projects"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 57,
+  "subject": "Maths",
+  "topic": "Percentage",
+  "q": "A cook earns ₹8,400 per month. If she spends 60% of it each month, how much will she save (in ₹) by one-fourth of a year?",
+  "options": [
+   "5,040",
+   "7,200",
+   "12000",
+   "10,080"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 58,
+  "subject": "Maths",
+  "topic": "Geometry & Mensuration",
+  "q": "In a circle, the length of a chord is 12 cm and the perpendicular distance from the centre of the circle to the chord is 5 cm. What is the radius of the circle? (Rounded up to two decimal places.)",
+  "options": [
+   "10.25 cm",
+   "6.97 cm",
+   "7.81 cm",
+   "9.87 cm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "What is the capital expenditure (CAPEX) allocated for Indian Railways in the financial year 2024-25?",
+  "options": [
+   "₹2.20 lakh crore",
+   "₹3.00 lakh crore",
+   "₹1.76 lakh crore",
+   "₹2.62 lakh crore"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 60,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "A group of numbers and symbols is coded using letter codes as per the codes given below and the conditions that follow. Study the given codes and conditions and answer the question that follows. Note: If none of the conditions apply, then codes for the respective number/symbol are to be followed directly as given in the table. Number/Symbol: 3, 9, @, &, 2, 7, 5, %, 1, 8, Δ, 4, 6. Code: L, C, Z, M, D, W, A, P, R, T, F, B, K. Conditions: (i) If the first element is a symbol and the last a number, the codes for these two (the first and the last elements) are to be interchanged. (ii) If the first element is an odd number and the last an even number, the first and last elements are to be coded as ©. (iii) If both second and third elements are perfect squares, the third element is to be coded as the code for the second element. What will be the code for the following group? @ 9 3 8 5",
+  "options": [
+   "ZCBTA",
+   "ACBTZ",
+   "ACLTZ",
+   "ZBCTA"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 61,
+  "subject": "Reasoning",
+  "topic": "Analogy & Odd One Out",
+  "q": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of ::? # : LQT :: AJM : %",
+  "options": [
+   "# = JPT, % = CKR",
+   "# = JRM, % = COP",
+   "# = JPR, % = CKO",
+   "# = JQM, % = CPK"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "Maths",
+  "topic": "Profit & Loss",
+  "q": "A vendor sold 4 chocolates for ₹1, thereby gaining 100%. How many chocolates did he buy for ₹1?",
+  "options": [
+   "8",
+   "12",
+   "14",
+   "10"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "q": "Which institution has been established by the 74th Constitutional Amendment, 1992, to conduct municipal elections in each State?",
+  "options": [
+   "National Election Commission",
+   "Regional Election Commission",
+   "Local Election Commission",
+   "State Election Commission"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "Maths",
+  "topic": "Percentage",
+  "q": "In an election, there were two candidates. One of the candidates secured 48% of the votes and was defeated by the other candidate by 756 votes. Find the total number of votes polled.",
+  "options": [
+   "17,800",
+   "19,500",
+   "18900",
+   "15,600"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 66,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "Who will be the first Indian astronaut to travel to the International Space Station (ISS) as part of Axiom Mission 4?",
+  "options": [
+   "Ashish Khanna",
+   "Sunita Williams",
+   "Rakesh Sharma",
+   "Shubhanshu Shukla"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Maths",
+  "topic": "Number System & Simplification",
+  "q": "³√1331/⁴√10000 × 5/33 × 30 =",
+  "options": [
+   "6",
+   "13",
+   "9",
+   "5"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 68,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who authored the book 'Hind Swaraj', which outlined the principles of non-violent resistance and self-rule?",
+  "options": [
+   "Mahatma Gandhi",
+   "Bal Gangadhar Tilak",
+   "Jawaharlal Nehru",
+   "Gopal Krishna Gokhale"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "General Awareness",
+  "topic": "Computer",
+  "q": "What happens if you try to open a MS PowerPoint presentation created in a newer version (e.g., MS PowerPoint 2021) in an older version (e.g., MS PowerPoint 2010)?",
+  "options": [
+   "The file will open normally with all features intact.",
+   "MS PowerPoint will display an error and refuse to open the file.",
+   "The file will open in Compatibility Mode with limited features.",
+   "The file will be automatically converted to a PDF."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 70,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "According to the State Bank of India (SBI) report on India's poverty rate for 2024, what is the estimated national poverty rate?",
+  "options": [
+   "4.0% to 4.5%",
+   "4.5% to 5.0%",
+   "3.5% to 4.0%",
+   "5.5% to 6.0%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which of the following foods would you advise to neutralise excess stomach acids?",
+  "options": [
+   "Baking soda",
+   "Vinegar",
+   "Spicy peppers",
+   "Lemon juice"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "According to the Future of Jobs Report 2025, which of the following is identified as the most transformative trend for businesses by 2030?",
+  "options": [
+   "Robotics and automation",
+   "Broadening digital access",
+   "Energy generation and storage",
+   "Health and information processing"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "Maths",
+  "topic": "Interest (SI & CI)",
+  "q": "At what rate of interest (in percentage) per year will a sum of money double itself in 5 years on simple interest?",
+  "options": [
+   "20%",
+   "22%",
+   "40%",
+   "18%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Reasoning",
+  "topic": "Analogy & Odd One Out",
+  "q": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is NOT based on the number of consonants/vowels or their position in the letter cluster)",
+  "options": [
+   "KN - LO",
+   "DH - FP",
+   "PS - QT",
+   "GJ - HK"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "India's first indigenous CAR-T therapy and gene therapy for Hemophilia, discussed during the 7th PM-STIAC meeting in January 2025, were presented by experts from which institutions?",
+  "options": [
+   "IIT Bombay and St. John's Hospital, Bengaluru",
+   "CSIR and JIPMER, Puducherry",
+   "IISc, Bengaluru, and AIIMS, Delhi",
+   "NIPER and PGIMER, Chandigarh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Maths",
+  "topic": "Number System & Simplification",
+  "q": "Simplify: 144 ÷ [8/4 × {7 + 7 − (5 + 8 − (9 + 2))}]",
+  "options": [
+   "6",
+   "11",
+   "3",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 77,
+  "subject": "Maths",
+  "topic": "Profit & Loss",
+  "q": "If the selling price of a bed is 2-times of initial, then the profit is 10-times of initial. Find the initial profit percentage (in %).",
+  "options": [
+   "500",
+   "20",
+   "12.5",
+   "400"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 78,
+  "subject": "Maths",
+  "topic": "Profit & Loss",
+  "q": "An article was bought for ₹1,300. Its price was marked up by 35%. Thereafter it was sold at a discount of 20% on the marked price. What was the percentage profit on the transaction?",
+  "options": [
+   "8%",
+   "6%",
+   "7%",
+   "10%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "KF 17 is related to HB 6 in a certain way. In the same way, KH 12 is related to HD 1. To which of the following is LP –6 related following the same logic?",
+  "options": [
+   "MP –13",
+   "PL –19",
+   "IL –17",
+   "HI –18"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "Maths",
+  "topic": "Algebra",
+  "q": "Arvind is now 40 years old and Asha is 25 years old. How many years ago from now was Arvind four times as old as Asha?",
+  "options": [
+   "25 years",
+   "20 years",
+   "15 years",
+   "10 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "Reasoning",
+  "topic": "Puzzles & Seating",
+  "q": "Each of O, P, Q, R, S, T and U has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. S has an exam on Wednesday. R has an exam on one of the days after P and T has an exam on one of the days before Q. U has an exam immediately after O and S has an exam immediately before O. T has an exam on one of the days after U. How many people have an exam between S and Q?",
+  "options": [
+   "Two",
+   "Five",
+   "Four",
+   "Three"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 82,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Which of the following statements is/are correct regarding the Indian National Congress (INC)? a) The INC was founded in 1885 by Allan Octavian Hume. b) The first session of the INC was held in Pune under the presidency of WC Bonnerjee.",
+  "options": [
+   "Only a",
+   "Only b",
+   "Both a and b",
+   "Neither a nor b"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "Maths",
+  "topic": "Algebra",
+  "q": "If sum and product of the roots of a quadratic equation are (4−3√2) find the quadratic equation.",
+  "options": [
+   "x² + (4−3√2)x − 28 = 0",
+   "x² + (4+3√2)x + 28 = 0",
+   "x² − (4−3√2)x − 28 = 0",
+   "x² − (4+3√2)x + 28 = 0"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "Who among the following was recognised in the 2025 TIME Earth Awards for environmental justice advocacy for marginalised communities?",
+  "options": [
+   "Catherine Coleman Flowers",
+   "Selassie Atadika",
+   "Jay Inslee",
+   "Michael Bloomberg"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "Maths",
+  "topic": "Number System & Simplification",
+  "q": "Which of the following numbers is divisible by 7?",
+  "options": [
+   "87",
+   "875",
+   "894",
+   "687"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "Reasoning",
+  "topic": "Analogy & Odd One Out",
+  "q": "Select the pair that follows the same pattern as that followed by the two sets of pairs given below. Both pairs follow the same pattern. PIL : TMP NAP : RET",
+  "options": [
+   "SPL : WLH",
+   "NLI : JPM",
+   "SWT : WAX",
+   "BGM : GKQ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "q": "Under the Fifth Schedule, the Governor's regulations in Scheduled Areas can prohibit or restrict which of the following?",
+  "options": [
+   "Tax collection",
+   "Land transfers",
+   "Water usage",
+   "Freedom of speech"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "General Awareness",
+  "topic": "Art & Culture",
+  "q": "Who among the following received the Padma shri award in 2025 in the category of 'Others–Spiritualism' Posthumously?",
+  "options": [
+   "MD Srinivas",
+   "Lama Lobzang",
+   "Libia Lobo Sardesai",
+   "Madugula Nagaphani Sarma"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 89,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "A group of numbers and symbols is coded using letter codes as per the codes given below and the conditions that follow. Study the given codes and conditions and answer the question that follows. Note: If none of the conditions apply, then codes for the respective number/symbol are to be followed directly as given in the table. Number/symbol: 2, @, 9, 5, $, &, 3, %, #, 7, +, 4, 8, 6. Code: T, F, A, J, L, E, W, Q, D, P, R, B, U, S. Conditions: If the first element is a symbol and the last a number, the codes for these two (the first and the last elements) are to be interchanged. If the first element is an odd number and the last an even number, the first and last elements are to be coded as ©. If both second and third elements are perfect squares, the third element is to be coded as the code for the second element. If none of the above conditions are met, then the elements are to be simply coded as per the codes given in the question. What will be the code for the following group? @ 2 4 7 +",
+  "options": [
+   "FBBPR",
+   "RBBPF",
+   "RTBPF",
+   "FTBPR"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 90,
+  "subject": "Reasoning",
+  "topic": "Mathematical Operations",
+  "q": "If '+' means '-', '-' means '×', '×' means '÷' and '÷' means '+', then what will come in place of the question mark (?) in the following equation? 13 – 780 × 12 ÷ 16 + 32 = ?",
+  "options": [
+   "829",
+   "1232",
+   "929",
+   "815"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 91,
+  "subject": "Reasoning",
+  "topic": "Series & Sequences",
+  "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 62 61.1 60.2 59.3 58.4 57.5 ?",
+  "options": [
+   "56.2",
+   "56.6",
+   "56.8",
+   "56.4"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "Maths",
+  "topic": "Geometry & Mensuration",
+  "q": "A solid metallic sphere of radius 10 cm is melted and recast into 125 identical spheres. What is the ratio of the surface area of the original sphere to the total surface area of 6 smaller spheres so formed?",
+  "options": [
+   "25 : 6",
+   "109 : 84",
+   "25 : 96",
+   "49 : 108"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 93,
+  "subject": "Reasoning",
+  "topic": "Series & Sequences",
+  "q": "What should come in place of the question mark (?) in the given series based on the English alphabetical order? SKC WOG ASK EWO ?",
+  "options": [
+   "IAS",
+   "ASI",
+   "AIS",
+   "ISA"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "This question is based on the words given below. (Left) BAD FIG ICE NOT (Right) In each of the words, each vowel is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding in the English alphabetical order. In how many letter clusters thus formed, will no vowel appear?",
+  "options": [
+   "Three",
+   "Two",
+   "One",
+   "None"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 95,
+  "subject": "Maths",
+  "topic": "Ratio & Proportion",
+  "q": "Alok, Gita, and Suresh invest ₹56,000, ₹52,000, and ₹69,000 respectively to start a business. At the end of the year, the total profit earned is ₹76,700. 31% of the total profit earned is given to charity and the rest is divided among them in the ratio of their investment. What will be the share of Suresh (in ₹)?",
+  "options": [
+   "20,551",
+   "20,727",
+   "20,693",
+   "20,631"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 96,
+  "subject": "Reasoning",
+  "topic": "Mathematical Operations",
+  "q": "What will come in place of the question mark (?) in the following equation, if '+' and '–' are interchanged and '×' and '÷' are interchanged? 54 ÷ 11 + 272 × 8 – 114 = ?",
+  "options": [
+   "672",
+   "675",
+   "673",
+   "674"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Reasoning",
+  "topic": "Puzzles & Seating",
+  "q": "L, M, N, O, P, Q, and R are sitting around a circular table facing the centre. M is sitting to the immediate right of Q and immediate left of O. N is sitting to the immediate right of O. P is sitting to the immediate left of L. R is sitting to the immediate right of L and immediate left of Q. The position of how many persons will remain unchanged if all the persons are arranged in alphabetical order in clockwise direction starting from L (including L)?",
+  "options": [
+   "5",
+   "1",
+   "3",
+   "4"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "General Awareness",
+  "topic": "Art & Culture",
+  "q": "Which writer authored 'Baluta', recognised as the pioneering Dalit autobiographical work in the Marathi language?",
+  "options": [
+   "Namdeo Dhasal",
+   "Sharankumar Limbale",
+   "Daya Pawar",
+   "Omprakash Valmiki"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "General Awareness",
+  "topic": "Current Affairs",
+  "q": "The Waqf (Amendment) Act, 2025 introduced which significant change to the composition of Waqf Boards?",
+  "options": [
+   "Inclusion of non-Muslim members",
+   "Privatisation of Waqf properties",
+   "Exemption from government audits",
+   "Abolition of State Waqf Boards"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 100,
+  "subject": "Reasoning",
+  "topic": "Mathematical Operations",
+  "q": "If 'A' stands for '÷', 'B' stands for '×', 'C' stands for '+', and 'D' stands for '–', what will come in place of the question mark (?) in the following equation? 45 B 14 A 21 D 17 C 25 = ?",
+  "options": [
+   "42",
+   "38",
+   "36",
+   "54"
+  ],
+  "correct": 2
+ }
+]

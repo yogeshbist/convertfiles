@@ -1477,7 +1477,8 @@
   "portal": "upsssc.gov.in",
   "posts": 1784,
   "slug": "upsssc-lower-pcs",
-  "model": "upsssc-lower-pcs-model-1"
+  "model": "upsssc-lower-pcs-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "CEN 09/2026",
@@ -12363,7 +12364,8 @@
   "portal": "psc.ap.gov.in",
   "posts": 160,
   "slug": "appsc-diet-lecturer",
-  "model": "appsc-diet-lecturer-model-1"
+  "model": "appsc-diet-lecturer-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notices ED/KEA/42–43/Ne.V/2026",
@@ -21113,7 +21115,8 @@
   "portal": "mpsconline.gov.in",
   "posts": 524,
   "slug": "mpsc-state-services-2026",
-  "model": "mpsc-state-services-model-1"
+  "model": "mpsc-state-services-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. 07/2026",
@@ -30015,7 +30018,8 @@
   "photo_kind": "upload",
   "portal": "cmpcollege.ac.in",
   "posts": 44,
-  "slug": "cmp-assistant-professor-2026"
+  "slug": "cmp-assistant-professor-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 03/2026 (Amended)",
@@ -39998,7 +40002,8 @@
   "portal": "psc.ap.gov.in",
   "posts": 160,
   "slug": "appsc-senior-lecturer-lecturer-diet-2026",
-  "model": "appsc-diet-lecturer-model-1"
+  "model": "appsc-diet-lecturer-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. NaBFID/REC/EVP/2026-27/02",
@@ -41371,7 +41376,8 @@
   "photo_kind": "upload",
   "portal": "nabi.res.in",
   "posts": 2,
-  "slug": "bric-nabi-technical-officer-research-associate-2026"
+  "slug": "bric-nabi-technical-officer-research-associate-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. AIIMS-BLS(B-I)(2)(5)(Vol-VI)/25-1631",
@@ -49306,7 +49312,8 @@
   "photo_kind": "upload",
   "portal": "ayodhya.nic.in",
   "posts": 11,
-  "slug": "cmo-ayodhya-medical-officer-2026"
+  "slug": "cmo-ayodhya-medical-officer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. 03/2026",
@@ -49773,7 +49780,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ndtl-research-associate-1-2026",
@@ -53576,7 +53584,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "punjab-sind-bank-specialist-officer-2026",

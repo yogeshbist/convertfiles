@@ -22185,7 +22185,7 @@
   "portal": "uppsc.up.nic.in",
   "posts": 25,
   "slug": "uppsc-various-posts-2026",
-  "stage": "result-awaited",
+  "stage": null,
   "model": "uppsc-programmer-grade-2-model-1"
  },
  {
@@ -28489,7 +28489,8 @@
   "photo_kind": "upload",
   "portal": "pb.icf.gov.in",
   "posts": 17,
-  "slug": "icf-sports-quota-2026"
+  "slug": "icf-sports-quota-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. PLR/BPSCL/05/2026/07",
@@ -42512,7 +42513,8 @@
   "photo_kind": "upload",
   "portal": "engineersindia.com",
   "posts": 87,
-  "slug": "eil-associate-engineer-2026"
+  "slug": "eil-associate-engineer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 6050/HR/HLS&SCB2026-27",
@@ -42739,7 +42741,8 @@
   "photo_kind": "upload",
   "portal": "bel-india.in",
   "posts": 23,
-  "slug": "bel-field-operation-engineer-2026"
+  "slug": "bel-field-operation-engineer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. IIE-21/2026-4273/OSSC",
@@ -44748,7 +44751,8 @@
   "photo_kind": "upload",
   "portal": "upanganwadibharti.in",
   "posts": 1338,
-  "slug": "up-anganwadi-worker-2026"
+  "slug": "up-anganwadi-worker-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "District notifications 2026-27 (GO dated 17 Sep 2025)",
@@ -49580,7 +49584,8 @@
   "portal": "r.pau-apms.in",
   "posts": null,
   "slug": "pau-teaching-non-teaching-2026",
-  "model": "pau-sanitary-inspector-model-1"
+  "model": "pau-sanitary-inspector-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "ccras-phd-fellowship-jrf-2026",
@@ -51799,7 +51804,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "du-senior-assistant-assistant-2026",

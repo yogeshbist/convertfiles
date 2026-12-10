@@ -390,6 +390,44 @@ def exam_stage(e):
     return e.get('stage') or 'open'
 
 
+def jobposting_ld(e, lang):
+    """JobPosting JSON-LD for an OPEN exam page (Indexing API requirement:
+    the API only accepts pages carrying JobPosting structured data).
+    Only fields taken straight from exams.json — nothing invented:
+    no employmentType / baseSalary / region, because exams.json holds
+    those only as free text, never as structured fields. jobLocation is
+    country-only (IN) for the same reason. Called only for open exams;
+    closed pages must NEVER carry a JobPosting (expired posting)."""
+    c, d = e[lang], e['dates']
+    jp = {
+        '@context': 'https://schema.org',
+        '@type': 'JobPosting',
+        'title': c['name'],
+        'description': c['tagline'],
+        'identifier': {
+            '@type': 'PropertyValue',
+            'name': e['board_en'],
+            'value': e['advt'],
+        },
+        'datePosted': d['apply_start'],
+        'validThrough': d['apply_end'],
+        'hiringOrganization': {
+            '@type': 'Organization',
+            'name': e['board_en'],
+            'sameAs': e['links']['site'],
+        },
+        'jobLocation': [{
+            '@type': 'Place',
+            'address': {'@type': 'PostalAddress', 'addressCountry': 'IN'},
+        }],
+        'url': DOMAIN + '/' + exam_path(e, lang),
+        'directApply': False,
+    }
+    if e.get('posts'):
+        jp['totalJobOpenings'] = e['posts']
+    return jp
+
+
 def exam_closed_date(e):
     """The day the form fully closed: correction end when there was one."""
     return e['dates'].get('correction_end') or e['dates']['apply_end']
@@ -2339,7 +2377,11 @@ def exam_detail(e, lang):
             title = '%s Admit Card 2026 — Download Link, Exam Date' % _base
         desc = c['tagline'] + (' Official admit-card link, exam date, reporting time aur exam-day checklist — bilkul free।' if hi else
                                ' Official admit-card download link, exam date, reporting time and exam-day checklist — free.')
-    page = replace_block(BASE, 'page:meta', page_meta(title, desc, path, extra_meta=exam_hreflang(e), jsonld=[crumb_ld, faq_ld]))
+    _jsonld = [crumb_ld, faq_ld]
+    if _stage == 'open':
+        # JobPosting only while the form runs — never on closed pages.
+        _jsonld.append(jobposting_ld(e, lang))
+    page = replace_block(BASE, 'page:meta', page_meta(title, desc, path, extra_meta=exam_hreflang(e), jsonld=_jsonld))
     if hi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
     page = replace_block(page, 'page:body', '\n'.join(body))

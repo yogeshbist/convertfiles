@@ -7091,5 +7091,41 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPPSC Civil Judge (Junior Division) Prelims (Advt. No. A-6/E-1/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Paper-I General Knowledge (150 questions, 150 marks, 2 ghante) + Paper-II Law (150 questions, 300 marks, 2 ghante), galat jawab par us sawal ke marks ka 1/3 negative. Site ke format ke kaaran <b>do papers ek hi test me</b> rakhe gaye hain aur kul samay 240 minute rakha hai — asal exam me dono papers alag-alag hote hain. Ek seema: asal exam me Law ke sawal <b>2 marks</b> ke hote hain (kul 450 marks), lekin ye practice engine har sawal ko barabar (1 mark) deta hai, isliye is test ka score asal marking ke hisaab se nahi hoga. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ipa-junior-engineer-model-1",
+  "exam_slug": "ipa-junior-engineer-2026",
+  "kind": "model",
+  "title_en": "IPA Junior Engineer (ALHW) — Model Paper (Sample Test)",
+  "title_hi": "IPA Junior Engineer (ALHW) — मॉडल Paper (Sample Test)",
+  "crumb_en": "IPA Junior Engineer",
+  "paper_en": "Model paper (sample test) on the official CBT pattern · Technical Specialization 50 · Reasoning 15 · Quantitative Aptitude 15 · General Awareness 10 · English Language 10 · 100 questions · 120 minutes",
+  "paper_hi": "Official CBT pattern par bana model paper (sample test) · Technical Specialization 50 · Reasoning 15 · Quantitative Aptitude 15 · General Awareness 10 · English Language 10 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ipa-junior-engineer-model-1.json",
+  "sections": [
+   [
+    "Technical Specialization",
+    50
+   ],
+   [
+    "Test of Reasoning",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "General Awareness",
+    10
+   ],
+   [
+    "English Language",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne IPA Junior Engineer (ALHW) CBT ke <b>official pattern</b> (Advt. No. 2026/ALHW/01: Technical Specialization 50, Reasoning 15, Quantitative Aptitude 15, General Awareness 10, English Language 10; kul 100 sawal, 100 marks, 120 minute; galat jawab par us sawal ke marks ka 1/4 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Ek zaroori baat: asal exam me Technical section branch-specific hota hai (Civil aur Mechanical ke alag papers) — is ek model paper me technical 50 sawal <b>25 Civil + 25 Mechanical</b> rakhe gaye hain, isliye apni branch ke sawalon par khaas dhyaan dein. Section ke andar ka topic bantwara advertisement me nahi diya gaya, wo model ka apna hai (diploma-level topics). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

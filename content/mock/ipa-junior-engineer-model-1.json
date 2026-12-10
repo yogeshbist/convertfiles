@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Concrete Technology",
+  "q": "In the concrete grade designation M25, what does the number 25 represent?",
+  "options": [
+   "Water content of 25 litres per bag of cement",
+   "Characteristic compressive strength of 25 N/mm² at 28 days",
+   "Aggregate size of 25 mm",
+   "Cement content of 250 kg per cubic metre"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Concrete Technology",
+  "q": "Keeping other factors constant, increasing the water–cement ratio of a concrete mix generally:",
+  "options": [
+   "Increases its compressive strength",
+   "Has no effect on strength",
+   "Increases strength but reduces workability",
+   "Decreases its compressive strength"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Concrete Technology",
+  "q": "The slump test on fresh concrete is primarily used to measure its:",
+  "options": [
+   "Workability",
+   "Compressive strength",
+   "Setting time",
+   "Air content"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 4,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Building Materials",
+  "q": "The standard modular size of a brick in India (without mortar) is:",
+  "options": [
+   "230 mm × 110 mm × 70 mm",
+   "200 mm × 100 mm × 100 mm",
+   "190 mm × 90 mm × 90 mm",
+   "190 mm × 90 mm × 40 mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Cement",
+  "q": "The minimum initial setting time specified for ordinary Portland cement is:",
+  "options": [
+   "10 minutes",
+   "30 minutes",
+   "60 minutes",
+   "600 minutes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Surveying",
+  "q": "On a contour map, contour lines that are very close to each other indicate:",
+  "options": [
+   "A flat plain",
+   "A valley floor",
+   "Uniform gentle slope",
+   "A steep slope"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Levelling",
+  "q": "The reduced level of a benchmark is 100.00 m and the back sight reading on it is 1.50 m. The height of the instrument is:",
+  "options": [
+   "101.50 m",
+   "98.50 m",
+   "100.15 m",
+   "101.05 m"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Surveying",
+  "q": "A theodolite is mainly used for measuring:",
+  "options": [
+   "Only horizontal distances",
+   "Earth pressure",
+   "Horizontal and vertical angles",
+   "Soil moisture content"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Soil Mechanics",
+  "q": "The void ratio of a soil is defined as the ratio of:",
+  "options": [
+   "Volume of voids to total volume",
+   "Volume of voids to volume of solids",
+   "Weight of water to weight of solids",
+   "Volume of solids to total volume"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 10,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Foundation Engineering",
+  "q": "Which field test is commonly used to estimate the bearing capacity of soil at foundation level?",
+  "options": [
+   "Slump test",
+   "Penetration test on bitumen",
+   "Los Angeles abrasion test",
+   "Plate load test"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "Technical Specialization",
+  "topic": "Civil — RCC",
+  "q": "In the steel grade designation Fe500, the number 500 indicates:",
+  "options": [
+   "Yield strength of 500 MPa",
+   "Ultimate strength of 500 kN",
+   "Carbon content of 0.500%",
+   "Modulus of elasticity of 500 GPa"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 12,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Structural Analysis",
+  "q": "A simply supported beam of span 4 m carries a uniformly distributed load of 2 kN/m over the whole span. The maximum bending moment is:",
+  "options": [
+   "2 kN·m",
+   "8 kN·m",
+   "4 kN·m",
+   "16 kN·m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Strength of Materials",
+  "q": "The slenderness ratio of a column is the ratio of its effective length to its:",
+  "options": [
+   "Cross-sectional area",
+   "Least radius of gyration",
+   "Maximum lateral dimension",
+   "Moment of inertia"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 14,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Highway Engineering",
+  "q": "The main purpose of providing camber on a road surface is to:",
+  "options": [
+   "Increase vehicle speed",
+   "Reduce tyre wear",
+   "Provide superelevation on curves",
+   "Drain off rainwater from the surface"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Highway Materials",
+  "q": "In the ring-and-ball test, bitumen is characterised by its:",
+  "options": [
+   "Softening point",
+   "Penetration value",
+   "Ductility",
+   "Specific gravity"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Hydraulics",
+  "q": "Hydraulic mean depth of a channel section is equal to:",
+  "options": [
+   "Wetted perimeter divided by area",
+   "Top width divided by depth",
+   "Cross-sectional area divided by wetted perimeter",
+   "Area divided by top width"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 17,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Fluid Mechanics",
+  "q": "For steady incompressible flow, the continuity equation expresses conservation of:",
+  "options": [
+   "Energy",
+   "Mass",
+   "Momentum",
+   "Head"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Water Supply",
+  "q": "Turbidity of water is commonly expressed in:",
+  "options": [
+   "mg/L of oxygen",
+   "Degrees Celsius",
+   "Micro-siemens per cm only",
+   "NTU"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Waste Water",
+  "q": "Biochemical Oxygen Demand (BOD) of sewage indicates the amount of:",
+  "options": [
+   "Biodegradable organic matter present",
+   "Dissolved salts present",
+   "Suspended sand present",
+   "Chlorine required for disinfection"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Estimating",
+  "q": "Approximately how many standard modular bricks are required for 1 cubic metre of brick masonry?",
+  "options": [
+   "250",
+   "750",
+   "500",
+   "1000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Construction Management",
+  "q": "In CPM, the critical path is the path that has:",
+  "options": [
+   "The shortest duration",
+   "The longest duration",
+   "The maximum number of activities",
+   "Zero activities"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Construction Management",
+  "q": "In PERT, if optimistic time is 2 days, most likely time is 5 days and pessimistic time is 8 days, the expected time is:",
+  "options": [
+   "4 days",
+   "6 days",
+   "15 days",
+   "5 days"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Surveying",
+  "q": "A total station essentially combines an electronic theodolite with:",
+  "options": [
+   "An electronic distance measuring device",
+   "A levelling staff",
+   "A plane table",
+   "A barometer"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Strength of Materials",
+  "q": "The modulus of elasticity of structural steel is approximately:",
+  "options": [
+   "20 GPa",
+   "70 GPa",
+   "200 GPa",
+   "2000 GPa"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 25,
+  "subject": "Technical Specialization",
+  "topic": "Civil — Structural Analysis",
+  "q": "At the point of application of a concentrated load on a beam, the shear force diagram shows:",
+  "options": [
+   "No change at all",
+   "A sudden change equal to the magnitude of the load",
+   "A parabolic curve",
+   "A change equal to the bending moment"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 26,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Thermodynamics",
+  "q": "In a cyclic process, the net heat supplied to a system equals:",
+  "options": [
+   "Change in entropy",
+   "Change in internal energy",
+   "Heat rejected only",
+   "Net work done by the system"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 27,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Thermodynamics",
+  "q": "A Carnot engine works between 600 K and 300 K. Its maximum possible efficiency is:",
+  "options": [
+   "50%",
+   "25%",
+   "75%",
+   "100%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 28,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — IC Engines",
+  "q": "In the ideal Otto cycle, heat addition takes place at constant:",
+  "options": [
+   "Pressure",
+   "Temperature",
+   "Volume",
+   "Entropy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 29,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — IC Engines",
+  "q": "In the ideal Diesel cycle, heat addition takes place at constant:",
+  "options": [
+   "Volume",
+   "Pressure",
+   "Temperature",
+   "Entropy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Strength of Materials",
+  "q": "A tensile force of 10 kN acts on a bar of cross-sectional area 100 mm². The tensile stress is:",
+  "options": [
+   "10 MPa",
+   "1000 MPa",
+   "1 MPa",
+   "100 MPa"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Strength of Materials",
+  "q": "Strain is a quantity that has:",
+  "options": [
+   "No unit (dimensionless)",
+   "Unit of newton",
+   "Unit of pascal",
+   "Unit of metre"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Strength of Materials",
+  "q": "Poisson's ratio is the ratio of:",
+  "options": [
+   "Longitudinal strain to lateral strain",
+   "Stress to strain",
+   "Lateral strain to longitudinal strain",
+   "Shear stress to shear strain"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Strength of Materials",
+  "q": "In a solid circular shaft under torsion, the shear stress is maximum at:",
+  "options": [
+   "The centre",
+   "The outer surface",
+   "Half the radius",
+   "It is uniform everywhere"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Machine Design",
+  "q": "A gear has a pitch circle diameter of 100 mm and 20 teeth. Its module is:",
+  "options": [
+   "2 mm",
+   "20 mm",
+   "0.2 mm",
+   "5 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — IC Engines",
+  "q": "In a four-stroke engine, a power stroke occurs once in every:",
+  "options": [
+   "Two revolutions of the crankshaft",
+   "One revolution of the crankshaft",
+   "Four revolutions of the crankshaft",
+   "Half revolution of the crankshaft"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Refrigeration",
+  "q": "In a vapour compression refrigeration system, heat is rejected to the surroundings in the:",
+  "options": [
+   "Evaporator",
+   "Compressor",
+   "Condenser",
+   "Expansion valve"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Refrigeration",
+  "q": "A refrigerator removes 3 kW of heat from a cold space while consuming 1 kW of power. Its COP is:",
+  "options": [
+   "0.33",
+   "3",
+   "4",
+   "2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 38,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Fluid Mechanics",
+  "q": "The SI unit of kinematic viscosity is:",
+  "options": [
+   "Pa·s",
+   "N·s/m²",
+   "kg/m·s",
+   "m²/s"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 39,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Fluid Mechanics",
+  "q": "Reynolds number is the ratio of inertia force to:",
+  "options": [
+   "Viscous force",
+   "Gravity force",
+   "Pressure force",
+   "Elastic force"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Fluid Mechanics",
+  "q": "Water flows through a pipe that contracts from 0.02 m² to 0.01 m² cross-sectional area. If the velocity in the larger section is 3 m/s, the velocity in the smaller section is:",
+  "options": [
+   "1.5 m/s",
+   "3 m/s",
+   "6 m/s",
+   "12 m/s"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Heat Transfer",
+  "q": "Fourier's law of heat conduction relates heat flow to:",
+  "options": [
+   "Pressure gradient",
+   "Temperature gradient",
+   "Velocity gradient",
+   "Density gradient"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 42,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Manufacturing",
+  "q": "In TIG welding, the electrode used is made of:",
+  "options": [
+   "Copper",
+   "Mild steel",
+   "Carbon",
+   "Tungsten"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Manufacturing",
+  "q": "The facing operation on a lathe is used to produce:",
+  "options": [
+   "A flat surface at the end of the workpiece",
+   "A hole along the axis",
+   "External threads",
+   "A tapered surface only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 44,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Metrology",
+  "q": "The least count of a commonly used outside micrometer is:",
+  "options": [
+   "0.1 mm",
+   "1 mm",
+   "0.01 mm",
+   "0.001 mm"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 45,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Material Testing",
+  "q": "In the Brinell hardness test, the indenter is a:",
+  "options": [
+   "Diamond cone",
+   "Hardened steel or carbide ball",
+   "Diamond pyramid",
+   "Flat-ended punch"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Machine Elements",
+  "q": "A ball bearing primarily supports load through:",
+  "options": [
+   "Sliding contact",
+   "Fluid film only",
+   "Magnetic levitation",
+   "Rolling contact"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Machine Elements",
+  "q": "The main function of a key between a shaft and a hub is to:",
+  "options": [
+   "Transmit torque",
+   "Reduce friction",
+   "Balance the shaft",
+   "Prevent corrosion"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 48,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Thermodynamics",
+  "q": "Dryness fraction of steam is the ratio of:",
+  "options": [
+   "Mass of liquid to mass of vapour",
+   "Volume of vapour to volume of liquid",
+   "Mass of dry vapour to total mass of the mixture",
+   "Heat supplied to work done"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 49,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Fluid Machinery",
+  "q": "A centrifugal pump mainly converts the kinetic energy of the liquid into:",
+  "options": [
+   "Heat energy",
+   "Pressure energy",
+   "Electrical energy",
+   "Chemical energy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 50,
+  "subject": "Technical Specialization",
+  "topic": "Mechanical — Machine Design",
+  "q": "Which material property describes the ability of a metal to be drawn into wires?",
+  "options": [
+   "Brittleness",
+   "Hardness",
+   "Malleability only in compression",
+   "Ductility"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next number in the series: 3, 8, 15, 24, 35, …",
+  "options": [
+   "48",
+   "46",
+   "44",
+   "50"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 52,
+  "subject": "Test of Reasoning",
+  "topic": "Coding",
+  "q": "If CAT is coded as DBU, how is DOG coded in the same way?",
+  "options": [
+   "DPH",
+   "EOG",
+   "EPH",
+   "FPH"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "Test of Reasoning",
+  "topic": "Direction Sense",
+  "q": "A person walks 5 km north, then turns right and walks 3 km. In which direction is the person from the starting point?",
+  "options": [
+   "North-west",
+   "North-east",
+   "South-east",
+   "South-west"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Test of Reasoning",
+  "topic": "Blood Relations",
+  "q": "Pointing to a man, a woman says, 'He is the son of my mother's only daughter.' How is the man related to the woman?",
+  "options": [
+   "Brother",
+   "Nephew",
+   "Father",
+   "Son"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Test of Reasoning",
+  "topic": "Analogy",
+  "q": "Book is to Reading as Fork is to:",
+  "options": [
+   "Eating",
+   "Kitchen",
+   "Spoon",
+   "Food"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "Test of Reasoning",
+  "topic": "Odd One Out",
+  "q": "Which one does not belong to the group: Apple, Mango, Banana, Potato?",
+  "options": [
+   "Apple",
+   "Mango",
+   "Potato",
+   "Banana"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Test of Reasoning",
+  "topic": "Ranking",
+  "q": "In a class of 40 students, Ravi ranks 12th from the top. His rank from the bottom is:",
+  "options": [
+   "28th",
+   "29th",
+   "30th",
+   "12th"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "Test of Reasoning",
+  "topic": "Syllogism",
+  "q": "All roses are flowers. All flowers need water. Which conclusion definitely follows?",
+  "options": [
+   "All flowers are roses",
+   "Some roses do not need water",
+   "Water needs flowers",
+   "All roses need water"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Test of Reasoning",
+  "topic": "Calendar",
+  "q": "If 1 January of a non-leap year is a Monday, what day is 1 February of the same year?",
+  "options": [
+   "Thursday",
+   "Wednesday",
+   "Friday",
+   "Monday"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 60,
+  "subject": "Test of Reasoning",
+  "topic": "Letter Series",
+  "q": "Find the next letter in the series: B, E, H, K, …",
+  "options": [
+   "L",
+   "M",
+   "N",
+   "O"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 61,
+  "subject": "Test of Reasoning",
+  "topic": "Arithmetic Reasoning",
+  "q": "The sum of two numbers is 50 and their difference is 10. The larger number is:",
+  "options": [
+   "20",
+   "30",
+   "25",
+   "40"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 62,
+  "subject": "Test of Reasoning",
+  "topic": "Coding",
+  "q": "If in a code, 3 × 4 = 712 and 5 × 6 = 1130 following the pattern (sum, product), then 7 × 8 = ?",
+  "options": [
+   "1456",
+   "1554",
+   "1656",
+   "1556"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 63,
+  "subject": "Test of Reasoning",
+  "topic": "Direction Sense",
+  "q": "Facing east, a person turns 90° clockwise, then 180° anticlockwise. The person now faces:",
+  "options": [
+   "North",
+   "South",
+   "East",
+   "West"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "Test of Reasoning",
+  "topic": "Pattern",
+  "q": "Find the missing number: 5, 15, 45, 135, …",
+  "options": [
+   "270",
+   "315",
+   "405",
+   "540"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Test of Reasoning",
+  "topic": "Statement and Conclusion",
+  "q": "Statement: All students in this class passed the test. Conclusion: No student in this class failed the test. The conclusion is:",
+  "options": [
+   "Definitely false",
+   "Definitely true",
+   "Probably true",
+   "Cannot be determined"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 66,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "20% of 450 is:",
+  "options": [
+   "80",
+   "100",
+   "45",
+   "90"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Quantitative Aptitude",
+  "topic": "Ratio",
+  "q": "A sum is divided between A and B in the ratio 3 : 5. If the total sum is ₹800, B's share is:",
+  "options": [
+   "₹500",
+   "₹300",
+   "₹400",
+   "₹480"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 68,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "The simple interest on ₹7,500 at 6% per annum for 4 years is:",
+  "options": [
+   "₹1,500",
+   "₹1,650",
+   "₹1,800",
+   "₹2,100"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Quantitative Aptitude",
+  "topic": "Speed and Distance",
+  "q": "A train covers 240 km in 4 hours. Its average speed is:",
+  "options": [
+   "40 km/h",
+   "60 km/h",
+   "80 km/h",
+   "96 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "Quantitative Aptitude",
+  "topic": "Average",
+  "q": "The average of 60, 70 and 80 is:",
+  "options": [
+   "65",
+   "75",
+   "210",
+   "70"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit and Loss",
+  "q": "An article bought for ₹800 is sold at a profit of 25%. The selling price is:",
+  "options": [
+   "₹1,000",
+   "₹825",
+   "₹1,025",
+   "₹600"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 72,
+  "subject": "Quantitative Aptitude",
+  "topic": "Algebra",
+  "q": "If x + 1/x = 3, then x² + 1/x² equals:",
+  "options": [
+   "9",
+   "11",
+   "7",
+   "5"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "q": "The hypotenuse of a right-angled triangle with legs 9 cm and 12 cm is:",
+  "options": [
+   "13 cm",
+   "15 cm",
+   "18 cm",
+   "21 cm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 74,
+  "subject": "Quantitative Aptitude",
+  "topic": "Trigonometry",
+  "q": "The value of sin²θ + cos²θ is equal to:",
+  "options": [
+   "0",
+   "2",
+   "tan θ",
+   "1"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 75,
+  "subject": "Quantitative Aptitude",
+  "topic": "Probability",
+  "q": "A fair die is thrown once. The probability of getting an even number is:",
+  "options": [
+   "1/2",
+   "1/3",
+   "2/3",
+   "1/6"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Quantitative Aptitude",
+  "topic": "Work and Time",
+  "q": "A can do a piece of work in 10 days. The fraction of the work done by A in 4 days is:",
+  "options": [
+   "1/4",
+   "1/10",
+   "2/5",
+   "3/5"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Quantitative Aptitude",
+  "topic": "HCF and LCM",
+  "q": "The HCF of 42 and 56 is:",
+  "options": [
+   "7",
+   "14",
+   "28",
+   "21"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 78,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "The area of a circle of radius 7 cm (taking π = 3.14) is:",
+  "options": [
+   "43.96 cm²",
+   "22 cm²",
+   "307.72 cm²",
+   "153.86 cm²"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "q": "The sum of the first five even natural numbers (2 + 4 + 6 + 8 + 10) is:",
+  "options": [
+   "30",
+   "20",
+   "25",
+   "36"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 80,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mixture",
+  "q": "In a mixture of 40 litres, milk and water are in the ratio 3 : 1. The quantity of water is:",
+  "options": [
+   "30 litres",
+   "13.33 litres",
+   "10 litres",
+   "20 litres"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 81,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "How many Fundamental Rights are currently listed in Part III of the Indian Constitution?",
+  "options": [
+   "Seven",
+   "Six",
+   "Five",
+   "Eight"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Sri Vijaya Puram (Port Blair) is the capital of which Union Territory?",
+  "options": [
+   "Lakshadweep",
+   "Puducherry",
+   "Ladakh",
+   "Andaman and Nicobar Islands"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Lakshadweep islands are located in which water body?",
+  "options": [
+   "Arabian Sea",
+   "Bay of Bengal",
+   "Indian Ocean south of Sri Lanka",
+   "Andaman Sea"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which gas makes up about 21% of Earth's atmosphere by volume?",
+  "options": [
+   "Nitrogen",
+   "Carbon dioxide",
+   "Oxygen",
+   "Argon"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "General Awareness",
+  "topic": "Indian History",
+  "q": "The first session of the Indian National Congress was held in which city?",
+  "options": [
+   "Calcutta",
+   "Bombay",
+   "Madras",
+   "Delhi"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The oath of office to the President of India is administered by the:",
+  "options": [
+   "Prime Minister",
+   "Vice-President",
+   "Speaker of Lok Sabha",
+   "Chief Justice of India"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 87,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "By area, the largest state of India is:",
+  "options": [
+   "Rajasthan",
+   "Madhya Pradesh",
+   "Maharashtra",
+   "Uttar Pradesh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The chemical symbol for sodium is:",
+  "options": [
+   "So",
+   "Sd",
+   "Na",
+   "N"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 89,
+  "subject": "General Awareness",
+  "topic": "Indian Economy",
+  "q": "Which institution issues currency notes in India?",
+  "options": [
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Ministry of Finance directly",
+   "NITI Aayog"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "General Awareness",
+  "topic": "Environment",
+  "q": "Which of the following gases does NOT contribute to the greenhouse effect?",
+  "options": [
+   "Carbon dioxide",
+   "Methane",
+   "Nitrous oxide",
+   "Nitrogen"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "The word 'Diligent' is closest in meaning to:",
+  "options": [
+   "Hardworking",
+   "Careless",
+   "Lazy",
+   "Rude"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the opposite of 'Expand':",
+  "options": [
+   "Enlarge",
+   "Extend",
+   "Contract",
+   "Inflate"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Pick the sentence where the verb agrees with its subject:",
+  "options": [
+   "The quality of these mangoes are poor.",
+   "The quality of these mangoes is poor.",
+   "The quality of these mangoes were poor.",
+   "The quality of these mangoes have been poor."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "Fill in the blank: She has been absent ___ Monday.",
+  "options": [
+   "from",
+   "for",
+   "at",
+   "since"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What is meant by the idiom 'to spill the beans'?",
+  "options": [
+   "To reveal a secret",
+   "To cook a meal",
+   "To make a mess",
+   "To tell a lie"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 96,
+  "subject": "English Language",
+  "topic": "Vocabulary",
+  "q": "A person who writes dictionaries is called a:",
+  "options": [
+   "Calligrapher",
+   "Biographer",
+   "Lexicographer",
+   "Cartographer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 97,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Choose the correct passive form of: 'The teacher praised the student.'",
+  "options": [
+   "The student is praise by the teacher.",
+   "The student was praised by the teacher.",
+   "The student praised by the teacher.",
+   "The student was praise by the teacher."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Pick the correctly spelt word from the following:",
+  "options": [
+   "Enviroment",
+   "Goverment",
+   "Occassion",
+   "Environment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 99,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "The word 'Ancient' is closest in meaning to:",
+  "options": [
+   "Very old",
+   "Modern",
+   "Recent",
+   "New"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 100,
+  "subject": "English Language",
+  "topic": "Sentence Correction",
+  "q": "Choose the grammatically correct option:",
+  "options": [
+   "Neither of the two answers are correct.",
+   "Neither of the two answer is correct.",
+   "Neither of the two answers is correct.",
+   "Neither of the two answers be correct."
+  ],
+  "correct": 3
+ }
+]

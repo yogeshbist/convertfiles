@@ -1,0 +1,1952 @@
+[
+ {
+  "src": 1,
+  "subject": "General Intelligence",
+  "topic": "Number Series",
+  "q": "Find the next term of the series: 4, 12, 36, 108, ?",
+  "options": [
+   "162",
+   "216",
+   "432",
+   "324"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 2,
+  "subject": "General Intelligence",
+  "topic": "Number Series",
+  "q": "Find the next term of the series: 6, 11, 21, 36, 56, ?",
+  "options": [
+   "76",
+   "91",
+   "66",
+   "81"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "General Intelligence",
+  "topic": "Number Series",
+  "q": "Find the next term of the series: 1, 8, 27, 64, ?",
+  "options": [
+   "130",
+   "216",
+   "120",
+   "125"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "General Intelligence",
+  "topic": "Letter Series",
+  "q": "Find the next term of the series: B, D, G, K, P, ?",
+  "options": [
+   "W",
+   "T",
+   "U",
+   "V"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "General Intelligence",
+  "topic": "Coding-Decoding",
+  "q": "If MANGO is coded by the positions of its letters in the English alphabet (A=1, B=2, ...) as 13-1-14-7-15, how will APPLE be coded?",
+  "options": [
+   "1-16-16-12-5",
+   "1-16-15-12-5",
+   "1-15-16-12-5",
+   "1-16-16-11-5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "General Intelligence",
+  "topic": "Coding-Decoding",
+  "q": "If CAT is coded as DBU, how will DOG be coded?",
+  "options": [
+   "FPH",
+   "EQH",
+   "DPH",
+   "EPH"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "General Intelligence",
+  "topic": "Analogy",
+  "q": "Fish : Water :: Bird : ?",
+  "options": [
+   "Air",
+   "Tree",
+   "Nest",
+   "Cage"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "General Intelligence",
+  "topic": "Analogy",
+  "q": "Sun : Day :: Moon : ?",
+  "options": [
+   "Night",
+   "Stars",
+   "Dark",
+   "Sky"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 9,
+  "subject": "General Intelligence",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 2, 3, 5, 9",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "9"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 10,
+  "subject": "General Intelligence",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: Rose, Lotus, Mango, Marigold",
+  "options": [
+   "Marigold",
+   "Rose",
+   "Lotus",
+   "Mango"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "General Intelligence",
+  "topic": "Blood Relations",
+  "q": "Pointing to a photograph, Ramesh says, 'She is the daughter of my father's only son.' How is the girl in the photograph related to Ramesh?",
+  "options": [
+   "Niece",
+   "Mother",
+   "Sister",
+   "Daughter"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "General Intelligence",
+  "topic": "Direction Sense",
+  "q": "A man walks 6 km towards the South and then turns right and walks 8 km towards the West. How far is he now from the starting point?",
+  "options": [
+   "10 km",
+   "12 km",
+   "14 km",
+   "9 km"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "General Intelligence",
+  "topic": "Ranking",
+  "q": "Sunita stands 9th from the left end and 14th from the right end of a queue. What is the total number of people in the queue?",
+  "options": [
+   "23",
+   "24",
+   "21",
+   "22"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "General Intelligence",
+  "topic": "Word Formation",
+  "q": "Using the letters of the word 'EXAMINATION', which of these words CANNOT be formed?",
+  "options": [
+   "MINT",
+   "TAX",
+   "NATION",
+   "EXAMINE"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "General Intelligence",
+  "topic": "Syllogism",
+  "q": "Statements: All dogs are animals. All animals are living beings. Which conclusion definitely follows?",
+  "options": [
+   "All dogs are living beings",
+   "All living beings are dogs",
+   "Some dogs are not living beings",
+   "No dog is a living being"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "General Intelligence",
+  "topic": "Calendar",
+  "q": "If 1 January 2026 is a Thursday, what day of the week will 1 February 2026 be?",
+  "options": [
+   "Monday",
+   "Friday",
+   "Saturday",
+   "Sunday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "General Intelligence",
+  "topic": "Comparison",
+  "q": "Ravi is shorter than Mohan, and Mohan is shorter than Sohan. Who is the tallest among Ravi, Mohan and Sohan?",
+  "options": [
+   "Cannot be determined",
+   "Ravi",
+   "Mohan",
+   "Sohan"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "General Intelligence",
+  "topic": "Number Series",
+  "q": "Find the next term of the series: 11, 22, 33, 44, ?",
+  "options": [
+   "54",
+   "66",
+   "45",
+   "55"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "General Intelligence",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code, ROSE is written as ILHV (each letter is replaced by the letter at the same distance from the other end of the alphabet). How will LILY be written in the same code?",
+  "options": [
+   "OROB",
+   "ORBO",
+   "OROA",
+   "OPOB"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "General Intelligence",
+  "topic": "Analogy",
+  "q": "6 : 36 :: 7 : ?",
+  "options": [
+   "56",
+   "48",
+   "42",
+   "49"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "General Intelligence",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 16, 25, 49, 55",
+  "options": [
+   "16",
+   "25",
+   "49",
+   "55"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "General Intelligence",
+  "topic": "Direction Sense",
+  "q": "A person faces North and turns 90 degrees clockwise. Which direction does he face now?",
+  "options": [
+   "East",
+   "West",
+   "South",
+   "North"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 23,
+  "subject": "General Intelligence",
+  "topic": "Age",
+  "q": "A father is 4 times as old as his son. If the son is 9 years old, how old is the father?",
+  "options": [
+   "45 years",
+   "18 years",
+   "27 years",
+   "36 years"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "General Intelligence",
+  "topic": "Letter Series",
+  "q": "Find the next term of the series: C, F, I, L, ?",
+  "options": [
+   "P",
+   "M",
+   "N",
+   "O"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "General Intelligence",
+  "topic": "Syllogism",
+  "q": "Statements: All roses are flowers. All flowers are plants. Which conclusion definitely follows?",
+  "options": [
+   "All roses are plants",
+   "All plants are roses",
+   "Some plants are not roses",
+   "No rose is a plant"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "What is 20% of 350?",
+  "options": [
+   "70",
+   "80",
+   "75",
+   "60"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "Quantitative Aptitude",
+  "topic": "Average",
+  "q": "What is the average of 15, 25, 35 and 45?",
+  "options": [
+   "35",
+   "40",
+   "25",
+   "30"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "What is the simple interest on ₹2,400 at 8% per annum for 3 years?",
+  "options": [
+   "₹576",
+   "₹600",
+   "₹540",
+   "₹480"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit and Loss",
+  "q": "An article is bought for ₹600 and sold for ₹690. What is the profit percentage?",
+  "options": [
+   "18%",
+   "10%",
+   "12%",
+   "15%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "Quantitative Aptitude",
+  "topic": "HCF and LCM",
+  "q": "What is the HCF of 24 and 36?",
+  "options": [
+   "12",
+   "18",
+   "6",
+   "8"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "Quantitative Aptitude",
+  "topic": "HCF and LCM",
+  "q": "What is the LCM of 8 and 12?",
+  "options": [
+   "24",
+   "16",
+   "48",
+   "96"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "Quantitative Aptitude",
+  "topic": "Algebra",
+  "q": "If 3x = 24, what is the value of x?",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 33,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the area of a circle of radius 7 cm? (Use π = 22/7)",
+  "options": [
+   "154 cm²",
+   "144 cm²",
+   "164 cm²",
+   "132 cm²"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "What is the volume of a cube of side 4 cm?",
+  "options": [
+   "16 cm³",
+   "32 cm³",
+   "48 cm³",
+   "64 cm³"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "Quantitative Aptitude",
+  "topic": "Speed and Distance",
+  "q": "A train covers 90 km in 1.5 hours. What is its speed?",
+  "options": [
+   "50 km/h",
+   "55 km/h",
+   "60 km/h",
+   "65 km/h"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time and Work",
+  "q": "A can finish a work in 10 days and B can finish the same work in 15 days. Working together, in how many days will they finish the work?",
+  "options": [
+   "7 days",
+   "8 days",
+   "5 days",
+   "6 days"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "Quantitative Aptitude",
+  "topic": "Discount",
+  "q": "A shirt marked at ₹800 is sold after a discount of 25%. What is the selling price?",
+  "options": [
+   "₹600",
+   "₹650",
+   "₹700",
+   "₹550"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "Quantitative Aptitude",
+  "topic": "Ratio",
+  "q": "Two numbers are in the ratio 3 : 5 and their sum is 64. What is the larger number?",
+  "options": [
+   "24",
+   "30",
+   "40",
+   "48"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "Quantitative Aptitude",
+  "topic": "Squares and Roots",
+  "q": "What is the square of 13?",
+  "options": [
+   "179",
+   "149",
+   "159",
+   "169"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "Quantitative Aptitude",
+  "topic": "Cubes",
+  "q": "What is the cube root of 216?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 15 + 6 × 3 − 4?",
+  "options": [
+   "29",
+   "31",
+   "59",
+   "27"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Quantitative Aptitude",
+  "topic": "Compound Interest",
+  "q": "A sum of ₹1,000 is invested at 10% per annum compound interest. How much interest will it earn in 2 years?",
+  "options": [
+   "₹220",
+   "₹250",
+   "₹200",
+   "₹210"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "q": "Find the sum of the natural numbers from 1 to 20.",
+  "options": [
+   "190",
+   "200",
+   "210",
+   "220"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "What is 12% of 250?",
+  "options": [
+   "30",
+   "35",
+   "40",
+   "25"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "q": "A triangle has two angles measuring 45° and 75°. Find the measure of the third angle.",
+  "options": [
+   "70°",
+   "80°",
+   "50°",
+   "60°"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "Quantitative Aptitude",
+  "topic": "Units",
+  "q": "How many grams are there in 3.2 kg?",
+  "options": [
+   "3200 g",
+   "32000 g",
+   "3020 g",
+   "320 g"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "Quantitative Aptitude",
+  "topic": "Probability",
+  "q": "A die is rolled once. What is the probability of getting an even number?",
+  "options": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "Ritu scores 72 out of 80 marks in a test. What percentage did she score?",
+  "options": [
+   "85%",
+   "88%",
+   "90%",
+   "92%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 49,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "q": "What is the smallest 3-digit number divisible by 5?",
+  "options": [
+   "100",
+   "105",
+   "110",
+   "95"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "The marks of five students are 40, 50, 60, 70 and 80. What is the range of the marks?",
+  "options": [
+   "50",
+   "60",
+   "30",
+   "40"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who served as India's first Vice-President?",
+  "options": [
+   "Dr. S. Radhakrishnan",
+   "V. V. Giri",
+   "G. S. Pathak",
+   "Dr. Zakir Hussain"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 52,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Article 370 of the Constitution was abrogated in which year?",
+  "options": [
+   "2016",
+   "2017",
+   "2019",
+   "2020"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "How many Fundamental Duties are there in the Indian Constitution?",
+  "options": [
+   "12",
+   "9",
+   "10",
+   "11"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 54,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The total number of elected members in the Lok Sabha is:",
+  "options": [
+   "543",
+   "552",
+   "545",
+   "530"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 55,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who appoints the Chief Justice of India?",
+  "options": [
+   "The Chief Justice of India",
+   "The Parliament",
+   "The Prime Minister",
+   "The President"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 56,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Panchayati Raj was introduced in India by which Constitutional Amendment?",
+  "options": [
+   "42nd Amendment",
+   "52nd Amendment",
+   "61st Amendment",
+   "73rd Amendment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The Jallianwala Bagh massacre took place in the year:",
+  "options": [
+   "1919",
+   "1921",
+   "1922",
+   "1917"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who founded the Indian National Congress?",
+  "options": [
+   "Dadabhai Naoroji",
+   "Bal Gangadhar Tilak",
+   "Gopal Krishna Gokhale",
+   "A. O. Hume"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The Non-Cooperation Movement was launched in the year:",
+  "options": [
+   "1920",
+   "1922",
+   "1930",
+   "1919"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 60,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who was the first Vice-President of India?",
+  "options": [
+   "Dr. Rajendra Prasad",
+   "Dr. Zakir Hussain",
+   "Giani Zail Singh",
+   "Dr. S. Radhakrishnan"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The Second Battle of Panipat was fought in the year:",
+  "options": [
+   "1556",
+   "1526",
+   "1761",
+   "1576"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Who wrote the book 'Discovery of India'?",
+  "options": [
+   "Jawaharlal Nehru",
+   "Dr. S. Radhakrishnan",
+   "Maulana Abul Kalam Azad",
+   "M. K. Gandhi"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which Indian state has the smallest area?",
+  "options": [
+   "Tripura",
+   "Manipur",
+   "Sikkim",
+   "Goa"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "The Brahmaputra river enters India through which state?",
+  "options": [
+   "Arunachal Pradesh",
+   "Sikkim",
+   "Meghalaya",
+   "Assam"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 65,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which is the largest desert in Asia?",
+  "options": [
+   "Arabian Desert",
+   "Syrian Desert",
+   "Thar Desert",
+   "Gobi Desert"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 66,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "What is the capital of Canada?",
+  "options": [
+   "Toronto",
+   "Vancouver",
+   "Ottawa",
+   "Montreal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 67,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "The Amazon rainforest is mainly located in which country?",
+  "options": [
+   "Peru",
+   "Colombia",
+   "Brazil",
+   "Venezuela"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The chemical symbol 'Ag' stands for which element?",
+  "options": [
+   "Silver",
+   "Sulphur",
+   "Strontium",
+   "Silicon"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which vitamin is needed for the clotting of blood?",
+  "options": [
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin D",
+   "Vitamin K"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 70,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The deficiency of Vitamin C causes which disease?",
+  "options": [
+   "Beriberi",
+   "Night blindness",
+   "Rickets",
+   "Scurvy"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "What is the SI unit of force?",
+  "options": [
+   "Joule",
+   "Watt",
+   "Newton",
+   "Pascal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which organ in the human body produces insulin?",
+  "options": [
+   "Liver",
+   "Kidney",
+   "Pancreas",
+   "Spleen"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The powerhouse of the cell is:",
+  "options": [
+   "Nucleus",
+   "Ribosome",
+   "Mitochondria",
+   "Golgi body"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which planet is known as the 'Morning Star'?",
+  "options": [
+   "Venus",
+   "Mars",
+   "Jupiter",
+   "Saturn"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which is the nearest star to Earth?",
+  "options": [
+   "Proxima Centauri",
+   "Alpha Centauri",
+   "The Sun",
+   "Sirius"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "General Awareness",
+  "topic": "National Symbols",
+  "q": "What is the national tree of India?",
+  "options": [
+   "Neem",
+   "Peepal",
+   "Banyan",
+   "Mango"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "General Awareness",
+  "topic": "National Symbols",
+  "q": "Which animal was declared India's national aquatic animal in 2009?",
+  "options": [
+   "Olive Ridley turtle",
+   "Dugong",
+   "Blue whale",
+   "Ganges river dolphin"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "General Awareness",
+  "topic": "National Symbols",
+  "q": "Who wrote 'Vande Mataram'?",
+  "options": [
+   "Bankim Chandra Chatterjee",
+   "Muhammad Iqbal",
+   "Subhas Chandra Bose",
+   "Rabindranath Tagore"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "General Awareness",
+  "topic": "National Symbols",
+  "q": "In which year was the National Anthem of India adopted?",
+  "options": [
+   "1947",
+   "1949",
+   "1950",
+   "1952"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "General Awareness",
+  "topic": "National Symbols",
+  "q": "Who wrote the song 'Ae Mere Watan Ke Logon'?",
+  "options": [
+   "Sahir Ludhianvi",
+   "Javed Akhtar",
+   "Majrooh Sultanpuri",
+   "Kavi Pradeep"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "General Awareness",
+  "topic": "Awards and Sports",
+  "q": "In which year were the first modern Olympic Games held?",
+  "options": [
+   "1896",
+   "1900",
+   "1904",
+   "1924"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "General Awareness",
+  "topic": "Awards and Sports",
+  "q": "Who is known as the 'Flying Sikh' of India?",
+  "options": [
+   "Milkha Singh",
+   "P. T. Usha",
+   "Gurbachan Singh Randhawa",
+   "K. D. Jadhav"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 83,
+  "subject": "General Awareness",
+  "topic": "Awards and Sports",
+  "q": "The term 'LBW' is associated with which sport?",
+  "options": [
+   "Hockey",
+   "Football",
+   "Cricket",
+   "Tennis"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "General Awareness",
+  "topic": "Awards and Sports",
+  "q": "Who was the first Indian woman to win an Olympic medal?",
+  "options": [
+   "P. T. Usha",
+   "Karnam Malleswari",
+   "Saina Nehwal",
+   "Mary Kom"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 85,
+  "subject": "General Awareness",
+  "topic": "Awards and Sports",
+  "q": "The Dronacharya Award is given for excellence in:",
+  "options": [
+   "Sports coaching",
+   "Sports journalism",
+   "Umpiring",
+   "Sports medicine"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "The headquarters of the World Bank is located in:",
+  "options": [
+   "New York",
+   "Geneva",
+   "Washington D.C.",
+   "Paris"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "Which is the largest public sector bank in India?",
+  "options": [
+   "Punjab National Bank",
+   "Bank of Baroda",
+   "State Bank of India",
+   "Canara Bank"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "GST was introduced in India on:",
+  "options": [
+   "1 January 2017",
+   "1 July 2017",
+   "1 April 2017",
+   "1 July 2018"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 89,
+  "subject": "General Awareness",
+  "topic": "Science and Tech",
+  "q": "Who is known as the Missile Man of India?",
+  "options": [
+   "Homi Bhabha",
+   "Vikram Sarabhai",
+   "A. P. J. Abdul Kalam",
+   "K. Sivan"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "General Awareness",
+  "topic": "Science and Tech",
+  "q": "Which is India's first indigenously built aircraft carrier?",
+  "options": [
+   "INS Viraat",
+   "INS Vikramaditya",
+   "INS Vikrant",
+   "INS Arihant"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "General Awareness",
+  "topic": "Science and Tech",
+  "q": "What does 'ISRO' stand for?",
+  "options": [
+   "Indian Scientific Research Organisation",
+   "Indian Space Research Organisation",
+   "International Space Research Organisation",
+   "Indian Satellite Research Organisation"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "General Awareness",
+  "topic": "Science and Tech",
+  "q": "Who is known as the father of the Indian space programme?",
+  "options": [
+   "Homi Bhabha",
+   "Vikram Sarabhai",
+   "Satish Dhawan",
+   "A. P. J. Abdul Kalam"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "General Awareness",
+  "topic": "Computers",
+  "q": "What does 'ATM' stand for?",
+  "options": [
+   "Automatic Teller Machine",
+   "Automated Teller Machine",
+   "Any Time Money",
+   "Automated Transfer Machine"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "General Awareness",
+  "topic": "Computers",
+  "q": "Which instrument is used to measure temperature?",
+  "options": [
+   "Barometer",
+   "Thermometer",
+   "Altimeter",
+   "Speedometer"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 95,
+  "subject": "General Awareness",
+  "topic": "Science and Tech",
+  "q": "The Chandrayaan-1 mission was launched in the year:",
+  "options": [
+   "2008",
+   "2009",
+   "2013",
+   "2019"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 96,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which is the largest island in the world?",
+  "options": [
+   "Madagascar",
+   "Borneo",
+   "Greenland",
+   "Sumatra"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 97,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "What is the capital of Japan?",
+  "options": [
+   "Osaka",
+   "Kyoto",
+   "Tokyo",
+   "Nagoya"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "What is the currency of France?",
+  "options": [
+   "Franc",
+   "Euro",
+   "Pound",
+   "Dollar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "The Great Wall is located in which country?",
+  "options": [
+   "Japan",
+   "India",
+   "China",
+   "Korea"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Kalpana Chawla was born in which Indian state?",
+  "options": [
+   "Punjab",
+   "Haryana",
+   "Delhi",
+   "Himachal Pradesh"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 101,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Select the word nearest in meaning to 'ABUNDANT'.",
+  "options": [
+   "Scarce",
+   "Plentiful",
+   "Rare",
+   "Limited"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 102,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'GENEROUS'.",
+  "options": [
+   "Selfish",
+   "Greedy",
+   "Kind",
+   "Mean"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 103,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Select the word nearest in meaning to 'WEALTHY'.",
+  "options": [
+   "Poor",
+   "Rich",
+   "Needy",
+   "Weak"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 104,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'ANGRY'.",
+  "options": [
+   "Calm",
+   "Furious",
+   "Happy",
+   "Gentle"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 105,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Select the word nearest in meaning to 'QUIET'.",
+  "options": [
+   "Noisy",
+   "Loud",
+   "Silent",
+   "Busy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 106,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'RICH'.",
+  "options": [
+   "Wealthy",
+   "Poor",
+   "Affluent",
+   "Prosperous"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 107,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Select the word opposite in meaning to 'SUCCESS'.",
+  "options": [
+   "Victory",
+   "Failure",
+   "Achievement",
+   "Triumph"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 108,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'BRAVE'.",
+  "options": [
+   "Bold",
+   "Cowardly",
+   "Fearless",
+   "Heroic"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 109,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Select the word opposite in meaning to 'LOVE'.",
+  "options": [
+   "Affection",
+   "Hatred",
+   "Care",
+   "Fondness"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 110,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'ACCEPT'.",
+  "options": [
+   "Receive",
+   "Reject",
+   "Take",
+   "Admit"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to spill the beans' mean?",
+  "options": [
+   "To waste food",
+   "To reveal a secret",
+   "To cook badly",
+   "To hide the truth"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 112,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to hit the nail on the head' mean?",
+  "options": [
+   "To hurt someone",
+   "To say exactly the right thing",
+   "To build a house",
+   "To work very hard"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 113,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'a piece of cake' mean?",
+  "options": [
+   "A sweet dish",
+   "Something very easy",
+   "A small gift",
+   "A difficult task"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 114,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to rain cats and dogs' mean?",
+  "options": [
+   "To rain heavily",
+   "To rain lightly",
+   "To snow",
+   "To thunder"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 115,
+  "subject": "English Language",
+  "topic": "Idioms",
+  "q": "What does the idiom 'to burn the midnight oil' mean?",
+  "options": [
+   "To waste oil",
+   "To sleep early",
+   "To work late into the night",
+   "To light a lamp"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 116,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "A person who studies the stars and planets is called a:",
+  "options": [
+   "Astronomer",
+   "Astrologer",
+   "Geologist",
+   "Biologist"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 117,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "A person who can speak two languages is called a:",
+  "options": [
+   "Monolingual",
+   "Bilingual",
+   "Polyglot",
+   "Multilingual"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 118,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "A place where bees are kept is known as an:",
+  "options": [
+   "Aviary",
+   "Apiary",
+   "Aquarium",
+   "Dairy"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "The study of stars and planets is called:",
+  "options": [
+   "Astrology",
+   "Astronomy",
+   "Geology",
+   "Biology"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 120,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "A word that has the opposite meaning of another word is called an:",
+  "options": [
+   "Synonym",
+   "Homonym",
+   "Antonym",
+   "Pseudonym"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 121,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "He ___ playing since morning.",
+  "options": [
+   "is",
+   "has been",
+   "was",
+   "will be"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 122,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "She is fond ___ music.",
+  "options": [
+   "of",
+   "in",
+   "at",
+   "on"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 123,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "The book ___ on the table yesterday.",
+  "options": [
+   "is",
+   "are",
+   "was",
+   "were"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 124,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "He is the ___ boy in the class.",
+  "options": [
+   "tall",
+   "taller",
+   "tallest",
+   "more tall"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 125,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "I ___ my homework before the teacher came.",
+  "options": [
+   "finish",
+   "have finished",
+   "had finished",
+   "will finish"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 126,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Either Ram or Shyam ___ coming today.",
+  "options": [
+   "are",
+   "is",
+   "were",
+   "have been"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 127,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "The police ___ investigating the case.",
+  "options": [
+   "is",
+   "are",
+   "was",
+   "has been"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 128,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "She ___ speak English fluently.",
+  "options": [
+   "can",
+   "may",
+   "must",
+   "should"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 129,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "The train runs ___ time.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "by"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 130,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "We have been waiting ___ morning.",
+  "options": [
+   "for",
+   "since",
+   "from",
+   "by"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 131,
+  "subject": "English Language",
+  "topic": "Articles",
+  "q": "___ sun rises in the east.",
+  "options": [
+   "A",
+   "An",
+   "The",
+   "No article"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 132,
+  "subject": "English Language",
+  "topic": "Articles",
+  "q": "She is ___ honest girl.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 133,
+  "subject": "English Language",
+  "topic": "Articles",
+  "q": "He goes to school by ___ bus.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 134,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Which of the following words is spelt correctly?",
+  "options": [
+   "Accomodate",
+   "Acommodate",
+   "Accommodate",
+   "Accomodatte"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 135,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Pick the word with the correct spelling.",
+  "options": [
+   "Neccessary",
+   "Necessary",
+   "Necesary",
+   "Necessery"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 136,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Choose the word that is spelt correctly.",
+  "options": [
+   "Beleive",
+   "Believe",
+   "Belive",
+   "Beleave"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 137,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Which spelling is correct?",
+  "options": [
+   "Enviornment",
+   "Envirnment",
+   "Environment",
+   "Environmant"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 138,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Select the correctly spelt word.",
+  "options": [
+   "Goverment",
+   "Government",
+   "Govenment",
+   "Governmant"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 139,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "The cat jumped ___ the wall.",
+  "options": [
+   "over",
+   "under",
+   "into",
+   "at"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 140,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "He arrived ___ Delhi yesterday.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 141,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "She is afraid ___ dogs.",
+  "options": [
+   "of",
+   "from",
+   "with",
+   "by"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 142,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "Divide the sweets ___ the two children.",
+  "options": [
+   "among",
+   "between",
+   "into",
+   "with"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 143,
+  "subject": "English Language",
+  "topic": "Prepositions",
+  "q": "He died ___ cancer.",
+  "options": [
+   "from",
+   "by",
+   "of",
+   "with"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 144,
+  "subject": "English Language",
+  "topic": "Voice",
+  "q": "Choose the correct passive voice of: 'Ram eats a mango.'",
+  "options": [
+   "A mango is eat by Ram.",
+   "A mango is eaten by Ram.",
+   "A mango was eaten by Ram.",
+   "A mango has eaten by Ram."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 145,
+  "subject": "English Language",
+  "topic": "Narration",
+  "q": "Choose the correct active voice of: 'The letter was written by her.'",
+  "options": [
+   "She writes the letter.",
+   "She wrote the letter.",
+   "She has written the letter.",
+   "She is writing the letter."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 146,
+  "subject": "English Language",
+  "topic": "Narration",
+  "q": "Choose the correct indirect speech of: She said, 'I am happy.'",
+  "options": [
+   "She said that she is happy.",
+   "She said that she was happy.",
+   "She said that I was happy.",
+   "She said that she had happy."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 147,
+  "subject": "English Language",
+  "topic": "Narration",
+  "q": "Choose the correct indirect speech of: He said, 'I will come tomorrow.'",
+  "options": [
+   "He said that he will come tomorrow.",
+   "He said that he would come the next day.",
+   "He said that he will come the next day.",
+   "He said that I would come tomorrow."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 148,
+  "subject": "English Language",
+  "topic": "Vocabulary",
+  "q": "Choose the correct meaning of 'FRUGAL'.",
+  "options": [
+   "Wasteful",
+   "Thrifty",
+   "Generous",
+   "Careless"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 149,
+  "subject": "English Language",
+  "topic": "Vocabulary",
+  "q": "Choose the correct meaning of 'OBSCURE'.",
+  "options": [
+   "Clear",
+   "Famous",
+   "Not well known",
+   "Bright"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 150,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Choose the correct plural of 'FOOT'.",
+  "options": [
+   "Foots",
+   "Feet",
+   "Footes",
+   "Feet's"
+  ],
+  "correct": 2
+ }
+]

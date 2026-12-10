@@ -2482,6 +2482,39 @@
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR (Advt. No. R&A/02/2026) ke MTS written test ke <b>official pattern</b> (kul 150 sawal, 120 minute, Class X level) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Asal marking dhyaan se padhein:</b> asal exam me har sawal <b>3 ank</b> ka hai (kul <b>450 ank</b>) aur galat jawab par <b>−1</b> katega. Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−1/3</b> katega — asal marking ka wahi anupaat. <b>Dhyaan dein:</b> (1) Ye paper is bharti ke 5 post-groups me se <b>SIRF MTS (Multi-Tasking Staff, 23 posts — sabse bada group)</b> ke liye hai; Driver, Security Officer, Security Assistant aur Junior Hindi Translator ke pattern alag/descriptive hain — un par ye paper lagu NAHI hota. (2) Subject-wise bantwara (Reasoning 40, Quant 35, General Awareness 40, English 35) <b>model ka apna</b> hai."
  },
  {
+  "slug": "csir-mts-model-2",
+  "exam_slug": "csir-various-posts-2026",
+  "kind": "model",
+  "title_en": "CSIR MTS (R&A/02/2026) — Model Paper 2 (Sample Test)",
+  "title_hi": "CSIR MTS (R&A/02/2026) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CSIR MTS",
+  "paper_en": "Model paper 2 (sample test) on the official MTS written-test pattern · 150 questions · 120 minutes · Real exam marking: 3 marks per question, −1 per wrong answer, 450 marks total (practice test: 1 mark per question, −1/3 per wrong answer — same ratio)",
+  "paper_hi": "Official MTS written-test pattern par bana model paper 2 (sample test) · 150 सवाल · 120 मिनट · Asal exam marking: प्रति सवाल 3 अंक, −1 प्रति गलत उत्तर, कुल 450 अंक (practice test me: प्रति सवाल 1 अंक, −1/3 प्रति गलत उत्तर — वही अनुपात)",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/csir-mts-model-2.json",
+  "sections": [
+   [
+    "General Intelligence and Reasoning",
+    40
+   ],
+   [
+    "Quantitative Aptitude",
+    35
+   ],
+   [
+    "General Awareness",
+    40
+   ],
+   [
+    "English Language",
+    35
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR (Advt. No. R&A/02/2026) ke MTS written test ke <b>official pattern</b> (kul 150 sawal, 120 minute, Class X level) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Asal marking dhyaan se padhein:</b> asal exam me har sawal <b>3 ank</b> ka hai (kul <b>450 ank</b>) aur galat jawab par <b>−1</b> katega. Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−1/3</b> katega — asal marking ka wahi anupaat. <b>Dhyaan dein:</b> (1) Ye paper is bharti ke 5 post-groups me se <b>SIRF MTS (Multi-Tasking Staff, 23 posts — sabse bada group)</b> ke liye hai; Driver, Security Officer, Security Assistant aur Junior Hindi Translator ke pattern alag/descriptive hain — un par ye paper lagu NAHI hota. (2) Subject-wise bantwara (Reasoning 40, Quant 35, General Awareness 40, English 35) <b>model ka apna</b> hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR (Advt. No. R&A/02/2026) ke MTS written test ke <b>official pattern</b> (kul 150 sawal, 120 minute, Class X level) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Asal marking dhyaan se padhein:</b> asal exam me har sawal <b>3 ank</b> ka hai (kul <b>450 ank</b>) aur galat jawab par <b>−1</b> katega. Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−1/3</b> katega — asal marking ka wahi anupaat. <b>Dhyaan dein:</b> (1) Ye paper is bharti ke 5 post-groups me se <b>SIRF MTS (Multi-Tasking Staff, 23 posts — sabse bada group)</b> ke liye hai; Driver, Security Officer, Security Assistant aur Junior Hindi Translator ke pattern alag/descriptive hain — un par ye paper lagu NAHI hota. (2) Subject-wise bantwara (Reasoning 40, Quant 35, General Awareness 40, English 35) <b>model ka apna</b> hai."
+ },
+ {
   "slug": "karnataka-beat-forester-model-1",
   "exam_slug": "karnataka-forest-beat-forester-2026",
   "kind": "model",
@@ -2505,6 +2538,31 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Karnataka Forest Department Beat Forester (Notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD) ke <b>official written-test pattern</b> (Mathematics 40, General Knowledge 60; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; level II PUC) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye paper sirf written test ke liye hai — <b>physical tests (PST/PET/PE) qualifying prakriti ke alag stage hain</b>, unke liye MCQ paper lagu nahi. (2) General Knowledge ke <b>andar ka vishay-bantwara model ka apna</b> hai — official pattern sirf Mathematics 40 + General Knowledge 60 ka kul bantwara deta hai.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Karnataka Forest Department Beat Forester (Notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD) ke <b>official written-test pattern</b> (Mathematics 40, General Knowledge 60; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; level II PUC) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye paper sirf written test ke liye hai — <b>physical tests (PST/PET/PE) qualifying prakriti ke alag stage hain</b>, unke liye MCQ paper lagu nahi. (2) General Knowledge ke <b>andar ka vishay-bantwara model ka apna</b> hai — official pattern sirf Mathematics 40 + General Knowledge 60 ka kul bantwara deta hai."
+ },
+ {
+  "slug": "karnataka-beat-forester-model-2",
+  "exam_slug": "karnataka-forest-beat-forester-2026",
+  "kind": "model",
+  "title_en": "Karnataka Forest Beat Forester — Model Paper 2 (Sample Test)",
+  "title_hi": "Karnataka Forest Beat Forester — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Karnataka Beat Forester",
+  "paper_en": "Model paper 2 (sample test) on the official written-test pattern · Mathematics 40 · General Knowledge 60 · 100 questions · 100 marks · 120 minutes · −0.25",
+  "paper_hi": "Official written-test pattern par bana model paper 2 (sample test) · Mathematics 40 · General Knowledge 60 · 100 सवाल · 100 अंक · 120 मिनट · −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/karnataka-beat-forester-model-2.json",
+  "sections": [
+   [
+    "Mathematics",
+    40
+   ],
+   [
+    "General Knowledge",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Karnataka Forest Department Beat Forester (Notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD) ke <b>official written-test pattern</b> (Mathematics 40, General Knowledge 60; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; level II PUC) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye paper sirf written test ke liye hai — <b>physical tests (PST/PET/PE) qualifying prakriti ke alag stage hain</b>, unke liye MCQ paper lagu nahi. (2) General Knowledge ke <b>andar ka vishay-bantwara model ka apna</b> hai — official pattern sirf Mathematics 40 + General Knowledge 60 ka kul bantwara deta hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Karnataka Forest Department Beat Forester (Notification No. KFD/HOFF/B9(RCT)/8/2026-PnR-KFD) ke <b>official written-test pattern</b> (Mathematics 40, General Knowledge 60; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; level II PUC) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye paper sirf written test ke liye hai — <b>physical tests (PST/PET/PE) qualifying prakriti ke alag stage hain</b>, unke liye MCQ paper lagu nahi. (2) General Knowledge ke <b>andar ka vishay-bantwara model ka apna</b> hai — official pattern sirf Mathematics 40 + General Knowledge 60 ka kul bantwara deta hai."
  },
  {
   "slug": "csir-npl-mts-model-1",
@@ -2538,6 +2596,39 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-NPL MTS (Advertisement No. Rectt./05/2026) ke <b>official pattern</b> (General Intelligence 25, Quantitative Aptitude 25, General Awareness 50, English Language 50; kul 150 sawal, 120 minute, Class-10 standard) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Asal marking dhyaan se padhein:</b> asal exam me har sawal <b>3 ank</b> ka hai (kul <b>450 ank</b>) aur galat jawab par <b>−1 ank</b> katega. Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−1/3</b> katega — asal marking (3 ank / −1) ka wahi anupaat (1/3). Model paper English medium me hai; asal paper ka medium notification ke anusaar hoga.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-NPL MTS (Advertisement No. Rectt./05/2026) ke <b>official pattern</b> (General Intelligence 25, Quantitative Aptitude 25, General Awareness 50, English Language 50; kul 150 sawal, 120 minute, Class-10 standard) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Asal marking dhyaan se padhein:</b> asal exam me har sawal <b>3 ank</b> ka hai (kul <b>450 ank</b>) aur galat jawab par <b>−1 ank</b> katega. Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−1/3</b> katega — asal marking (3 ank / −1) ka wahi anupaat (1/3). Model paper English medium me hai; asal paper ka medium notification ke anusaar hoga."
+ },
+ {
+  "slug": "csir-npl-mts-model-2",
+  "exam_slug": "csir-npl-mts",
+  "kind": "model",
+  "title_en": "CSIR-NPL MTS — Model Paper 2 (Sample Test)",
+  "title_hi": "CSIR-NPL MTS — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CSIR-NPL MTS",
+  "paper_en": "Model paper 2 (sample test) on the official written-exam pattern · General Intelligence 25 · Quantitative Aptitude 25 · General Awareness 50 · English Language 50 · 150 questions · 120 minutes · Real exam marking: 3 marks per question, −1 per wrong answer, 450 marks total (practice test: 1 mark per question, −1/3 per wrong answer — same ratio)",
+  "paper_hi": "Official written-exam pattern par bana model paper 2 (sample test) · General Intelligence 25 · Quantitative Aptitude 25 · General Awareness 50 · English Language 50 · 150 सवाल · 120 मिनट · Asal exam marking: प्रति सवाल 3 अंक, −1 प्रति गलत उत्तर, कुल 450 अंक (practice test me: प्रति सवाल 1 अंक, −1/3 प्रति गलत उत्तर — वही अनुपात)",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/csir-npl-mts-model-2.json",
+  "sections": [
+   [
+    "General Intelligence",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "General Awareness",
+    50
+   ],
+   [
+    "English Language",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-NPL MTS (Advertisement No. Rectt./05/2026) ke <b>official pattern</b> (General Intelligence 25, Quantitative Aptitude 25, General Awareness 50, English Language 50; kul 150 sawal, 120 minute, Class-10 standard) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Asal marking dhyaan se padhein:</b> asal exam me har sawal <b>3 ank</b> ka hai (kul <b>450 ank</b>) aur galat jawab par <b>−1 ank</b> katega. Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−1/3</b> katega — asal marking (3 ank / −1) ka wahi anupaat (1/3). Model paper English medium me hai; asal paper ka medium notification ke anusaar hoga.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-NPL MTS (Advertisement No. Rectt./05/2026) ke <b>official pattern</b> (General Intelligence 25, Quantitative Aptitude 25, General Awareness 50, English Language 50; kul 150 sawal, 120 minute, Class-10 standard) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Asal marking dhyaan se padhein:</b> asal exam me har sawal <b>3 ank</b> ka hai (kul <b>450 ank</b>) aur galat jawab par <b>−1 ank</b> katega. Is practice test me har sawal 1 mark ka mana gaya hai, isliye galat jawab par <b>−1/3</b> katega — asal marking (3 ank / −1) ka wahi anupaat (1/3). Model paper English medium me hai; asal paper ka medium notification ke anusaar hoga."
  },
  {
   "slug": "uptet-paper-1-model-1",
@@ -2575,6 +2666,43 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi."
+ },
+ {
+  "slug": "uptet-paper-1-model-2",
+  "exam_slug": "uptet-february-2027",
+  "kind": "model",
+  "title_en": "UPTET Paper-I (Primary) — Model Paper 2 (Sample Test)",
+  "title_hi": "UPTET Paper-I (Primary) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UPTET Paper-I (Primary)",
+  "paper_en": "Model paper 2 (sample test) on the official Paper-I (Primary, Classes I–V) pattern · Child Development and Pedagogy 30 · Language I (Hindi) 30 · Language II (English) 30 · Mathematics 30 · Environmental Studies 30 · 150 questions · 150 minutes · No negative marking",
+  "paper_hi": "Official Paper-I (Primary, Classes I–V) pattern par bana model paper 2 (sample test) · Child Development and Pedagogy 30 · Language I (Hindi) 30 · Language II (English) 30 · Mathematics 30 · Environmental Studies 30 · 150 सवाल · 150 मिनट · कोई negative marking नहीं",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/uptet-paper-1-model-2.json",
+  "sections": [
+   [
+    "Child Development and Pedagogy",
+    30
+   ],
+   [
+    "Language I (Hindi)",
+    30
+   ],
+   [
+    "Language II (English)",
+    30
+   ],
+   [
+    "Mathematics",
+    30
+   ],
+   [
+    "Environmental Studies",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi."
  },
  {
   "slug": "uksssc-uniformed-constable-model-1",
@@ -5773,6 +5901,39 @@
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Paper-I (Objective) ka model hai: 170 sawal, 170 ank, 135 minute, galat jawab par 1/3 ank katenge. Paper-II (Descriptive English — nibandh aur precis, 30 ank) aur Personal Interaction is model me nahi hain. Asal exam me har section ki apni time limit hoti hai (Reasoning 45, Quantitative Aptitude 45, English 15, General Awareness 30 minute)."
  },
  {
+  "slug": "rbi-grade-a-model-2",
+  "exam_slug": "rbi-officers-grade-a-2026",
+  "kind": "model",
+  "title_en": "RBI Grade 'A' 2026 — Model Paper 2 (Paper-I)",
+  "title_hi": "RBI Grade 'A' 2026 — मॉडल Paper 2 (Paper-I)",
+  "crumb_en": "RBI Grade 'A'",
+  "paper_en": "Model paper 2 (sample test) on the official Paper-I pattern · Reasoning 50 · Quantitative Aptitude 50 · English 20 · General Awareness 50 · 170 questions · 135 minutes",
+  "paper_hi": "Official Paper-I pattern par bana model paper 2 (sample test) · Reasoning 50 · Quantitative Aptitude 50 · English 20 · General Awareness 50 · 170 सवाल · 135 मिनट",
+  "minutes": 135,
+  "neg": "1/3",
+  "data": "mock/rbi-grade-a-model-2.json",
+  "sections": [
+   [
+    "Reasoning",
+    50
+   ],
+   [
+    "Quantitative Aptitude",
+    50
+   ],
+   [
+    "English",
+    20
+   ],
+   [
+    "General Awareness",
+    50
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — these are NOT the board's actual questions. This is a Paper-I (Objective) model only: 170 questions, 170 marks, 135 minutes, with 1/3 negative marking. Paper-II (Descriptive English — essays and precis, 30 marks) and the Personal Interaction stage are not part of this model. In the real exam each section has its own time limit (Reasoning 45 min, Quantitative Aptitude 45 min, English 15 min, General Awareness 30 min).",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Paper-I (Objective) ka model hai: 170 sawal, 170 ank, 135 minute, galat jawab par 1/3 ank katenge. Paper-II (Descriptive English — nibandh aur precis, 30 ank) aur Personal Interaction is model me nahi hain. Asal exam me har section ki apni time limit hoti hai (Reasoning 45, Quantitative Aptitude 45, English 15, General Awareness 30 minute)."
+ },
+ {
   "slug": "up-police-si-model-1",
   "exam_slug": "up-police-sub-inspector-2026",
   "kind": "model",
@@ -6159,6 +6320,43 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all questions were written by ConvertFiles from RCF Ltd's <b>official pattern</b> (Revised Advt. No. 15072026 dated 4 December 2026): 100 questions in 90 minutes — 80 discipline (Electrical Engineering, diploma level) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); the 5/5/5/5 split inside the General 20 and the topic-wise split inside the 80 discipline questions are our model's own division, the notification fixes only the totals. These are <b>NOT</b> the board's actual (previous-year) questions. This paper is <b>only for the Technician (Electrical) Trainee</b> post (20 posts) — Mechanical, Instrumentation and Equipment Attendant candidates have a different discipline section. <b>Real marking:</b> +2 marks per question, −0.25 per wrong answer, 200 marks total; in this practice test each question carries 1 mark with −0.125 for a wrong answer (the same 1/8 ratio). The real test medium is Marathi / Hindi / English; this model paper is in English. The Skill Test (100 marks, 60 to pass) is qualifying and is <b>not</b> part of this model; final merit is 100% on the online test and there is no interview. RCF here is Rashtriya Chemicals and Fertilizers Ltd (Trombay/Thal), not Rail Coach Factory. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RCF Ltd ke <b>official pattern</b> (Revised Advt. No. 15072026, dinank 4 December 2026) ke hisaab se khud banaye hain: 90 minute me 100 sawal — 80 discipline (Electrical Engineering, diploma star) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); General 20 ke andar 5/5/5/5 aur discipline 80 ke andar topic-wise bantwara hamare model ka apna hai, notification sirf kul ginati deta hai. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. Ye paper <b>sirf Technician (Electrical) Trainee</b> post (20 posts) ke liye hai — Mechanical, Instrumentation aur Equipment Attendant ke discipline hisse alag hain. <b>Asal marking:</b> har sawal +2 ank, galat par −0.25, kul 200 ank; is practice test me har sawal 1 mark aur galat par −0.125 (wahi 1/8 anupaat). Asal test ka medium Marathi / Hindi / English hai; ye model paper English me hai. Skill Test (100 ank, 60 pass) qualifying hai aur is model me <b>NAHI</b> hai; final merit 100% online test par hai aur koi interview nahi hai. RCF yahan Rashtriya Chemicals and Fertilizers Ltd hai (Trombay/Thal), Rail Coach Factory NAHI. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
+ },
+ {
+  "slug": "rcf-technician-electrical-model-2",
+  "exam_slug": "rcf-various-posts-2026",
+  "kind": "model",
+  "title_en": "RCF Technician (Electrical) Trainee — Model Paper 2 (Sample Test)",
+  "title_hi": "RCF Technician (Electrical) Trainee — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "RCF Technician (Electrical) Trainee",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Electrical Engineering 80 · General (English 5 · Quantitative Aptitude 5 · Reasoning 5 · General Knowledge 5) · 100 questions · 90 minutes",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Electrical Engineering 80 · General (English 5 · Quantitative Aptitude 5 · Reasoning 5 · General Knowledge 5) · 100 सवाल · 90 मिनट",
+  "minutes": 90,
+  "neg": "0.125",
+  "data": "mock/rcf-technician-electrical-model-2.json",
+  "sections": [
+   [
+    "Electrical Engineering",
+    80
+   ],
+   [
+    "English",
+    5
+   ],
+   [
+    "Quantitative Aptitude",
+    5
+   ],
+   [
+    "Reasoning",
+    5
+   ],
+   [
+    "General Knowledge",
+    5
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all questions were written by ConvertFiles from RCF Ltd's <b>official pattern</b> (Revised Advt. No. 15072026 dated 4 December 2026): 100 questions in 90 minutes — 80 discipline (Electrical Engineering, diploma level) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); the 5/5/5/5 split inside the General 20 and the topic-wise split inside the 80 discipline questions are our model's own division, the notification fixes only the totals. These are <b>NOT</b> the board's actual (previous-year) questions. This paper is <b>only for the Technician (Electrical) Trainee</b> post (20 posts) — Mechanical, Instrumentation and Equipment Attendant candidates have a different discipline section. <b>Real marking:</b> +2 marks per question, −0.25 per wrong answer, 200 marks total; in this practice test each question carries 1 mark with −0.125 for a wrong answer (the same 1/8 ratio). The real test medium is Marathi / Hindi / English; this model paper is in English. The Skill Test (100 marks, 60 to pass) is qualifying and is <b>not</b> part of this model; final merit is 100% on the online test and there is no interview. RCF here is Rashtriya Chemicals and Fertilizers Ltd (Trombay/Thal), not Rail Coach Factory. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RCF Ltd ke <b>official pattern</b> (Revised Advt. No. 15072026, dinank 4 December 2026) ke hisaab se khud banaye hain: 90 minute me 100 sawal — 80 discipline (Electrical Engineering, diploma star) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); General 20 ke andar 5/5/5/5 aur discipline 80 ke andar topic-wise bantwara hamare model ka apna hai, notification sirf kul ginati deta hai. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. Ye paper <b>sirf Technician (Electrical) Trainee</b> post (20 posts) ke liye hai — Mechanical, Instrumentation aur Equipment Attendant ke discipline hisse alag hain. <b>Asal marking:</b> har sawal +2 ank, galat par −0.25, kul 200 ank; is practice test me har sawal 1 mark aur galat par −0.125 (wahi 1/8 anupaat). Asal test ka medium Marathi / Hindi / English hai; ye model paper English me hai. Skill Test (100 ank, 60 pass) qualifying hai aur is model me <b>NAHI</b> hai; final merit 100% online test par hai aur koi interview nahi hai. RCF yahan Rashtriya Chemicals and Fertilizers Ltd hai (Trombay/Thal), Rail Coach Factory NAHI. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
  },
  {
   "slug": "nsic-am-fa-model-2",

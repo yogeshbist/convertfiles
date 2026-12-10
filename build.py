@@ -821,6 +821,40 @@ if SPOTLIGHT_ACTIVE:
                       '<span class="spot-strip-tag">🎫 Admit Card</span><span>%s →</span></a>'
                       % (SPOTLIGHT_SLUG, _spot_txt))
 index = replace_block(index, 'home:spot', _spot_html)
+# Latest Exams strip (10 Dec 2026, SEO internal linking): the exam cards
+# above show only the 4 nearest deadlines, so a form added today could
+# wait weeks for its first homepage link — and the homepage is the most
+# crawled page on the site. This section links the 10 most recently ADDED
+# open exams (exams.json is append-ordered: the daily add appends, so the
+# tail of the file is the newest), displayed soonest last date first.
+# Selection is by recency on purpose — a pure apply_end sort would just
+# repeat the cards above and never surface a new page (JK Bank Apprentice,
+# added 10 Dec, ranks ~97th by last date). The section shell is inserted
+# once right after the Exam Form Centre section (inside home:only, so
+# strip_home keeps it homepage-only); the rows ride in a home:latest
+# block so later builds refresh them exactly like home:exams above.
+if '<!-- home:latest -->' not in index:
+    index = index.replace('<!-- /home:exams --></div>\n    </section>',
+        '<!-- /home:exams --></div>\n    </section>\n\n'
+        '    <section class="home rv">\n'
+        '      <div class="home-h"><h2>Latest Exams</h2><a class="btn sm" href="/exam-forms/">All exam forms</a></div>\n'
+        '      <p class="lead">The newest sarkari exam forms just added to the Exam Form Centre \u2014 dates, posts and the official apply link on each exam\u2019s own page.</p>\n'
+        '      <div class="lx-list" id="home-latest"><!-- home:latest -->\n<!-- /home:latest --></div>\n'
+        '    </section>', 1)
+_latest = [e for e in reversed(EXAMS)
+           if exam_stage(e) == 'open' and e['dates']['apply_end'] >= _TODAY_ISO][:10]
+_latest.sort(key=lambda e: e['dates']['apply_end'])
+_lx = []
+for _e in _latest:
+    _meta = []
+    if _e.get('posts'):
+        _meta.append('{:,} posts'.format(_e['posts']))
+    _meta.append('Last date %s' % dstr(_e['dates']['apply_end']))
+    _meta.append(days_left_text(_e['dates']['apply_end']))
+    _lx.append('<a class="lx-row" href="/exam-forms/%s/"><span class="lx-name">%s</span>'
+               '<span class="lx-meta">%s</span></a>'
+               % (_e['slug'], esc(_e['en']['name']), ' \u00b7 '.join(_meta)))
+index = replace_block(index, 'home:latest', ''.join(_lx))
 # Evergreen Govt Portal Kits strip (SEO blueprint, 6 Dec 2026): five
 # dedicated pre-set pages for the portals people use all year — PAN, EPFO,
 # Sarathi DL, Passport Seva and Scholarships. The section shell is inserted

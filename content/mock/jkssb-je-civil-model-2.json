@@ -1,0 +1,1562 @@
+[
+ {
+  "src": 1,
+  "subject": "Surveying",
+  "topic": "Chain Surveying",
+  "q": "A 20 m metric chain is divided into how many links?",
+  "options": [
+   "50 links",
+   "100 links",
+   "150 links",
+   "200 links"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "Surveying",
+  "topic": "Compass Surveying",
+  "q": "The least count of a prismatic compass is generally:",
+  "options": [
+   "1 minute",
+   "20 seconds",
+   "5 degrees",
+   "30 minutes"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Surveying",
+  "topic": "Plane Table Surveying",
+  "q": "In plane table surveying, orientation by back sighting is preferred because it:",
+  "options": [
+   "Eliminates the need for a scale",
+   "Measures vertical angles directly",
+   "Removes magnetic declination automatically",
+   "Aligns the table with the line already plotted between two stations"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Surveying",
+  "topic": "Levelling",
+  "q": "A bench mark has RL 100.00 m. The back sight on it is 1.20 m and the fore sight on a point is 0.80 m. The RL of the point is:",
+  "options": [
+   "99.60 m",
+   "100.00 m",
+   "100.40 m",
+   "102.00 m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Surveying",
+  "topic": "Compass Surveying",
+  "q": "Local attraction at a compass station is suspected when the fore and back bearings of a line differ by an amount:",
+  "options": [
+   "Exactly equal to 90 degrees",
+   "Exactly equal to 180 degrees",
+   "Other than 180 degrees",
+   "Equal to the declination only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "Surveying",
+  "topic": "Chain Surveying",
+  "q": "A triangle in chain surveying is well-conditioned when none of its angles is:",
+  "options": [
+   "Less than 30 degrees or greater than 120 degrees",
+   "Less than 60 degrees",
+   "Greater than 90 degrees",
+   "Equal to 45 degrees"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 7,
+  "subject": "Surveying",
+  "topic": "Levelling",
+  "q": "Reciprocal levelling across a river is mainly adopted to eliminate errors due to:",
+  "options": [
+   "Chain sag",
+   "Earth curvature, refraction and collimation",
+   "Magnetic attraction",
+   "Parallax of the staff only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "Surveying",
+  "topic": "Modern Surveying",
+  "q": "A total station primarily measures:",
+  "options": [
+   "Only magnetic bearings",
+   "Soil bearing capacity",
+   "Slope distance and horizontal and vertical angles",
+   "Contour interval directly"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "Surveying",
+  "topic": "Modern Surveying",
+  "q": "Electronic distance measurement (EDM) instruments work on the principle of:",
+  "options": [
+   "Reflection of sound in water",
+   "Change in atmospheric pressure",
+   "Propagation of electromagnetic waves",
+   "Thermal expansion of a tape"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Surveying",
+  "topic": "Chain Surveying",
+  "q": "A line measured as 1000 m with a chain that is actually 30.05 m long instead of 30 m has a true length of about:",
+  "options": [
+   "998.33 m",
+   "1000.50 m",
+   "1030.00 m",
+   "1001.67 m"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Bending Moment",
+  "q": "A simply supported beam of 4 m span carries a UDL of 8 kN/m over the whole span. Its maximum bending moment is:",
+  "options": [
+   "8 kN-m",
+   "32 kN-m",
+   "64 kN-m",
+   "16 kN-m"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Deflection",
+  "q": "The deflection at the free end of a cantilever of length L with a point load P at the free end is:",
+  "options": [
+   "PL^3/(3EI)",
+   "PL^3/(48EI)",
+   "PL^2/(2EI)",
+   "5PL^3/(384EI)"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Moment of Inertia",
+  "q": "The moment of inertia of a solid circular section of diameter d about a diameter is:",
+  "options": [
+   "pi x d^4/32",
+   "pi x d^3/32",
+   "pi x d^4/12",
+   "pi x d^4/64"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Bending Stress",
+  "q": "The section modulus of a rectangular section of width b and depth d, for bending about the horizontal centroidal axis, is:",
+  "options": [
+   "b x d^2/12",
+   "b^2 x d/6",
+   "b x d/6",
+   "b x d^2/6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Shear Force",
+  "q": "In a simply supported beam carrying a uniformly distributed load, the shear force diagram between the supports varies:",
+  "options": [
+   "Parabolically",
+   "As a cubic curve",
+   "At a constant value",
+   "Linearly"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Indeterminate Structures",
+  "q": "The fixed-end moment at each end of a fixed beam of span L carrying a UDL w per unit length is:",
+  "options": [
+   "wL^2/8",
+   "wL^2/12",
+   "wL^2/24",
+   "wL^2/4"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Columns",
+  "q": "The effective length of a column fixed at one end and free at the other is:",
+  "options": [
+   "2L",
+   "0.5L",
+   "0.7L",
+   "L"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Columns",
+  "q": "The radius of gyration r of a section is defined as:",
+  "options": [
+   "sqrt(I/A)",
+   "I/A",
+   "sqrt(A/I)",
+   "I x A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Stress and Strain",
+  "q": "A fully restrained steel bar (E = 200 GPa, alpha = 12 x 10^-6 per degree C) is heated by 25 degrees C. The thermal stress developed is:",
+  "options": [
+   "60 MPa",
+   "25 MPa",
+   "120 MPa",
+   "12 MPa"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Principal Stresses",
+  "q": "For a biaxial stress state with principal stresses 80 MPa and 20 MPa, the maximum shear stress is:",
+  "options": [
+   "50 MPa",
+   "40 MPa",
+   "30 MPa",
+   "100 MPa"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Trusses",
+  "q": "For a simple plane truss to be internally determinate, the relation between members m and joints j is:",
+  "options": [
+   "m equals 2j plus 3",
+   "m equals 2j minus 3",
+   "m equals j minus 3",
+   "m equals 3j minus 2"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Influence Lines",
+  "q": "The Muller-Breslau principle is used to draw influence lines by applying:",
+  "options": [
+   "A unit displacement corresponding to the function required",
+   "A unit load at mid-span only",
+   "A temperature gradient",
+   "A support settlement of 10 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 23,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Slope Deflection",
+  "q": "The carry-over factor for a prismatic member whose far end is fixed is:",
+  "options": [
+   "1.0",
+   "0.5",
+   "0.25",
+   "Zero"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Strain Energy",
+  "q": "The strain energy stored in a bar under axial load P, length L, area A and modulus E is:",
+  "options": [
+   "P^2L/(2AE)",
+   "PL/(AE)",
+   "P^2L/(AE)",
+   "PL^2/(2AE)"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "Mechanics and Structural Analysis",
+  "topic": "Reactions",
+  "q": "A simply supported beam of 6 m span carries a 30 kN load 2 m from the left support. The reaction at the right support is:",
+  "options": [
+   "20 kN",
+   "15 kN",
+   "5 kN",
+   "10 kN"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "RCC Structures",
+  "topic": "Concrete Technology",
+  "q": "The nominal mix proportion by volume for M20 concrete is:",
+  "options": [
+   "1 : 2 : 4",
+   "1 : 1 : 2",
+   "1 : 1.5 : 3",
+   "1 : 3 : 6"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "RCC Structures",
+  "topic": "Limit State Method",
+  "q": "As per IS 456, the partial safety factor for steel reinforcement is:",
+  "options": [
+   "1.50",
+   "1.00",
+   "2.00",
+   "1.15"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "RCC Structures",
+  "topic": "Creep and Shrinkage",
+  "q": "As per IS 456, the creep coefficient of concrete loaded at 28 days is:",
+  "options": [
+   "2.2",
+   "1.1",
+   "0.5",
+   "1.6"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "RCC Structures",
+  "topic": "Creep and Shrinkage",
+  "q": "In the absence of test data, IS 456 takes the ultimate shrinkage strain of concrete as:",
+  "options": [
+   "0.0030",
+   "0.00003",
+   "0.0010",
+   "0.0003"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "RCC Structures",
+  "topic": "Beams",
+  "q": "As per IS 456, the maximum area of tension reinforcement in a beam shall not exceed:",
+  "options": [
+   "0.02 bD",
+   "0.04 bD",
+   "0.08 bD",
+   "0.12 bD"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 31,
+  "subject": "RCC Structures",
+  "topic": "Shear",
+  "q": "As per IS 456, the maximum spacing of vertical stirrups in a beam shall not exceed:",
+  "options": [
+   "d or 450 mm, whichever is smaller",
+   "0.5d in all cases",
+   "0.75d or 300 mm, whichever is smaller",
+   "600 mm in all cases"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "RCC Structures",
+  "topic": "Shear",
+  "q": "A beam 250 mm wide with effective depth 450 mm carries a factored shear force of 120 kN. The nominal shear stress is about:",
+  "options": [
+   "1.07 N/sq mm",
+   "0.53 N/sq mm",
+   "2.13 N/sq mm",
+   "4.27 N/sq mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 33,
+  "subject": "RCC Structures",
+  "topic": "Bond and Development Length",
+  "q": "The anchorage value of a standard U-type hook is taken as:",
+  "options": [
+   "4 times the bar diameter",
+   "16 times the bar diameter",
+   "8 times the bar diameter",
+   "40 times the bar diameter"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "RCC Structures",
+  "topic": "Bond and Development Length",
+  "q": "The lap length in flexural tension shall be at least the development length or:",
+  "options": [
+   "30 times the bar diameter, whichever is greater",
+   "10 times the bar diameter",
+   "16 times the bar diameter in all cases",
+   "The effective depth of the beam"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "RCC Structures",
+  "topic": "Slabs",
+  "q": "For Fe415 steel, the minimum reinforcement in an RCC slab, as a percentage of the gross cross-sectional area, is:",
+  "options": [
+   "0.12 percent",
+   "0.15 percent",
+   "0.40 percent",
+   "0.85 percent"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "RCC Structures",
+  "topic": "Beams",
+  "q": "A doubly reinforced section is generally provided when:",
+  "options": [
+   "The span is very short",
+   "Only nominal steel is required",
+   "The depth of the section is restricted and the moment exceeds the singly reinforced capacity",
+   "The beam carries no shear"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "RCC Structures",
+  "topic": "Beams",
+  "q": "In a T-beam, the flange helps resist:",
+  "options": [
+   "Compression in a sagging region",
+   "Tension in a sagging region",
+   "Only torsion",
+   "Only direct shear at supports"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "RCC Structures",
+  "topic": "Columns",
+  "q": "The pitch of lateral ties in an RCC column shall not exceed the least lateral dimension, 16 times the smallest longitudinal bar diameter, or:",
+  "options": [
+   "150 mm",
+   "300 mm",
+   "450 mm",
+   "600 mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "RCC Structures",
+  "topic": "Serviceability",
+  "q": "As per IS 456, the surface width of cracks in RCC members should generally not exceed:",
+  "options": [
+   "1.0 mm",
+   "0.3 mm",
+   "0.05 mm",
+   "2.5 mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "RCC Structures",
+  "topic": "Serviceability",
+  "q": "The basic span to effective depth ratio for a simply supported RCC beam, for deflection control, is:",
+  "options": [
+   "7",
+   "26",
+   "20",
+   "12"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "Soil Mechanics",
+  "topic": "Consistency Limits",
+  "q": "A soil has liquid limit 45 percent and plastic limit 20 percent. Its plasticity index is:",
+  "options": [
+   "25 percent",
+   "65 percent",
+   "20 percent",
+   "2.25 percent"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Soil Mechanics",
+  "topic": "Phase Relations",
+  "q": "For a soil with void ratio 0.50, the porosity is about:",
+  "options": [
+   "33.3 percent",
+   "50.0 percent",
+   "66.7 percent",
+   "25.0 percent"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Soil Mechanics",
+  "topic": "Phase Relations",
+  "q": "A soil has water content 18 percent, specific gravity 2.7 and void ratio 0.60. Its degree of saturation is:",
+  "options": [
+   "45 percent",
+   "60 percent",
+   "100 percent",
+   "81 percent"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 44,
+  "subject": "Soil Mechanics",
+  "topic": "Compaction",
+  "q": "In a Proctor compaction test, the peak of the dry density versus water content curve gives:",
+  "options": [
+   "Liquid limit of the soil",
+   "Maximum dry density at optimum moisture content",
+   "Saturated unit weight only",
+   "Coefficient of permeability"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 45,
+  "subject": "Soil Mechanics",
+  "topic": "Consistency Limits",
+  "q": "The shrinkage limit of a soil is the water content below which further drying causes:",
+  "options": [
+   "A rapid increase in volume",
+   "The soil to become liquid",
+   "No further decrease in volume",
+   "Complete saturation"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "Soil Mechanics",
+  "topic": "Earth Pressure",
+  "q": "For a soil with angle of internal friction 30 degrees, Rankine's coefficient of active earth pressure is:",
+  "options": [
+   "3",
+   "1/3",
+   "1/2",
+   "1"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Soil Mechanics",
+  "topic": "Permeability",
+  "q": "Quick sand condition in a cohesionless soil occurs when the upward seepage force:",
+  "options": [
+   "Is zero",
+   "Acts downward",
+   "Exceeds the total stress by ten times",
+   "Equals the submerged weight of the soil"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "Soil Mechanics",
+  "topic": "Consolidation",
+  "q": "The coefficient of volume compressibility mv is the:",
+  "options": [
+   "Ratio of liquid limit to plastic limit",
+   "Volumetric strain per unit increase in effective stress",
+   "Rate of flow per unit gradient",
+   "Increase in void ratio per unit time"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Soil Mechanics",
+  "topic": "Shear Strength",
+  "q": "Mohr-Coulomb shear strength of soil is expressed as:",
+  "options": [
+   "tau equals c multiplied by sigma",
+   "tau equals sigma divided by tan(phi)",
+   "tau equals c minus sigma tan(phi)",
+   "tau equals c plus sigma tan(phi)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Soil Mechanics",
+  "topic": "Foundations",
+  "q": "Negative skin friction on a pile develops when:",
+  "options": [
+   "The soil surrounding the pile settles more than the pile",
+   "The pile is loaded in uplift only",
+   "The water table falls below the pile tip",
+   "The pile is driven into rock"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Fluid Properties",
+  "q": "The SI unit of dynamic viscosity is:",
+  "options": [
+   "kg per cu m",
+   "m per second",
+   "Newton-second per sq m",
+   "sq m per second"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Continuity",
+  "q": "Water flows from a pipe into another pipe of half the diameter. If the velocity in the larger pipe is 1 m/s, the velocity in the smaller pipe is:",
+  "options": [
+   "4 m/s",
+   "2 m/s",
+   "0.5 m/s",
+   "8 m/s"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Orifices",
+  "q": "The theoretical velocity of efflux through an orifice under a head of 5 m of water is about:",
+  "options": [
+   "4.95 m/s",
+   "9.90 m/s",
+   "14.0 m/s",
+   "2.21 m/s"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Flow Measurement",
+  "q": "A venturimeter is an instrument used to measure:",
+  "options": [
+   "Velocity at a point only",
+   "Discharge through a pipe",
+   "Viscosity of a liquid",
+   "Atmospheric pressure"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 55,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Open Channel Flow",
+  "q": "A hydraulic jump occurs when flow changes from:",
+  "options": [
+   "Supercritical to subcritical state",
+   "Laminar to turbulent state",
+   "Subcritical to supercritical state",
+   "Steady to unsteady state only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Open Channel Flow",
+  "q": "Specific energy in an open channel is measured with respect to the:",
+  "options": [
+   "Water surface",
+   "Channel bed",
+   "Hydraulic grade line",
+   "Critical depth line"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 57,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Open Channel Flow",
+  "q": "For a rectangular channel with discharge per unit width q = 2 sq m/s, the critical depth (q^2/g)^(1/3) is about:",
+  "options": [
+   "0.37 m",
+   "0.74 m",
+   "1.48 m",
+   "2.00 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Open Channel Flow",
+  "q": "In Manning's formula, velocity varies with hydraulic radius R as:",
+  "options": [
+   "R raised to the power 1/2",
+   "R raised to the power 2",
+   "R raised to the power 1/3",
+   "R raised to the power 2/3"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Hydraulic Machines",
+  "q": "A pump lifts 0.20 cu m/s of water through 30 m at 75 percent efficiency. Taking unit weight of water as 9.81 kN/cu m, the power required is about:",
+  "options": [
+   "58.9 kW",
+   "78.5 kW",
+   "39.2 kW",
+   "117.7 kW"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Hydraulic Machines",
+  "q": "A Pelton wheel is classified as a/an:",
+  "options": [
+   "Reaction turbine",
+   "Mixed-flow pump",
+   "Centrifugal pump",
+   "Impulse turbine"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Buoyancy",
+  "q": "The buoyant force on a submerged body is equal to the:",
+  "options": [
+   "Weight of the body itself",
+   "Volume of the body",
+   "Pressure at the centroid",
+   "Weight of fluid displaced by the body"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Fluid Pressure",
+  "q": "The gauge pressure intensity at 10 m depth in water (unit weight 9.81 kN/cu m) is about:",
+  "options": [
+   "98 kPa approx",
+   "10 kPa approx",
+   "49 kPa approx",
+   "196 kPa approx"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Pipe Flow",
+  "q": "In laminar flow through a circular pipe, the maximum velocity at the centre is:",
+  "options": [
+   "Equal to the mean velocity",
+   "Half the mean velocity",
+   "Four times the mean velocity",
+   "Twice the mean velocity"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Pipe Flow",
+  "q": "Water hammer in a pipeline is reduced by:",
+  "options": [
+   "Closing the valve suddenly",
+   "Increasing the flow velocity",
+   "Closing the valve slowly",
+   "Removing air valves"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Fluid Mechanics and Hydraulics",
+  "topic": "Model Laws",
+  "q": "Froude model law is mainly applicable where the dominant force is:",
+  "options": [
+   "Viscosity",
+   "Surface tension",
+   "Gravity",
+   "Elasticity"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 66,
+  "subject": "Irrigation Engineering",
+  "topic": "Water Requirements",
+  "q": "A crop has a base period of 100 days and a duty of 1000 hectares per cumec. Its delta is:",
+  "options": [
+   "1.728 m",
+   "0.864 m",
+   "0.432 m",
+   "8.64 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "Irrigation Engineering",
+  "topic": "Water Requirements",
+  "q": "Intensity of irrigation is the percentage of the culturable commanded area:",
+  "options": [
+   "Actually watered in one day",
+   "Left fallow permanently",
+   "Proposed to be irrigated annually",
+   "Covered by canals"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Irrigation Engineering",
+  "topic": "Canal Alignment",
+  "q": "The culturable commanded area is that part of the gross commanded area which is:",
+  "options": [
+   "Occupied by villages and roads only",
+   "Under the canal bed",
+   "Fit for cultivation",
+   "Waterlogged throughout the year"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Irrigation Engineering",
+  "topic": "Canals",
+  "q": "Lining of an irrigation canal primarily helps to:",
+  "options": [
+   "Increase the silt load",
+   "Reduce seepage losses",
+   "Lower the water table everywhere",
+   "Stop evaporation completely"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "Irrigation Engineering",
+  "topic": "Canal Structures",
+  "q": "In an aqueduct, the canal is carried:",
+  "options": [
+   "Below the drainage channel",
+   "Through a tunnel under a hill",
+   "Across a railway line only",
+   "Over the drainage channel"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "Irrigation Engineering",
+  "topic": "Canal Structures",
+  "q": "A silt ejector is provided to:",
+  "options": [
+   "Exclude silt at the head regulator only",
+   "Measure canal discharge",
+   "Remove silt from canal water after it has entered the canal",
+   "Raise the canal water level"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Irrigation Engineering",
+  "topic": "Dams and Spillways",
+  "q": "A barrage differs from a weir mainly because in a barrage:",
+  "options": [
+   "The pond level is controlled by gates",
+   "There is no raised crest at all",
+   "Water is stored for power only",
+   "The river is diverted through a tunnel"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "Irrigation Engineering",
+  "topic": "Canal Structures",
+  "q": "Bligh's creep theory for design of weirs on permeable foundations assumes seepage follows:",
+  "options": [
+   "A straight line through the soil",
+   "Only vertical paths",
+   "The outline of the base profile of the structure",
+   "The path of a streamline in open flow"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "Irrigation Engineering",
+  "topic": "Methods of Irrigation",
+  "q": "Drip (trickle) irrigation is most suitable where:",
+  "options": [
+   "Land is very steep and rocky",
+   "Paddy is grown in standing water",
+   "Water is scarce and crops are widely spaced",
+   "Rainfall is very heavy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 75,
+  "subject": "Irrigation Engineering",
+  "topic": "Water Requirements",
+  "q": "Crops sown in October-November and harvested in spring, such as wheat, are called:",
+  "options": [
+   "Rabi crops",
+   "Kharif crops",
+   "Zaid crops only",
+   "Perennial crops"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Water Treatment",
+  "q": "The rate of filtration of a rapid sand filter is about:",
+  "options": [
+   "100 to 200 litres per hour per sq m",
+   "10 to 20 litres per hour per sq m",
+   "3000 to 6000 litres per hour per sq m",
+   "30000 litres per hour per sq m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Water Treatment",
+  "q": "Breakpoint chlorination refers to the point at which:",
+  "options": [
+   "Free residual chlorine begins to appear after satisfying chlorine demand",
+   "All bacteria are killed instantly",
+   "Chlorine dose is zero",
+   "Water becomes acidic"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Water Quality",
+  "q": "The presence of E. coli in drinking water indicates:",
+  "options": [
+   "Faecal contamination",
+   "Excess hardness",
+   "High turbidity only",
+   "Presence of dissolved oxygen"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Sewage Treatment",
+  "q": "In a septic tank, sludge digestion takes place under:",
+  "options": [
+   "Fully aerobic conditions",
+   "High-pressure conditions",
+   "Anaerobic conditions",
+   "Chlorinated conditions"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Sewage Treatment",
+  "q": "In the activated sludge process, sewage is aerated in the presence of:",
+  "options": [
+   "A flocculent suspension of micro-organisms (MLSS)",
+   "Dry sand",
+   "Coarse gravel only",
+   "Bleaching powder"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Sewage Treatment",
+  "q": "COD of waste water is determined by oxidation using:",
+  "options": [
+   "Dissolved oxygen alone",
+   "Potassium dichromate",
+   "Alum",
+   "Lime"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Distribution",
+  "q": "The Hardy-Cross method is used for analysing:",
+  "options": [
+   "Sewer gradients",
+   "Filter media size",
+   "Pipe networks for water distribution",
+   "Population forecast"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Water Demand",
+  "q": "Using Kuichling's formula Q = 3182 x sqrt(P), where P is population in thousands, the fire demand for P = 100 is:",
+  "options": [
+   "3182 litres per minute",
+   "318200 litres per minute",
+   "31820 litres per minute",
+   "15910 litres per minute"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Water Treatment",
+  "q": "Plain sedimentation removes suspended particles mainly by:",
+  "options": [
+   "Gravity settling",
+   "Chemical coagulation",
+   "Filtration through sand",
+   "Disinfection"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "Water Supply and Waste Water Engineering",
+  "topic": "Sewerage",
+  "q": "A manhole is provided in a sewer line mainly for:",
+  "options": [
+   "Inspection and cleaning of the sewer",
+   "Increasing sewage velocity",
+   "Storing sewage",
+   "Treating sewage biologically"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Highway Engineering",
+  "topic": "Geometric Design",
+  "q": "Right of way of a highway is the:",
+  "options": [
+   "Width of the carriageway only",
+   "Width of one traffic lane",
+   "Total width of land acquired for the road",
+   "Distance between kerbs"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "Highway Engineering",
+  "topic": "Geometric Design",
+  "q": "The transition curve commonly used in highway alignment in India is the:",
+  "options": [
+   "Circular arc only",
+   "Parabola in plan",
+   "Catenary",
+   "Spiral (clothoid)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 88,
+  "subject": "Highway Engineering",
+  "topic": "Geometric Design",
+  "q": "A summit vertical curve is provided where:",
+  "options": [
+   "An upgrade is followed by a downgrade",
+   "A downgrade is followed by an upgrade",
+   "The road is level throughout",
+   "A horizontal curve begins"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "Highway Engineering",
+  "topic": "Pavement Materials",
+  "q": "The Los Angeles abrasion test on aggregates measures their resistance to:",
+  "options": [
+   "Water absorption",
+   "Wear and impact (toughness/hardness)",
+   "Flakiness",
+   "Bitumen adhesion only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "Highway Engineering",
+  "topic": "Pavement Materials",
+  "q": "A bitumen grade designated 80/100 indicates its penetration value lies between:",
+  "options": [
+   "80 and 100 mm",
+   "0.8 and 1.0 mm",
+   "80 and 100 units of 0.1 mm",
+   "80 and 100 degrees C"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Highway Engineering",
+  "topic": "Traffic Engineering",
+  "q": "PCU in traffic engineering stands for:",
+  "options": [
+   "Pavement Construction Unit",
+   "Passenger Car Unit",
+   "Peak Capacity Utilisation",
+   "Pedestrian Crossing Unit"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "Highway Engineering",
+  "topic": "Traffic Engineering",
+  "q": "A grade separator is provided at an intersection to:",
+  "options": [
+   "Stop all traffic with signals",
+   "Allow crossing traffic streams at different levels",
+   "Widen the footpath",
+   "Reduce the road gradient"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "Highway Engineering",
+  "topic": "Pavement Design",
+  "q": "Dowel bars in cement concrete pavements are provided at transverse joints to:",
+  "options": [
+   "Prevent all thermal expansion",
+   "Increase camber",
+   "Hold the subgrade together",
+   "Transfer load across the joint"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "Highway Engineering",
+  "topic": "Pavement Design",
+  "q": "In the CBR test, the standard plunger penetrates the soil specimen and load is noted at penetrations of:",
+  "options": [
+   "Two-and-a-half mm and five mm",
+   "10 mm and 20 mm",
+   "1 mm and 2 mm only",
+   "25 mm and 50 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Highway Engineering",
+  "topic": "Hill Roads",
+  "q": "A hairpin bend on a hill road is a:",
+  "options": [
+   "Level crossing",
+   "Sharp curve reversing the direction of the road",
+   "Retaining wall",
+   "Drainage culvert"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Railway Engineering",
+  "topic": "Track Geometry",
+  "q": "Cant deficiency on a railway curve is the difference between:",
+  "options": [
+   "Gauge and sleeper length",
+   "Rail head width and flange thickness",
+   "Ballast depth and formation width",
+   "Equilibrium cant for the maximum permissible speed and the actual cant provided"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Railway Engineering",
+  "topic": "Sleepers",
+  "q": "Pre-stressed concrete sleepers are now preferred on Indian Railways mainly because of their:",
+  "options": [
+   "Very light weight",
+   "Low initial cost in all cases",
+   "Long life and ability to hold gauge under heavy loads",
+   "Easy burning for disposal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Railway Engineering",
+  "topic": "Track Geometry",
+  "q": "The ruling gradient of a railway line is the:",
+  "options": [
+   "Average gradient of the whole line",
+   "Gradient inside a station yard only",
+   "Steepest gradient that governs the load a locomotive can haul",
+   "Gradient of the ballast profile"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "Railway Engineering",
+  "topic": "Points and Crossings",
+  "q": "A crossing numbered 1 in 12 means the angle of the crossing is such that the spread is 1 unit in:",
+  "options": [
+   "One-point-two units along the length",
+   "120 units along the length",
+   "12 degrees exactly",
+   "12 units along the length"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 100,
+  "subject": "Railway Engineering",
+  "topic": "Stations and Yards",
+  "q": "A marshalling yard is used for:",
+  "options": [
+   "Repairing locomotives only",
+   "Storing ballast",
+   "Washing coaches",
+   "Sorting and assembling wagons into trains"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 101,
+  "subject": "Railway Engineering",
+  "topic": "Level Crossings",
+  "q": "At a manned level crossing, the primary safety device controlling road traffic is the:",
+  "options": [
+   "Check rail",
+   "Fish plate",
+   "Gate or barrier operated by the gateman",
+   "Sleeper"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 102,
+  "subject": "Railway Engineering",
+  "topic": "Rails",
+  "q": "The flat-footed rail section is widely used because it:",
+  "options": [
+   "Needs no sleepers",
+   "Is made of timber",
+   "Cannot be welded",
+   "Can be fixed directly to sleepers and is stable"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 103,
+  "subject": "Railway Engineering",
+  "topic": "Ballast",
+  "q": "Blanketing material below ballast on a railway formation is provided to:",
+  "options": [
+   "Increase the gauge",
+   "Join rail ends",
+   "Reduce cant",
+   "Prevent penetration of ballast into the subgrade and improve drainage"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 104,
+  "subject": "Railway Engineering",
+  "topic": "Track Geometry",
+  "q": "Gauge widening on sharp railway curves is provided to:",
+  "options": [
+   "Increase train speed without limit",
+   "Reduce ballast quantity",
+   "Allow smooth movement of wheel flanges",
+   "Prevent creep of rails"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 105,
+  "subject": "Railway Engineering",
+  "topic": "Signalling",
+  "q": "A track circuit in railway signalling detects:",
+  "options": [
+   "Rainfall on the track",
+   "Rail temperature",
+   "Sleeper condition",
+   "Occupancy of a section of track by a train"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 106,
+  "subject": "Construction Planning and Management",
+  "topic": "Resource Management",
+  "q": "Resource levelling in project scheduling aims to:",
+  "options": [
+   "Shorten the project at any cost",
+   "Smooth out peaks and valleys in resource demand",
+   "Remove all float",
+   "Increase resource demand on one day"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 107,
+  "subject": "Construction Planning and Management",
+  "topic": "Cost Control",
+  "q": "An S-curve in project management generally plots:",
+  "options": [
+   "Activity duration against float",
+   "Resource name against cost",
+   "Rainfall against time",
+   "Cumulative cost or progress against time"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 108,
+  "subject": "Construction Planning and Management",
+  "topic": "Cost Control",
+  "q": "If earned value is 80 and planned value is 100, the schedule performance index (SPI) is:",
+  "options": [
+   "1.25",
+   "20",
+   "180",
+   "0.80"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 109,
+  "subject": "Construction Planning and Management",
+  "topic": "Project Crashing",
+  "q": "Cost slope of an activity is the:",
+  "options": [
+   "Total project cost divided by duration",
+   "Indirect cost per day",
+   "Increase in cost per unit reduction in duration",
+   "Cost of a dummy activity"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 110,
+  "subject": "Construction Planning and Management",
+  "topic": "PERT and CPM",
+  "q": "A finish-to-start relationship with a lag of 3 days means the successor can start:",
+  "options": [
+   "3 days before the predecessor starts",
+   "3 days after the predecessor finishes",
+   "At the same time as the predecessor",
+   "Only after the whole project ends"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Construction Planning and Management",
+  "topic": "Planning Tools",
+  "q": "A work breakdown structure (WBS) is used to:",
+  "options": [
+   "Break the total project scope into manageable work packages",
+   "Calculate the critical path directly",
+   "Replace the network diagram",
+   "Measure concrete strength"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 112,
+  "subject": "Construction Planning and Management",
+  "topic": "Inventory Management",
+  "q": "Annual demand is 1000 units, ordering cost is Rs 500 per order and holding cost is Rs 10 per unit per year. The economic order quantity is about:",
+  "options": [
+   "316 units",
+   "100 units",
+   "500 units",
+   "1000 units"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 113,
+  "subject": "Construction Planning and Management",
+  "topic": "Construction Economics",
+  "q": "In the straight-line method of depreciation, the annual depreciation charge:",
+  "options": [
+   "Remains constant over the useful life",
+   "Increases every year",
+   "Decreases every year",
+   "Is zero after the first year"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 114,
+  "subject": "Construction Planning and Management",
+  "topic": "Contracts and Tendering",
+  "q": "Earnest money deposit with a tender is taken mainly to:",
+  "options": [
+   "Pay for the work in advance",
+   "Cover the cost of materials",
+   "Replace the security deposit permanently",
+   "Ensure the bidder does not withdraw the offer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 115,
+  "subject": "Construction Planning and Management",
+  "topic": "Contracts and Tendering",
+  "q": "In an item-rate contract, payment to the contractor is made on the basis of:",
+  "options": [
+   "A fixed lump sum irrespective of quantities",
+   "Actual quantities of work done at quoted rates",
+   "Daily wages only",
+   "Cost plus a fixed fee only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 116,
+  "subject": "Construction Planning and Management",
+  "topic": "Quality Control",
+  "q": "Quality control at a construction site primarily ensures that:",
+  "options": [
+   "Work and materials conform to specifications",
+   "The project finishes before time at any cost",
+   "Only the cheapest material is used",
+   "Drawings are never revised"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 117,
+  "subject": "Construction Planning and Management",
+  "topic": "Construction Equipment",
+  "q": "A scraper is an earth-moving machine used for:",
+  "options": [
+   "Compacting concrete",
+   "Cutting, loading, hauling and spreading earth over moderate distances",
+   "Drilling rock only",
+   "Lifting steel girders"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 118,
+  "subject": "Construction Planning and Management",
+  "topic": "Estimation",
+  "q": "A bar bending schedule is prepared to:",
+  "options": [
+   "Schedule the project activities",
+   "List the shape, length and quantity of reinforcement bars",
+   "Record daily labour attendance",
+   "Calculate earthwork volume"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "Construction Planning and Management",
+  "topic": "Estimation",
+  "q": "Rate analysis for an item of work is done to determine its:",
+  "options": [
+   "Total project duration",
+   "Critical path",
+   "Unit rate considering materials, labour, equipment and overheads",
+   "Depreciation value"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 120,
+  "subject": "Construction Planning and Management",
+  "topic": "Cost Control",
+  "q": "The optimum project duration in crashing is the duration at which:",
+  "options": [
+   "Direct cost alone is minimum",
+   "Total project cost (direct plus indirect) is minimum",
+   "Indirect cost alone is maximum",
+   "All activities are crashed fully"
+  ],
+  "correct": 2
+ }
+]

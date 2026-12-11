@@ -1,0 +1,1562 @@
+[
+ {
+  "src": 1,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The Constitution of India was adopted by the Constituent Assembly on which date?",
+  "options": [
+   "15 August 1947",
+   "26 November 1949",
+   "26 January 1950",
+   "9 December 1946"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "Who presides over the Rajya Sabha as its ex-officio Chairman?",
+  "options": [
+   "The President of India",
+   "The Speaker of the Lok Sabha",
+   "The Prime Minister of India",
+   "The Vice President of India"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "General Awareness",
+  "topic": "Modern India",
+  "q": "The Quit India Movement was launched in which month and year?",
+  "options": [
+   "March 1930",
+   "August 1947",
+   "January 1920",
+   "August 1942"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "General Awareness",
+  "topic": "Indian Economy",
+  "q": "In which year was the Reserve Bank of India established?",
+  "options": [
+   "1947",
+   "1950",
+   "1935",
+   "1969"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Which Indian state has the longest coastline?",
+  "options": [
+   "Andhra Pradesh",
+   "Tamil Nadu",
+   "Gujarat",
+   "Maharashtra"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "Aizawl is the capital of which north-eastern state?",
+  "options": [
+   "Mizoram",
+   "Manipur",
+   "Nagaland",
+   "Tripura"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 7,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "What is the chemical symbol for gold?",
+  "options": [
+   "Ag",
+   "Au",
+   "Gd",
+   "Go"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The SI unit of force is the",
+  "options": [
+   "joule",
+   "watt",
+   "newton",
+   "pascal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which is the largest planet in our solar system?",
+  "options": [
+   "Saturn",
+   "Neptune",
+   "Jupiter",
+   "Earth"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "q": "Which country won the FIFA World Cup held in Qatar in 2022?",
+  "options": [
+   "France",
+   "Brazil",
+   "Germany",
+   "Argentina"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "q": "Who was the first Indian to receive a Nobel Prize?",
+  "options": [
+   "C. V. Raman",
+   "Mother Teresa",
+   "Amartya Sen",
+   "Rabindranath Tagore"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "General Awareness",
+  "topic": "Modern India",
+  "q": "Mahatma Gandhi led the Dandi March to protest against the salt tax in which year?",
+  "options": [
+   "1930",
+   "1919",
+   "1922",
+   "1942"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "The Fundamental Duties of citizens are contained in which Part of the Constitution?",
+  "options": [
+   "Part III",
+   "Part IV",
+   "Part V",
+   "Part IVA"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "q": "What is the normal term of office of the President of India?",
+  "options": [
+   "Four years",
+   "Six years",
+   "Seven years",
+   "Five years"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "General Awareness",
+  "topic": "Indian Geography",
+  "q": "The Sardar Sarovar Dam is built across which river?",
+  "options": [
+   "Tapti",
+   "Mahi",
+   "Sabarmati",
+   "Narmada"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "General Awareness",
+  "topic": "World Geography",
+  "q": "The yen is the currency of which country?",
+  "options": [
+   "China",
+   "Japan",
+   "South Korea",
+   "Thailand"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "q": "Which river is known as the 'Dakshin Ganga' (Ganga of the South)?",
+  "options": [
+   "Godavari",
+   "Krishna",
+   "Kaveri",
+   "Mahanadi"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The headquarters of the Indian Space Research Organisation (ISRO) is located in",
+  "options": [
+   "Bengaluru",
+   "Hyderabad",
+   "Chennai",
+   "Thiruvananthapuram"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 19,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Prolonged deficiency of vitamin D in children causes which condition?",
+  "options": [
+   "Rickets",
+   "Scurvy",
+   "Beriberi",
+   "Night blindness"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "General Awareness",
+  "topic": "Indian Economy",
+  "q": "In 2015, the Planning Commission was replaced by which body?",
+  "options": [
+   "Finance Commission",
+   "National Development Council",
+   "NITI Aayog",
+   "Reserve Bank of India"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 21,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next number in the series: 5, 11, 23, 47, 95, ?",
+  "options": [
+   "143",
+   "191",
+   "167",
+   "190"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Odd One Out",
+  "q": "Pick the number that cannot be obtained by squaring a whole number:",
+  "options": [
+   "180",
+   "121",
+   "144",
+   "169"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 23,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If each letter is shifted two places forward in the alphabet, how is TRAIN coded?",
+  "options": [
+   "VTCJP",
+   "VTCKP",
+   "UTCJP",
+   "VTDKP"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Blood Relations",
+  "q": "P is the father of Q, and Q is the mother of R. How is P related to R?",
+  "options": [
+   "Maternal grandfather",
+   "Paternal grandfather",
+   "Maternal uncle",
+   "Father"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Direction Sense",
+  "q": "A cyclist rides 8 km east and then 6 km north. How far is she from her starting point in a straight line?",
+  "options": [
+   "14 km",
+   "12 km",
+   "2 km",
+   "10 km"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Syllogism",
+  "q": "Given 'All roses are flowers' and 'All flowers are plants', which conclusion is certainly true?",
+  "options": [
+   "All plants are roses",
+   "Some plants are not flowers",
+   "All roses are plants",
+   "No rose is a plant"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Number Analogy",
+  "q": "3 : 27 :: 5 : ?",
+  "options": [
+   "25",
+   "75",
+   "100",
+   "125"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Word Formation",
+  "q": "Using only the letters in DEPARTMENT, which option cannot be spelled?",
+  "options": [
+   "DEPART",
+   "PART",
+   "MEND",
+   "MENTOR"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Number Series",
+  "q": "What comes next in the sequence 1, 8, 27, 64, 125, ...?",
+  "options": [
+   "150",
+   "180",
+   "343",
+   "216"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Word Analogy",
+  "q": "Book is to pages as a wall is to",
+  "options": [
+   "rooms",
+   "bricks",
+   "paint",
+   "roof"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 31,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Clocks",
+  "q": "What is the smaller angle between the hands of a clock at 9:30?",
+  "options": [
+   "90 degrees",
+   "120 degrees",
+   "105 degrees",
+   "75 degrees"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Ranking",
+  "q": "Meena is 12th from the top and 8th from the bottom in a class list. How many students are in the list?",
+  "options": [
+   "19",
+   "20",
+   "18",
+   "21"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 33,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Odd One Out",
+  "q": "Iron, copper and aluminium share a property that which option lacks?",
+  "options": [
+   "Iron",
+   "Plastic",
+   "Copper",
+   "Aluminium"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If SCHOOL is written in reverse order of its letters, it becomes",
+  "options": [
+   "LOOHCS",
+   "LOOHSC",
+   "SCHOOL",
+   "LOHOCS"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Number Puzzles",
+  "q": "Dividing which number by 9 leaves no remainder?",
+  "options": [
+   "729",
+   "713",
+   "724",
+   "745"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Venn Diagrams",
+  "q": "For the groups Teachers, Women and Mothers, which Venn-diagram statement holds?",
+  "options": [
+   "No teacher can be a mother",
+   "All women are teachers",
+   "A person may belong to all three groups at once",
+   "The three groups never overlap"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Comparison",
+  "q": "W is taller than X, X is taller than Y, and Y is taller than Z. Who is the second tallest?",
+  "options": [
+   "X",
+   "W",
+   "Y",
+   "Z"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Number Series",
+  "q": "Complete the series of prime numbers: 2, 3, 5, 7, 11, ?",
+  "options": [
+   "9",
+   "13",
+   "15",
+   "17"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Calendar",
+  "q": "If today is Friday, what day of the week will it be 10 days from today?",
+  "options": [
+   "Sunday",
+   "Monday",
+   "Tuesday",
+   "Saturday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Word Analogy",
+  "q": "As a pen is used to write, a knife is used to",
+  "options": [
+   "sharpen",
+   "cook",
+   "cut",
+   "serve"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Compound Interest",
+  "q": "What amount will Rs. 10,000 grow to in 2 years at 10% per annum compound interest, compounded annually?",
+  "options": [
+   "Rs. 12,100",
+   "Rs. 12,000",
+   "Rs. 11,000",
+   "Rs. 12,210"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Percentage",
+  "q": "The price of an article rises from Rs. 400 to Rs. 460. What is the percentage increase?",
+  "options": [
+   "15%",
+   "12%",
+   "20%",
+   "60%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Average",
+  "q": "The average of five numbers is 30. If four of them are 22, 26, 30 and 34, what is the fifth number?",
+  "options": [
+   "28",
+   "34",
+   "42",
+   "38"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 44,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Time and Distance",
+  "q": "A train 180 metres long travels at 54 km/h. How long does it take to cross a pole?",
+  "options": [
+   "10 seconds",
+   "12 seconds",
+   "15 seconds",
+   "18 seconds"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 45,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Ratio and Proportion",
+  "q": "The ages of A and B are in the ratio 3 : 5 and their sum is 64 years. How old is B?",
+  "options": [
+   "24 years",
+   "32 years",
+   "40 years",
+   "45 years"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Profit and Loss",
+  "q": "An article bought for Rs. 1,200 is sold at a loss of 10%. What is its selling price?",
+  "options": [
+   "Rs. 1,320",
+   "Rs. 1,080",
+   "Rs. 1,100",
+   "Rs. 1,020"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Square Roots",
+  "q": "What is the square root of 2025?",
+  "options": [
+   "35",
+   "55",
+   "65",
+   "45"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "LCM and HCF",
+  "q": "What is the highest common factor of 48 and 72?",
+  "options": [
+   "12",
+   "24",
+   "36",
+   "144"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Time and Work",
+  "q": "Two pipes can fill a tank in 12 hours and 18 hours respectively. Working together, in how long will they fill it?",
+  "options": [
+   "6 hours",
+   "8 hours 30 minutes",
+   "15 hours",
+   "7 hours 12 minutes"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Discount",
+  "q": "An article marked at Rs. 2,000 is sold after successive discounts of 20% and 10%. What is the final price?",
+  "options": [
+   "Rs. 1,440",
+   "Rs. 1,400",
+   "Rs. 1,600",
+   "Rs. 1,500"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data Interpretation",
+  "q": "The table shows visitors to a public library: January 840, February 760, March 920, April 880, May 1000. What was the total number of visitors from January to May?",
+  "options": [
+   "4,200",
+   "4,600",
+   "4,400",
+   "3,400"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data Interpretation",
+  "q": "The table shows visitors to a public library: January 840, February 760, March 920, April 880, May 1000. In which month was the number of visitors the highest?",
+  "options": [
+   "May",
+   "March",
+   "April",
+   "January"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data Interpretation",
+  "q": "The table shows visitors to a public library: January 840, February 760, March 920, April 880, May 1000. What was the average number of visitors per month?",
+  "options": [
+   "840",
+   "880",
+   "920",
+   "760"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data Interpretation",
+  "q": "The table shows visitors to a public library: January 840, February 760, March 920, April 880, May 1000. How many more visitors came in March than in February?",
+  "options": [
+   "120",
+   "160",
+   "200",
+   "80"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 55,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data Interpretation",
+  "q": "The table shows visitors to a public library: January 840, February 760, March 920, April 880, May 1000. April's visitors were what percentage of May's visitors?",
+  "options": [
+   "88%",
+   "80%",
+   "92%",
+   "112%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Basic Computer Knowledge",
+  "q": "WWW in a web address stands for",
+  "options": [
+   "World Web Window",
+   "World Wide Web",
+   "Wide World Web",
+   "Web World Wide"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 57,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Basic Computer Knowledge",
+  "q": "In most Windows applications, which keyboard shortcut copies selected text?",
+  "options": [
+   "Ctrl + V",
+   "Ctrl + C",
+   "Ctrl + X",
+   "Ctrl + P"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Basic Computer Knowledge",
+  "q": "Which of the following is an operating system?",
+  "options": [
+   "MS Word",
+   "Google Chrome",
+   "Adobe Reader",
+   "Linux"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Basic Computer Knowledge",
+  "q": "The binary number system uses which base?",
+  "options": [
+   "Base 8",
+   "Base 2",
+   "Base 10",
+   "Base 16"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Basic Computer Knowledge",
+  "q": "Which of the following is an output device?",
+  "options": [
+   "Mouse",
+   "Scanner",
+   "Microphone",
+   "Printer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "Choose a synonym for Rapid:",
+  "options": [
+   "Slow",
+   "Weak",
+   "Late",
+   "Swift"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "Choose an antonym for Transparent:",
+  "options": [
+   "Opaque",
+   "Clear",
+   "Bright",
+   "Fragile"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "English Language",
+  "topic": "Idioms and Phrases",
+  "q": "To 'break the ice' at a meeting means to",
+  "options": [
+   "end the meeting abruptly",
+   "serve cold drinks",
+   "argue with strangers",
+   "start a conversation in a friendly way"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "English Language",
+  "topic": "One-Word Substitution",
+  "q": "A person who collects postage stamps is called a",
+  "options": [
+   "Numismatist",
+   "Bibliophile",
+   "Philatelist",
+   "Cartographer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "English Language",
+  "topic": "Error Spotting",
+  "q": "Spot the error in the sentence: 'She have finished her homework.'",
+  "options": [
+   "She",
+   "finished",
+   "have",
+   "homework"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 66,
+  "subject": "English Language",
+  "topic": "Fill in the Blanks",
+  "q": "Complete the sentence: He has been working here ___ 2019.",
+  "options": [
+   "for",
+   "since",
+   "from",
+   "by"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "English Language",
+  "topic": "Active-Passive Voice",
+  "q": "The sentence 'They built this bridge in 1990' in the passive voice becomes",
+  "options": [
+   "This bridge is built in 1990.",
+   "This bridge has built in 1990.",
+   "This bridge was built in 1990.",
+   "This bridge built in 1990."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "English Language",
+  "topic": "Direct-Indirect Speech",
+  "q": "She said, 'I will come tomorrow.' The correctly reported form is",
+  "options": [
+   "She said that she will come tomorrow.",
+   "She said that I would come tomorrow.",
+   "She said that she would come the next day.",
+   "She said that she would come yesterday."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Only one spelling below is correct. Pick it:",
+  "options": [
+   "Accomodation",
+   "Accommodation",
+   "Acommodation",
+   "Accommodasion"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "English Language",
+  "topic": "Synonyms",
+  "q": "A synonym for Fragile is",
+  "options": [
+   "Sturdy",
+   "Heavy",
+   "Rough",
+   "Delicate"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "English Language",
+  "topic": "Antonyms",
+  "q": "An antonym for Scarce is",
+  "options": [
+   "Rare",
+   "Costly",
+   "Plentiful",
+   "Hidden"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "English Language",
+  "topic": "Idioms and Phrases",
+  "q": "If something 'costs an arm and a leg', it is",
+  "options": [
+   "very expensive",
+   "very cheap",
+   "easy to carry",
+   "badly made"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 73,
+  "subject": "English Language",
+  "topic": "Sentence Improvement",
+  "q": "Choose the correct word: 'He prefers tea ___ coffee.'",
+  "options": [
+   "than",
+   "from",
+   "to",
+   "over than"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 74,
+  "subject": "English Language",
+  "topic": "One-Word Substitution",
+  "q": "The scientific study of insects is called",
+  "options": [
+   "Ornithology",
+   "Botany",
+   "Entomology",
+   "Geology"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 75,
+  "subject": "English Language",
+  "topic": "Fill in the Blanks",
+  "q": "Complete the sentence: If I ___ rich, I would travel the world.",
+  "options": [
+   "were",
+   "was being",
+   "am being",
+   "will be"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "English Language",
+  "topic": "Error Spotting",
+  "q": "Spot the error in the sentence: 'One of the students are absent today.'",
+  "options": [
+   "One",
+   "students",
+   "are",
+   "absent"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "English Language",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nRainwater harvesting is a simple way for a town to save the rain that falls on its roofs instead of letting it run into drains. The collected water is passed through a filter of sand and gravel and then led into a pit or tank, from where it slowly seeps down and recharges the groundwater. Houses that harvest rainwater find that their wells and borewells hold water for longer in summer, and the streets around them flood less during heavy rain. The method needs no costly machinery; a clean roof, a pipe and a recharge pit are enough to begin. What it does need is regular cleaning of the filter, without which the system soon chokes. When many households in a neighbourhood adopt it together, the benefit multiplies, because the whole area's water table rises rather than that of a single plot.\n\nAccording to the passage, harvested rainwater mainly helps by",
+  "options": [
+   "recharging the groundwater",
+   "increasing rainfall",
+   "replacing municipal pipelines",
+   "cooling rooftops in summer"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "English Language",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nRainwater harvesting is a simple way for a town to save the rain that falls on its roofs instead of letting it run into drains. The collected water is passed through a filter of sand and gravel and then led into a pit or tank, from where it slowly seeps down and recharges the groundwater. Houses that harvest rainwater find that their wells and borewells hold water for longer in summer, and the streets around them flood less during heavy rain. The method needs no costly machinery; a clean roof, a pipe and a recharge pit are enough to begin. What it does need is regular cleaning of the filter, without which the system soon chokes. When many households in a neighbourhood adopt it together, the benefit multiplies, because the whole area's water table rises rather than that of a single plot.\n\nBefore the collected water reaches the recharge pit, it is passed through",
+  "options": [
+   "a filter of sand and gravel",
+   "a chemical treatment plant",
+   "a boiling chamber",
+   "an underground river"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "English Language",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nRainwater harvesting is a simple way for a town to save the rain that falls on its roofs instead of letting it run into drains. The collected water is passed through a filter of sand and gravel and then led into a pit or tank, from where it slowly seeps down and recharges the groundwater. Houses that harvest rainwater find that their wells and borewells hold water for longer in summer, and the streets around them flood less during heavy rain. The method needs no costly machinery; a clean roof, a pipe and a recharge pit are enough to begin. What it does need is regular cleaning of the filter, without which the system soon chokes. When many households in a neighbourhood adopt it together, the benefit multiplies, because the whole area's water table rises rather than that of a single plot.\n\nWhat does the passage say is essential for the system to keep working?",
+  "options": [
+   "Costly machinery",
+   "A very large roof",
+   "Regular cleaning of the filter",
+   "Daily pumping of the pit"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "English Language",
+  "topic": "Reading Comprehension",
+  "q": "Read the following passage carefully and answer the question given below it.\n\nRainwater harvesting is a simple way for a town to save the rain that falls on its roofs instead of letting it run into drains. The collected water is passed through a filter of sand and gravel and then led into a pit or tank, from where it slowly seeps down and recharges the groundwater. Houses that harvest rainwater find that their wells and borewells hold water for longer in summer, and the streets around them flood less during heavy rain. The method needs no costly machinery; a clean roof, a pipe and a recharge pit are enough to begin. What it does need is regular cleaning of the filter, without which the system soon chokes. When many households in a neighbourhood adopt it together, the benefit multiplies, because the whole area's water table rises rather than that of a single plot.\n\nThe main idea of the passage is that rainwater harvesting",
+  "options": [
+   "is a simple, shared way to conserve water and raise the water table",
+   "works only for large factories",
+   "should replace all other water sources",
+   "is too costly for ordinary households"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "Under the golden rules of accounting, a personal account is debited when the person",
+  "options": [
+   "gives a benefit",
+   "receives a benefit",
+   "is a creditor",
+   "pays cash"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "Cash deposited into the bank is recorded in the cash book as a",
+  "options": [
+   "opening entry",
+   "adjusting entry",
+   "contra entry",
+   "rectification entry"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "A machine costing Rs. 80,000 is depreciated at 10% per annum by the written-down-value method. What is its book value after 2 years?",
+  "options": [
+   "Rs. 64,000",
+   "Rs. 72,000",
+   "Rs. 64,800",
+   "Rs. 56,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "A trader's sales are Rs. 5,00,000 and the cost of goods sold is Rs. 3,50,000. What is the gross profit?",
+  "options": [
+   "Rs. 1,50,000",
+   "Rs. 8,50,000",
+   "Rs. 1,00,000",
+   "Rs. 2,50,000"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "Closing stock that appears inside the trial balance is shown in the final accounts",
+  "options": [
+   "only in the balance sheet, as an asset",
+   "only in the trading account",
+   "in both the trading account and the balance sheet",
+   "nowhere, as it is ignored"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "Goodwill of a business is classified as which type of asset?",
+  "options": [
+   "Current asset",
+   "Fictitious asset",
+   "Intangible asset",
+   "Wasting asset"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "Interest on debentures is treated as",
+  "options": [
+   "an appropriation of profits",
+   "a dividend to shareholders",
+   "a capital receipt",
+   "a charge against profits, payable even if there is a loss"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 88,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "A company's long-term debt is Rs. 4,00,000 and its shareholders' funds are Rs. 2,00,000. What is its debt-equity ratio?",
+  "options": [
+   "2 : 1",
+   "1 : 2",
+   "4 : 1",
+   "1 : 1"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "What is the correct journal entry when wages are paid in cash?",
+  "options": [
+   "Debit Cash Account, Credit Wages Account",
+   "Debit Wages Account, Credit Cash Account",
+   "Debit Wages Account, Credit Capital Account",
+   "Debit Cash Account, Credit Capital Account"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Financial Accounting",
+  "q": "Recording the expenses of a period against the revenues of the same period follows which concept?",
+  "options": [
+   "Money measurement concept",
+   "Dual aspect concept",
+   "Matching concept",
+   "Historical cost concept"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Contribution in marginal costing is equal to",
+  "options": [
+   "sales minus fixed cost",
+   "sales minus variable cost",
+   "profit plus variable cost",
+   "fixed cost minus profit"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Maximum usage of a material is 500 units per week and the maximum delivery period is 4 weeks. What is the re-order level?",
+  "options": [
+   "1,250 units",
+   "2,000 units",
+   "504 units",
+   "125 units"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Fixed costs are Rs. 90,000 and the P/V ratio is 30%. What are the break-even sales?",
+  "options": [
+   "Rs. 27,000",
+   "Rs. 1,20,000",
+   "Rs. 90,000",
+   "Rs. 3,00,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 94,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Job costing is most suitable for which of the following?",
+  "options": [
+   "Ship building to a customer's order",
+   "Oil refining",
+   "Cement manufacture",
+   "Electricity generation"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Standard price of material is Rs. 20 per kg, actual price is Rs. 22 per kg and 1,000 kg were used. The material price variance is",
+  "options": [
+   "Rs. 2,000 favourable",
+   "Rs. 2,000 adverse",
+   "Rs. 42,000 adverse",
+   "Rs. 20,000 favourable"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Factory overheads are Rs. 1,80,000 and direct labour hours are 9,000. What is the overhead absorption rate per labour hour?",
+  "options": [
+   "Rs. 2",
+   "Rs. 200",
+   "Rs. 50",
+   "Rs. 20"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Under FIFO, 100 units are received at Rs. 10 and then 100 units at Rs. 12; 150 units are issued. What is the value of the closing stock?",
+  "options": [
+   "Rs. 500",
+   "Rs. 550",
+   "Rs. 600",
+   "Rs. 1,100"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Activity-based costing assigns overheads to products on the basis of",
+  "options": [
+   "direct labour hours only",
+   "machine hours only",
+   "activities and their cost drivers",
+   "sales value only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Target cost is calculated as",
+  "options": [
+   "actual cost plus desired profit",
+   "target selling price plus desired profit",
+   "standard cost minus actual cost",
+   "target selling price minus desired profit"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 100,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost Accounting",
+  "q": "Wages paid for idle time represent payment for",
+  "options": [
+   "overtime worked on Sundays",
+   "training of new workers",
+   "work done at piece rates",
+   "time during which no production takes place"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 101,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "Income is classified under how many heads under the Income-tax Act, 1961?",
+  "options": [
+   "Three heads",
+   "Four heads",
+   "Five heads",
+   "Six heads"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 102,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "The assessment year is the year",
+  "options": [
+   "in which income is earned",
+   "before the previous year",
+   "in which the return is filed late",
+   "immediately following the previous year"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 103,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "Deduction under section 80D of the Income-tax Act is available for",
+  "options": [
+   "rent paid for a house",
+   "donations to political parties",
+   "interest on a housing loan",
+   "medical insurance premium paid"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 104,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "House rent allowance is exempt under which provision of the Income-tax Act?",
+  "options": [
+   "Section 80C",
+   "Section 17(2)",
+   "Section 10(13A)",
+   "Section 10(1)"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 105,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "IGST is charged on which type of supply under GST?",
+  "options": [
+   "Intra-state supply",
+   "Supply within a union territory only",
+   "Exempt supply",
+   "Inter-state supply"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 106,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "The GST Council is constituted under which Article of the Constitution?",
+  "options": [
+   "Article 246A",
+   "Article 279A",
+   "Article 269A",
+   "Article 280"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 107,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "Form 16 is issued by an employer to an employee as a certificate of",
+  "options": [
+   "provident fund balance",
+   "leave encashment",
+   "gratuity payable",
+   "tax deducted at source on salary"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 108,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "Agricultural income is exempt from income tax under which section?",
+  "options": [
+   "Section 10(13A)",
+   "Section 80C",
+   "Section 56",
+   "Section 10(1)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 109,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "Deduction under section 80TTA for interest on savings bank deposits is allowed up to",
+  "options": [
+   "Rs. 50,000",
+   "Rs. 1,50,000",
+   "Rs. 10,000",
+   "Rs. 2,500"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 110,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "A return of income is furnished under which section of the Income-tax Act?",
+  "options": [
+   "Section 192",
+   "Section 139(1)",
+   "Section 234A",
+   "Section 271"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "SA 500 deals with which subject in auditing?",
+  "options": [
+   "Audit evidence",
+   "Audit planning",
+   "Audit documentation",
+   "Using the work of internal auditors"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 112,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "Audit risk is the combined effect of inherent risk, control risk and",
+  "options": [
+   "detection risk",
+   "business risk",
+   "financial risk",
+   "liquidity risk"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 113,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "An auditor gives a qualified opinion when a misstatement is",
+  "options": [
+   "material but not pervasive",
+   "immaterial and isolated",
+   "material and pervasive throughout",
+   "absent from the statements"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 114,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "The first auditor of a company is appointed by the Board of Directors within how many days of incorporation?",
+  "options": [
+   "60 days",
+   "90 days",
+   "180 days",
+   "30 days"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 115,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "For a listed company, an individual auditor can hold office for a maximum of how many consecutive years before rotation?",
+  "options": [
+   "Three years",
+   "Five years",
+   "Seven years",
+   "Ten years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 116,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Legal Aspects of Business",
+  "q": "India's law governing sale of movable goods dates from",
+  "options": [
+   "1930",
+   "1872",
+   "1932",
+   "1956"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 117,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Legal Aspects of Business",
+  "q": "Partnership firms in India are governed by the Indian Partnership Act of which year?",
+  "options": [
+   "1908",
+   "1932",
+   "1930",
+   "2013"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 118,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Legal Aspects of Business",
+  "q": "Limited Liability Partnerships in India are governed by an Act enacted in",
+  "options": [
+   "2000",
+   "2008",
+   "2013",
+   "1999"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Legal Aspects of Business",
+  "q": "What is the maximum number of members allowed in a private company under the Companies Act, 2013?",
+  "options": [
+   "50",
+   "100",
+   "200",
+   "Unlimited"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 120,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Legal Aspects of Business",
+  "q": "The current consumer-protection law in India replaced the 1986 Act in",
+  "options": [
+   "1986",
+   "2019",
+   "2005",
+   "2013"
+  ],
+  "correct": 2
+ }
+]

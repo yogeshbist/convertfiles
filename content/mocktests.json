@@ -2766,6 +2766,38 @@
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Engineer & Executive Trainee (Advt. 02/2026) ke <b>official Examination Pattern</b> notice (careers.bhel.in) ke hisaab se khud banaye hain: Discipline 120, Test of Reasoning 50, General Knowledge 20, General English 50 — kul 240 sawal, 240 ank, 150 minute; galat jawab par −0.25. Dhyaan dein: detailed advertisement me CBE ka pattern diya hi nahi hai — pattern BHEL ke alag Examination Pattern notice se hai aur admit card ki instructions final hongi. <b>Discipline section sirf Mechanical Engineering ka hai</b> (Engineer Trainee ki sabse badi discipline); Electrical/Electronics/Civil/IT-CS/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (Reasoning + GK + English = 120 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "bhel-et-mech-model-2",
+  "exam_slug": "bhel-engineer-executive-trainee-2026",
+  "kind": "model",
+  "title_en": "BHEL Engineer & Executive Trainee (Mechanical) — Model Paper 2 (Sample Test)",
+  "title_hi": "BHEL Engineer & Executive Trainee (Mechanical) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "BHEL Engineer & Executive Trainee (Mechanical)",
+  "paper_en": "Model paper 2 (sample test) on the official Examination Pattern · Mechanical Engineering (Discipline) 120 · Test of Reasoning 50 · General Knowledge 20 · General English 50 · 240 questions · 240 marks · 150 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Examination Pattern par bana model paper 2 (sample test) · Mechanical Engineering (Discipline) 120 · Reasoning 50 · General Knowledge 20 · General English 50 · 240 सवाल · 240 अंक · 150 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 150,
+  "neg": "0.25",
+  "data": "mock/bhel-et-mech-model-2.json",
+  "sections": [
+   [
+    "Mechanical Engineering (Discipline)",
+    120
+   ],
+   [
+    "Test of Reasoning",
+    50
+   ],
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "General English",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Engineer & Executive Trainee (Advt. 02/2026) ke <b>official Examination Pattern</b> notice (careers.bhel.in) ke hisaab se khud banaye hain: Discipline 120, Test of Reasoning 50, General Knowledge 20, General English 50 — kul 240 sawal, 240 ank, 150 minute; galat jawab par −0.25. Dhyaan dein: detailed advertisement me CBE ka pattern diya hi nahi hai — pattern BHEL ke alag Examination Pattern notice se hai aur admit card ki instructions final hongi. <b>Discipline section sirf Mechanical Engineering ka hai</b> (Engineer Trainee ki sabse badi discipline); Electrical/Electronics/Civil/IT-CS/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (Reasoning + GK + English = 120 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "bhel-st-mech-model-1",
   "exam_slug": "bhel-supervisor-trainee-2026",
   "kind": "model",
@@ -2796,6 +2828,38 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Supervisor Trainee (Advt. 03/2026) ke <b>official Examination Pattern</b> ke hisaab se khud banaye hain: Discipline 100, Test of Reasoning 20, General Knowledge 10, General English 20 — kul 150 sawal, 150 ank, 120 minute; galat jawab par −0.25. <b>Discipline section sirf Mechanical ka hai, diploma star par</b> (Supervisor Trainee ki sabse badi discipline); Electrical/Electronics/Civil/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (50 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bhel-st-mech-model-2",
+  "exam_slug": "bhel-supervisor-trainee-2026",
+  "kind": "model",
+  "title_en": "BHEL Supervisor Trainee (Mechanical) — Model Paper 2 (Sample Test)",
+  "title_hi": "BHEL Supervisor Trainee (Mechanical) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "BHEL Supervisor Trainee (Mechanical)",
+  "paper_en": "Model paper 2 (sample test) on the official Examination Pattern · Mechanical Engineering (Discipline, Diploma level) 100 · Test of Reasoning 20 · General Knowledge 10 · General English 20 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Examination Pattern par bana model paper 2 (sample test) · Mechanical Engineering (Discipline, Diploma star) 100 · Reasoning 20 · General Knowledge 10 · General English 20 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/bhel-st-mech-model-2.json",
+  "sections": [
+   [
+    "Mechanical Engineering (Discipline)",
+    100
+   ],
+   [
+    "Test of Reasoning",
+    20
+   ],
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "General English",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Supervisor Trainee (Advt. 03/2026) ke <b>official Examination Pattern</b> ke hisaab se khud banaye hain: Discipline 100, Test of Reasoning 20, General Knowledge 10, General English 20 — kul 150 sawal, 150 ank, 120 minute; galat jawab par −0.25. <b>Discipline section sirf Mechanical ka hai, diploma star par</b> (Supervisor Trainee ki sabse badi discipline); Electrical/Electronics/Civil/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (50 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "ossc-chsl-prelims-model-1",
@@ -2832,6 +2896,42 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne OSSC CHSL (Advt. No. IIE-21/2026-4273/OSSC) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: kul 150 sawal, 150 ank, 120 minute; galat jawab par −0.25. Ye paper <b>sirf Stage-I Preliminary</b> (sabhi posts ke liye common) ka hai — Stage-II Main har post ka alag technical paper (200 ank) hai, wo isme shamil nahi. Dhyaan dein: <b>OSSC ne section-wise bantwara fix nahi kiya hai</b> — sirf vishay-soochi di hai; is test ka bantwara (Arithmetic 30 · Data Interpretation 20 · Logical Reasoning 40 · Current Events 30 · Computer Awareness 30) <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ossc-chsl-prelims-model-2",
+  "exam_slug": "ossc-chsl-2026",
+  "kind": "model",
+  "title_en": "OSSC CHSL Prelims — Model Paper 2 (Sample Test)",
+  "title_hi": "OSSC CHSL Prelims — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "OSSC CHSL Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official Prelims pattern · Arithmetic 30 · Data Interpretation 20 · Logical Reasoning and Analytical Ability 40 · Current Events 30 · Computer and Internet Awareness 30 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer · Prelims only",
+  "paper_hi": "Official Prelims pattern par bana model paper 2 (sample test) · Arithmetic 30 · Data Interpretation 20 · Logical Reasoning 40 · Current Events 30 · Computer Awareness 30 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर · सिर्फ़ Prelims",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ossc-chsl-prelims-model-2.json",
+  "sections": [
+   [
+    "Arithmetic",
+    30
+   ],
+   [
+    "Data Interpretation",
+    20
+   ],
+   [
+    "Logical Reasoning and Analytical Ability",
+    40
+   ],
+   [
+    "Current Events",
+    30
+   ],
+   [
+    "Computer and Internet Awareness",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne OSSC CHSL (Advt. No. IIE-21/2026-4273/OSSC) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: kul 150 sawal, 150 ank, 120 minute; galat jawab par −0.25. Ye paper <b>sirf Stage-I Preliminary</b> (sabhi posts ke liye common) ka hai — Stage-II Main har post ka alag technical paper (200 ank) hai, wo isme shamil nahi. Dhyaan dein: <b>OSSC ne section-wise bantwara fix nahi kiya hai</b> — sirf vishay-soochi di hai; is test ka bantwara (Arithmetic 30 · Data Interpretation 20 · Logical Reasoning 40 · Current Events 30 · Computer Awareness 30) <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "jkssb-je-civil-model-1",
@@ -2888,6 +2988,62 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Junior Engineer (Civil) (Advertisement Notification No. 11 of 2026) ke pattern ke hisaab se khud banaye hain: sirf concerned subject (Civil Engineering) ka ek paper — 120 sawal, 120 ank, 120 minute, English medium, OMR-based; galat jawab par −0.25. Dhyaan dein: <b>is test ka unit-wise bantwara JKSSB ke pichle official JE (Civil) syllabus se liya gaya hai</b> — Advt 11/2026 ke liye syllabus alag se notify hona hai; naya syllabus notify hone par bantwara badal sakta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "jkssb-je-civil-model-2",
+  "exam_slug": "jkssb-je-civil-2026",
+  "kind": "model",
+  "title_en": "JKSSB Junior Engineer (Civil) — Model Paper 2 (Sample Test)",
+  "title_hi": "JKSSB Junior Engineer (Civil) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "JKSSB JE (Civil)",
+  "paper_en": "Model paper 2 (sample test) on the official JE (Civil) syllabus pattern · Sirf Civil Engineering subject · 120 questions · 120 marks · 120 minutes · English, OMR · −0.25 per wrong answer",
+  "paper_hi": "Official JE (Civil) syllabus pattern par bana model paper 2 (sample test) · सिर्फ़ Civil Engineering subject · 120 सवाल · 120 अंक · 120 मिनट · English, OMR · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/jkssb-je-civil-model-2.json",
+  "sections": [
+   [
+    "Surveying",
+    10
+   ],
+   [
+    "Mechanics and Structural Analysis",
+    15
+   ],
+   [
+    "RCC Structures",
+    15
+   ],
+   [
+    "Soil Mechanics",
+    10
+   ],
+   [
+    "Fluid Mechanics and Hydraulics",
+    15
+   ],
+   [
+    "Irrigation Engineering",
+    10
+   ],
+   [
+    "Water Supply and Waste Water Engineering",
+    10
+   ],
+   [
+    "Highway Engineering",
+    10
+   ],
+   [
+    "Railway Engineering",
+    10
+   ],
+   [
+    "Construction Planning and Management",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Junior Engineer (Civil) (Advertisement Notification No. 11 of 2026) ke pattern ke hisaab se khud banaye hain: sirf concerned subject (Civil Engineering) ka ek paper — 120 sawal, 120 ank, 120 minute, English medium, OMR-based; galat jawab par −0.25. Dhyaan dein: <b>is test ka unit-wise bantwara JKSSB ke pichle official JE (Civil) syllabus se liya gaya hai</b> — Advt 11/2026 ke liye syllabus alag se notify hona hai; naya syllabus notify hone par bantwara badal sakta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
   "slug": "bpsc-aedo-model-1",
@@ -5996,6 +6152,35 @@
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> SIRF <b>Objective Test</b> ke liye hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> (Rec. No. 16/2026, Notification No. HCKL/6457/2026-REC1-HC KERALA dated 30 November 2026: General English 50, General Knowledge 40, Basic Mathematics & Reasoning 10; 100 सवाल, 100 marks, 75 मिनट; galat jawab par 1/4 mark negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Descriptive Test (60 marks)</b> aur <b>Interview (10 marks)</b> alag stages hain aur is model paper me <b>nahi</b> hain. Descriptive Test ke liye shortlist hone ke liye Objective Test me kam se kam <b>40%</b> chahiye. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "kerala-hc-assistant-model-2",
+  "exam_slug": "kerala-high-court-assistant-2026",
+  "kind": "model",
+  "title_en": "Kerala High Court Assistant — Model Paper 2 (Sample Test)",
+  "title_hi": "केरल उच्च न्यायालय Assistant — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Kerala HC Assistant",
+  "paper_en": "Model paper 2 (sample test) on the official Objective Test pattern · General English 50 · General Knowledge 40 · Basic Mathematics & Reasoning 10 · 100 questions · 75 minutes",
+  "paper_hi": "Official Objective Test pattern par bana model paper 2 (sample test) · General English 50 · General Knowledge 40 · Basic Mathematics & Reasoning 10 · 100 सवाल · 75 मिनट",
+  "minutes": 75,
+  "neg": "0.25",
+  "data": "mock/kerala-hc-assistant-model-2.json",
+  "sections": [
+   [
+    "General English",
+    50
+   ],
+   [
+    "General Knowledge",
+    40
+   ],
+   [
+    "Basic Mathematics & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> for the <b>Objective Test only</b> — all 100 questions were written by ConvertFiles from the <b>official pattern</b> (Rec. No. 16/2026, Notification No. HCKL/6457/2026-REC1-HC KERALA dated 30 November 2026: General English 50, General Knowledge 40, Basic Mathematics & Reasoning 10; 100 questions, 100 marks, 75 minutes; 1/4 mark deducted per wrong answer). These are <b>NOT</b> the High Court's actual (previous-year) questions. The <b>Descriptive Test (60 marks)</b> and <b>Interview (10 marks)</b> are separate stages and are <b>not</b> covered by this model paper. You need a minimum of <b>40% in the Objective Test</b> to be shortlisted for the Descriptive Test. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> SIRF <b>Objective Test</b> ke liye hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> (Rec. No. 16/2026, Notification No. HCKL/6457/2026-REC1-HC KERALA dated 30 November 2026: General English 50, General Knowledge 40, Basic Mathematics & Reasoning 10; 100 सवाल, 100 marks, 75 मिनट; galat jawab par 1/4 mark negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Descriptive Test (60 marks)</b> aur <b>Interview (10 marks)</b> alag stages hain aur is model paper me <b>nahi</b> hain. Descriptive Test ke liye shortlist hone ke liye Objective Test me kam se kam <b>40%</b> chahiye. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "npc-technical-assistant-model-1",
   "exam_slug": "npc-technical-assistant-2026",
   "kind": "model",
@@ -6031,6 +6216,43 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — these are NOT the board's actual questions. This is a practice paper for the Phase-I (Preliminary) screening test of Technical Assistant (Accounts) only, based on the official pattern in Advt. No. NPC/TA/1/2026: 120 MCQs, 120 marks, 120 minutes, −0.25 per wrong answer. Phase-I is screening only — final merit is based on the Phase-II Descriptive Examination. The Technical Assistant (general/admin) post has a separate Phase-I paper with a different Domain section (office procedure and service rules), so this paper's Domain section does not apply to it.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Technical Assistant (Accounts) ke Phase-I (प्रारंभिक) स्क्रीनिंग टेस्ट की प्रैक्टिस के लिए है, Advt. No. NPC/TA/1/2026 के official pattern par: 120 MCQ, 120 अंक, 120 मिनट, गलत जवाब पर −0.25। Phase-I सिर्फ स्क्रीनिंग है — अंतिम मेरिट Phase-II वर्णनात्मक परीक्षा पर बनती है। Technical Assistant (सामान्य/प्रशासन) पद का Phase-I पेपर अलग होता है (Domain हिस्सा अलग — कार्यालय प्रक्रिया और सेवा नियम), इसलिए इस पेपर का Domain हिस्सा उस पर लागू नहीं होता।"
+ },
+ {
+  "slug": "npc-technical-assistant-model-2",
+  "exam_slug": "npc-technical-assistant-2026",
+  "kind": "model",
+  "title_en": "NPC Technical Assistant (Accounts) — Model Paper 2 (Phase-I)",
+  "title_hi": "NPC तकनीकी सहायक (लेखा) — मॉडल पेपर 2 (Phase-I)",
+  "crumb_en": "NPC Technical Assistant",
+  "paper_en": "Model paper 2 (sample test) on the official Phase-I pattern · General Awareness 20 · Mental Ability & Reasoning 20 · Numerical Ability, DI & Basic Computer 20 · English Language 20 · Domain Knowledge (Accounts) 40 · 120 questions · 120 minutes",
+  "paper_hi": "Official Phase-I pattern par bana model paper 2 (sample test) · General Awareness 20 · Mental Ability & Reasoning 20 · Numerical Ability, DI & Basic Computer 20 · English Language 20 · Domain Knowledge (Accounts) 40 · 120 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/npc-technical-assistant-model-2.json",
+  "sections": [
+   [
+    "General Awareness",
+    20
+   ],
+   [
+    "Mental Ability & Reasoning",
+    20
+   ],
+   [
+    "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+    20
+   ],
+   [
+    "English Language",
+    20
+   ],
+   [
+    "Domain Knowledge (Accounts)",
+    40
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — these are NOT the board's actual questions. This is a practice paper for the Phase-I (Preliminary) screening test of Technical Assistant (Accounts) only, based on the official pattern in Advt. No. NPC/TA/1/2026: 120 MCQs, 120 marks, 120 minutes, −0.25 per wrong answer. Phase-I is screening only — final merit is based on the Phase-II Descriptive Examination. The Technical Assistant (general/admin) post has a separate Phase-I paper with a different Domain section (office procedure and service rules), so this paper's Domain section does not apply to it.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Technical Assistant (Accounts) ke Phase-I (प्रारंभिक) स्क्रीनिंग टेस्ट की प्रैक्टिस के लिए है, Advt. No. NPC/TA/1/2026 के official pattern par: 120 MCQ, 120 अंक, 120 मिनट, गलत जवाब पर −0.25। Phase-I सिर्फ स्क्रीनिंग है — अंतिम मेरिट Phase-II वर्णनात्मक परीक्षा पर बनती है। Technical Assistant (सामान्य/प्रशासन) पद का Phase-I पेपर अलग होता है (Domain हिस्सा अलग — कार्यालय प्रक्रिया और सेवा नियम), इसलिए इस पेपर का Domain हिस्सा उस पर लागू नहीं होता।"
  },
  {
   "slug": "appsc-group-2-model-2",

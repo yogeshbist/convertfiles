@@ -59051,15 +59051,16 @@
   "board_hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS)",
   "portal": "ibps.in",
   "posts": 4256,
-  "stage": "result-awaited",
+  "stage": "result-out",
   "dates": {
    "apply_start": "2026-09-01",
    "apply_end": "2026-09-27",
    "fee_end": "2026-09-27",
    "correction_start": null,
    "correction_end": null,
-   "exam": "Prelims: 21–22 November 2026 · Main exam: 20 December 2026",
-   "exam_hi": "Prelims: 21–22 November 2026 · Main exam: 20 December 2026"
+   "exam": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (OUT — view till 18 December) · Main exam: 20 December 2026",
+   "exam_hi": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (AA GAYA — 18 December tak dekho) · Main exam: 20 December 2026",
+   "result": "2026-12-11"
   },
   "guide": {
    "en": null,
@@ -59070,7 +59071,7 @@
    "apply": "https://www.ibps.in/",
    "notice": null,
    "site": "https://www.ibps.in/",
-   "result": "https://www.ibps.in/index.php/rural-bank-xv/"
+   "result": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02"
   },
   "result_expected": {
    "en": "December 2026 / January 2027 — the window given in the official CRP RRBs-XV notification",
@@ -59078,7 +59079,7 @@
   },
   "en": {
    "name": "IBPS RRB PO Prelims 2026",
-   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result is awaited — the prelims were held on 21–22 November 2026 for 4,256 Scale-I posts. The official notification itself schedules the prelims result for December 2026 / January 2027. Check the official IBPS link and what to keep ready.",
+   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result is OUT — declared on 11 December 2026. The prelims were held on 21–22 November 2026 for 4,256 Scale-I posts; qualified candidates sit the Main exam on 20 December 2026. Check your status on the official IBPS result login (open till 18 December).",
    "qual": "Graduate in any discipline",
    "eligibility": [
     "Posts: 4,256 Officer Scale-I (Assistant Manager) posts in Regional Rural Banks under CRP RRBs-XV (total CRP vacancies across all posts: 13,757).",
@@ -59138,8 +59139,8 @@
    ],
    "extra_faq": [
     {
-     "q": "When will this result be declared?",
-     "a": "This window is official: the CRP RRBs-XV notification itself schedules the Prelims result for December 2026 / January 2027. Portal reports suggest it may land around 10–14 December, but IBPS has announced no exact date."
+     "q": "When was this result declared?",
+     "a": "IBPS declared the CRP RRBs-XV Officer Scale-I Prelims result on 11 December 2026. The result status login on ibps.in stays open till 18 December 2026 — check and save your status before it closes. The Main exam is on 20 December 2026."
     },
     {
      "q": "How do I check my result?",
@@ -59149,7 +59150,7 @@
   },
   "hi": {
    "name": "IBPS RRB PO Prelims 2026",
-   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result ka intezaar hai — prelims 21–22 November 2026 ko hue the, 4,256 Scale-I posts ke liye. Official notification me hi prelims result ka samay December 2026 / January 2027 diya hai. IBPS ka official link aur taiyaari ki jaankari dekho.",
+   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result AA GAYA hai — 11 December 2026 ko ghoshit. Prelims 21–22 November 2026 ko hue the, 4,256 Scale-I posts ke liye; qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge. Apni sthiti official IBPS result login par dekho (18 December tak khula hai).",
    "qual": "किसी भी विषय में स्नातक (Graduate)",
    "eligibility": [
     "Posts: 4,256 Officer Scale-I (Assistant Manager) posts, kshetriya gramin bankon me, CRP RRBs-XV ke tahat (sabhi posts milakar CRP ki kul vacancies: 13,757)।",
@@ -59209,8 +59210,8 @@
    ],
    "extra_faq": [
     {
-     "q": "Ye result kab aayega?",
-     "a": "Ye window official hai: CRP RRBs-XV notification me hi Prelims result ka samay December 2026 / January 2027 diya gaya hai. Kuch portals 10–14 December ke aas-paas ki ummeed bata rahe hain, lekin IBPS ne koi pakki date ghoshit nahi ki hai।"
+     "q": "Ye result kab aaya?",
+     "a": "IBPS ne CRP RRBs-XV Officer Scale-I Prelims result 11 December 2026 ko ghoshit kiya. ibps.in par result status login 18 December 2026 tak khula hai — band hone se pehle apni sthiti dekh kar save kar lo. Main exam 20 December 2026 ko hai।"
     },
     {
      "q": "Main apna result kaise check karun?",
@@ -59219,7 +59220,9 @@
    ]
   },
   "photo_kind": "upload",
-  "model": "ibps-rrb-po-prelims-model-1"
+  "model": "ibps-rrb-po-prelims-model-1",
+  "result_note_en": "Result status login is open 11–18 December 2026 on ibps.in — log in with registration/roll number + password/DOB. Qualified candidates sit the Main exam on 20 December 2026.",
+  "result_note_hi": "Result status login 11–18 December 2026 tak ibps.in par khula hai — registration/roll number + password/DOB se login karo. Qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge."
  },
  {
   "slug": "rrb-alp-cbt1-result",
@@ -61750,6 +61753,192 @@
   },
   "admit_page": true,
   "model": "ugc-net-paper1-model-1"
+ },
+ {
+  "slug": "csir-ugc-net-december-2026",
+  "advt": "Joint CSIR-UGC NET December 2026",
+  "board_en": "National Testing Agency (NTA)",
+  "board_hi": "राष्ट्रीय परीक्षण एजेंसी (NTA)",
+  "portal": "csirnet.nta.nic.in",
+  "posts": null,
+  "stage": "result-awaited",
+  "dates": {
+   "apply_start": "2026-10-07",
+   "apply_end": "2026-11-05",
+   "fee_end": "2026-11-05",
+   "correction_start": "2026-11-10",
+   "correction_end": "2026-11-12",
+   "exam": "CBT: 19, 22 & 27 December 2026 · Admit card: 11 December 2026 (OUT)",
+   "exam_hi": "CBT: 19, 22 aur 27 December 2026 · Admit card: 11 December 2026 (AA GAYA)"
+  },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "papers": [],
+  "photo_kind": "upload",
+  "links": {
+   "apply": "https://csirnet.nta.nic.in/",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf",
+   "site": "https://csirnet.nta.nic.in/",
+   "result": null
+  },
+  "admit": {
+   "status": "out",
+   "date": "2026-12-11",
+   "link": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+   "chip_en": "Admit card out",
+   "chip_hi": "Admit card आ गया",
+   "note_en": "The admit card is OUT since 11 December 2026 (NTA public notice dated 11.12.2026). Log in with your application number and password to download it. Exam: 19 Dec (Life Sciences & Biotechnology, Shift 2), 22 Dec (Chemical Sciences + Earth Sciences, Shift 1; Mathematical Sciences, Shift 2), 27 Dec (Physical Sciences, Shift 1).",
+   "note_hi": "Admit card 11 December 2026 se AA GAYA hai (NTA public notice 11.12.2026). Application number aur password se login karke download karo. Exam: 19 Dec (Life Sciences & Biotechnology, Shift 2), 22 Dec (Chemical Sciences + Earth Sciences, Shift 1; Mathematical Sciences, Shift 2), 27 Dec (Physical Sciences, Shift 1).",
+   "hero_en": "Admit Card OUT (11 Dec) — Download Now",
+   "hero_hi": "Admit Card आ गया (11 Dec) — अभी Download करो"
+  },
+  "admit_page": true,
+  "en": {
+   "name": "CSIR UGC NET December 2026",
+   "tagline": "Joint CSIR-UGC NET December 2026 admit card is OUT since 11 December 2026 — the exam runs on 19, 22 and 27 December in 5 science subjects. Download your hall ticket from the official NTA login linked here.",
+   "qual": "Master's degree / equivalent with 55% marks (50% for OBC-NCL / SC / ST / PwD / Third Gender)",
+   "eligibility": [
+    "Joint CSIR-UGC NET decides eligibility for Junior Research Fellowship (JRF), appointment as Assistant Professor, and admission to Ph.D. programmes — it is an eligibility test, not a job recruitment, so there are no 'posts'.",
+    "5 subjects: Chemical Sciences, Earth/Atmospheric/Ocean/Planetary Sciences, Life Sciences & Biotechnology, Mathematical Sciences and Physical Sciences.",
+    "Subject-wise exam: 19 Dec — Life Sciences & Biotechnology (Shift 2, 3–6 PM); 22 Dec — Chemical Sciences and Earth Sciences (Shift 1, 9 AM–12 noon), Mathematical Sciences (Shift 2, 3–6 PM); 27 Dec — Physical Sciences (Shift 1, 9 AM–12 noon).",
+    "One 3-hour CBT paper of 200 marks in three parts (A: general aptitude, B and C: subject) with a maximum-attempt cap per part; negative marking applies in most parts (Mathematical Sciences Part C has none).",
+    "General / General-EWS candidates need at least 55% in the Master's degree or equivalent (M.Sc. / Integrated BS-MS / BS 4-year / B.E. / B.Tech. / B.Pharma / MBBS); OBC-NCL / SC / ST / PwD / Third Gender candidates need at least 50%."
+   ],
+   "fees": [
+    "Application fee was ₹1,150 for General, ₹600 for General-EWS / OBC-NCL and ₹325 for SC / ST / PwD / Third Gender, as per the official Information Bulletin (a ₹500 late fee applied in the 6–9 November window)."
+   ],
+   "fees_short": "₹1,150 · ₹600 · ₹325",
+   "specs": [
+    "Keep your application number and password ready — the admit card downloads with them (no date-of-birth login).",
+    "The advance city intimation slip is NOT the admit card — entry is only with the admit card printout and a valid photo ID."
+   ],
+   "steps": [
+    "Open the official NTA admit-card login from the button on this page.",
+    "Log in with your application number and password and the captcha shown.",
+    "Check your name, subject, exam date, shift, reporting time and centre address on the admit card carefully.",
+    "Download the PDF and take a clear printout — carry it with a valid photo ID on the exam day."
+   ],
+   "kit": [
+    "No entry without the admit card printout — showing it on the phone does not work.",
+    "City slip and admit card are different things — the full centre address is only on the admit card."
+   ],
+   "checklist": [
+    "Download the admit card now and take TWO clear printouts.",
+    "Check your reporting time — entry closes before the gate time printed on the card.",
+    "Plan the route to your exam centre a day early.",
+    "Keep your photo ID and photographs ready the night before.",
+    "After the exam: the answer key and then the result on the NTA portal — the update will appear on this page."
+   ],
+   "documents": [
+    "Printed admit card (2 copies)",
+    "Original photo ID — Aadhaar / Voter ID / PAN / Driving Licence / Passport",
+    "2 recent passport-size photographs (same as the application form)",
+    "Category / PwD certificate only if the admit card or notice asks for it"
+   ],
+   "dos": [
+    "Reach the centre well before the reporting time.",
+    "Follow the instructions printed on your admit card and in the Information Bulletin.",
+    "Keep the admit card and ID safe till the result is declared."
+   ],
+   "donts": [
+    "Do not carry a phone or electronic items into the exam hall.",
+    "Do not trust admit-card links shared on social media — download only from csirnet.nta.nic.in.",
+    "If the download fails, use the NTA help desk: 011-40759000 / 011-69227700 or csirnet@nta.ac.in."
+   ],
+   "extra_faq": [
+    {
+     "q": "When was the admit card released?",
+     "a": "NTA released the Joint CSIR-UGC NET December 2026 admit card on 11 December 2026 (public notice dated 11.12.2026). Download it from csirnet.nta.nic.in with your application number and password."
+    },
+    {
+     "q": "On which date is my subject's exam?",
+     "a": "19 December: Life Sciences & Biotechnology (Shift 2, 3–6 PM). 22 December: Chemical Sciences and Earth Sciences (Shift 1, 9 AM–12 noon) and Mathematical Sciences (Shift 2, 3–6 PM). 27 December: Physical Sciences (Shift 1, 9 AM–12 noon). Your centre and reporting time are on the admit card."
+    },
+    {
+     "q": "What is the exam pattern?",
+     "a": "One 3-hour CBT paper of 200 marks in Parts A, B and C, with a cap on how many questions you may attempt in each part. Negative marking applies in most parts — Mathematical Sciences Part C has no negative marking."
+    }
+   ],
+   "hall_docs": [
+    "Printed admit card (2 copies)",
+    "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID",
+    "2 passport-size photographs — the same as uploaded in the application form"
+   ]
+  },
+  "hi": {
+   "name": "CSIR UGC NET December 2026",
+   "tagline": "Joint CSIR-UGC NET December 2026 ka admit card 11 December 2026 se AA GAYA hai — exam 19, 22 aur 27 December ko 5 science subjects me hoga. Apna hall ticket yahan diye official NTA login se download karo.",
+   "qual": "Master's degree / barabar yogyata me 55% ank (OBC-NCL / SC / ST / PwD / Third Gender ke liye 50%)",
+   "eligibility": [
+    "Joint CSIR-UGC NET se Junior Research Fellowship (JRF), Assistant Professor ki niyukti, aur Ph.D. me pravesh ki yogyata tay hoti hai — ye ek eligibility test hai, koi naukri bharti nahi, isliye isme 'posts' nahi hote।",
+    "5 subjects: Chemical Sciences, Earth/Atmospheric/Ocean/Planetary Sciences, Life Sciences & Biotechnology, Mathematical Sciences aur Physical Sciences।",
+    "Subject-wise exam: 19 Dec — Life Sciences & Biotechnology (Shift 2, 3–6 PM); 22 Dec — Chemical Sciences aur Earth Sciences (Shift 1, 9 AM–12 noon), Mathematical Sciences (Shift 2, 3–6 PM); 27 Dec — Physical Sciences (Shift 1, 9 AM–12 noon)।",
+    "Ek hi 3 ghante ki CBT, 200 ank, teen parts (A: general aptitude, B aur C: subject) — har part me attempt ki seema hai; zyadatar parts me negative marking hai (Mathematical Sciences Part C me nahi)।",
+    "General / General-EWS ummeedwaron ko Master's degree ya barabar yogyata (M.Sc. / Integrated BS-MS / BS 4-year / B.E. / B.Tech. / B.Pharma / MBBS) me kam se kam 55% chahiye; OBC-NCL / SC / ST / PwD / Third Gender ke liye kam se kam 50%।"
+   ],
+   "fees": [
+    "Application fee General ke liye ₹1,150, General-EWS / OBC-NCL ke liye ₹600 aur SC / ST / PwD / Third Gender ke liye ₹325 thi, official Information Bulletin ke hisaab se (6–9 November wali window me ₹500 late fee alag se lagi thi)।"
+   ],
+   "fees_short": "₹1,150 · ₹600 · ₹325",
+   "specs": [
+    "Apna application number aur password taiyaar rakho — admit card unhi se download hota hai (date-of-birth login nahi hai)।",
+    "Advance city intimation slip admit card NAHI hai — entry sirf admit card printout aur valid photo ID se milegi।"
+   ],
+   "steps": [
+    "Is page ke button se NTA ka official admit-card login kholo।",
+    "Apne application number, password aur captcha se login karo।",
+    "Admit card par apna naam, subject, exam date, shift, reporting time aur centre ka address dhyaan se check karo।",
+    "PDF download karke saaf printout lo — exam ke din use valid photo ID ke saath lekar jao।"
+   ],
+   "kit": [
+    "Admit card ke bina entry nahi milti — printout lazmi hai, phone par dikhana kaam nahi karta।",
+    "City slip aur admit card alag cheezein hain — centre ka poora address sirf admit card par hota hai।"
+   ],
+   "checklist": [
+    "Admit card abhi download karke uske DO saaf printout lo।",
+    "Apna reporting time check karo — gate band hone ka samay card par chhapa hota hai, usse pehle pahunchna hota hai।",
+    "Exam centre ka rasta ek din pehle dekh lo।",
+    "Photo ID aur photographs ek raat pehle taiyaar rakho।",
+    "Exam ke baad: NTA portal par answer key aur phir result — update is page par aa jayega।"
+   ],
+   "documents": [
+    "Printed admit card (2 copies)",
+    "Original photo ID — Aadhaar / Voter ID / PAN / Driving Licence / Passport",
+    "2 recent passport-size photographs (application form wale hi)",
+    "Category / PwD certificate sirf tab, jab admit card ya notice me manga ho"
+   ],
+   "dos": [
+    "Centre par reporting time se kaafi pehle pahuncho।",
+    "Admit card aur Information Bulletin me diye nirdeshon ka palan karo।",
+    "Admit card aur ID result aane tak sambhal kar rakho।"
+   ],
+   "donts": [
+    "Phone ya electronic cheezein exam hall me mat le jao।",
+    "Social media par mile admit-card links par bharosa mat karo — sirf csirnet.nta.nic.in se download karo।",
+    "Download me dikkat ho to NTA help desk: 011-40759000 / 011-69227700 ya csirnet@nta.ac.in।"
+   ],
+   "extra_faq": [
+    {
+     "q": "Admit card kab aaya?",
+     "a": "NTA ne Joint CSIR-UGC NET December 2026 ka admit card 11 December 2026 ko jaari kiya (public notice 11.12.2026). csirnet.nta.nic.in se application number aur password se download karo।"
+    },
+    {
+     "q": "Mere subject ka exam kis date ko hai?",
+     "a": "19 December: Life Sciences & Biotechnology (Shift 2, 3–6 PM)। 22 December: Chemical Sciences aur Earth Sciences (Shift 1, 9 AM–12 noon) aur Mathematical Sciences (Shift 2, 3–6 PM)। 27 December: Physical Sciences (Shift 1, 9 AM–12 noon)। Centre aur reporting time admit card par hai।"
+    },
+    {
+     "q": "Exam pattern kya hai?",
+     "a": "Ek hi 3 ghante ki CBT, 200 ank, Parts A, B aur C me — har part me attempt ki seema hai। Zyadatar parts me negative marking hai — Mathematical Sciences Part C me negative marking nahi hai।"
+    }
+   ],
+   "hall_docs": [
+    "Printed admit card (2 copies)",
+    "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID",
+    "2 passport-size photographs — application form me upload kiye hue hi"
+   ]
+  }
  },
  {
   "slug": "ssc-chsl-2026",

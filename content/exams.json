@@ -18977,7 +18977,8 @@
   "portal": "cpcl.co.in",
   "posts": 41,
   "slug": "cpcl-executive",
-  "model": "cpcl-executive-model-1"
+  "model": "cpcl-executive-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. 07/G/ES/2026",
@@ -20930,7 +20931,8 @@
   "photo_kind": "upload",
   "portal": "manipurpolice.gov.in",
   "posts": 2698,
-  "slug": "manipur-police-constable-si-2026"
+  "slug": "manipur-police-constable-si-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. 014/2026",
@@ -33741,7 +33743,8 @@
   "portal": "sbi.bank.in",
   "posts": 20,
   "slug": "sbi-sco-data-scientist-2026",
-  "model": "sbi-sco-data-scientist-model-1"
+  "model": "sbi-sco-data-scientist-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 8/Grade 'A' and 'B'/2026-27",
@@ -44078,7 +44081,8 @@
   "photo_kind": "upload",
   "portal": "nta.ac.in",
   "posts": 15,
-  "slug": "nta-office-assistant-2026"
+  "slug": "nta-office-assistant-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. JKB/HR/Rectt/2026-493, dated 07-11-2026",
@@ -46372,7 +46376,8 @@
   "photo_kind": "upload",
   "portal": "jobapply.in",
   "posts": 49,
-  "slug": "bel-panchkula-trainee-engineer-2026"
+  "slug": "bel-panchkula-trainee-engineer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 1361/MS/MGH/2026",
@@ -51359,7 +51364,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "aiims-madurai-project-technical-support-2026",
@@ -52035,7 +52041,8 @@
     }
    ]
   },
-  "model": "du-assistant-prelims-model-1"
+  "model": "du-assistant-prelims-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "du-assistant-additional-posts-2026",
@@ -52267,7 +52274,8 @@
     }
    ]
   },
-  "model": "du-assistant-prelims-model-1"
+  "model": "du-assistant-prelims-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "du-faculty-technology-non-teaching-2026",
@@ -65274,7 +65282,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "rcf-various-posts-2026",

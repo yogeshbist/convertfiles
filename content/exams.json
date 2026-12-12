@@ -2998,6 +2998,7 @@
   "portal": "dsssbonline.nic.in",
   "posts": 1260,
   "slug": "dsssb-advt-06-2026",
+  "stage": "result-awaited",
   "mock": "dsssb-je-electrical-pyq",
   "model": "dsssb-je-electrical-model-1"
  },
@@ -7376,7 +7377,8 @@
   "photo_kind": "upload",
   "portal": "rrcnr.org",
   "posts": 4651,
-  "slug": "rrc-northern-railway-apprentice"
+  "slug": "rrc-northern-railway-apprentice",
+  "stage": "result-awaited"
  },
  {
   "advt": "No. 01-01/HR/Recruitment/739106 (Advt. 1/2026 & 2/2026)",
@@ -10933,13 +10935,13 @@
   "board_en": "Andhra Pradesh Public Service Commission (APPSC), Vijayawada",
   "board_hi": "आंध्र प्रदेश लोक सेवा आयोग (APPSC), विजयवाड़ा",
   "dates": {
-   "apply_end": "2026-12-11",
+   "apply_end": "2026-12-21",
    "apply_start": "2026-11-10",
    "correction_end": null,
    "correction_start": null,
    "exam": "Screening Test 21 February 2027",
    "exam_hi": "स्क्रीनिंग टेस्ट 21 फरवरी 2027",
-   "fee_end": "2026-12-11"
+   "fee_end": "2026-12-21"
   },
   "en": {
    "checklist": [
@@ -10968,7 +10970,7 @@
     "Complete your OTPR on psc.ap.gov.in first — the form cannot be submitted without it.",
     "Read the detailed notification No. 37/2026 (10 November 2026) for the final fee, age and post-wise qualifications before you pay.",
     "Check the post-wise pay scale and duties before choosing your preferences — 30 post codes differ widely.",
-    "Submit before 11 December 2026, 11:59 PM — the portal closes at that time.",
+    "Submit before 21 December 2026, 11:59 PM — the portal closes at that time.",
     "Save the application number and fee receipt after submitting."
    ],
    "eligibility": [
@@ -10976,11 +10978,11 @@
     "Education: a Bachelor's degree from a recognised university. Post-wise qualifications are in the detailed notification No. 37/2026 (10 November 2026).",
     "Age: 18–42 years as on the date of the detailed notification (10 November 2026) (general category). Relaxation: BC 3 years (up to 45), SC/ST 5 years (up to 47), PwBD 10 years (up to 52), as per Andhra Pradesh government rules. Prohibition & Excise Sub-Inspector and Assistant Registrar carry lower upper-age limits — check the detailed notification.",
     "Selection: Screening Test (offline OMR) on 21 February 2027 → Main Examination (two papers) → Computer Proficiency Test. Pay scales range from ₹25,220–80,910 (Junior Accountant) to ₹45,830–1,30,580 (Municipal Commissioner Gr-III, Deputy MPDO and others).",
-    "Apply online only on psc.ap.gov.in from 10 November to 11 December 2026 (up to 11:59 PM). Applications by any other mode are not entertained."
+    "Apply online only on psc.ap.gov.in from 10 November to 21 December 2026 (up to 11:59 PM). Applications by any other mode are not entertained."
    ],
    "extra_faq": [
     {
-     "a": "11 December 2026, up to 11:59 PM, online only on psc.ap.gov.in. The application window opened on 10 November 2026.",
+     "a": "21 December 2026, up to 11:59 PM, online only on psc.ap.gov.in. The application window opened on 10 November 2026.",
      "q": "What is the last date to apply for APPSC Group 2 Services 2026?"
     },
     {
@@ -10994,7 +10996,7 @@
    ],
    "fees": [
     "Processing fee: ₹250 for all candidates, plus examination fee ₹80 — SC, ST, BC, PwBD and ex-servicemen of Andhra Pradesh are exempt from the ₹80 examination fee. Total ₹330 (₹250 for exempt categories). Confirmed in the detailed notification No. 37/2026, dated 10 November 2026.",
-    "Pay the fee online on psc.ap.gov.in before 11 December 2026, 11:59 PM."
+    "Pay the fee online on psc.ap.gov.in before 21 December 2026, 11:59 PM."
    ],
    "fees_short": "₹250 + ₹80 (₹80 exempt: SC/ST/BC/PwBD/ESM)",
    "kit": [
@@ -11013,7 +11015,7 @@
     "Applying without completing OTPR first",
     "Paying a fee figure from another website — the confirmed fee is ₹250 + ₹80",
     "Treating the provisional 720 vacancies as final",
-    "Missing the 11:59 PM deadline on 11 December 2026"
+    "Missing the 11:59 PM deadline on 21 December 2026"
    ],
    "name": "APPSC Group 2 Services 2026",
    "qual": "Bachelor's degree + APPSC One Time Profile Registration (OTPR)",
@@ -11027,9 +11029,9 @@
     "Read the detailed notification for final fee, age and post-wise qualifications",
     "Fill the online form and choose your post preferences",
     "Pay the fee online (₹250 + ₹80; ₹80 exempt for SC/ST/BC/PwBD/ESM)",
-    "Submit before 11 December 2026, 11:59 PM and save the acknowledgement"
+    "Submit before 21 December 2026, 11:59 PM and save the acknowledgement"
    ],
-   "tagline": "720 Group-II posts in Andhra Pradesh — 471 Executive and 249 Non-Executive, 30 post codes — graduates can apply online, Screening Test on 21 February 2027, last date 11 December 2026."
+   "tagline": "720 Group-II posts in Andhra Pradesh — 471 Executive and 249 Non-Executive, 30 post codes — graduates can apply online, Screening Test on 21 February 2027, last date extended to 21 December 2026."
   },
   "guide": {
    "en": null,
@@ -11062,7 +11064,7 @@
     "पहले psc.ap.gov.in पर OTPR पूरा करें — उसके बिना फॉर्म submit नहीं होगा।",
     "शुल्क भरने से पहले विस्तृत अधिसूचना सं. 37/2026 (10 नवंबर 2026) में अंतिम शुल्क, उम्र और पद-वार योग्यता पढ़ो।",
     "पसंद चुनने से पहले हर पद का वेतनमान और काम जाँचो — 30 पद-कोड बहुत अलग हैं।",
-    "11 दिसंबर 2026, रात 11:59 से पहले submit करो — portal उसी समय बंद होगा।",
+    "21 दिसंबर 2026, रात 11:59 से पहले submit करो — portal उसी समय बंद होगा।",
     "Submit के बाद आवेदन संख्या और शुल्क रसीद संभालकर रखो।"
    ],
    "eligibility": [
@@ -11070,11 +11072,11 @@
     "शिक्षा: मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री। पद के अनुसार योग्यता विस्तृत अधिसूचना सं. 37/2026 (10 नवंबर 2026) में है।",
     "उम्र: विस्तृत अधिसूचना की तारीख (10 नवंबर 2026) को 18–42 वर्ष (सामान्य श्रेणी)। छूट: BC 3 वर्ष (अधिकतम 45), SC/ST 5 वर्ष (अधिकतम 47), PwBD 10 वर्ष (अधिकतम 52), आंध्र प्रदेश सरकार के नियमों के अनुसार। Prohibition & Excise सब-इंस्पेक्टर और असिस्टेंट रजिस्ट्रार के लिए अधिकतम उम्र कम है — विस्तृत अधिसूचना देखें।",
     "चयन: स्क्रीनिंग टेस्ट (ऑफलाइन OMR) 21 फरवरी 2027 → मुख्य परीक्षा (दो पेपर) → कंप्यूटर प्रवीणता परीक्षा। वेतनमान ₹25,220–80,910 (जूनियर अकाउंटेंट) से ₹45,830–1,30,580 (म्युनिसिपल कमिश्नर ग्रेड-III, डिप्टी MPDO आदि) तक।",
-    "आवेदन सिर्फ़ psc.ap.gov.in पर ऑनलाइन, 10 नवंबर से 11 दिसंबर 2026 तक (रात 11:59 तक)। किसी अन्य तरीके से भेजा आवेदन स्वीकार नहीं होगा।"
+    "आवेदन सिर्फ़ psc.ap.gov.in पर ऑनलाइन, 10 नवंबर से 21 दिसंबर 2026 तक (रात 11:59 तक)। किसी अन्य तरीके से भेजा आवेदन स्वीकार नहीं होगा।"
    ],
    "extra_faq": [
     {
-     "a": "11 दिसंबर 2026, रात 11:59 तक, सिर्फ़ psc.ap.gov.in पर ऑनलाइन। आवेदन 10 नवंबर 2026 से शुरू हुआ है।",
+     "a": "21 दिसंबर 2026, रात 11:59 तक, सिर्फ़ psc.ap.gov.in पर ऑनलाइन। आवेदन 10 नवंबर 2026 से शुरू हुआ है।",
      "q": "APPSC ग्रुप 2 सेवा 2026 के लिए आवेदन की आखिरी तारीख क्या है?"
     },
     {
@@ -11088,7 +11090,7 @@
    ],
    "fees": [
     "प्रोसेसिंग शुल्क: सभी उम्मीदवारों के लिए ₹250, साथ में परीक्षा शुल्क ₹80 — आंध्र प्रदेश के SC, ST, BC, PwBD और भूतपूर्व सैनिकों को ₹80 परीक्षा शुल्क से छूट है। कुल ₹330 (छूट वाली श्रेणियों के लिए ₹250)। विस्तृत अधिसूचना सं. 37/2026, दिनांक 10 नवंबर 2026 में confirm है।",
-    "शुल्क 11 दिसंबर 2026, रात 11:59 से पहले psc.ap.gov.in पर ऑनलाइन भरें।"
+    "शुल्क 21 दिसंबर 2026, रात 11:59 से पहले psc.ap.gov.in पर ऑनलाइन भरें।"
    ],
    "fees_short": "₹250 + ₹80 (₹80 छूट: SC/ST/BC/PwBD/ESM)",
    "kit": [
@@ -11107,7 +11109,7 @@
     "OTPR पूरा किए बिना आवेदन करना",
     "किसी अन्य website का शुल्क भरना — confirm शुल्क ₹250 + ₹80 है",
     "अस्थायी 720 रिक्तियों को अंतिम समझना",
-    "11 दिसंबर 2026, रात 11:59 की deadline चूकना"
+    "21 दिसंबर 2026, रात 11:59 की deadline चूकना"
    ],
    "name": "APPSC ग्रुप 2 सेवा 2026",
    "qual": "स्नातक डिग्री + APPSC वन टाइम प्रोफाइल रजिस्ट्रेशन (OTPR)",
@@ -11121,9 +11123,9 @@
     "अंतिम शुल्क, उम्र और पद-वार योग्यता के लिए विस्तृत अधिसूचना पढ़ो",
     "ऑनलाइन फॉर्म भरो और पद की पसंद चुनो",
     "शुल्क ऑनलाइन भरो (₹250 + ₹80; SC/ST/BC/PwBD/ESM को ₹80 से छूट)",
-    "11 दिसंबर 2026, रात 11:59 से पहले submit करो और पावती संभालो"
+    "21 दिसंबर 2026, रात 11:59 से पहले submit करो और पावती संभालो"
    ],
-   "tagline": "आंध्र प्रदेश में 720 ग्रुप-II पद — 471 एग्जीक्यूटिव और 249 नॉन-एग्जीक्यूटिव, 30 पद-कोड — स्नातक ऑनलाइन आवेदन कर सकते हैं, स्क्रीनिंग टेस्ट 21 फरवरी 2027, अंतिम तिथि 11 दिसंबर 2026।"
+   "tagline": "आंध्र प्रदेश में 720 ग्रुप-II पद — 471 एग्जीक्यूटिव और 249 नॉन-एग्जीक्यूटिव, 30 पद-कोड — स्नातक ऑनलाइन आवेदन कर सकते हैं, स्क्रीनिंग टेस्ट 21 फरवरी 2027, अंतिम तिथि बढ़कर 21 दिसंबर 2026।"
   },
   "links": {
    "apply": "https://portal-psc.ap.gov.in/LoginApplication",
@@ -14486,13 +14488,13 @@
   "board_en": "Indian Air Force (IAF) — Air Force Common Admission Test (AFCAT)",
   "board_hi": "भारतीय वायु सेना (IAF) — वायु सेना सामान्य प्रवेश परीक्षा (AFCAT)",
   "dates": {
-   "apply_end": "2026-12-11",
+   "apply_end": "2026-12-18",
    "apply_start": "2026-11-12",
    "correction_end": null,
    "correction_start": null,
    "exam": "31 January 2027",
    "exam_hi": "31 जनवरी 2027",
-   "fee_end": "2026-12-11"
+   "fee_end": "2026-12-18"
   },
   "en": {
    "checklist": [
@@ -14514,7 +14516,7 @@
    "donts": [
     "Do not apply for a branch whose qualification you do not meet — branch-wise degrees are strictly checked.",
     "Do not use an old or wrong-size photo — the portal rejects sizes outside 100–200 KB.",
-    "Do not miss the 11 December 2026, 11:30 PM deadline — the portal closes then.",
+    "Do not miss the 18 December 2026, 11:30 PM deadline — the portal closes then.",
     "Do not pay the fee for NCC Special Entry or GATE Score Entry — there is no fee for those entries."
    ],
    "dos": [
@@ -14529,11 +14531,11 @@
     "Age reckoned on 1 January 2028 — Flying Branch: 20–24 years (born 2 January 2004 to 1 January 2008; CPL holders up to 26). All Ground Duty branches: 20–26 years (born 2 January 2002 to 1 January 2008).",
     "Qualification — Flying: 10+2 with Physics and Maths plus any 3-year graduation or B.E./B.Tech. AE(L)/(M): B.E./B.Tech in the listed disciplines. Administration and Logistics: any graduation. Accounts: B.Com, BBA (Finance), CA, CMA, CS or CFA. Education: a post-graduation. Meteorology: B.Sc with Physics and Maths or listed engineering degrees.",
     "Selection: online test (100 questions, 300 marks, 2 hours, +3 for a correct answer and −1 for a wrong one, English only) on 31 January 2027, 10:00 AM–12 noon, then AFSB interview at Dehradun, Mysuru, Gandhinagar, Varanasi or Guwahati, then CPSS for Flying Branch only, then a medical examination. Training starts in the first week of January 2028 (74 weeks for Flying/GD-Technical, 50 weeks for GD Non-Technical).",
-    "Pay: Level-10, ₹56,100–1,77,500, plus Military Service Pay ₹15,500 per month. Candidates must be unmarried at the start of the course. Apply online only from 12 November 2026, 11:00 AM to 11 December 2026, 11:30 PM."
+    "Pay: Level-10, ₹56,100–1,77,500, plus Military Service Pay ₹15,500 per month. Candidates must be unmarried at the start of the course. Apply online only from 12 November 2026, 11:00 AM to 18 December 2026, 11:30 PM."
    ],
    "extra_faq": [
     {
-     "a": "11 December 2026, up to 11:30 PM, online only. Registration opens on 12 November 2026 at 11:00 AM.",
+     "a": "18 December 2026, up to 11:30 PM, online only. Registration opens on 12 November 2026 at 11:00 AM.",
      "q": "What is the last date to apply for AFCAT 01/2027?"
     },
     {
@@ -14547,7 +14549,7 @@
    ],
    "fees": [
     "AFCAT entry: ₹550 + 18% GST, paid online. NCC Special Entry and GATE Score Entry candidates pay no fee.",
-    "Pay the fee online on the AFCAT portal before 11 December 2026, 11:30 PM."
+    "Pay the fee online on the AFCAT portal before 18 December 2026, 11:30 PM."
    ],
    "fees_short": "₹550 + 18% GST (NCC/GATE entry: no fee)",
    "kit": [
@@ -14566,7 +14568,7 @@
     "Applying for a branch whose qualification you do not meet",
     "Uploading a photo outside the 100–200 KB range",
     "Paying the fee for NCC Special or GATE entry — there is none",
-    "Missing the 11 December 2026, 11:30 PM deadline"
+    "Missing the 18 December 2026, 11:30 PM deadline"
    ],
    "name": "AFCAT 01/2027 — Air Force Common Admission Test",
    "qual": "10+2 with Physics and Maths + graduation / B.E./B.Tech (branch-wise; see eligibility)",
@@ -14579,10 +14581,10 @@
     "Register with your Aadhaar details and choose your entry and branch",
     "Fill the online form and upload the photo, signature and thumb impression",
     "Pay the fee online (₹550 + GST; no fee for NCC Special / GATE entry)",
-    "Submit before 11 December 2026, 11:30 PM and save the acknowledgement",
+    "Submit before 18 December 2026, 11:30 PM and save the acknowledgement",
     "Download the admit card from 27 January 2027 and appear for the online test on 31 January 2027"
    ],
-   "tagline": "284 officer posts in the Indian Air Force — Flying Branch 36, Ground Duty (Technical & Non-Technical) and NCC Special Entry — online test on 31 January 2027, last date 11 December 2026."
+   "tagline": "284 officer posts in the Indian Air Force — Flying Branch 36, Ground Duty (Technical & Non-Technical) and NCC Special Entry — online test on 31 January 2027, last date extended to 18 December 2026."
   },
   "guide": {
    "en": null,
@@ -14608,7 +14610,7 @@
    "donts": [
     "जिस शाखा की योग्यता पूरी नहीं होती, उसके लिए आवेदन मत करो — शाखा-वार डिग्री सख्ती से जाँची जाती है।",
     "पुरानी या गलत size की फोटो मत लगाओ — portal 100–200 KB से बाहर का size मंज़ूर नहीं करता।",
-    "11 दिसंबर 2026, रात 11:30 की deadline मत चूको — portal उसी समय बंद हो जाएगा।",
+    "18 दिसंबर 2026, रात 11:30 की deadline मत चूको — portal उसी समय बंद हो जाएगा।",
     "NCC स्पेशल एंट्री या GATE स्कोर एंट्री का शुल्क मत भरो — उनमें कोई शुल्क नहीं है।"
    ],
    "dos": [
@@ -14623,11 +14625,11 @@
     "उम्र 1 जनवरी 2028 को गिनी जाएगी — फ्लाइंग ब्रांच: 20–24 वर्ष (जन्म 2 जनवरी 2004 से 1 जनवरी 2008; CPL धारक 26 तक)। सभी ग्राउंड ड्यूटी शाखाएँ: 20–26 वर्ष (जन्म 2 जनवरी 2002 से 1 जनवरी 2008)।",
     "योग्यता — फ्लाइंग: भौतिकी और गणित के साथ 10+2, साथ में कोई 3-साल की स्नातक डिग्री या B.E./B.Tech। AE(L)/(M): सूचीबद्ध विषयों में B.E./B.Tech। प्रशासन और लॉजिस्टिक्स: कोई भी स्नातक डिग्री। लेखा: B.Com, BBA (फाइनेंस), CA, CMA, CS या CFA। शिक्षा: स्नातकोत्तर। मौसम विज्ञान: भौतिकी और गणित के साथ B.Sc या सूचीबद्ध इंजीनियरिंग डिग्री।",
     "चयन: ऑनलाइन परीक्षा (100 प्रश्न, 300 अंक, 2 घंटे, सही उत्तर पर +3 और गलत पर −1, सिर्फ़ अंग्रेज़ी) 31 जनवरी 2027, सुबह 10:00–12:00, फिर देहरादून, मैसूरु, गांधीनगर, वाराणसी या गुवाहाटी में AFSB साक्षात्कार, फिर सिर्फ़ फ्लाइंग ब्रांच के लिए CPSS, फिर मेडिकल जाँच। प्रशिक्षण जनवरी 2028 के पहले हफ़्ते से शुरू (फ्लाइंग/GD-तकनीकी 74 हफ़्ते, GD-गैर-तकनीकी 50 हफ़्ते)।",
-    "वेतन: लेवल-10, ₹56,100–1,77,500, साथ में सैन्य सेवा वेतन ₹15,500 प्रति माह। कोर्स शुरू होने पर उम्मीदवार अविवाहित होना चाहिए। आवेदन सिर्फ़ ऑनलाइन, 12 नवंबर 2026, सुबह 11:00 से 11 दिसंबर 2026, रात 11:30 तक।"
+    "वेतन: लेवल-10, ₹56,100–1,77,500, साथ में सैन्य सेवा वेतन ₹15,500 प्रति माह। कोर्स शुरू होने पर उम्मीदवार अविवाहित होना चाहिए। आवेदन सिर्फ़ ऑनलाइन, 12 नवंबर 2026, सुबह 11:00 से 18 दिसंबर 2026, रात 11:30 तक।"
    ],
    "extra_faq": [
     {
-     "a": "11 दिसंबर 2026, रात 11:30 तक, सिर्फ़ ऑनलाइन। पंजीकरण 12 नवंबर 2026, सुबह 11:00 से शुरू होगा।",
+     "a": "18 दिसंबर 2026, रात 11:30 तक, सिर्फ़ ऑनलाइन। पंजीकरण 12 नवंबर 2026, सुबह 11:00 से शुरू होगा।",
      "q": "AFCAT 01/2027 के लिए आवेदन की आखिरी तारीख क्या है?"
     },
     {
@@ -14641,7 +14643,7 @@
    ],
    "fees": [
     "AFCAT एंट्री: ₹550 + 18% GST, ऑनलाइन भुगतान। NCC स्पेशल एंट्री और GATE स्कोर एंट्री के उम्मीदवारों को कोई शुल्क नहीं देना है।",
-    "शुल्क 11 दिसंबर 2026, रात 11:30 से पहले AFCAT portal पर ऑनलाइन भरें।"
+    "शुल्क 18 दिसंबर 2026, रात 11:30 से पहले AFCAT portal पर ऑनलाइन भरें।"
    ],
    "fees_short": "₹550 + 18% GST (NCC/GATE एंट्री: कोई शुल्क नहीं)",
    "kit": [
@@ -14660,7 +14662,7 @@
     "जिस शाखा की योग्यता पूरी नहीं होती, उसके लिए आवेदन करना",
     "100–200 KB से बाहर की फोटो upload करना",
     "NCC स्पेशल या GATE एंट्री का शुल्क भरना — वहाँ कोई शुल्क नहीं है",
-    "11 दिसंबर 2026, रात 11:30 की deadline चूकना"
+    "18 दिसंबर 2026, रात 11:30 की deadline चूकना"
    ],
    "name": "AFCAT 01/2027 — वायु सेना सामान्य प्रवेश परीक्षा",
    "qual": "10+2 में भौतिकी और गणित + स्नातक / B.E./B.Tech (शाखा के अनुसार; पात्रता देखें)",
@@ -14673,10 +14675,10 @@
     "आधार विवरण से पंजीकरण करो और अपनी एंट्री व शाखा चुनो",
     "ऑनलाइन फॉर्म भरो और फोटो, हस्ताक्षर व अँगूठे का निशान upload करो",
     "शुल्क ऑनलाइन भरो (₹550 + GST; NCC स्पेशल / GATE एंट्री में कोई शुल्क नहीं)",
-    "11 दिसंबर 2026, रात 11:30 से पहले submit करो और पावती संभालो",
+    "18 दिसंबर 2026, रात 11:30 से पहले submit करो और पावती संभालो",
     "27 जनवरी 2027 से admit card डाउनलोड करो और 31 जनवरी 2027 को ऑनलाइन परीक्षा दो"
    ],
-   "tagline": "भारतीय वायु सेना में 284 अधिकारी पद — फ्लाइंग ब्रांच 36, ग्राउंड ड्यूटी (तकनीकी और गैर-तकनीकी) और NCC स्पेशल एंट्री — ऑनलाइन परीक्षा 31 जनवरी 2027, अंतिम तिथि 11 दिसंबर 2026।"
+   "tagline": "भारतीय वायु सेना में 284 अधिकारी पद — फ्लाइंग ब्रांच 36, ग्राउंड ड्यूटी (तकनीकी और गैर-तकनीकी) और NCC स्पेशल एंट्री — ऑनलाइन परीक्षा 31 जनवरी 2027, अंतिम तिथि बढ़कर 18 दिसंबर 2026।"
   },
   "links": {
    "apply": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html",
@@ -18759,7 +18761,8 @@
   "photo_kind": "upload",
   "portal": "eximbankindia.in/careers",
   "posts": 120,
-  "slug": "exim-bank-mt-manager"
+  "slug": "exim-bank-mt-manager",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 02 of 2026 (CPCL/HRD:03:056)",
@@ -22187,7 +22190,7 @@
   "portal": "uppsc.up.nic.in",
   "posts": 25,
   "slug": "uppsc-various-posts-2026",
-  "stage": null,
+  "stage": "result-awaited",
   "model": "uppsc-programmer-grade-2-model-1"
  },
  {
@@ -25627,6 +25630,7 @@
   "portal": "online.aau.ac.in",
   "posts": 310,
   "slug": "aau-atma-recruitment-2026",
+  "stage": "result-awaited",
   "model": "aau-atma-model-1"
  },
  {
@@ -27170,7 +27174,8 @@
   "photo_kind": "upload",
   "portal": "jobs.jmi.ac.in",
   "posts": 85,
-  "slug": "jmi-non-teaching-2026"
+  "slug": "jmi-non-teaching-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. RECT-11012/4/2026-RECU SEC",
@@ -33970,6 +33975,7 @@
   "portal": "sidbi.in",
   "posts": 68,
   "slug": "sidbi-grade-a-b-2026",
+  "stage": "result-awaited",
   "model": "sidbi-grade-a-model-1"
  },
  {
@@ -39602,13 +39608,13 @@
   "board_en": "Andhra Pradesh Public Service Commission (APPSC)",
   "board_hi": "आंध्र प्रदेश लोक सेवा आयोग (APPSC)",
   "dates": {
-   "apply_end": "2026-12-11",
+   "apply_end": "2026-12-21",
    "apply_start": "2026-11-10",
    "correction_end": null,
    "correction_start": null,
    "exam": "2027-02-21",
    "exam_hi": "21 फरवरी 2027",
-   "fee_end": "2026-12-11"
+   "fee_end": "2026-12-21"
   },
   "en": {
    "checklist": [
@@ -39629,7 +39635,7 @@
    "donts": [
     "Do not choose a post whose qualification or age you do not meet — the crucial date is 10 November 2026.",
     "Do not pay the ₹80 examination fee if you are exempt — but the ₹250 processing fee is payable by everyone.",
-    "Do not wait for the last date — the portal closes on 11 December 2026, 11:59 PM.",
+    "Do not wait for the last date — the portal closes on 21 December 2026, 11:59 PM.",
     "Do not use another person's OTPR ID."
    ],
    "dos": [
@@ -39650,7 +39656,7 @@
      "q": "APPSC Group-II 2026 me kitni vacancy hai aur kaun se post hain?"
     },
     {
-     "a": "Last date 11 December 2026, raat 11:59 tak. Fee ₹330 (₹250 processing fee + ₹80 exam fee); ₹80 exam fee SC/ST/BC/PwBD/Ex-Servicemen, white-card families aur berozgar yuvaon ko nahi. Screening Test 21 February 2027 ko hai; Main exam ki date baad me aayegi.",
+     "a": "Last date 21 December 2026, raat 11:59 tak. Fee ₹330 (₹250 processing fee + ₹80 exam fee); ₹80 exam fee SC/ST/BC/PwBD/Ex-Servicemen, white-card families aur berozgar yuvaon ko nahi. Screening Test 21 February 2027 ko hai; Main exam ki date baad me aayegi.",
      "q": "APPSC Group-II ki last date, fee aur exam date kya hai?"
     },
     {
@@ -39663,7 +39669,7 @@
     }
    ],
    "fees": [
-    "₹250 application processing fee + ₹80 examination fee = ₹330 total — pay online with the application by 11 December 2026.",
+    "₹250 application processing fee + ₹80 examination fee = ₹330 total — pay online with the application by 21 December 2026.",
     "The ₹80 examination fee is exempt for SC, ST, BC, PwBDs and Ex-Servicemen/Personnel, families with Household Supply White Card, and unemployed youth (G.O. Ms. No. 439). The ₹250 processing fee is payable by all applicants."
    ],
    "fees_short": "₹330",
@@ -39691,7 +39697,7 @@
     "720 posts — Executive 471 and Non-Executive 249. Executive: Municipal Commissioner Gr. III 6, Deputy Mandal Parishad Development Officer 176, Assistant Registrar of Co-operative Societies 10, Deputy Tahsildar 203 (01 carried forward), Sub-Registrar Gr. II 7, GST Officer 40, Prohibition & Excise Sub Inspector 29 (02 carried forward).",
     "Non-Executive 249, including Assistant Section Officer (GAD) 71, ASO (Finance) 5, ASO (Law) 4, Senior Accountant (HOD's) 90, Senior Accountant (Districts) 1, Junior Accountant (HOD's) 47 and further posts to the 249 total.",
     "Notification No. 37/2026 — detailed notification dated 10 November 2026 (initial notification 13 October 2026).",
-    "Dates: online applications 10 November 2026 to 11 December 2026, up to 11:59 PM. Screening Test 21 February 2027; Main examination date to be announced.",
+    "Dates: online applications 10 November 2026 to 21 December 2026, up to 11:59 PM. Screening Test 21 February 2027; Main examination date to be announced.",
     "Fee: ₹250 application processing fee + ₹80 examination fee = ₹330. The ₹80 examination fee is exempt for SC, ST, BC, PwBDs and Ex-Servicemen/Personnel, families with Household Supply White Card, and unemployed youth per G.O. Ms. No. 439; all applicants pay the ₹250 processing fee.",
     "Eligibility: Bachelor's Degree generally, post-specific in the notification table. Crucial date for educational qualification = date of the detailed notification (10 November 2026).",
     "Age: minimum 18/20/21 years and maximum 30/44 years as on 1 July 2026, varying by post. Relaxations: SC/ST/BC/EWS 5 years; SC/ST carried-forward vacancies 10 years; PwBD 10 years; Ex-Servicemen deduct service + 3 years; NCC; regular AP Government employees up to 5 years.",
@@ -39699,13 +39705,13 @@
     "All facts above are from Notification No. 37/2026 (psc.ap.gov.in)."
    ],
    "steps": [
-    "psc.ap.gov.in par Notification No. 37/2026 (detailed notification, 10 November 2026) padhen — last date 11 December 2026.",
+    "psc.ap.gov.in par Notification No. 37/2026 (detailed notification, 10 November 2026) padhen — last date 21 December 2026.",
     "OTPR ID se https://portal-psc.ap.gov.in/GROUPII_2026/ par login karen.",
     "Post chunen, form bharen, documents upload karen aur ₹330 fee online pay karen (₹80 exam fee exempt ho to ₹250).",
     "Submit karke final printout nikaal kar rakhen.",
     "Screening Test 21 February 2027 ki taiyari karen; Main exam ki date baad me aayegi."
    ],
-   "tagline": "720 posts — Executive 471 and Non-Executive 249, including Deputy Tahsildar 203, Deputy Mandal Parishad Development Officer 176 and Assistant Section Officer 71 — apply 10 November–11 December 2026; Screening Test 21 February 2027."
+   "tagline": "720 posts — Executive 471 and Non-Executive 249, including Deputy Tahsildar 203, Deputy Mandal Parishad Development Officer 176 and Assistant Section Officer 71 — apply 10 November–21 December 2026; Screening Test 21 February 2027."
   },
   "guide": {
    "en": null,
@@ -39730,7 +39736,7 @@
    "donts": [
     "Us post ko mat chunen jiski qualification ya age aap poori na karte hon — crucial date 10 November 2026 hai.",
     "Agar ₹80 exam fee exempt hai to use pay mat karen — lekin ₹250 processing fee sabko deni hai.",
-    "Last date ka wait mat karen — portal 11 December 2026, raat 11:59 ko band hota hai.",
+    "Last date ka wait mat karen — portal 21 December 2026, raat 11:59 ko band hota hai.",
     "Kisi aur ki OTPR ID use mat karen."
    ],
    "dos": [
@@ -39751,7 +39757,7 @@
      "q": "APPSC Group-II 2026 me kitni vacancy hai aur kaun se post hain?"
     },
     {
-     "a": "Last date 11 December 2026, raat 11:59 tak. Fee ₹330 (₹250 processing fee + ₹80 exam fee); ₹80 exam fee SC/ST/BC/PwBD/Ex-Servicemen, white-card families aur berozgar yuvaon ko nahi. Screening Test 21 February 2027 ko hai; Main exam ki date baad me aayegi.",
+     "a": "Last date 21 December 2026, raat 11:59 tak. Fee ₹330 (₹250 processing fee + ₹80 exam fee); ₹80 exam fee SC/ST/BC/PwBD/Ex-Servicemen, white-card families aur berozgar yuvaon ko nahi. Screening Test 21 February 2027 ko hai; Main exam ki date baad me aayegi.",
      "q": "APPSC Group-II ki last date, fee aur exam date kya hai?"
     },
     {
@@ -39764,7 +39770,7 @@
     }
    ],
    "fees": [
-    "₹250 application processing fee + ₹80 examination fee = kul ₹330 — 11 December 2026 tak application ke saath online pay karen.",
+    "₹250 application processing fee + ₹80 examination fee = kul ₹330 — 21 December 2026 tak application ke saath online pay karen.",
     "₹80 examination fee SC, ST, BC, PwBDs aur Ex-Servicemen/Personnel, Household Supply White Card wale families aur berozgar yuvaon ko nahi deni (G.O. Ms. No. 439). ₹250 processing fee sabko deni hai."
    ],
    "fees_short": "₹330",
@@ -39792,7 +39798,7 @@
     "720 posts — Executive 471 aur Non-Executive 249. Executive: Municipal Commissioner Gr. III 6, Deputy Mandal Parishad Development Officer 176, Assistant Registrar of Co-operative Societies 10, Deputy Tahsildar 203 (01 carried forward), Sub-Registrar Gr. II 7, GST Officer 40, Prohibition & Excise Sub Inspector 29 (02 carried forward).",
     "Non-Executive 249, jinme Assistant Section Officer (GAD) 71, ASO (Finance) 5, ASO (Law) 4, Senior Accountant (HOD's) 90, Senior Accountant (Districts) 1, Junior Accountant (HOD's) 47 aur 249 total tak ke aage ke posts shamil hain.",
     "Notification No. 37/2026 — detailed notification 10 November 2026 ka hai (initial notification 13 October 2026).",
-    "Dates: online applications 10 November 2026 se 11 December 2026, raat 11:59 tak. Screening Test 21 February 2027; Main exam ki date baad me announce hogi.",
+    "Dates: online applications 10 November 2026 se 21 December 2026, raat 11:59 tak. Screening Test 21 February 2027; Main exam ki date baad me announce hogi.",
     "Fee: ₹250 application processing fee + ₹80 examination fee = ₹330. ₹80 examination fee SC, ST, BC, PwBDs aur Ex-Servicemen/Personnel, Household Supply White Card wale families aur berozgar yuvaon ko nahi deni (G.O. Ms. No. 439); ₹250 processing fee sabko deni hai.",
     "Eligibility: aam taur par Bachelor's Degree, post-wise notification table me. Educational qualification ki crucial date = detailed notification ki date (10 November 2026).",
     "Age: 1 July 2026 ko minimum 18/20/21 saal aur maximum 30/44 saal, post ke hisaab se. Relaxations: SC/ST/BC/EWS 5 saal; SC/ST carried-forward vacancies 10 saal; PwBD 10 saal; Ex-Servicemen (service + 3 saal); NCC; regular AP Government employees 5 saal tak.",
@@ -39800,13 +39806,13 @@
     "Upar ke saare facts Notification No. 37/2026 (psc.ap.gov.in) se liye gaye hain."
    ],
    "steps": [
-    "psc.ap.gov.in par Notification No. 37/2026 (detailed notification, 10 November 2026) padhen — last date 11 December 2026.",
+    "psc.ap.gov.in par Notification No. 37/2026 (detailed notification, 10 November 2026) padhen — last date 21 December 2026.",
     "OTPR ID se https://portal-psc.ap.gov.in/GROUPII_2026/ par login karen.",
     "Post chunen, form bharen, documents upload karen aur ₹330 fee online pay karen (₹80 exam fee exempt ho to ₹250).",
     "Submit karke final printout nikaal kar rakhen.",
     "Screening Test 21 February 2027 ki taiyari karen; Main exam ki date baad me aayegi."
    ],
-   "tagline": "720 posts — Executive 471 aur Non-Executive 249, jinme Deputy Tahsildar 203, Deputy Mandal Parishad Development Officer 176 aur Assistant Section Officer 71 shamil hain — 10 November–11 December 2026 tak apply karen; Screening Test 21 February 2027."
+   "tagline": "720 posts — Executive 471 aur Non-Executive 249, jinme Deputy Tahsildar 203, Deputy Mandal Parishad Development Officer 176 aur Assistant Section Officer 71 shamil hain — 10 November–21 December 2026 tak apply karen; Screening Test 21 February 2027."
   },
   "links": {
    "apply": "https://portal-psc.ap.gov.in/GROUPII_2026/",
@@ -50040,6 +50046,7 @@
  },
  {
   "slug": "jharkhand-home-guard-bokaro-2026",
+  "stage": "result-awaited",
   "advt": "Advt. No. 01/2026",
   "board_en": "Jharkhand Grih Raksha Vahini, Bokaro (Jharkhand Home Guard)",
   "board_hi": "झारखंड गृह रक्षा वाहिनी, बोकारो (झारखंड होम गार्ड)",

@@ -61945,7 +61945,8 @@
     "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID",
     "2 passport-size photographs — application form me upload kiye hue hi"
    ]
-  }
+  },
+  "model": "csir-ugc-net-part-a-model-1"
  },
  {
   "slug": "ssc-chsl-2026",

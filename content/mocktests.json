@@ -7547,5 +7547,46 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "csir-ugc-net-part-a-model-1",
+  "exam_slug": "csir-ugc-net-december-2026",
+  "kind": "model",
+  "title_en": "CSIR UGC NET Part A (General Aptitude) — Model Paper 1 (Sample Test)",
+  "title_hi": "CSIR UGC NET Part A (General Aptitude) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "CSIR UGC NET Part A",
+  "paper_en": "Model paper (sample test) on the official CSIR UGC NET Part A pattern · Logical Reasoning, Analytical & Numerical Ability, Quantitative Comparison, Series Formation, Graphical Analysis, Puzzles · 20 questions · 40 minutes",
+  "paper_hi": "Official CSIR UGC NET Part A pattern par bana model paper (sample test) · तार्किक तर्क, विश्लेषणात्मक व संख्यात्मक क्षमता, मात्रात्मक तुलना, श्रृंखला निर्माण, ग्राफ़ विश्लेषण, पहेलियाँ · 20 सवाल · 40 मिनट",
+  "minutes": 40,
+  "neg": "0.25",
+  "data": "mock/csir-ugc-net-part-a-model-1.json",
+  "sections": [
+   [
+    "Logical Reasoning",
+    4
+   ],
+   [
+    "Analytical and Numerical Ability",
+    5
+   ],
+   [
+    "Quantitative Comparison",
+    3
+   ],
+   [
+    "Series Formation",
+    3
+   ],
+   [
+    "Graphical Analysis",
+    3
+   ],
+   [
+    "Puzzles",
+    2
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 20 questions are original, written by ConvertFiles on the <b>official CSIR UGC NET Part A pattern</b> given in the December 2026 Information Bulletin. Part A (General Aptitude) is <b>common to all five subjects</b>: 20 questions are given, of which you may attempt a <b>maximum of 15</b> (if you answer more, only the first 15 answered are evaluated), +2 marks for a correct answer and <b>−0.5 for a wrong answer</b>. In this practice test all 20 questions are attempted and scored, with 0.25 negative per wrong answer on a 1-mark scale — the same ratio as the real paper. Choosing your surest 15 in the real exam is itself a skill. The section-wise split is our model division; the bulletin names only the emphasis areas. Part B and Part C (subject papers) are not included, so this is not a mock of the full 200-mark paper. For practice and preparation only.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare 20 sawal original hain, ConvertFiles ne December 2026 ke Information Bulletin me diye <b>official CSIR UGC NET Part A pattern</b> ke hisaab se banaye hain. Part A (General Aptitude) <b>paancho subjects ke liye common</b> hai: 20 sawal diye jaate hain, jinme se <b>zyada se zyada 15</b> attempt karne hote hain (zyada jawab dene par sirf pehle 15 answered evaluate hote hain), sahi jawab par +2 ank aur <b>galat par −0.5 ank</b>. Is practice test me saare 20 sawal attempt/score honge, 1 ank ke scale par galat par 0.25 negative — asal paper wala hi anupaat. Asal exam me apne sabse pakke 15 sawal chunna bhi ek skill hai. Section-wise bantwara hamara model division hai; bulletin sirf emphasis areas deta hai. Part B aur Part C (subject papers) isme shaamil nahi hain, isliye ye poore 200-ank paper ka mock nahi hai. Sirf practice / taiyaari ke liye."
  }
 ]

@@ -7382,5 +7382,170 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Constable Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notice No. PRPB-B (Constable Cadre)-18/2026, dated 10 December 2026, §3.1 aur Parishisht-1: kul 150 objective questions, 300 marks — har sawal 2 marks, 120 minutes, 4 vishay — General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence and Reasoning) ke hisaab se khud banaye hain. Notice me vishay-wise sawal bantwara <b>diya hi nahi gaya</b> hai — is test ka 38/37/38/37 bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notice me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain — board ki antim suchna hi final hogi. Written exam me category-wise minimum marks (UR 30%, EWS/OBC 25%, SC/ST 20%) chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Constable Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notice No. PRPB-B (Constable Cadre)-18/2026, dated 10 December 2026, §3.1 aur Parishisht-1: kul 150 objective questions, 300 marks — har sawal 2 marks, 120 minutes, 4 vishay — General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence and Reasoning) ke hisaab se khud banaye hain. Notice me vishay-wise sawal bantwara <b>diya hi nahi gaya</b> hai — is test ka 38/37/38/37 bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notice me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain — board ki antim suchna hi final hogi. Written exam me category-wise minimum marks (UR 30%, EWS/OBC 25%, SC/ST 20%) chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ukpsc-lower-pcs-model-3",
+  "exam_slug": "ukpsc-lower-pcs",
+  "kind": "model",
+  "title_en": "UKPSC Lower PCS Prelims — Model Paper 3 (Sample Test)",
+  "title_hi": "UKPSC Lower PCS Prelims — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "UKPSC Lower PCS Prelims",
+  "paper_en": "Model paper 3 (sample test) on the official pattern · General Studies — General Science & Computer Operation 12 · General Studies — History of India & National Movement 14 · General Studies — Indian Polity & Economy 14 · General Studies — Geography & Demography of India 10 · General Studies — Current Events 10 · General Studies — History of Uttarakhand 8 · General Studies — Culture of Uttarakhand 8 · General Studies — Geography & Demography of Uttarakhand 10 · General Studies — Uttarakhand: Political, Economic & Administrative Background 8 · General Studies — Uttarakhand: Economic & Natural Resources 6 · General Aptitude Test 50 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 3 (sample test) · 150 सवाल · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ukpsc-lower-pcs-model-3.json",
+  "sections": [
+   [
+    "General Studies — General Science & Computer Operation",
+    12
+   ],
+   [
+    "General Studies — History of India & National Movement",
+    14
+   ],
+   [
+    "General Studies — Indian Polity & Economy",
+    14
+   ],
+   [
+    "General Studies — Geography & Demography of India",
+    10
+   ],
+   [
+    "General Studies — Current Events",
+    10
+   ],
+   [
+    "General Studies — History of Uttarakhand",
+    8
+   ],
+   [
+    "General Studies — Culture of Uttarakhand",
+    8
+   ],
+   [
+    "General Studies — Geography & Demography of Uttarakhand",
+    10
+   ],
+   [
+    "General Studies — Uttarakhand: Political, Economic & Administrative Background",
+    8
+   ],
+   [
+    "General Studies — Uttarakhand: Economic & Natural Resources",
+    6
+   ],
+   [
+    "General Aptitude Test",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKPSC Lower PCS Prelims ke <b>official pattern</b> ke hisaab se khud banaye hain: General Studies — General Science & Computer Operation 12 · General Studies — History of India & National Movement 14 · General Studies — Indian Polity & Economy 14 · General Studies — Geography & Demography of India 10 · General Studies — Current Events 10 · General Studies — History of Uttarakhand 8 · General Studies — Culture of Uttarakhand 8 · General Studies — Geography & Demography of Uttarakhand 10 · General Studies — Uttarakhand: Political, Economic & Administrative Background 8 · General Studies — Uttarakhand: Economic & Natural Resources 6 · General Aptitude Test 50 — kul 150 sawal, 120 minute. Ye model <b>sirf Prelims</b> ka hai; Mains descriptive hai. Official split pakka hai — Part-1 General Studies 100 sawal + Part-2 General Aptitude Test 50 sawal (kul 150 ank); GS ke andar ka topic-bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rrb-ministerial-model-3",
+  "exam_slug": "rrb-ministerial-isolated",
+  "kind": "model",
+  "title_en": "RRB Ministerial & Isolated Categories (Junior Translator) — Model Paper 3 (Sample Test)",
+  "title_hi": "RRB Ministerial & Isolated Categories (Junior Translator) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "RRB Ministerial & Isolated",
+  "paper_en": "Model paper 3 (sample test) on the official Junior Translator pattern · Hindi 30 · English 20 · GK, Reasoning, Arithmetic & Computer 50 · 100 questions · 100 marks · 90 minutes · −1/3 per wrong answer",
+  "paper_hi": "Official Junior Translator pattern par bana model paper 3 (sample test) · Hindi 30 · English 20 · GK, Reasoning, Arithmetic व Computer 50 · 100 सवाल · 100 अंक · 90 मिनट · −1/3 प्रति गलत उत्तर",
+  "minutes": 90,
+  "neg": "1/3",
+  "data": "mock/rrb-ministerial-model-3.json",
+  "sections": [
+   [
+    "Hindi",
+    30
+   ],
+   [
+    "English",
+    20
+   ],
+   [
+    "General Knowledge, General Intelligence, Simple Arithmetic and Computer Knowledge",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RRB Ministerial & Isolated Categories (CEN 09/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Hindi 30, English 20, aur General Knowledge / General Intelligence / Simple Arithmetic / Computer Knowledge 50 — kul 100 sawal, 100 marks, 90 minute; galat jawab par 1/3 negative. Ye paper sabse bade post-group <b>Junior Translator (Hindi)</b> (191 posts me se 79) ke pattern par hai. Non-Translator posts ki Professional Ability har post ki alag hoti hai — un candidates ke liye ye paper general sections ki practice ke liye hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "hprca-teacher-model-3",
+  "exam_slug": "hprca-teacher",
+  "kind": "model",
+  "title_en": "HPRCA Teacher Screening Test — Model Paper 3 (Sample Test)",
+  "title_hi": "HPRCA Teacher Screening Test — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "HPRCA Teacher Screening",
+  "paper_en": "Model paper 3 (sample test) on the official pattern · 120 questions · 120 marks · 90 minutes · No negative marking",
+  "paper_hi": "Official pattern par bana model paper 3 (sample test) · 120 सवाल · 120 अंक · 90 मिनट · कोई negative marking नहीं",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/hprca-teacher-model-3.json",
+  "sections": [
+   [
+    "Himachal Pradesh GK",
+    25
+   ],
+   [
+    "General Knowledge",
+    25
+   ],
+   [
+    "Child Pedagogy & Teaching Aptitude",
+    25
+   ],
+   [
+    "English Language",
+    15
+   ],
+   [
+    "Hindi Language",
+    10
+   ],
+   [
+    "Mathematics",
+    10
+   ],
+   [
+    "General Intelligence & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne HPRCA Teacher Screening Test (Advt 14/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: ek hi paper, 120 MCQ, 120 marks, 90 minute, <b>koi negative marking nahi</b>. Official notice me subject-wise bantwara diya hi nahi gaya hai, isliye is paper ka bantwara — Himachal Pradesh GK 25, General Knowledge 25, Child Pedagogy & Teaching Aptitude 25, English 15, Hindi 10, Mathematics 10, Reasoning 10 — <b>ConvertFiles ka apna model-bantwara hai</b>, board ka ghoshit bantwara nahi. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "cg-police-narayanpur-model-3",
+  "exam_slug": "cg-police-narayanpur-bastar-fighter-2026",
+  "kind": "model",
+  "title_en": "CG Police Narayanpur Bastar Fighter Constable — Model Paper 3 (Sample Test)",
+  "title_hi": "CG Police नारायणपुर बस्तर फाइटर कांस्टेबल — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "CG Bastar Fighter (Narayanpur)",
+  "paper_en": "Model paper 3 (sample test) on the Bastar Fighter pattern · General Knowledge 15 · Local Knowledge — Bastar & Narayanpur 15 · Reasoning & Analytical Ability 10 · Arithmetic 10 · 50 questions · 50 marks · 60 minutes",
+  "paper_hi": "Bastar Fighter pattern par bana model paper (sample test) · General Knowledge 15 · Local Knowledge — Bastar & Narayanpur 15 · Reasoning & Analytical Ability 10 · Arithmetic 10 · 50 सवाल · 50 अंक · 60 मिनट",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/cg-police-narayanpur-model-3.json",
+  "sections": [
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "Local Knowledge — Bastar & Narayanpur",
+    15
+   ],
+   [
+    "Reasoning & Analytical Ability",
+    10
+   ],
+   [
+    "Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Chhattisgarh Police, Narayanpur ki Bastar Fighter Constable bharti (Advt. No. ESTB-1/762/2025-HOME SECTION) ke <b>verified pattern</b> (written exam 50 sawal, 50 ank, objective; negative marking ka ullekh nahi) ke hisaab se khud banaye hain. Ye pattern Chhattisgarh Police Vishesh Karyapalik Bal (Bastar Fighter) Niyam 2026 par aadharit hai — Sukma Bastar Fighter ke liye pehle verify hue pattern jaisa hi — lekin <b>is paper ke saare sawal Sukma wale model paper se bilkul alag hain</b> aur Local Knowledge section Narayanpur-kendrit hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> (1) Subject-bantwara (General Knowledge 15, Local Knowledge — Bastar & Narayanpur 15, Reasoning & Analytical Ability 10, Arithmetic 10) model ka apna hai — notification kul 50 ank deta hai, prati-vishay ginati nahi. (2) Ye sirf written hissa hai — asal chayan me Physical Efficiency Test (100 ank), interview (20 ank) aur bonus ank (30 tak) bhi shamil hain. (3) Asal paper Hindi / sthaniya star (10th/5th kaksha) par hota hai; ye model site ke format me English me hai, star wahi rakha gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

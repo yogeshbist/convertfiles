@@ -1,12 +1,15 @@
 [
  {
   "admit": {
-   "chip_en": "City slip first",
-   "chip_hi": "पहले city slip",
-   "date": "2026-12-15",
-   "note_en": "City slip ~10 days before CBT · CBT-1 in the 4th week of Dec 2026",
-   "note_hi": "City slip CBT से ~10 दिन पहले · CBT-1 Dec 2026 के चौथे हफ़्ते में",
-   "status": "expected"
+   "status": "out",
+   "date": "2026-12-13",
+   "link": "https://www.rrbapply.gov.in/#/auth/home",
+   "chip_en": "City slip out",
+   "chip_hi": "City slip आ गया",
+   "note_en": "The CBT-1 city intimation slip link is live from 13 December 2026 (RRB notice dated 11 December 2026) — log in on rrbapply.gov.in to see your exam city and date; SC/ST candidates can also download the travel authority. CBT-1 is tentatively on 23, 24, 28, 29, 30 & 31 December 2026; the e-call letter comes about 4 days before your exam date.",
+   "note_hi": "CBT-1 city intimation slip ka link 13 December 2026 se live hai (RRB notice 11 December 2026) — rrbapply.gov.in par login karke apna exam city aur date dekho; SC/ST candidates travel authority bhi download kar sakte hain. CBT-1 sambhavtah 23, 24, 28, 29, 30 aur 31 December 2026 ko hai; e-call letter tumhari exam date se lagbhag 4 din pehle aayega.",
+   "hero_en": "City Slip OUT (13 Dec) — Check Your City",
+   "hero_hi": "City Slip आ गया (13 Dec) — अपना City देखो"
   },
   "advt": "CEN 06/2026",
   "board_en": "Railway Recruitment Board (RRB)",
@@ -16,8 +19,9 @@
    "apply_start": "2026-10-08",
    "correction_end": "2026-11-18",
    "correction_start": "2026-11-09",
-   "exam": null,
-   "fee_end": "2026-11-08"
+   "exam": "CBT-1 tentatively 23, 24, 28, 29, 30 & 31 December 2026; city slip live 13 December 2026",
+   "fee_end": "2026-11-08",
+   "exam_hi": "CBT-1 sambhavtah 23, 24, 28, 29, 30 aur 31 December 2026; city slip 13 December 2026 se live"
   },
   "en": {
    "checklist": [
@@ -246,8 +250,9 @@
    "apply_start": "2026-10-15",
    "correction_end": "2026-11-25",
    "correction_start": "2026-11-16",
-   "exam": null,
-   "fee_end": "2026-11-15"
+   "exam": "CBT-1 tentatively 2, 4, 5, 6, 7, 8, 9 & 11 January 2027 (RRB notice 8 December 2026); city slip about 10 days before your exam date",
+   "fee_end": "2026-11-15",
+   "exam_hi": "CBT-1 sambhavtah 2, 4, 5, 6, 7, 8, 9 aur 11 January 2027 (RRB notice 8 December 2026); city slip tumhari exam date se lagbhag 10 din pehle"
   },
   "en": {
    "checklist": [
@@ -448,7 +453,15 @@
   "model": "rrb-ntpc-ug-model-1",
   "see_also": [
    "rrb-ntpc-undergraduate-2025-result"
-  ]
+  ],
+  "admit": {
+   "status": "expected",
+   "date": "2026-12-23",
+   "chip_en": "City slip first",
+   "chip_hi": "पहले city slip",
+   "note_en": "City slip about 10 days before CBT-1 (2, 4, 5, 6, 7, 8, 9 & 11 January 2027, tentative) · e-call letter about 4 days before your exam date",
+   "note_hi": "City slip CBT-1 se lagbhag 10 din pehle (2, 4, 5, 6, 7, 8, 9 aur 11 January 2027, sambhavit) · e-call letter tumhari exam date se lagbhag 4 din pehle"
+  }
  },
  {
   "admit": {
@@ -2543,7 +2556,8 @@
   "portal": "hprca.hp.gov.in",
   "posts": 2423,
   "slug": "hprca-teacher",
-  "model": "hprca-teacher-model-1"
+  "model": "hprca-teacher-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Engagement Notice — FY 2026-27",
@@ -10720,7 +10734,7 @@
   "portal": "sbi.bank.in",
   "posts": 60,
   "slug": "sbi-sco-security-officer",
-  "stage": null,
+  "stage": "result-awaited",
   "model": "sbi-sco-security-officer-model-1"
  },
  {
@@ -12186,7 +12200,8 @@
   "portal": "sukma.cgpolice.gov.in",
   "posts": 375,
   "slug": "cg-police-sukma-fighter-constable",
-  "model": "cg-police-fighter-model-1"
+  "model": "cg-police-fighter-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Brief Notification No. 30/2026",
@@ -16367,7 +16382,8 @@
   "portal": "ukpsc.net.in",
   "posts": 54,
   "slug": "ukpsc-lower-pcs",
-  "model": "ukpsc-lower-pcs-model-1"
+  "model": "ukpsc-lower-pcs-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notifications 31–36/2026",
@@ -17019,7 +17035,8 @@
   "photo_kind": "upload",
   "portal": "NAPS / NATS portal",
   "posts": 409,
-  "slug": "iocl-marketing-er-apprentice"
+  "slug": "iocl-marketing-er-apprentice",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 95/3/2026/Recruitment/COM/CAB",
@@ -47526,7 +47543,8 @@
   "portal": "narayanpur.cgpolice.gov.in",
   "posts": 383,
   "slug": "cg-police-narayanpur-bastar-fighter-2026",
-  "model": "cg-police-narayanpur-model-1"
+  "model": "cg-police-narayanpur-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. 02 of 2026",
@@ -71780,7 +71798,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "up-police-constable-2026",

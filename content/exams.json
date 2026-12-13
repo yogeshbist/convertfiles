@@ -465,12 +465,15 @@
  },
  {
   "admit": {
-   "chip_en": "Before exam",
-   "chip_hi": "परीक्षा से पहले",
+   "status": "expected",
    "date": "2026-12-20",
-   "note_en": "Exam 23-24 Dec 2026 · card ~3 days before",
-   "note_hi": "परीक्षा 23-24 Dec 2026 · card ~3 दिन पहले",
-   "status": "expected"
+   "link": "https://apply.upessc.org/city-slip",
+   "chip_en": "City slip out",
+   "chip_hi": "City slip आ गया",
+   "note_en": "The exam city/district slip is OUT since 12 December 2026 — log in on apply.upessc.org (OTR ID, mobile number or email) to see your allotted district for the 23–24 December 2026 exam. The admit card will be available for download from 20 December 2026. The city slip is not the admit card.",
+   "note_hi": "Exam city/district slip 12 December 2026 se AA GAYA hai — apply.upessc.org par login karke (OTR ID, mobile number ya email) 23–24 December 2026 ki pariksha ke liye apna allot hua district dekho. Admit card 20 December 2026 se download hoga. City slip admit card nahi hai.",
+   "hero_en": "City Slip OUT (12 Dec) — Admit Card from 20 Dec",
+   "hero_hi": "City Slip आ गया (12 Dec) — Admit Card 20 Dec से"
   },
   "advt": "Advt 07/2026",
   "board_en": "UP Education Service Selection Commission (UPESSC)",
@@ -480,8 +483,8 @@
    "apply_start": "2026-10-24",
    "correction_end": "2026-11-30",
    "correction_start": null,
-   "exam": "23-24 December 2026",
-   "exam_hi": "23-24 दिसंबर 2026",
+   "exam": "23–24 December 2026 · City slip: 12 December 2026 (OUT) · Admit card: from 20 December 2026",
+   "exam_hi": "23–24 दिसंबर 2026 · City slip: 12 दिसंबर 2026 (आ गया) · Admit card: 20 दिसंबर 2026 से",
    "fee_end": "2026-11-28"
   },
   "en": {
@@ -575,7 +578,7 @@
     "Pay the fee online — last date 23 November 2026",
     "Submit and print the application copy"
    ],
-   "tagline": "17,735 Trained Graduate Teacher posts in aided secondary schools (Advt 07/2026): dates, eligibility, upload sizes and free tools — all on one page."
+   "tagline": "UP TGT exam city slip is OUT since 12 December 2026 for 17,735 Trained Graduate Teacher posts (Advt 07/2026) — check your allotted district on the official portal; exam 23–24 December, admit card from 20 December."
   },
   "guide": {
    "en": "up-tgt-photo-signature-size",
@@ -672,7 +675,7 @@
     "शुल्क online भरो — अंतिम तिथि 23 नवंबर 2026",
     "Submit करो और application की copy print कर लो"
    ],
-   "tagline": "सहायता प्राप्त माध्यमिक विद्यालयों में 17,735 प्रशिक्षित स्नातक शिक्षक (TGT) पद (विज्ञापन 07/2026): तारीखें, पात्रता, upload के size और फ्री टूल — सब एक ही पेज पर।"
+   "tagline": "UP TGT exam city slip 12 दिसंबर 2026 से आ गया है — 17,735 प्रशिक्षित स्नातक शिक्षक (TGT) पद (विज्ञापन 07/2026) के लिए अपना allot हुआ district आधिकारिक portal पर देखो; परीक्षा 23–24 दिसंबर, admit card 20 दिसंबर से।"
   },
   "links": {
    "apply": "https://apply.upessc.org/",
@@ -685,6 +688,191 @@
   "slug": "up-tgt",
   "stage": "result-awaited",
   "model": "upessc-tgt-model-1"
+ },
+ {
+  "slug": "up-pgt",
+  "advt": "Advt 06/2026",
+  "board_en": "UP Education Service Selection Commission (UPESSC)",
+  "board_hi": "उत्तर प्रदेश शिक्षा सेवा चयन आयोग (UPESSC)",
+  "portal": "apply.upessc.org",
+  "posts": 2607,
+  "stage": "result-awaited",
+  "dates": {
+   "apply_start": "2026-09-18",
+   "apply_end": "2026-10-17",
+   "fee_end": "2026-10-17",
+   "correction_start": null,
+   "correction_end": "2026-10-21",
+   "exam": "15–16 December 2026, two shifts daily (9:30–11:30 AM & 2:30–4:30 PM), 17 districts · Admit card: 12 December 2026 (OUT)",
+   "exam_hi": "15–16 दिसंबर 2026, रोज़ दो shift (सुबह 9:30–11:30 और दोपहर 2:30–4:30), 17 ज़िले · Admit card: 12 दिसंबर 2026 (आ गया)"
+  },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "papers": [],
+  "photo_kind": "upload",
+  "links": {
+   "apply": "https://apply.upessc.org/",
+   "notice": null,
+   "site": "https://upessc.up.gov.in/",
+   "result": null
+  },
+  "admit": {
+   "status": "out",
+   "date": "2026-12-12",
+   "link": "https://apply.upessc.org/admit-card",
+   "chip_en": "Admit card out",
+   "chip_hi": "Admit card आ गया",
+   "note_en": "The admit card is OUT since 12 December 2026 — log in on apply.upessc.org with your OTR ID, mobile number or email to download it. Exam: 15–16 December 2026 in two shifts (9:30–11:30 AM and 2:30–4:30 PM); your shift and centre are printed on the admit card. Carry a printed admit card, three passport-size photographs and a valid photo ID, and complete eKYC before the exam.",
+   "note_hi": "Admit card 12 December 2026 se AA GAYA hai — apply.upessc.org par apni OTR ID, mobile number ya email se login karke download karo. Pariksha: 15–16 December 2026, do shift me (subah 9:30–11:30 aur dopahar 2:30–4:30); tumhari shift aur centre admit card par chhapa hai. Printed admit card, teen passport-size photo aur valid photo ID saath le jao, aur pariksha se pehle eKYC poora kar lo.",
+   "hero_en": "Admit Card OUT (12 Dec) — Download Now",
+   "hero_hi": "Admit Card आ गया (12 Dec) — अभी Download करो"
+  },
+  "admit_page": true,
+  "see_also": [
+   "up-tgt"
+  ],
+  "en": {
+   "name": "UP PGT Lecturer",
+   "tagline": "UP PGT admit card is OUT since 12 December 2026 for 2,607 Lecturer (Post Graduate Teacher) posts in 26 subjects (Advt 06/2026) — exam 15–16 December in two shifts. Download it from the official UPESSC portal linked here.",
+   "qual": "Postgraduate in subject + B.Ed (most subjects)",
+   "eligibility": [
+    "2,607 Lecturer (PGT) posts in government-aided secondary schools of Uttar Pradesh, across 26 subjects (Advt 06/2026).",
+    "For most subjects: a postgraduate degree in the concerned subject from a recognised university plus a B.Ed from an NCTE-recognised course; a few subjects (such as Physical Education and Music) follow their own qualification route in the advertisement.",
+    "Age 21–62 years as on 1 July 2026, with relaxations as per the rules.",
+    "Selection is through the written examination on 15–16 December 2026, followed by the next stage as per the advertisement."
+   ],
+   "fees": [
+    "Application fee was ₹1,500 for General/Unreserved, OBC and EWS candidates; ₹750 for SC/ST; ₹500 for Divyangjan (PwD) candidates."
+   ],
+   "fees_short": "₹1,500 / ₹750 / ₹500",
+   "specs": [
+    "Keep your OTR ID (or registered mobile number / email) and password ready — the admit card downloads after candidate sign-in on apply.upessc.org.",
+    "The district/city information slip is NOT the admit card — entry is only with the printed admit card and a valid photo ID."
+   ],
+   "steps": [
+    "Open the official UPESSC admit-card page from the button on this page.",
+    "Sign in with your OTR ID, mobile number or email and your password (or the one-time code option).",
+    "Check your name, subject, exam date, shift, reporting time and centre address on the admit card carefully.",
+    "Download and take a clear printout — carry it with three passport-size photographs and a valid photo ID on the exam day."
+   ],
+   "kit": [
+    "No entry without the printed admit card — showing it on the phone does not work.",
+    "Complete eKYC before the exam, as the Commission has asked candidates to do."
+   ],
+   "checklist": [
+    "Download the admit card now and take TWO clear printouts.",
+    "Complete eKYC before the examination.",
+    "Check your shift — 9:30–11:30 AM or 2:30–4:30 PM — and reach well before the reporting time on the card.",
+    "Keep three passport-size photographs and your photo ID ready the night before.",
+    "After the exam: the answer key and then the result on the UPESSC portal — the update will appear on this page."
+   ],
+   "documents": [
+    "Printed admit card (2 copies)",
+    "Three passport-size photographs",
+    "Valid original photo ID — Aadhaar / Voter ID / PAN / Driving Licence / Passport"
+   ],
+   "dos": [
+    "Reach the centre well before the reporting time printed on the admit card.",
+    "Follow the instructions printed on your admit card.",
+    "Keep the admit card and ID safe till the result is declared."
+   ],
+   "donts": [
+    "Do not treat the district/city slip as the admit card — it does not get you entry.",
+    "Do not carry electronic gadgets into the examination hall.",
+    "Do not share your OTR password or one-time code with anyone."
+   ],
+   "extra_faq": [
+    {
+     "q": "When was the UP PGT admit card released?",
+     "a": "UPESSC released the Lecturer (PGT) Advt 06/2026 admit card on 12 December 2026. Download it from apply.upessc.org after signing in with your OTR ID, mobile number or email."
+    },
+    {
+     "q": "What are the UP PGT exam dates and shifts?",
+     "a": "The written exam is on 15 and 16 December 2026 in two shifts daily — 9:30–11:30 AM and 2:30–4:30 PM — across 17 districts. Your exact date, shift and centre are printed on your admit card."
+    },
+    {
+     "q": "What must I carry to the exam centre?",
+     "a": "A printed admit card, three passport-size photographs and a valid photo identity proof. The Commission has also asked candidates to complete eKYC before the examination."
+    }
+   ],
+   "hall_docs": [
+    "Printed admit card (2 copies)",
+    "Three passport-size photographs",
+    "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID"
+   ]
+  },
+  "hi": {
+   "name": "UP PGT प्रवक्ता",
+   "tagline": "UP PGT admit card 12 दिसंबर 2026 से आ गया है — 26 विषयों में 2,607 प्रवक्ता (Post Graduate Teacher) पद (विज्ञापन 06/2026), परीक्षा 15–16 दिसंबर को दो shift में। आधिकारिक UPESSC portal से यहाँ दिए link से download करो।",
+   "qual": "विषय में स्नातकोत्तर + B.Ed (अधिकतर विषय)",
+   "eligibility": [
+    "उत्तर प्रदेश के सहायता प्राप्त माध्यमिक विद्यालयों में 26 विषयों में 2,607 प्रवक्ता (PGT) पद (विज्ञापन 06/2026)।",
+    "अधिकतर विषयों के लिए: मान्यता प्राप्त विश्वविद्यालय से संबंधित विषय में स्नातकोत्तर डिग्री और NCTE-मान्यता प्राप्त B.Ed; कुछ विषयों (जैसे शारीरिक शिक्षा और संगीत) की योग्यता विज्ञापन में अलग दी गई है।",
+    "उम्र 1 जुलाई 2026 को 21–62 वर्ष, नियमों के अनुसार छूट सहित।",
+    "चयन 15–16 दिसंबर 2026 की लिखित परीक्षा से होगा, उसके बाद विज्ञापन के अनुसार अगला चरण।"
+   ],
+   "fees": [
+    "आवेदन शुल्क था: सामान्य/अनारक्षित, OBC और EWS उम्मीदवारों के लिए ₹1,500; SC/ST के लिए ₹750; दिव्यांगजन (PwD) उम्मीदवारों के लिए ₹500।"
+   ],
+   "fees_short": "₹1,500 / ₹750 / ₹500",
+   "specs": [
+    "अपनी OTR ID (या पंजीकृत mobile number / email) और password तैयार रखो — admit card apply.upessc.org पर candidate sign-in के बाद download होता है।",
+    "ज़िला/city सूचना slip admit card नहीं है — प्रवेश सिर्फ printed admit card और valid photo ID से होगा।"
+   ],
+   "steps": [
+    "इस page के button से आधिकारिक UPESSC admit-card page खोलो।",
+    "अपनी OTR ID, mobile number या email और password (या one-time code विकल्प) से sign in करो।",
+    "Admit card पर अपना नाम, विषय, परीक्षा तिथि, shift, reporting time और centre का पता ध्यान से जांचो।",
+    "Download करके साफ़ printout निकालो — परीक्षा वाले दिन तीन passport-size photo और valid photo ID के साथ ले जाओ।"
+   ],
+   "kit": [
+    "Printed admit card के बिना प्रवेश नहीं — phone पर दिखाना नहीं चलेगा।",
+    "परीक्षा से पहले eKYC पूरा कर लो, जैसा आयोग ने उम्मीदवारों से कहा है।"
+   ],
+   "checklist": [
+    "Admit card अभी download करके दो साफ़ printout निकाल लो।",
+    "परीक्षा से पहले eKYC पूरा करो।",
+    "अपनी shift जांचो — सुबह 9:30–11:30 या दोपहर 2:30–4:30 — और card पर दिए reporting time से काफी पहले पहुंचो।",
+    "तीन passport-size photo और photo ID एक रात पहले तैयार रखो।",
+    "परीक्षा के बाद: answer key और फिर result UPESSC portal पर — update इस page पर आएगा।"
+   ],
+   "documents": [
+    "Printed admit card (2 copy)",
+    "तीन passport-size photo",
+    "Valid original photo ID — Aadhaar / Voter ID / PAN / Driving Licence / Passport"
+   ],
+   "dos": [
+    "Admit card पर दिए reporting time से काफी पहले centre पहुंचो।",
+    "Admit card पर छपे निर्देशों का पालन करो।",
+    "Result आने तक admit card और ID संभालकर रखो।"
+   ],
+   "donts": [
+    "ज़िला/city slip को admit card मत समझो — उससे प्रवेश नहीं मिलेगा।",
+    "परीक्षा हॉल में electronic gadget मत ले जाओ।",
+    "अपना OTR password या one-time code किसी को मत बताओ।"
+   ],
+   "extra_faq": [
+    {
+     "q": "UP PGT admit card कब जारी हुआ?",
+     "a": "UPESSC ने प्रवक्ता (PGT) विज्ञापन 06/2026 का admit card 12 दिसंबर 2026 को जारी किया। अपनी OTR ID, mobile number या email से sign in करके apply.upessc.org से download करो।"
+    },
+    {
+     "q": "UP PGT परीक्षा की तिथियां और shift क्या हैं?",
+     "a": "लिखित परीक्षा 15 और 16 दिसंबर 2026 को रोज़ दो shift में है — सुबह 9:30–11:30 और दोपहर 2:30–4:30 — 17 ज़िलों में। तुम्हारी सही तिथि, shift और centre तुम्हारे admit card पर छपा है।"
+    },
+    {
+     "q": "परीक्षा centre पर क्या ले जाना है?",
+     "a": "Printed admit card, तीन passport-size photo और valid photo पहचान पत्र। आयोग ने उम्मीदवारों से परीक्षा से पहले eKYC पूरा करने को भी कहा है।"
+    }
+   ],
+   "hall_docs": [
+    "Printed admit card (2 copy)",
+    "तीन passport-size photo",
+    "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID"
+   ]
+  }
  },
  {
   "advt": "Advt 08/2026",
@@ -43236,8 +43424,8 @@
    "apply_start": "2026-10-24",
    "correction_end": "2026-11-30",
    "correction_start": null,
-   "exam": "23-24 December 2026",
-   "exam_hi": "23-24 दिसंबर 2026",
+   "exam": "23–24 December 2026 · City slip: 12 December 2026 (OUT) · Admit card: from 20 December 2026",
+   "exam_hi": "23–24 दिसंबर 2026 · City slip: 12 दिसंबर 2026 (आ गया) · Admit card: 20 दिसंबर 2026 से",
    "fee_end": "2026-11-28"
   },
   "en": {
@@ -43336,7 +43524,7 @@
     "Fee pay karen (₹1,000; SC/ST ₹500; PwD ₹300) aur form 28 November 2026 tak submit karen.",
     "Written exam ki taiyari karen — 23-24 December 2026."
    ],
-   "tagline": "17,735 Assistant Teacher (TGT) posts in aided secondary schools — apply till 28 November 2026 (extended); fee ₹1,000; written exam 23-24 December 2026."
+   "tagline": "UP TGT exam city slip is OUT since 12 December 2026 (17,735 Assistant Teacher posts, Advt 07/2026) — exam 23–24 December 2026, admit card download from 20 December on the official portal."
   },
   "guide": {
    "en": null,
@@ -43438,7 +43626,7 @@
     "Fee pay karen (₹1,000; SC/ST ₹500; PwD ₹300) aur form 28 November 2026 tak submit karen.",
     "Written exam ki taiyari karen — 23-24 December 2026."
    ],
-   "tagline": "17,735 Assistant Teacher (TGT) posts aided secondary schools me — apply 28 November 2026 tak (extended); fee ₹1,000; written exam 23-24 December 2026."
+   "tagline": "UP TGT exam city slip 12 December 2026 se AA GAYA hai (17,735 Assistant Teacher pad, Advt 07/2026) — exam 23–24 December 2026, admit card 20 December se official portal par download hoga."
   },
   "links": {
    "apply": "https://apply.upessc.org/",
@@ -43452,7 +43640,18 @@
   "posts": 17735,
   "slug": "upessc-tgt-2026",
   "stage": "result-awaited",
-  "model": "upessc-tgt-model-1"
+  "model": "upessc-tgt-model-1",
+  "admit": {
+   "status": "expected",
+   "date": "2026-12-20",
+   "link": "https://apply.upessc.org/city-slip",
+   "chip_en": "City slip out",
+   "chip_hi": "City slip आ गया",
+   "note_en": "The exam city/district slip is OUT since 12 December 2026 — log in on apply.upessc.org (OTR ID, mobile number or email) to see your allotted district for the 23–24 December 2026 exam. The admit card will be available for download from 20 December 2026. The city slip is not the admit card.",
+   "note_hi": "Exam city/district slip 12 December 2026 se AA GAYA hai — apply.upessc.org par login karke (OTR ID, mobile number ya email) 23–24 December 2026 ki pariksha ke liye apna allot hua district dekho. Admit card 20 December 2026 se download hoga. City slip admit card nahi hai.",
+   "hero_en": "City Slip OUT (12 Dec) — Admit Card from 20 Dec",
+   "hero_hi": "City Slip आ गया (12 Dec) — Admit Card 20 Dec से"
+  }
  },
  {
   "advt": "Advt. No. 01/2026",

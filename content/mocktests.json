@@ -6441,6 +6441,59 @@
   "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Director (Forensic Science Service) bharti (Notification No. 38/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein: ye model SIRF Paper-I (General Studies & Mental Ability — 150 sawal, 150 ank, 150 minute; galat jawab par 1/3 negative) ka hai</b>, jo chaaron post codes ke liye common hai. <b>Paper-II isme shaamil NAHI hai</b> — Paper-II post-specific hota hai (Forensic Engineering, Physics, Chemistry, Biology — har subject ke liye alag) aur uske liye alag model lagega. Paper-I ke andar ka subject-bantwara (History 20, Geography 20, Polity 20, Economy 15, Science & Technology 15, Environment & Disaster Management 10, Andhra Pradesh Special 10, Current Affairs 10, Mental Ability 30) model ka apna hai — notification sirf Paper-I ki kul ginati deta hai. Paper-I ke baad qualifying Computer Proficiency Test (CPT) bhi hota hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  },
  {
+  "slug": "appsc-forensic-ad-model-3",
+  "exam_slug": "appsc-assistant-director-forensic-2026",
+  "kind": "model",
+  "title_en": "APPSC Assistant Director (Forensic Science) Paper-I — Model Paper 3 (Sample Test)",
+  "title_hi": "APPSC Assistant Director (Forensic Science) Paper-I — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "APPSC Asst Director (Forensic) Paper-I",
+  "paper_en": "Model paper 3 (sample test) — Paper-I only · General Studies & Mental Ability · 150 questions · 150 marks · 150 minutes · −1/3 per wrong answer",
+  "paper_hi": "Model paper 3 (sample test) — sirf Paper-I · General Studies & Mental Ability · 150 सवाल · 150 अंक · 150 मिनट · −1/3 प्रति गलत उत्तर",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/appsc-forensic-ad-model-3.json",
+  "sections": [
+   [
+    "Indian History",
+    20
+   ],
+   [
+    "Geography",
+    20
+   ],
+   [
+    "Indian Polity & Governance",
+    20
+   ],
+   [
+    "Indian Economy",
+    15
+   ],
+   [
+    "General Science & Technology",
+    15
+   ],
+   [
+    "Environment & Disaster Management",
+    10
+   ],
+   [
+    "Andhra Pradesh Special",
+    10
+   ],
+   [
+    "Current Affairs",
+    10
+   ],
+   [
+    "Mental Ability",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Director (Forensic Science Service) bharti (Notification No. 38/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein: ye model SIRF Paper-I (General Studies & Mental Ability — 150 sawal, 150 ank, 150 minute; galat jawab par 1/3 negative) ka hai</b>, jo chaaron post codes ke liye common hai. <b>Paper-II isme shaamil NAHI hai</b> — Paper-II post-specific hota hai (Forensic Engineering, Physics, Chemistry, Biology — har subject ke liye alag) aur uske liye alag model lagega. Paper-I ke andar ka subject-bantwara (History 20, Geography 20, Polity 20, Economy 15, Science & Technology 15, Environment & Disaster Management 10, Andhra Pradesh Special 10, Current Affairs 10, Mental Ability 30) model ka apna hai — notification sirf Paper-I ki kul ginati deta hai. Paper-I ke baad qualifying Computer Proficiency Test (CPT) bhi hota hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne APPSC Assistant Director (Forensic Science Service) bharti (Notification No. 38/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein: ye model SIRF Paper-I (General Studies & Mental Ability — 150 sawal, 150 ank, 150 minute; galat jawab par 1/3 negative) ka hai</b>, jo chaaron post codes ke liye common hai. <b>Paper-II isme shaamil NAHI hai</b> — Paper-II post-specific hota hai (Forensic Engineering, Physics, Chemistry, Biology — har subject ke liye alag) aur uske liye alag model lagega. Paper-I ke andar ka subject-bantwara (History 20, Geography 20, Polity 20, Economy 15, Science & Technology 15, Environment & Disaster Management 10, Andhra Pradesh Special 10, Current Affairs 10, Mental Ability 30) model ka apna hai — notification sirf Paper-I ki kul ginati deta hai. Paper-I ke baad qualifying Computer Proficiency Test (CPT) bhi hota hai — uske liye MCQ paper lagu nahi. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
   "slug": "assam-rifles-tradesman-model-2",
   "exam_slug": "assam-rifles-technical-tradesman-rally",
   "kind": "model",
@@ -6472,6 +6525,39 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain.",
   "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain."
+ },
+ {
+  "slug": "assam-rifles-tradesman-model-3",
+  "exam_slug": "assam-rifles-technical-tradesman-rally",
+  "kind": "model",
+  "title_en": "Assam Rifles Technical & Tradesman Rally — Model Paper 3 (Sample Test)",
+  "title_hi": "Assam Rifles Technical & Tradesman Rally — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "Assam Rifles Tradesman Rally",
+  "paper_en": "Model paper 3 (sample test) on the current-notification CBT pattern · English Language 25 · Reasoning Ability 25 · Quantitative Aptitude 25 · General Awareness 25 · 100 questions · 120 minutes · No negative marking",
+  "paper_hi": "Current notification ke CBT pattern par bana model paper 3 (sample test) · English Language 25 · Reasoning Ability 25 · Quantitative Aptitude 25 · General Awareness 25 · 100 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/assam-rifles-tradesman-model-3.json",
+  "sections": [
+   [
+    "English Language",
+    25
+   ],
+   [
+    "Reasoning Ability",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Assam Rifles Technical & Tradesman Rally (Memo No. I.12016/A Branch (Rect Cell)/2026/1892) ke <b>official CBT pattern</b> (English 25, Reasoning 25, Quantitative Aptitude 25, General Awareness 25; kul 100 sawal, 100 ank, 120 minute) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Imaandaari se khaas note — negative marking par sources me matbhed tha:</b> kuch purani summary tables −0.25 dikhati hain, jabki current-notification (Memo 1892) ko cover karne wale detailed sources <b>koi negative marking nahi</b> kehte hain — isiliye ye model <b>no-negative (neg 0)</b> par bana hai; admit card ki instructions hi final hongi. <b>Dhyaan dein:</b> CBT saare trades ke liye common general paper hai; trade-wise skill test alag se qualifying hota hai — is model me trade-specific sawal NAHI hain."
  },
  {
   "slug": "nlc-paramedical-nurse-model-1",
@@ -6618,6 +6704,43 @@
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/01/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) post ke CBT ke liye hai</b> — is bharti ka yahi ekmatra objective written test hai. Baaki posts (GM se Deputy Manager) ka selection scrutiny + interview se hai aur Assistant Manager (Technical) ka GATE score + interview se — un par ye paper lagu NAHI hota."
  },
  {
+  "slug": "nsic-am-fa-model-3",
+  "exam_slug": "nsic-hr-01-2026",
+  "kind": "model",
+  "title_en": "NSIC Assistant Manager (F&A) — Model Paper 3 (Sample Test)",
+  "title_hi": "NSIC Assistant Manager (F&A) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "NSIC Assistant Manager (F&A)",
+  "paper_en": "Model paper 3 (sample test) on the official Assistant Manager (F&A) CBT pattern · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 questions · 90 minutes · −0.25",
+  "paper_hi": "Official Assistant Manager (F&A) CBT pattern par bana model paper 3 (sample test) · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 सवाल · 90 मिनट · −0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/nsic-am-fa-model-3.json",
+  "sections": [
+   [
+    "Quantitative Aptitude",
+    10
+   ],
+   [
+    "Reasoning Ability",
+    10
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "General Awareness",
+    10
+   ],
+   [
+    "Finance & Accounts (Core)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/01/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) post ke CBT ke liye hai</b> — is bharti ka yahi ekmatra objective written test hai. Baaki posts (GM se Deputy Manager) ka selection scrutiny + interview se hai aur Assistant Manager (Technical) ka GATE score + interview se — un par ye paper lagu NAHI hota.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/01/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) post ke CBT ke liye hai</b> — is bharti ka yahi ekmatra objective written test hai. Baaki posts (GM se Deputy Manager) ka selection scrutiny + interview se hai aur Assistant Manager (Technical) ka GATE score + interview se — un par ye paper lagu NAHI hota."
+ },
+ {
   "slug": "nsic-hr02-am-fa-model-2",
   "exam_slug": "nsic-hr-02-2026",
   "kind": "model",
@@ -6652,6 +6775,43 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/02/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) (E-0) post ke CBT ke liye hai.</b> Baaki posts (CGM se Deputy Manager) scrutiny + interview se aur Assistant Manager (Technical) GATE + interview se bhare jayenge — un par ye paper lagu NAHI hota. Pattern HR/01/2026 jaisa hi hai, lekin is paper ke saare sawal usse alag hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/02/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) (E-0) post ke CBT ke liye hai.</b> Baaki posts (CGM se Deputy Manager) scrutiny + interview se aur Assistant Manager (Technical) GATE + interview se bhare jayenge — un par ye paper lagu NAHI hota. Pattern HR/01/2026 jaisa hi hai, lekin is paper ke saare sawal usse alag hain."
+ },
+ {
+  "slug": "nsic-hr02-am-fa-model-3",
+  "exam_slug": "nsic-hr-02-2026",
+  "kind": "model",
+  "title_en": "NSIC Assistant Manager (F&A) [HR/02/2026] — Model Paper 3 (Sample Test)",
+  "title_hi": "NSIC Assistant Manager (F&A) [HR/02/2026] — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "NSIC Assistant Manager (F&A) — HR/02",
+  "paper_en": "Model paper 3 (sample test) on the official Assistant Manager (F&A) CBT pattern · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 questions · 90 minutes · −0.25",
+  "paper_hi": "Official Assistant Manager (F&A) CBT pattern par bana model paper 3 (sample test) · Quantitative Aptitude 10 · Reasoning Ability 10 · General English 10 · General Awareness 10 · Finance & Accounts (Core) 60 · 100 सवाल · 90 मिनट · −0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/nsic-hr02-am-fa-model-3.json",
+  "sections": [
+   [
+    "Quantitative Aptitude",
+    10
+   ],
+   [
+    "Reasoning Ability",
+    10
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "General Awareness",
+    10
+   ],
+   [
+    "Finance & Accounts (Core)",
+    60
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/02/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) (E-0) post ke CBT ke liye hai.</b> Baaki posts (CGM se Deputy Manager) scrutiny + interview se aur Assistant Manager (Technical) GATE + interview se bhare jayenge — un par ye paper lagu NAHI hota. Pattern HR/01/2026 jaisa hi hai, lekin is paper ke saare sawal usse alag hain.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSIC (Advt. No. NSIC/HR/02/2026) ke Assistant Manager (F&A) <b>official CBT pattern</b> (Quant 10, Reasoning 10, English 10, General Awareness 10, Finance & Accounts Core 60; kul 100 sawal, 100 ank, 90 minute; galat jawab par −0.25; qualifying 40 General/OBC, 35 SC/ST/PwBD; CBT 70% + interview 30%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Manager (F&A) (E-0) post ke CBT ke liye hai.</b> Baaki posts (CGM se Deputy Manager) scrutiny + interview se aur Assistant Manager (Technical) GATE + interview se bhare jayenge — un par ye paper lagu NAHI hota. Pattern HR/01/2026 jaisa hi hai, lekin is paper ke saare sawal usse alag hain."
  },
  {

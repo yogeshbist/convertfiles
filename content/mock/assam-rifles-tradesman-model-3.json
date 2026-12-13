@@ -1,0 +1,1302 @@
+[
+  {
+    "src": 1,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "q": "Choose the word closest in meaning to 'CANDID'.",
+    "options": [
+      "Frank",
+      "Secretive",
+      "Rude",
+      "Proud"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 2,
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "q": "Choose the word opposite in meaning to 'TEMPORARY'.",
+    "options": [
+      "Brief",
+      "Permanent",
+      "Seasonal",
+      "Sudden"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 3,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: He divided the sweets ___ the two children.",
+    "options": [
+      "among",
+      "into",
+      "between",
+      "beside"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 4,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: If I ___ rich, I would travel around the world.",
+    "options": [
+      "was",
+      "am",
+      "will be",
+      "were"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 5,
+    "subject": "English Language",
+    "topic": "Idioms",
+    "q": "The idiom 'a blessing in disguise' means:",
+    "options": [
+      "A good thing that seemed bad at first",
+      "A gift wrapped in paper",
+      "A prayer said in secret",
+      "A sudden misfortune"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 6,
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "q": "One word for 'a person who draws maps':",
+    "options": [
+      "Calligrapher",
+      "Cartographer",
+      "Biographer",
+      "Photographer"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 7,
+    "subject": "English Language",
+    "topic": "Spelling",
+    "q": "Which spelling of the word meaning lodging is correct?",
+    "options": [
+      "Accomodation",
+      "Acommodation",
+      "Accommodation",
+      "Accomodasion"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 8,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: He is proud ___ his son.",
+    "options": [
+      "with",
+      "for",
+      "by",
+      "of"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 9,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "q": "Choose the word closest in meaning to 'DILIGENT'.",
+    "options": [
+      "Hardworking",
+      "Careless",
+      "Lazy",
+      "Forgetful"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 10,
+    "subject": "English Language",
+    "topic": "Sentence Correction",
+    "q": "Which sentence about coffee is grammatically correct?",
+    "options": [
+      "She do not like coffee.",
+      "She does not like coffee.",
+      "She does not likes coffee.",
+      "She not like coffee."
+    ],
+    "correct": 2
+  },
+  {
+    "src": 11,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: The scissors ___ on the table.",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "has"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 12,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "q": "Choose the word closest in meaning to 'OBSTINATE'.",
+    "options": [
+      "Flexible",
+      "Gentle",
+      "Cheerful",
+      "Stubborn"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 13,
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "q": "Choose the word opposite in meaning to 'NARROW'.",
+    "options": [
+      "Wide",
+      "Thin",
+      "Short",
+      "Weak"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 14,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: He ran fast lest he ___ miss the train.",
+    "options": [
+      "would",
+      "should",
+      "shall",
+      "may"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 15,
+    "subject": "English Language",
+    "topic": "Idioms",
+    "q": "The idiom 'to spill the beans' means:",
+    "options": [
+      "To waste food",
+      "To start a quarrel",
+      "To reveal a secret",
+      "To work very hard"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 16,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "q": "Choose the word closest in meaning to 'ACCURATE'.",
+    "options": [
+      "Rough",
+      "Doubtful",
+      "Ordinary",
+      "Exact"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 17,
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "q": "Choose the word opposite in meaning to 'CREATE'.",
+    "options": [
+      "Destroy",
+      "Build",
+      "Invent",
+      "Produce"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 18,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: The letter ___ yesterday.",
+    "options": [
+      "writes",
+      "was written",
+      "is write",
+      "has write"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 19,
+    "subject": "English Language",
+    "topic": "Vocabulary",
+    "q": "Choose the word closest in meaning to 'ABANDON'.",
+    "options": [
+      "Keep",
+      "Follow",
+      "Leave",
+      "Protect"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 20,
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "q": "One word for 'the study of earthquakes':",
+    "options": [
+      "Geology",
+      "Meteorology",
+      "Astronomy",
+      "Seismology"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 21,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: You can depend ___ me.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "with"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 22,
+    "subject": "English Language",
+    "topic": "Grammar",
+    "q": "Fill in the blank: He is married ___ a doctor.",
+    "options": [
+      "with",
+      "to",
+      "by",
+      "from"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 23,
+    "subject": "English Language",
+    "topic": "Vocabulary",
+    "q": "Choose the word closest in meaning to 'TIMID'.",
+    "options": [
+      "Bold",
+      "Loud",
+      "Shy",
+      "Proud"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 24,
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "q": "Choose the word opposite in meaning to 'VISIBLE'.",
+    "options": [
+      "Clear",
+      "Bright",
+      "Open",
+      "Invisible"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 25,
+    "subject": "English Language",
+    "topic": "Idioms",
+    "q": "The idiom 'under the weather' means:",
+    "options": [
+      "Feeling ill",
+      "Standing in the rain",
+      "Feeling very happy",
+      "Working outdoors"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 26,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "q": "What comes next in the series: 6, 11, 21, 36, 56, ?",
+    "options": [
+      "71",
+      "81",
+      "76",
+      "86"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 27,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "q": "If BOOK is coded as YLLP by replacing each letter with its reverse-alphabet letter (A<->Z, B<->Y, and so on), how will READ be coded?",
+    "options": [
+      "IVWZ",
+      "JVZW",
+      "IVZW",
+      "IUVW"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 28,
+    "subject": "Reasoning Ability",
+    "topic": "Direction Sense",
+    "q": "A man walks 9 km towards South, then turns right and walks 12 km. How far is he from the starting point?",
+    "options": [
+      "21 km",
+      "12 km",
+      "18 km",
+      "15 km"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 29,
+    "subject": "Reasoning Ability",
+    "topic": "Blood Relations",
+    "q": "M is the brother of N. N is the daughter of O. O is the wife of P. How is M related to P?",
+    "options": [
+      "Son",
+      "Brother",
+      "Nephew",
+      "Father"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 30,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "q": "What comes next in the series: 11, 13, 17, 19, 23, ?",
+    "options": [
+      "25",
+      "29",
+      "27",
+      "31"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 31,
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism",
+    "q": "Statements: All roses are flowers. Some flowers are red. Conclusions: I. Some roses are red. II. Some flowers are roses. Which conclusion(s) follow?",
+    "options": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 32,
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "q": "Among 121, 144, 169 and 180, which number is different from the others?",
+    "options": [
+      "121",
+      "144",
+      "169",
+      "180"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 33,
+    "subject": "Reasoning Ability",
+    "topic": "Calendar",
+    "q": "On which day of the week was 29 February 2024?",
+    "options": [
+      "Thursday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 34,
+    "subject": "Reasoning Ability",
+    "topic": "Ranking",
+    "q": "In a row of 52 students, Kavita is 17th from the left end. What is her position from the right end?",
+    "options": [
+      "35th",
+      "36th",
+      "37th",
+      "34th"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 35,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "q": "If TIGER is coded as SHFDQ (each letter moved one step backward), how will LION be coded?",
+    "options": [
+      "MJPO",
+      "KHON",
+      "KHNM",
+      "JGLM"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 36,
+    "subject": "Reasoning Ability",
+    "topic": "Mathematical Operations",
+    "q": "If A means +, B means -, C means x and D means /, what is the value of 20 D 5 A 3 C 2?",
+    "options": [
+      "16",
+      "12",
+      "8",
+      "10"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 37,
+    "subject": "Reasoning Ability",
+    "topic": "Direction Sense",
+    "q": "A girl walks 7 km towards West, then turns left and walks 5 km. In which direction is she from the starting point?",
+    "options": [
+      "South-West",
+      "North-West",
+      "South-East",
+      "North-East"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 38,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "q": "What comes next in the series: 1, 2, 6, 24, 120, ?",
+    "options": [
+      "240",
+      "720",
+      "360",
+      "600"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 39,
+    "subject": "Reasoning Ability",
+    "topic": "Blood Relations",
+    "q": "Pointing to a woman, a man says, 'Her mother is the only daughter of my mother.' How is the woman related to the man?",
+    "options": [
+      "His sister",
+      "His daughter",
+      "His niece",
+      "His cousin"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 40,
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "q": "Iron, copper and aluminium are metals. Which of these does not belong to that group?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Aluminium",
+      "Plastic"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 41,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "q": "Add the alphabet positions of the letters in the word WORD (A=1, B=2, C=3, and so on). What is the total?",
+    "options": [
+      "60",
+      "58",
+      "62",
+      "64"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 42,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "q": "What comes next in the series: 81, 27, 9, 3, ?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "6"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 43,
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism",
+    "q": "Statements: All apples are fruits. No fruit is a vegetable. Conclusions: I. No apple is a vegetable. II. Some fruits are apples. Which conclusion(s) follow?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 44,
+    "subject": "Reasoning Ability",
+    "topic": "Direction Sense",
+    "q": "A man walks 12 km towards North, then turns right and walks 5 km. How far is he from the starting point?",
+    "options": [
+      "17 km",
+      "7 km",
+      "15 km",
+      "13 km"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 45,
+    "subject": "Reasoning Ability",
+    "topic": "Calendar",
+    "q": "On which day of the week was 15 August 2025?",
+    "options": [
+      "Friday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 46,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "q": "What comes next in the series: 2, 3, 6, 11, 18, 27, ?",
+    "options": [
+      "36",
+      "38",
+      "37",
+      "40"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 47,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "q": "If HELP is coded as JGNR (each letter moved two steps forward), how will BOOK be coded?",
+    "options": [
+      "DQQL",
+      "CPPM",
+      "DQQM",
+      "DPPM"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 48,
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "q": "Chair, table and bed are furniture. Which of these does not belong to that group?",
+    "options": [
+      "Chair",
+      "Table",
+      "Bed",
+      "Window"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 49,
+    "subject": "Reasoning Ability",
+    "topic": "Mathematical Operations",
+    "q": "If * means + and # means x, what is the value of 8 # 3 * 6?",
+    "options": [
+      "30",
+      "17",
+      "42",
+      "26"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 50,
+    "subject": "Reasoning Ability",
+    "topic": "Ranking",
+    "q": "In a class of 55 students, Rohan is 21st from the top. How many students are below him?",
+    "options": [
+      "33",
+      "34",
+      "35",
+      "21"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 51,
+    "subject": "Quantitative Aptitude",
+    "topic": "HCF & LCM",
+    "q": "What is the LCM of 9 and 15?",
+    "options": [
+      "30",
+      "60",
+      "45",
+      "135"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 52,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "q": "What is the average of 14, 18, 22, 26 and 30?",
+    "options": [
+      "20",
+      "24",
+      "26",
+      "22"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 53,
+    "subject": "Quantitative Aptitude",
+    "topic": "Time & Work",
+    "q": "A can do a work in 20 days and B can do it in 30 days. Working together, in how many days will they finish it?",
+    "options": [
+      "12 days",
+      "10 days",
+      "15 days",
+      "25 days"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 54,
+    "subject": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "q": "What is 18% of 650?",
+    "options": [
+      "108",
+      "117",
+      "125",
+      "130"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 55,
+    "subject": "Quantitative Aptitude",
+    "topic": "Mensuration",
+    "q": "What is the perimeter of a rectangle with length 18 m and breadth 11 m?",
+    "options": [
+      "29 m",
+      "64 m",
+      "58 m",
+      "198 m"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 56,
+    "subject": "Quantitative Aptitude",
+    "topic": "Discount",
+    "q": "The marked price of an article is Rs. 1500. After a discount of 12%, what is the selling price?",
+    "options": [
+      "Rs. 1280",
+      "Rs. 1350",
+      "Rs. 1380",
+      "Rs. 1320"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 57,
+    "subject": "Quantitative Aptitude",
+    "topic": "Simple Interest",
+    "q": "Find the simple interest on Rs. 20000 at 7% per annum for 3 years.",
+    "options": [
+      "Rs. 4200",
+      "Rs. 1400",
+      "Rs. 3600",
+      "Rs. 4800"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 58,
+    "subject": "Quantitative Aptitude",
+    "topic": "Time, Speed & Distance",
+    "q": "A bus covers 275 km in 5 hours. What is its average speed?",
+    "options": [
+      "50 km/h",
+      "55 km/h",
+      "60 km/h",
+      "65 km/h"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 59,
+    "subject": "Quantitative Aptitude",
+    "topic": "Trains",
+    "q": "A train 250 m long runs at 25 m/s. In how much time will it pass a pole?",
+    "options": [
+      "8 seconds",
+      "12 seconds",
+      "10 seconds",
+      "15 seconds"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 60,
+    "subject": "Quantitative Aptitude",
+    "topic": "HCF & LCM",
+    "q": "What is the HCF of 72 and 96?",
+    "options": [
+      "12",
+      "18",
+      "36",
+      "24"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 61,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit & Loss",
+    "q": "A shopkeeper buys an item for Rs. 800 and sells it at a profit of 15%. What is the selling price?",
+    "options": [
+      "Rs. 920",
+      "Rs. 880",
+      "Rs. 900",
+      "Rs. 960"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 62,
+    "subject": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "q": "A mother is 4 times as old as her daughter. If the daughter is 11 years old, what will the mother's age be after 7 years?",
+    "options": [
+      "44 years",
+      "51 years",
+      "48 years",
+      "55 years"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 63,
+    "subject": "Quantitative Aptitude",
+    "topic": "Mensuration",
+    "q": "What is the area of a triangle with base 14 cm and height 9 cm?",
+    "options": [
+      "126 sq cm",
+      "46 sq cm",
+      "63 sq cm",
+      "72 sq cm"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 64,
+    "subject": "Quantitative Aptitude",
+    "topic": "Simplification",
+    "q": "What is the value of 45 x 12 - 80?",
+    "options": [
+      "440",
+      "480",
+      "520",
+      "460"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 65,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "q": "What is the average of 33, 47, 29 and 51?",
+    "options": [
+      "40",
+      "38",
+      "42",
+      "44"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 66,
+    "subject": "Quantitative Aptitude",
+    "topic": "Pipes & Cisterns",
+    "q": "Pipe A can fill a tank in 10 hours and Pipe B can fill it in 15 hours. Working together, in how many hours will they fill the tank?",
+    "options": [
+      "5 hours",
+      "6 hours",
+      "7 hours",
+      "8 hours"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 67,
+    "subject": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "q": "45 is what percent of 180?",
+    "options": [
+      "20%",
+      "30%",
+      "25%",
+      "35%"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 68,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit & Loss",
+    "q": "An article is sold for Rs. 1840 at a profit of 15%. What was its cost price?",
+    "options": [
+      "Rs. 1500",
+      "Rs. 1700",
+      "Rs. 1564",
+      "Rs. 1600"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 69,
+    "subject": "Quantitative Aptitude",
+    "topic": "Mensuration",
+    "q": "What is the area of a square whose side is 19 cm?",
+    "options": [
+      "361 sq cm",
+      "76 sq cm",
+      "324 sq cm",
+      "400 sq cm"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 70,
+    "subject": "Quantitative Aptitude",
+    "topic": "Discount",
+    "q": "The marked price of an article is Rs. 2000. After a discount of 30%, what is the selling price?",
+    "options": [
+      "Rs. 1200",
+      "Rs. 1400",
+      "Rs. 1500",
+      "Rs. 1700"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 71,
+    "subject": "Quantitative Aptitude",
+    "topic": "Simple Interest",
+    "q": "The simple interest on a sum at 6% per annum for 3 years is Rs. 1800. What is the sum?",
+    "options": [
+      "Rs. 9000",
+      "Rs. 10800",
+      "Rs. 10000",
+      "Rs. 12000"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 72,
+    "subject": "Quantitative Aptitude",
+    "topic": "Time, Speed & Distance",
+    "q": "A cyclist rides at 48 km/h for 2.5 hours. How much distance does he cover?",
+    "options": [
+      "96 km",
+      "110 km",
+      "144 km",
+      "120 km"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 73,
+    "subject": "Quantitative Aptitude",
+    "topic": "Trains",
+    "q": "A speed of 72 km/h is equal to:",
+    "options": [
+      "20 m/s",
+      "18 m/s",
+      "25 m/s",
+      "30 m/s"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 74,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit & Loss",
+    "q": "An article bought for Rs. 1600 is sold for Rs. 1360. What is the loss percent?",
+    "options": [
+      "10%",
+      "15%",
+      "12%",
+      "20%"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 75,
+    "subject": "Quantitative Aptitude",
+    "topic": "Ratio & Proportion",
+    "q": "The ages of A and B are in the ratio 3:5 and their sum is 64 years. What is B's age?",
+    "options": [
+      "24 years",
+      "32 years",
+      "40 years",
+      "48 years"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 76,
+    "subject": "General Awareness",
+    "topic": "Indian Geography",
+    "q": "Which is the capital of Meghalaya?",
+    "options": [
+      "Imphal",
+      "Aizawl",
+      "Kohima",
+      "Shillong"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 77,
+    "subject": "General Awareness",
+    "topic": "Indian Polity",
+    "q": "Which article of the Indian Constitution protects the right to life and personal liberty?",
+    "options": [
+      "Article 21",
+      "Article 19",
+      "Article 32",
+      "Article 14"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 78,
+    "subject": "General Awareness",
+    "topic": "History",
+    "q": "The Battle of Plassey was fought in which year?",
+    "options": [
+      "1764",
+      "1757",
+      "1772",
+      "1782"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 79,
+    "subject": "General Awareness",
+    "topic": "Science",
+    "q": "What is the chemical symbol of gold?",
+    "options": [
+      "Ag",
+      "Gd",
+      "Au",
+      "Go"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 80,
+    "subject": "General Awareness",
+    "topic": "Economy",
+    "q": "In which year was the Reserve Bank of India established?",
+    "options": [
+      "1947",
+      "1950",
+      "1930",
+      "1935"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 81,
+    "subject": "General Awareness",
+    "topic": "Sports",
+    "q": "How many players of a volleyball team are on the court at one time?",
+    "options": [
+      "Six",
+      "Five",
+      "Seven",
+      "Eleven"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 82,
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "q": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 83,
+    "subject": "General Awareness",
+    "topic": "Indian Polity",
+    "q": "What is the term of a member of the Rajya Sabha?",
+    "options": [
+      "4 years",
+      "5 years",
+      "6 years",
+      "7 years"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 84,
+    "subject": "General Awareness",
+    "topic": "Science",
+    "q": "Which part of the cell is known as its powerhouse?",
+    "options": [
+      "Nucleus",
+      "Ribosome",
+      "Golgi body",
+      "Mitochondria"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 85,
+    "subject": "General Awareness",
+    "topic": "History",
+    "q": "The Dandi March was undertaken in which year?",
+    "options": [
+      "1930",
+      "1920",
+      "1935",
+      "1942"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 86,
+    "subject": "General Awareness",
+    "topic": "Indian Geography",
+    "q": "Through how many Indian states does the Tropic of Cancer pass?",
+    "options": [
+      "Six",
+      "Eight",
+      "Seven",
+      "Nine"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 87,
+    "subject": "General Awareness",
+    "topic": "Economy",
+    "q": "In which year was NITI Aayog formed?",
+    "options": [
+      "2014",
+      "2016",
+      "2015",
+      "2017"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 88,
+    "subject": "General Awareness",
+    "topic": "Science",
+    "q": "Deficiency of vitamin C causes which disease?",
+    "options": [
+      "Rickets",
+      "Beriberi",
+      "Night blindness",
+      "Scurvy"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 89,
+    "subject": "General Awareness",
+    "topic": "Indian Polity",
+    "q": "Fundamental Duties are mentioned in which article of the Indian Constitution?",
+    "options": [
+      "Article 51A",
+      "Article 51",
+      "Article 52",
+      "Article 50"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 90,
+    "subject": "General Awareness",
+    "topic": "Awards",
+    "q": "Which is India's highest military gallantry award?",
+    "options": [
+      "Ashoka Chakra",
+      "Param Vir Chakra",
+      "Maha Vir Chakra",
+      "Kirti Chakra"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 91,
+    "subject": "General Awareness",
+    "topic": "Indian Geography",
+    "q": "Kaziranga National Park is famous for which animal?",
+    "options": [
+      "Asiatic lion",
+      "Snow leopard",
+      "One-horned rhinoceros",
+      "Red panda"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 92,
+    "subject": "General Awareness",
+    "topic": "History",
+    "q": "Who was the first Indian to travel into space?",
+    "options": [
+      "Kalpana Chawla",
+      "Sunita Williams",
+      "Vikram Sarabhai",
+      "Rakesh Sharma"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 93,
+    "subject": "General Awareness",
+    "topic": "Science",
+    "q": "Which is the star nearest to the Earth?",
+    "options": [
+      "The Sun",
+      "Proxima Centauri",
+      "Sirius",
+      "Alpha Centauri"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 94,
+    "subject": "General Awareness",
+    "topic": "Indian Polity",
+    "q": "Who administers the oath of office to the President of India?",
+    "options": [
+      "The Prime Minister",
+      "The Chief Justice of India",
+      "The Vice-President",
+      "The Speaker of the Lok Sabha"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 95,
+    "subject": "General Awareness",
+    "topic": "Economy",
+    "q": "What is the currency of Japan?",
+    "options": [
+      "Won",
+      "Yuan",
+      "Yen",
+      "Ringgit"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 96,
+    "subject": "General Awareness",
+    "topic": "Defence",
+    "q": "Where is the headquarters of the Assam Rifles located?",
+    "options": [
+      "Guwahati",
+      "Imphal",
+      "Kohima",
+      "Shillong"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 97,
+    "subject": "General Awareness",
+    "topic": "Indian Geography",
+    "q": "Majuli, one of the world's largest river islands, lies in which river?",
+    "options": [
+      "Brahmaputra",
+      "Ganga",
+      "Godavari",
+      "Mahanadi"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 98,
+    "subject": "General Awareness",
+    "topic": "Indian Polity",
+    "q": "What is the minimum voting age in India?",
+    "options": [
+      "16 years",
+      "18 years",
+      "21 years",
+      "25 years"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 99,
+    "subject": "General Awareness",
+    "topic": "Science",
+    "q": "What is the SI unit of force?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 100,
+    "subject": "General Awareness",
+    "topic": "History",
+    "q": "Which Mauryan emperor embraced Buddhism after the Kalinga war?",
+    "options": [
+      "Bindusara",
+      "Chandragupta Maurya",
+      "Harshavardhana",
+      "Ashoka"
+    ],
+    "correct": 4
+  }
+]

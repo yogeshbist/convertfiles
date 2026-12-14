@@ -4745,11 +4745,12 @@
  },
  {
   "admit": {
-   "chip_en": "From 14 Dec",
-   "chip_hi": "14 दिस से",
-   "date": "2026-12-14",
-   "note_en": "Hall ticket download from 14 Dec 2026 (official schedule)",
-   "note_hi": "Hall ticket download 14 Dec 2026 से (आधिकारिक schedule)",
+   "chip_en": "Hall ticket TBA",
+   "chip_hi": "Hall ticket date baaki",
+   "date": null,
+   "link": "https://tet2dsc.apcfss.in/",
+   "note_en": "The hall ticket is NOT out yet — the department's web note of 5 December 2026 rescheduled the CBT to start on 26 December 2026 (instead of 20 December) and said the detailed schedule and hall-ticket date will be announced later. The mock test is live on tet2dsc.apcfss.in since 5 December 2026.",
+   "note_hi": "Hall ticket ABHI NAHI aaya hai — vibhag ke 5 December 2026 ke web note ke mutabiq CBT ab 20 December ke bajaye 26 December 2026 se hoga, aur detailed schedule va hall-ticket date baad me ghoshit hogi. Mock test tet2dsc.apcfss.in par 5 December 2026 se live hai.",
    "status": "expected"
   },
   "advt": "Notifications 01, 02 & 03/DSC-TRC-1/2026",
@@ -4760,8 +4761,8 @@
    "apply_start": "2026-11-11",
    "correction_end": null,
    "correction_start": null,
-   "exam": "20 December 2026 - 13 January 2027 (CBT window)",
-   "exam_hi": "20 December 2026 - 13 January 2027 (CBT window)",
+   "exam": "CBT rescheduled: from 26 December 2026 onwards (post-wise sessions; detailed schedule to be announced) · Mock test live since 5 December 2026 · Hall ticket: date to be announced",
+   "exam_hi": "CBT revised: 26 December 2026 se (post-wise sessions; detailed schedule baad me ghoshit hoga) · Mock test 5 December 2026 se live · Hall ticket: date baad me ghoshit hogi",
    "fee_end": "2026-11-30"
   },
   "en": {
@@ -4800,7 +4801,7 @@
     "Posts (tentative): Regular schools 2,111 — School Assistant 906 and SGT 1,205; Special Education 350 — School Assistant (Special Education) 150 and SGT (Special Education) 200; Societies and other managements 260 — TGT 113, PGT 81, PET 34, Principal 30, Physical Director 2.",
     "Age 18–44 years as on 1 July 2026. Relaxation: SC/ST/BC/EWS up to 49 years, PwBD up to 54 years.",
     "Qualification is post-wise under G.O.Ms.No.52 and G.O.Ms.No.50 dated 4 November 2026 — Degree/PG with B.Ed or D.El.Ed as the post requires. APTET/CTET qualification is compulsory for SGT, School Assistant (non-language) and TGT posts as applicable, and RCI registration is compulsory for Special Education posts.",
-    "Selection: a Computer Based Test (APTRT-2026) between 20 December 2026 and 13 January 2027. For School Assistant, SGT and TGT, merit is 80% CBT + 20% APTET/CTET weightage; Principal, PGT, Physical Director and PET are decided 100% on the CBT. Document verification follows.",
+    "Selection: a Computer Based Test (APTRT-2026) from 26 December 2026 onwards (rescheduled by the department's 5 December 2026 web note; detailed schedule to be announced). For School Assistant, SGT and TGT, merit is 80% CBT + 20% APTET/CTET weightage; Principal, PGT, Physical Director and PET are decided 100% on the CBT. Document verification follows.",
     "Pay is as per the Andhra Pradesh state rules for the respective teacher post; the notification does not print a separate pay figure in its summary."
    ],
    "extra_faq": [
@@ -4811,6 +4812,10 @@
     {
      "a": "For SGT, School Assistant (non-language) and TGT posts, APTET/CTET qualification is required as per the notification, and 20% weightage in merit comes from the TET score for SA/SGT/TGT. Principal, PGT, PET and Physical Director merit is 100% on the CBT.",
      "q": "Is APTET or CTET compulsory for AP DSC?"
+    },
+    {
+     "q": "When will the AP DSC hall ticket come?",
+     "a": "Not on 14 December — that was the old schedule. The department's web note of 5 December 2026 moved the CBT start from 20 December to 26 December 2026 and said the detailed schedule and hall-ticket date will be announced later on tet2dsc.apcfss.in. The mock test is live there since 5 December 2026."
     }
    ],
    "fees": [
@@ -4853,9 +4858,9 @@
     "Register on the portal and fill the application for each post you are eligible for.",
     "Upload photo, signature and certificates.",
     "Pay ₹1,000 per post online — applications and fee both close on 30 November 2026.",
-    "Submit and save the application copy for the CBT (20 December 2026 – 13 January 2027)."
+    "Submit and save the application copy for the CBT (from 26 December 2026; hall-ticket date to be announced on tet2dsc.apcfss.in)."
    ],
-   "tagline": "2,721 teacher posts — School Assistant, SGT, TGT, PGT, PET and Principal — applications and fee from 11 to 30 November 2026."
+   "tagline": "AP DSC CBT rescheduled to start 26 December 2026 for 2,721 teacher posts — School Assistant, SGT, TGT, PGT, PET and Principal. The hall-ticket date is yet to be announced; the mock test is live on the official portal."
   },
   "guide": {
    "en": null,
@@ -4897,7 +4902,7 @@
     "Pad (tentative): Regular schools 2,111 — School Assistant 906 aur SGT 1,205; Special Education 350 — School Assistant (Special Education) 150 aur SGT (Special Education) 200; Societies aur anya managements 260 — TGT 113, PGT 81, PET 34, Principal 30, Physical Director 2.",
     "Aayu 1 July 2026 ko 18–44 saal. Chhoot: SC/ST/BC/EWS ke liye 49 saal tak, PwBD ke liye 54 saal tak.",
     "Yogyata G.O.Ms.No.52 aur G.O.Ms.No.50 (4 November 2026) ke tahat post ke hisaab se hai — post ki mang ke anusar Degree/PG ke saath B.Ed ya D.El.Ed. SGT, School Assistant (non-language) aur TGT padon ke liye APTET/CTET yogyata lagu hisaab se anivarya hai, aur Special Education padon ke liye RCI registration anivarya hai.",
-    "Chayan: 20 December 2026 se 13 January 2027 ke beech Computer Based Test (APTRT-2026). School Assistant, SGT aur TGT ke liye merit 80% CBT + 20% APTET/CTET weightage se banti hai; Principal, PGT, Physical Director aur PET ka faisla 100% CBT par hota hai. Uske baad document verification hota hai.",
+    "Chayan: 26 December 2026 se Computer Based Test (APTRT-2026) (vibhag ke 5 December 2026 web note se revised; detailed schedule baad me ghoshit hoga). School Assistant, SGT aur TGT ke liye merit 80% CBT + 20% APTET/CTET weightage se banti hai; Principal, PGT, Physical Director aur PET ka faisla 100% CBT par hota hai. Uske baad document verification hota hai.",
     "Vetan sambandhit shikshak pad ke Andhra Pradesh rajya niyamo ke anusar hai; notification ke summary me alag vetan ank nahi diya gaya hai."
    ],
    "extra_faq": [
@@ -4908,6 +4913,10 @@
     {
      "a": "SGT, School Assistant (non-language) aur TGT padon ke liye notification ke anusar APTET/CTET yogyata zaroori hai, aur SA/SGT/TGT ki merit me TET score ka 20% weightage bhi milta hai. Principal, PGT, PET aur Physical Director ki merit 100% CBT par hoti hai.",
      "q": "Kya AP DSC ke liye APTET ya CTET anivarya hai?"
+    },
+    {
+     "q": "AP DSC hall ticket kab aayega?",
+     "a": "14 December ko nahi — wo purana schedule tha. Vibhag ke 5 December 2026 ke web note ne CBT ki shuruaat 20 December se badhakar 26 December 2026 kar di hai aur kaha hai ki detailed schedule va hall-ticket date baad me tet2dsc.apcfss.in par ghoshit hogi. Mock test wahan 5 December 2026 se live hai."
     }
    ],
    "fees": [
@@ -4950,9 +4959,9 @@
     "Portal par register karke har us post ke liye application bharo jiske liye tum patra ho.",
     "Photo, signature aur certificates upload karo.",
     "Prati post ₹1,000 online do — application aur fee dono 30 November 2026 ko band hote hain.",
-    "Submit karke application copy CBT (20 December 2026 – 13 January 2027) ke liye sambhalo."
+    "Submit karke application copy CBT (26 December 2026 se; hall-ticket date tet2dsc.apcfss.in par ghoshit hogi) ke liye sambhalo."
    ],
-   "tagline": "2,721 shikshak pad — School Assistant, SGT, TGT, PGT, PET aur Principal — application aur fee 11 se 30 November 2026 tak."
+   "tagline": "AP DSC CBT ab 26 December 2026 se hoga — 2,721 shikshak pad (School Assistant, SGT, TGT, PGT, PET aur Principal). Hall-ticket ki date abhi ghoshit nahi hai; mock test official portal par live hai."
   },
   "links": {
    "apply": "https://tet2dsc.apcfss.in/",
@@ -11761,12 +11770,13 @@
  },
  {
   "admit": {
-   "chip_en": "Expected soon",
-   "chip_hi": "जल्द अपेक्षित",
-   "date": "2026-11-22",
-   "note_en": "Test from 22 Nov 2026 · card by email / SAMEER website",
-   "note_hi": "परीक्षा 22 Nov 2026 से · card email / SAMEER website पर आएगा",
-   "status": "expected"
+   "chip_en": "CBT held 13 Dec",
+   "chip_hi": "CBT 13 Dec ko hua",
+   "date": "2026-12-08",
+   "link": "https://recruitment.sameer.gov.in",
+   "note_en": "The online CBT for Advt 10/2026 and 11/2026 was rescheduled to 13 December 2026 from 11:00 AM (SAMEER notices of 28 November 2026; discipline-wise CBT schedule on 8 December 2026, login details sent to candidates). The result is awaited.",
+   "note_hi": "Advt 10/2026 aur 11/2026 ka online CBT 13 December 2026 subah 11:00 baje par reschedule hua tha (SAMEER notices 28 November 2026; discipline-wise CBT schedule 8 December 2026, login details ummeedwaron ko bheje gaye). Result ka intezaar hai.",
+   "status": "out"
   },
   "advt": "Advt 10/2026 & 11/2026",
   "board_en": "Society for Applied Microwave Electronics Engineering and Research (SAMEER), MeitY, Government of India",
@@ -11776,8 +11786,8 @@
    "apply_start": "2026-11-03",
    "correction_end": null,
    "correction_start": null,
-   "exam": "Online written test from 22 November 2026; online interview 27–30 November 2026",
-   "exam_hi": "ऑनलाइन लिखित परीक्षा 22 नवंबर 2026 से; ऑनलाइन साक्षात्कार 27–30 नवंबर 2026",
+   "exam": "Online CBT held 13 December 2026 (rescheduled from November; CBT schedule 8 December 2026) · Result awaited",
+   "exam_hi": "Online CBT 13 December 2026 ko hua (November se reschedule; CBT schedule 8 December 2026) · Result ka intezaar hai",
    "fee_end": "2026-11-15"
   },
   "en": {
@@ -11867,7 +11877,7 @@
     "Review carefully, then click FINAL SUBMIT before 15 November 2026, 11:59 PM",
     "Print the submitted application — carry it with originals to the in-person interview"
    ],
-   "tagline": "174 contract posts at SAMEER Mumbai/Navi Mumbai (140) and Kolkata (34) — Project Engineer, Scientific/Technical Assistant and more, fee ₹100, last date 15 November 2026."
+   "tagline": "174 contract posts at SAMEER Mumbai/Navi Mumbai (140) and Kolkata (34) — Project Engineer, Scientific/Technical Assistant and more. The online CBT was held on 13 December 2026; the result is awaited."
   },
   "guide": {
    "en": null,
@@ -11960,7 +11970,7 @@
     "ध्यान से review करो, फिर 15 नवंबर 2026, रात 11:59 से पहले FINAL SUBMIT दबाओ",
     "जमा आवेदन print करो — in-person साक्षात्कार में मूल दस्तावेज़ों के साथ ले जाना है"
    ],
-   "tagline": "SAMEER मुंबई/नवी मुंबई (140) और कोलकाता (34) में 174 कॉन्ट्रैक्ट पद — प्रोजेक्ट इंजीनियर, साइंटिफिक/टेक्निकल असिस्टेंट आदि, शुल्क ₹100, अंतिम तिथि 15 नवंबर 2026।"
+   "tagline": "SAMEER Mumbai/Navi Mumbai (140) aur Kolkata (34) me 174 contract pad — Project Engineer, Scientific/Technical Assistant aur anya. Online CBT 13 December 2026 ko hua; result ka intezaar hai."
   },
   "links": {
    "apply": "https://recruitment.sameer.gov.in",
@@ -60718,8 +60728,8 @@
    "fee_end": "2026-07-21",
    "correction_start": "2026-07-29",
    "correction_end": "2026-07-30",
-   "exam": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026",
-   "exam_hi": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026",
+   "exam": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026 · Document-upload status: 14 December 2026",
+   "exam_hi": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026 · Document-upload status: 14 December 2026",
    "result": "2026-12-08"
   },
   "guide": {
@@ -60739,7 +60749,7 @@
   },
   "en": {
    "name": "IBPS SO Mains 2026",
-   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result is OUT — declared on 8 December 2026, and the interview call letter came on 12 December 2026. The Main exam was held on 1 November 2026 for 1,035 Specialist Officer posts. Check your interview shortlist status on the official IBPS result login.",
+   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result is OUT — declared on 8 December 2026, and the interview call letter came on 12 December 2026 and the document-upload status link opened on 14 December 2026. The Main exam was held on 1 November 2026 for 1,035 Specialist Officer posts. Check your interview shortlist status on the official IBPS result login.",
    "qual": "Graduate / PG in the relevant discipline (IT, Agriculture, Law, HR, Marketing, Rajbhasha), as per the post",
    "eligibility": [
     "Posts: 1,035 Specialist Officer (Scale-I) posts — IT Officer, Agricultural Field Officer, Rajbhasha Adhikari, Law Officer, HR/Personnel Officer and Marketing Officer — in participating public-sector banks (raised from 745 during the cycle).",
@@ -60810,7 +60820,7 @@
   },
   "hi": {
    "name": "IBPS SO Mains 2026",
-   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result AA GAYA hai — 8 December 2026 ko ghoshit, aur interview call letter 12 December 2026 ko aa gaya hai. Main exam 1 November 2026 ko hua tha, 1,035 Specialist Officer posts ke liye. Interview shortlist ki sthiti official IBPS result login par dekho.",
+   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result AA GAYA hai — 8 December 2026 ko ghoshit, aur interview call letter 12 December 2026 ko aa gaya hai aur document-upload status link 14 December 2026 ko khul gaya hai. Main exam 1 November 2026 ko hua tha, 1,035 Specialist Officer posts ke liye. Interview shortlist ki sthiti official IBPS result login par dekho.",
    "qual": "Post ke hisaab se sambandhit vishay (IT, Agriculture, Law, HR, Marketing, Rajbhasha) me Graduate / PG",
    "eligibility": [
     "Posts: 1,035 Specialist Officer (Scale-I) posts — IT Officer, Agricultural Field Officer, Rajbhasha Adhikari, Law Officer, HR/Personnel Officer aur Marketing Officer — bhag lene wale public-sector bankon me (cycle ke dauraan 745 se badhaye gaye)।",

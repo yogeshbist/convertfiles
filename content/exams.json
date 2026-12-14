@@ -872,7 +872,8 @@
     "तीन passport-size photo",
     "Valid original Govt photo ID — Aadhaar / PAN / Driving Licence / Passport / Voter ID"
    ]
-  }
+  },
+  "model": "up-pgt-maths-model-1"
  },
  {
   "advt": "Advt 08/2026",
@@ -77527,7 +77528,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "tnpsc-ctse-paper1-model-1"
  },
  {
   "slug": "uksssc-draftsman-surveyor-cartographer-2026",
@@ -77983,7 +77985,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "nscl-trainee-model-1"
  },
  {
   "slug": "chengalpattu-dhs-recruitment-2026",

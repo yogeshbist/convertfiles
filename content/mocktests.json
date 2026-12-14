@@ -7887,5 +7887,100 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Senior Technical Assistant (Vacancy Nos. RG/48/26 to RG/49/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) <b>Section-wise bantwara official notice me ghoshit NAHI hai</b> — notice sirf kul 125 sawal aur trade + general awareness/aptitude ka zikr karta hai; is test ka 75/20/15/15 bantwara <b>model ka apna</b> hai. (2) Discipline hissa <b>Civil/Architecture (RG/48/26)</b> ke liye hai; <b>Electrical (RG/49/26)</b> candidates ke discipline sawal alag honge — unke liye is paper ke sirf non-discipline sawal (General Awareness, Reasoning, Quantitative Aptitude — 50 sawal) common hain.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Senior Technical Assistant (Vacancy Nos. RG/48/26 to RG/49/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) <b>Section-wise bantwara official notice me ghoshit NAHI hai</b> — notice sirf kul 125 sawal aur trade + general awareness/aptitude ka zikr karta hai; is test ka 75/20/15/15 bantwara <b>model ka apna</b> hai. (2) Discipline hissa <b>Civil/Architecture (RG/48/26)</b> ke liye hai; <b>Electrical (RG/49/26)</b> candidates ke discipline sawal alag honge — unke liye is paper ke sirf non-discipline sawal (General Awareness, Reasoning, Quantitative Aptitude — 50 sawal) common hain."
+ },
+ {
+  "slug": "up-pgt-maths-model-1",
+  "exam_slug": "up-pgt",
+  "kind": "model",
+  "title_en": "UP PGT Lecturer (Mathematics) — Model Paper (Sample Test)",
+  "title_hi": "UP PGT प्रवक्ता (गणित) — मॉडल Paper (Sample Test)",
+  "crumb_en": "UP PGT Lecturer (Mathematics)",
+  "paper_en": "Model paper (sample test) on the official PGT pattern · 30 General Knowledge + 90 Mathematics (concerned subject) · 120 questions · 360 marks (3 marks per question) · 120 minutes · Negative marking −1 per wrong answer",
+  "paper_hi": "Official PGT pattern par bana model paper (sample test) · 30 सामान्य ज्ञान + 90 गणित (संबंधित विषय) · 120 सवाल · 360 अंक (प्रति सवाल 3 अंक) · 120 मिनट · गलत जवाब par −1 negative marking",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/up-pgt-maths-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    30
+   ],
+   [
+    "Mathematics (Concerned Subject)",
+    90
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne UPESSC PGT Lecturer ke official pattern (Advt No. 06/2026: 120 MCQ — 30 General Knowledge + 90 concerned subject, 360 marks, 2 hours, sahi jawab par +3 aur galat/ek se zyada jawab par −1) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. PGT me har subject (Hindi, English, Maths, Sanskrit aadi 26 subjects) ka apna 90-sawal wala subject section hota hai, 30 GK sawal sabke liye common hain — ye paper <b>Mathematics</b> subject ka hai; dusre subjects ke candidates ke liye subject section alag hoga. Asal paper Hindi aur English dono me chhapa hota hai, ye model paper English me hai. Practice test me har question 1 mark par score hota hai aur galat jawab par 1/3 mark katta hai (asal exam me 3 marks/question aur −1). Sirf practice ke liye hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare sawal ConvertFiles ne UPESSC PGT प्रवक्ता ke official pattern (Advt No. 06/2026: 120 MCQ — 30 सामान्य ज्ञान + 90 संबंधित विषय, 360 अंक, 2 ghante, sahi jawab par +3 aur galat jawab par −1) ke hisaab se khud banaye hain. Ye board ke asal sawal <b>NAHI</b> hain. Ye paper <b>गणित (Mathematics)</b> vishay ka hai; baaki 25 vishayon ka subject section alag hoga, 30 GK sawal sabke liye ek jaise hain. Practice me har sawal 1 ank ka hai aur galat jawab par 1/3 ank katta hai. Sirf abhyaas ke liye hai."
+ },
+ {
+  "slug": "tnpsc-ctse-paper1-model-1",
+  "exam_slug": "tnpsc-ctse-non-interview-2-2026",
+  "kind": "model",
+  "title_en": "TNPSC Combined Technical Services (Non-Interview) II — Paper I (GS + Aptitude) Model Paper (Sample Test)",
+  "title_hi": "TNPSC Combined Technical Services (Non-Interview) II — Paper I (GS + Aptitude) मॉडल Paper (Sample Test)",
+  "crumb_en": "TNPSC CTSE-II Paper I",
+  "paper_en": "Model paper (sample test) on the official Paper I Part B + Part C pattern · General Studies 75 · Aptitude & Mental Ability 25 · 100 questions · 180 minutes",
+  "paper_hi": "Official Paper I Part B + Part C pattern par bana model paper (sample test) · General Studies 75 · Aptitude & Mental Ability 25 · 100 सवाल · 180 मिनट",
+  "minutes": 180,
+  "neg": "0",
+  "data": "mock/tnpsc-ctse-paper1-model-1.json",
+  "sections": [
+   [
+    "General Studies",
+    75
+   ],
+   [
+    "Aptitude & Mental Ability",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne TNPSC Combined Technical Services (Non-Interview) II 2026 (Notification No. 14/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye TNPSC ke asal (previous-year) questions <b>NAHI</b> hain. Asal exam me Paper I ek 3-hour OMR paper hai: Part A Tamil Eligibility Test 100 sawal/150 marks (sirf qualifying, kam se kam 60 marks), Part B General Studies 75 sawal + Part C Aptitude & Mental Ability 25 sawal (dono milakar 150 marks, yani har sawal 1.5 marks). Ye model sirf Part B + Part C (merit wala hissa, jo sab posts ke liye common hai) cover karta hai; Part A Tamil aur subject-wise Paper II isme nahi hain. Official paper me B+C ke liye alag time nahi diya gaya — poora Paper I (200 sawal) 3 ghante ka hai; is 100-sawal practice test me bhi 180 minute diye gaye hain taaki aaram se practice ho sake. Is test me har sawal 1 mark ka mana gaya hai. Notification me galat jawab par <b>negative marking ka koi ullekh nahi</b> hai (sirf OMR ki galtiyon — jaise poora sawal khaali chhodna ya thumb impression na lagana — par 0.5 mark katne ka niyam hai). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne TNPSC ke official Paper I pattern (Part B General Studies 75 + Part C Aptitude & Mental Ability 25) par khud banaye hain; ye board ke asal questions <b>NAHI</b> hain. Asal Paper I 3 ghante ka OMR paper hai (Part A Tamil 100 sawal qualifying + B+C 100 sawal/150 marks); is practice me 100 sawal ke liye 180 minute hain aur har sawal 1 mark ka mana gaya hai. Notification me negative marking ka ullekh nahi hai."
+ },
+ {
+  "slug": "nscl-trainee-model-1",
+  "exam_slug": "nscl-trainee-recruitment-2026",
+  "kind": "model",
+  "title_en": "NSCL Trainee (Agriculture) — Model Paper 1 (Sample Test)",
+  "title_hi": "NSCL Trainee (Agriculture) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "NSCL Trainee",
+  "paper_en": "Model paper 1 (sample test) on the official CBT pattern · Part I Agriculture (Professional) 70 · Part II Reasoning 5, Current Affairs 5, General Knowledge 5, Computer / MS Office 5, English Language 5, Quantitative Aptitude 5 · 100 questions · 90 minutes · Negative marking 0.25",
+  "paper_hi": "Official CBT pattern par bana model paper 1 (sample test) · Part I Agriculture (Professional) 70 · Part II Reasoning 5, Current Affairs 5, General Knowledge 5, Computer / MS Office 5, English Language 5, Quantitative Aptitude 5 · 100 सवाल · 90 मिनट · Negative marking 0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/nscl-trainee-model-1.json",
+  "sections": [
+   [
+    "Agriculture (Professional)",
+    70
+   ],
+   [
+    "Reasoning",
+    5
+   ],
+   [
+    "Current Affairs",
+    5
+   ],
+   [
+    "General Knowledge",
+    5
+   ],
+   [
+    "Computer / MS Office",
+    5
+   ],
+   [
+    "English Language",
+    5
+   ],
+   [
+    "Quantitative Aptitude",
+    5
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSCL Trainee Recruitment 2026 (Advt. No. RECTT/2/NSC/2026) ke <b>official CBT pattern</b> ke hisaab se khud banaye hain: kul 100 sawal, 100 ank, 90 minute; <b>Part I</b> me 70 subject/professional sawal (60 minute) aur <b>Part II</b> me 30 aptitude sawal (30 minute — Reasoning, Current Affairs, GK, Computer/MS Office, English, Quant, har ek 5); har sahi jawab 1 ank, har galat par <b>0.25 ank negative</b>; minimum qualifying 35/100. Ye board ke asal sawal <b>nahi</b> hain. Dhyaan dein: is model ka Part I <b>Trainee (Agriculture)</b> ke liye hai (sabse badi post, 87 vacancies; Trainee Marketing/Quality Control ke liye bhi kaam ka hai) — baaki posts (Accounts, HR, Official Language, Diploma) ke Part I subjects alag hain, Part II sabke liye ek jaisa hai. Asli CBT me Part I aur Part II ka samay alag-alag (60 + 30 minute) hota hai; yahan practice ke liye kul 90 minute diye gaye hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare sawal ConvertFiles ne NSCL Trainee Recruitment 2026 (Advt. No. RECTT/2/NSC/2026) ke <b>official CBT pattern</b> par khud banaye hain: kul 100 sawal, 100 ank, 90 minute; <b>Part I</b> 70 professional sawal (60 minute), <b>Part II</b> 30 aptitude sawal (30 minute, har subject 5); sahi par 1 ank, galat par <b>0.25 negative</b>; qualifying 35/100. Ye board ke asal sawal <b>nahi</b> hain. Is model ka Part I <b>Trainee (Agriculture)</b> ke liye hai — baaki posts ke Part I subjects alag hain, Part II sabke liye common hai. Asli CBT me Part I/II ka time alag (60+30 minute) hota hai; yahan kul 90 minute practice ke liye hain."
  }
 ]

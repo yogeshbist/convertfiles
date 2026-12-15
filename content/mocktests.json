@@ -7982,5 +7982,172 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSCL Trainee Recruitment 2026 (Advt. No. RECTT/2/NSC/2026) ke <b>official CBT pattern</b> ke hisaab se khud banaye hain: kul 100 sawal, 100 ank, 90 minute; <b>Part I</b> me 70 subject/professional sawal (60 minute) aur <b>Part II</b> me 30 aptitude sawal (30 minute — Reasoning, Current Affairs, GK, Computer/MS Office, English, Quant, har ek 5); har sahi jawab 1 ank, har galat par <b>0.25 ank negative</b>; minimum qualifying 35/100. Ye board ke asal sawal <b>nahi</b> hain. Dhyaan dein: is model ka Part I <b>Trainee (Agriculture)</b> ke liye hai (sabse badi post, 87 vacancies; Trainee Marketing/Quality Control ke liye bhi kaam ka hai) — baaki posts (Accounts, HR, Official Language, Diploma) ke Part I subjects alag hain, Part II sabke liye ek jaisa hai. Asli CBT me Part I aur Part II ka samay alag-alag (60 + 30 minute) hota hai; yahan practice ke liye kul 90 minute diye gaye hain.",
   "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare sawal ConvertFiles ne NSCL Trainee Recruitment 2026 (Advt. No. RECTT/2/NSC/2026) ke <b>official CBT pattern</b> par khud banaye hain: kul 100 sawal, 100 ank, 90 minute; <b>Part I</b> 70 professional sawal (60 minute), <b>Part II</b> 30 aptitude sawal (30 minute, har subject 5); sahi par 1 ank, galat par <b>0.25 negative</b>; qualifying 35/100. Ye board ke asal sawal <b>nahi</b> hain. Is model ka Part I <b>Trainee (Agriculture)</b> ke liye hai — baaki posts ke Part I subjects alag hain, Part II sabke liye common hai. Asli CBT me Part I/II ka time alag (60+30 minute) hota hai; yahan kul 90 minute practice ke liye hain."
+ },
+ {
+  "slug": "rites-technical-assistant-model-3",
+  "exam_slug": "rites-technical-assistant-2026",
+  "kind": "model",
+  "title_en": "RITES Technical Assistant (Draughtsman) — Model Paper 3 (Sample Test)",
+  "title_hi": "RITES Technical Assistant (Draughtsman) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "RITES Technical Assistant",
+  "paper_en": "Model paper 2 (sample test) on the official written-test pattern · 125 questions · 125 marks · 150 minutes · No negative marking · Civil discipline (RG/50/26)",
+  "paper_hi": "Official written-test pattern par bana model paper 3 (sample test) · 125 सवाल · 125 अंक · 150 मिनट · कोई negative marking नहीं · Civil discipline (RG/50/26)",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/rites-technical-assistant-model-3.json",
+  "sections": [
+   [
+    "Engineering Drawing",
+    25
+   ],
+   [
+    "AutoCAD",
+    25
+   ],
+   [
+    "Bridge Engineering & Bridge Drawings",
+    25
+   ],
+   [
+    "Railway Engineering & Alignment Drawings",
+    25
+   ],
+   [
+    "Surveying & Levelling",
+    15
+   ],
+   [
+    "Drawing Standards & Quality Control",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Technical Assistant (RG/50/26; combined notice Vc. Nos. RG/50/26 to RG/52/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> notification <b>section-wise sawal ginati fix NAHI karta</b> — is test ka section bantwara official Civil syllabus areas par bana <b>model bantwara</b> hai. Paper ka level Technical Assistant (6 saal experience) ke asal level par rakha gaya hai aur iske sawal Technician-I wale model paper se poori tarah alag hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Technical Assistant (RG/50/26; combined notice Vc. Nos. RG/50/26 to RG/52/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> notification <b>section-wise sawal ginati fix NAHI karta</b> — is test ka section bantwara official Civil syllabus areas par bana <b>model bantwara</b> hai. Paper ka level Technical Assistant (6 saal experience) ke asal level par rakha gaya hai aur iske sawal Technician-I wale model paper se poori tarah alag hain."
+ },
+ {
+  "slug": "rites-technician-draughtsman-model-3",
+  "exam_slug": "rites-technician-draughtsman-2026",
+  "kind": "model",
+  "title_en": "RITES Technician-I (Draughtsman) — Model Paper 3 (Sample Test)",
+  "title_hi": "RITES Technician-I (Draughtsman) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "RITES Technician-I Draughtsman",
+  "paper_en": "Model paper 2 (sample test) on the official written-test pattern · 125 questions · 125 marks · 150 minutes · No negative marking · Civil discipline (RG/51/26)",
+  "paper_hi": "Official written-test pattern par bana model paper 3 (sample test) · 125 सवाल · 125 अंक · 150 मिनट · कोई negative marking नहीं · Civil discipline (RG/51/26)",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/rites-technician-draughtsman-model-3.json",
+  "sections": [
+   [
+    "Engineering Drawing",
+    25
+   ],
+   [
+    "AutoCAD",
+    25
+   ],
+   [
+    "Bridge Engineering & Bridge Drawings",
+    25
+   ],
+   [
+    "Railway Engineering & Alignment Drawings",
+    25
+   ],
+   [
+    "Surveying & Levelling",
+    15
+   ],
+   [
+    "Drawing Standards & Quality Control",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Technician-I Draughtsman (Vc. Nos. RG/50/26 to RG/52/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Notification kul pattern fix karta hai lekin <b>section-wise sawal ginati fix NAHI karta</b> — is test ka section bantwara official syllabus areas par bana <b>model bantwara</b> hai. (2) Ye paper <b>Civil discipline (RG/51/26)</b> par bana hai; Architecture (RG/52/26) ka syllabus alag hai — unke liye ye paper sirf Engineering Drawing / AutoCAD / Quality Control hisson me kaam ka hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RITES Technician-I Draughtsman (Vc. Nos. RG/50/26 to RG/52/26) ke <b>official pattern</b> (kul 125 objective sawal, har sawal 1 ank, 150 minute, <b>koi negative marking nahi</b>; qualifying UR/EWS 50%, reserved 45%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Notification kul pattern fix karta hai lekin <b>section-wise sawal ginati fix NAHI karta</b> — is test ka section bantwara official syllabus areas par bana <b>model bantwara</b> hai. (2) Ye paper <b>Civil discipline (RG/51/26)</b> par bana hai; Architecture (RG/52/26) ka syllabus alag hai — unke liye ye paper sirf Engineering Drawing / AutoCAD / Quality Control hisson me kaam ka hai."
+ },
+ {
+  "slug": "ap-police-pc-prelims-model-3",
+  "exam_slug": "ap-police-slprb-recruitment-2026",
+  "kind": "model",
+  "title_en": "AP Police SCT Constable Prelims — Model Paper 3 (Sample Test)",
+  "title_hi": "AP Police SCT Constable Prelims — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "AP Police SCT Constable Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official SCT PC Prelims pattern (Rc.No.91/SLPRB/Rect.2/2026) · English 30 · Arithmetic 30 · Reasoning & Mental Ability 35 · General Science 30 · History 30 · Geography, Polity & Economy 30 · Current Affairs 15 · 200 questions · 180 minutes",
+  "paper_hi": "Official SCT PC Prelims pattern (Rc.No.91/SLPRB/Rect.2/2026) par bana model paper 3 (sample test) · English 30 · Arithmetic 30 · Reasoning & Mental Ability 35 · General Science 30 · History 30 · Geography, Polity & Economy 30 · Current Affairs 15 · 200 सवाल · 180 मिनट",
+  "minutes": 180,
+  "neg": 0,
+  "data": "mock/ap-police-pc-prelims-model-3.json",
+  "sections": [
+   [
+    "English",
+    30
+   ],
+   [
+    "Arithmetic",
+    30
+   ],
+   [
+    "Reasoning and Mental Ability",
+    35
+   ],
+   [
+    "General Science",
+    30
+   ],
+   [
+    "History of India",
+    30
+   ],
+   [
+    "Indian Geography, Polity and Economy",
+    30
+   ],
+   [
+    "Current Affairs",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 questions, 200 marks, 3 ghante) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-bantwara notification me fix nahi hai — ye bantwara model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 सवाल, 200 अंक, 3 घंटे) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-बंटवारा notification me fix nahi hai — ye बंटवारा model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "gujarat-police-constable-model-3",
+  "exam_slug": "gujarat-police-constable-technical-2026",
+  "kind": "model",
+  "title_en": "Gujarat Police Lokrakshak (Constable) — Model Paper 3 (Sample Test)",
+  "title_hi": "Gujarat Police Lokrakshak (Constable) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "Gujarat Police Lokrakshak",
+  "paper_en": "Model paper 2 (sample test) on the official Lokrakshak pattern · Part A 80 · Part B 120 · 200 questions · 200 marks · 180 minutes",
+  "paper_hi": "Official Lokrakshak pattern par bana model paper 3 (sample test) · Part A 80 · Part B 120 · 200 सवाल · 200 अंक · 180 मिनट",
+  "minutes": 180,
+  "neg": 0.25,
+  "data": "mock/gujarat-police-constable-model-3.json",
+  "sections": [
+   [
+    "Reasoning and Data Interpretation",
+    30
+   ],
+   [
+    "Quantitative Aptitude",
+    30
+   ],
+   [
+    "Comprehension in Gujarati Language",
+    20
+   ],
+   [
+    "Constitution of India",
+    30
+   ],
+   [
+    "Current Affairs, Science & Technology and General Knowledge",
+    40
+   ],
+   [
+    "History, Cultural Heritage and Geography of Gujarat and Bharat",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Gujarat Police bharti (GPRB Advt. GPRB/202627/1) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model entry ke sabse bade cadre <b>Lokrakshak (Constable)</b> ke pattern par hai — Part A (Reasoning & Data Interpretation 30 · Quantitative Aptitude 30 · Gujarati Comprehension 20) + Part B (Constitution 30 · Current Affairs, Science & GK 40 · History, Culture & Geography 50) = 200 questions, 200 marks, 3 ghante, galat jawab par 0.25 negative. PSI aur anya cadres ke pattern alag hain — unpar ye lagu nahi. Asal paper me har sawal ke <b>5 options</b> hote hain (E = Not Attempted, us par negative nahi); site ke format ke kaaran model me 4 options hain. Asal exam me Part A aur Part B <b>dono me alag-alag 40%</b> laana zaroori hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

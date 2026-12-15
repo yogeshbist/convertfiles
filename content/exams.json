@@ -14484,11 +14484,12 @@
    "notice": null,
    "site": "https://oil-india.com"
   },
+  "model": "oil-india-executive-model-1",
   "photo_kind": "upload",
   "portal": "oil-india.com",
   "posts": 32,
   "slug": "oil-india-executive",
-  "model": "oil-india-executive-model-1"
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt 01/2026 (JSA) & 02/2026 (Office Attendant)",
@@ -15530,7 +15531,8 @@
   "photo_kind": "upload",
   "portal": "nlcindia.in",
   "posts": 143,
-  "slug": "nlc-india-get"
+  "slug": "nlc-india-get",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. NAPS/HRM/APPRENTICE/02/2026",
@@ -17010,11 +17012,12 @@
    "notice": null,
    "site": "https://www.assamrifles.gov.in/"
   },
+  "model": "assam-rifles-tradesman-model-1",
   "photo_kind": "upload",
   "portal": "assamrifles.gov.in",
   "posts": 354,
   "slug": "assam-rifles-technical-tradesman-rally",
-  "model": "assam-rifles-tradesman-model-1"
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. IOCL/MKTG/ER/APPR/2026-27",
@@ -20935,7 +20938,8 @@
   "photo_kind": "upload",
   "portal": "hckrecruitment.keralacourts.in",
   "posts": 90,
-  "slug": "kerala-high-court-system-assistant"
+  "slug": "kerala-high-court-system-assistant",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. E/31/21/2021-PHQ (Adm)(Pt-I)",
@@ -34640,11 +34644,12 @@
    "notice": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
    "site": "https://www.nsic.co.in"
   },
+  "model": "nsic-am-fa-model-1",
   "photo_kind": "upload",
   "portal": "nsic.co.in",
   "posts": 42,
   "slug": "nsic-hr-01-2026",
-  "model": "nsic-am-fa-model-1"
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. NSIC/HR/02/2026",
@@ -34870,11 +34875,12 @@
    "notice": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120163919.pdf",
    "site": "https://www.nsic.co.in"
   },
+  "model": "nsic-hr02-am-fa-model-1",
   "photo_kind": "upload",
   "portal": "nsic.co.in",
   "posts": 41,
   "slug": "nsic-hr-02-2026",
-  "model": "nsic-hr02-am-fa-model-1"
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 18/26",
@@ -41855,7 +41861,8 @@
   "photo_kind": "upload",
   "portal": "aiimsbilaspur.edu.in",
   "posts": 73,
-  "slug": "aiims-bilaspur-faculty-2026"
+  "slug": "aiims-bilaspur-faculty-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Faculty/Instructors Empanelment (no advt. number)",
@@ -49128,7 +49135,8 @@
   "photo_kind": "upload",
   "portal": "mumbaiport.gov.in",
   "posts": 11,
-  "slug": "mumbai-port-facility-manager-2026"
+  "slug": "mumbai-port-facility-manager-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "National AYUSH Mission Recruitment 2026-27 (no advertisement number printed)",
@@ -50727,11 +50735,9 @@
   }
  },
  {
-  "slug": "nipgr-student-trainee-2026",
   "advt": "Notice dated 12.11.2026 (ANRF-CRG project)",
   "board_en": "BRIC–National Institute of Plant Genome Research (NIPGR), New Delhi",
   "board_hi": "बीआरआईसी–राष्ट्रीय पादप जीनोम अनुसंधान संस्थान (NIPGR), नई दिल्ली",
-  "posts": 1,
   "dates": {
    "apply_start": "2026-11-12",
    "apply_end": "2026-12-14",
@@ -50740,17 +50746,6 @@
    "correction_end": null,
    "exam": "14 December 2026, 11:00 AM onwards (walk-in interview)",
    "exam_hi": "14 दिसंबर 2026, सुबह 11:00 बजे से (वॉक-इन इंटरव्यू)"
-  },
-  "links": {
-   "apply": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/11/Advt_Dr-Subhra_Chakraborty_Student-Trainee_12-11-2026.pdf",
-   "notice": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/11/Advt_Dr-Subhra_Chakraborty_Student-Trainee_12-11-2026.pdf",
-   "site": "https://nipgr.ac.in/"
-  },
-  "portal": "nipgr.ac.in",
-  "photo_kind": "upload",
-  "guide": {
-   "en": null,
-   "hi": null
   },
   "en": {
    "name": "NIPGR Student Trainee Recruitment 2026 (Walk-in)",
@@ -50846,6 +50841,10 @@
     }
    ]
   },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
   "hi": {
    "name": "NIPGR स्टूडेंट ट्रेनी भर्ती 2026 (वॉक-इन)",
    "tagline": "1 Student Trainee post (2 mahine); 14 दिसंबर 2026, सुबह 11:00 बजे BRIC-NIPGR, नई दिल्ली me walk-in interview।",
@@ -50939,7 +50938,17 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "links": {
+   "apply": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/11/Advt_Dr-Subhra_Chakraborty_Student-Trainee_12-11-2026.pdf",
+   "notice": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/11/Advt_Dr-Subhra_Chakraborty_Student-Trainee_12-11-2026.pdf",
+   "site": "https://nipgr.ac.in/"
+  },
+  "photo_kind": "upload",
+  "portal": "nipgr.ac.in",
+  "posts": 1,
+  "slug": "nipgr-student-trainee-2026",
+  "stage": "result-awaited"
  },
  {
   "slug": "iim-ranchi-faculty-2026",
@@ -74412,11 +74421,9 @@
   }
  },
  {
-  "slug": "lhmc-junior-resident-2026",
   "advt": "Notice No. M-13/192/2025-PRINCIPAL(LHMC)/4057 dated 8 December 2026",
   "board_en": "Lady Hardinge Medical College (LHMC), New Delhi",
   "board_hi": "लेडी हार्डिंग मेडिकल कॉलेज (LHMC), नई दिल्ली",
-  "posts": 32,
   "dates": {
    "apply_start": "2026-12-08",
    "apply_end": "2026-12-14",
@@ -74425,17 +74432,6 @@
    "correction_end": null,
    "exam": "Scrutiny of applications on 18 December 2026 (selection as per notice)",
    "exam_hi": "Applications की scrutiny 18 दिसंबर 2026 को (selection notice के हिसाब से)"
-  },
-  "links": {
-   "apply": "https://lhmc-hosp.gov.in/showfile.php?lid=2274",
-   "notice": "https://lhmc-hosp.gov.in/showfile.php?lid=2274",
-   "site": "https://lhmc-hosp.gov.in/"
-  },
-  "portal": "lhmc-hosp.gov.in",
-  "photo_kind": "upload",
-  "guide": {
-   "en": null,
-   "hi": null
   },
   "en": {
    "name": "LHMC Junior Resident Recruitment 2026 — 32 Posts (Ad-hoc)",
@@ -74526,6 +74522,10 @@
     }
    ]
   },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
   "hi": {
    "name": "LHMC Junior Resident Recruitment 2026 — 32 Posts (Ad-hoc)",
    "tagline": "लेडी हार्डिंग मेडिकल कॉलेज, नई दिल्ली में 32 Junior Resident (Non-Academic) posts — सिर्फ 89 दिन के लिए ad-hoc; official notice में दिए Google Form link से और notice के हिसाब से physical submission करके 14 दिसंबर 2026, शाम 5 बजे तक apply karen; MBBS, notice की internship शर्तों के साथ; scrutiny 18 दिसंबर 2026 को।",
@@ -74614,7 +74614,17 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "links": {
+   "apply": "https://lhmc-hosp.gov.in/showfile.php?lid=2274",
+   "notice": "https://lhmc-hosp.gov.in/showfile.php?lid=2274",
+   "site": "https://lhmc-hosp.gov.in/"
+  },
+  "photo_kind": "upload",
+  "portal": "lhmc-hosp.gov.in",
+  "posts": 32,
+  "slug": "lhmc-junior-resident-2026",
+  "stage": "result-awaited"
  },
  {
   "slug": "jssh-senior-resident-2026",

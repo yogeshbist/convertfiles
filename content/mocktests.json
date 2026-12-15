@@ -8149,5 +8149,112 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Gujarat Police bharti (GPRB Advt. GPRB/202627/1) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye model entry ke sabse bade cadre <b>Lokrakshak (Constable)</b> ke pattern par hai — Part A (Reasoning & Data Interpretation 30 · Quantitative Aptitude 30 · Gujarati Comprehension 20) + Part B (Constitution 30 · Current Affairs, Science & GK 40 · History, Culture & Geography 50) = 200 questions, 200 marks, 3 ghante, galat jawab par 0.25 negative. PSI aur anya cadres ke pattern alag hain — unpar ye lagu nahi. Asal paper me har sawal ke <b>5 options</b> hote hain (E = Not Attempted, us par negative nahi); site ke format ke kaaran model me 4 options hain. Asal exam me Part A aur Part B <b>dono me alag-alag 40%</b> laana zaroori hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "uksssc-graduate-level-model-1",
+  "exam_slug": "uksssc-graduate-level-2026",
+  "kind": "model",
+  "title_en": "UKSSSC Graduate Level — Model Paper 1 (Sample Test)",
+  "title_hi": "UKSSSC स्नातक स्तरीय — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "UKSSSC Graduate Level",
+  "paper_en": "Model paper 1 (sample test) on the official Graduate Level pattern (Advt. 87/UKSSSC/2026) · General Hindi 20 · General Knowledge & General Studies 40 · Uttarakhand Related Knowledge 40 · 100 questions · 100 marks · 120 minutes · Negative marking 0.25",
+  "paper_hi": "Official Graduate Level pattern (Advt. 87/UKSSSC/2026) par bana model paper 1 (sample test) · सामान्य हिंदी 20 · सामान्य ज्ञान एवं सामान्य अध्ययन 40 · उत्तराखण्ड सामान्य ज्ञान 40 · 100 सवाल · 100 अंक · 120 मिनट · Negative marking 0.25",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/uksssc-graduate-level-model-1.json",
+  "sections": [
+   [
+    "General Hindi",
+    20
+   ],
+   [
+    "General Knowledge and General Studies",
+    40
+   ],
+   [
+    "Uttarakhand Related Knowledge",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare questions ConvertFiles ne UKSSSC Graduate Level ke <b>official pattern</b> (Advt. No. 87/UKSSSC/2026 aur Commission ke uploaded स्नातक स्तरीय syllabus par: 100 objective questions, 100 marks, 2 ghante, har galat jawab par <b>1/4 ank negative</b>; General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40) ke hisaab se khud banaye hain. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain. Ek hi common written paper sab posts ke liye hai (Gram Panchayat Vikas Adhikari, Supervisor, Revenue Sub-Inspector Patwari/Lekhpal, Office Assistant-III aadi); kuch posts par typing test sirf qualifying hai aur Patwari/Lekhpal jaise posts par physical test alag se hoga — ye model sirf written MCQ paper ka hai. Qualifying minimum: UR/OBC 45%, SC/ST 35%. GK/GS section ke andar up-vishay bantwara model ka apna hai. Sirf practice ke liye hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare sawal ConvertFiles ne UKSSSC स्नातक स्तरीय ke <b>official pattern</b> (विज्ञापन संख्या 87/UKSSSC/2026 aur आयोग ke uploaded स्नातक स्तरीय पाठ्यक्रम par: 100 वस्तुनिष्ठ प्रश्न, 100 अंक, 2 घंटे, har galat jawab par <b>1/4 अंक negative</b>; सामान्य हिंदी 20, सामान्य ज्ञान एवं सामान्य अध्ययन 40, उत्तराखण्ड सामान्य ज्ञान 40) ke hisaab se khud banaye hain. Ye आयोग ke asal (previous-year) sawal <b>NAHI</b> hain. Ek hi common written paper sab posts ke liye hai; kuch posts par typing test sirf qualifying hai aur Patwari/Lekhpal jaise posts par physical test alag se hoga — ye model sirf written MCQ paper ka hai. Qualifying minimum: UR/OBC 45%, SC/ST 35%. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "pgimer-group-b-c-model-1",
+  "exam_slug": "pgimer-group-b-c-2026",
+  "kind": "model",
+  "title_en": "PGIMER Group B & C (Masalchi/Bearer) — Model Paper 1 (Sample Test)",
+  "title_hi": "PGIMER Group B & C (Masalchi/Bearer) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "PGIMER Group B & C",
+  "paper_en": "Model paper 1 (sample test) on the official CBT pattern (Advt. PGI/RC/057/2026/3502) for Masalchi/Bearer · Catering & Food Service 40 · General Science 15 · Quantitative Aptitude 15 · General Intelligence 10 · General English 10 · General Awareness 10 · 100 questions · 100 marks · 100 minutes · Negative marking 0.25",
+  "paper_hi": "Official CBT pattern (Advt. PGI/RC/057/2026/3502) par Masalchi/Bearer ke liye bana model paper 1 (sample test) · Catering & Food Service 40 · General Science 15 · Quantitative Aptitude 15 · General Intelligence 10 · General English 10 · General Awareness 10 · 100 सवाल · 100 अंक · 100 मिनट · Negative marking 0.25",
+  "minutes": 100,
+  "neg": 0.25,
+  "data": "mock/pgimer-group-b-c-model-1.json",
+  "sections": [
+   [
+    "Catering & Food Service",
+    40
+   ],
+   [
+    "General Science",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "General Intelligence",
+    10
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "General Awareness",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare questions ConvertFiles ne PGIMER Group B & C ke <b>official CBT pattern</b> (Advt. No. PGI/RC/057/2026/3502: 100 MCQ, 100 marks, 100 minute, sahi jawab par 1 ank, galat par <b>0.25 ank negative</b>, English medium, koi interview nahi) ke hisaab se khud banaye hain. Ye PGIMER ke asal questions <b>NAHI</b> hain. <b>Ye paper sirf Masalchi/Bearer post (19 posts, sabse badi) ke liye hai</b> — baaki 10 posts (Pharmacist Grade-II, Security Guard, DEO, Hindi Translator aadi) ka syllabus unki qualification ke hisaab se alag hoga. Notification section-wise bantwara publish nahi karta — upar wala section bantwara model ka apna hai. Minimum qualifying: General/EWS 40%, SC/ST/OBC 35%. Sirf practice ke liye hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare sawal ConvertFiles ne PGIMER Group B & C ke <b>official CBT pattern</b> (Advt. No. PGI/RC/057/2026/3502: 100 MCQ, 100 अंक, 100 मिनट, sahi jawab par 1 अंक, galat par <b>0.25 अंक negative</b>, English medium, koi interview nahi) ke hisaab se khud banaye hain. Ye PGIMER ke asal sawal <b>NAHI</b> hain. <b>Ye paper sirf Masalchi/Bearer post (19 posts, sabse badi) ke liye hai</b> — baaki 10 posts ka syllabus unki qualification ke hisaab se alag hoga. Notification section-wise bantwara publish nahi karta — section bantwara model ka apna hai. Minimum qualifying: General/EWS 40%, SC/ST/OBC 35%. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "sainik-bank-junior-officer-model-1",
+  "exam_slug": "sainik-bank-junior-officer-2026",
+  "kind": "model",
+  "title_en": "Sainik Bank Junior Officer — Model Paper 1 (Sample Test)",
+  "title_hi": "Sainik Bank Junior Officer — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Sainik Bank Junior Officer",
+  "paper_en": "Model paper 1 (sample test) on the official online test pattern · Reasoning 20 · General English 20 · Numerical Ability 20 · Computer Awareness 20 · General Awareness (Banking & Financial) 20 · 100 questions · 100 marks · 90 minutes · Negative marking 0.25",
+  "paper_hi": "Official online test pattern par bana model paper 1 (sample test) · Reasoning 20 · General English 20 · Numerical Ability 20 · Computer Awareness 20 · General Awareness (Banking & Financial) 20 · 100 सवाल · 100 अंक · 90 मिनट · Negative marking 0.25",
+  "minutes": 90,
+  "neg": 0.25,
+  "data": "mock/sainik-bank-junior-officer-model-1.json",
+  "sections": [
+   [
+    "Test of Reasoning",
+    20
+   ],
+   [
+    "General English",
+    20
+   ],
+   [
+    "Numerical Ability",
+    20
+   ],
+   [
+    "Computer Awareness",
+    20
+   ],
+   [
+    "General Awareness (Banking & Financial)",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare questions ConvertFiles ne Col. R.D. Nikam Sainik Sahakari Bank Junior Officer ke <b>official online test pattern</b> (5 sections × 20 questions = 100 questions, 100 marks, kul 90 minute — Reasoning/English/Numerical 20-20 minute, Computer/GA 15-15 minute; har galat jawab par <b>0.25 ank negative</b>) ke hisaab se khud banaye hain. Ye bank ke asal questions <b>NAHI</b> hain. Asal test English aur Marathi dono medium me hoga — ye model paper English version hai. Online test ke baad oral test/interview alag se hoga. Ye ek co-operative bank hai, public sector bank nahi. Sirf practice ke liye hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare sawal ConvertFiles ne Col. R.D. Nikam Sainik Sahakari Bank Junior Officer ke <b>official online test pattern</b> (5 sections × 20 सवाल = 100 सवाल, 100 अंक, kul 90 मिनट; har galat jawab par <b>0.25 अंक negative</b>) ke hisaab se khud banaye hain. Ye bank ke asal sawal <b>NAHI</b> hain. Asal test English aur Marathi dono medium me hoga — ye model paper English version hai. Online test ke baad oral test/interview alag se hoga. Sirf practice ke liye hai."
  }
 ]

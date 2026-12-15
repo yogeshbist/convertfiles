@@ -59305,8 +59305,8 @@
    "fee_end": "2026-09-27",
    "correction_start": null,
    "correction_end": null,
-   "exam": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (OUT — view till 18 December) · Main exam: 20 December 2026",
-   "exam_hi": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (AA GAYA — 18 December tak dekho) · Main exam: 20 December 2026",
+   "exam": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (OUT — view till 18 December) · Mains call letter: 15 December 2026 · Main exam: 20 December 2026",
+   "exam_hi": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (AA GAYA — 18 December tak dekho) · Mains call letter: 15 December 2026 · Main exam: 20 December 2026",
    "result": "2026-12-11"
   },
   "guide": {
@@ -59326,7 +59326,7 @@
   },
   "en": {
    "name": "IBPS RRB PO Prelims 2026",
-   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result is OUT — declared on 11 December 2026. The prelims were held on 21–22 November 2026 for 4,256 Scale-I posts; qualified candidates sit the Main exam on 20 December 2026. Check your status on the official IBPS result login (open till 18 December).",
+   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result is OUT — declared on 11 December 2026, and the Mains call letter came on 15 December 2026. The prelims were held on 21–22 November 2026 for 4,256 Scale-I posts; qualified candidates sit the Main exam on 20 December 2026. Check your status on the official IBPS result login (open till 18 December) and download the mains call letter from ibps.in.",
    "qual": "Graduate in any discipline",
    "eligibility": [
     "Posts: 4,256 Officer Scale-I (Assistant Manager) posts in Regional Rural Banks under CRP RRBs-XV (total CRP vacancies across all posts: 13,757).",
@@ -59397,7 +59397,7 @@
   },
   "hi": {
    "name": "IBPS RRB PO Prelims 2026",
-   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result AA GAYA hai — 11 December 2026 ko ghoshit. Prelims 21–22 November 2026 ko hue the, 4,256 Scale-I posts ke liye; qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge. Apni sthiti official IBPS result login par dekho (18 December tak khula hai).",
+   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result AA GAYA hai — 11 December 2026 ko ghoshit, aur Mains call letter 15 December 2026 ko aa gaya hai. Prelims 21–22 November 2026 ko hue the, 4,256 Scale-I posts ke liye; qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge. Apni sthiti official IBPS result login par dekho (18 December tak khula hai) aur mains call letter ibps.in se download karo.",
    "qual": "किसी भी विषय में स्नातक (Graduate)",
    "eligibility": [
     "Posts: 4,256 Officer Scale-I (Assistant Manager) posts, kshetriya gramin bankon me, CRP RRBs-XV ke tahat (sabhi posts milakar CRP ki kul vacancies: 13,757)।",
@@ -60380,8 +60380,8 @@
    "fee_end": "2026-10-01",
    "correction_start": "2026-10-08",
    "correction_end": "2026-10-10",
-   "exam": "Paper-1: 23–28 November 2026 · Re-exam (cancelled shift): 2 December 2026",
-   "exam_hi": "Paper-1: 23–28 November 2026 · Re-exam (radd shift): 2 December 2026"
+   "exam": "Paper-1: 23–28 November 2026 · Re-exam (cancelled shift): 2 December 2026 · Tentative answer key + response sheet: 15 December 2026 (6 PM) to 18 December 2026 (6 PM) — objections ₹50/question on ssc.gov.in",
+   "exam_hi": "Paper-1: 23–28 November 2026 · Re-exam (radd shift): 2 December 2026 · Tentative answer key + response sheet: 15 December 2026 (shaam 6 baje) se 18 December 2026 (shaam 6 baje) tak — objections ₹50/prashn ssc.gov.in par"
   },
   "guide": {
    "en": null,
@@ -60390,7 +60390,7 @@
   "papers": [],
   "links": {
    "apply": "https://ssc.gov.in/",
-   "notice": null,
+   "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf",
    "site": "https://ssc.gov.in/",
    "result": "https://ssc.gov.in/home/candidate-result"
   },
@@ -60400,7 +60400,7 @@
   },
   "en": {
    "name": "SSC CPO 2026 Paper-1",
-   "tagline": "SSC CPO 2026 Paper-1 result is awaited — the exam was held from 23 to 28 November 2026 for 1,871 Sub-Inspector posts in Delhi Police, CAPFs and CISF, with a re-exam on 2 December for the cancelled shift. See the expected window and the official SSC result link.",
+   "tagline": "SSC CPO 2026 Paper-1 tentative answer key is OUT — released on 15 December 2026 with response sheets for 1,871 Sub-Inspector posts in Delhi Police, CAPFs and CISF. View your responses and raise objections (₹50 per question) on ssc.gov.in by 18 December 2026, 6 PM; the Paper-1 result is awaited after that.",
    "qual": "Graduate in any discipline (Delhi Police SI also needs a driving licence for LMV, as per the notice)",
    "eligibility": [
     "Posts: 1,871 Sub-Inspector posts — Delhi Police (Executive) 317, SI (GD) in CAPFs 1,320 and SI (Fire) in CISF 234.",
@@ -60472,7 +60472,7 @@
   },
   "hi": {
    "name": "SSC CPO 2026 Paper-1",
-   "tagline": "SSC CPO 2026 Paper-1 result ka intezaar hai — exam 23 se 28 November 2026 tak hua tha, Delhi Police, CAPF aur CISF me 1,871 Sub-Inspector posts ke liye, aur radd hui shift ka re-exam 2 December ko hua. Expected window aur SSC ka official result link dekho.",
+   "tagline": "SSC CPO 2026 Paper-1 ki tentative answer key AA GAYI hai — 15 December 2026 ko response sheets ke saath, Delhi Police, CAPF aur CISF me 1,871 Sub-Inspector posts ke liye. Apne responses dekho aur objections (₹50 prati prashn) ssc.gov.in par 18 December 2026 shaam 6 baje tak lagao; Paper-1 result uske baad aayega.",
    "qual": "Kisi bhi vishay me Graduate (Delhi Police SI ke liye notice ke hisaab se LMV driving licence bhi chahiye)",
    "eligibility": [
     "Posts: 1,871 Sub-Inspector posts — Delhi Police (Executive) 317, CAPF me SI (GD) 1,320 aur CISF me SI (Fire) 234।",
@@ -60737,8 +60737,8 @@
    "fee_end": "2026-07-21",
    "correction_start": "2026-07-29",
    "correction_end": "2026-07-30",
-   "exam": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026 · Document-upload status: 14 December 2026",
-   "exam_hi": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026 · Document-upload status: 14 December 2026",
+   "exam": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026 · Document-upload status: 14 December 2026 · Mains scores: 15 December 2026",
+   "exam_hi": "Prelims: 29 August 2026 · Prelims result: 15 October 2026 · Mains: 1 November 2026 · Mains result: 8 December 2026 · Interview call letter: 12 December 2026 · Document-upload status: 14 December 2026 · Mains scores: 15 December 2026",
    "result": "2026-12-08"
   },
   "guide": {
@@ -60758,7 +60758,7 @@
   },
   "en": {
    "name": "IBPS SO Mains 2026",
-   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result is OUT — declared on 8 December 2026, and the interview call letter came on 12 December 2026 and the document-upload status link opened on 14 December 2026. The Main exam was held on 1 November 2026 for 1,035 Specialist Officer posts. Check your interview shortlist status on the official IBPS result login.",
+   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result is OUT — declared on 8 December 2026, the interview call letter came on 12 December 2026, the document-upload status link opened on 14 December 2026 and Mains scores were released on 15 December 2026. The Main exam was held on 1 November 2026 for 1,035 Specialist Officer posts. Check your interview shortlist status and scores on the official IBPS links.",
    "qual": "Graduate / PG in the relevant discipline (IT, Agriculture, Law, HR, Marketing, Rajbhasha), as per the post",
    "eligibility": [
     "Posts: 1,035 Specialist Officer (Scale-I) posts — IT Officer, Agricultural Field Officer, Rajbhasha Adhikari, Law Officer, HR/Personnel Officer and Marketing Officer — in participating public-sector banks (raised from 745 during the cycle).",
@@ -60829,7 +60829,7 @@
   },
   "hi": {
    "name": "IBPS SO Mains 2026",
-   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result AA GAYA hai — 8 December 2026 ko ghoshit, aur interview call letter 12 December 2026 ko aa gaya hai aur document-upload status link 14 December 2026 ko khul gaya hai. Main exam 1 November 2026 ko hua tha, 1,035 Specialist Officer posts ke liye. Interview shortlist ki sthiti official IBPS result login par dekho.",
+   "tagline": "IBPS Specialist Officer (CRP SPL-XVI) Mains result AA GAYA hai — 8 December 2026 ko ghoshit, interview call letter 12 December 2026 ko aaya, document-upload status link 14 December 2026 ko khula aur Mains scores 15 December 2026 ko aa gaye hain. Main exam 1 November 2026 ko hua tha, 1,035 Specialist Officer posts ke liye. Interview shortlist ki sthiti aur scores official IBPS links par dekho.",
    "qual": "Post ke hisaab se sambandhit vishay (IT, Agriculture, Law, HR, Marketing, Rajbhasha) me Graduate / PG",
    "eligibility": [
     "Posts: 1,035 Specialist Officer (Scale-I) posts — IT Officer, Agricultural Field Officer, Rajbhasha Adhikari, Law Officer, HR/Personnel Officer aur Marketing Officer — bhag lene wale public-sector bankon me (cycle ke dauraan 745 se badhaye gaye)।",

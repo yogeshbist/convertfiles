@@ -5621,7 +5621,8 @@
   "photo_kind": "upload",
   "portal": "recruitment.jharkhand.gov.in",
   "posts": 1038,
-  "slug": "jrhms-cho-recruitment"
+  "slug": "jrhms-cho-recruitment",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt BOB/HRM/REC/ADVT/2026/20",
@@ -27175,7 +27176,8 @@
   "portal": "jkssb.nic.in",
   "posts": 127,
   "slug": "jkssb-je-mechanical-2026",
-  "model": "jkssb-je-mech-model-1"
+  "model": "jkssb-je-mech-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt No. 01/2026-27 (NT)",
@@ -32829,7 +32831,8 @@
   "portal": "recruit.rites.com",
   "posts": 5,
   "slug": "rites-technician-draughtsman-2026",
-  "model": "rites-technician-draughtsman-model-1"
+  "model": "rites-technician-draughtsman-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Vc. No. RG/50/26",
@@ -33057,7 +33060,8 @@
   "portal": "recruit.rites.com",
   "posts": 3,
   "slug": "rites-technical-assistant-2026",
-  "model": "rites-technical-assistant-model-1"
+  "model": "rites-technical-assistant-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. A-6/E-1/2026",
@@ -37785,7 +37789,8 @@
   "photo_kind": "upload",
   "portal": "mrvc.indianrailways.gov.in",
   "posts": 9,
-  "slug": "mrvc-project-engineer-st-2026"
+  "slug": "mrvc-project-engineer-st-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Vacancy Nos. RG/48/26 to RG/49/26 dated 16.11.2026",
@@ -38003,7 +38008,8 @@
   "portal": "rites.com",
   "posts": 6,
   "slug": "rites-sr-technical-assistant-2026",
-  "model": "rites-sr-technical-assistant-model-1"
+  "model": "rites-sr-technical-assistant-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Walk-in Interview Notice dated 16/11/2026 (no advt. number printed)",
@@ -39138,7 +39144,8 @@
   "photo_kind": "upload",
   "portal": "hpscb.bank.in",
   "posts": 1,
-  "slug": "hpscb-general-manager-2026"
+  "slug": "hpscb-general-manager-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. FTA 02/2026",
@@ -48910,7 +48917,8 @@
   "photo_kind": "upload",
   "portal": "careers.chennaimetrorail.org",
   "posts": 6,
-  "slug": "cmrl-gm-dgm-manager-2026"
+  "slug": "cmrl-gm-dgm-manager-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. H/E/Facility Managers/4471 of 2026-27",
@@ -54099,7 +54107,8 @@
     }
    ]
   },
-  "model": "psb-specialist-officer-model-1"
+  "model": "psb-specialist-officer-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "ap-police-slprb-recruitment-2026",
@@ -67508,7 +67517,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "hurl-executive-non-executive-ftc-2026",
@@ -70754,7 +70764,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "apsrtc-iti-apprentice-vijayawada-2026",

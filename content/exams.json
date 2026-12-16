@@ -80779,7 +80779,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "goa-ssc-group-c-model-1"
  },
  {
   "slug": "bank-of-maharashtra-generalist-officer-scale2-2026",
@@ -80992,7 +80993,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "bank-of-maharashtra-generalist-officer-model-1"
  },
  {
   "slug": "kmscl-various-posts-contract-2026",
@@ -81418,7 +81420,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "gssc-food-safety-veterinary-assistant-model-1"
  },
  {
   "slug": "mcc-bank-various-posts-2026",

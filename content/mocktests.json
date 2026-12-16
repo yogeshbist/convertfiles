@@ -8413,5 +8413,101 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne AFCAT 01/2027 ke <b>official pattern</b> (100 questions, 300 marks, 2 ghante, English only) ke hisaab se khud banaye hain. Asal exam me har sahi jawab par <b>+3</b> aur galat par <b>−1</b> milta hai — yani galat jawab par sawal ke marks ka 1/3 katta hai, isliye is practice test me negative 1/3 rakha gaya hai aur har sawal 1 mark ka mana gaya hai. Official notification me vishay-war ginati bandhi hui nahi hai, isliye subject-bantwara (General Awareness 25 · Verbal Ability 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32) <b>model ka apna</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bank-of-maharashtra-generalist-officer-model-1",
+  "exam_slug": "bank-of-maharashtra-generalist-officer-scale2-2026",
+  "kind": "model",
+  "title_en": "Bank of Maharashtra Generalist Officer Scale II — Model Paper (Sample Test)",
+  "title_hi": "Bank of Maharashtra Generalist Officer Scale II — मॉडल Paper (Sample Test)",
+  "crumb_en": "Bank of Maharashtra Generalist Officer",
+  "paper_en": "Model paper (sample test) on the official online-test pattern · English Language 20 · Quantitative Aptitude 20 · Reasoning Ability 20 · Professional Knowledge (Banking & Management) 90 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official online-test pattern par bana model paper (sample test) · English 20 · Quant 20 · Reasoning 20 · Professional Knowledge (Banking & Management) 90 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/bank-of-maharashtra-generalist-officer-model-1.json",
+  "sections": [
+   [
+    "English Language",
+    20
+   ],
+   [
+    "Quantitative Aptitude",
+    20
+   ],
+   [
+    "Reasoning Ability",
+    20
+   ],
+   [
+    "Professional Knowledge (Banking & Management)",
+    90
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Bank of Maharashtra Generalist Officer Scale II (Advt. AX1/HRM/Generalist Officer/Phase II/2026-27) ke <b>official pattern</b> ke hisaab se khud banaye hain: English Language 20, Quantitative Aptitude 20, Reasoning Ability 20, Professional Knowledge (Banking & Management) 90 — kul 150 sawal, 150 marks, 120 minute (asal exam me har section ka alag samay hai: 20/20/20/60 minute); galat jawab par us sawal ke marks ka 1/4 (0.25) negative, khaali par koi penalty nahi. Professional Knowledge ke topics (Banking & Management) ka bantwara model ka apna hai. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "goa-ssc-group-c-model-1",
+  "exam_slug": "goa-ssc-group-c-2026",
+  "kind": "model",
+  "title_en": "Goa SSC Group C — CBT-I Model Paper (Sample Test)",
+  "title_hi": "Goa SSC Group C — CBT-I मॉडल Paper (Sample Test)",
+  "crumb_en": "Goa SSC Group C CBT-I",
+  "paper_en": "Model paper (sample test) on the official CBT-I (screening) pattern · Konkani Language 10 · English & Comprehension 20 · Numerical Ability 10 · Reasoning 20 · 60 questions · 60 marks · 75 minutes · no negative marking",
+  "paper_hi": "Official CBT-I (screening) pattern par bana model paper (sample test) · Konkani 10 · English 20 · Numerical Ability 10 · Reasoning 20 · 60 सवाल · 60 अंक · 75 मिनट · कोई negative marking नहीं",
+  "minutes": 75,
+  "neg": "0",
+  "data": "mock/goa-ssc-group-c-model-1.json",
+  "sections": [
+   [
+    "Konkani Language",
+    10
+   ],
+   [
+    "English & Comprehension",
+    20
+   ],
+   [
+    "Numerical Ability",
+    10
+   ],
+   [
+    "Reasoning",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Goa Staff Selection Commission Advertisement No. 5 of Year 2026 ke <b>official CBT-I (screening) pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal), English & Comprehension 20, Numerical Ability 10, Reasoning 20 — kul 60 sawal, 60 marks, 75 minute, <b>koi negative marking nahi</b>. Konkani me 10 me se kam se kam 4 marks anivarya hain, warna merit me vichar nahi hoga. Model me Konkani shabd Roman script me hain; asal CBT me Konkani sawal Devanagari me aa sakte hain. Final merit CBT-II se banti hai (60 marks, post-wise subject ke saath), uske baad Skill/PET aur Computer Proficiency Test qualifying hain — ye paper sirf CBT-I ki practice ke liye hai. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "gssc-food-safety-veterinary-assistant-model-1",
+  "exam_slug": "gssc-food-safety-veterinary-assistant-2026",
+  "kind": "model",
+  "title_en": "Goa SSC Food Safety Officer & Veterinary Assistant — CBT-I Model Paper (Sample Test)",
+  "title_hi": "Goa SSC Food Safety Officer व Veterinary Assistant — CBT-I मॉडल Paper (Sample Test)",
+  "crumb_en": "Goa SSC Food Safety / Veterinary CBT-I",
+  "paper_en": "Model paper (sample test) on the official CBT-I (screening) pattern · Konkani Language 10 · English & Comprehension 20 · Numerical Ability 10 · Reasoning 20 · 60 questions · 60 marks · 75 minutes · no negative marking",
+  "paper_hi": "Official CBT-I (screening) pattern par bana model paper (sample test) · Konkani 10 · English 20 · Numerical Ability 10 · Reasoning 20 · 60 सवाल · 60 अंक · 75 मिनट · कोई negative marking नहीं",
+  "minutes": 75,
+  "neg": "0",
+  "data": "mock/gssc-food-safety-veterinary-assistant-model-1.json",
+  "sections": [
+   [
+    "Konkani Language",
+    10
+   ],
+   [
+    "English & Comprehension",
+    20
+   ],
+   [
+    "Numerical Ability",
+    10
+   ],
+   [
+    "Reasoning",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Goa Staff Selection Commission Advertisement No. 6 of Year 2026 (Food Safety Officer 5 + Veterinary Assistant 27) ke <b>official CBT-I (screening) pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal), English & Comprehension 20, Numerical Ability 10, Reasoning 20 — kul 60 sawal, 60 marks, 75 minute, <b>koi negative marking nahi</b>. Konkani me 10 me se kam se kam 4 marks anivarya hain, warna merit me vichar nahi hoga. Model me Konkani shabd Roman script me hain; asal CBT me Konkani sawal Devanagari me aa sakte hain. Final merit CBT-II se banti hai (80 marks, 100 minute, subject paper ke saath) — ye paper sirf CBT-I ki practice ke liye hai, dono posts ke liye common pattern par. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain."
  }
 ]

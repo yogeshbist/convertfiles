@@ -8256,5 +8256,162 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare questions ConvertFiles ne Col. R.D. Nikam Sainik Sahakari Bank Junior Officer ke <b>official online test pattern</b> (5 sections × 20 questions = 100 questions, 100 marks, kul 90 minute — Reasoning/English/Numerical 20-20 minute, Computer/GA 15-15 minute; har galat jawab par <b>0.25 ank negative</b>) ke hisaab se khud banaye hain. Ye bank ke asal questions <b>NAHI</b> hain. Asal test English aur Marathi dono medium me hoga — ye model paper English version hai. Online test ke baad oral test/interview alag se hoga. Ye ek co-operative bank hai, public sector bank nahi. Sirf practice ke liye hai.",
   "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare sawal ConvertFiles ne Col. R.D. Nikam Sainik Sahakari Bank Junior Officer ke <b>official online test pattern</b> (5 sections × 20 सवाल = 100 सवाल, 100 अंक, kul 90 मिनट; har galat jawab par <b>0.25 अंक negative</b>) ke hisaab se khud banaye hain. Ye bank ke asal sawal <b>NAHI</b> hain. Asal test English aur Marathi dono medium me hoga — ye model paper English version hai. Online test ke baad oral test/interview alag se hoga. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "ipa-it-division-model-3",
+  "exam_slug": "ipa-it-division-2026",
+  "kind": "model",
+  "title_en": "IPA Assistant Director (IT) — Model Paper 3 (Sample Test)",
+  "title_hi": "IPA Assistant Director (IT) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "IPA Assistant Director (IT)",
+  "paper_en": "Model paper 3 (sample test) on the official Assistant Director (IT) CBT pattern · Technical Domain Knowledge 50 · Reasoning Ability 15 · Quantitative Aptitude 15 · General Awareness 10 · English Language 10 · 100 questions · 120 minutes · −0.25",
+  "paper_hi": "Official Assistant Director (IT) CBT pattern par bana model paper 3 (sample test) · Technical Domain Knowledge 50 · Reasoning Ability 15 · Quantitative Aptitude 15 · General Awareness 10 · English Language 10 · 100 सवाल · 120 मिनट · −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ipa-it-division-model-3.json",
+  "sections": [
+   [
+    "Technical Domain Knowledge",
+    50
+   ],
+   [
+    "Reasoning Ability",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "General Awareness",
+    10
+   ],
+   [
+    "English Language",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Indian Ports Association IT Division (Advt. No. PHRD/220/IPA IT VERTICAL RECRUITMENT/2026) ke <b>official CBT pattern</b> (Technical 50, Reasoning 15, Quantitative Aptitude 15, General Awareness 10, English 10; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; minimum 40% qualifying; CBT 85% + interview 15%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Director (IT) post ke pattern par bana hai.</b> Senior posts (Joint Director / Deputy Director / Sr. Assistant Director) ka pattern alag hai (Technical 75 / Reasoning 15 / English 10) — unke liye is paper ka Technical + Reasoning + English hissa hi relevant hai, poora paper nahi.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Indian Ports Association IT Division (Advt. No. PHRD/220/IPA IT VERTICAL RECRUITMENT/2026) ke <b>official CBT pattern</b> (Technical 50, Reasoning 15, Quantitative Aptitude 15, General Awareness 10, English 10; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; minimum 40% qualifying; CBT 85% + interview 15%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein: ye paper SIRF Assistant Director (IT) post ke pattern par bana hai.</b> Senior posts (Joint Director / Deputy Director / Sr. Assistant Director) ka pattern alag hai (Technical 75 / Reasoning 15 / English 10) — unke liye is paper ka Technical + Reasoning + English hissa hi relevant hai, poora paper nahi."
+ },
+ {
+  "slug": "asrb-technical-assistant-model-3",
+  "exam_slug": "asrb-icar-technical-assistant",
+  "kind": "model",
+  "title_en": "ASRB ICAR Technical Assistant (T-3/T-4) Prelims — Model Paper 3 (Sample Test)",
+  "title_hi": "ASRB ICAR Technical Assistant (T-3/T-4) Prelims — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "ASRB Technical Assistant Prelims",
+  "paper_en": "Model paper 3 (sample test) on the official Prelims pattern · General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 · 100 questions · 60 minutes",
+  "paper_hi": "Official Prelims pattern par bana model paper 3 (sample test) · General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": 0.25,
+  "data": "mock/asrb-technical-assistant-model-3.json",
+  "sections": [
+   [
+    "General Knowledge",
+    25
+   ],
+   [
+    "General English",
+    25
+   ],
+   [
+    "General Agriculture",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne ASRB ICAR Technical Assistant (T-3/T-4) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 — kul 100 questions, 100 marks, 60 minute, galat jawab par 0.25 negative. Ye model <b>sirf Prelims</b> ka hai, jo qualifying hota hai; Mains (Paper-II) har functional group ka alag subject paper hota hai, isliye uska ek common model nahi banaya gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rssb-je-model-3",
+  "exam_slug": "rssb-junior-engineer-2026",
+  "kind": "model",
+  "title_en": "RSSB Junior Engineer (Civil) — Model Paper 3 (Sample Test)",
+  "title_hi": "RSSB Junior Engineer (Civil) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "RSSB JE Civil",
+  "paper_en": "Model paper 3 (sample test) on the official pattern · Part A — General Knowledge of Rajasthan 40 · Part B — Civil Engineering 80 · 120 questions · 120 marks · 120 minutes",
+  "paper_hi": "Official pattern par bana model paper 3 (sample test) · Part A — Rajasthan GK 40 · Part B — Civil Engineering 80 · 120 सवाल · 120 अंक · 120 मिनट",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/rssb-je-model-3.json",
+  "sections": [
+   [
+    "Part A — General Knowledge of Rajasthan",
+    40
+   ],
+   [
+    "Part B — Civil Engineering (Building Materials & Construction)",
+    12
+   ],
+   [
+    "Part B — Civil Engineering (Surveying)",
+    12
+   ],
+   [
+    "Part B — Civil Engineering (Soil Mechanics & Foundations)",
+    10
+   ],
+   [
+    "Part B — Civil Engineering (Hydraulics)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Irrigation)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (Highway Engineering)",
+    8
+   ],
+   [
+    "Part B — Civil Engineering (RCC & Steel Structures)",
+    10
+   ],
+   [
+    "Part B — Civil Engineering (Estimation & Management)",
+    6
+   ],
+   [
+    "Part B — Civil Engineering (Environmental Engineering)",
+    6
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne RSSB Junior Engineer (Advt No. 10/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: Part A — Rajasthan ka Samanya Gyan 40 · Part B — sambandhit subject 80 — kul 120 questions, 120 marks, 2 ghante, galat jawab par 1/3 negative, minimum qualifying 40%. Ye model <b>Civil branch</b> ka hai (Civil hi sabse bada group hai); Mechanical/Electrical ke liye Part B alag hoga, Part A common rahega. Dhyaan dein: asal RSSB exam me har sawal ke <b>5 options (A–E)</b> hote hain — E 'not attempted' ke liye hota hai; is site ke format me 4 options hain, isliye model me 4 hi options rakhe gaye hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "afcat-model-3",
+  "exam_slug": "afcat-01-2027",
+  "kind": "model",
+  "title_en": "AFCAT 01/2027 — Model Paper 3 (Sample Test)",
+  "title_hi": "AFCAT 01/2027 — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "AFCAT 01/2027",
+  "paper_en": "Model paper 3 (sample test) on the official AFCAT pattern · General Awareness 25 · Verbal Ability in English 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32 · 100 questions · 300 marks · 120 minutes · English only",
+  "paper_hi": "Official AFCAT pattern par bana model paper 3 (sample test) · General Awareness 25 · Verbal Ability in English 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32 · 100 सवाल · 300 अंक · 120 मिनट · English only",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/afcat-model-3.json",
+  "sections": [
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "Verbal Ability in English",
+    25
+   ],
+   [
+    "Numerical Ability",
+    18
+   ],
+   [
+    "Reasoning and Military Aptitude",
+    32
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne AFCAT 01/2027 ke <b>official pattern</b> (100 questions, 300 marks, 2 ghante, English only) ke hisaab se khud banaye hain. Asal exam me har sahi jawab par <b>+3</b> aur galat par <b>−1</b> milta hai — yani galat jawab par sawal ke marks ka 1/3 katta hai, isliye is practice test me negative 1/3 rakha gaya hai aur har sawal 1 mark ka mana gaya hai. Official notification me vishay-war ginati bandhi hui nahi hai, isliye subject-bantwara (General Awareness 25 · Verbal Ability 25 · Numerical Ability 18 · Reasoning & Military Aptitude 32) <b>model ka apna</b> hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

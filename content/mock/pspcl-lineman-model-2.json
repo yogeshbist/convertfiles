@@ -1,0 +1,1302 @@
+[
+  {
+    "src": 1,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Ohm's Law",
+    "q": "A current of 3 A flows through a 40 Ω resistor. What is the voltage across it?",
+    "options": [
+      "13.3 V",
+      "43 V",
+      "160 V",
+      "120 V"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 2,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Power",
+    "q": "A 10 Ω resistor carries 4 A. How much power is dissipated in it as heat?",
+    "options": [
+      "40 W",
+      "160 W",
+      "80 W",
+      "400 W"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 3,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Energy",
+    "q": "A 1500 W geyser runs for 4 hours. How many units (kWh) does it consume?",
+    "options": [
+      "4 units",
+      "1.5 units",
+      "6 units",
+      "10 units"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 4,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Series Circuits",
+    "q": "Resistors of 12 Ω, 18 Ω and 30 Ω are connected in series. What is the equivalent resistance?",
+    "options": [
+      "30 Ω",
+      "5.5 Ω",
+      "60 Ω",
+      "48 Ω"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 5,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Parallel Circuits",
+    "q": "A 6 Ω resistor and a 3 Ω resistor are connected in parallel. What is the equivalent resistance?",
+    "options": [
+      "9 Ω",
+      "4.5 Ω",
+      "2 Ω",
+      "1 Ω"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 6,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Resistivity",
+    "q": "A copper wire is 80 m long with cross-sectional area 2 sq mm. Taking resistivity of copper as 1.7 × 10⁻⁸ Ω·m, what is its resistance?",
+    "options": [
+      "0.34 Ω",
+      "1.36 Ω",
+      "6.8 Ω",
+      "0.68 Ω"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 7,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Power",
+    "q": "A 1500 W heater is rated for a 250 V supply. What current does it draw at full load?",
+    "options": [
+      "6 A",
+      "3.75 A",
+      "10 A",
+      "15 A"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 8,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "A transformer has 600 primary turns and 150 secondary turns. With 440 V applied to the primary, what is the secondary voltage (ideal)?",
+    "options": [
+      "55 V",
+      "220 V",
+      "110 V",
+      "1760 V"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 9,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "What is the full-load current of a 25 kVA single-phase transformer rated at 500 V on the side considered?",
+    "options": [
+      "50 A",
+      "25 A",
+      "20 A",
+      "125 A"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 10,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Energy",
+    "q": "A 3 kW load runs for 4 hours. If electricity costs ₹7 per unit, what is the energy cost?",
+    "options": [
+      "₹42",
+      "₹120",
+      "₹210",
+      "₹84"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 11,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Fundamentals",
+    "q": "The RMS value of a sinusoidal AC voltage is 230 V. What is its peak value, approximately?",
+    "options": [
+      "230 V",
+      "460 V",
+      "163 V",
+      "325 V"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 12,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Alternators",
+    "q": "A 2-pole alternator rotates at 3000 rpm. What frequency EMF does it generate?",
+    "options": [
+      "50 Hz",
+      "25 Hz",
+      "100 Hz",
+      "60 Hz"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 13,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Motors",
+    "q": "A flour-mill owner is checking the nameplate of a three-phase induction motor installed for a grinding machine. The plate states that the machine has 6 poles and is meant to run from the usual 50 Hz supply, while a tachometer shows the rotor itself turning slightly slower under load. What is the synchronous speed of the rotating magnetic field in this motor?",
+    "options": [
+      "1000 rpm",
+      "960 rpm",
+      "1500 rpm",
+      "750 rpm"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 14,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Motors",
+    "q": "An induction motor has a synchronous speed of 1000 rpm and runs at 940 rpm. What is its percentage slip?",
+    "options": [
+      "4%",
+      "6%",
+      "10%",
+      "16%"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 15,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Fundamentals",
+    "q": "What is the inductive reactance of a 0.1 H inductor on a 50 Hz supply (approximately)?",
+    "options": [
+      "15.7 Ω",
+      "62.8 Ω",
+      "5 Ω",
+      "31.4 Ω"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 16,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Three-Phase Power",
+    "q": "A balanced three-phase load draws 15 A line current at 400 V line voltage with power factor 0.9. What is the power consumed, approximately?",
+    "options": [
+      "5.40 kW",
+      "10.39 kW",
+      "9.35 kW",
+      "4.32 kW"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 17,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Ohm's Law",
+    "q": "A 24 V battery is connected across a 6 Ω resistor. What current flows?",
+    "options": [
+      "2 A",
+      "8 A",
+      "144 A",
+      "4 A"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 18,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Power",
+    "q": "What is the hot resistance of a 60 W lamp rated at 120 V?",
+    "options": [
+      "120 Ω",
+      "60 Ω",
+      "240 Ω",
+      "480 Ω"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 19,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Parallel Circuits",
+    "q": "Three 20 Ω resistors are connected in parallel. What is the equivalent resistance, approximately?",
+    "options": [
+      "60 Ω",
+      "20 Ω",
+      "10 Ω",
+      "6.67 Ω"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 20,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Basic Electrical",
+    "q": "During an electroplating demonstration in an ITI workshop, the DC supply ammeter remains steady at 2.5 A while the plating tank is kept switched on continuously for exactly 8 minutes. Assuming the current does not fluctuate during this interval, how much total electric charge passes through the electrolyte circuit?",
+    "options": [
+      "20 C",
+      "1200 C",
+      "480 C",
+      "2000 C"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 21,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Units",
+    "q": "Inductance is measured in which unit?",
+    "options": [
+      "Henry",
+      "Farad",
+      "Tesla",
+      "Siemens"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 22,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Measuring Instruments",
+    "q": "Ideally, the resistance of an ammeter should be:",
+    "options": [
+      "Very low, nearly zero",
+      "Very high",
+      "Equal to the load resistance",
+      "Infinite"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 23,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Measuring Instruments",
+    "q": "Ideally, the resistance of a voltmeter should be:",
+    "options": [
+      "Very high",
+      "Very low, nearly zero",
+      "Equal to the load resistance",
+      "Zero"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 24,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Measuring Instruments",
+    "q": "Which instrument is used to measure the resistance of an earth electrode?",
+    "options": [
+      "Wattmeter",
+      "Frequency meter",
+      "Earth tester",
+      "Power factor meter"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 25,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Fuses",
+    "q": "In an HRC fuse, the fuse element is surrounded by which filling material?",
+    "options": [
+      "Transformer oil",
+      "Silica sand",
+      "Water",
+      "Cotton wool"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 26,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Protective Devices",
+    "q": "A 30 mA RCCB is commonly provided in domestic installations mainly to protect against:",
+    "options": [
+      "Overload of lighting circuits only",
+      "Electric shock from earth leakage",
+      "High supply frequency",
+      "Low power factor"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 27,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Protective Devices",
+    "q": "In an MCB, the magnetic trip operates mainly during:",
+    "options": [
+      "Small overload for a long time",
+      "Low voltage",
+      "Earth leakage of a few milliamperes",
+      "Short circuit"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 28,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "A transformer transfers electrical energy from one circuit to another by the principle of:",
+    "options": [
+      "Self-induction only",
+      "Mutual induction",
+      "Electrolysis",
+      "Photoelectric effect"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 29,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "Transformer cores are commonly made of which material?",
+    "options": [
+      "Copper",
+      "Aluminium",
+      "Cast iron",
+      "Silicon steel"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 30,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "An auto-transformer differs from an ordinary two-winding transformer because it has:",
+    "options": [
+      "No core",
+      "Three separate windings",
+      "Only DC supply",
+      "Only one winding, part of which is common to both sides"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 31,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "DC Machines",
+    "q": "A DC generator converts:",
+    "options": [
+      "Electrical energy into mechanical energy",
+      "Mechanical energy into electrical energy",
+      "AC into DC without rotation",
+      "Heat directly into light"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 32,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Motors",
+    "q": "In a slip-ring (wound-rotor) induction motor, external resistance is inserted in the rotor circuit mainly to:",
+    "options": [
+      "Reduce the supply frequency",
+      "Increase starting torque and limit starting current",
+      "Make the motor run above synchronous speed",
+      "Convert it into a DC motor"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 33,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Motors",
+    "q": "An over-excited synchronous motor is often used in industry to:",
+    "options": [
+      "Improve the power factor",
+      "Reduce the supply voltage",
+      "Generate DC",
+      "Increase line frequency"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 34,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Motors",
+    "q": "A universal motor, as used in a mixer-grinder, can run on:",
+    "options": [
+      "AC supply only",
+      "DC supply only",
+      "Both AC and DC supply",
+      "Three-phase supply only"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 35,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "DC Machines",
+    "q": "Why should a DC series motor never be started on no load?",
+    "options": [
+      "Its speed can rise to a dangerously high value",
+      "It will not rotate at all",
+      "Its field winding will open",
+      "It will generate AC"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 36,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "DC Machines",
+    "q": "The field winding of a DC shunt motor is made with:",
+    "options": [
+      "Few turns of thick wire",
+      "No turns, only a permanent magnet in every case",
+      "Many turns of thin wire",
+      "Aluminium strip only"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 37,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Fundamentals",
+    "q": "During a bench demonstration, an instructor connects a coil whose winding resistance is treated as negligible across a sinusoidal supply and displays the voltage and current waveforms together on a dual-trace oscilloscope. The current waveform reaches its positive peak a quarter-cycle after the voltage waveform. This observation shows that, in such an ideal inductive circuit, the current:",
+    "options": [
+      "Leads the voltage by 90°",
+      "Lags the voltage by 90°",
+      "Is exactly in phase with the voltage",
+      "Is 180° opposite to the voltage"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 38,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Fundamentals",
+    "q": "A laboratory capacitor bank with negligible dielectric loss is energised from a sinusoidal test source while a power analyser records the phase relationship between the applied voltage and the charging current drawn by the bank. The analyser shows the current peak arriving a quarter-cycle earlier than the voltage peak. For this ideal capacitive load, the current therefore:",
+    "options": [
+      "Lags the voltage by 90°",
+      "Is exactly in phase with the voltage",
+      "Leads the voltage by 90°",
+      "Is 180° opposite to the voltage"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 39,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Units",
+    "q": "Apparent power in an AC circuit is expressed in:",
+    "options": [
+      "Watt only",
+      "Volt-ampere (VA)",
+      "Ohm",
+      "Henry"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 40,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Units",
+    "q": "A 2 HP motor delivers approximately how much mechanical power?",
+    "options": [
+      "2000 W",
+      "746 W",
+      "1000 W",
+      "1492 W"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 41,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Measuring Instruments",
+    "q": "Which meter records the electrical energy consumed by a consumer for billing?",
+    "options": [
+      "Ammeter",
+      "Earth tester",
+      "Phase sequence indicator",
+      "Energy meter (kWh meter)"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 42,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Tools",
+    "q": "A neon tester (line tester) is used to check:",
+    "options": [
+      "The exact value of current",
+      "Insulation resistance in megohms",
+      "Earth resistance",
+      "Whether a conductor is live (phase present)"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 43,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Overhead Lines",
+    "q": "ACSR stands for:",
+    "options": [
+      "All Copper Steel Rope",
+      "Aluminium Conductor Steel Reinforced",
+      "Aluminium Cable Single Rubber",
+      "Armoured Conductor Single Rod"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 44,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Overhead Lines",
+    "q": "A strain (dead-end) insulator is used where an overhead line:",
+    "options": [
+      "Runs straight on a tangent pole only",
+      "Goes underground",
+      "Crosses a river only",
+      "Terminates or changes direction"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 45,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Overhead Lines",
+    "q": "Corona discharge on a high-voltage overhead line is caused by:",
+    "options": [
+      "Earthing of the pole",
+      "Use of pin insulators",
+      "Low line voltage",
+      "Ionisation of air around the conductor"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 46,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "The silica gel in a transformer breather is used to:",
+    "options": [
+      "Cool the winding",
+      "Increase oil level",
+      "Filter copper particles",
+      "Absorb moisture from air entering the conservator"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 47,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "The conservator tank of a transformer allows for:",
+    "options": [
+      "Generation of extra voltage",
+      "Earthing of the neutral",
+      "Cooling by water",
+      "Expansion and contraction of transformer oil"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 48,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "Which device indicates the temperature of transformer oil / winding and can give an alarm?",
+    "options": [
+      "Buchholz relay only",
+      "Temperature indicator (OTI/WTI)",
+      "Lightning arrester",
+      "Tap changer"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 49,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Measuring Instruments",
+    "q": "What is the standard rated secondary voltage of a potential transformer (PT)?",
+    "options": [
+      "230 V",
+      "415 V",
+      "110 V",
+      "11 kV"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 50,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Lamps",
+    "q": "A sodium vapour lamp gives out light of which characteristic colour?",
+    "options": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "White like daylight in all cases"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 51,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Lamps",
+    "q": "In a fluorescent tube circuit, the starter helps to:",
+    "options": [
+      "Produce the light itself",
+      "Provide the initial voltage kick to strike the discharge",
+      "Step down the supply to 12 V",
+      "Act as an earth wire"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 52,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Wiring",
+    "q": "To control one lamp from three different places, which switch is used in addition to two-way switches?",
+    "options": [
+      "One-way switch only",
+      "Main switch",
+      "Intermediate switch",
+      "Bell push"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 53,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Fuses",
+    "q": "A fuse must always be connected in which wire of a single-phase circuit?",
+    "options": [
+      "Neutral wire",
+      "Earth wire",
+      "Both live and neutral in series with earth",
+      "Live (phase) wire"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 54,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Faults",
+    "q": "A lineman attending a no-supply complaint in a village lane finds that the service wire feeding a house has snapped cleanly at the pole clamp, leaving the house wiring completely disconnected from the supply, although the pole fuse is intact. Before repairing the break, he places a clamp meter on the disconnected service wire. What current will the meter show in this open-circuited condition?",
+    "options": [
+      "The maximum short-circuit current",
+      "About half of the normal load current",
+      "Zero current",
+      "Twice the normal load current"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 55,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Three-Phase Systems",
+    "q": "In a star-connected three-phase system, line current is:",
+    "options": [
+      "1.732 times phase current",
+      "Equal to phase current",
+      "Half the phase current",
+      "3 times phase current"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 56,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Three-Phase Systems",
+    "q": "In a delta-connected three-phase system, line voltage is:",
+    "options": [
+      "1.732 times phase voltage",
+      "Half the phase voltage",
+      "3 times phase voltage",
+      "Equal to phase voltage"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 57,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Protective Devices",
+    "q": "A surge arrester is connected between:",
+    "options": [
+      "Phase and neutral only",
+      "Line and earth",
+      "Two earth electrodes",
+      "Motor terminals only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 58,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Heating Elements",
+    "q": "The heating element of an electric geyser / room heater is commonly made of:",
+    "options": [
+      "Copper",
+      "Nichrome",
+      "Tungsten filament wire",
+      "Aluminium"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 59,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Cells and Batteries",
+    "q": "In the battery room of a 66 kV substation, a technician checks the vented cells that supply the DC control system with a hydrometer and finds the specific gravity of the liquid inside each cell to be about 1.20 in the discharged condition. This liquid, which takes part in the chemical reaction at the lead plates, is:",
+    "options": [
+      "Dilute hydrochloric acid",
+      "Dilute sulphuric acid",
+      "Sodium chloride solution",
+      "Distilled water only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 60,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Safety",
+    "q": "Before starting work on a circuit, lockout-tagout is done to:",
+    "options": [
+      "Increase the voltage",
+      "Test the fuse rating",
+      "Prevent accidental switching ON of the supply",
+      "Charge the battery"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 61,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Cells and Batteries",
+    "q": "When identical cells are connected in parallel, what happens?",
+    "options": [
+      "Voltage remains the same, current capacity increases",
+      "Voltage adds up, capacity remains the same",
+      "Both voltage and capacity become zero",
+      "Voltage decreases to half"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 62,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Supply Systems",
+    "q": "The standard three-phase low-tension (LT) supply voltage in India is:",
+    "options": [
+      "230 V, 60 Hz",
+      "415 V, 50 Hz",
+      "11 kV, 50 Hz",
+      "110 V, 50 Hz"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 63,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "A typical distribution transformer connection used to supply a 3-phase 4-wire system is:",
+    "options": [
+      "Star primary, delta secondary with neutral on secondary",
+      "Single-phase only",
+      "Delta primary, star secondary (Dyn11)",
+      "Open delta on both sides"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 64,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "While conducting a load test on a distribution transformer, an engineer gradually increases the load and records the efficiency at each step, noting that the iron loss stays almost constant whereas the copper loss keeps rising with the square of the load current. The recorded efficiency first improves, reaches its highest value, and then starts falling. This maximum efficiency occurs at the load where:",
+    "options": [
+      "Copper loss becomes zero",
+      "Iron loss becomes zero",
+      "Iron loss equals copper loss",
+      "Load power factor becomes zero"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 65,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Transformers",
+    "q": "Copper loss in a transformer varies with load current as:",
+    "options": [
+      "Proportional to the current only",
+      "Independent of current",
+      "Inversely proportional to current",
+      "Proportional to the square of the current"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 66,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Wiring",
+    "q": "In Indian domestic wiring colour code, the neutral wire is identified by which colour?",
+    "options": [
+      "Green",
+      "Blue",
+      "Red",
+      "Yellow"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 67,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Earthing",
+    "q": "Salt and charcoal are placed around an earth electrode mainly to:",
+    "options": [
+      "Insulate the electrode from soil",
+      "Reduce earth resistance by keeping soil moist and conductive",
+      "Increase earth resistance",
+      "Prevent current from entering earth"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 68,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "Switchgear",
+    "q": "In a vacuum circuit breaker, the arc is quenched in:",
+    "options": [
+      "Transformer oil",
+      "Vacuum",
+      "Compressed air only",
+      "Water"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 69,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "AC Motors",
+    "q": "A star-delta starter reduces the starting current of an induction motor to approximately:",
+    "options": [
+      "One-half of direct-on-line starting current",
+      "Twice the direct-on-line starting current",
+      "Zero",
+      "One-third of direct-on-line starting current"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 70,
+    "subject": "Trade (Wireman / Electrician, ITI level)",
+    "topic": "DC Machines",
+    "q": "A trainee is trying to predict which way an armature conductor of a DC motor will be pushed when it carries current between the north and south poles of the field magnets. His instructor asks him to stretch the thumb, forefinger and middle finger of his left hand mutually at right angles, pointing the forefinger along the field and the middle finger along the current. The thumb then indicates the direction of:",
+    "options": [
+      "Force / motion of a current-carrying conductor in a magnetic field (motor rule)",
+      "Induced EMF in a generator",
+      "Magnetic field around a straight wire only",
+      "Current in a capacitor"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 71,
+    "subject": "Punjabi Grammar",
+    "topic": "ਸੰਧੀ",
+    "q": "‘ਮਹਾਂ + ਆਤਮਾ’ ਦਾ ਸੰਧੀ-ਰੂਪ ਕੀ ਹੈ?",
+    "options": [
+      "ਮਹਾਤਮਾ",
+      "ਮਹਾਂਆਤਮਾ",
+      "ਮਹਾਤਮਾਂ",
+      "ਮਹਾਂਤਮਾ"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 72,
+    "subject": "Punjabi Grammar",
+    "topic": "ਸਮਾਸ",
+    "q": "‘ਮਾਂ-ਪਿਉ’ ਵਿੱਚ ਕਿਹੜਾ ਸਮਾਸ ਹੈ?",
+    "options": [
+      "ਦਵੰਦ ਸਮਾਸ",
+      "ਤਤਪੁਰਖ ਸਮਾਸ",
+      "ਬਹੁਬ੍ਰੀਹੀ ਸਮਾਸ",
+      "ਕਰਮਧਾਰਯ ਸਮਾਸ"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 73,
+    "subject": "Punjabi Grammar",
+    "topic": "ਵਿਰੋਧੀ ਸ਼ਬਦ",
+    "q": "ਅਧਿਆਪਕ ਨੇ ਬਲੈਕਬੋਰਡ ਉੱਤੇ ਵਾਕ ਲਿਖਿਆ — ‘ਪਿੰਡ ਦੀ ਪਾਣੀ ਵਾਲੀ ਟੈਂਕੀ ਬਹੁਤ ਉੱਚੀ ਥਾਂ ਉੱਤੇ ਬਣੀ ਹੋਈ ਹੈ।’ ਇਸ ਵਾਕ ਵਿੱਚ ਆਏ ਸ਼ਬਦ ‘ਉੱਚੀ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      "ਵੱਡੀ",
+      "ਲੰਬੀ",
+      "ਚੌੜੀ",
+      "ਨੀਵੀਂ"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 74,
+    "subject": "Punjabi Grammar",
+    "topic": "ਸਮਾਨਾਰਥੀ ਸ਼ਬਦ",
+    "q": "‘ਪਾਣੀ’ ਦਾ ਸਮਾਨਾਰਥੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      "ਜਲ",
+      "ਅੱਗ",
+      "ਹਵਾ",
+      "ਮਿੱਟੀ"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 75,
+    "subject": "Punjabi Grammar",
+    "topic": "ਸ਼ੁੱਧ ਸਪੈਲਿੰਗ",
+    "q": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸ਼ੁੱਧ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      "ਵਿਦਿਆਰਥਿ",
+      "ਵਿੱਦਿਆਰਥੀ",
+      "ਵਿਦਯਾਰਥੀ",
+      "ਵਿਦਿਆਰਥੀ"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 76,
+    "subject": "Punjabi Grammar",
+    "topic": "ਇੱਕ ਸ਼ਬਦ",
+    "q": "‘ਜਿਸ ਦਾ ਕੋਈ ਅੰਤ ਨਾ ਹੋਵੇ’ — ਇਸ ਲਈ ਇੱਕ ਸ਼ਬਦ ਕੀ ਹੈ?",
+    "options": [
+      "ਅਨੰਤ",
+      "ਅਮਰ",
+      "ਅਜਰ",
+      "ਅਚਲ"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 77,
+    "subject": "Punjabi Grammar",
+    "topic": "ਵਿਰਾਮ ਚਿੰਨ੍ਹ",
+    "q": "ਵਿਸਮਿਕ ਚਿੰਨ੍ਹ (!) ਕਿੱਥੇ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "ਹੈਰਾਨੀ ਜਾਂ ਖੁਸ਼ੀ ਵਾਲੇ ਵਾਕ ਦੇ ਅੰਤ ਵਿੱਚ",
+      "ਸਵਾਲ ਵਾਲੇ ਵਾਕ ਦੇ ਅੰਤ ਵਿੱਚ",
+      "ਹਰ ਵਾਕ ਦੇ ਵਿਚਕਾਰ",
+      "ਸਿਰਫ਼ ਸਿਰਲੇਖ ਵਿੱਚ"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 78,
+    "subject": "Punjabi Grammar",
+    "topic": "ਲਿੰਗ",
+    "q": "‘ਘੋੜਾ’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ਕੀ ਹੈ?",
+    "options": [
+      "ਘੋੜਿਆਂ",
+      "ਘੋੜੀ",
+      "ਘੋੜੇ",
+      "ਘੋੜਾ"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 79,
+    "subject": "Punjabi Grammar",
+    "topic": "ਵਚਨ",
+    "q": "‘ਕਿਤਾਬ’ ਦਾ ਬਹੁਵਚਨ ਕੀ ਹੈ?",
+    "options": [
+      "ਕਿਤਾਬਾਂ",
+      "ਕਿਤਾਬ",
+      "ਕਿਤਾਬੋਂ",
+      "ਕਿਤਾਬਿਆ"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 80,
+    "subject": "Punjabi Grammar",
+    "topic": "ਮੁਹਾਵਰਾ",
+    "q": "‘ਨੱਕ ਵਿੱਚ ਦਮ ਕਰਨਾ’ ਮੁਹਾਵਰੇ ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+    "options": [
+      "ਪਿਆਰ ਕਰਨਾ",
+      "ਮਦਦ ਕਰਨਾ",
+      "ਬਹੁਤ ਤੰਗ ਕਰਨਾ",
+      "ਚੁੱਪ ਰਹਿਣਾ"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 81,
+    "subject": "General Knowledge",
+    "topic": "Punjab GK",
+    "q": "Punjab was reorganised as a Punjabi-speaking state on which date?",
+    "options": [
+      "15 August 1947",
+      "26 January 1950",
+      "1 November 1966",
+      "1 November 1956"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 82,
+    "subject": "General Knowledge",
+    "topic": "Punjab GK",
+    "q": "Which of these rivers is NOT one of the five rivers after which Punjab (Panj-ab) is named?",
+    "options": [
+      "Yamuna",
+      "Sutlej",
+      "Beas",
+      "Ravi"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 83,
+    "subject": "General Knowledge",
+    "topic": "Sikh History",
+    "q": "The Khalsa Panth was founded by Guru Gobind Singh in which year?",
+    "options": [
+      "1469",
+      "1604",
+      "1699",
+      "1708"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 84,
+    "subject": "General Knowledge",
+    "topic": "Indian History",
+    "q": "A history textbook describes a decisive battle fought on 21 April 1526 near Panipat, where Babur's smaller but well-organised army, using field artillery effectively, defeated the much larger force of the Delhi Sultanate and opened the way for Mughal rule in northern India. Which Sultan was defeated and killed in this First Battle of Panipat?",
+    "options": [
+      "Ibrahim Lodi",
+      "Sher Shah Suri",
+      "Hemu",
+      "Rana Sanga"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 85,
+    "subject": "General Knowledge",
+    "topic": "Punjab GK",
+    "q": "What is the state tree of Punjab?",
+    "options": [
+      "Shisham",
+      "Peepal",
+      "Banyan",
+      "Neem"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 86,
+    "subject": "General Knowledge",
+    "topic": "Sikh History",
+    "q": "The Adi Granth (Guru Granth Sahib) was compiled under which Guru?",
+    "options": [
+      "Guru Nanak Dev",
+      "Guru Arjan Dev",
+      "Guru Gobind Singh",
+      "Guru Ram Das"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 87,
+    "subject": "General Knowledge",
+    "topic": "Indian Polity",
+    "q": "In a civics class, the teacher explains that one Part of the Indian Constitution contains the Fundamental Rights — including equality before law, freedom of speech and protection of life and personal liberty — which citizens can enforce through the courts. This Part III of the Constitution covers which range of Articles?",
+    "options": [
+      "Articles 36 to 51",
+      "Articles 52 to 78",
+      "Articles 5 to 11",
+      "Articles 12 to 35"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 88,
+    "subject": "General Knowledge",
+    "topic": "Punjab GK",
+    "q": "Punjab shares an international border with which country?",
+    "options": [
+      "Nepal",
+      "China",
+      "Bangladesh",
+      "Pakistan"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 89,
+    "subject": "General Knowledge",
+    "topic": "Punjab GK",
+    "q": "Maharaja Ranjit Singh made which city the capital of his empire?",
+    "options": [
+      "Lahore",
+      "Amritsar",
+      "Patiala",
+      "Kapurthala"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 90,
+    "subject": "General Knowledge",
+    "topic": "Punjab GK",
+    "q": "Harike Pattan, one of the largest wetlands in northern India and an important wintering ground for migratory birds coming from Siberia, lies at the confluence of two major rivers of Punjab near the border of Tarn Taran and Ferozepur districts. Which two rivers meet at Harike Pattan to form this wetland?",
+    "options": [
+      "Sutlej and Ravi",
+      "Sutlej and Beas",
+      "Beas and Ravi",
+      "Chenab and Jhelum"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 91,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Number Series",
+    "q": "In a reasoning test, a candidate is given the number sequence 7, 12, 20, 31, 45, ? and is told that the gaps between successive terms themselves follow a regular pattern, increasing by the same amount at every step. Applying that pattern carefully, which number should come next in the sequence?",
+    "options": [
+      "58",
+      "62",
+      "60",
+      "64"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 92,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Odd One Out",
+    "q": "Three of these numbers are prime and one is not. Which is the odd one out: 17, 23, 29, 35?",
+    "options": [
+      "35",
+      "17",
+      "23",
+      "29"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 93,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Coding",
+    "q": "In a school puzzle club, words are converted into numbers by adding together the alphabet position values of all their letters, so that PEN becomes 16 + 5 + 14 = 35. Using exactly the same rule, and taking A = 1, B = 2 and so on up to Z = 26, what number will the word ORANGE produce?",
+    "options": [
+      "54",
+      "58",
+      "60",
+      "63"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 94,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Simple Interest",
+    "q": "A sum of Rs. 12000 is lent at 8% per annum simple interest for 3 years. How much interest will it earn?",
+    "options": [
+      "Rs. 2880",
+      "Rs. 2400",
+      "Rs. 3200",
+      "Rs. 960"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 95,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Average",
+    "q": "What is the average of 12, 18, 25, 35, 40?",
+    "options": [
+      "26",
+      "25",
+      "28",
+      "30"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 96,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Direction",
+    "q": "A man walks towards North, then turns right and walks the same distance. In which direction is he from the starting point?",
+    "options": [
+      "South-East",
+      "North-West",
+      "North-East",
+      "South-West"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 97,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "HCF",
+    "q": "Find the highest common factor (HCF) of 36 and 48.",
+    "options": [
+      "6",
+      "18",
+      "12",
+      "24"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 98,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Blood Relation",
+    "q": "At a family gathering in Ludhiana, Simran introduces Meena to her friend by explaining the relationship step by step: Simran is the daughter of Raj, and Raj is Meena's own brother, so Meena has known Simran since her birth. Going by this description, how is Meena related to Simran?",
+    "options": [
+      "Mother",
+      "Sister",
+      "Aunt",
+      "Grandmother"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 99,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Speed",
+    "q": "A vehicle travels at 90 km/h. What is its speed in metres per second?",
+    "options": [
+      "25 m/s",
+      "20 m/s",
+      "30 m/s",
+      "15 m/s"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 100,
+    "subject": "Reasoning & Arithmetic",
+    "topic": "Profit and Loss",
+    "q": "A bicycle dealer in Patiala had purchased a geared cycle for Rs. 1450 before the monsoon season, but when the new models arrived he decided to clear the old stock even at a loss of 12% on his cost price. At what price did he finally sell that cycle to the customer?",
+    "options": [
+      "Rs. 1305",
+      "Rs. 1624",
+      "Rs. 1276",
+      "Rs. 1334"
+    ],
+    "correct": 3
+  }
+]

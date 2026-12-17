@@ -8509,5 +8509,140 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne Goa Staff Selection Commission Advertisement No. 6 of Year 2026 (Food Safety Officer 5 + Veterinary Assistant 27) ke <b>official CBT-I (screening) pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal), English & Comprehension 20, Numerical Ability 10, Reasoning 20 — kul 60 sawal, 60 marks, 75 minute, <b>koi negative marking nahi</b>. Konkani me 10 me se kam se kam 4 marks anivarya hain, warna merit me vichar nahi hoga. Model me Konkani shabd Roman script me hain; asal CBT me Konkani sawal Devanagari me aa sakte hain. Final merit CBT-II se banti hai (80 marks, 100 minute, subject paper ke saath) — ye paper sirf CBT-I ki practice ke liye hai, dono posts ke liye common pattern par. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "pspcl-lineman-model-2",
+  "exam_slug": "pspcl-lineman-apprentice-2026",
+  "kind": "model",
+  "title_en": "PSPCL Lineman Apprentice — Model Paper 2 (Sample Test)",
+  "title_hi": "PSPCL लाइनमैन अप्रेंटिस — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "PSPCL Lineman Apprentice",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Trade (Wireman/Electrician) 70 · Punjabi Grammar 10 · General Knowledge 10 · Reasoning & Arithmetic 10 · 100 questions · 120 minutes · no negative marking",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Trade (Wireman/Electrician) 70 · Punjabi Grammar 10 · General Knowledge 10 · Reasoning & Arithmetic 10 · 100 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/pspcl-lineman-model-2.json",
+  "sections": [
+   [
+    "Trade (Wireman / Electrician, ITI level)",
+    70
+   ],
+   [
+    "Punjabi Grammar",
+    10
+   ],
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "Reasoning & Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all questions were written by ConvertFiles from PSPCL's <b>official pattern</b> (Notification No. 01/Apprenticelineman/2026-27 dated 30 November 2026: 100 objective questions, 1 mark each, 120 minutes — Trade (Wireman/Electrician) 70, Punjabi Grammar 10, General Knowledge 10, Reasoning & Arithmetic 10; <b>no negative marking</b>; minimum qualifying marks <b>20%</b> for all categories; normalisation across shifts; the paper is bilingual English/Punjabi except Punjabi Grammar, which is in Punjabi only). These are <b>NOT</b> the board's actual (previous-year) questions. <b>This is a 1-year apprenticeship under the Apprentices Act, 1961 — NOT a permanent job:</b> the notification states it 'does not assure and [is not] considered as any kind of Job/appointment under PSPCL/PSTCL'; stipend is ₹10,560 per month. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne PSPCL ke <b>official pattern</b> (Notification No. 01/Apprenticelineman/2026-27, 30 November 2026: 100 objective sawal, har sawal 1 ank, 120 minute — Trade (Wireman/Electrician) 70, Punjabi Grammar 10, General Knowledge 10, Reasoning & Arithmetic 10; <b>koi negative marking nahi</b>; minimum qualifying marks sab categories ke liye <b>20%</b>; alag shifts me normalisation; paper bilingual English/Punjabi hai, Punjabi Grammar sirf Punjabi me hoti hai) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Ye Apprentices Act, 1961 ke tehat 1 saal ki apprenticeship hai — permanent naukri NAHI:</b> notification saaf kehta hai ki ye 'does not assure and [is not] considered as any kind of Job/appointment under PSPCL/PSTCL'; stipend ₹10,560 prati mahina hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
+ },
+ {
+  "slug": "uksssc-uniformed-constable-model-2",
+  "exam_slug": "uksssc-uniformed-constable-2026",
+  "kind": "model",
+  "title_en": "UKSSSC Uniformed Constable — Model Paper 2 (Sample Test)",
+  "title_hi": "UKSSSC Uniformed Constable — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UKSSSC Uniformed Constable",
+  "paper_en": "Model paper 2 (sample test) on the official written-test pattern · General Hindi 20 · General Knowledge and General Studies 40 · Uttarakhand Related Knowledge 40 · 100 questions · 100 marks · 120 minutes · −0.25",
+  "paper_hi": "Official written-test pattern par bana model paper 2 (sample test) · General Hindi 20 · General Knowledge and General Studies 40 · Uttarakhand Related Knowledge 40 · 100 सवाल · 100 अंक · 120 मिनट · −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/uksssc-uniformed-constable-model-2.json",
+  "sections": [
+   [
+    "General Hindi",
+    20
+   ],
+   [
+    "General Knowledge and General Studies",
+    40
+   ],
+   [
+    "Uttarakhand Related Knowledge",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKSSSC Uniformed Constable (Advt No. 84/UKSSSC/2026) ke <b>official pattern</b> (General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; qualifying Gen/OBC 45%, SC/ST 35%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> ye written test Advt 84/2026 ke saare uniformed posts ke liye common pattern par bana hai; physical standards/efficiency test post-wise alag hain — unke liye MCQ paper lagu nahi. Model me General Hindi section Hindi me hai, baaki sections English me; asal paper Hindi/English dono medium me aata hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKSSSC Uniformed Constable (Advt No. 84/UKSSSC/2026) ke <b>official pattern</b> (General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; qualifying Gen/OBC 45%, SC/ST 35%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> ye written test Advt 84/2026 ke saare uniformed posts ke liye common pattern par bana hai; physical standards/efficiency test post-wise alag hain — unke liye MCQ paper lagu nahi. Model me General Hindi section Hindi me hai, baaki sections English me; asal paper Hindi/English dono medium me aata hai."
+ },
+ {
+  "slug": "bpsc-aedo-model-2",
+  "exam_slug": "bpsc-aedo-2026",
+  "kind": "model",
+  "title_en": "BPSC AEDO Prelims (General Studies) — Model Paper 2 (Sample Test)",
+  "title_hi": "BPSC AEDO Prelims (General Studies) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "BPSC AEDO Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official Prelims pattern · General Studies (ek hi paper) · 150 questions · 150 marks · 120 minutes · −1/3 per wrong answer · Prelims only",
+  "paper_hi": "Official Prelims pattern par bana model paper 2 (sample test) · General Studies (एक ही paper) · 150 सवाल · 150 अंक · 120 मिनट · −1/3 प्रति गलत उत्तर · सिर्फ़ Prelims",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/bpsc-aedo-model-2.json",
+  "sections": [
+   [
+    "Ancient History",
+    22
+   ],
+   [
+    "Indian Polity",
+    22
+   ],
+   [
+    "General Science",
+    22
+   ],
+   [
+    "Geography",
+    20
+   ],
+   [
+    "Current Affairs & GK",
+    20
+   ],
+   [
+    "Bihar Special",
+    18
+   ],
+   [
+    "Indian Economy",
+    16
+   ],
+   [
+    "Environment",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne BPSC Assistant Education Development Officer (AEDO, Advt. No. 16/2026) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: General Studies ka ek hi paper — 150 sawal, 150 ank, 120 minute; galat jawab par 1/3 ank katauti. Ye model <b>sirf Prelims (GS)</b> ka hai — Mains alag hai, wo isme shamil nahi. Paper ke andar ka topic-bantwara (History 22 · Polity 22 · General Science 22 · Geography 20 · Current Affairs & GK 20 · Bihar Special 18 · Economy 16 · Environment 10) <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rrc-ncr-scouts-guides-model-2",
+  "exam_slug": "rrc-ncr-scouts-guides-quota-2026",
+  "kind": "model",
+  "title_en": "RRC NCR Scouts & Guides Quota — Model Paper 2 (Sample Test)",
+  "title_hi": "RRC NCR Scouts & Guides Quota — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "RRC NCR Scouts & Guides Quota",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Scouting & Guiding 28 · General Knowledge 12 · 40 questions · 60 minutes · Negative marking 1/3 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Scouting & Guiding 28 · General Knowledge 12 · 40 सवाल · 60 मिनट · गलत उत्तर पर 1/3 negative marking",
+  "minutes": 60,
+  "neg": "1/3",
+  "data": "mock/rrc-ncr-scouts-guides-model-2.json",
+  "sections": [
+   [
+    "Scouting & Guiding",
+    28
+   ],
+   [
+    "General Knowledge",
+    12
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Cell, North Central Railway (RRC NCR) ki Scouts & Guides Quota bharti (Employment Notice No. S&GQ/03/2026, dated 1 December 2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: written test me <b>40 objective questions (40 ank)</b>, 60 minute, galat objective jawab par <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise aadi, plus General Knowledge. <b>Ye model paper sirf 40 objective questions cover karta hai.</b> Asal written test me ek <b>essay (20 ank)</b> bhi hota hai aur <b>certificates ke 40 ank</b> alag se milte hain (kul 100 ank) — essay aur certificate marks is practice test me shamil NAHI hain. Section bantwara (Scouting & Guiding 28 · General Knowledge 12) hamara <b>model bantwara</b> hai — notice sirf kul 40 objective sawal, 60 minute aur 1/3 negative fix karta hai. Level-2 aur Level-1 ke exams alag hote hain; is paper ke sawal dono levels ke common syllabus par hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai.",
+  "note_hi": "नोट: यह एक <b>मॉडल Paper (Sample Test)</b> है — इसके सारे सवाल ConvertFiles ने Railway Recruitment Cell, North Central Railway (RRC NCR) की Scouts & Guides Quota भर्ती (Employment Notice No. S&GQ/03/2026, दिनांक 1 दिसंबर 2026) के <b>official pattern</b> के हिसाब से खुद बनाए हैं: written test में <b>40 objective questions (40 अंक)</b>, 60 मिनट, गलत objective जवाब पर <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise आदि, plus General Knowledge। <b>यह model paper सिर्फ 40 objective questions cover करता है।</b> असल written test में एक <b>essay (20 अंक)</b> भी होता है और <b>certificates के 40 अंक</b> अलग से मिलते हैं (कुल 100 अंक) — essay और certificate marks इस practice test में शामिल नहीं हैं। Section बंटवारा (Scouting & Guiding 28 · General Knowledge 12) हमारा <b>model बंटवारा</b> है — notice सिर्फ कुल 40 objective सवाल, 60 मिनट और 1/3 negative fix करता है। Level-2 और Level-1 के exams अलग होते हैं; इस paper के सवाल दोनों levels के common syllabus पर हैं। ये board के असल (previous-year) सवाल <b>नहीं</b> हैं। Test सिर्फ practice / preparation के लिए है।"
  }
 ]

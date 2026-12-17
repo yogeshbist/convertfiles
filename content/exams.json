@@ -82717,7 +82717,7 @@
     "Apply online only at bpsconline.bihar.gov.in after One Time Registration, under the 'Agriculture Department, Govt. of Bihar (Advt. No. 17/2026 to 21/2026)' listing (verified live on 17 December 2026, last date 12/01/2027). Form window 15 December 2026 to 12 January 2027.",
     "Fee is ₹100 for every candidate plus bank charges, payable by 11 January 2027 — one day before the form closes. If Aadhaar is not entered as ID in the online application, an extra biometric fee of ₹200 is payable.",
     "Age as on 1 August 2026: minimum 21 years; maximum UR male 37, UR female and BC/EBC 40, SC/ST 42 years. Every certificate relied upon must be issued on or before 12 January 2027.",
-    "Selection: written examination plus interview. Objective papers of 2 hours each — General Hindi 100 questions/100 marks (qualifying only, minimum 30, not counted in merit), General Knowledge 100/100, subject Paper-I 100/200 and Paper-II 100/200; merit on 500 written marks plus 50-mark interview and contract-service weightage. Negative marking 1/3 per wrong answer."
+    "Selection: written examination plus interview. Objective papers of 2 hours each — General Hindi 100 questions/100 marks (qualifying only, minimum 30, not counted in merit), General Knowledge 100/100, subject Paper-I 100/200 and Paper-II 100/200; merit on 500 written marks plus 50-mark interview and contract-service weightage. Every question has five options (A–E); mark E if you do not want to answer — leaving a question completely blank deducts 1/3 mark (no deduction for a wrong answer is stated in the notice)."
    ],
    "eligibility": [
     "Relevant subject degree for the post applied for, as printed in Advt 17–21/2026.",
@@ -82781,7 +82781,7 @@
     },
     {
      "q": "Exam pattern kya hai?",
-     "a": "Objective written exam: General Hindi 100Q/100 marks (sirf qualifying, 30 lazmi), General Knowledge 100/100, subject Paper-I aur II har ek 100Q/200 marks. Merit 500 written marks + 50 marks interview par; galat jawab par 1/3 negative."
+     "a": "Objective written exam: General Hindi 100Q/100 marks (sirf qualifying, 30 lazmi), General Knowledge 100/100, subject Paper-I aur II har ek 100Q/200 marks. Merit 500 written marks + 50 marks interview par; har sawal me 5 options (A–E) — jawab na dena ho to E mark karein, sawal khaali chhodne par 1/3 ank katega."
     }
    ],
    "kit": [
@@ -82806,7 +82806,7 @@
     "Sirf bpsconline.bihar.gov.in par One Time Registration ke baad online apply karen, 'Agriculture Department, Govt. of Bihar (Advt. No. 17/2026 to 21/2026)' listing ke neeche (17 दिसंबर 2026 ko live verify, last date 12/01/2027). Form window 15 दिसंबर 2026 se 12 January 2027।",
     "Fee har candidate ke liye ₹100 + bank charges hai, 11 January 2027 tak jama hogi — form band hone se ek din pehle. Online form me Aadhaar ID ke roop me nahi dala to ₹200 biometric fee extra lagegi।",
     "Umar 1 August 2026 ko: kam se kam 21 saal; adhiktam UR male 37, UR female aur BC/EBC 40, SC/ST 42 saal. Har certificate 12 January 2027 ya usse pehle jaari hona chahiye।",
-    "Selection: written examination + interview. Har paper objective, 2 ghante — General Hindi 100 sawal/100 marks (sirf qualifying, kam se kam 30, merit me nahi judta), General Knowledge 100/100, subject Paper-I 100/200 aur Paper-II 100/200; merit 500 written marks + 50 marks interview + contract-service weightage par. Galat jawab par 1/3 negative।"
+    "Selection: written examination + interview. Har paper objective, 2 ghante — General Hindi 100 sawal/100 marks (sirf qualifying, kam se kam 30, merit me nahi judta), General Knowledge 100/100, subject Paper-I 100/200 aur Paper-II 100/200; merit 500 written marks + 50 marks interview + contract-service weightage par. Har sawal me 5 options (A–E) hain; jawab na dena ho to E mark karna anivarya hai — sawal khaali chhodne par 1/3 ank katega (galat jawab par katauti notice me nahi likhi hai)।"
    ],
    "eligibility": [
     "Jis post ke liye apply kar rahe hain uski relevant subject degree, Advt 17–21/2026 ke hisaab se।",
@@ -82870,7 +82870,7 @@
     },
     {
      "q": "Exam pattern kya hai?",
-     "a": "Objective written exam: General Hindi 100Q/100 marks (sirf qualifying, 30 lazmi), General Knowledge 100/100, subject Paper-I aur II har ek 100Q/200 marks. Merit 500 written marks + 50 marks interview par; galat jawab par 1/3 negative."
+     "a": "Objective written exam: General Hindi 100Q/100 marks (sirf qualifying, 30 lazmi), General Knowledge 100/100, subject Paper-I aur II har ek 100Q/200 marks. Merit 500 written marks + 50 marks interview par; har sawal me 5 options (A–E) — jawab na dena ho to E mark karein, sawal khaali chhodne par 1/3 ank katega."
     }
    ],
    "kit": [
@@ -82885,7 +82885,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "bpsc-agriculture-assistant-director-model-1"
  },
  {
   "slug": "aiims-bhubaneswar-senior-resident-january-2027",

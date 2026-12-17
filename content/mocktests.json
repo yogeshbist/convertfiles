@@ -8644,5 +8644,34 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Railway Recruitment Cell, North Central Railway (RRC NCR) ki Scouts & Guides Quota bharti (Employment Notice No. S&GQ/03/2026, dated 1 December 2026) ke <b>official pattern</b> ke hisaab se khud banaye hain: written test me <b>40 objective questions (40 ank)</b>, 60 minute, galat objective jawab par <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise aadi, plus General Knowledge. <b>Ye model paper sirf 40 objective questions cover karta hai.</b> Asal written test me ek <b>essay (20 ank)</b> bhi hota hai aur <b>certificates ke 40 ank</b> alag se milte hain (kul 100 ank) — essay aur certificate marks is practice test me shamil NAHI hain. Section bantwara (Scouting & Guiding 28 · General Knowledge 12) hamara <b>model bantwara</b> hai — notice sirf kul 40 objective sawal, 60 minute aur 1/3 negative fix karta hai. Level-2 aur Level-1 ke exams alag hote hain; is paper ke sawal dono levels ke common syllabus par hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai.",
   "note_hi": "नोट: यह एक <b>मॉडल Paper (Sample Test)</b> है — इसके सारे सवाल ConvertFiles ने Railway Recruitment Cell, North Central Railway (RRC NCR) की Scouts & Guides Quota भर्ती (Employment Notice No. S&GQ/03/2026, दिनांक 1 दिसंबर 2026) के <b>official pattern</b> के हिसाब से खुद बनाए हैं: written test में <b>40 objective questions (40 अंक)</b>, 60 मिनट, गलत objective जवाब पर <b>1/3 negative marking</b>, bilingual (Hindi/English); syllabus — Scouting/Guiding history, organisation, Law & Promise आदि, plus General Knowledge। <b>यह model paper सिर्फ 40 objective questions cover करता है।</b> असल written test में एक <b>essay (20 अंक)</b> भी होता है और <b>certificates के 40 अंक</b> अलग से मिलते हैं (कुल 100 अंक) — essay और certificate marks इस practice test में शामिल नहीं हैं। Section बंटवारा (Scouting & Guiding 28 · General Knowledge 12) हमारा <b>model बंटवारा</b> है — notice सिर्फ कुल 40 objective सवाल, 60 मिनट और 1/3 negative fix करता है। Level-2 और Level-1 के exams अलग होते हैं; इस paper के सवाल दोनों levels के common syllabus पर हैं। ये board के असल (previous-year) सवाल <b>नहीं</b> हैं। Test सिर्फ practice / preparation के लिए है।"
+ },
+ {
+  "slug": "bpsc-agriculture-assistant-director-model-1",
+  "exam_slug": "bpsc-agriculture-assistant-director-2026",
+  "kind": "model",
+  "title_en": "BPSC Agriculture Assistant Director — Model Paper (Sample Test)",
+  "title_hi": "BPSC Agriculture Assistant Director — मॉडल Paper (Sample Test)",
+  "crumb_en": "BPSC Agriculture Assistant Director",
+  "paper_en": "Model paper (sample test) on the official written-exam pattern · General Knowledge 100 · Agricultural Engineering Paper-I 100 · Agricultural Engineering Paper-II 100 · 300 questions · 360 minutes · no negative marking for wrong answers in this practice test",
+  "paper_hi": "Official written-exam pattern par bana model paper (sample test) · General Knowledge 100 · Agricultural Engineering Paper-I 100 · Agricultural Engineering Paper-II 100 · 300 सवाल · 360 मिनट · इस practice test में गलत जवाब पर negative marking नहीं है",
+  "minutes": 360,
+  "neg": "0",
+  "data": "mock/bpsc-agriculture-assistant-director-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    100
+   ],
+   [
+    "Agricultural Engineering Paper-I",
+    100
+   ],
+   [
+    "Agricultural Engineering Paper-II",
+    100
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BPSC Agriculture Assistant Director (Advt. No. 17/2026 to 21/2026) ke <b>official written-exam pattern</b> ke hisaab se khud banaye hain. Ye paper sirf <b>merit wale papers</b> cover karta hai: General Knowledge 100, Agricultural Engineering Paper-I 100 aur Paper-II 100 — kul 300 sawal, 360 minute (asal exam me har paper 2 ghante ka alag hota hai). Subject papers sabse bade post-group <b>Assistant Director (Agricultural Engineering), 147 me se 50 posts</b> par hain; Statistics, Weights &amp; Measures, Chemistry aur Plant Protection ke subject papers alag honge. <b>General Hindi paper (100 sawal) sirf qualifying hai</b> — kam se kam 30 marks lazmi, merit me nahi judta — isliye wo is model me shamil nahi hai, use alag se taiyaar karein. Asal marking: GK 1 ank/sawal, subject papers 2 ank/sawal (kul 500 written marks + 50 marks interview); is practice test me har sawal 1 ank ka hai, isliye score ka percentage compare karein, kul ank nahi. <b>Asal jawab-niyam dhyaan se padhein:</b> har sawal me paanch options (A–E) hote hain; jawab na dena ho to <b>E mark karna anivarya hai</b> — sawal bilkul khaali chhodne par 1/3 ank kat jata hai. Notice me galat jawab par katauti nahi likhi hai, isliye is practice test me negative marking nahi rakhi gayi hai. Syllabus BPSC ki website par hai (GK/Hindi Combined Competitive Examination wala; Agricultural Engineering Bihar Agriculture Service Category-2 ke liye prescribed) — sawal unhi vishay-kshetron par bane hain, andar ka topic-bantwara model ka apna hai. Ye BPSC ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne BPSC Agriculture Assistant Director (Advt. No. 17/2026 to 21/2026) ke <b>official written-exam pattern</b> par khud banaye hain: General Knowledge 100, Agricultural Engineering Paper-I 100, Paper-II 100 — kul 300 sawal, 360 minute. Subject papers sabse bade post-group <b>Assistant Director (Agricultural Engineering), 50 posts</b> par hain. <b>General Hindi (100 sawal) sirf qualifying hai</b> (kam se kam 30 marks, merit me nahi judta), isliye is model me shamil nahi hai. Asal marking GK 1 ank/sawal aur subject 2 ank/sawal hai (500 written + 50 interview); practice me har sawal 1 ank ka hai. <b>Asal niyam:</b> har sawal me 5 options (A–E); jawab na dena ho to <b>E mark karna anivarya hai</b>, sawal khaali chhodne par 1/3 ank katega; galat jawab par katauti notice me nahi hai, isliye practice me negative marking nahi hai. Ye BPSC ke asal questions <b>NAHI</b> hain — sirf practice ke liye hai."
  }
 ]

@@ -1925,7 +1925,8 @@
   "portal": "rrbapply.gov.in",
   "posts": 191,
   "slug": "rrb-ministerial-isolated",
-  "model": "rrb-ministerial-model-1"
+  "model": "rrb-ministerial-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt 24-Exam/2026 & 25-Exam/2026",
@@ -39378,9 +39379,9 @@
    "apply_start": "2026-11-26",
    "correction_end": null,
    "correction_start": null,
-   "exam": null,
-   "exam_hi": null,
-   "fee_end": "2026-12-16"
+   "exam": "Form closed 16 December 2026 · Fee payment till 19 December 2026 · Physical test likely from the third week of January 2027 (GPRB notice, 10 December 2026)",
+   "exam_hi": "Form 16 December 2026 ko band · Fee 19 December 2026 tak · Physical test sambhavtah January 2027 ke teesre hafte se (GPRB notice, 10 December 2026)",
+   "fee_end": "2026-12-19"
   },
   "en": {
    "checklist": [
@@ -39607,7 +39608,8 @@
   "portal": "ojas.gujarat.gov.in",
   "posts": 13152,
   "slug": "gujarat-police-constable-technical-2026",
-  "model": "gujarat-police-constable-model-1"
+  "model": "gujarat-police-constable-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. SI(GD)/2026",
@@ -45012,13 +45014,13 @@
   "board_en": "Department of Women and Child Development, Government of Uttar Pradesh (ICDS)",
   "board_hi": "महिला एवं बाल विकास विभाग, उत्तर प्रदेश सरकार (ICDS)",
   "dates": {
-   "apply_end": "2026-12-16",
+   "apply_end": "2026-12-30",
    "apply_start": "2026-11-06",
    "correction_end": null,
    "correction_start": null,
    "exam": null,
    "exam_hi": null,
-   "fee_end": "2026-12-16"
+   "fee_end": "2026-12-30"
   },
   "en": {
    "checklist": [
@@ -45117,7 +45119,7 @@
     "Documents upload karen aur form submit karen — koi fee nahi hai.",
     "Merit list ka intezaar karen — koi exam nahi hota."
    ],
-   "tagline": "1,750 Anganwadi Helper posts (7 UP districts) — apply till 16 December 2026; women only, Intermediate pass; merit-based, no exam, no fee."
+   "tagline": "1,750 Anganwadi Helper posts (7 UP districts) — more districts open — apply till 30 December 2026; women only, Intermediate pass; merit-based, no exam, no fee."
   },
   "guide": {
    "en": null,
@@ -45220,15 +45222,15 @@
     "Documents upload karen aur form submit karen — koi fee nahi hai.",
     "Merit list ka intezaar karen — koi exam nahi hota."
    ],
-   "tagline": "1,750 Anganwadi Helper posts (7 UP districts) — apply 16 December 2026 tak; sirf mahilayein, Intermediate pass; merit-based, koi exam nahi, koi fee nahi."
+   "tagline": "1,750 Anganwadi Helper posts (7 UP districts) — aur districts khule hain — apply 30 December 2026 tak; sirf mahilayein, Intermediate pass; merit-based, koi exam nahi, koi fee nahi."
   },
   "links": {
    "apply": "https://upanganwadibharti.in/helper-v2/users/registration.php",
    "notice": null,
    "site": "https://upanganwadibharti.in/"
   },
-  "note_en": "Selection is merit-based — there is no written exam. This is an honorarium-based post, not a fixed government salary. Apply only for the centre of your own ward/gram sabha, and check your district's own last date.",
-  "note_hi": "Selection merit-based hai — koi written exam nahi hai. Ye honorarium-based post hai, fixed government salary nahi. Sirf apne hi ward/gram sabha ke centre ke liye apply karen, aur apne district ki apni last date check karen.",
+  "note_en": "District-wise dates: the 7 districts listed on this page closed by 16 December 2026, but MORE districts are still open on upanganwadibharti.in — Amroha till 17 Dec, Raebareli & Sultanpur till 19 Dec, Pratapgarh till 24 Dec, Saharanpur & Muzaffarnagar till 30 December 2026. Selection is merit-based — no written exam. Honorarium-based post, not a fixed government salary. Apply only for your own ward/gram sabha centre.",
+  "note_hi": "District-wise dates: is page par diye 7 districts 16 December 2026 tak band ho gaye, lekin upanganwadibharti.in par AUR districts abhi khule hain — Amroha 17 Dec tak, Raebareli aur Sultanpur 19 Dec tak, Pratapgarh 24 Dec tak, Saharanpur aur Muzaffarnagar 30 December 2026 tak. Selection merit-based hai — koi written exam nahi. Ye honorarium-based post hai, fixed government salary nahi. Sirf apne ward/gram sabha ke centre ke liye apply karen.",
   "photo_kind": "upload",
   "portal": "upanganwadibharti.in",
   "posts": 1750,
@@ -51186,11 +51188,11 @@
   "advt": "Advt. No. PHRD/220/IPA IT VERTICAL RECRUITMENT/2026",
   "board_en": "Indian Ports Association (IPA)",
   "board_hi": "भारतीय पत्तन संघ (IPA)",
-  "posts": 11,
+  "posts": 16,
   "dates": {
    "apply_start": "2026-11-25",
-   "apply_end": "2026-12-16",
-   "fee_end": "2026-12-16",
+   "apply_end": "2026-12-23",
+   "fee_end": "2026-12-23",
    "correction_start": null,
    "correction_end": null,
    "exam": null,
@@ -51209,10 +51211,10 @@
   },
   "en": {
    "name": "Indian Ports Association IT Division Recruitment 2026",
-   "tagline": "11 IT posts — Joint Director 1 + Dy Director 3 + Sr Asst Director 3 + Asst Director 4; apply online 25 November–16 December 2026; 3-year fixed-term contract.",
+   "tagline": "16 IT posts — Joint Director 1 + Dy Director 5 + Sr Asst Director 6 + Asst Director 4; apply online 25 November–23 December 2026 (extended); 3-year fixed-term contract.",
    "qual": "B.E./B.Tech (CSE/IT/AI/Data Science/ECE/Electronics) or MCA, ≥60%; experience post-wise; age 30–50 as on 16/12/2026",
    "specs": [
-    "11 posts in the IT Division of the Indian Ports Association — Joint Director (IT) 1 (Mumbai), Deputy Director (IT) 3, Senior Assistant Director (IT) 3, Assistant Director (IT) 4. Advertisement No. PHRD/220/IPA IT VERTICAL RECRUITMENT/2026 dated 13.11.2026.",
+    "16 posts in the IT Division of the Indian Ports Association — Joint Director (IT) 1 (Mumbai), Deputy Director (IT) 5, Senior Assistant Director (IT) 6, Assistant Director (IT) 4. Advertisement No. PHRD/220/IPA IT VERTICAL RECRUITMENT/2026 dated 13.11.2026.",
     "This is a CONTRACTUAL recruitment — Fixed Term Employment Contract of 3 years, extendable. It is not a regular/permanent post.",
     "Eligibility: full-time B.E./B.Tech in CSE/IT/AI/AI&ML/Data Science/ECE/Electronics OR full-time MCA, with at least 60% aggregate. Experience: Joint Director — 12 years (including 5 years in enterprise IT/ERP); Deputy Director — 6 years (including 2 years); Senior Assistant Director — 4 years (including 1 year); Assistant Director — no experience required (freshers eligible).",
     "Age as on 16.12.2026: Joint Director 50 years; Deputy Director 40 years; Senior Assistant Director 35 years; Assistant Director 30 years. No age relaxation is printed in the notice.",
@@ -51306,10 +51308,10 @@
   },
   "hi": {
    "name": "भारतीय पत्तन संघ IT प्रभाग भर्ती 2026",
-   "tagline": "11 IT posts — Joint Director 1 + Dy Director 3 + Sr Asst Director 3 + Asst Director 4; 25 नवंबर–16 दिसंबर 2026 online apply; 3 saal ka fixed-term contract।",
+   "tagline": "16 IT posts — Joint Director 1 + Dy Director 5 + Sr Asst Director 6 + Asst Director 4; 25 नवंबर–23 दिसंबर 2026 online apply (date badhi); 3 saal ka fixed-term contract।",
    "qual": "B.E./B.Tech (CSE/IT/AI/Data Science/ECE/Electronics) ya MCA, ≥60%; experience post-wise; age 30–50 (16/12/2026 ko)",
    "specs": [
-    "11 posts — Indian Ports Association ke IT Division me: Joint Director (IT) 1 (Mumbai), Deputy Director (IT) 3, Senior Assistant Director (IT) 3, Assistant Director (IT) 4. Advertisement No. PHRD/220/IPA IT VERTICAL RECRUITMENT/2026 (13.11.2026).",
+    "16 posts — Indian Ports Association ke IT Division me: Joint Director (IT) 1 (Mumbai), Deputy Director (IT) 5, Senior Assistant Director (IT) 6, Assistant Director (IT) 4. Advertisement No. PHRD/220/IPA IT VERTICAL RECRUITMENT/2026 (13.11.2026).",
     "Ye CONTRACTUAL recruitment hai — 3 saal ka Fixed Term Employment Contract, extendable. Ye regular/permanent post nahi hai.",
     "Eligibility: full-time B.E./B.Tech (CSE/IT/AI/AI&ML/Data Science/ECE/Electronics) ya full-time MCA, kam se kam 60% aggregate. Experience: Joint Director — 12 saal (5 saal enterprise IT/ERP me); Deputy Director — 6 saal (2 saal); Senior Assistant Director — 4 saal (1 saal); Assistant Director — koi experience nahi (freshers eligible).",
     "Age 16.12.2026 ko: Joint Director 50 saal; Deputy Director 40 saal; Senior Assistant Director 35 saal; Assistant Director 30 saal. Notice me koi age relaxation nahi likhi hai.",
@@ -51401,7 +51403,9 @@
     }
    ]
   },
-  "model": "ipa-it-division-model-1"
+  "model": "ipa-it-division-model-1",
+  "note_en": "VACANCIES INCREASED + LAST DATE EXTENDED: IPA supplementary notice dated 7 December 2026 raises Deputy Director (IT) from 3 to 5 and Senior Assistant Director (IT) from 3 to 6 — total 16 posts (was 11) — and extends the last date from 16 to 23 December 2026.",
+  "note_hi": "VACANCY BADHI + LAST DATE BADHI: IPA supplementary notice 7 December 2026 ke mutabiq Deputy Director (IT) 3 se 5 aur Senior Assistant Director (IT) 3 se 6 ho gaye hain — kul 16 posts (pehle 11) — aur last date 16 se badhkar 23 December 2026 ho gayi hai."
  },
  {
   "slug": "dibd-bhashini-young-professional-2026",
@@ -54117,12 +54121,12 @@
   "posts": 2197,
   "dates": {
    "apply_start": "2026-11-27",
-   "apply_end": "2026-12-16",
-   "fee_end": "2026-12-16",
+   "apply_end": "2026-12-26",
+   "fee_end": "2026-12-26",
    "correction_start": null,
    "correction_end": null,
-   "exam": null,
-   "exam_hi": null
+   "exam": "PC prelims: 31 January 2027 · SI prelims: 28 February 2027",
+   "exam_hi": "PC prelims: 31 January 2027 · SI prelims: 28 February 2027"
   },
   "links": {
    "apply": "https://slprb.ap.gov.in/apply-online/pc-civil",
@@ -54137,8 +54141,8 @@
   },
   "en": {
    "name": "Andhra Pradesh Police (SLPRB) Constable, SI, Driver & More Recruitment 2026",
-   "tagline": "2,197 posts across 7 notifications — SCT PC 1,156 + SI 378 + PC Communications 200 + PC Driver/Mechanic 213 + SI Communications/PTO 60 + FSL Scientific Assistant 43 + Driver Operator 147; apply online 27 November–16 December 2026.",
-   "qual": "Intermediate (Constable/Warder/Driver); Degree (SI); age 18–32 (PC) / 21–27 (SI) as on 1 July 2026",
+   "tagline": "2,197 posts across 7 notifications — SCT PC 1,156 + SI 378 + PC Communications 200 + PC Driver/Mechanic 213 + SI Communications/PTO 60 + FSL Scientific Assistant 43 + Driver Operator 147; apply online 27 November–26 December 2026 (extended).",
+   "qual": "Intermediate (Constable/Warder/Driver); Degree (SI); age 18–32 (PC) / 21–27 (SI) as on 1 July 2026 — upper age limit raised by 2 years (16 Dec 2026 press note)",
    "specs": [
     "2,197 posts across 7 notifications of the State Level Police Recruitment Board, Andhra Pradesh — published 16/17 September 2026 (No. 94 published 17.09.2026), with online applications 27 November 2026 to 16 December 2026. All 7 notifications are listed on the SLPRB recruitment page (slprb.ap.gov.in/UI/recruitments) with the same apply window.",
     "Post-wise: Notification No. 91 — SCT Police Constable (Civil/AR/Firemen/Warder) 1,156 (SCT PC Civil 542, PC AR 285, Firemen in APSDRF 158, Warder Men 150, Warder Women 21); No. 81 — SCT Sub Inspector 378 (SCT SI Civil 253, SI AR 116, SI SPF 9); No. 92 — SCT PC Communications 200; No. 93 — SCT PC Driver/Mechanic 213 (Mechanics 15, Drivers 198); No. 82 — SCT SI Communications/PTO 60 (SI Communications 50, SI PTO 10); No. 83 — FSL Scientific Assistant 43 (Physical 10, Chemical 13, Biology/Serology 20); No. 94 — Driver Operator in Fire Services 147 (Men).",
@@ -54236,8 +54240,8 @@
   },
   "hi": {
    "name": "आंध्र प्रदेश पुलिस (SLPRB) कॉन्स्टेबल, SI, ड्राइवर और अन्य भर्ती 2026",
-   "tagline": "2,197 posts, 7 notifications — SCT PC 1,156 + SI 378 + PC Communications 200 + PC Driver/Mechanic 213 + SI Communications/PTO 60 + FSL Scientific Assistant 43 + Driver Operator 147; 27 नवंबर–16 दिसंबर 2026 online apply।",
-   "qual": "Intermediate (Constable/Warder/Driver); Degree (SI); age 18–32 (PC) / 21–27 (SI), 1 July 2026 ko",
+   "tagline": "2,197 posts, 7 notifications — SCT PC 1,156 + SI 378 + PC Communications 200 + PC Driver/Mechanic 213 + SI Communications/PTO 60 + FSL Scientific Assistant 43 + Driver Operator 147; 27 नवंबर–26 दिसंबर 2026 online apply (date badhi)।",
+   "qual": "Intermediate (Constable/Warder/Driver); Degree (SI); age 18–32 (PC) / 21–27 (SI), 1 July 2026 ko — upper age limit 2 saal badhi (16 Dec 2026 press note)",
    "specs": [
     "2,197 posts — State Level Police Recruitment Board, Andhra Pradesh ki 7 notifications me — 16/17 सितंबर 2026 ko publish hui (No. 94: 17.09.2026), online applications 27 नवंबर 2026 se 16 दिसंबर 2026 tak. Saari 7 notifications SLPRB recruitment page (slprb.ap.gov.in/UI/recruitments) par listed hain, ek hi apply window ke saath.",
     "Post-wise: Notification No. 91 — SCT Police Constable (Civil/AR/Firemen/Warder) 1,156 (SCT PC Civil 542, PC AR 285, Firemen in APSDRF 158, Warder Men 150, Warder Women 21); No. 81 — SCT Sub Inspector 378 (SCT SI Civil 253, SI AR 116, SI SPF 9); No. 92 — SCT PC Communications 200; No. 93 — SCT PC Driver/Mechanic 213 (Mechanics 15, Drivers 198); No. 82 — SCT SI Communications/PTO 60 (SI Communications 50, SI PTO 10); No. 83 — FSL Scientific Assistant 43 (Physical 10, Chemical 13, Biology/Serology 20); No. 94 — Driver Operator in Fire Services 147 (Men).",
@@ -54333,7 +54337,9 @@
     }
    ]
   },
-  "model": "ap-police-pc-prelims-model-1"
+  "model": "ap-police-pc-prelims-model-1",
+  "note_en": "LAST DATE EXTENDED: SLPRB press note dated 16 December 2026 extends SI (Civil/AR/SPF) and PC (Civil/AR)/Fireman/Warder applications to 26 December 2026, 5:00 PM, and raises the upper age limit by 2 years. Application dates for the other five notifications (SI Communications/PTO, PC Communications, PC Driver/Mechanic, FSL Scientific Assistant, Driver Operator) are not announced yet — the board says they will be informed shortly.",
+  "note_hi": "LAST DATE BADH GAYI: SLPRB press note 16 December 2026 ke mutabiq SI (Civil/AR/SPF) aur PC (Civil/AR)/Fireman/Warder ke form ab 26 December 2026, shaam 5 baje tak bhare ja sakte hain, aur upper age limit 2 saal badha di gayi hai. Baaki paanch notifications (SI Communications/PTO, PC Communications, PC Driver/Mechanic, FSL Scientific Assistant, Driver Operator) ki application dates abhi ghoshit nahi hain — board ne kaha hai ki jald batayi jayengi."
  },
  {
   "slug": "upsc-nda-na-1-2027",
@@ -57330,7 +57336,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ccl-apprentices-2026-27",
@@ -57772,7 +57779,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "rrc-ncr-scouts-guides-quota-2026",
@@ -74845,7 +74853,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ihbas-faculty-2026",
@@ -79749,7 +79758,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "grid-india-graduate-apprentice-2026",

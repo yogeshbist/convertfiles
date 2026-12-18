@@ -14913,13 +14913,13 @@
   "board_en": "Agricultural Scientists Recruitment Board (ASRB), Indian Council of Agricultural Research (ICAR)",
   "board_hi": "कृषि वैज्ञानिक भर्ती बोर्ड (ASRB), भारतीय कृषि अनुसंधान परिषद (ICAR)",
   "dates": {
-   "apply_end": "2026-12-17",
+   "apply_end": "2026-12-31",
    "apply_start": "2026-11-18",
-   "correction_end": "2026-12-20",
-   "correction_start": "2026-12-18",
+   "correction_end": null,
+   "correction_start": null,
    "exam": "Prelims February 2027 (tentative)",
    "exam_hi": "प्रारंभिक परीक्षा फ़रवरी 2027 (अस्थायी)",
-   "fee_end": "2026-12-17"
+   "fee_end": "2026-12-31"
   },
   "en": {
    "checklist": [
@@ -14942,25 +14942,25 @@
     "Do not apply for more than one functional group.",
     "Do not apply with a 3-year engineering diploma for a non-Workshop group — it is accepted only for Workshop Staff groups.",
     "Do not forget the Bharatkosh receipt — the form is incomplete without it.",
-    "Do not miss the 17 December 2026, 11:59 PM deadline."
+    "Do not miss the extended 31 December 2026, 11:59 PM deadline."
    ],
    "dos": [
     "Choose only ONE functional group/subgroup — more than one group is not allowed.",
     "Check the relevant Bachelor's degree for your group in the notification before applying.",
     "Pay through Bharatkosh and upload the receipt with the form.",
     "Upload a white-background photo (max 200 KB, face at least two-thirds of the frame, no spectacles).",
-    "Use the correction window (18–20 December 2026) if you made a mistake — it is only 3 days."
+    "After submitting, watch the portal for the correction window — the original 18–20 December 2026 window was not revised in the extension notice."
    ],
    "eligibility": [
     "1,393 vacancies — Technical Assistant (T-3) 1,254 and Senior Technical Assistant (T-4) 139, in ICAR institutes across India. The notification (F. No. 2(2)/2025-Exam) is dated 11 November 2026.",
     "Education: a relevant Bachelor's degree for the functional group you choose. A 3-year engineering diploma is accepted only for Workshop Staff groups. Choose only ONE functional group/subgroup — applying for more than one group is not allowed.",
     "Age: 21–30 years as on 17 December 2026, with relaxation as per Government of India rules.",
     "Selection: Prelims (100 questions, 100 marks, 1 hour, −0.25 per wrong answer; qualifying 30% UR, 25% EWS/OBC, 20% SC/ST/PwBD) then Mains (100 questions, 300 marks, 2 hours, −1 per wrong answer, same qualifying percentages). There is no interview. Prelims are tentatively in February 2027.",
-    "Apply online only on asrb.gov.in from 18 November to 17 December 2026, 11:59 PM. Correction window: 18–20 December 2026."
+    "Apply online only on asrb.gov.in from 18 November 2026. The last date was extended from 17 December to 31 December 2026, 11:59 PM by ASRB notice F. No. 2(2)/2025-Exam (Pt-II) dated 17 December 2026. The extension notice does not give a revised fee-payment deadline or correction window — check your application account on the portal for both."
    ],
    "extra_faq": [
     {
-     "a": "17 December 2026, up to 11:59 PM, online only on asrb.gov.in. The application window opens on 18 November 2026. Correction window: 18–20 December 2026.",
+     "a": "31 December 2026, up to 11:59 PM (extended from 17 December by ASRB notice dated 17 December 2026), online only on asrb.gov.in. The application window opened on 18 November 2026. A revised correction window has not been announced in the extension notice.",
      "q": "What is the last date to apply for ASRB ICAR Technical Assistant 2026?"
     },
     {
@@ -14974,7 +14974,7 @@
    ],
    "fees": [
     "Fee per post: ₹300 for UR, ₹150 for EWS/OBC. Applying for both posts: ₹600 (UR) / ₹300 (EWS/OBC). SC/ST/PwBD/women and ex-servicemen pay nothing. Pay through Bharatkosh and upload the receipt with the form.",
-    "Pay the fee before the final submission on 17 December 2026, 11:59 PM."
+    "Pay the fee through Bharatkosh before final submission; the original fee date was 17 December 2026 and the extension notice does not state a revised fee deadline, so pay and upload the receipt well before 31 December 2026, 11:59 PM."
    ],
    "fees_short": "₹300 per post (UR); ₹150 (EWS/OBC); nil for SC/ST/PwBD/women/ESM",
    "kit": [
@@ -14993,7 +14993,7 @@
     "Applying for more than one functional group",
     "Using a 3-year diploma for a non-Workshop group",
     "Forgetting the Bharatkosh receipt",
-    "Missing the 17 December 2026 deadline"
+    "Missing the extended 31 December 2026 deadline"
    ],
    "name": "ASRB ICAR Technical Assistant (T-3) & Senior Technical Assistant (T-4) 2026",
    "qual": "Relevant Bachelor's degree (3-year engineering diploma only for Workshop Staff groups)",
@@ -15006,10 +15006,10 @@
     "Choose ONE functional group/subgroup matching your degree",
     "Fill the online form and upload the photo and signature",
     "Pay the fee through Bharatkosh and upload the receipt",
-    "Submit before 17 December 2026, 11:59 PM and save the acknowledgement",
+    "Submit before 31 December 2026, 11:59 PM (extended last date) and save the acknowledgement",
     "Prepare for the Prelims (tentatively February 2027)"
    ],
-   "tagline": "1,393 posts at ICAR institutes — Technical Assistant (T-3) 1,254 and Senior Technical Assistant (T-4) 139 — prelims in February 2027, last date 17 December 2026."
+   "tagline": "1,393 posts at ICAR institutes — Technical Assistant (T-3) 1,254 and Senior Technical Assistant (T-4) 139 — prelims in February 2027, last date extended to 31 December 2026."
   },
   "guide": {
    "en": null,
@@ -15036,25 +15036,25 @@
     "एक से ज़्यादा functional group के लिए आवेदन मत करो।",
     "गैर-वर्कशॉप समूह के लिए 3-साल के इंजीनियरिंग डिप्लोमा से आवेदन मत करो — वह सिर्फ़ वर्कशॉप स्टाफ समूहों के लिए मान्य है।",
     "Bharatkosh रसीद मत भूलो — उसके बिना फॉर्म अधूरा है।",
-    "17 दिसंबर 2026, रात 11:59 की deadline मत चूको।"
+    "बढ़ी हुई 31 दिसंबर 2026, रात 11:59 की deadline मत चूको।"
    ],
    "dos": [
     "सिर्फ़ ONE functional group/subgroup चुनो — एक से ज़्यादा समूह की अनुमति नहीं है।",
     "आवेदन से पहले अधिसूचना में अपने समूह के लिए संबंधित स्नातक डिग्री जाँचो।",
     "Bharatkosh से भुगतान करो और रसीद फॉर्म के साथ upload करो।",
     "सफ़ेद पृष्ठभूमि वाली फोटो upload करो (अधिकतम 200 KB, चेहरा फ्रेम का कम-से-कम दो-तिहाई, चश्मा नहीं)।",
-    "गलती हो तो correction window (18–20 दिसंबर 2026) का इस्तेमाल करो — सिर्फ़ 3 दिन की है।"
+    "submit करने के बाद correction window के लिए portal देखते रहो — मूल 18–20 दिसंबर 2026 window extension notice में बदली नहीं गई है।"
    ],
    "eligibility": [
     "1,393 रिक्तियाँ — टेक्निकल असिस्टेंट (T-3) 1,254 और सीनियर टेक्निकल असिस्टेंट (T-4) 139, पूरे भारत के ICAR संस्थानों में। अधिसूचना (F. No. 2(2)/2025-Exam) 11 नवंबर 2026 की है।",
     "शिक्षा: अपने चुने हुए functional group के लिए संबंधित स्नातक डिग्री। 3-साल का इंजीनियरिंग डिप्लोमा सिर्फ़ वर्कशॉप स्टाफ समूहों के लिए मान्य है। सिर्फ़ ONE functional group/subgroup चुनो — एक से ज़्यादा समूह के लिए आवेदन नहीं कर सकते।",
     "उम्र: 17 दिसंबर 2026 को 21–30 वर्ष, भारत सरकार के नियमों के अनुसार छूट।",
     "चयन: प्रारंभिक परीक्षा (100 प्रश्न, 100 अंक, 1 घंटा, गलत उत्तर पर −0.25; qualifying 30% UR, 25% EWS/OBC, 20% SC/ST/PwBD), फिर मुख्य परीक्षा (100 प्रश्न, 300 अंक, 2 घंटे, गलत उत्तर पर −1, वही qualifying प्रतिशत)। कोई साक्षात्कार नहीं है। प्रारंभिक परीक्षा अस्थायी रूप से फ़रवरी 2027 में है।",
-    "आवेदन सिर्फ़ asrb.gov.in पर ऑनलाइन, 18 नवंबर से 17 दिसंबर 2026, रात 11:59 तक। Correction window: 18–20 दिसंबर 2026।"
+    "आवेदन सिर्फ़ asrb.gov.in पर ऑनलाइन, 18 नवंबर 2026 से। अंतिम तिथि ASRB notice F. No. 2(2)/2025-Exam (Pt-II) दिनांक 17 दिसंबर 2026 से 17 दिसंबर से बढ़कर 31 दिसंबर 2026, रात 11:59 हो गई है। Extension notice में शुल्क की नई तिथि या correction window नहीं दी गई है — दोनों के लिए portal पर अपना application account देखो।"
    ],
    "extra_faq": [
     {
-     "a": "17 दिसंबर 2026, रात 11:59 तक, सिर्फ़ asrb.gov.in पर ऑनलाइन। आवेदन 18 नवंबर 2026 से शुरू होगा। Correction window: 18–20 दिसंबर 2026।",
+     "a": "31 दिसंबर 2026, रात 11:59 तक (17 दिसंबर से बढ़ाई गई, ASRB notice 17 दिसंबर 2026), सिर्फ़ asrb.gov.in पर ऑनलाइन। आवेदन 18 नवंबर 2026 से शुरू हुआ था। Extension notice में नई correction window नहीं दी गई है।",
      "q": "ASRB ICAR टेक्निकल असिस्टेंट 2026 के लिए आवेदन की आखिरी तारीख क्या है?"
     },
     {
@@ -15068,7 +15068,7 @@
    ],
    "fees": [
     "प्रति पद शुल्क: UR के लिए ₹300, EWS/OBC के लिए ₹150। दोनों पदों के लिए: ₹600 (UR) / ₹300 (EWS/OBC)। SC/ST/PwBD/महिला और भूतपूर्व सैनिक कुछ नहीं भरते। Bharatkosh से भुगतान करो और रसीद फॉर्म के साथ upload करो।",
-    "शुल्क 17 दिसंबर 2026, रात 11:59 तक final submission से पहले भरो।"
+    "शुल्क Bharatkosh से final submission से पहले भरो; मूल शुल्क तिथि 17 दिसंबर 2026 थी और extension notice में नई शुल्क तिथि नहीं है, इसलिए 31 दिसंबर 2026, रात 11:59 से काफी पहले भुगतान करके रसीद upload कर दो।"
    ],
    "fees_short": "₹300 प्रति पद (UR); ₹150 (EWS/OBC); SC/ST/PwBD/महिला/ESM: कुछ नहीं",
    "kit": [
@@ -15087,7 +15087,7 @@
     "एक से ज़्यादा functional group के लिए आवेदन करना",
     "गैर-वर्कशॉप समूह के लिए 3-साल के डिप्लोमा का इस्तेमाल करना",
     "Bharatkosh रसीद भूल जाना",
-    "17 दिसंबर 2026 की deadline चूकना"
+    "बढ़ी हुई 31 दिसंबर 2026 की deadline चूकना"
    ],
    "name": "ASRB ICAR टेक्निकल असिस्टेंट (T-3) और सीनियर टेक्निकल असिस्टेंट (T-4) 2026",
    "qual": "संबंधित स्नातक डिग्री (3-साल का इंजीनियरिंग डिप्लोमा सिर्फ़ वर्कशॉप स्टाफ समूहों के लिए)",
@@ -15100,14 +15100,14 @@
     "अपनी डिग्री से मेल खाता ONE functional group/subgroup चुनो",
     "ऑनलाइन फॉर्म भरो और फोटो व हस्ताक्षर upload करो",
     "Bharatkosh से शुल्क भरो और रसीद upload करो",
-    "17 दिसंबर 2026, रात 11:59 से पहले submit करो और पावती संभालो",
+    "31 दिसंबर 2026, रात 11:59 से पहले submit करो (बढ़ी हुई अंतिम तिथि) और पावती संभालो",
     "प्रारंभिक परीक्षा (अस्थायी फ़रवरी 2027) की तैयारी करो"
    ],
-   "tagline": "ICAR संस्थानों में 1,393 पद — टेक्निकल असिस्टेंट (T-3) 1,254 और सीनियर टेक्निकल असिस्टेंट (T-4) 139 — प्रारंभिक परीक्षा फ़रवरी 2027 में, अंतिम तिथि 17 दिसंबर 2026।"
+   "tagline": "ICAR संस्थानों में 1,393 पद — टेक्निकल असिस्टेंट (T-3) 1,254 और सीनियर टेक्निकल असिस्टेंट (T-4) 139 — प्रारंभिक परीक्षा फ़रवरी 2027 में, अंतिम तिथि बढ़कर 31 दिसंबर 2026।"
   },
   "links": {
    "apply": "https://oasis.asrb.gov.in/",
-   "notice": null,
+   "notice": "https://asrb.gov.in/UserDocs/__/__9667ca70-b8b3-4269-88f2-6c495401f63d_doc01689820261217193516_.pdf",
    "site": "https://www.asrb.gov.in"
   },
   "photo_kind": "upload",

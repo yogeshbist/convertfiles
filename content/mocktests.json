@@ -8808,5 +8808,38 @@
   ],
   "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> for the <b>Nurse post only</b> — all 100 questions were written by ConvertFiles from the <b>official pattern</b> (Advt. No. 09/2026: CBT of 100 objective questions, 100 marks, 120 minutes — General Knowledge / Logical Reasoning / Numerical Ability 30 marks + Nursing subject 70 marks; <b>no negative marking</b>; qualifying marks UR/EWS 50%, OBC/SC/PwBD 40%, ST 50%). These are <b>NOT</b> NLC's actual (previous-year) questions. The 10/10/10 split inside the 30-mark General section is our <b>model division</b> — the official pattern fixes only the 30-mark total. The other posts (Radiographer, Lab Technician, Dialysis Technician, Emergency Care Technician, Physiotherapist, Nursing/Maternity Assistants) have a <b>different subject section</b> and need a separate paper. Each question carries <b>1 mark</b> and there is <b>no negative marking</b> in the actual exam. Selection is <b>CBT → Document Verification → Medical Examination</b>; Project Affected Persons get <b>20 bonus marks</b>. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
   "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> SIRF <b>Nurse post</b> ke liye hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> (Advt. No. 09/2026: CBT — 100 objective questions, 100 marks, 120 minutes — General Knowledge / Logical Reasoning / Numerical Ability 30 marks + Nursing subject 70 marks; <b>koi negative marking nahi</b>; qualifying marks UR/EWS 50%, OBC/SC/PwBD 40%, ST 50%) ke hisaab se khud banaye hain. Ye NLC ke asal (previous-year) questions <b>NAHI</b> hain. General section ke 30 marks ke andar ka 10/10/10 bantwara hamara <b>model division</b> hai — official pattern sirf kul 30 marks fix karta hai. Baaki posts (Radiographer, Lab Technician, Dialysis Technician, Emergency Care Technician, Physiotherapist, Nursing/Maternity Assistants) ka subject section <b>alag</b> hai, unke liye alag paper chahiye. Har sawal <b>1 mark</b> ka hai aur asal exam me <b>koi negative marking nahi</b> hai. Selection <b>CBT → Document Verification → Medical Examination</b> hai; Project Affected Persons ko <b>20 bonus marks</b> milte hain. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "up-police-si-asi-model-1",
+  "exam_slug": "up-police-si-asi-confidential-clerk-accounts-2026",
+  "kind": "model",
+  "title_en": "UP Police SI (Confidential) / ASI (Clerk & Accounts) — Model Paper 1 (Sample Test)",
+  "title_hi": "यूपी पुलिस SI (गोपनीय) / ASI (लिपिक व लेखा) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "UP Police SI / ASI",
+  "paper_en": "Model paper (sample test) on the official written-exam pattern · General Hindi / Computer Knowledge 50 · General Information / Current Affairs 50 · Numerical and Mental Ability 50 · Mental Aptitude / IQ / Reasoning 50 · 200 questions · 150 minutes",
+  "paper_hi": "Official written-exam pattern par bana model paper (sample test) · सामान्य हिन्दी / कम्प्यूटर ज्ञान 50 · सामान्य जानकारी / सामयिक विषय 50 · संख्यात्मक एवं मानसिक योग्यता 50 · मानसिक अभिरुचि / बुद्धिलब्धि / तार्किक परीक्षा 50 · 200 सवाल · 150 मिनट",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/up-police-si-asi-model-1.json",
+  "sections": [
+   [
+    "General Hindi / Computer Knowledge",
+    50
+   ],
+   [
+    "General Information / Current Affairs",
+    50
+   ],
+   [
+    "Numerical and Mental Ability",
+    50
+   ],
+   [
+    "Mental Aptitude / IQ / Reasoning",
+    50
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 200 questions were written by ConvertFiles from the <b>official pattern</b> (UPPRPB Advt. No. PRPB-B (L.S.)-01/2026 dated 17 December 2026: one common offline objective paper for SI (Confidential), ASI (Clerk) and ASI (Accounts) — 4 sections of 50 questions / 100 marks each, 200 questions, 400 marks, 150 minutes; each section needs at least 35% and the total at least 40%). These are <b>NOT</b> UPPRPB's actual (previous-year) questions. The notice does <b>not mention negative marking</b>, so this practice test has none — check the board's later instructions before the exam. Inside Section-1, the 35 Hindi / 15 Computer split is our <b>model division</b> — the official pattern fixes only the combined 50. In the actual exam every section except General Hindi is bilingual (Hindi + English); here the Hindi questions are in Hindi and the rest are in English. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question. Selection after the written exam is document verification, Physical Standard Test and a qualifying computer typing test (plus Hindi shorthand for SI Confidential) — no interview.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 200 questions ConvertFiles ne <b>official pattern</b> (UPPRPB Advt. No. PRPB-B (L.S.)-01/2026, 17 December 2026: SI (गोपनीय), ASI (लिपिक) aur ASI (लेखा) ke liye ek hi common offline objective paper — 4 sections, har section 50 sawal / 100 ank, kul 200 sawal, 400 ank, 150 minute; har section me kam se kam 35% aur kul kam se kam 40% zaroori) ke hisaab se khud banaye hain. Ye UPPRPB ke asal (previous-year) questions <b>NAHI</b> hain. Notice me <b>negative marking ka ullekh nahi hai</b>, isliye is practice test me bhi nahi hai — exam se pehle board ke baad ke nirdesh zaroor dekhen. Section-1 ke andar 35 Hindi / 15 Computer ka bantwara hamara <b>model division</b> hai — official pattern sirf kul 50 fix karta hai. Asal exam me General Hindi ko chhodkar baaki sections Hindi + English dono me hote hain; yahan Hindi ke sawal Hindi me aur baaki English me hain. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka hai. Written exam ke baad document verification, Physical Standard Test aur qualifying computer typing test (SI गोपनीय ke liye Hindi shorthand bhi) hota hai — interview nahi hai."
  }
 ]

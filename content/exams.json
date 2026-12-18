@@ -38235,7 +38235,8 @@
   "photo_kind": "upload",
   "portal": "rect.crpf.gov.in",
   "posts": 19,
-  "slug": "crpf-specialist-medical-officers-2026"
+  "slug": "crpf-specialist-medical-officers-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advertisement No. 01/HR/2026/RHQ-SR dated 07.10.2026",
@@ -45695,7 +45696,8 @@
   "photo_kind": "upload",
   "portal": "vvcmc.in",
   "posts": 156,
-  "slug": "vvcmc-group-c-2026"
+  "slug": "vvcmc-group-c-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. NH/Talent Acquisition/07/2026",
@@ -58223,7 +58225,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "petronet-lng-openings-2026",
@@ -58446,7 +58449,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "balmer-lawrie-fixed-term-contract-2026",
@@ -61101,15 +61105,16 @@
   "board_hi": "कर्मचारी चयन आयोग (SSC)",
   "portal": "ssc.gov.in",
   "posts": 303,
-  "stage": "result-awaited",
+  "stage": "result-out",
   "dates": {
    "apply_start": "2026-04-23",
    "apply_end": "2026-05-14",
    "fee_end": "2026-05-15",
    "correction_start": "2026-05-19",
    "correction_end": "2026-05-20",
-   "exam": "Paper-1: 8 & 13 September 2026 · Answer key: 21 September 2026",
-   "exam_hi": "Paper-1: 8 aur 13 September 2026 · Answer key: 21 September 2026"
+   "exam": "Paper-1: 8–13 September 2026 · Paper-1 result: 17 December 2026 (OUT — 2,488 shortlisted for Paper-2) · Paper-2 schedule to be uploaded on ssc.gov.in in due course",
+   "exam_hi": "Paper-1: 8–13 September 2026 · Paper-1 result: 17 December 2026 (AA GAYA — 2,488 Paper-2 ke liye shortlist) · Paper-2 ka schedule ssc.gov.in par jald aayega",
+   "result": "2026-12-17"
   },
   "guide": {
    "en": null,
@@ -61118,9 +61123,9 @@
   "papers": [],
   "links": {
    "apply": "https://ssc.gov.in/",
-   "notice": null,
+   "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_17122026.pdf",
    "site": "https://ssc.gov.in/",
-   "result": "https://ssc.gov.in/home/candidate-result"
+   "result": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_17122026.pdf"
   },
   "result_expected": {
    "en": "Awaited — no official date or window announced",
@@ -61128,13 +61133,13 @@
   },
   "en": {
    "name": "SSC JHT 2026 Paper-1",
-   "tagline": "SSC Combined Hindi Translators (JHT) 2026 Paper-1 result is awaited — Paper-1 was held on 8 and 13 September 2026 for 303 translator posts, and the answer key came on 21 September. See the status and the official SSC result link.",
+   "tagline": "SSC Combined Hindi Translators (JHT) 2026 Paper-1 result is OUT — declared on 17 December 2026 on ssc.gov.in. Of 6,021 candidates who appeared on 8–13 September 2026 for 303 translator posts, 2,488 are shortlisted for the descriptive Paper-2. Search your roll number in the official merit-list PDF below; the Paper-2 schedule will be uploaded on ssc.gov.in in due course.",
    "qual": "Master's degree in Hindi / English with the other language as a subject, as per the post (translation diploma / experience where the notice asks)",
    "eligibility": [
     "Posts: 303 tentative posts of Junior Hindi Translator, Junior Translation Officer, Junior Translator, Senior Hindi Translator and Senior Translation Officer in central ministries and offices (tentative vacancy list of 9 July 2026).",
     "Paper-1 (computer-based, 200 marks — General Hindi and General English) was held on 8 and 13 September 2026.",
     "The tentative answer key was released on 21 September 2026, with challenges till 24 September.",
-    "Paper-1 shortlists candidates for the descriptive Paper-2 (translation and essay); the Paper-2 date will be notified with or after the Paper-1 result."
+    "Paper-1 result (17 December 2026): 2,488 candidates shortlisted for descriptive Paper-2 (translation and essay). Category cut-offs — UR 129.05797 (612), OBC 123.19561 (817), EWS 116.62180 (388), SC 105.76337 (438), ST 95.51451 (149), OH/HH/VH/Other-PwBD 40.00000. The Paper-2 schedule will be uploaded on ssc.gov.in in due course."
    ],
    "fees": [
     "Application fee was ₹100 (no fee for women, SC, ST and ex-servicemen candidates), as per the official notice."
@@ -61189,8 +61194,8 @@
    ],
    "extra_faq": [
     {
-     "q": "When will this result be declared?",
-     "a": "SSC has announced no official date and no expected window for the Paper-1 result. Watch the official SSC result page linked here — the result and the Paper-2 schedule will appear there."
+     "q": "Is the SSC JHT Paper-1 result out?",
+     "a": "Yes — SSC declared the Combined Hindi Translators Examination 2026 Paper-1 result on 17 December 2026. A total of 2,488 of the 6,021 candidates who appeared are shortlisted for Paper-2. Search your roll number in the official merit-list PDF on this page. The Paper-2 schedule, final answer keys and marks will be uploaded on ssc.gov.in in due course."
     },
     {
      "q": "How do I check my result?",
@@ -61200,13 +61205,13 @@
   },
   "hi": {
    "name": "SSC JHT 2026 Paper-1",
-   "tagline": "SSC Combined Hindi Translators (JHT) 2026 Paper-1 result ka intezaar hai — Paper-1 8 aur 13 September 2026 ko hua tha, 303 translator posts ke liye, aur answer key 21 September ko aa gayi thi. Sthiti aur SSC ka official result link dekho.",
+   "tagline": "SSC Combined Hindi Translators (JHT) 2026 Paper-1 result AA GAYA hai — 17 December 2026 ko ssc.gov.in par ghoshit. 8–13 September 2026 ko hue Paper-1 me 303 translator posts ke liye 6,021 ummeedwar baithe, jinme se 2,488 descriptive Paper-2 ke liye shortlist hue. Neeche official merit-list PDF me apna roll number khojo; Paper-2 ka schedule ssc.gov.in par jald aayega.",
    "qual": "Post ke hisaab se Hindi / English me Master's degree, dusri bhasha vishay ke roop me (notice ke hisaab se translation diploma / anubhav jahan manga ho)",
    "eligibility": [
     "Posts: 303 tentative posts — Junior Hindi Translator, Junior Translation Officer, Junior Translator, Senior Hindi Translator aur Senior Translation Officer, kendriya mantralayon aur karyalayon me (9 July 2026 ki tentative vacancy list)।",
     "Paper-1 (computer-based, 200 marks — General Hindi aur General English) 8 aur 13 September 2026 ko hua।",
     "Tentative answer key 21 September 2026 ko aayi, challenges 24 September tak।",
-    "Paper-1 se ummeedwar descriptive Paper-2 (translation aur essay) ke liye shortlist hote hain; Paper-2 ki date Paper-1 result ke saath ya baad me notify hogi।"
+    "Paper-1 result (17 December 2026): 2,488 ummeedwar descriptive Paper-2 (translation aur essay) ke liye shortlist. Category cut-off — UR 129.05797 (612), OBC 123.19561 (817), EWS 116.62180 (388), SC 105.76337 (438), ST 95.51451 (149), OH/HH/VH/Other-PwBD 40.00000. Paper-2 ka schedule ssc.gov.in par jald aayega."
    ],
    "fees": [
     "Application fee ₹100 thi (mahila, SC, ST aur ex-servicemen ummeedwaron ke liye koi fee nahi), official notice ke hisaab se।"
@@ -61261,8 +61266,8 @@
    ],
    "extra_faq": [
     {
-     "q": "Ye result kab aayega?",
-     "a": "SSC ne Paper-1 result ke liye na koi official date di hai na koi window. Yahan diye official SSC result page par nazar rakho — result aur Paper-2 ka schedule wahi aayega।"
+     "q": "Kya SSC JHT Paper-1 result aa gaya hai?",
+     "a": "Haan — SSC ne Combined Hindi Translators Examination 2026 ka Paper-1 result 17 December 2026 ko ghoshit kiya. Kul 6,021 ummeedwaron me se 2,488 Paper-2 ke liye shortlist hue. Is page par official merit-list PDF me apna roll number khojo. Paper-2 ka schedule, final answer keys aur marks ssc.gov.in par jald aayenge."
     },
     {
      "q": "Main apna result kaise check karun?",
@@ -61271,7 +61276,11 @@
    ]
   },
   "photo_kind": "live",
-  "model": "ssc-jht-paper1-model-1"
+  "model": "ssc-jht-paper1-model-1",
+  "result_url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_17122026.pdf",
+  "result_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_17122026.pdf",
+  "result_note_en": "Paper-1 result declared 17 December 2026: 2,488 of 6,021 candidates shortlisted for descriptive Paper-2. Cut-offs: UR 129.05797, OBC 123.19561, EWS 116.62180, SC 105.76337, ST 95.51451. Final answer keys, question papers and marks will be uploaded on ssc.gov.in in due course; Paper-2 schedule also to be uploaded in due course.",
+  "result_note_hi": "Paper-1 result 17 December 2026 ko ghoshit: 6,021 me se 2,488 ummeedwar descriptive Paper-2 ke liye shortlist. Cut-off: UR 129.05797, OBC 123.19561, EWS 116.62180, SC 105.76337, ST 95.51451. Final answer keys, question papers aur marks ssc.gov.in par jald aayenge; Paper-2 ka schedule bhi jald aayega."
  },
  {
   "slug": "icg-cgept-stage1-result",
@@ -61287,8 +61296,8 @@
    "fee_end": "2026-10-21",
    "correction_start": "2026-10-27",
    "correction_end": "2026-10-28",
-   "exam": "Stage-I CBE: 17–18 November 2026",
-   "exam_hi": "Stage-I CBE: 17–18 November 2026"
+   "exam": "Stage-I CBE: 17–18 November 2026 · Tentative answer key + response sheet challenges: 18 December 2026 (6 PM) to 22 December 2026 (6 PM), ₹100/question (SSC notice 17 December 2026)",
+   "exam_hi": "Stage-I CBE: 17–18 November 2026 · Tentative answer key + response sheet challenges: 18 December 2026 (shaam 6 baje) se 22 December 2026 (shaam 6 baje) tak, ₹100/prashn (SSC notice 17 December 2026)"
   },
   "guide": {
    "en": null,
@@ -62709,8 +62718,8 @@
   },
   "photo_kind": "upload",
   "model": "ibps-rrb-po-prelims-model-1",
-  "result_note_en": "Result status login is open 11–18 December 2026 on ibps.in — log in with registration/roll number + password/DOB. Qualified candidates sit the Main exam on 20 December 2026.",
-  "result_note_hi": "Result status login 11–18 December 2026 tak ibps.in par khula hai — registration/roll number + password/DOB se login karo. Qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge."
+  "result_note_en": "Result status login is open 17–24 December 2026 on ibps.in — log in with registration/roll number + password/DOB. Qualified candidates sit the Main exam on 27 December 2026.",
+  "result_note_hi": "Result status login 17–24 December 2026 tak ibps.in par khula hai — registration/roll number + password/DOB se login karo. Qualify hue ummeedwar 27 December 2026 ke Main exam me baithenge."
  },
  {
   "slug": "uppsc-pcs-prelims",

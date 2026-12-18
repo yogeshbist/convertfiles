@@ -59325,8 +59325,8 @@
    "fee_end": "2026-09-27",
    "correction_start": null,
    "correction_end": null,
-   "exam": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (OUT — view till 18 December) · Mains call letter: 15 December 2026 · Main exam: 20 December 2026",
-   "exam_hi": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (AA GAYA — 18 December tak dekho) · Mains call letter: 15 December 2026 · Main exam: 20 December 2026",
+   "exam": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (OUT) · Prelims scores: 18 December 2026 (OUT) · Mains call letter: 15 December 2026 · Main exam: 20 December 2026",
+   "exam_hi": "Prelims: 21–22 November 2026 · Prelims result: 11 December 2026 (AA GAYA) · Prelims scores: 18 December 2026 (AA GAYE) · Mains call letter: 15 December 2026 · Main exam: 20 December 2026",
    "result": "2026-12-11"
   },
   "guide": {
@@ -59337,7 +59337,7 @@
   "links": {
    "apply": "https://www.ibps.in/",
    "notice": null,
-   "site": "https://www.ibps.in/",
+   "site": "https://www.ibps.in/index.php/rural-bank-xv/",
    "result": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02"
   },
   "result_expected": {
@@ -59346,7 +59346,7 @@
   },
   "en": {
    "name": "IBPS RRB PO Prelims 2026",
-   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result is OUT — declared on 11 December 2026, and the Mains call letter came on 15 December 2026. The prelims were held on 21–22 November 2026 for 4,256 Scale-I posts; qualified candidates sit the Main exam on 20 December 2026. Check your status on the official IBPS result login (open till 18 December) and download the mains call letter from ibps.in.",
+   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result is OUT — declared on 11 December 2026, prelims scores released on 18 December 2026, and the Mains call letter came on 15 December 2026. The prelims were held on 21–22 November 2026 for 4,256 Scale-I posts; qualified candidates sit the Main exam on 20 December 2026. Check your score on the official IBPS CRP RRBs-XV page and download the mains call letter from ibps.in.",
    "qual": "Graduate in any discipline",
    "eligibility": [
     "Posts: 4,256 Officer Scale-I (Assistant Manager) posts in Regional Rural Banks under CRP RRBs-XV (total CRP vacancies across all posts: 13,757).",
@@ -59417,7 +59417,7 @@
   },
   "hi": {
    "name": "IBPS RRB PO Prelims 2026",
-   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result AA GAYA hai — 11 December 2026 ko ghoshit, aur Mains call letter 15 December 2026 ko aa gaya hai. Prelims 21–22 November 2026 ko hue the, 4,256 Scale-I posts ke liye; qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge. Apni sthiti official IBPS result login par dekho (18 December tak khula hai) aur mains call letter ibps.in se download karo.",
+   "tagline": "IBPS RRB Officer Scale-I (PO) Prelims result AA GAYA hai — 11 December 2026 ko ghoshit, prelims scores 18 December 2026 ko aa gaye, aur Mains call letter 15 December 2026 ko aa gaya hai. Prelims 21–22 November 2026 ko hue the, 4,256 Scale-I posts ke liye; qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge. Apna score official IBPS CRP RRBs-XV page par dekho aur mains call letter ibps.in se download karo.",
    "qual": "किसी भी विषय में स्नातक (Graduate)",
    "eligibility": [
     "Posts: 4,256 Officer Scale-I (Assistant Manager) posts, kshetriya gramin bankon me, CRP RRBs-XV ke tahat (sabhi posts milakar CRP ki kul vacancies: 13,757)।",
@@ -59488,8 +59488,8 @@
   },
   "photo_kind": "upload",
   "model": "ibps-rrb-po-prelims-model-1",
-  "result_note_en": "Result status login is open 11–18 December 2026 on ibps.in — log in with registration/roll number + password/DOB. Qualified candidates sit the Main exam on 20 December 2026.",
-  "result_note_hi": "Result status login 11–18 December 2026 tak ibps.in par khula hai — registration/roll number + password/DOB se login karo. Qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge."
+  "result_note_en": "Prelims scores are OUT since 18 December 2026 on ibps.in (CRP RRBs-XV page — log in with registration/roll number + password/DOB to see your score); IBPS has also opened the Aadhaar-consent link for the Main exam. Result status login was open 11–18 December 2026. Qualified candidates sit the Main exam on 20 December 2026 — download the mains call letter (out since 15 December) from ibps.in.",
+  "result_note_hi": "Prelims ke scores 18 December 2026 se ibps.in par AA GAYE hain (CRP RRBs-XV page — registration/roll number + password/DOB se login karke apna score dekho); IBPS ne Main exam ke liye Aadhaar-consent link bhi khola hai. Result status login 11–18 December 2026 tak khula tha. Qualify hue ummeedwar 20 December 2026 ke Main exam me baithenge — mains call letter (15 December se aa gaya hai) ibps.in se download karo."
  },
  {
   "slug": "rrb-alp-cbt1-result",

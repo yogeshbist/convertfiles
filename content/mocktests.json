@@ -8673,5 +8673,140 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne BPSC Agriculture Assistant Director (Advt. No. 17/2026 to 21/2026) ke <b>official written-exam pattern</b> ke hisaab se khud banaye hain. Ye paper sirf <b>merit wale papers</b> cover karta hai: General Knowledge 100, Agricultural Engineering Paper-I 100 aur Paper-II 100 — kul 300 sawal, 360 minute (asal exam me har paper 2 ghante ka alag hota hai). Subject papers sabse bade post-group <b>Assistant Director (Agricultural Engineering), 147 me se 50 posts</b> par hain; Statistics, Weights &amp; Measures, Chemistry aur Plant Protection ke subject papers alag honge. <b>General Hindi paper (100 sawal) sirf qualifying hai</b> — kam se kam 30 marks lazmi, merit me nahi judta — isliye wo is model me shamil nahi hai, use alag se taiyaar karein. Asal marking: GK 1 ank/sawal, subject papers 2 ank/sawal (kul 500 written marks + 50 marks interview); is practice test me har sawal 1 ank ka hai, isliye score ka percentage compare karein, kul ank nahi. <b>Asal jawab-niyam dhyaan se padhein:</b> har sawal me paanch options (A–E) hote hain; jawab na dena ho to <b>E mark karna anivarya hai</b> — sawal bilkul khaali chhodne par 1/3 ank kat jata hai. Notice me galat jawab par katauti nahi likhi hai, isliye is practice test me negative marking nahi rakhi gayi hai. Syllabus BPSC ki website par hai (GK/Hindi Combined Competitive Examination wala; Agricultural Engineering Bihar Agriculture Service Category-2 ke liye prescribed) — sawal unhi vishay-kshetron par bane hain, andar ka topic-bantwara model ka apna hai. Ye BPSC ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — saare questions ConvertFiles ne BPSC Agriculture Assistant Director (Advt. No. 17/2026 to 21/2026) ke <b>official written-exam pattern</b> par khud banaye hain: General Knowledge 100, Agricultural Engineering Paper-I 100, Paper-II 100 — kul 300 sawal, 360 minute. Subject papers sabse bade post-group <b>Assistant Director (Agricultural Engineering), 50 posts</b> par hain. <b>General Hindi (100 sawal) sirf qualifying hai</b> (kam se kam 30 marks, merit me nahi judta), isliye is model me shamil nahi hai. Asal marking GK 1 ank/sawal aur subject 2 ank/sawal hai (500 written + 50 interview); practice me har sawal 1 ank ka hai. <b>Asal niyam:</b> har sawal me 5 options (A–E); jawab na dena ho to <b>E mark karna anivarya hai</b>, sawal khaali chhodne par 1/3 ank katega; galat jawab par katauti notice me nahi hai, isliye practice me negative marking nahi hai. Ye BPSC ke asal questions <b>NAHI</b> hain — sirf practice ke liye hai."
+ },
+ {
+  "slug": "sainik-bank-junior-officer-model-2",
+  "exam_slug": "sainik-bank-junior-officer-2026",
+  "kind": "model",
+  "title_en": "Sainik Bank Junior Officer — Model Paper 2 (Sample Test)",
+  "title_hi": "Sainik Bank Junior Officer — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Sainik Bank Junior Officer",
+  "paper_en": "Model paper 2 (sample test) on the official online test pattern · Reasoning 20 · General English 20 · Numerical Ability 20 · Computer Awareness 20 · General Awareness (Banking & Financial) 20 · 100 questions · 100 marks · 90 minutes · Negative marking 0.25",
+  "paper_hi": "Official online test pattern par bana model paper 2 (sample test) · Reasoning 20 · General English 20 · Numerical Ability 20 · Computer Awareness 20 · General Awareness (Banking & Financial) 20 · 100 सवाल · 100 अंक · 90 मिनट · Negative marking 0.25",
+  "minutes": 90,
+  "neg": 0.25,
+  "data": "mock/sainik-bank-junior-officer-model-2.json",
+  "sections": [
+   [
+    "Test of Reasoning",
+    20
+   ],
+   [
+    "General English",
+    20
+   ],
+   [
+    "Numerical Ability",
+    20
+   ],
+   [
+    "Computer Awareness",
+    20
+   ],
+   [
+    "General Awareness (Banking & Financial)",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — saare questions ConvertFiles ne Col. R.D. Nikam Sainik Sahakari Bank Junior Officer ke <b>official online test pattern</b> (5 sections × 20 questions = 100 questions, 100 marks, kul 90 minute — Reasoning/English/Numerical 20-20 minute, Computer/GA 15-15 minute; har galat jawab par <b>0.25 ank negative</b>) ke hisaab se khud banaye hain. Ye bank ke asal questions <b>NAHI</b> hain. Asal test English aur Marathi dono medium me hoga — ye model paper English version hai. Online test ke baad oral test/interview alag se hoga. Ye ek co-operative bank hai, public sector bank nahi. Sirf practice ke liye hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — saare sawal ConvertFiles ne Col. R.D. Nikam Sainik Sahakari Bank Junior Officer ke <b>official online test pattern</b> (5 sections × 20 सवाल = 100 सवाल, 100 अंक, kul 90 मिनट; har galat jawab par <b>0.25 अंक negative</b>) ke hisaab se khud banaye hain. Ye bank ke asal sawal <b>NAHI</b> hain. Asal test English aur Marathi dono medium me hoga — ye model paper English version hai. Online test ke baad oral test/interview alag se hoga. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "bank-of-maharashtra-generalist-officer-model-2",
+  "exam_slug": "bank-of-maharashtra-generalist-officer-scale2-2026",
+  "kind": "model",
+  "title_en": "Bank of Maharashtra Generalist Officer Scale II — Model Paper 2 (Sample Test)",
+  "title_hi": "Bank of Maharashtra Generalist Officer Scale II — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Bank of Maharashtra Generalist Officer",
+  "paper_en": "Model paper 2 (sample test) on the official online-test pattern · English Language 20 · Quantitative Aptitude 20 · Reasoning Ability 20 · Professional Knowledge (Banking & Management) 90 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official online-test pattern par bana model paper 2 (sample test) · English 20 · Quant 20 · Reasoning 20 · Professional Knowledge (Banking & Management) 90 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/bank-of-maharashtra-generalist-officer-model-2.json",
+  "sections": [
+   [
+    "English Language",
+    20
+   ],
+   [
+    "Quantitative Aptitude",
+    20
+   ],
+   [
+    "Reasoning Ability",
+    20
+   ],
+   [
+    "Professional Knowledge (Banking & Management)",
+    90
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Bank of Maharashtra Generalist Officer Scale II (Advt. AX1/HRM/Generalist Officer/Phase II/2026-27) ke <b>official pattern</b> ke hisaab se khud banaye hain: English Language 20, Quantitative Aptitude 20, Reasoning Ability 20, Professional Knowledge (Banking & Management) 90 — kul 150 sawal, 150 marks, 120 minute (asal exam me har section ka alag samay hai: 20/20/20/60 minute); galat jawab par us sawal ke marks ka 1/4 (0.25) negative, khaali par koi penalty nahi. Professional Knowledge ke topics (Banking & Management) ka bantwara model ka apna hai. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "up-police-si-model-2",
+  "exam_slug": "up-police-sub-inspector-2026",
+  "kind": "model",
+  "title_en": "UP Police Sub Inspector (SI) — Model Paper 2 (Sample Test)",
+  "title_hi": "UP पुलिस सब इंस्पेक्टर (SI) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UP Police SI",
+  "paper_en": "Model paper 2 (sample test) on the official written-exam pattern · General Hindi 40 · Law, Constitution and General Knowledge 40 · Numerical and Mental Ability 40 · Mental Aptitude, Intelligence and Reasoning 40 · 160 questions · 120 minutes · no negative marking",
+  "paper_hi": "Official written-exam pattern par bana model paper 2 (sample test) · General Hindi 40 · Law, Constitution and General Knowledge 40 · Numerical and Mental Ability 40 · Mental Aptitude, Intelligence and Reasoning 40 · 160 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/up-police-si-model-2.json",
+  "sections": [
+   [
+    "General Hindi",
+    40
+   ],
+   [
+    "Law, Constitution and General Knowledge",
+    40
+   ],
+   [
+    "Numerical and Mental Ability",
+    40
+   ],
+   [
+    "Mental Aptitude, Intelligence and Reasoning",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Sub Inspector (SI) Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notification No. PRPB-B (Sub-Inspector Cadre)-25/2026, dated 4 December 2026: 4 sections × 40 questions / 100 marks each — General Hindi; Law/Constitution/General Knowledge; Numerical and Mental Ability; Mental Aptitude/Intelligence/Reasoning; kul 160 questions, 400 marks, 120 minutes; har sawal 2.5 marks) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notification me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain. Written exam me har subject me minimum <b>35%</b> aur kul <b>50%</b> chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Sub Inspector (SI) Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notification No. PRPB-B (Sub-Inspector Cadre)-25/2026, dated 4 December 2026: 4 sections × 40 questions / 100 marks — General Hindi; Law/Constitution/General Knowledge; Numerical and Mental Ability; Mental Aptitude/Intelligence/Reasoning; kul 160 questions, 400 marks, 120 minutes; har sawal 2.5 marks) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notification me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain. Written exam me har subject me minimum <b>35%</b> aur kul <b>50%</b> chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "nlc-paramedical-nurse-model-2",
+  "exam_slug": "nlc-paramedical-2026",
+  "kind": "model",
+  "title_en": "NLC Paramedical (Nurse) — Model Paper 2 (Sample Test)",
+  "title_hi": "एनएलसी पैरामेडिकल (नर्स) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "NLC Paramedical Nurse",
+  "paper_en": "Model paper 2 (sample test) on the official CBT pattern · General Knowledge 10 · Logical Reasoning 10 · Numerical Ability 10 · Nursing 70 · 100 questions · 120 minutes",
+  "paper_hi": "Official CBT pattern par bana model paper 2 (sample test) · General Knowledge 10 · Logical Reasoning 10 · Numerical Ability 10 · Nursing 70 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/nlc-paramedical-nurse-model-2.json",
+  "sections": [
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "Logical Reasoning",
+    10
+   ],
+   [
+    "Numerical Ability",
+    10
+   ],
+   [
+    "Nursing",
+    70
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> for the <b>Nurse post only</b> — all 100 questions were written by ConvertFiles from the <b>official pattern</b> (Advt. No. 09/2026: CBT of 100 objective questions, 100 marks, 120 minutes — General Knowledge / Logical Reasoning / Numerical Ability 30 marks + Nursing subject 70 marks; <b>no negative marking</b>; qualifying marks UR/EWS 50%, OBC/SC/PwBD 40%, ST 50%). These are <b>NOT</b> NLC's actual (previous-year) questions. The 10/10/10 split inside the 30-mark General section is our <b>model division</b> — the official pattern fixes only the 30-mark total. The other posts (Radiographer, Lab Technician, Dialysis Technician, Emergency Care Technician, Physiotherapist, Nursing/Maternity Assistants) have a <b>different subject section</b> and need a separate paper. Each question carries <b>1 mark</b> and there is <b>no negative marking</b> in the actual exam. Selection is <b>CBT → Document Verification → Medical Examination</b>; Project Affected Persons get <b>20 bonus marks</b>. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> SIRF <b>Nurse post</b> ke liye hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> (Advt. No. 09/2026: CBT — 100 objective questions, 100 marks, 120 minutes — General Knowledge / Logical Reasoning / Numerical Ability 30 marks + Nursing subject 70 marks; <b>koi negative marking nahi</b>; qualifying marks UR/EWS 50%, OBC/SC/PwBD 40%, ST 50%) ke hisaab se khud banaye hain. Ye NLC ke asal (previous-year) questions <b>NAHI</b> hain. General section ke 30 marks ke andar ka 10/10/10 bantwara hamara <b>model division</b> hai — official pattern sirf kul 30 marks fix karta hai. Baaki posts (Radiographer, Lab Technician, Dialysis Technician, Emergency Care Technician, Physiotherapist, Nursing/Maternity Assistants) ka subject section <b>alag</b> hai, unke liye alag paper chahiye. Har sawal <b>1 mark</b> ka hai aur asal exam me <b>koi negative marking nahi</b> hai. Selection <b>CBT → Document Verification → Medical Examination</b> hai; Project Affected Persons ko <b>20 bonus marks</b> milte hain. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

@@ -1382,6 +1382,18 @@ def exam_faqs(e, lang):
     else:
         faqs.append(('What is the last date to apply for %s?' % name,
                      'The online form closes on %s. The fee can be paid till %s.' % (dstr(d['apply_end']), dstr(d['fee_end']))))
+    # Posts + qualification and how-to-apply FAQs (Yogesh, 18 Dec 2026):
+    # AI search sabse zyada yahi sawal uthata hai — jawab exams.json se hi.
+    if e.get('posts'):
+        faqs.append(('%s me kitni posts hain aur qualification kya hai?' % name,
+                     'Kul %s posts hain. Qualification: %s.' % ('{:,}'.format(e['posts']), c['qual'])) if hi else
+                    ('How many posts are there in %s and what is the qualification?' % name,
+                     'There are %s posts in total. Qualification: %s.' % ('{:,}'.format(e['posts']), c['qual'])))
+    if _stage == 'open':
+        faqs.append(('%s ke liye apply kaise karein?' % name,
+                     'Online apply sirf official portal %s par hota hai, last date %s hai. Is page par diye Apply Online button se seedha official form khulega — form yahan submit nahi hota.' % (e['portal'], dstr(d['apply_end'], 'hi'))) if hi else
+                    ('How do I apply for %s?' % name,
+                     'Apply online only on the official portal, %s, by the last date, %s. The Apply Online button on this page opens the official form directly — no form is submitted on this website.' % (e['portal'], dstr(d['apply_end']))))
     kind = e['photo_kind']
     if kind == 'live':
         faqs.append(('क्या मुझे फोटो upload करनी होगी?' if hi else 'Do I have to upload a photograph?',
@@ -2062,6 +2074,71 @@ def exam_detail(e, lang):
     body = ['<section class="seo exam">', crumb_html]
     body.append('<p class="lead">%s</p>' % esc(c['tagline']))
     body.append('<p><span class="status-chip %s">%s</span></p>' % (cls, esc(status)))
+    # Quick-answer block (Yogesh, 18 Dec 2026): seedha jawab pehle — exam
+    # naam, posts, last date/status, qualification aur official link 3-4
+    # line me, taaki AI search (ChatGPT/Perplexity) aur jaldi me aaya
+    # aspirant dono turant sahi jawab utha saken. Facts sirf exams.json se.
+    _posts_txt = ('{:,}'.format(e['posts'])) if e.get('posts') else None
+    if _admit.get('status') == 'out' and _admit.get('link'):
+        _qa = ('<b>Seedha jawab:</b> %s ka Admit Card aa gaya hai%s. Qualification: %s. '
+               'Admit card sirf official site se download karo: <a href="%s" target="_blank" rel="noopener">official download link</a>.' % (
+                   esc(c['name']), (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), _admit['link'])) if hi else \
+              ('<b>Quick answer:</b> The %s Admit Card is out%s. Qualification: %s. '
+               'Download it only from the official site: <a href="%s" target="_blank" rel="noopener">official download link</a>.' % (
+                   esc(c['name']), (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), _admit['link']))
+    elif _stage == 'result-out':
+        _qa = ('<b>Seedha jawab:</b> %s ka Result aa gaya hai%s%s. Qualification: %s. '
+               'Result sirf official site par dekho: <a href="%s" target="_blank" rel="noopener">official result link</a>.' % (
+                   esc(c['name']), (' (%s ko ghoshit)' % dstr(d['result'], 'hi')) if d.get('result') else '',
+                   (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), e['links']['result'])) if hi else \
+              ('<b>Quick answer:</b> The %s Result is out%s%s. Qualification: %s. '
+               'Check it only on the official site: <a href="%s" target="_blank" rel="noopener">official result link</a>.' % (
+                   esc(c['name']), (' (declared on %s)' % dstr(d['result'])) if d.get('result') else '',
+                   (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), e['links']['result']))
+    elif _stage == 'result-awaited':
+        _qa = ('<b>Seedha jawab:</b> %s ke form band ho chuke hain (last date %s thi)%s. Qualification: %s. '
+               'Result ka intezaar hai — aate hi official link isi page par lagega. Official site: <a href="%s" target="_blank" rel="noopener">%s</a>.' % (
+                   esc(c['name']), dstr(d['apply_end'], 'hi'),
+                   (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), e['links']['site'], esc(e['portal']))) if hi else \
+              ('<b>Quick answer:</b> Applications for %s are closed (last date was %s)%s. Qualification: %s. '
+               'The result is awaited — the official link will be added to this page the day it is declared. Official site: <a href="%s" target="_blank" rel="noopener">%s</a>.' % (
+                   esc(c['name']), dstr(d['apply_end']),
+                   (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), e['links']['site'], esc(e['portal'])))
+    else:
+        _qa = ('<b>Seedha jawab:</b> %s me %s posts hain, apply karne ki last date %s hai. Qualification: %s. '
+               'Form sirf official portal par bharo: <a href="%s" target="_blank" rel="noopener">Apply Online — %s</a>.' % (
+                   esc(c['name']), _posts_txt or '—', dstr(d['apply_end'], 'hi'),
+                   esc(c['qual']), e['links']['apply'], esc(e['portal']))) if hi else \
+              ('<b>Quick answer:</b> %s has %s posts and the last date to apply is %s. Qualification: %s. '
+               'Apply only on the official portal: <a href="%s" target="_blank" rel="noopener">Apply Online — %s</a>.' % (
+                   esc(c['name']), _posts_txt or '—', dstr(d['apply_end']),
+                   esc(c['qual']), e['links']['apply'], esc(e['portal'])))
+    body.append('<div class="quick-answer">%s</div>' % _qa)
+    # WhatsApp share (Yogesh, 18 Dec 2026): aspirant apne group me bhejta
+    # hai — wahi sabse tez viral raasta hai. Text pehle se bhara: exam
+    # naam + posts + last date/status + is page ka URL.
+    if _admit.get('status') == 'out':
+        _share_bit = 'Admit Card aa gaya hai' if hi else 'Admit Card is out'
+    elif _stage == 'result-out':
+        _share_bit = 'Result aa gaya hai' if hi else 'Result is out'
+    elif _stage == 'result-awaited':
+        _share_bit = 'Result ka intezaar hai' if hi else 'Result awaited'
+    else:
+        _share_bit = ('Last date: %s' % dstr(d['apply_end'], 'hi')) if hi else ('Last date: %s' % dstr(d['apply_end']))
+    _share_text = '%s%s — %s\n%s/%s' % (
+        c['name'], (' (%s posts)' % _posts_txt) if _posts_txt else '',
+        _share_bit, DOMAIN, path)
+    body.append('<p class="share-row"><a class="btn wa-share" href="https://wa.me/?text=%s" '
+                'target="_blank" rel="noopener">💬 %s</a></p>' % (
+                    _urlquote(_share_text),
+                    'WhatsApp par share karo — doston ko bhejo' if hi else
+                    'Share on WhatsApp — send it to your friends'))
     if e.get('admit_page') and _admit:
         # Admit-card pages lead with the download block (blueprint 7.1):
         # status badge + official CTA, the exam-hall utility strip and,
@@ -2257,10 +2334,10 @@ def exam_detail(e, lang):
     # channel buttons near the Form Kit / Apply area, so a one-time visitor
     # can become a daily follower. Same markup on the mock-test pages.
     body.append('<h2>%s</h2><div class="chan-join">'
-                '<a class="btn primary" href="https://t.me/convertfilesin" target="_blank" rel="noopener">📢 Telegram Channel Join Karo</a>'
-                '<a class="btn" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">💬 WhatsApp Channel Join Karo</a></div>'
+                '<a class="btn primary" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">💬 WhatsApp Channel Join Karo</a>'
+                '<a class="btn" href="https://t.me/convertfilesin" target="_blank" rel="noopener">📢 Telegram Channel Join Karo</a></div>'
                 '<p class="mt-small">%s</p>' % (
-                    'रोज़ के exam updates — channel join karo' if hi else 'Daily exam updates — join our channels',
+                    'Roz update phone par pao — channel join karo' if hi else 'Get daily updates on your phone — join our channels',
                     'नए forms, last dates, admit cards और results — रोज़ सीधे तुम्हारे phone पर, बिल्कुल free।' if hi else
                     'New forms, last dates, admit cards and results — daily, straight to your phone, completely free.'))
     if _stage == 'open':

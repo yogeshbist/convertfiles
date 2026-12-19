@@ -2,14 +2,14 @@
  {
   "admit": {
    "status": "out",
-   "date": "2026-12-13",
-   "link": "https://www.rrbapply.gov.in/#/auth/home",
-   "chip_en": "City slip out",
-   "chip_hi": "City slip आ गया",
-   "note_en": "The CBT-1 city intimation slip link is live from 13 December 2026 (RRB notice dated 11 December 2026) — log in on rrbapply.gov.in to see your exam city and date; SC/ST candidates can also download the travel authority. CBT-1 is tentatively on 23, 24, 28, 29, 30 & 31 December 2026; the e-call letter comes about 4 days before your exam date.",
-   "note_hi": "CBT-1 city intimation slip ka link 13 December 2026 se live hai (RRB notice 11 December 2026) — rrbapply.gov.in par login karke apna exam city aur date dekho; SC/ST candidates travel authority bhi download kar sakte hain. CBT-1 sambhavtah 23, 24, 28, 29, 30 aur 31 December 2026 ko hai; e-call letter tumhari exam date se lagbhag 4 din pehle aayega.",
-   "hero_en": "City Slip OUT (13 Dec) — Check Your City",
-   "hero_hi": "City Slip आ गया (13 Dec) — अपना City देखो"
+   "date": "2026-12-19",
+   "link": "https://rrb.digialm.com/EForms/configuredHtml/33244/103578/P0yYAaUiDZQ58NasWI/login.html",
+   "chip_en": "Admit card out (23 Dec exam)",
+   "chip_hi": "Admit card आ गया (23 Dec exam)",
+   "note_en": "The CBT-1 e-call letter (admit card) is OUT from 19 December 2026 for candidates whose exam is on 23 December 2026 — log in on the official DigiALM portal with registration number + date of birth. For the other CBT-1 dates (24, 28, 29, 30 & 31 December 2026) the e-call letter opens about 4 days before your exam date. The city intimation slip is already live; SC/ST candidates can also download the travel authority. City slip alone will not get you entry — carry the printed e-call letter.",
+   "note_hi": "CBT-1 e-call letter (admit card) 19 December 2026 se AA GAYA hai un ummeedwaron ke liye jinki exam 23 December 2026 ko hai — official DigiALM portal par registration number + date of birth se login karo. Baaki CBT-1 dates (24, 28, 29, 30 aur 31 December 2026) ke liye e-call letter tumhari exam date se lagbhag 4 din pehle khulega. City intimation slip pehle se live hai; SC/ST ummeedwar travel authority bhi download kar sakte hain. Sirf city slip se entry nahi milegi — printed e-call letter le jana.",
+   "hero_en": "Admit Card OUT (19 Dec) — 23 Dec Exam First",
+   "hero_hi": "Admit Card आ गया (19 Dec) — पहले 23 Dec Exam"
   },
   "advt": "CEN 06/2026",
   "board_en": "Railway Recruitment Board (RRB)",
@@ -19,9 +19,9 @@
    "apply_start": "2026-10-08",
    "correction_end": "2026-11-18",
    "correction_start": "2026-11-09",
-   "exam": "CBT-1 tentatively 23, 24, 28, 29, 30 & 31 December 2026; city slip live 13 December 2026",
+   "exam": "CBT-1 on 23, 24, 28, 29, 30 & 31 December 2026 · e-call letter OUT 19 December 2026 for the 23 December exam (other dates about 4 days before) · city slip live",
    "fee_end": "2026-11-08",
-   "exam_hi": "CBT-1 sambhavtah 23, 24, 28, 29, 30 aur 31 December 2026; city slip 13 December 2026 se live"
+   "exam_hi": "CBT-1 23, 24, 28, 29, 30 aur 31 December 2026 ko · e-call letter 19 December 2026 ko AA GAYA 23 December exam ke liye (baaki dates lagbhag 4 din pehle) · city slip live"
   },
   "en": {
    "checklist": [
@@ -112,7 +112,7 @@
     "Pay the fee online — last date 8 November 2026",
     "Submit, and save or print the application copy"
    ],
-   "tagline": "Graduate-level NTPC posts (CEN 06/2026): every date, the live-photo and signature rules, and free tools to prepare your files — all on one page."
+   "tagline": "RRB NTPC Graduate (CEN 06/2026, 3,548 posts) CBT-1 admit card is OUT from 19 December 2026 for the 23 December exam — other dates open about 4 days before. CBT-1 is on 23, 24, 28, 29, 30 & 31 December 2026; download the e-call letter from the official DigiALM login."
   },
   "guide": {
    "en": "rrb-ntpc-photo-signature-size",
@@ -207,7 +207,7 @@
     "शुल्क online भरो — अंतिम तिथि 8 नवंबर 2026",
     "Submit करो और application की copy save/print कर लो"
    ],
-   "tagline": "स्नातक-स्तर के NTPC पद (CEN 06/2026): सारी तारीखें, live photo और हस्ताक्षर के नियम, और फाइलें तैयार करने के फ्री टूल — सब एक ही पेज पर।"
+   "tagline": "RRB NTPC Graduate (CEN 06/2026, 3,548 posts) CBT-1 admit card 19 December 2026 se AA GAYA hai 23 December exam ke liye — baaki dates lagbhag 4 din pehle khulengi. CBT-1 23, 24, 28, 29, 30 aur 31 December 2026 ko hai; e-call letter official DigiALM login se download karo."
   },
   "links": {
    "apply": "https://www.rrbapply.gov.in/",
@@ -29174,8 +29174,8 @@
    "apply_start": "2026-11-18",
    "correction_end": "2026-11-29",
    "correction_start": "2026-11-28",
-   "exam": "26–27 December 2026",
-   "exam_hi": "26–27 दिसंबर 2026",
+   "exam": "Admit card OUT 19 December 2026 · Level III (PGT) 26 December 2026, 3:00–5:30 PM · Level II (TGT) 27 December 2026, 10:00 AM–12:30 PM · Level I (PRT) 27 December 2026, 3:00–5:30 PM",
+   "exam_hi": "Admit card 19 December 2026 ko AA GAYA · Level III (PGT) 26 December 2026, 3:00–5:30 PM · Level II (TGT) 27 December 2026, 10:00 AM–12:30 PM · Level I (PRT) 27 December 2026, 3:00–5:30 PM",
    "fee_end": "2026-11-27"
   },
   "en": {
@@ -29274,7 +29274,7 @@
     "Fee online भरें — single paper ₹1,200 (Gen/OBC) ya ₹700 (SC/PH) — 27 नवंबर 2026 तक।",
     "Form submit करें aur confirmation save करें। Correction 28–29 नवंबर 2026 tak kar sakte hain।"
    ],
-   "tagline": "Haryana TET for Level I (PRT), Level II (TGT) and Level III (PGT) — exam on 26–27 December 2026; apply 18–27 November 2026."
+   "tagline": "HTET December 2026 admit card is OUT from 19 December 2026 — download it from htet2026.org. Haryana TET for Level I (PRT), Level II (TGT) and Level III (PGT); exam on 26–27 December 2026."
   },
   "guide": {
    "en": null,
@@ -29376,7 +29376,7 @@
     "Fee online भरें — single paper ₹1,200 (Gen/OBC) ya ₹700 (SC/PH) — 27 नवंबर 2026 तक।",
     "Form submit करें aur confirmation save करें। Correction 28–29 नवंबर 2026 tak kar sakte hain।"
    ],
-   "tagline": "Level I (PRT), Level II (TGT) और Level III (PGT) के लिए हरियाणा TET — परीक्षा 26–27 दिसंबर 2026; आवेदन 18–27 नवंबर 2026।"
+   "tagline": "HTET December 2026 ka admit card 19 December 2026 se AA GAYA hai — htet2026.org se download karo. Level I (PRT), Level II (TGT) aur Level III (PGT) ke liye Haryana TET; परीक्षा 26–27 दिसंबर 2026।"
   },
   "links": {
    "apply": "https://htet2026.org/",
@@ -29388,7 +29388,18 @@
   "posts": null,
   "slug": "htet-december-2026",
   "stage": "result-awaited",
-  "model": "htet-level-1-model-1"
+  "model": "htet-level-1-model-1",
+  "admit": {
+   "status": "out",
+   "date": "2026-12-19",
+   "link": "https://htet2026.org/admitCard.aspx",
+   "chip_en": "Admit card out",
+   "chip_hi": "Admit card आ गया",
+   "note_en": "The HTET December 2026 admit card is OUT from 19 December 2026 (BSEH Circular No. 29 dated 18 December 2026) — download it from the official htet2026.org admit-card page with your registered mobile number / application number / email ID + date of birth. Exam: Level III (PGT) 26 December 3:00–5:30 PM; Level II (TGT) 27 December 10:00 AM–12:30 PM; Level I (PRT) 27 December 3:00–5:30 PM. Carry two colour printouts (centre copy + candidate copy with the registration photo affixed and self-attested), reach the centre 2 hours 10 minutes before the paper — the main gate closes 1 hour before the start.",
+   "note_hi": "HTET December 2026 ka admit card 19 December 2026 se AA GAYA hai (BSEH Circular No. 29, 18 December 2026) — official htet2026.org admit-card page se registered mobile number / application number / email ID + date of birth daal kar download karo. Exam: Level III (PGT) 26 December 3:00–5:30 PM; Level II (TGT) 27 December 10:00 AM–12:30 PM; Level I (PRT) 27 December 3:00–5:30 PM. Do colour printout le jao (centre copy + candidate copy, registration wali photo lagi aur self-attested), centre par paper se 2 ghante 10 minute pehle pahuncho — main gate start se 1 ghanta pehle band ho jata hai.",
+   "hero_en": "Admit Card OUT (19 Dec) — Exam 26–27 Dec",
+   "hero_hi": "Admit Card आ गया (19 Dec) — Exam 26–27 Dec"
+  }
  },
  {
   "advt": "Advt No. 10/2026",
@@ -88229,6 +88240,164 @@
      "title": "Certificates ek PDF me jodo",
      "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
      "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "rrb-section-controller-cbt-result",
+  "advt": "CEN 03/2026",
+  "board_en": "Railway Recruitment Boards (RRB)",
+  "board_hi": "रेलवे भर्ती बोर्ड (RRB)",
+  "portal": "rrb.indianrailways.gov.in",
+  "posts": 119,
+  "stage": "result-out",
+  "dates": {
+   "apply_start": "2026-07-15",
+   "apply_end": "2026-08-14",
+   "fee_end": "2026-08-14",
+   "correction_start": null,
+   "correction_end": null,
+   "exam": "CBT: 12–13 October 2026 · CBT result: 18 December 2026 (OUT, zone-wise) · Scorecard: 19 December 2026, 5 PM – 3 January 2027, 11:55 PM · CBAT: tentatively 27 January 2027",
+   "exam_hi": "CBT: 12–13 October 2026 · CBT result: 18 December 2026 (AA GAYA, zone-wise) · Scorecard: 19 December 2026, 5 PM – 3 January 2027, 11:55 PM · CBAT: sambhavtah 27 January 2027",
+   "result": "2026-12-18"
+  },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "papers": [],
+  "links": {
+   "apply": "https://rrb.indianrailways.gov.in/",
+   "notice": null,
+   "site": "https://rrb.indianrailways.gov.in/",
+   "result": "https://rrb.indianrailways.gov.in/-/image/1797592931035CEN_03_2026_Section_Controler_Result_&_Cutoff_for_CBAT_18-12-2026.pdf/examsDocuments"
+  },
+  "photo_kind": "upload",
+  "model": null,
+  "result_note_en": "The CBT result is zone-wise — every RRB has published its own shortlist PDF (the button opens the official RRB Ajmer result + cut-off PDF as a sample; check your own RRB website for your list). Individual scorecard (percentile + normalised marks) is live 19 December 2026, 5 PM to 3 January 2027, 11:55 PM with registration number + date of birth. CBAT is tentatively on 27 January 2027; final merit is 70% CBT + 30% CBAT.",
+  "result_note_hi": "CBT result zone-wise hai — har RRB ne apni shortlist PDF nikali hai (button official RRB Ajmer result + cut-off PDF kholta hai namune ke taur par; apni list apne RRB ki website par dekho). Individual scorecard (percentile + normalised marks) 19 December 2026, 5 PM se 3 January 2027, 11:55 PM tak registration number + date of birth se live hai. CBAT sambhavtah 27 January 2027 ko hai; final merit 70% CBT + 30% CBAT se banegi.",
+  "en": {
+   "name": "RRB Section Controller CBT 2026",
+   "tagline": "RRB Section Controller (CEN 03/2026, 119 posts) CBT result is OUT — declared zone-wise on 18 December 2026. The CBT was held on 12–13 October 2026; shortlisted candidates go to the CBAT, tentatively on 27 January 2027. Scorecard is live till 3 January 2027.",
+   "qual": "As per CEN 03/2026 notification",
+   "eligibility": [
+    "Posts: 119 Section Controller posts under CEN 03/2026 across the Railway Recruitment Boards.",
+    "The CBT was held on 12–13 October 2026 and the result was declared zone-wise on 18 December 2026 — each RRB published its own shortlist PDF with cut-offs.",
+    "Shortlisted candidates are called for the Computer Based Aptitude Test (CBAT), tentatively on 27 January 2027. Final merit for document verification is 70% CBT marks + 30% CBAT marks."
+   ],
+   "fees": [
+    "Checking the result and scorecard is free on the official RRB websites — do not pay anyone for it."
+   ],
+   "fees_short": "Result check free",
+   "specs": [
+    "Keep your registration number and date of birth ready — the scorecard login needs both (date of birth in DDMMYYYY format).",
+    "The result PDF lists roll numbers of candidates provisionally shortlisted for CBAT, in ascending order — it is not a merit-rank list."
+   ],
+   "steps": [
+    "Open your own regional RRB website from rrb.indianrailways.gov.in.",
+    "Open the CEN 03/2026 Section Controller CBT result / CBAT shortlist PDF for your zone.",
+    "Search your 16-digit roll number in the PDF (Ctrl+F).",
+    "Log in for your scorecard before 3 January 2027, 11:55 PM and save it."
+   ],
+   "kit": [
+    {
+     "title": "Registration number + date of birth",
+     "text": "The scorecard login needs the same registration number and date of birth from your application — find them before the window closes on 3 January 2027."
+    }
+   ],
+   "checklist": [
+    "Roll number checked in your own zone PDF",
+    "Scorecard downloaded and saved before 3 January 2027",
+    "Vision certificate (Annexure VI format) ready if shortlisted for CBAT",
+    "CBAT date (tentatively 27 January 2027) noted"
+   ],
+   "documents": [
+    "Admit card of the CBT (for roll number)",
+    "Scorecard printout",
+    "Vision certificate in Annexure VI format (CBAT stage)",
+    "10th certificate (date of birth proof)"
+   ],
+   "dos": [
+    "Check the result only on your own regional RRB website.",
+    "Save the result PDF and scorecard the same day; the scorecard login closes on 3 January 2027.",
+    "Read the result notice fully — CBAT instructions are inside it."
+   ],
+   "donts": [
+    "Do not search your roll number in another zone list — it will not be there.",
+    "Do not trust result links shared on social media.",
+    "Do not pay anyone for a result or scorecard — checking is free."
+   ],
+   "extra_faq": [
+    {
+     "q": "When was this result declared?",
+     "a": "The RRB Section Controller CBT result (CEN 03/2026) was declared zone-wise on 18 December 2026. The scorecard login is open from 19 December 2026, 5 PM to 3 January 2027, 11:55 PM."
+    },
+    {
+     "q": "What is the next stage?",
+     "a": "Shortlisted candidates appear in the Computer Based Aptitude Test (CBAT), tentatively on 27 January 2027. Final merit is 70% CBT + 30% CBAT."
+    }
+   ]
+  },
+  "hi": {
+   "name": "RRB Section Controller CBT 2026",
+   "tagline": "RRB Section Controller (CEN 03/2026, 119 posts) CBT result AA GAYA hai — 18 December 2026 ko zone-wise jaari hua. CBT 12–13 October 2026 ko hua tha; shortlist hue ummeedwar CBAT me jayenge, sambhavtah 27 January 2027 ko. Scorecard 3 January 2027 tak live hai.",
+   "qual": "CEN 03/2026 notification ke hisaab se",
+   "eligibility": [
+    "Posts: CEN 03/2026 ke tahat Railway Recruitment Boards me 119 Section Controller posts.",
+    "CBT 12–13 October 2026 ko hua aur result 18 December 2026 ko zone-wise aaya — har RRB ne cut-off ke saath apni shortlist PDF nikali hai.",
+    "Shortlist hue ummeedwar Computer Based Aptitude Test (CBAT) me jayenge, sambhavtah 27 January 2027 ko. Document verification ki final merit 70% CBT + 30% CBAT se banegi."
+   ],
+   "fees": [
+    "Result aur scorecard official RRB websites par muft dekha ja sakta hai — kisi ko paise mat do."
+   ],
+   "fees_short": "Result check muft",
+   "specs": [
+    "Registration number aur date of birth taiyaar rakho — scorecard login me dono lagenge (date of birth DDMMYYYY format me).",
+    "Result PDF me CBAT ke liye provisionally shortlist hue ummeedwaron ke roll number badhte kram me hain — ye merit-rank list nahi hai."
+   ],
+   "steps": [
+    "rrb.indianrailways.gov.in se apne regional RRB ki website kholo.",
+    "Apne zone ki CEN 03/2026 Section Controller CBT result / CBAT shortlist PDF kholo.",
+    "PDF me apna 16-digit roll number khojo (Ctrl+F).",
+    "3 January 2027, 11:55 PM se pehle scorecard login karke save kar lo."
+   ],
+   "kit": [
+    {
+     "title": "Registration number + date of birth",
+     "text": "Scorecard login me wahi registration number aur date of birth lagegi jo form me di thi — 3 January 2027 ko window band hone se pehle dhoondh lo."
+    }
+   ],
+   "checklist": [
+    "Apne zone ki PDF me roll number check kiya",
+    "Scorecard 3 January 2027 se pehle download karke save kiya",
+    "CBAT ke liye shortlist hue to vision certificate (Annexure VI format) taiyaar",
+    "CBAT date (sambhavtah 27 January 2027) note ki"
+   ],
+   "documents": [
+    "CBT ka admit card (roll number ke liye)",
+    "Scorecard printout",
+    "Annexure VI format me vision certificate (CBAT stage)",
+    "10th certificate (date of birth proof)"
+   ],
+   "dos": [
+    "Result sirf apne regional RRB ki website par dekho.",
+    "Result PDF aur scorecard usi din save karo; scorecard login 3 January 2027 ko band ho jayega.",
+    "Result notice poora padho — CBAT ki hidayatein usi me hain."
+   ],
+   "donts": [
+    "Apna roll number dusre zone ki list me mat khojo — wahan nahi milega.",
+    "Social media par ghumne wale result links par bharosa mat karo.",
+    "Result ya scorecard ke liye kisi ko paise mat do — check muft hai."
+   ],
+   "extra_faq": [
+    {
+     "q": "Ye result kab aaya?",
+     "a": "RRB Section Controller CBT result (CEN 03/2026) 18 December 2026 ko zone-wise aaya. Scorecard login 19 December 2026, 5 PM se 3 January 2027, 11:55 PM tak khula hai."
+    },
+    {
+     "q": "Agla stage kya hai?",
+     "a": "Shortlist hue ummeedwar Computer Based Aptitude Test (CBAT) me baithenge, sambhavtah 27 January 2027 ko. Final merit 70% CBT + 30% CBAT se banegi."
     }
    ]
   }

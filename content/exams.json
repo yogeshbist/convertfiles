@@ -86039,7 +86039,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "kea-ao-aao-model-1"
  },
  {
   "slug": "cgssb-sub-engineer-2026",
@@ -86242,7 +86243,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "cgssb-sub-engineer-civil-model-1"
  },
  {
   "slug": "sambhajinagar-kotwal-revenue-servant-2026",
@@ -86441,7 +86443,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "sambhajinagar-kotwal-model-1"
  },
  {
   "slug": "grse-apprentice-hr-trainee-2026",

@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Mental Ability",
+  "topic": "Number series",
+  "q": "In a site register the entries run 7, 12, 19, 28, 39, ___. Which number continues the same pattern?",
+  "options": [
+   "50",
+   "52",
+   "51",
+   "54"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 2,
+  "subject": "Mental Ability",
+  "topic": "Coding",
+  "q": "If RAIPUR is coded as SBJQVS by shifting each letter one step forward, how is BILASPUR coded by the same rule?",
+  "options": [
+   "CJMBTQVT",
+   "AKKZRONQ",
+   "CJMBTRVS",
+   "CJMBTQVS"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Mental Ability",
+  "topic": "Blood relation",
+  "q": "Pointing to a photograph, Meera says, 'His mother is the only daughter of my mother.' How is the man in the photograph related to Meera?",
+  "options": [
+   "Brother",
+   "Nephew",
+   "Cousin",
+   "Son"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Mental Ability",
+  "topic": "Direction sense",
+  "q": "A surveyor walks 6 km north, turns right and walks 8 km, then turns right again and walks 6 km. How far is he from his starting point, and in which direction?",
+  "options": [
+   "8 km west",
+   "20 km east",
+   "8 km east",
+   "10 km north-east"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "Mental Ability",
+  "topic": "Percentage",
+  "q": "A cement bag priced at Rs 840 is revised upward by 15%. What is the revised price per bag?",
+  "options": [
+   "Rs 956",
+   "Rs 966",
+   "Rs 976",
+   "Rs 986"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "Mental Ability",
+  "topic": "Simple interest",
+  "q": "Ramesh deposits Rs 12,000 at 8% per annum simple interest for 2 years 6 months. How much interest does he earn?",
+  "options": [
+   "Rs 1,920",
+   "Rs 2,560",
+   "Rs 2400",
+   "Rs 2,880"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "Mental Ability",
+  "topic": "Ratio",
+  "q": "Rs 2,700 is divided between two labourers in the ratio 4 : 5. What is the larger share?",
+  "options": [
+   "Rs 1,200",
+   "Rs 1500",
+   "Rs 1,350",
+   "Rs 1,600"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 8,
+  "subject": "Mental Ability",
+  "topic": "Average",
+  "q": "The daily concrete cube results (in MPa) are 14, 19, 23, 27, 31 and 36. What is their average?",
+  "options": [
+   "24",
+   "26",
+   "28",
+   "25"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "Mental Ability",
+  "topic": "Speed and time",
+  "q": "A bus covers the 180 km between two depots in 2 hours 24 minutes. What is its average speed?",
+  "options": [
+   "70 km/h",
+   "72 km/h",
+   "75 km/h",
+   "80 km/h"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Mental Ability",
+  "topic": "Time and work",
+  "q": "Mason A can plaster a hall in 12 days and mason B in 18 days. Working together, in how many days will they finish it?",
+  "options": [
+   "7.2 days",
+   "6 days",
+   "8 days",
+   "15 days"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 11,
+  "subject": "Mental Ability",
+  "topic": "Profit and loss",
+  "q": "A trader buys a pump for Rs 640 and sells it for Rs 736. What is his profit percentage?",
+  "options": [
+   "12%",
+   "18%",
+   "20%",
+   "15%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 12,
+  "subject": "Mental Ability",
+  "topic": "Odd one out",
+  "q": "Which of the following does not belong with the other three: 121, 144, 169, 200?",
+  "options": [
+   "121",
+   "144",
+   "169",
+   "200"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "Mental Ability",
+  "topic": "Analogy",
+  "q": "Complete the analogy with the same relationship: Architect : Building :: Sculptor : ___",
+  "options": [
+   "Chisel",
+   "Marble",
+   "Museum",
+   "Statue"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "Mental Ability",
+  "topic": "LCM",
+  "q": "Three site bells ring every 12, 18 and 20 minutes respectively. After how many minutes will they next ring together?",
+  "options": [
+   "120 minutes",
+   "240 minutes",
+   "360 minutes",
+   "180 minutes"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "Mental Ability",
+  "topic": "Probability",
+  "q": "A box holds 5 red and 7 blue marking chalks. One chalk is drawn at random; what is the probability that it is red?",
+  "options": [
+   "5/7",
+   "5/12",
+   "7/12",
+   "1/5"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 16,
+  "subject": "Mental Ability",
+  "topic": "Clock angle",
+  "q": "The wall clock in a site office shows 8:20 when the morning shift begins. What is the smaller angle between its hour and minute hands at that moment?",
+  "options": [
+   "130 degrees",
+   "110 degrees",
+   "120 degrees",
+   "140 degrees"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 17,
+  "subject": "Mental Ability",
+  "topic": "Trains",
+  "q": "A 240 m long goods train crosses a signal pole in 12 seconds. What is the speed of the train in metres per second?",
+  "options": [
+   "20 m/s",
+   "18 m/s",
+   "24 m/s",
+   "28.8 m/s"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Mental Ability",
+  "topic": "Discount",
+  "q": "A mixer marked at Rs 2,500 is sold after successive discounts of 20% and then 10%. What does the buyer pay?",
+  "options": [
+   "Rs 1,750",
+   "Rs 1,800",
+   "Rs 1,900",
+   "Rs 2,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "Mental Ability",
+  "topic": "Ages",
+  "q": "A father's age is three times his son's age, and the sum of their ages is 56 years. How old is the son?",
+  "options": [
+   "12 years",
+   "16 years",
+   "14 years",
+   "18 years"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "Mental Ability",
+  "topic": "Calendar",
+  "q": "If 1 January of a non-leap year falls on a Monday, on which day does 31 December of the same year fall?",
+  "options": [
+   "Sunday",
+   "Monday",
+   "Tuesday",
+   "Saturday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "English",
+  "topic": "Synonym",
+  "q": "In the sentence 'The engineer gave a candid assessment of the bridge's condition', the word 'candid' most nearly means:",
+  "options": [
+   "Rude and harsh",
+   "Vague and unclear",
+   "Brief and hurried",
+   "Frank and honest"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "English",
+  "topic": "Antonym",
+  "q": "Choose the word opposite in meaning to 'scarce' as used in 'Water became scarce during the dry summer':",
+  "options": [
+   "Costly",
+   "Plentiful",
+   "Pure",
+   "Distant"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "English",
+  "topic": "Preposition",
+  "q": "Fill in the blank: 'The contractor was accused ___ using substandard material in the retaining wall.'",
+  "options": [
+   "of",
+   "for",
+   "with",
+   "from"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "English",
+  "topic": "Tense",
+  "q": "Fill in the blank: 'By the time the inspection team arrives tomorrow, we ___ the approach road.'",
+  "options": [
+   "will have completed",
+   "complete",
+   "completed yesterday",
+   "are complete"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "English",
+  "topic": "Idiom",
+  "q": "At the first meeting of the new project team, the manager told a light joke to break the ice. The idiom 'break the ice' means:",
+  "options": [
+   "To ease initial awkwardness and start interaction",
+   "To begin demolishing a structure",
+   "To reveal a secret plan",
+   "To end a long dispute"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Spreadsheet formula",
+  "q": "In a spreadsheet, cells B2 to B9 hold monthly cement consumption. Which formula correctly gives their total in cell B10?",
+  "options": [
+   "=TOTAL(B2:B9)",
+   "=SUM(B2:B9)",
+   "=ADD(B2-B9)",
+   "=SUM(B2;B9) only in every program"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Basic Computer Knowledge",
+  "topic": "File formats",
+  "q": "An engineer wants to email a signed drawing so that its layout looks identical on any computer and cannot be easily edited. Which file format is most suitable?",
+  "options": [
+   "DOCX",
+   "XLSX",
+   "PPTX",
+   "PDF"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Online safety",
+  "q": "A clerk receives an email claiming his bank account will be frozen unless he clicks a link and enters his password and OTP. What is the safest action?",
+  "options": [
+   "Ignore the link and contact the bank through its official number",
+   "Enter the details quickly before the account is frozen",
+   "Forward the email to all colleagues so they can also verify",
+   "Reply asking the sender for more time"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Memory and storage",
+  "q": "A laptop feels slow when many programs are open together, but it still has plenty of free disk space. Which component's capacity most directly limits how many programs can run smoothly at once?",
+  "options": [
+   "RAM",
+   "Hard disk capacity",
+   "Monitor size",
+   "Printer memory"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Internet basics",
+  "q": "Two office computers on the same local network are given addresses 192.168.1.10 and 192.168.1.11. These addresses are examples of:",
+  "options": [
+   "MAC addresses printed on cables",
+   "Email addresses",
+   "Web page URLs",
+   "IP addresses"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Keyboard shortcuts",
+  "q": "While typing a long estimate in a word processor, which shortcut selects the entire document at once?",
+  "options": [
+   "Ctrl + S",
+   "Ctrl + A",
+   "Ctrl + P",
+   "Ctrl + Z"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Operating system",
+  "q": "Which of the following is an operating system rather than an application program?",
+  "options": [
+   "MS Word",
+   "Linux",
+   "Tally",
+   "AutoCAD"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Database",
+  "q": "In a table of employees, the Employee ID column is chosen so that no two rows can share the same value and it uniquely identifies each record. Such a column is called a:",
+  "options": [
+   "Foreign file",
+   "Sorting index only",
+   "Primary key",
+   "Duplicate field"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Binary numbers",
+  "q": "A sensor reports the binary value 1010. What is this value in the decimal system?",
+  "options": [
+   "10",
+   "8",
+   "12",
+   "1010"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "Basic Computer Knowledge",
+  "topic": "Email etiquette",
+  "q": "A manager wants to copy her senior on an email without the main recipient seeing that the senior was copied. Which field should she use for the senior's address?",
+  "options": [
+   "Bcc",
+   "Cc",
+   "Subject",
+   "To, with the address in brackets"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "Hindi",
+  "topic": "संधि",
+  "q": "‘विद्यार्थी’ शब्द का सही संधि-विच्छेद कौन-सा है?",
+  "options": [
+   "विद्या + थ्री",
+   "विद्य + अर्थी",
+   "विद्या + अर्थी",
+   "विद्या + र्थी"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 37,
+  "subject": "Hindi",
+  "topic": "समास",
+  "q": "व्याकरण की कक्षा में शिक्षक ने ‘त्रिभुवन’ शब्द का उदाहरण दिया। इस शब्द में कौन-सा समास है?",
+  "options": [
+   "तत्पुरुष समास",
+   "कर्मधारय समास",
+   "द्विगु समास",
+   "अव्ययीभाव समास"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 38,
+  "subject": "Hindi",
+  "topic": "पर्यायवाची",
+  "q": "रसोई में जलती ‘अग्नि’ के लिए निम्नलिखित में से कौन-सा शब्द पर्यायवाची है?",
+  "options": [
+   "पावक",
+   "सलिल",
+   "समीर",
+   "धरा"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "Hindi",
+  "topic": "विलोम",
+  "q": "‘उन्नति’ शब्द का सही विलोम शब्द कौन-सा है?",
+  "options": [
+   "प्रगति",
+   "उन्नयन",
+   "विकास",
+   "अवनति"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "Hindi",
+  "topic": "मुहावरा",
+  "q": "माँ के लिए उसका छोटा बेटा ‘आँखों का तारा’ है — इस मुहावरे का अर्थ है:",
+  "options": [
+   "बहुत चतुर",
+   "अत्यंत प्रिय",
+   "आँखों की बीमारी",
+   "दूर रहने वाला"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "State formation",
+  "q": "Chhattisgarh came into existence as a separate state of India, carved out of Madhya Pradesh, on which date?",
+  "options": [
+   "15 August 2000",
+   "1 January 2001",
+   "1 November 2000",
+   "26 January 2000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 42,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Rivers",
+  "q": "The Mahanadi, Chhattisgarh's principal river, originates from the Sihawa hills in which present-day district?",
+  "options": [
+   "Raigarh",
+   "Surguja",
+   "Dhamtari",
+   "Kanker"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Waterfalls",
+  "q": "The horseshoe-shaped Chitrakote Falls in Bastar are formed on which river?",
+  "options": [
+   "Mahanadi",
+   "Hasdeo",
+   "Indravati",
+   "Shivnath"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Minerals",
+  "q": "The Bailadila range in Dantewada district is famous across India for large deposits of which mineral?",
+  "options": [
+   "Iron ore",
+   "Bauxite",
+   "Copper",
+   "Mica"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 45,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Confluence",
+  "q": "At Rajim, often called the 'Prayag of Chhattisgarh', the Mahanadi is joined by which two rivers?",
+  "options": [
+   "Pairi and Sondur",
+   "Hasdeo and Mand",
+   "Indravati and Sabari",
+   "Shivnath and Kharun"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Temples",
+  "q": "The ancient Bhoramdeo temple complex, noted for its Nagara-style stone carving, is located in which district?",
+  "options": [
+   "Bilaspur",
+   "Kabirdham",
+   "Korba",
+   "Mahasamund"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "National parks",
+  "q": "Kotumsar, a well-known limestone cave, lies inside which protected area of Bastar?",
+  "options": [
+   "Indravati National Park",
+   "Kanger Valley National Park",
+   "Guru Ghasidas National Park",
+   "Achanakmar Tiger Reserve"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 48,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Highest peak",
+  "q": "Gaurlata, regarded as the highest peak of Chhattisgarh, lies in which district?",
+  "options": [
+   "Jashpur",
+   "Balrampur",
+   "Surguja",
+   "Korea"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Tributaries",
+  "q": "The Hasdeo river, along which the Korba industrial belt developed, is a tributary of which major river?",
+  "options": [
+   "Godavari",
+   "Son",
+   "Mahanadi",
+   "Wainganga"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 50,
+  "subject": "General Studies of Chhattisgarh",
+  "topic": "Folk culture",
+  "q": "Raut Nacha, a traditional dance performed mainly by the Yadav (Raut) community, is associated with which festival season in Chhattisgarh?",
+  "options": [
+   "Diwali",
+   "Holi",
+   "Makar Sankranti",
+   "Teej"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Civil Engineering",
+  "topic": "Surveying - bearings",
+  "q": "A line is recorded in quadrantal bearing as S 30 degrees W. What is its whole-circle bearing?",
+  "options": [
+   "150 degrees",
+   "210 degrees",
+   "240 degrees",
+   "330 degrees"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 52,
+  "subject": "Civil Engineering",
+  "topic": "Surveying - chain correction",
+  "q": "A 20 m chain was found to be 20.10 m long after measuring a line recorded as 400 m. What is the true length of the line?",
+  "options": [
+   "398.0 m",
+   "400.4 m",
+   "402.0 m",
+   "404.0 m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "Civil Engineering",
+  "topic": "Surveying - levelling",
+  "q": "A benchmark has reduced level 100.00 m. A back sight of 1.45 m and a fore sight of 0.85 m are taken from one instrument setup. What is the reduced level of the fore-sight point?",
+  "options": [
+   "100.6 m",
+   "99.40 m",
+   "100.00 m",
+   "101.45 m"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Civil Engineering",
+  "topic": "Surveying - gradient",
+  "q": "A ramp rises 3 m over a horizontal distance of 150 m. Its gradient is expressed as 1 in how many?",
+  "options": [
+   "1 in 30",
+   "1 in 45",
+   "1 in 50",
+   "1 in 60"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "Civil Engineering",
+  "topic": "Materials - cement setting",
+  "q": "For ordinary Portland cement, the initial setting time should not be less than which value, so that concrete can be placed before it stiffens?",
+  "options": [
+   "10 minutes",
+   "30 minutes",
+   "60 minutes",
+   "600 minutes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "Civil Engineering",
+  "topic": "Materials - bricks",
+  "q": "A standard modular brick (without mortar) used in Indian building work measures:",
+  "options": [
+   "190 mm x 90 mm x 90 mm",
+   "200 mm x 100 mm x 100 mm",
+   "230 mm x 110 mm x 70 mm",
+   "190 mm x 190 mm x 90 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "Civil Engineering",
+  "topic": "Materials - workability",
+  "q": "On site, the slump cone test is carried out on fresh concrete primarily to check its:",
+  "options": [
+   "Compressive strength",
+   "Setting time",
+   "Workability/consistency",
+   "Shrinkage after hardening"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 58,
+  "subject": "Civil Engineering",
+  "topic": "Materials - aggregates",
+  "q": "Flaky and elongated particles in coarse aggregate are undesirable in concrete mainly because they:",
+  "options": [
+   "Increase the density of concrete greatly",
+   "Prevent cement from setting",
+   "Reduce workability and strength of the mix",
+   "Make concrete waterproof"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "Civil Engineering",
+  "topic": "RCC - grade",
+  "q": "Concrete designated M20 means its characteristic compressive strength at 28 days is:",
+  "options": [
+   "20 N/mm2",
+   "15 N/mm2",
+   "25 N/mm2",
+   "200 N/mm2"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 60,
+  "subject": "Civil Engineering",
+  "topic": "RCC - nominal mix",
+  "q": "The nominal mix proportion (cement : sand : coarse aggregate) commonly adopted for M20 concrete is:",
+  "options": [
+   "1 : 1 : 2",
+   "1 : 2 : 4",
+   "1 : 3 : 6",
+   "1 : 1.5 : 3"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "Civil Engineering",
+  "topic": "RCC - slab volume",
+  "q": "A roof slab measures 5 m x 4 m in plan and 150 mm thick. What is the volume of concrete in the slab?",
+  "options": [
+   "3 cubic metres",
+   "2.0 cubic metres",
+   "3.5 cubic metres",
+   "30 cubic metres"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "Civil Engineering",
+  "topic": "RCC - development length",
+  "q": "For a 16 mm deformed bar of Fe415 steel in M20 concrete (design bond stress 1.92 N/mm2), the development length Ld = phi x 0.87fy/(4 x tau_bd) is approximately:",
+  "options": [
+   "480 mm",
+   "752 mm",
+   "640 mm",
+   "960 mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Civil Engineering",
+  "topic": "RCC - steel area",
+  "q": "Four reinforcing bars of 12 mm diameter are provided in a beam. Their total cross-sectional area is approximately:",
+  "options": [
+   "339 mm2",
+   "565 mm2",
+   "452.4 mm2",
+   "678 mm2"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Civil Engineering",
+  "topic": "Steel - design code",
+  "q": "Design of steel structures by the limit state method in India follows which code?",
+  "options": [
+   "IS 456",
+   "IS 875 only",
+   "IS 800",
+   "IS 383"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Civil Engineering",
+  "topic": "Steel - slenderness",
+  "q": "A steel strut has effective length 3000 mm and least radius of gyration 25 mm. Its slenderness ratio is:",
+  "options": [
+   "120",
+   "100",
+   "140",
+   "160"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Civil Engineering",
+  "topic": "Steel - connections",
+  "q": "In a bolted connection, the distance from the centre of a bolt hole to the nearest edge of the plate in the direction of stress is called:",
+  "options": [
+   "Pitch",
+   "End distance",
+   "Gauge distance",
+   "Tack distance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "Civil Engineering",
+  "topic": "Soil - void ratio",
+  "q": "A soil sample has porosity 0.40. Its void ratio e = n/(1-n) is:",
+  "options": [
+   "0.667",
+   "0.40",
+   "0.60",
+   "1.50"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 68,
+  "subject": "Civil Engineering",
+  "topic": "Soil - water content",
+  "q": "A soil specimen weighs 120 g wet and 100 g after oven drying. Its water content is:",
+  "options": [
+   "16.7%",
+   "25%",
+   "20%",
+   "83.3%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Civil Engineering",
+  "topic": "Soil - dry unit weight",
+  "q": "A compacted fill has bulk unit weight 18 kN/m3 at water content 20%. Its dry unit weight is:",
+  "options": [
+   "14.4 kN/m3",
+   "15 kN/m3",
+   "16.0 kN/m3",
+   "21.6 kN/m3"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "Civil Engineering",
+  "topic": "Soil - Atterberg limits",
+  "q": "The liquid limit of a clayey soil is the water content at which the soil just passes from:",
+  "options": [
+   "Solid state to semi-solid state",
+   "Plastic state to semi-solid state",
+   "Dry state to saturated state",
+   "Liquid state to plastic state"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "Civil Engineering",
+  "topic": "Soil - compaction",
+  "q": "In a standard Proctor test, the water content at which maximum dry density is obtained for a given compactive effort is called:",
+  "options": [
+   "Liquid limit",
+   "Shrinkage limit",
+   "Optimum moisture content",
+   "Field capacity"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Civil Engineering",
+  "topic": "Fluid - pressure",
+  "q": "A storage tank at a pumping station is filled with water to a depth of 8 m. Taking density 1000 kg/m3 and g = 9.81 m/s2, the gauge pressure at the tank floor is:",
+  "options": [
+   "39.24 kN/m2",
+   "64.00 kN/m2",
+   "98.10 kN/m2",
+   "78.48 kN/m2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 73,
+  "subject": "Civil Engineering",
+  "topic": "Fluid - continuity",
+  "q": "Water flows at 1.5 m/s in a 200 mm diameter pipe that reduces to 100 mm diameter. By continuity, the velocity in the smaller pipe is:",
+  "options": [
+   "3.0 m/s",
+   "4.5 m/s",
+   "7.5 m/s",
+   "6 m/s"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 74,
+  "subject": "Civil Engineering",
+  "topic": "Fluid - discharge",
+  "q": "A pipe of 0.30 m diameter carries water at a mean velocity of 2 m/s. The discharge is approximately:",
+  "options": [
+   "0.071 m3/s",
+   "0.141 m3/s",
+   "0.283 m3/s",
+   "0.565 m3/s"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Civil Engineering",
+  "topic": "Fluid - Reynolds number",
+  "q": "Water (kinematic viscosity 1 x 10^-6 m2/s) flows at 1 m/s in a pipe of 0.1 m diameter. The Reynolds number is:",
+  "options": [
+   "1,000",
+   "10,000",
+   "1,000,000",
+   "100,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "Civil Engineering",
+  "topic": "Fluid - Darcy law",
+  "q": "Groundwater flows through soil of permeability k = 2 x 10^-5 m/s under hydraulic gradient 0.5 across an area of 0.02 m2. By Darcy's law, discharge is:",
+  "options": [
+   "2.0e-06 m3/s",
+   "2.0e-07 m3/s",
+   "1.0e-05 m3/s",
+   "5.0e-07 m3/s"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 77,
+  "subject": "Civil Engineering",
+  "topic": "Transportation - superelevation",
+  "q": "For a highway curve of radius 200 m with design speed 60 km/h, superelevation e = V^2/(127R) is approximately:",
+  "options": [
+   "0.07",
+   "0.10",
+   "0.18",
+   "0.142"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "Civil Engineering",
+  "topic": "Transportation - camber",
+  "q": "The transverse slope provided on a road surface to drain rainwater towards the edges is called:",
+  "options": [
+   "Gradient",
+   "Super-elevation only on straights",
+   "Camber",
+   "Shoulder slope"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 79,
+  "subject": "Civil Engineering",
+  "topic": "Transportation - sight distance",
+  "q": "Stopping sight distance on a highway must be sufficient for a driver to:",
+  "options": [
+   "Overtake a slow truck safely",
+   "Perceive a hazard, react and brake to a stop",
+   "Read every roadside signboard",
+   "Turn at the next intersection"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "Civil Engineering",
+  "topic": "Environmental - BOD",
+  "q": "Biochemical oxygen demand (BOD) of sewage is a measure of:",
+  "options": [
+   "Total dissolved salts in the sewage",
+   "Hardness caused by calcium and magnesium",
+   "Oxygen required by micro-organisms to decompose biodegradable organic matter",
+   "Chlorine needed for disinfection"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 81,
+  "subject": "Civil Engineering",
+  "topic": "Environmental - turbidity",
+  "q": "Turbidity of drinking water, caused by suspended clay and silt particles, is commonly expressed in:",
+  "options": [
+   "mg/L of hardness",
+   "NTU",
+   "Degrees Celsius",
+   "BOD units"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Civil Engineering",
+  "topic": "Environmental - chlorination",
+  "q": "After chlorination of treated drinking water, a small residual chlorine (about 0.2 mg/L) is maintained mainly to:",
+  "options": [
+   "Remove all hardness from the water",
+   "Increase the turbidity for clarity",
+   "Replace the need for filtration",
+   "Guard against recontamination during distribution"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "Civil Engineering",
+  "topic": "Estimating - plaster",
+  "q": "One face of a wall 4 m long and 3 m high has a door opening of 1 m x 2.1 m. The plaster area on that face is:",
+  "options": [
+   "10.9 m2",
+   "12.0 m2",
+   "14.1 m2",
+   "9.9 m2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 84,
+  "subject": "Civil Engineering",
+  "topic": "Estimating - bar weight",
+  "q": "Using the thumb rule weight = d^2/162 kg per metre, a 16 mm diameter reinforcing bar weighs approximately:",
+  "options": [
+   "1.24 kg/m",
+   "1.98 kg/m",
+   "1.58 kg/m",
+   "2.47 kg/m"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "Civil Engineering",
+  "topic": "Estimating - brickwork",
+  "q": "A brick wall is 5 m long, 3 m high and 0.23 m thick. Its brickwork volume is:",
+  "options": [
+   "2.30 m3",
+   "4.60 m3",
+   "6.90 m3",
+   "3.45 m3"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 86,
+  "subject": "Civil Engineering",
+  "topic": "Estimating - earthwork",
+  "q": "Earthwork cross-section areas at two ends of a 20 m length are 2 m2 and 3 m2. By the mean sectional area method, the volume is:",
+  "options": [
+   "50 m3",
+   "40 m3",
+   "60 m3",
+   "100 m3"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "Civil Engineering",
+  "topic": "SOM - stress",
+  "q": "A tensile force of 60 kN acts on a bar of cross-sectional area 300 mm2. The tensile stress is:",
+  "options": [
+   "20 N/mm2",
+   "180 N/mm2",
+   "2000 N/mm2",
+   "200 N/mm2"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 88,
+  "subject": "Civil Engineering",
+  "topic": "SOM - bending stress",
+  "q": "A beam carries a bending moment of 12 kN-m and its section modulus is 600 x 10^3 mm3. The maximum bending stress is:",
+  "options": [
+   "2 N/mm2",
+   "12 N/mm2",
+   "20 N/mm2",
+   "72 N/mm2"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 89,
+  "subject": "Civil Engineering",
+  "topic": "SOM - Euler buckling",
+  "q": "A pin-ended steel column (E = 200 GPa, I = 8 x 10^6 mm4, effective length 4 m) has Euler critical load pi^2EI/L^2 of approximately:",
+  "options": [
+   "494 kN",
+   "1,480 kN",
+   "987 kN",
+   "3,948 kN"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "Civil Engineering",
+  "topic": "SOM - cantilever deflection",
+  "q": "A cantilever of length 2 m (E = 200 GPa, I = 50 x 10^6 mm4) carries a 10 kN point load at the free end. Tip deflection PL^3/(3EI) is approximately:",
+  "options": [
+   "0.89 mm",
+   "1.33 mm",
+   "5.33 mm",
+   "2.67 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "Civil Engineering",
+  "topic": "Irrigation - delta",
+  "q": "For a crop with base period 120 days and duty 864 hectares per cumec, the delta (8.64B/D) is:",
+  "options": [
+   "0.86 m",
+   "1.44 m",
+   "8.64 m",
+   "1.2 m"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 92,
+  "subject": "Civil Engineering",
+  "topic": "Hydrology - runoff",
+  "q": "Using the rational formula Q = CIA/360, peak runoff for C = 0.6, rainfall intensity 50 mm/h and catchment 2 hectares is:",
+  "options": [
+   "0.167 m3/s",
+   "0.060 m3/s",
+   "0.600 m3/s",
+   "1.667 m3/s"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 93,
+  "subject": "Civil Engineering",
+  "topic": "Irrigation - duty",
+  "q": "Duty of irrigation water is defined as:",
+  "options": [
+   "Depth of water stored in a reservoir",
+   "Area of land that can be irrigated by a unit discharge flowing for the base period",
+   "Rainfall needed by a crop in one day",
+   "Loss of water by evaporation from a canal"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "Civil Engineering",
+  "topic": "Management - CPM",
+  "q": "In a CPM network, activities lying on the critical path are distinguished by having:",
+  "options": [
+   "Zero total float",
+   "Maximum total float",
+   "No predecessor activities",
+   "Equal cost and duration"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Civil Engineering",
+  "topic": "Management - bar chart",
+  "q": "A Gantt (bar) chart is primarily used in construction planning to show:",
+  "options": [
+   "Exact cost of every material",
+   "Start, finish and duration of activities against time",
+   "Soil layers below a foundation",
+   "Loads on each column of a building"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Civil Engineering",
+  "topic": "Soil - saturated unit weight",
+  "q": "A saturated soil has specific gravity 2.65 and void ratio 0.65. Its saturated unit weight ((G+e)/(1+e)) x 9.81 is approximately:",
+  "options": [
+   "16.2 kN/m3",
+   "21.5 kN/m3",
+   "26.0 kN/m3",
+   "19.6 kN/m3"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Civil Engineering",
+  "topic": "Foundation - raft",
+  "q": "A warehouse with heavy, closely spaced columns is planned on soft clay of low bearing capacity. Which foundation type spreads the load over the entire footprint of the building?",
+  "options": [
+   "Isolated column footing",
+   "Strip footing under one wall only",
+   "Raft (mat) foundation",
+   "Simple brick footing on the clay surface"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Civil Engineering",
+  "topic": "RCC - cover",
+  "q": "Nominal cover to reinforcement in an RCC slab exposed to mild conditions is generally not less than:",
+  "options": [
+   "20 mm",
+   "10 mm",
+   "40 mm",
+   "75 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 99,
+  "subject": "Civil Engineering",
+  "topic": "Construction - curing",
+  "q": "Curing of newly cast concrete is done mainly to:",
+  "options": [
+   "Keep it moist so cement hydration and strength gain continue",
+   "Dry it quickly so shuttering can be reused the same hour",
+   "Wash away excess cement from the surface",
+   "Prevent all shrinkage cracks permanently"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 100,
+  "subject": "Civil Engineering",
+  "topic": "Construction - expansion joint",
+  "q": "An expansion joint in a long concrete pavement slab is provided to:",
+  "options": [
+   "Increase the load carried by the slab",
+   "Drain rainwater through the slab",
+   "Join two different grades of concrete",
+   "Allow the slab to expand in hot weather without buckling or cracking"
+  ],
+  "correct": 4
+ }
+]

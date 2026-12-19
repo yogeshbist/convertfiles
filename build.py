@@ -2454,6 +2454,27 @@ def exam_detail(e, lang):
             title = '%s Admit Card 2026 — Download Link, Exam Date' % _base
         desc = c['tagline'] + (' Official admit-card link, exam date, reporting time aur exam-day checklist — bilkul free।' if hi else
                                ' Official admit-card download link, exam date, reporting time and exam-day checklist — free.')
+    elif _admit.get('status') == 'out' and _stage != 'result-out':
+        # Speed rule (Yogesh, 18 Dec 2026): admit card out hote hi title me
+        # 'Admit Card' aage — form/result-awaited page par bhi, sirf
+        # admit_page par nahi. Chip ke hisaab se sahi shabd (hall ticket /
+        # city slip / admit card) taaki title jhootha na ho.
+        _chip = (_admit.get('chip_en') or '').lower()
+        _label = ('Hall Ticket' if 'hall' in _chip else
+                  'City Slip' if 'city' in _chip else 'Admit Card')
+        _nm = c['name']
+        _base = _nm[:-5].rstrip() if _nm.endswith(' 2026') else _nm
+        if _label.lower() in _base.lower():
+            title = ('%s 2026 — Download Link और Exam Date' % _base) if hi else \
+                    ('%s 2026 — Download Link, Exam Date' % _base)
+        elif '2026' in _base:
+            title = ('%s %s — Download Link और Exam Date' % (_base, _label)) if hi else \
+                    ('%s %s — Download Link, Exam Date' % (_base, _label))
+        else:
+            title = ('%s %s 2026 — Download Link और Exam Date' % (_base, _label)) if hi else \
+                    ('%s %s 2026 — Download Link, Exam Date' % (_base, _label))
+        desc = c['tagline'] + (' Official download link, exam date aur exam-day checklist — bilkul free।' if hi else
+                               ' Official download link, exam date and exam-day checklist — free.')
     _jsonld = [crumb_ld, faq_ld]
     if _stage == 'open':
         # JobPosting only while the form runs — never on closed pages.

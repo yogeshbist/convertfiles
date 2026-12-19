@@ -4746,13 +4746,15 @@
  },
  {
   "admit": {
-   "chip_en": "Hall ticket TBA",
-   "chip_hi": "Hall ticket date baaki",
+   "status": "out",
    "date": null,
    "link": "https://tet2dsc.apcfss.in/",
-   "note_en": "The hall ticket is NOT out yet — the department's web note of 5 December 2026 rescheduled the CBT to start on 26 December 2026 (instead of 20 December) and said the detailed schedule and hall-ticket date will be announced later. The mock test is live on tet2dsc.apcfss.in since 5 December 2026.",
-   "note_hi": "Hall ticket ABHI NAHI aaya hai — vibhag ke 5 December 2026 ke web note ke mutabiq CBT ab 20 December ke bajaye 26 December 2026 se hoga, aur detailed schedule va hall-ticket date baad me ghoshit hogi. Mock test tet2dsc.apcfss.in par 5 December 2026 se live hai.",
-   "status": "expected"
+   "chip_en": "Hall ticket out",
+   "chip_hi": "Hall ticket aa gaya",
+   "hero_en": "Hall Ticket OUT — Download Now",
+   "hero_hi": "Hall Ticket aa gaya — abhi download karo",
+   "note_en": "The AP-DSC-2026 hall ticket is RELEASED — the official portal tet2dsc.apcfss.in shows 'AP-DSC-2026 Halltickets Released' (verified 19 December 2026). There is no separate download page: open tet2dsc.apcfss.in, click Candidate Login at the top and log in with your User Name, Password and Captcha to download your hall ticket. CBT starts 26 December 2026 onwards (rescheduled by the department's 5 December 2026 web note); your exact exam date, session and centre are printed on the hall ticket itself. The mock test is also live on the same portal since 5 December 2026.",
+   "note_hi": "AP-DSC-2026 ka hall ticket AA GAYA hai — official portal tet2dsc.apcfss.in par 'AP-DSC-2026 Halltickets Released' dikh raha hai (19 December 2026 ko verify kiya). Alag download page nahi hai: tet2dsc.apcfss.in kholo, upar Candidate Login par click karke User Name, Password aur Captcha se login karo aur hall ticket download karo. CBT 26 December 2026 se hoga (vibhag ke 5 December 2026 web note se revised); tumhari pakki exam date, session aur centre hall ticket par hi chhapa hoga. Mock test bhi usi portal par 5 December 2026 se live hai."
   },
   "advt": "Notifications 01, 02 & 03/DSC-TRC-1/2026",
   "board_en": "School Education Department, Government of Andhra Pradesh",
@@ -4762,8 +4764,8 @@
    "apply_start": "2026-11-11",
    "correction_end": null,
    "correction_start": null,
-   "exam": "CBT rescheduled: from 26 December 2026 onwards (post-wise sessions; detailed schedule to be announced) · Mock test live since 5 December 2026 · Hall ticket: date to be announced",
-   "exam_hi": "CBT revised: 26 December 2026 se (post-wise sessions; detailed schedule baad me ghoshit hoga) · Mock test 5 December 2026 se live · Hall ticket: date baad me ghoshit hogi",
+   "exam": "CBT from 26 December 2026 onwards (post-wise sessions; your exact date/session/centre is on the hall ticket) · Hall ticket RELEASED — download via Candidate Login on tet2dsc.apcfss.in · Mock test live since 5 December 2026",
+   "exam_hi": "CBT 26 December 2026 se (post-wise sessions; pakki date/session/centre hall ticket par hai) · Hall ticket AA GAYA — tet2dsc.apcfss.in par Candidate Login se download karo · Mock test 5 December 2026 se live",
    "fee_end": "2026-11-30"
   },
   "en": {
@@ -4816,7 +4818,7 @@
     },
     {
      "q": "When will the AP DSC hall ticket come?",
-     "a": "Not on 14 December — that was the old schedule. The department's web note of 5 December 2026 moved the CBT start from 20 December to 26 December 2026 and said the detailed schedule and hall-ticket date will be announced later on tet2dsc.apcfss.in. The mock test is live there since 5 December 2026."
+     "a": "The hall ticket is OUT — the official portal tet2dsc.apcfss.in shows \"AP-DSC-2026 Halltickets Released\" (verified 19 December 2026). Open the portal, click Candidate Login and log in with your User Name, Password and Captcha to download it. CBT starts 26 December 2026 onwards; your exact exam date, session and centre are printed on the hall ticket."
     }
    ],
    "fees": [
@@ -4859,9 +4861,9 @@
     "Register on the portal and fill the application for each post you are eligible for.",
     "Upload photo, signature and certificates.",
     "Pay ₹1,000 per post online — applications and fee both close on 30 November 2026.",
-    "Submit and save the application copy for the CBT (from 26 December 2026; hall-ticket date to be announced on tet2dsc.apcfss.in)."
+    "Download your hall ticket: open tet2dsc.apcfss.in, click Candidate Login and log in with your User Name, Password and Captcha. CBT starts 26 December 2026 onwards — your exact date, session and centre are on the hall ticket."
    ],
-   "tagline": "AP DSC CBT rescheduled to start 26 December 2026 for 2,721 teacher posts — School Assistant, SGT, TGT, PGT, PET and Principal. The hall-ticket date is yet to be announced; the mock test is live on the official portal."
+   "tagline": "AP DSC hall ticket is OUT for 2,721 teacher posts — School Assistant, SGT, TGT, PGT, PET and Principal. Download it via Candidate Login on tet2dsc.apcfss.in; CBT starts 26 December 2026 onwards and your exact date, session and centre are on the hall ticket."
   },
   "guide": {
    "en": null,
@@ -4917,7 +4919,7 @@
     },
     {
      "q": "AP DSC hall ticket kab aayega?",
-     "a": "14 December ko nahi — wo purana schedule tha. Vibhag ke 5 December 2026 ke web note ne CBT ki shuruaat 20 December se badhakar 26 December 2026 kar di hai aur kaha hai ki detailed schedule va hall-ticket date baad me tet2dsc.apcfss.in par ghoshit hogi. Mock test wahan 5 December 2026 se live hai."
+     "a": "Hall ticket AA GAYA hai — official portal tet2dsc.apcfss.in par \"AP-DSC-2026 Halltickets Released\" dikh raha hai (19 December 2026 ko verify kiya). Portal kholo, Candidate Login par click karke User Name, Password aur Captcha se login karke download karo. CBT 26 December 2026 se hoga; pakki exam date, session aur centre hall ticket par chhapa hai."
     }
    ],
    "fees": [
@@ -4960,9 +4962,9 @@
     "Portal par register karke har us post ke liye application bharo jiske liye tum patra ho.",
     "Photo, signature aur certificates upload karo.",
     "Prati post ₹1,000 online do — application aur fee dono 30 November 2026 ko band hote hain.",
-    "Submit karke application copy CBT (26 December 2026 se; hall-ticket date tet2dsc.apcfss.in par ghoshit hogi) ke liye sambhalo."
+    "Hall ticket download karo: tet2dsc.apcfss.in kholo, Candidate Login par click karke User Name, Password aur Captcha se login karo. CBT 26 December 2026 se hoga — pakki date, session aur centre hall ticket par hai."
    ],
-   "tagline": "AP DSC CBT ab 26 December 2026 se hoga — 2,721 shikshak pad (School Assistant, SGT, TGT, PGT, PET aur Principal). Hall-ticket ki date abhi ghoshit nahi hai; mock test official portal par live hai."
+   "tagline": "AP DSC ka hall ticket AA GAYA hai — 2,721 shikshak pad (School Assistant, SGT, TGT, PGT, PET aur Principal). tet2dsc.apcfss.in par Candidate Login se download karo; CBT 26 December 2026 se hoga aur pakki date, session va centre hall ticket par hai."
   },
   "links": {
    "apply": "https://tet2dsc.apcfss.in/",
@@ -14906,7 +14908,8 @@
   "portal": "afcat.edcil.co.in",
   "posts": 284,
   "slug": "afcat-01-2027",
-  "model": "afcat-model-1"
+  "model": "afcat-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "F. No. 2(2)/2025-Exam",
@@ -31644,7 +31647,8 @@
   "photo_kind": "upload",
   "portal": "mumbaiport.gov.in",
   "posts": 48,
-  "slug": "mumbai-port-graduate-apprentice-2026"
+  "slug": "mumbai-port-graduate-apprentice-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "COPA Trade Apprentice 2026-27",
@@ -31887,7 +31891,8 @@
   "photo_kind": "upload",
   "portal": "mumbaiport.gov.in",
   "posts": 96,
-  "slug": "mumbai-port-copa-apprentice-2026"
+  "slug": "mumbai-port-copa-apprentice-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Memo No. CMOH/Samiti/1039",
@@ -57109,7 +57114,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "itpo-direct-recruitment-2026",
@@ -67312,7 +67318,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "rrb-paramedical-cbt-result",
@@ -67941,7 +67948,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "bob-professionals-contractual-2026-21",
@@ -69030,7 +69038,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "bel-senior-assistant-engineer-2026",
@@ -70739,7 +70748,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "upsc-cisf-ac-ldce-2027",
@@ -73409,7 +73419,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "raichur-district-court-typist-peon-2026",
@@ -76291,7 +76302,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "nielit-delhi-it-resource-persons-2026",

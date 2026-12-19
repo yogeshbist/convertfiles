@@ -1,0 +1,782 @@
+[
+ {
+  "src": 1,
+  "subject": "Konkani Language",
+  "topic": "Word Meaning",
+  "q": "A Goan grandmother tells her grandson to come inside before 'raat' falls and the lane turns dark. Here 'raat' means:",
+  "options": [
+   "Night",
+   "Morning",
+   "Noon",
+   "Evening"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Konkani Language",
+  "topic": "Word Meaning",
+  "q": "At a Mapusa market stall, a buyer asks for a ripe 'keli' to carry home in a paper bag. A 'keli' is a:",
+  "options": [
+   "Mango",
+   "Coconut",
+   "Pineapple",
+   "Banana"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Konkani Language",
+  "topic": "Word Meaning",
+  "q": "In a Konkani classroom chart, the picture of a chair is labelled 'kodel'. The word 'kodel' means:",
+  "options": [
+   "Table",
+   "Door",
+   "Chair",
+   "Window"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 4,
+  "subject": "Konkani Language",
+  "topic": "Numbers",
+  "q": "A bus conductor counts passengers in Konkani and reaches 'dha' before the last man boards. 'Dha' stands for:",
+  "options": [
+   "Seven",
+   "Ten",
+   "Eight",
+   "Nine"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 5,
+  "subject": "Konkani Language",
+  "topic": "Pronouns",
+  "q": "Pointing to her brother across the courtyard, a girl says 'to' while speaking Konkani. The pronoun 'to' refers to:",
+  "options": [
+   "He",
+   "She",
+   "We",
+   "They"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "Konkani Language",
+  "topic": "Word Meaning",
+  "q": "A fisherman mending his net at dawn says the 'vara' is pushing his boat towards the shore. Here 'vara' means:",
+  "options": [
+   "Tide",
+   "Sand",
+   "Anchor",
+   "Wind"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "Konkani Language",
+  "topic": "Sentence Meaning",
+  "q": "'Maka jevonn zai' is said by a hungry traveller at a small eatery in Margao. The sentence means:",
+  "options": [
+   "I want water to drink",
+   "I have finished eating",
+   "I want food",
+   "I am going home"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "Konkani Language",
+  "topic": "Word Meaning",
+  "q": "A shopkeeper in Ponda keeps the rice sacks inside a 'dukan' that he locks every evening. A 'dukan' is a:",
+  "options": [
+   "Godown for boats",
+   "Shop",
+   "Temple hall",
+   "Bus stop"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 9,
+  "subject": "Konkani Language",
+  "topic": "Opposites",
+  "q": "A Konkani teacher writes 'vhodd' on the board for a large jackfruit and asks for its opposite. The opposite of 'vhodd' (big) is:",
+  "options": [
+   "Lhan (small)",
+   "Novem (new)",
+   "Gorom (hot)",
+   "Sukhem (dry)"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "Konkani Language",
+  "topic": "Question Words",
+  "q": "A lost visitor in Panaji asks a traffic policeman, 'Bus stand khoi asa?' The word 'khoi' in his question asks:",
+  "options": [
+   "When",
+   "Why",
+   "How many",
+   "Where"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 11,
+  "subject": "English & Comprehension",
+  "topic": "Comprehension",
+  "q": "Passage: 'Every Saturday, a small library van stops beside the panchayat hall in a village near Curtorim. Children return the storybooks they borrowed the previous week and choose new ones from shelves fitted inside the van. The driver, who is also the librarian, keeps a register of every book issued. In the monsoon months, the van carries a tarpaulin so that readers waiting outside do not get wet.' On which day does the library van stop beside the panchayat hall?",
+  "options": [
+   "Sunday",
+   "Friday",
+   "Saturday",
+   "Wednesday"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "English & Comprehension",
+  "topic": "Comprehension",
+  "q": "Passage (library van near Curtorim): 'Every Saturday, a small library van stops beside the panchayat hall. Children return the storybooks they borrowed the previous week and choose new ones from shelves fitted inside the van. The driver, who is also the librarian, keeps a register of every book issued. In the monsoon months, the van carries a tarpaulin so that readers waiting outside do not get wet.' What do the children do with the storybooks borrowed the previous week?",
+  "options": [
+   "Sell them at the market",
+   "Return them and choose new ones",
+   "Keep them permanently",
+   "Exchange them for textbooks"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 13,
+  "subject": "English & Comprehension",
+  "topic": "Comprehension",
+  "q": "Passage (library van near Curtorim): 'Every Saturday, a small library van stops beside the panchayat hall. Children return storybooks and choose new ones from shelves fitted inside the van. The driver, who is also the librarian, keeps a register of every book issued. In the monsoon months, the van carries a tarpaulin so that readers waiting outside do not get wet.' Who keeps the register of books issued?",
+  "options": [
+   "The driver, who is also the librarian",
+   "The panchayat sarpanch",
+   "The eldest child",
+   "A school teacher"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "English & Comprehension",
+  "topic": "Comprehension",
+  "q": "Passage (library van near Curtorim): 'Every Saturday, a small library van stops beside the panchayat hall. Children return storybooks and choose new ones from shelves inside the van. The driver, who is also the librarian, keeps a register of every book issued. In the monsoon months, the van carries a tarpaulin so that readers waiting outside do not get wet.' Why does the van carry a tarpaulin in the monsoon months?",
+  "options": [
+   "To cover the engine",
+   "To hide the shelves",
+   "To make a tent for the driver",
+   "So that readers waiting outside do not get wet"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "English & Comprehension",
+  "topic": "Comprehension",
+  "q": "Passage (library van near Curtorim): 'Every Saturday, a small library van stops beside the panchayat hall. Children return storybooks and choose new ones from shelves fitted inside the van. The driver, who is also the librarian, keeps a register of every book issued. In the monsoon months, the van carries a tarpaulin.' Where are the shelves from which children choose new books?",
+  "options": [
+   "Inside the panchayat hall",
+   "Under a banyan tree",
+   "Fitted inside the van",
+   "In the village school"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "English & Comprehension",
+  "topic": "Vocabulary in Context",
+  "q": "In the audit note, 'The officer's remarks were so terse that the file carried barely two lines,' the word 'terse' describes remarks that are:",
+  "options": [
+   "Angry and abusive",
+   "Brief and to the point",
+   "Long and detailed",
+   "Written in pencil"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "English & Comprehension",
+  "topic": "Antonyms in Context",
+  "q": "The new footbridge was described as 'sturdy' even during the heaviest monsoon flow. The opposite of 'sturdy' here is:",
+  "options": [
+   "Fragile",
+   "Wide",
+   "Costly",
+   "Painted"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "English & Comprehension",
+  "topic": "Articles",
+  "q": "Fill in the blank: 'The Konkan Railway train reached ___ station an hour late, so the waiting passengers crowded the platform.' (the particular station already mentioned in the announcement)",
+  "options": [
+   "a",
+   "an",
+   "no article",
+   "the"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "English & Comprehension",
+  "topic": "Prepositions",
+  "q": "Fill in the blank: 'The keys were found hidden ___ the cushion of the office sofa.'",
+  "options": [
+   "between",
+   "among",
+   "under",
+   "through"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "English & Comprehension",
+  "topic": "Tenses",
+  "q": "Choose the correct form: 'When the peon entered the record room, the clerk ___ the registers in the steel cupboard.'",
+  "options": [
+   "arrange yesterday",
+   "was arranging",
+   "has arrange",
+   "arranges tomorrow"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "English & Comprehension",
+  "topic": "Subject-Verb Agreement",
+  "q": "Which sentence about the examination centre is grammatically correct?",
+  "options": [
+   "The bundle of answer sheets was sealed before dispatch.",
+   "The bundle of answer sheets were sealed before dispatch.",
+   "The bundle of answer sheets be sealed before dispatch.",
+   "The bundle of answer sheets are sealed before dispatch."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "English & Comprehension",
+  "topic": "Idioms",
+  "q": "After months of delay, the contractor finally 'threw in the towel' and handed the unfinished hall back to the panchayat. Here 'threw in the towel' means he:",
+  "options": [
+   "Cleaned the hall",
+   "Asked for more time",
+   "Hired more workers",
+   "Gave up the attempt"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "English & Comprehension",
+  "topic": "Spelling",
+  "q": "Only one spelling is correct. Pick the correctly spelt word for the room where old files are stored.",
+  "options": [
+   "Archieve",
+   "Archaive",
+   "Archive",
+   "Archiv"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 24,
+  "subject": "English & Comprehension",
+  "topic": "Voice",
+  "q": "Change to passive voice: 'The librarian issued three books to the student.'",
+  "options": [
+   "Three books issued the librarian to the student.",
+   "Three books were issued to the student by the librarian.",
+   "The student was issue three books by the librarian.",
+   "Three books are issue to the student by the librarian."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "English & Comprehension",
+  "topic": "Narration",
+  "q": "Convert into indirect speech: The conductor said to the passenger, 'Your ticket has expired.'",
+  "options": [
+   "The conductor told the passenger that his ticket had expired.",
+   "The conductor told the passenger that your ticket has expired.",
+   "The conductor told the passenger that his ticket will expire.",
+   "The conductor said the passenger that ticket expired yesterday."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "English & Comprehension",
+  "topic": "One Word Substitution",
+  "q": "A person who repairs leaking taps and blocked pipes in a housing colony is a:",
+  "options": [
+   "Carpenter",
+   "Electrician",
+   "Mason",
+   "Plumber"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 27,
+  "subject": "English & Comprehension",
+  "topic": "Word Formation",
+  "q": "In the sentence 'Her ___ at the counter helped the elderly applicant,' the noun form of 'patient' (the quality of waiting calmly) that fits the blank is:",
+  "options": [
+   "patiently",
+   "patients",
+   "patience",
+   "patientness"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "English & Comprehension",
+  "topic": "Error Spotting",
+  "q": "Find the error: 'The committee have submitted its report to the director.'",
+  "options": [
+   "The committee",
+   "have submitted",
+   "its report",
+   "to the director"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 29,
+  "subject": "English & Comprehension",
+  "topic": "Plural Forms",
+  "q": "The school office ordered new ___ for the science laboratory, choosing the correct plural of 'apparatus' in formal usage.",
+  "options": [
+   "apparatus (same form)",
+   "apparati",
+   "apparatus's",
+   "apparatusen"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "English & Comprehension",
+  "topic": "Vocabulary in Context",
+  "q": "A 'makeshift' shelter of bamboo poles and a plastic sheet was raised for the stranded passengers. 'Makeshift' here means:",
+  "options": [
+   "Permanent and strong",
+   "Expensive and decorative",
+   "Underground",
+   "Temporary and improvised"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "Numerical Ability",
+  "topic": "Percentage",
+  "q": "A village population of 12,500 rises by 8% in a year. What is the population after the rise?",
+  "options": [
+   "13,000",
+   "13,250",
+   "13,500",
+   "14,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "Numerical Ability",
+  "topic": "Ratio",
+  "q": "Copper and zinc are mixed in the ratio 7 : 3 to make 40 kg of alloy. How much copper is used?",
+  "options": [
+   "21 kg",
+   "28 kg",
+   "30 kg",
+   "24 kg"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Numerical Ability",
+  "topic": "Average",
+  "q": "Five sacks of cashew nuts weigh 18 kg, 22 kg, 25 kg, 20 kg and 15 kg. Their average weight is:",
+  "options": [
+   "20 kg",
+   "19 kg",
+   "21 kg",
+   "22 kg"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "Numerical Ability",
+  "topic": "Simple Interest",
+  "q": "A cooperative society lends Rs 7,500 at 8% simple interest per year. How much interest is earned in 2 years?",
+  "options": [
+   "Rs 600",
+   "Rs 1,000",
+   "Rs 1,500",
+   "Rs 1,200"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "Numerical Ability",
+  "topic": "Speed and Distance",
+  "q": "A cyclist rides 54 km in 3 hours at a steady pace. How long will he take to ride 90 km at the same pace?",
+  "options": [
+   "4 hours",
+   "4.5 hours",
+   "5 hours",
+   "6 hours"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Numerical Ability",
+  "topic": "LCM",
+  "q": "Three temple bells toll at intervals of 6, 8 and 12 minutes. If they toll together at 7 a.m., after how many minutes will they next toll together?",
+  "options": [
+   "36 minutes",
+   "24 minutes",
+   "48 minutes",
+   "18 minutes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "Numerical Ability",
+  "topic": "Profit and Loss",
+  "q": "A vendor buys 60 oranges for Rs 300 and sells them at Rs 6 each. His profit is:",
+  "options": [
+   "Rs 60",
+   "Rs 40",
+   "Rs 90",
+   "Rs 120"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "Numerical Ability",
+  "topic": "Simplification",
+  "q": "The value of 72 / 8 + 5 x 4 - 6 is:",
+  "options": [
+   "17",
+   "29",
+   "35",
+   "23"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 39,
+  "subject": "Numerical Ability",
+  "topic": "Mixture",
+  "q": "A 30-litre mixture contains milk and water in the ratio 4 : 1. If 6 litres of water are added, the new ratio of milk to water is:",
+  "options": [
+   "4 : 1",
+   "3 : 1",
+   "2 : 1",
+   "5 : 2"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "Numerical Ability",
+  "topic": "Work and Time",
+  "q": "A typist can type a 240-page report in 6 days. Working at the same rate, how many pages will she type in 4 days?",
+  "options": [
+   "120 pages",
+   "160 pages",
+   "180 pages",
+   "200 pages"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Reasoning",
+  "topic": "Number Series",
+  "q": "A library van carries crates of books on five trips: 7, 13, 25, 49 and 97 crates. If the same pattern continues, how many crates will it carry on the next trip?",
+  "options": [
+   "193",
+   "191",
+   "195",
+   "189"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Reasoning",
+  "topic": "Letter Series",
+  "q": "In the letter sequence B, E, J, Q, Z written on a chart, which letter should come next in the same pattern (wrapping past Z if needed)?",
+  "options": [
+   "J",
+   "L",
+   "I",
+   "K"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "Reasoning",
+  "topic": "Coding",
+  "q": "If MAPUSA is coded by shifting each letter two steps forward (M->O), how is VASCO coded?",
+  "options": [
+   "XCUDQ",
+   "WBTDP",
+   "XCUEQ",
+   "YCVFR"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Reasoning",
+  "topic": "Analogy",
+  "q": "Complete the analogy: A tailor uses a needle to stitch cloth, just as a carpenter uses a ___ to drive nails into wood.",
+  "options": [
+   "Chisel",
+   "Hammer",
+   "Saw",
+   "Plane"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 45,
+  "subject": "Reasoning",
+  "topic": "Odd One Out",
+  "q": "Choose the odd one out: Cashew, Coconut, Betel nut, Drumstick (moringa pod).",
+  "options": [
+   "Drumstick (moringa pod)",
+   "Cashew",
+   "Coconut",
+   "Betel nut"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Reasoning",
+  "topic": "Direction",
+  "q": "A delivery boy rides 6 km east, then 8 km north to reach a house. His straight-line distance from the starting point is:",
+  "options": [
+   "12 km",
+   "14 km",
+   "7 km",
+   "10 km"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Reasoning",
+  "topic": "Blood Relation",
+  "q": "Pointing to a woman at a wedding, Rohan said, 'She is the wife of my father's brother.' How is the woman related to Rohan?",
+  "options": [
+   "Mother",
+   "Sister",
+   "Aunt",
+   "Grandmother"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Reasoning",
+  "topic": "Ranking",
+  "q": "In a queue of 35 people, Kavita stands 14th from the front. Her position from the back of the queue is:",
+  "options": [
+   "21st",
+   "22nd",
+   "20th",
+   "23rd"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Reasoning",
+  "topic": "Alphabet Position",
+  "q": "On an alphabet strip pasted above the blackboard, a student puts her finger on the 18th letter and slides it four places backwards. On which letter does her finger stop?",
+  "options": [
+   "N",
+   "M",
+   "O",
+   "P"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Reasoning",
+  "topic": "Syllogism",
+  "q": "Statements: All librarians in the district are graduates. Meera is a librarian in the district. Which conclusion definitely follows?",
+  "options": [
+   "All graduates are librarians.",
+   "Meera is not a graduate.",
+   "Some librarians are not graduates.",
+   "Meera is a graduate."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 51,
+  "subject": "Reasoning",
+  "topic": "Calendar",
+  "q": "A workshop begins on 26 February in a leap year and runs for 5 days including the starting day. On which date does it end?",
+  "options": [
+   "2 March",
+   "29 February",
+   "1 March",
+   "3 March"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Reasoning",
+  "topic": "Clock",
+  "q": "A bus leaves the depot at 9:45 a.m. and reaches its destination at 12:20 p.m. the same day. The journey time is:",
+  "options": [
+   "2 hours 25 minutes",
+   "2 hours 35 minutes",
+   "3 hours 35 minutes",
+   "2 hours 45 minutes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 53,
+  "subject": "Reasoning",
+  "topic": "Missing Number",
+  "q": "In a seating plan the rows hold 3, 7, 13, 21 and 31 chairs. Following the same pattern, how many chairs will the next row hold?",
+  "options": [
+   "43",
+   "41",
+   "45",
+   "39"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Reasoning",
+  "topic": "Venn Diagram",
+  "q": "In a housing society of 60 families, 38 own a two-wheeler, 27 own a car and 15 own both. How many families own at least one of the two?",
+  "options": [
+   "65",
+   "45",
+   "55",
+   "50"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Reasoning",
+  "topic": "Statement and Conclusion",
+  "q": "Statement: 'Only candidates carrying the admit card will be allowed into the examination hall.' Conclusion: A candidate without the admit card will not be allowed into the hall.",
+  "options": [
+   "Conclusion does not follow",
+   "Cannot be decided",
+   "Conclusion follows",
+   "Conclusion is unrelated"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Reasoning",
+  "topic": "Coding",
+  "q": "If BUS is coded as 22119 using letter positions (B=2, U=21, S=19), how is CAR coded?",
+  "options": [
+   "3181",
+   "3118",
+   "1318",
+   "31118"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 57,
+  "subject": "Reasoning",
+  "topic": "Number Series",
+  "q": "What number continues the pattern 81, 64, 49, 36, 25, ?",
+  "options": [
+   "16",
+   "18",
+   "20",
+   "14"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "Reasoning",
+  "topic": "Analogy",
+  "q": "Complete the analogy: A pilot steers an aeroplane, just as a captain steers a:",
+  "options": [
+   "Train",
+   "Bicycle",
+   "Bus",
+   "Ship"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Reasoning",
+  "topic": "Odd One Out",
+  "q": "Choose the odd one out: 15, 25, 35, 42.",
+  "options": [
+   "15",
+   "25",
+   "42",
+   "35"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "Reasoning",
+  "topic": "Direction",
+  "q": "During his night round, a watchman starts by walking towards the west gate. He then turns to his right at the water tank, right again at the generator room, and finally left near the canteen. Towards which side is he walking at the end?",
+  "options": [
+   "West",
+   "North",
+   "South",
+   "East"
+  ],
+  "correct": 2
+ }
+]

@@ -8841,5 +8841,130 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 200 questions were written by ConvertFiles from the <b>official pattern</b> (UPPRPB Advt. No. PRPB-B (L.S.)-01/2026 dated 17 December 2026: one common offline objective paper for SI (Confidential), ASI (Clerk) and ASI (Accounts) — 4 sections of 50 questions / 100 marks each, 200 questions, 400 marks, 150 minutes; each section needs at least 35% and the total at least 40%). These are <b>NOT</b> UPPRPB's actual (previous-year) questions. The notice does <b>not mention negative marking</b>, so this practice test has none — check the board's later instructions before the exam. Inside Section-1, the 35 Hindi / 15 Computer split is our <b>model division</b> — the official pattern fixes only the combined 50. In the actual exam every section except General Hindi is bilingual (Hindi + English); here the Hindi questions are in Hindi and the rest are in English. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question. Selection after the written exam is document verification, Physical Standard Test and a qualifying computer typing test (plus Hindi shorthand for SI Confidential) — no interview.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 200 questions ConvertFiles ne <b>official pattern</b> (UPPRPB Advt. No. PRPB-B (L.S.)-01/2026, 17 December 2026: SI (गोपनीय), ASI (लिपिक) aur ASI (लेखा) ke liye ek hi common offline objective paper — 4 sections, har section 50 sawal / 100 ank, kul 200 sawal, 400 ank, 150 minute; har section me kam se kam 35% aur kul kam se kam 40% zaroori) ke hisaab se khud banaye hain. Ye UPPRPB ke asal (previous-year) questions <b>NAHI</b> hain. Notice me <b>negative marking ka ullekh nahi hai</b>, isliye is practice test me bhi nahi hai — exam se pehle board ke baad ke nirdesh zaroor dekhen. Section-1 ke andar 35 Hindi / 15 Computer ka bantwara hamara <b>model division</b> hai — official pattern sirf kul 50 fix karta hai. Asal exam me General Hindi ko chhodkar baaki sections Hindi + English dono me hote hain; yahan Hindi ke sawal Hindi me aur baaki English me hain. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka hai. Written exam ke baad document verification, Physical Standard Test aur qualifying computer typing test (SI गोपनीय ke liye Hindi shorthand bhi) hota hai — interview nahi hai."
+ },
+ {
+  "slug": "goa-ssc-group-c-model-2",
+  "exam_slug": "goa-ssc-group-c-2026",
+  "kind": "model",
+  "title_en": "Goa SSC Group C — CBT-I Model Paper 2 (Sample Test)",
+  "title_hi": "Goa SSC Group C — CBT-I मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Goa SSC Group C CBT-I",
+  "paper_en": "Model paper 2 (sample test) on the official CBT-I (screening) pattern · Konkani Language 10 · English & Comprehension 20 · Numerical Ability 10 · Reasoning 20 · 60 questions · 60 marks · 75 minutes · no negative marking",
+  "paper_hi": "Official CBT-I (screening) pattern par bana model paper 2 (sample test) · Konkani 10 · English 20 · Numerical Ability 10 · Reasoning 20 · 60 सवाल · 60 अंक · 75 मिनट · कोई negative marking नहीं",
+  "minutes": 75,
+  "neg": "0",
+  "data": "mock/goa-ssc-group-c-model-2.json",
+  "sections": [
+   [
+    "Konkani Language",
+    10
+   ],
+   [
+    "English & Comprehension",
+    20
+   ],
+   [
+    "Numerical Ability",
+    10
+   ],
+   [
+    "Reasoning",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Goa Staff Selection Commission Advertisement No. 5 of Year 2026 ke <b>official CBT-I (screening) pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal), English & Comprehension 20, Numerical Ability 10, Reasoning 20 — kul 60 sawal, 60 marks, 75 minute, <b>koi negative marking nahi</b>. Konkani me 10 me se kam se kam 4 marks anivarya hain, warna merit me vichar nahi hoga. Model me Konkani shabd Roman script me hain; asal CBT me Konkani sawal Devanagari me aa sakte hain. Final merit CBT-II se banti hai (60 marks, post-wise subject ke saath), uske baad Skill/PET aur Computer Proficiency Test qualifying hain — ye paper sirf CBT-I ki practice ke liye hai. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "gssc-food-safety-veterinary-assistant-model-2",
+  "exam_slug": "gssc-food-safety-veterinary-assistant-2026",
+  "kind": "model",
+  "title_en": "Goa SSC Food Safety Officer & Veterinary Assistant — CBT-I Model Paper 2 (Sample Test)",
+  "title_hi": "Goa SSC Food Safety Officer व Veterinary Assistant — CBT-I मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Goa SSC Food Safety / Veterinary CBT-I",
+  "paper_en": "Model paper 2 (sample test) on the official CBT-I (screening) pattern · Konkani Language 10 · English & Comprehension 20 · Numerical Ability 10 · Reasoning 20 · 60 questions · 60 marks · 75 minutes · no negative marking",
+  "paper_hi": "Official CBT-I (screening) pattern par bana model paper 2 (sample test) · Konkani 10 · English 20 · Numerical Ability 10 · Reasoning 20 · 60 सवाल · 60 अंक · 75 मिनट · कोई negative marking नहीं",
+  "minutes": 75,
+  "neg": "0",
+  "data": "mock/gssc-food-safety-veterinary-assistant-model-2.json",
+  "sections": [
+   [
+    "Konkani Language",
+    10
+   ],
+   [
+    "English & Comprehension",
+    20
+   ],
+   [
+    "Numerical Ability",
+    10
+   ],
+   [
+    "Reasoning",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Goa Staff Selection Commission Advertisement No. 6 of Year 2026 (Food Safety Officer 5 + Veterinary Assistant 27) ke <b>official CBT-I (screening) pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal), English & Comprehension 20, Numerical Ability 10, Reasoning 20 — kul 60 sawal, 60 marks, 75 minute, <b>koi negative marking nahi</b>. Konkani me 10 me se kam se kam 4 marks anivarya hain, warna merit me vichar nahi hoga. Model me Konkani shabd Roman script me hain; asal CBT me Konkani sawal Devanagari me aa sakte hain. Final merit CBT-II se banti hai (80 marks, 100 minute, subject paper ke saath) — ye paper sirf CBT-I ki practice ke liye hai, dono posts ke liye common pattern par. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "tnpsc-ctse-paper1-model-2",
+  "exam_slug": "tnpsc-ctse-non-interview-2-2026",
+  "kind": "model",
+  "title_en": "TNPSC Combined Technical Services (Non-Interview) II — Paper I (GS + Aptitude) Model Paper 2 (Sample Test)",
+  "title_hi": "TNPSC Combined Technical Services (Non-Interview) II — Paper I (GS + Aptitude) मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "TNPSC CTSE-II Paper I",
+  "paper_en": "Model paper 2 (sample test) on the official Paper I Part B + Part C pattern · General Studies 75 · Aptitude & Mental Ability 25 · 100 questions · 180 minutes",
+  "paper_hi": "Official Paper I Part B + Part C pattern par bana model paper 2 (sample test) · General Studies 75 · Aptitude & Mental Ability 25 · 100 सवाल · 180 मिनट",
+  "minutes": 180,
+  "neg": "0",
+  "data": "mock/tnpsc-ctse-paper1-model-2.json",
+  "sections": [
+   [
+    "General Studies",
+    75
+   ],
+   [
+    "Aptitude & Mental Ability",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne TNPSC Combined Technical Services (Non-Interview) II 2026 (Notification No. 14/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. Ye TNPSC ke asal (previous-year) questions <b>NAHI</b> hain. Asal exam me Paper I ek 3-hour OMR paper hai: Part A Tamil Eligibility Test 100 sawal/150 marks (sirf qualifying, kam se kam 60 marks), Part B General Studies 75 sawal + Part C Aptitude & Mental Ability 25 sawal (dono milakar 150 marks, yani har sawal 1.5 marks). Ye model sirf Part B + Part C (merit wala hissa, jo sab posts ke liye common hai) cover karta hai; Part A Tamil aur subject-wise Paper II isme nahi hain. Official paper me B+C ke liye alag time nahi diya gaya — poora Paper I (200 sawal) 3 ghante ka hai; is 100-sawal practice test me bhi 180 minute diye gaye hain taaki aaram se practice ho sake. Is test me har sawal 1 mark ka mana gaya hai. Notification me galat jawab par <b>negative marking ka koi ullekh nahi</b> hai (sirf OMR ki galtiyon — jaise poora sawal khaali chhodna ya thumb impression na lagana — par 0.5 mark katne ka niyam hai). Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — saare questions ConvertFiles ne TNPSC ke official Paper I pattern (Part B General Studies 75 + Part C Aptitude & Mental Ability 25) par khud banaye hain; ye board ke asal questions <b>NAHI</b> hain. Asal Paper I 3 ghante ka OMR paper hai (Part A Tamil 100 sawal qualifying + B+C 100 sawal/150 marks); is practice me 100 sawal ke liye 180 minute hain aur har sawal 1 mark ka mana gaya hai. Notification me negative marking ka ullekh nahi hai."
+ },
+ {
+  "slug": "ipa-junior-engineer-model-2",
+  "exam_slug": "ipa-junior-engineer-2026",
+  "kind": "model",
+  "title_en": "IPA Junior Engineer (ALHW) — Model Paper 2 (Sample Test)",
+  "title_hi": "IPA Junior Engineer (ALHW) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "IPA Junior Engineer",
+  "paper_en": "Model paper 2 (sample test) on the official CBT pattern · Technical Specialization 50 · Reasoning 15 · Quantitative Aptitude 15 · General Awareness 10 · English Language 10 · 100 questions · 120 minutes",
+  "paper_hi": "Official CBT pattern par bana model paper 2 (sample test) · Technical Specialization 50 · Reasoning 15 · Quantitative Aptitude 15 · General Awareness 10 · English Language 10 · 100 सवाल · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/ipa-junior-engineer-model-2.json",
+  "sections": [
+   [
+    "Technical Specialization",
+    50
+   ],
+   [
+    "Test of Reasoning",
+    15
+   ],
+   [
+    "Quantitative Aptitude",
+    15
+   ],
+   [
+    "General Awareness",
+    10
+   ],
+   [
+    "English Language",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne IPA Junior Engineer (ALHW) CBT ke <b>official pattern</b> (Advt. No. 2026/ALHW/01: Technical Specialization 50, Reasoning 15, Quantitative Aptitude 15, General Awareness 10, English Language 10; kul 100 sawal, 100 marks, 120 minute; galat jawab par us sawal ke marks ka 1/4 negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Ek zaroori baat: asal exam me Technical section branch-specific hota hai (Civil aur Mechanical ke alag papers) — is ek model paper me technical 50 sawal <b>25 Civil + 25 Mechanical</b> rakhe gaye hain, isliye apni branch ke sawalon par khaas dhyaan dein. Section ke andar ka topic bantwara advertisement me nahi diya gaya, wo model ka apna hai (diploma-level topics). Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

@@ -9053,5 +9053,124 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 300 questions were written by ConvertFiles on the <b>official pattern</b> (KEA revised notifications dated 17 December 2026: Paper-1 General Paper 300 marks / 2 hours and Paper-2 Specific Paper 300 marks / 2 hours, offline OMR, −0.75 mark per wrong answer and also for an unattempted question whose fifth option is not shaded, minimum 35% to qualify; Paper-2 syllabus as per KEA Annexure-1 for the 85% B.Sc. (Agriculture) posts). These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> Paper-2 here is for the <b>85% B.Sc. (Agriculture)</b> posts — the 15% allied-degree posts have a different Paper-2 syllabus (Annexure-2); Paper-1 is common to all. The notification fixes marks and duration but does not print the question count; this model follows the 150 questions per paper (2 marks each) structure of the KEA syllabus cycle, and the subject split inside each paper is our <b>model division</b>. Each question carries <b>2 marks</b> in the actual exam with −0.75 per wrong answer; this practice test scores 1 mark per question with the same negative ratio (−0.375). Questions here are in English. The Compulsory Kannada Language Test (150 marks, minimum 50, qualifying only) is separate and not in this model. Paper-1 and Paper-2 are on 24 January 2027 (RPC) in separate sittings; this practice test combines both.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 300 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (KEA revised notifications 17 December 2026: Paper-1 General Paper 300 ank / 2 ghante aur Paper-2 Specific Paper 300 ank / 2 ghante, offline OMR, galat jawab par −0.75 ank aur bina jawab chhode sawal par bhi −0.75 agar paanchva option shade na kiya ho, minimum 35% zaroori; Paper-2 syllabus KEA Annexure-1 ke hisaab se 85% B.Sc. (Agriculture) posts ke liye). Ye KEA ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> Paper-2 yahan <b>85% B.Sc. (Agriculture)</b> posts ke liye hai — 15% allied-degree posts ka Paper-2 syllabus alag hai (Annexure-2); Paper-1 sabke liye common hai. Notification ank aur samay pakka karta hai lekin sawal ginati chhapi nahi hai; ye model KEA syllabus cycle ke 150 sawal prati paper (2 ank prati sawal) structure par hai, aur har paper ke andar ka subject bantwara hamara <b>model division</b> hai. Asal exam me har sawal <b>2 ank</b> ka hai, galat par −0.75; is practice test me har sawal 1 ank ka hai aur wahi negative anupaat (−0.375) rakha hai. Sawal yahan English me hain. Compulsory Kannada Language Test (150 ank, minimum 50, sirf qualifying) alag hai aur is model me nahi hai. Paper-1 aur Paper-2 24 January 2027 (RPC) ko alag sittings me hain; ye practice test dono ko ek saath deta hai."
+ },
+ {
+  "slug": "kea-ao-aao-model-2",
+  "exam_slug": "kea-agriculture-officer-assistant-2026",
+  "kind": "model",
+  "title_en": "KEA Agriculture Officer & Assistant Agriculture Officer — Model Paper 2 (Sample Test)",
+  "title_hi": "KEA Agriculture Officer & Assistant Agriculture Officer — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "KEA AO / AAO",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Paper-1: General Paper 150 · Paper-2: Specific Paper (Agriculture) 150 · 300 questions · 600 marks · 240 minutes · −0.75 per wrong answer (actual exam)",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Paper-1: General Paper 150 · Paper-2: Specific Paper (Agriculture) 150 · 300 सवाल · 240 मिनट",
+  "minutes": 240,
+  "neg": "0.375",
+  "data": "mock/kea-ao-aao-model-2.json",
+  "sections": [
+   [
+    "Paper-1: General Paper",
+    150
+   ],
+   [
+    "Paper-2: Specific Paper (Agriculture)",
+    150
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 300 questions were written by ConvertFiles on the <b>official pattern</b> (KEA revised notifications dated 17 December 2026: Paper-1 General Paper 300 marks / 2 hours and Paper-2 Specific Paper 300 marks / 2 hours, offline OMR, −0.75 mark per wrong answer and also for an unattempted question whose fifth option is not shaded, minimum 35% to qualify; Paper-2 syllabus as per KEA Annexure-1 for the 85% B.Sc. (Agriculture) posts). These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> Paper-2 here is for the <b>85% B.Sc. (Agriculture)</b> posts — the 15% allied-degree posts have a different Paper-2 syllabus (Annexure-2); Paper-1 is common to all. The notification fixes marks and duration but does not print the question count; this model follows the 150 questions per paper (2 marks each) structure of the KEA syllabus cycle, and the subject split inside each paper is our <b>model division</b>. Each question carries <b>2 marks</b> in the actual exam with −0.75 per wrong answer; this practice test scores 1 mark per question with the same negative ratio (−0.375). Questions here are in English. The Compulsory Kannada Language Test (150 marks, minimum 50, qualifying only) is separate and not in this model. Paper-1 and Paper-2 are on 24 January 2027 (RPC) in separate sittings; this practice test combines both.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 300 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (KEA revised notifications 17 December 2026: Paper-1 General Paper 300 ank / 2 ghante aur Paper-2 Specific Paper 300 ank / 2 ghante, offline OMR, galat jawab par −0.75 ank aur bina jawab chhode sawal par bhi −0.75 agar paanchva option shade na kiya ho, minimum 35% zaroori; Paper-2 syllabus KEA Annexure-1 ke hisaab se 85% B.Sc. (Agriculture) posts ke liye). Ye KEA ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> Paper-2 yahan <b>85% B.Sc. (Agriculture)</b> posts ke liye hai — 15% allied-degree posts ka Paper-2 syllabus alag hai (Annexure-2); Paper-1 sabke liye common hai. Notification ank aur samay pakka karta hai lekin sawal ginati chhapi nahi hai; ye model KEA syllabus cycle ke 150 sawal prati paper (2 ank prati sawal) structure par hai, aur har paper ke andar ka subject bantwara hamara <b>model division</b> hai. Asal exam me har sawal <b>2 ank</b> ka hai, galat par −0.75; is practice test me har sawal 1 ank ka hai aur wahi negative anupaat (−0.375) rakha hai. Sawal yahan English me hain. Compulsory Kannada Language Test (150 ank, minimum 50, sirf qualifying) alag hai aur is model me nahi hai. Paper-1 aur Paper-2 24 January 2027 (RPC) ko alag sittings me hain; ye practice test dono ko ek saath deta hai."
+ },
+ {
+  "slug": "sambhajinagar-kotwal-model-2",
+  "exam_slug": "sambhajinagar-kotwal-revenue-servant-2026",
+  "kind": "model",
+  "title_en": "Sambhajinagar Kotwal (Revenue Servant) — Model Paper 2 (Sample Test)",
+  "title_hi": "संभाजीनगर कोतवाल (महसूल सेवक) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Sambhajinagar Kotwal",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · General Knowledge 50 · 50 questions · 100 marks · 60 minutes practice",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · General Knowledge 50 · 50 सवाल · 100 अंक · 60 मिनट practice",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/sambhajinagar-kotwal-model-2.json",
+  "sections": [
+   [
+    "General Knowledge",
+    50
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (Collector Office Chhatrapati Sambhajinagar advertisement dated 17 December 2026: objective written exam based on General Knowledge, 50 questions of 2 marks each = 100 marks, minimum 40 marks to qualify, no interview). These are <b>NOT</b> the board's actual (previous-year) questions. The advertisement does <b>not state the exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject split inside General Knowledge (Marathi, arithmetic, Maharashtra and district GK, revenue basics, India GK, science, reasoning) is our <b>model division</b>; the notice fixes only the combined 50. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question. Written exam is on 17 January 2027.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Collector Office Chhatrapati Sambhajinagar advertisement 17 December 2026: General Knowledge par objective written exam, 50 sawal × 2 ank = 100 ank, minimum 40 ank zaroori, interview nahi). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Advertisement me <b>exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. General Knowledge ke andar ka bantwara (Marathi, arithmetic, Maharashtra aur jila GK, revenue basics, India GK, science, reasoning) hamara <b>model division</b> hai; notice sirf kul 50 sawal pakka karta hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega. Written exam 17 January 2027 ko hai."
+ },
+ {
+  "slug": "cgssb-sub-engineer-civil-model-2",
+  "exam_slug": "cgssb-sub-engineer-2026",
+  "kind": "model",
+  "title_en": "CGSSB Sub Engineer (Civil) — Model Paper 2 (Sample Test)",
+  "title_hi": "CGSSB Sub Engineer (Civil) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CGSSB Sub Engineer (Civil)",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Mental Ability 20 · English 5 · Basic Computer Knowledge 10 · Hindi 5 · General Studies of Chhattisgarh 10 · Civil Engineering 50 · 100 questions · 100 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Mental Ability 20 · English 5 · Computer 10 · Hindi 5 · Chhattisgarh General Studies 10 · Civil Engineering 50 · 100 सवाल · 120 मिनट · galat jawab par −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/cgssb-sub-engineer-civil-model-2.json",
+  "sections": [
+   [
+    "Mental Ability",
+    20
+   ],
+   [
+    "English",
+    5
+   ],
+   [
+    "Basic Computer Knowledge",
+    10
+   ],
+   [
+    "Hindi",
+    5
+   ],
+   [
+    "General Studies of Chhattisgarh",
+    10
+   ],
+   [
+    "Civil Engineering",
+    50
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (CGSSB Group-1 Class-III Engineering Service syllabus dated 27 November 2026 and detailed advertisement: Mental Ability 20, English 5, Basic Computer Knowledge 10, Hindi 5, General Studies of Chhattisgarh 10, Subject 50 — 100 questions, 100 marks, 120 minutes; +1 per correct answer, −1/4 per wrong answer; minimum qualifying 33% unreserved, 23% reserved/PwD). These are <b>NOT</b> CGSSB's actual (previous-year) questions. <b>Caveat:</b> the Subject section here is <b>Civil Engineering</b> (197 of the 215 posts) — Electrical and Electrical/Mechanical candidates get a different Subject section; the first 50 questions are common to all. In the actual exam the paper is bilingual (Hindi + English) except the language sections; here the Hindi questions are in Hindi and the rest are in English. Written exam is on 14 March 2027, followed by document verification — no interview.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (CGSSB Group-1 Class-III Engineering Service syllabus 27 November 2026 + detailed advertisement: Mental Ability 20, English 5, Computer 10, Hindi 5, Chhattisgarh General Studies 10, Subject 50 — kul 100 sawal, 100 ank, 120 minute; sahi par +1, galat par −1/4; minimum qualifying Unreserved 33%, reserved/PwD 23%). Ye CGSSB ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> Subject section yahan <b>Civil Engineering</b> ka hai (215 me se 197 posts) — Electrical aur Electrical/Mechanical walo ka Subject section alag hoga; pehle 50 sawal sabke liye common hain. Asal exam me paper Hindi + English dono me hota hai (language sections chhodkar); yahan Hindi sawal Hindi me aur baaki English me hain. Written exam 14 March 2027 ko hai, uske baad document verification — interview nahi hai."
+ },
+ {
+  "slug": "csir-nml-technician-model-2",
+  "exam_slug": "csir-nml-technician-2026",
+  "kind": "model",
+  "title_en": "CSIR-NML Technician — Model Paper 2 (Sample Test)",
+  "title_hi": "CSIR-NML Technician — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "CSIR-NML Technician",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Paper-I Mental Ability 50 · Paper-II General Awareness 25 + English 25 · Paper-III Concerned Subject 50 · 150 questions · 400 marks (real marking) · 150 minutes · Real marking: Paper-I 2 marks/question with NO negative; Paper-II & III 3 marks/question, −1 per wrong answer (practice test: 1 mark/question, −1/3 per wrong answer)",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Paper-I Mental Ability 50 · Paper-II GA 25 + English 25 · Paper-III Subject 50 · 150 सवाल · 400 अंक (असल marking) · 150 मिनट · असल marking: Paper-I प्रति सवाल 2 अंक, कोई negative नहीं; Paper-II व III प्रति सवाल 3 अंक, −1 प्रति गलत उत्तर (practice test me: प्रति सवाल 1 अंक, −1/3 प्रति गलत उत्तर)",
+  "minutes": 150,
+  "neg": "1/3",
+  "data": "mock/csir-nml-technician-model-2.json",
+  "sections": [
+   [
+    "Mental Ability Test (Paper-I)",
+    50
+   ],
+   [
+    "General Awareness (Paper-II)",
+    25
+   ],
+   [
+    "English Language (Paper-II)",
+    25
+   ],
+   [
+    "Concerned Subject (Paper-III)",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-NML Technician (1) (Advt. No. 01/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. <b>Asal marking saaf-saaf:</b> Paper-I Mental Ability = 50 sawal × <b>2 ank</b> = 100 ank aur usme <b>koi negative marking NAHI</b> hai; Paper-II = General Awareness 25 × <b>3 ank</b> + English 25 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; Paper-III Concerned Subject = 50 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; kul <b>150 sawal / 400 ank</b>, 150 minute (Trade Test iske alawa qualifying hai). Final merit Paper-II + Paper-III par banti hai. <b>Practice test ki seema (imaandaari se):</b> hamara engine ek hi negative leta hai, isliye yahan har sawal 1 ank ka mana gaya hai aur negative <b>1/3</b> rakha hai — ye wahi anupaat hai jo asal exam ke 100 sawalon / 300 ankon (Paper-II + III) par lagu hota hai; <b>lekin is practice test me Paper-I ke galat jawabon par bhi 1/3 katega, jabki asal exam me Paper-I par negative hai hi nahi</b> — apna score usi hisaab se samjhein. Dhyaan dein: asal Paper-III har trade ke liye alag hota hai; is model ka Paper-III common ITI fundamentals par hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

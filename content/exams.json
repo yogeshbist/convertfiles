@@ -35358,7 +35358,8 @@
   "photo_kind": "upload",
   "portal": "nlcindia.in",
   "posts": 145,
-  "slug": "nlc-executive-2026"
+  "slug": "nlc-executive-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Contract Staff Nurse (Samvida) 2026-27",
@@ -43002,7 +43003,8 @@
   "photo_kind": "upload",
   "portal": "bel-india.in",
   "posts": 23,
-  "slug": "bel-field-operation-engineer-2026"
+  "slug": "bel-field-operation-engineer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. IIE-21/2026-4273/OSSC",
@@ -62578,8 +62580,8 @@
    "fee_end": "2026-08-28",
    "correction_start": null,
    "correction_end": null,
-   "exam": "Prelims: 10–11 October 2026 · Prelims result: 17 December 2026 (OUT — view till 24 December) · Main exam: 27 December 2026",
-   "exam_hi": "Prelims: 10–11 October 2026 · Prelims result: 17 December 2026 (AA GAYA — 24 December tak dekho) · Main exam: 27 December 2026",
+   "exam": "Prelims: 10–11 October 2026 · Prelims result: 17 December 2026 (OUT — view till 24 December) · Mains call letter: 19 December 2026 (OUT) · Main exam: 27 December 2026",
+   "exam_hi": "Prelims: 10–11 October 2026 · Prelims result: 17 December 2026 (AA GAYA — 24 December tak dekho) · Mains call letter: 19 December 2026 (AA GAYA) · Main exam: 27 December 2026",
    "result": "2026-12-17"
   },
   "guide": {
@@ -62736,7 +62738,18 @@
   "photo_kind": "upload",
   "model": "ibps-rrb-po-prelims-model-1",
   "result_note_en": "Result status login is open 17–24 December 2026 on ibps.in — log in with registration/roll number + password/DOB. Qualified candidates sit the Main exam on 27 December 2026.",
-  "result_note_hi": "Result status login 17–24 December 2026 tak ibps.in par khula hai — registration/roll number + password/DOB se login karo. Qualify hue ummeedwar 27 December 2026 ke Main exam me baithenge."
+  "result_note_hi": "Result status login 17–24 December 2026 tak ibps.in par khula hai — registration/roll number + password/DOB se login karo. Qualify hue ummeedwar 27 December 2026 ke Main exam me baithenge.",
+  "admit": {
+   "status": "out",
+   "date": "2026-12-19",
+   "link": "http://ibpsreg.ibps.in/csaxvijul26/omeclza_dec26/login.php?appid=d0769518d0dcfaa925ddbaf209092fea",
+   "chip_en": "Mains call letter out",
+   "chip_hi": "Mains call letter आ गया",
+   "note_en": "The Online Main Exam call letter is OUT since 19 December 2026 on ibps.in — log in with your registration number and password/DOB to download it. Main exam on 27 December 2026. The prelims result status can be viewed till 24 December 2026.",
+   "note_hi": "Online Main Exam call letter 19 December 2026 se ibps.in par AA GAYA hai — registration number aur password/DOB se login karke download karo. Main exam 27 December 2026 ko hai. Prelims result status 24 December 2026 tak dekha ja sakta hai.",
+   "hero_en": "Mains Call Letter OUT (19 Dec) — Main Exam 27 Dec",
+   "hero_hi": "Mains Call Letter आ गया (19 Dec) — Main Exam 27 Dec"
+  }
  },
  {
   "slug": "uppsc-pcs-prelims",
@@ -71185,7 +71198,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "apsrtc-iti-apprentice-nellore-2026",
@@ -78452,7 +78466,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "biada-various-posts-2026",

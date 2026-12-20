@@ -88614,7 +88614,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "htet-level-1-model-1"
  },
  {
   "slug": "kea-sericulture-inspector-marketing-overseer-kk-2026",
@@ -88817,7 +88818,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "kea-sericulture-model-1"
  },
  {
   "slug": "cuk-resident-caretaker-matron-2026",

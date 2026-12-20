@@ -9172,5 +9172,29 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne CSIR-NML Technician (1) (Advt. No. 01/2026) ke <b>official pattern</b> ke hisaab se khud banaye hain. <b>Asal marking saaf-saaf:</b> Paper-I Mental Ability = 50 sawal × <b>2 ank</b> = 100 ank aur usme <b>koi negative marking NAHI</b> hai; Paper-II = General Awareness 25 × <b>3 ank</b> + English 25 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; Paper-III Concerned Subject = 50 × <b>3 ank</b> = 150 ank, galat jawab par <b>−1</b>; kul <b>150 sawal / 400 ank</b>, 150 minute (Trade Test iske alawa qualifying hai). Final merit Paper-II + Paper-III par banti hai. <b>Practice test ki seema (imaandaari se):</b> hamara engine ek hi negative leta hai, isliye yahan har sawal 1 ank ka mana gaya hai aur negative <b>1/3</b> rakha hai — ye wahi anupaat hai jo asal exam ke 100 sawalon / 300 ankon (Paper-II + III) par lagu hota hai; <b>lekin is practice test me Paper-I ke galat jawabon par bhi 1/3 katega, jabki asal exam me Paper-I par negative hai hi nahi</b> — apna score usi hisaab se samjhein. Dhyaan dein: asal Paper-III har trade ke liye alag hota hai; is model ka Paper-III common ITI fundamentals par hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "kea-sericulture-model-1",
+  "exam_slug": "kea-sericulture-inspector-marketing-overseer-kk-2026",
+  "kind": "model",
+  "title_en": "KEA Sericulture Inspector & Marketing Overseer (KK) — Model Paper 1 (Sample Test)",
+  "title_hi": "KEA Sericulture Inspector & Marketing Overseer (KK) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "KEA Sericulture Inspector (KK)",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-1: General Knowledge 100 · Paper-2: Specific Paper (Sericulture) 100 · 200 questions · 200 marks · 240 minutes (2 hours per paper) · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-1: General Knowledge 100 सवाल · Paper-2: Specific Paper (Sericulture) 100 सवाल · 200 सवाल · 200 अंक · 240 मिनट (प्रति paper 2 घंटे) · galat jawab par −0.25",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/kea-sericulture-model-1.json",
+  "sections": [
+   [
+    "Paper-1: General Knowledge",
+    100
+   ],
+   [
+    "Paper-2: Specific Paper (Sericulture)",
+    100
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 200 questions were written by ConvertFiles on the <b>official pattern</b> (KEA notification ED/KEA/31/NE.VI/2026(KK) dated 17 November 2026, clauses 8-12: Paper-1 General Knowledge 100 questions/100 marks/2 hours + Paper-2 Specific Paper 100 questions/100 marks/2 hours, offline OMR, −0.25 mark per wrong answer and also for a question left wholly unshaded, minimum 35% in the competitive examination to qualify; Paper-1 syllabus topics and the separate Sericulture syllabus published by KEA on 18 November 2026). These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> Paper-2 here is for the <b>Sericulture Inspector</b> post (34 of 38 posts) — Marketing Overseer candidates have a different Paper-2 syllabus (Agricultural Marketing); Paper-1 is common to both. The <b>compulsory Kannada Language Test</b> (150 marks, minimum 50 to qualify, for non-exempt candidates) is separate and is <b>not</b> part of this practice test. In the real exam the two papers are taken in separate sittings; this practice test gives both together. The subject-wise split inside each paper is our model's own. Questions are in English. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

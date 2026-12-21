@@ -1769,7 +1769,7 @@
   /* GA4 events + share (3 Dec 2026): events go through the page's existing
      gtag (dataLayer queues them until gtag.js loads). Share uses the Web
      Share API where available, with WhatsApp/Telegram fallback links. */
-  var started = false, dropVisSent = false;
+  var started = false, bgSent = false, dropSent = false;
   function track(name, params) {
     try {
       if (typeof window.gtag === 'function') {
@@ -1795,10 +1795,23 @@
       '<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(text + ' ' + pageUrl()) + '">WhatsApp</a>' +
       '<a class="btn sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=' + encodeURIComponent(pageUrl()) + '&text=' + encodeURIComponent(text) + '">Telegram</a></div>';
   }
+  /* Drop-off ginati fix (21 Dec 2026): pehle visibilitychange-hidden
+     (tab badla / phone lock) bhi test_drop_off bhejta tha, isliye
+     drop_off (130) start-complete (85) se zyada gin raha tha.
+     Ab test_drop_off sirf page band/navigation (pagehide/beforeunload)
+     par, test adhoora ho tab, aur ek session me zyada se zyada ek
+     baar. Tab badalna alag test_backgrounded event hai. */
   function dropOff(via) {
-    if (!started || done) return;
+    if (!started || done || dropSent) return;
+    dropSent = true;
     track('test_drop_off', { questions_attempted: attCount(), current_question: cur + 1,
       questions_total: QUESTIONS.length, via: via, transport_type: 'beacon' });
+  }
+  function backgrounded() {
+    if (!started || done || bgSent) return;
+    bgSent = true;
+    track('test_backgrounded', { questions_attempted: attCount(), current_question: cur + 1,
+      questions_total: QUESTIONS.length, transport_type: 'beacon' });
   }
 
   function startTest() {
@@ -2021,8 +2034,13 @@
   bindWebShare($('mt-share-web'),
     'Free online mock test — ' + DATA.title + ': timer, instant result aur topic-wise feedback ke saath. Tum bhi do!');
   window.addEventListener('beforeunload', function () { dropOff('unload'); });
+  window.addEventListener('pagehide', function (e) {
+    /* persisted = page bfcache me gaya, user back aakar test poora kar
+       sakta hai — use drop-off mat gino. */
+    if (!e.persisted) dropOff('pagehide');
+  });
   document.addEventListener('visibilitychange', function () {
-    if (document.visibilityState === 'hidden' && !dropVisSent) { dropVisSent = true; dropOff('hidden'); }
+    if (document.visibilityState === 'hidden') backgrounded();
   });
   $('mt-submit-top').onclick = askSubmit;
   $('mt-submit2').onclick = askSubmit;

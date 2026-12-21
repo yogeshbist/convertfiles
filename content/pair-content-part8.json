@@ -1,0 +1,1227 @@
+{
+ "csv-to-ods": {
+  "intro": [
+   "CSV is the plainest way to move tabular data: commas between fields, one row per line, and nothing about how the table should look. ODS is the OpenDocument spreadsheet format, the native file of LibreOffice Calc and a recognised open standard, with real cells, typed numbers and dates, column widths and room for formatting once you start working.",
+   "Converting CSV to ODS makes sense when the data has arrived as a raw export but the work ahead is spreadsheet work — checking totals, sorting, adding a column, sending it to someone who uses LibreOffice rather than Excel. The workbook is built in your browser, so a customer list or salary sheet is never uploaded anywhere."
+  ],
+  "uses": [
+   "Turning a bank or portal CSV download into a Calc workbook you can edit and total.",
+   "Giving an open-source office a proper spreadsheet instead of a raw text export.",
+   "Preparing exported records for sorting, filtering and print layout in Calc.",
+   "Archiving a CSV snapshot as a self-contained workbook with typed cells."
+  ],
+  "watch": "CSV carries no type information, so the conversion has to infer what each field is. Long account numbers and codes with leading zeros can be read as numbers and lose digits or precision, and dates written day-first may be interpreted month-first. Check identifier and date columns in the ODS before trusting them, and keep the original CSV untouched as the raw record.",
+  "faqs": [
+   [
+    "Why ODS instead of XLSX?",
+    "ODS is the open standard and the native format of LibreOffice Calc, so it opens there with no translation layer. If the person receiving the file works in Excel, XLSX is the safer choice; if they use Calc or you want an open format for archiving, ODS fits better."
+   ],
+   [
+    "Will formulas appear in the workbook?",
+    "No. A CSV contains values only, never formulas, so the ODS holds the same values in cells. You can add your own formulas afterwards in Calc, and from then on the workbook behaves like any other spreadsheet."
+   ],
+   [
+    "Do commas inside addresses break the rows?",
+    "Properly quoted CSV fields are read as single values even when they contain commas, so addresses and descriptions survive. Trouble only starts if the CSV itself was written without quoting, in which case rows were already broken before conversion."
+   ],
+   [
+    "Can one CSV become several sheets?",
+    "One CSV is one flat table, so it becomes one sheet. Convert each export separately and copy sheets together in Calc if you need a multi-sheet workbook, or keep one workbook per report."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ],
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ],
+   [
+    "xlsx-to-ods",
+    "XLSX to ODS"
+   ],
+   [
+    "csv-to-tsv",
+    "CSV to TSV"
+   ]
+  ]
+ },
+ "ods-to-json": {
+  "intro": [
+   "An ODS workbook is built for a person sitting in LibreOffice Calc: sheets, formatted cells, formulas and print settings. JSON is built for programs — an array of objects with named keys that a web page, an app or a script can read directly without a spreadsheet library in between.",
+   "Converting ODS to JSON is the step between maintaining data in a spreadsheet and feeding it to software: a price list kept in Calc becomes data for a website, a timetable becomes input for an app. The sheet is read locally in your browser, so the workbook itself is not sent to a server."
+  ],
+  "uses": [
+   "Publishing a Calc-maintained price list or catalogue as JSON for a website.",
+   "Feeding spreadsheet records into an app, script or API during development.",
+   "Turning a manually kept register into structured data other tools can consume.",
+   "Extracting one sheet from a workbook for use in a data pipeline."
+  ],
+  "watch": "JSON has no idea of sheets, formulas or formatting, so only values cross over — a formula cell contributes its calculated result, not the formula. Merged cells, blank rows in the middle and duplicate or empty header names can produce awkward or overwritten keys, so tidy the header row first and check the first few objects against the sheet.",
+  "faqs": [
+   [
+    "How are rows represented in the JSON?",
+    "Each row becomes an object, using the header row as the keys, and the whole sheet becomes an array of those objects. That is the shape most programs expect when they load tabular data."
+   ],
+   [
+    "What happens to numbers and dates?",
+    "Values that are stored as numbers in the sheet come out as JSON numbers, and text stays text. Dates are the tricky part: they may emerge as formatted strings, so check how your receiving program expects them before relying on the output."
+   ],
+   [
+    "Which sheet gets converted if there are several?",
+    "A flat JSON array can only represent one table, so the conversion works on the main sheet of data. If a workbook holds several tables, split them into separate files or convert sheet by sheet and combine the results."
+   ],
+   [
+    "Will formatting and colours survive?",
+    "No, and that is deliberate. JSON carries data, not presentation, so fonts, colours, borders and column widths are dropped. Keep the ODS as the human-readable original and treat the JSON as the machine-readable copy."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ],
+   [
+    "ods-to-xlsx",
+    "ODS to XLSX"
+   ],
+   [
+    "xlsx-to-json",
+    "XLSX to JSON"
+   ],
+   [
+    "csv-to-json",
+    "CSV to JSON"
+   ]
+  ]
+ },
+ "tsv-to-json": {
+  "intro": [
+   "TSV — tab-separated values — is what databases, analytics tools and spreadsheet copy-paste produce when commas are too risky to use as separators. JSON is what almost everything else consumes: web front ends, mobile apps, scripts and APIs all parse it natively, with named fields instead of positions you have to count.",
+   "Converting TSV to JSON bridges a system export and a program. Instead of writing a parser that splits lines on tabs and hopes the column order never changes, you get an array of objects where every value is labelled by its column name, ready to load, filter or send onward."
+  ],
+  "uses": [
+   "Turning a database TSV export into JSON for a web page or app.",
+   "Preparing analytics output for a script that expects structured records.",
+   "Converting spreadsheet copy-paste data into labelled objects for testing.",
+   "Feeding tab-separated logs into tools that only accept JSON input."
+  ],
+  "watch": "Everything in a TSV is text, so the converter must decide which fields are numbers, booleans or strings — and a code like 00123 or a long ID number can be damaged by being treated as a number. Empty trailing fields and stray tabs at line ends also create phantom columns. Scan the output for identifier fields and row counts before using it.",
+  "faqs": [
+   [
+    "Why not parse the TSV directly in code?",
+    "You can, but then every consumer needs the same tab-splitting logic and column-order assumptions. JSON labels each value with its column name, so programs can read fields by name and survive columns being reordered later."
+   ],
+   [
+    "Are numbers converted to JSON numbers?",
+    "Fields that clearly look numeric are emitted as numbers so they can be summed and compared. Identifiers that merely look numeric are the risk — check codes and account numbers in the output and keep them as strings if leading zeros matter."
+   ],
+   [
+    "What if the TSV has no header row?",
+    "Without headers there are no key names, so columns fall back to positional names. Adding a header row to the TSV first gives far more readable JSON and prevents off-by-one mistakes in the program reading it."
+   ],
+   [
+    "How are tabs inside values handled?",
+    "A literal tab inside a value is indistinguishable from a separator in TSV, which is exactly why the format is fragile. If your data contains tabs, it should have been quoted or exported differently at the source."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ],
+   [
+    "tsv-to-xlsx",
+    "TSV to XLSX"
+   ],
+   [
+    "csv-to-json",
+    "CSV to JSON"
+   ],
+   [
+    "ods-to-json",
+    "ODS to JSON"
+   ]
+  ]
+ },
+ "json-to-pdf": {
+  "intro": [
+   "JSON is excellent for machines and miserable to hand to a person: nested braces, quoted keys and no sense of page, heading or table. A PDF is the opposite — fixed layout, readable on any phone or computer, printable, and the format offices and officials actually accept as a document.",
+   "Converting JSON to PDF is for the moment data has to leave the system and become evidence, a report or an attachment: an API response a manager must sign off, records a customer asked for, a snapshot to file. The document is rendered in your browser, so the data is not uploaded to be typeset."
+  ],
+  "uses": [
+   "Turning API or database JSON into a readable report for non-technical readers.",
+   "Producing a printable record of transactions, orders or form submissions.",
+   "Attaching structured data to an email in a form anyone can open.",
+   "Archiving a JSON snapshot as a fixed document that cannot be quietly edited."
+  ],
+  "watch": "A PDF freezes layout, so deeply nested JSON has to be flattened into tables or indented text, and very wide records can squeeze columns until they are unreadable. Check page breaks and long values before sending, and remember the PDF is a picture of the data — nobody can reliably extract the original structure back out of it.",
+  "faqs": [
+   [
+    "Will the PDF keep the JSON structure visible?",
+    "Keys and values are laid out readably, with nesting shown by indentation or grouping, so a person can follow the structure. It is a reading copy, though; the JSON file remains the version a program should parse."
+   ],
+   [
+    "What happens with a large array of records?",
+    "Records flow across pages as a table or repeated blocks, depending on their shape. Very long arrays make long documents, so filter the JSON first if only part of it needs to go to the reader."
+   ],
+   [
+    "Can I edit the PDF afterwards?",
+    "Not meaningfully — PDF is a final-form format. If the numbers change, regenerate it from the updated JSON rather than patching the document, so the report and the data never disagree."
+   ],
+   [
+    "Are special characters and Hindi text preserved?",
+    "Text is carried as text, so names and addresses in other scripts should render correctly. If a character shows as a box, the font used for rendering lacks that script, and the JSON original is still intact."
+   ]
+  ],
+  "tools": [
+   [
+    "json-to-csv",
+    "JSON to CSV"
+   ],
+   [
+    "json-to-xlsx",
+    "JSON to XLSX"
+   ],
+   [
+    "csv-to-pdf",
+    "CSV to PDF"
+   ],
+   [
+    "xlsx-to-pdf",
+    "XLSX to PDF"
+   ]
+  ]
+ },
+ "yaml-to-csv": {
+  "intro": [
+   "YAML is the configuration and data format humans write by hand — indentation instead of braces, used for settings files, automation playbooks and structured lists that people maintain. CSV is the flat table format spreadsheets and import screens understand, one record per row and one field per column.",
+   "Converting YAML to CSV happens when a hand-maintained list outgrows its file: an inventory, a set of locations, product entries or test data that now needs sorting, filtering, totals or importing into another system. Flattening it into rows makes it usable by people who will never open a YAML file."
+  ],
+  "uses": [
+   "Turning a YAML inventory or catalogue into a spreadsheet-ready table.",
+   "Importing hand-maintained YAML records into a database or admin panel.",
+   "Checking a long YAML list by sorting and filtering it as rows.",
+   "Sharing structured data with colleagues who only work in spreadsheets."
+  ],
+  "watch": "YAML is nested by design and CSV is flat, so nested sections and lists inside a record have to be flattened, joined into one cell or dropped — and that decision changes what the table means. Anchors and references in YAML are resolved to their values, and keys that appear in only some records leave blank cells elsewhere. Compare a few rows against the source before importing.",
+  "faqs": [
+   [
+    "What shape of YAML converts cleanly?",
+    "A list of records where each record has the same simple keys — name, price, city and so on — becomes a clean table. Deeply nested structures convert too, but with flattened column names that deserve a quick inspection."
+   ],
+   [
+    "What happens to nested lists inside a record?",
+    "A list inside a field cannot be a column of its own, so its items are typically joined into a single cell. If you need one row per item instead, the data should be restructured before conversion."
+   ],
+   [
+    "Are numbers and booleans kept as values?",
+    "Yes, YAML scalars that are numbers or true/false values are written as plain values in the CSV. How a spreadsheet later interprets them — especially codes with leading zeros — is a separate step to watch."
+   ],
+   [
+    "Will comments in the YAML survive?",
+    "No. Comments are guidance for humans editing the file and are not part of the data, so they do not appear in the CSV. Keep the YAML as the maintained original."
+   ]
+  ],
+  "tools": [
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "yaml-to-xlsx",
+    "YAML to XLSX"
+   ],
+   [
+    "json-to-csv",
+    "JSON to CSV"
+   ],
+   [
+    "xml-to-csv",
+    "XML to CSV"
+   ]
+  ]
+ },
+ "toml-to-json": {
+  "intro": [
+   "TOML is the configuration format designed to be edited by hand — clear key = value lines and [section] headings, used by Cargo, Poetry and a growing list of tools that want settings a human can read at a glance. JSON is the format programs exchange, stricter and noisier, but parsed natively by almost every language and API.",
+   "Converting TOML to JSON is usually a tooling step: a script, dashboard or service needs the same settings but only speaks JSON, or you want to inspect, validate or merge configuration with JSON tooling. The translation happens in your browser, so values that include paths or tokens are not sent anywhere."
+  ],
+  "uses": [
+   "Feeding TOML project settings into a script or service that expects JSON.",
+   "Validating and inspecting a config file with JSON tools and viewers.",
+   "Migrating configuration between tools that chose different formats.",
+   "Merging settings from several TOML files using JSON processing."
+  ],
+  "watch": "TOML has types JSON lacks — dates and times with offsets, for instance — so those values become strings, and comments explaining why a setting exists are lost entirely. Integer keys and dotted keys are expanded into nested objects, which is correct but can surprise you. Diff the JSON against the original sections before anything depends on it.",
+  "faqs": [
+   [
+    "Do TOML sections become nested objects?",
+    "Yes. A [server] section with host and port keys becomes a server object containing those keys, and dotted keys build the same nesting. The structure mirrors the file rather than flattening it."
+   ],
+   [
+    "What happens to dates and times?",
+    "TOML treats them as real date-time values; JSON has no such type, so they are written as ISO-style strings. A program reading the JSON must parse them back if it needs actual dates."
+   ],
+   [
+    "Are comments preserved?",
+    "No — JSON has no comment syntax, so every explanatory note in the TOML disappears. If the reasoning behind settings matters, keep the TOML as the source of truth and generate JSON from it."
+   ],
+   [
+    "Can I convert back to TOML later?",
+    "Yes, the reverse conversion rebuilds sections and key-value lines from the JSON. Values survive the round trip, but comments and the original ordering and spacing of the hand-edited file do not."
+   ]
+  ],
+  "tools": [
+   [
+    "json-to-toml",
+    "JSON to TOML"
+   ],
+   [
+    "toml-to-yaml",
+    "TOML to YAML"
+   ],
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "toml-to-xml",
+    "TOML to XML"
+   ]
+  ]
+ },
+ "xml-to-xlsx": {
+  "intro": [
+   "XML is how older enterprise systems, banks, government services and invoicing standards exchange structured records — verbose, nested, and precise about hierarchy. XLSX is where the people who must check those records actually work: Excel cells they can sort, filter, total and annotate without reading angle brackets.",
+   "Converting XML to XLSX turns a machine feed into a working sheet: transactions to reconcile, a catalogue to verify, returns to tally against your own books. The workbook is assembled in your browser, which matters when the XML carries financial or customer records that should not be uploaded."
+  ],
+  "uses": [
+   "Reconciling bank or payment XML feeds against your own records in Excel.",
+   "Checking a supplier catalogue or price XML as sortable rows.",
+   "Turning government or tax XML returns into a sheet for review.",
+   "Giving non-technical staff XML data in a form they can filter and total."
+  ],
+  "watch": "XML nests and repeats in ways a flat sheet cannot, so repeated elements become rows and nested values are flattened into columns — attributes included, sometimes with names that need tidying. Very deep or irregular XML, where sibling records have different children, produces sparse columns. Check row counts and a few known records against the source before reconciling money on it.",
+  "faqs": [
+   [
+    "How do repeated elements become rows?",
+    "The repeating record element — each transaction, item or entry — becomes one row, and its child elements and attributes become the columns. That is the natural table hiding inside most business XML."
+   ],
+   [
+    "Are XML attributes included?",
+    "Yes, attributes carry data just as elements do, so they are brought into columns alongside element values. If an attribute and an element share a name, check the resulting headers to see which is which."
+   ],
+   [
+    "What happens to numbers stored as text?",
+    "Values that look numeric are placed so Excel can sum them, but identifiers such as account numbers must stay text or leading zeros and precision are lost. Inspect those columns before trusting totals."
+   ],
+   [
+    "Can the XLSX be converted back to XML?",
+    "A sheet can be exported to XML, but it will not recreate the original schema, namespaces or nesting exactly. Treat the conversion as one-way for analysis and keep the original XML as the record."
+   ]
+  ],
+  "tools": [
+   [
+    "xml-to-csv",
+    "XML to CSV"
+   ],
+   [
+    "xml-to-json",
+    "XML to JSON"
+   ],
+   [
+    "xlsx-to-xml",
+    "XLSX to XML"
+   ],
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ]
+  ]
+ },
+ "mp3-to-ogg": {
+  "intro": [
+   "MP3 is the oldest and most compatible compressed audio format — everything plays it, which is why music libraries are full of it. OGG, carrying Vorbis audio, is the open alternative that browsers, games and open-source tools favour, generally sounding a little cleaner than MP3 at the same bitrate and free of any licensing history.",
+   "Converting MP3 to OGG is usually about where the audio has to play: a web page or game engine that prefers OGG, a Linux-based setup, or a project standardising on open formats. The re-encoding happens in your browser, so your music files are not uploaded to a server."
+  ],
+  "uses": [
+   "Preparing audio for a website, game or app that expects OGG Vorbis.",
+   "Standardising a mixed library on an open format for a Linux setup.",
+   "Shrinking voice or music files slightly at the same perceived quality.",
+   "Supplying sound effects in the format a game engine loads natively."
+  ],
+  "watch": "Be honest about the cost: MP3 is already lossy, and encoding it again into OGG discards more detail — a copy of a copy. The result will not sound better than the MP3, and at low bitrates the second squeeze is audible on cymbals and voices. If quality matters, convert from the original CD or lossless file instead, and keep bitrates generous.",
+  "faqs": [
+   [
+    "Will OGG sound better than my MP3?",
+    "No. The MP3 already threw away detail, and OGG cannot invent it back. At a similar bitrate the OGG may sound roughly the same, but each lossy-to-lossy step costs a little clarity."
+   ],
+   [
+    "Why choose OGG at all, then?",
+    "Compatibility with the destination: browsers, games and open-source tools often prefer or require OGG, and it is an open format with no patent baggage. The reason is where it plays, not better sound from an MP3 source."
+   ],
+   [
+    "Do tags like title and artist carry over?",
+    "Basic metadata is carried where the formats allow, but tag conventions differ between MP3 and OGG, so check title, artist and album in your player afterwards and fix anything that landed in the wrong field."
+   ],
+   [
+    "What bitrate should I pick?",
+    "Match or exceed the MP3's bitrate — re-encoding lower compounds the loss. For music, a generous setting keeps the second generation transparent; for speech, a modest bitrate is plenty."
+   ]
+  ],
+  "tools": [
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "wav-to-ogg",
+    "WAV to OGG"
+   ],
+   [
+    "flac-to-ogg",
+    "FLAC to OGG"
+   ]
+  ]
+ },
+ "mp3-to-aac": {
+  "intro": [
+   "MP3 defined portable music, but it is a 1990s codec: at low bitrates it smears cymbals and struggles with stereo. AAC is its successor, the audio inside most MP4 video and the default on phones and streaming, delivering cleaner sound than MP3 at the same file size — which is why newer devices and platforms ask for it.",
+   "Converting MP3 to AAC makes sense when the destination prefers AAC: a phone or car system, a video project that needs an AAC track, or a platform that accepts AAC uploads. It is a compatibility move done locally in your browser, not an upgrade to the recording itself."
+  ],
+  "uses": [
+   "Preparing audio for phones, players or car systems that favour AAC.",
+   "Creating an AAC track to pair with video in an MP4 workflow.",
+   "Meeting a platform or device requirement that specifies AAC.",
+   "Reducing file size slightly for speech where AAC holds up better."
+  ],
+  "watch": "The honest caveat is generational loss: MP3 already discarded detail, and AAC encoding discards more, so the result is never better than the source and can sound worse at low bitrates. Raw AAC files also carry tags less reliably than MP3 or M4A, so titles and artwork may not travel. If the destination accepts M4A, that container usually behaves better.",
+  "faqs": [
+   [
+    "Is AAC better quality than MP3?",
+    "From the same original, yes — AAC sounds cleaner at equal bitrates, especially low ones. From an MP3 source, no: the detail MP3 removed is gone, and re-encoding only adds another layer of loss."
+   ],
+   [
+    "AAC or M4A — which should I choose?",
+    "They hold the same audio; M4A is the container with proper tagging and wider player support. Choose raw AAC only when a device or workflow specifically asks for a .aac file."
+   ],
+   [
+    "Will my song tags and artwork survive?",
+    "Often only partially. Raw AAC has weak standard tagging compared with MP3's ID3, so check title, artist and cover art after converting, or use M4A if metadata matters to your library."
+   ],
+   [
+    "What bitrate avoids audible damage?",
+    "Stay at or above the MP3's bitrate. Dropping lower to save space is where double compression becomes obvious, particularly on vocals, cymbals and applause."
+   ]
+  ],
+  "tools": [
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ],
+   [
+    "wav-to-aac",
+    "WAV to AAC"
+   ]
+  ]
+ },
+ "wav-to-ogg": {
+  "intro": [
+   "WAV is uncompressed audio: every sample stored in full, which makes it the working format for recording and editing and far too large to send or stream. OGG Vorbis compresses that audio to a fraction of the size with an open, browser-friendly codec that games, websites and open-source players handle natively.",
+   "Converting WAV to OGG is the publishing step after the editing is done — a finished voiceover, podcast segment, sound effect or music track that needs to travel light. Because the source is lossless, this is a clean first-generation encode, done in your browser without uploading the master."
+  ],
+  "uses": [
+   "Publishing recorded audio on a website where OGG plays natively.",
+   "Packaging game sound effects and music in the engine's preferred format.",
+   "Sending a large WAV recording as a small file anyone can play.",
+   "Archiving voice notes and interviews at a fraction of WAV size."
+  ],
+  "watch": "OGG is lossy, so this step is one-way: the discarded detail cannot be recovered, and converting back to WAV only inflates the file. Keep the WAV master somewhere safe and treat the OGG as the distribution copy. For speech, modest bitrates are fine; for music with quiet passages, give the encoder more room.",
+  "faqs": [
+   [
+    "How much smaller will the OGG be?",
+    "Typically a tenth or less of the WAV size for music, and far less for speech at low bitrates. The exact ratio depends on the quality setting you choose."
+   ],
+   [
+    "Is OGG better than MP3 for this?",
+    "At the same bitrate Vorbis usually sounds slightly cleaner, and it is an open format browsers support directly. MP3 still wins on universal device compatibility, so the destination should decide."
+   ],
+   [
+    "Can I get the WAV quality back later?",
+    "No. Once encoded to OGG, the removed detail is gone permanently. That is why the WAV master should be archived before you distribute the OGG copy."
+   ],
+   [
+    "Does metadata survive from WAV?",
+    "WAV files carry little standard tagging, so there is often nothing to carry. Add title and artist tags in your player or library tool after converting if you need them."
+   ]
+  ],
+  "tools": [
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ],
+   [
+    "wav-to-mp3",
+    "WAV to MP3"
+   ],
+   [
+    "flac-to-ogg",
+    "FLAC to OGG"
+   ],
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ]
+  ]
+ },
+ "m4a-to-wav": {
+  "intro": [
+   "M4A is the compact container phones and recorders produce — usually AAC audio squeezed small enough to store hours of voice notes and music. WAV is the opposite: uncompressed samples that every editor, transcription tool and audio program opens without question, at roughly ten times the size.",
+   "Converting M4A to WAV is about compatibility with tools, not quality: an editor that refuses M4A, a transcription or analysis program that wants raw audio, or a project archive standardised on WAV. The decoding happens in your browser, so recordings of meetings or interviews are never uploaded."
+  ],
+  "uses": [
+   "Opening phone voice recordings in an editor that only accepts WAV.",
+   "Feeding M4A audio to transcription or analysis tools expecting raw samples.",
+   "Standardising project audio to WAV for editing and archiving.",
+   "Extracting audio from an M4A for mixing with other tracks."
+  ],
+  "watch": "The WAV will be much larger and will sound exactly like the M4A — no better. AAC already discarded detail when the recording was made, and decoding cannot restore it; the bigger file is just the same sound written out in full. Tags and chapters in the M4A also have nowhere standard to live in WAV, so note them separately if they matter.",
+  "faqs": [
+   [
+    "Does converting to WAV improve quality?",
+    "No. WAV stores the decoded audio faithfully, but the quality ceiling was set when the M4A was encoded. You gain compatibility and editability, not fidelity."
+   ],
+   [
+    "Why is the WAV so much bigger?",
+    "M4A compresses audio to a small fraction of its raw size; WAV stores every sample uncompressed. A few minutes of stereo audio easily becomes tens of megabytes."
+   ],
+   [
+    "Will title, artist and chapters carry over?",
+    "Generally not in any reliable way — WAV tagging is limited and inconsistent between programs. Keep the M4A if its metadata matters, and treat the WAV as the working copy."
+   ],
+   [
+    "When should I keep M4A instead?",
+    "For storage, sharing and playback on phones, M4A is far more practical. Convert to WAV when a specific tool demands it, then keep both versions for their separate jobs."
+   ]
+  ],
+  "tools": [
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ],
+   [
+    "opus-to-wav",
+    "OPUS to WAV"
+   ]
+  ]
+ },
+ "aac-to-m4a": {
+  "intro": [
+   "AAC is the audio codec; M4A is the tidy container built to carry it, with proper room for title, artist, album art and chapters. Raw .aac files turn up from recorders, broadcasts and extracted video tracks, and many players handle them grudgingly — no tags, odd durations, or outright refusal.",
+   "Converting AAC to M4A is mostly repackaging: the same AAC audio placed in the container phones, music apps and car systems expect. Where the stream can be copied rather than re-encoded, there is no quality loss at all, and the job is done locally in your browser."
+  ],
+  "uses": [
+   "Making raw AAC recordings playable in music apps and on phones.",
+   "Adding proper tags and artwork to audio extracted as .aac.",
+   "Fixing players that show wrong duration or refuse raw AAC files.",
+   "Standardising an AAC library into the M4A format devices prefer."
+  ],
+  "watch": "If the audio is copied into the container untouched, quality is identical — but if your source is an unusual AAC variant, such as some broadcast profiles, a re-encode may be needed and that costs a little detail. Either way, tags the raw file never had cannot appear by magic; you will add title and artist yourself afterwards.",
+  "faqs": [
+   [
+    "Does this conversion lose quality?",
+    "Ideally none: the AAC stream is wrapped in an M4A container without re-encoding, so the audio data is unchanged. Only unusual AAC profiles that players cannot handle would need re-encoding."
+   ],
+   [
+    "Why do players dislike raw AAC?",
+    "A raw stream lacks the index and metadata structure players rely on for seeking, duration and tags. M4A supplies that structure, which is why the same audio suddenly behaves."
+   ],
+   [
+    "Can I add cover art after converting?",
+    "Yes — that is one of the main reasons to do it. M4A supports embedded artwork and full tags, which music apps read reliably, unlike raw AAC."
+   ],
+   [
+    "Is M4A the same as MP4?",
+    "They are siblings: both are MPEG-4 containers, with M4A signalling audio-only and MP4 usually carrying video too. Renaming alone is not the same as proper repackaging, though."
+   ]
+  ],
+  "tools": [
+   [
+    "m4a-to-aac",
+    "M4A to AAC"
+   ],
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ]
+  ]
+ },
+ "flac-to-ogg": {
+  "intro": [
+   "FLAC is lossless compression for people who care: CD-quality audio at about half the size of WAV, with every sample recoverable exactly. OGG Vorbis is the lossy, open format browsers and games play directly, shrinking audio to a small fraction of the FLAC while keeping it pleasant to listen to.",
+   "Converting FLAC to OGG is the distribution step for a lossless library: tracks for a website, a game, a phone with limited storage, or sharing with someone who does not need the master. Because FLAC is lossless, this is a clean first-generation encode, done in your browser without uploading your collection."
+  ],
+  "uses": [
+   "Publishing lossless tracks on a website in a browser-playable format.",
+   "Fitting a FLAC library onto a phone or player with limited space.",
+   "Supplying music and effects to a game that loads OGG natively.",
+   "Sharing albums quickly while keeping FLAC masters at home."
+  ],
+  "watch": "OGG throws detail away permanently, so the FLAC remains the only true copy — delete it and the quality is gone for good. Vorbis tags usually carry over well since both formats use similar comment fields, but embedded artwork and replay-gain values deserve a spot check. Choose bitrate for the destination: generous for music, modest for speech.",
+  "faqs": [
+   [
+    "How much space does OGG save over FLAC?",
+    "A typical FLAC album track of 25 MB becomes roughly 3 to 6 MB as OGG depending on quality. That is the difference between a library that fits on a phone and one that does not."
+   ],
+   [
+    "Will it sound as good as the FLAC?",
+    "At a generous bitrate, most listeners cannot tell on ordinary equipment, but it is not identical — quiet detail and complex passages are approximated. Critical listening and archiving still belong to FLAC."
+   ],
+   [
+    "Do tags and artwork survive?",
+    "Title, artist and album usually transfer cleanly because FLAC and OGG share the same tagging style. Check embedded cover art after conversion, as that is the field most likely to need attention."
+   ],
+   [
+    "Why OGG rather than MP3?",
+    "OGG is open and plays natively in browsers and many games, with slightly better quality per bit. MP3 remains the choice when the destination is an older device that knows nothing else."
+   ]
+  ],
+  "tools": [
+   [
+    "flac-to-mp3",
+    "FLAC to MP3"
+   ],
+   [
+    "flac-to-wav",
+    "FLAC to WAV"
+   ],
+   [
+    "wav-to-ogg",
+    "WAV to OGG"
+   ],
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ]
+  ]
+ },
+ "opus-to-wav": {
+  "intro": [
+   "Opus is the modern codec built for voice over the internet — messaging apps, calls and streaming use it because speech stays clear at tiny bitrates. WAV is raw, uncompressed audio that every editor, transcription service and analysis tool accepts without needing to understand Opus first.",
+   "Converting Opus to WAV is the bridge from a voice note or call recording to tools that cannot open it: an editor for cleaning up an interview, a transcription program, or an archive that standardises on WAV. Decoding happens in your browser, so private recordings are not uploaded anywhere."
+  ],
+  "uses": [
+   "Editing voice notes and call recordings in software without Opus support.",
+   "Preparing Opus audio for transcription or speech analysis tools.",
+   "Archiving important recordings in a universally readable format.",
+   "Mixing a voice recording with music or other tracks in an editor."
+  ],
+  "watch": "The WAV will be far larger and sound no better — Opus already decided what detail to keep, and decoding simply writes that result out in full. Opus is also often mono and band-limited for speech, so the WAV may reveal how thin the original recording was. Keep the small Opus file as the original; the WAV is a working copy.",
+  "faqs": [
+   [
+    "Does WAV conversion restore quality?",
+    "No. It preserves exactly what Opus kept, written uncompressed. Anything the Opus encoder discarded — high frequencies, stereo detail — stays discarded."
+   ],
+   [
+    "Why is the file suddenly huge?",
+    "Opus can compress speech to a few kilobytes per second; WAV stores every sample raw. Minutes of audio become tens of megabytes, which is normal and not a sign of added quality."
+   ],
+   [
+    "Will it stay mono or become stereo?",
+    "It stays as recorded. A mono voice note becomes a mono WAV; converting channels would only duplicate the same signal, so editors can handle that if a project requires stereo."
+   ],
+   [
+    "What about recording date and sender info?",
+    "That information lives in the messaging app, not reliably inside the audio file, and WAV has nowhere standard to put it. Note it separately if the recording is evidence or an archive item."
+   ]
+  ],
+  "tools": [
+   [
+    "wav-to-opus",
+    "WAV to OPUS"
+   ],
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ],
+   [
+    "m4a-to-wav",
+    "M4A to WAV"
+   ]
+  ]
+ },
+ "ogg-to-m4a": {
+  "intro": [
+   "OGG files — usually Vorbis audio from websites, games, recorders and open-source tools — play happily in browsers and on Linux, then meet an iPhone, a car stereo or a music app that has never heard of them. M4A is the container those devices expect, carrying AAC audio with proper tags and artwork.",
+   "Converting OGG to M4A is a compatibility rescue: audio you already have, made playable where you actually listen. The re-encode happens in your browser, so recordings and music are not uploaded to a third-party site to be converted. It is also the format podcast apps and voice-memo libraries standardise on, so converted files slot into existing collections without special handling."
+  ],
+  "uses": [
+   "Playing OGG recordings and music on phones and car systems.",
+   "Adding OGG audio to a music library built around M4A and AAC.",
+   "Sharing audio with people whose devices refuse OGG files.",
+   "Preparing voice recordings for apps that only accept M4A uploads."
+  ],
+  "watch": "This is lossy-to-lossy: Vorbis discarded detail once, and AAC encoding discards a little more, so use a generous bitrate and keep the OGG original. Tags usually transfer, but OGG files sometimes carry unusual fields that M4A has no equivalent for, so check title, artist and artwork after converting.",
+  "faqs": [
+   [
+    "Will quality drop?",
+    "Slightly, in principle — it is a second lossy generation. At a healthy bitrate the difference is hard to hear, but the OGG should stay as your master copy."
+   ],
+   [
+    "Why not just rename .ogg to .m4a?",
+    "The audio inside is Vorbis, not AAC, and players read the actual data, not the name. The audio must be decoded and re-encoded into AAC for an M4A to work."
+   ],
+   [
+    "Do my tags survive?",
+    "Common fields like title, artist and album generally carry across. Custom OGG comment fields may not have M4A equivalents, so verify anything unusual in your library afterwards."
+   ],
+   [
+    "Which devices need M4A over OGG?",
+    "Phones, tablets, many car systems and mainstream music apps are built around AAC and M4A. Browsers and open-source players are the opposite, happily playing OGG directly."
+   ]
+  ],
+  "tools": [
+   [
+    "m4a-to-ogg",
+    "M4A to OGG"
+   ],
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ]
+  ]
+ },
+ "mp4-to-m4a": {
+  "intro": [
+   "MP4 is the universal video container, and inside most MP4s the audio track is already AAC — the same codec M4A carries. When what you actually want is the sound — a lecture, a song from a video, an interview — the video track is dead weight making the file many times larger than it needs to be.",
+   "Converting MP4 to M4A extracts that audio into a proper audio file your phone, music app or podcast player treats correctly, with seeking and tags. Where the AAC track can be copied rather than re-encoded, quality is untouched, and the extraction happens in your browser without uploading the video."
+  ],
+  "uses": [
+   "Saving the audio of lectures, talks and interviews for listening on the go.",
+   "Turning a music video into a track for your phone library.",
+   "Extracting a podcast or speech recording from a video file.",
+   "Shrinking a video you only ever listen to into a small audio file."
+  ],
+  "watch": "If the MP4's audio is AAC, extraction can be lossless; if it is something else, it must be re-encoded and loses a little. Either way you lose the picture permanently in the new file, and chapter markers or subtitles rarely survive. Keep the MP4 if there is any chance you will want the video again.",
+  "faqs": [
+   [
+    "Is quality lost when extracting audio?",
+    "Usually not: most MP4s already contain AAC, so the track can be copied into M4A unchanged. Only non-AAC audio needs re-encoding, with a small quality cost."
+   ],
+   [
+    "How much smaller is the M4A?",
+    "Dramatically — video dominates file size, so an hour of video can become a few tens of megabytes of audio. That is the point when you only listen."
+   ],
+   [
+    "Can I get the video back from the M4A?",
+    "No. The M4A contains audio only; the picture is not hidden inside it. Keep the original MP4 if the video might matter later."
+   ],
+   [
+    "What if the MP4 has no audio track?",
+    "Then there is nothing to extract, and the result would be silence or an error. Silent screen recordings are the usual culprit — check the video has sound first."
+   ]
+  ],
+  "tools": [
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "mp4-to-wav",
+    "MP4 to WAV"
+   ],
+   [
+    "mov-to-m4a",
+    "MOV to M4A"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ]
+  ]
+ },
+ "mov-to-png": {
+  "intro": [
+   "MOV is the container iPhones and Mac screen recordings produce, holding video that Windows and Android often refuse to open. PNG is a lossless still image — every pixel exact, with transparency support — and the format you want when a single frame must become a picture for a document, thumbnail or proof.",
+   "Converting MOV to PNG grabs a frame as a crisp image: a moment from a screen recording for a tutorial, a still from a phone video for a report, evidence of what was on screen. The frame is extracted in your browser, so the video itself is never uploaded."
+  ],
+  "uses": [
+   "Capturing a still from an iPhone video for a document or presentation.",
+   "Taking a screenshot-quality frame from a Mac screen recording.",
+   "Creating a thumbnail or poster image for a video.",
+   "Saving a frame as evidence of an error, message or moment."
+  ],
+  "watch": "You get one frame, at the video's resolution — a 1080p video gives a 1920 by 1080 image, and no conversion can invent detail the camera did not record. Motion blur and video compression artefacts are baked into that frame, so a paused, sharp moment makes a far better PNG than a frame mid-movement. PNG files are also large; JPG is smaller for photographs.",
+  "faqs": [
+   [
+    "Which frame becomes the PNG?",
+    "A representative frame from the video — typically the start or a clear moment. For a precise instant, trim the MOV to that moment first, then convert, so the frame you want is the one captured."
+   ],
+   [
+    "Why PNG instead of JPG for a frame?",
+    "PNG is lossless, so text in screen recordings stays sharp with no compression smearing. For a photographic frame where size matters more, JPG gives a much smaller file."
+   ],
+   [
+    "Will the image be as sharp as a photo?",
+    "Only as sharp as the video frame, which is compressed and possibly motion-blurred. It is excellent for documentation, but it will not match a still photograph taken at the same moment."
+   ],
+   [
+    "Does the MOV's sound matter here?",
+    "No — a PNG is a still image with no audio. If you need the sound as well, extract it separately to M4A or MP3."
+   ]
+  ],
+  "tools": [
+   [
+    "mov-to-jpg",
+    "MOV to JPG"
+   ],
+   [
+    "mov-to-mp4",
+    "MOV to MP4"
+   ],
+   [
+    "mp4-to-png",
+    "MP4 to PNG"
+   ],
+   [
+    "mov-to-gif",
+    "MOV to GIF"
+   ]
+  ]
+ },
+ "m4v-to-gif": {
+  "intro": [
+   "M4V is Apple's flavour of MP4 video, from iTunes downloads and Apple devices — fine on Apple screens, awkward elsewhere. GIF is the ancient looping animation that plays inline absolutely everywhere: chats, documents, web pages and issue trackers, with no play button and no sound.",
+   "Converting M4V to GIF turns a short clip into something you can drop into a message or a page and have it just move — a reaction, a product demo, a bug reproduction. The conversion runs in your browser, so the video is not uploaded to make the animation."
+  ],
+  "uses": [
+   "Sharing a short clip in chats and documents where video will not embed.",
+   "Showing a product feature or app interaction as a looping animation.",
+   "Demonstrating a software bug in a report or issue tracker.",
+   "Making a reaction or highlight clip from an Apple video file."
+  ],
+  "watch": "GIF is a harsh format: only 256 colours per frame, no sound, and files that balloon quickly with length and resolution. A ten-second HD clip becomes an enormous, banded GIF, so keep clips short, small and simple. Copy-protected M4V downloads also cannot be converted — if the file is locked, that is the protection working as intended.",
+  "faqs": [
+   [
+    "How long should the clip be?",
+    "A few seconds. GIF file size grows brutally with duration and dimensions, so short, small clips loop smoothly and load fast, while long ones become unusable."
+   ],
+   [
+    "Why do colours look banded?",
+    "GIF allows only 256 colours per frame, so gradients in skin, sky and shadows break into visible bands. Flat graphics and screen recordings survive far better than photographic video."
+   ],
+   [
+    "What happens to the sound?",
+    "GIF has no audio at all — the animation is silent by design. If sound matters, share the video itself or extract the audio separately."
+   ],
+   [
+    "My M4V will not convert — why?",
+    "Store-bought M4V files may carry copy protection that prevents conversion, and that cannot be bypassed here. Unprotected M4V from your own devices converts like ordinary MP4 video."
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-mp4",
+    "M4V to MP4"
+   ],
+   [
+    "mp4-to-gif",
+    "MP4 to GIF"
+   ],
+   [
+    "mov-to-gif",
+    "MOV to GIF"
+   ],
+   [
+    "webm-to-gif",
+    "WEBM to GIF"
+   ]
+  ]
+ },
+ "webm-to-wav": {
+  "intro": [
+   "WebM is the open web video format — screen recordings, browser captures and streamed clips, usually with Opus or Vorbis audio inside. WAV is raw uncompressed audio that every editor and transcription tool opens. When the picture does not matter and the sound does, the video track is just bulk.",
+   "Converting WebM to WAV extracts the audio in the form working tools want: an interview recorded in the browser, a webinar, a lecture capture that needs transcribing or cleaning up. Extraction happens locally in your browser — fitting, since the recording probably started there too. That keeps a private meeting recording private while still making it usable in the tools that follow."
+  ],
+  "uses": [
+   "Transcribing browser-recorded interviews and meetings from WebM video.",
+   "Editing the audio of a webinar or lecture capture in a WAV-based editor.",
+   "Archiving the sound of a WebM recording in a universal format.",
+   "Feeding WebM audio to analysis tools that require raw samples."
+  ],
+  "watch": "The WAV will be large and exactly as good as the WebM's compressed audio — decoding cannot restore what Opus or Vorbis discarded, and browser recordings are often mono and modest quality to begin with. You also give up the picture in the new file, so keep the WebM if the visuals might be needed again.",
+  "faqs": [
+   [
+    "Does WAV improve the audio quality?",
+    "No. It writes out the decoded audio faithfully, but the ceiling was set by the WebM's compressed track. You gain compatibility, not fidelity."
+   ],
+   [
+    "Why not extract to MP3 or M4A instead?",
+    "Those are better for listening and sharing — far smaller. WAV is for editing, transcription and archiving, where tools want raw audio and size is secondary."
+   ],
+   [
+    "What if the WebM has no audio?",
+    "Silent screen captures exist, and then there is nothing to extract. Play the file first and confirm it actually contains the sound you expect."
+   ],
+   [
+    "Will stereo stay stereo?",
+    "Yes, channels are preserved as recorded. Many browser recordings are mono voice, so a mono WAV is the honest result, not a conversion fault."
+   ]
+  ],
+  "tools": [
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "webm-to-mp4",
+    "WEBM to MP4"
+   ],
+   [
+    "mp4-to-wav",
+    "MP4 to WAV"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ]
+  ]
+ },
+ "obj-to-stl": {
+  "intro": [
+   "OBJ is the veteran plain-text 3D format from the late 1980s: vertices and faces anyone can read, materials in a companion MTL file, textures alongside. STL is the blunt language of 3D printing — a surface described as nothing but triangles, with no colour, no texture and, famously, no units.",
+   "Converting OBJ to STL is what you do when a model found or made for rendering needs to become a physical object: slicers and print services expect STL, and they care about the surface, not the materials. The mesh is converted in your browser, so your model file is not uploaded."
+  ],
+  "uses": [
+   "Preparing a downloaded OBJ model for a 3D printer or print service.",
+   "Sending a scanned or sculpted model to slicing software.",
+   "Converting game or render assets into printable form.",
+   "Sharing a model with a workshop that works from STL files."
+  ],
+  "watch": "Everything except geometry is discarded: colours, textures, materials and smooth shading groups vanish, and curved faces are triangulated. The dangerous part is units — STL does not say whether numbers are millimetres or inches, so a model can print 25 times too large or small. Check the dimensions in your slicer before printing, and ensure the mesh is watertight.",
+  "faqs": [
+   [
+    "What happens to colours and textures?",
+    "They are dropped. STL describes shape only, which is fine for a single-material print you will paint, but a multicolour model needs a format that carries colour information."
+   ],
+   [
+    "Why did my model print at the wrong size?",
+    "STL stores numbers without units. If the OBJ was modelled in metres or inches and the slicer assumes millimetres, scale goes wildly wrong — always verify overall dimensions before printing."
+   ],
+   [
+    "Will curves stay smooth?",
+    "Curved surfaces become many small triangles. A detailed OBJ triangulates finely and prints smoothly; a coarse one shows facets that no conversion can smooth away."
+   ],
+   [
+    "Does the MTL file matter?",
+    "Not for STL. Materials live in the MTL companion file, and since STL ignores materials, only the OBJ geometry is used."
+   ]
+  ],
+  "tools": [
+   [
+    "stl-to-obj",
+    "STL to OBJ"
+   ],
+   [
+    "obj-to-glb",
+    "OBJ to GLB"
+   ],
+   [
+    "glb-to-stl",
+    "GLB to STL"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ]
+  ]
+ },
+ "stl-to-obj": {
+  "intro": [
+   "STL is the 3D printing format: a bare triangle soup with no colour, texture, units or structure, designed to tell a printer where the surface is. OBJ is the older, friendlier mesh format that 3D modelling, rendering and game tools all read, with room for materials and texture coordinates when you add them.",
+   "Converting STL to OBJ is the move from printing back to editing: a model downloaded for a printer that you now want to modify, render, combine with other objects or import into a scene. The conversion runs in your browser, so the model stays on your machine."
+  ],
+  "uses": [
+   "Importing a printable STL into modelling software for editing.",
+   "Combining a print model with other objects in a 3D scene.",
+   "Rendering a product or part that only exists as an STL file.",
+   "Preparing an STL for tools that accept OBJ but not STL."
+  ],
+  "watch": "Conversion cannot invent what STL never stored: there are no colours, textures or UV coordinates to recover, and the triangle soup may have duplicated vertices that editing tools dislike until welded. Units are also absent, so the OBJ inherits whatever scale the numbers imply — check real-world dimensions after import before designing around the model.",
+  "faqs": [
+   [
+    "Will the OBJ have colours or textures?",
+    "No. STL never stored them, so the OBJ is plain geometry. You can assign materials and create UVs in your modelling tool, but that is new work, not recovered data."
+   ],
+   [
+    "Why does the mesh look faceted when editing?",
+    "STL triangles carry no smoothing information, so editors may shade each face flat. Applying smooth shading or merging duplicate vertices usually restores a clean surface."
+   ],
+   [
+    "Is scale preserved?",
+    "The numbers are preserved exactly, but neither format conversion can know whether they meant millimetres or inches. Verify a known dimension after importing."
+   ],
+   [
+    "Can I print the OBJ later?",
+    "Yes — convert back to STL when you are ready to print. The round trip keeps geometry, though any materials you added in OBJ will be dropped again."
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "stl-to-ply",
+    "STL to PLY"
+   ]
+  ]
+ },
+ "glb-to-stl": {
+  "intro": [
+   "GLB is the single-file form of glTF, the format of web 3D and augmented reality: geometry, materials, textures and animation packed together to load fast in a browser or phone. STL is the opposite philosophy — triangles only, no colour, no animation, no units — because that is all a 3D printer asks for.",
+   "Converting GLB to STL takes a model made for screens and makes it physical: a product visual, a character, a scanned object you now want on your desk. The mesh is extracted and converted in your browser, without uploading the model anywhere."
+  ],
+  "uses": [
+   "Printing a model that was supplied for web or AR viewing.",
+   "Turning a product GLB into a physical prototype or display piece.",
+   "Sending an AR asset to a print service that works from STL.",
+   "Extracting printable geometry from a scene file."
+  ],
+  "watch": "Almost everything that made the GLB rich is discarded: textures, colours, materials, animation and scene structure all go, leaving one triangle surface. Poses freeze at their rest position, thin walls and floating parts that looked fine on screen may not print, and STL's missing units make scale your responsibility. Inspect the mesh in a slicer for holes and size before committing filament.",
+  "faqs": [
+   [
+    "What happens to animation and pose?",
+    "Animation is dropped and the model is taken in its static pose. If you need a specific frame of an animation printed, pose it in a 3D tool first, then convert."
+   ],
+   [
+    "Will colours print?",
+    "Not from STL — it carries no colour information. A multicolour print needs a format and printer that support colour, or painting after printing."
+   ],
+   [
+    "Why might the print fail even if the GLB looked fine?",
+    "Screen models often have paper-thin surfaces, internal geometry and non-manifold edges that render happily but cannot be sliced. A repair pass in your slicer or modelling tool may be needed."
+   ],
+   [
+    "How do I get the size right?",
+    "GLB units are metres by convention while slicers assume millimetres for STL, so scale can be off by a factor of a thousand. Always check the model's dimensions in the slicer and rescale deliberately."
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ]
+  ]
+ },
+ "tar-to-zip": {
+  "intro": [
+   "TAR is the Unix archiver from the tape era: it bundles files and folders into one stream, faithfully preserving permissions, ownership and directory structure, but compresses nothing. ZIP is the bundle the rest of the world opens natively — Windows, Mac and phones all handle it, with compression built in.",
+   "Converting TAR to ZIP is for sending a Linux-style bundle to people or systems that expect ZIP: a colleague on Windows, an upload form that only accepts .zip, a release for non-Unix users. The repacking happens in your browser, so the archive's contents are not uploaded to be converted."
+  ],
+  "uses": [
+   "Sending a TAR bundle to Windows or Mac users who expect ZIP.",
+   "Meeting an upload requirement that accepts only ZIP archives.",
+   "Compressing an uncompressed TAR so it travels smaller.",
+   "Sharing project files with non-technical recipients."
+  ],
+  "watch": "ZIP does not preserve Unix permissions and ownership the way TAR does, so executable bits and special file types can be lost or flattened — fine for documents, a problem for software that relies on them. Symbolic links may be followed or stored differently too. If the archive is a program rather than paperwork, test the ZIP's contents before deleting the TAR.",
+  "faqs": [
+   [
+    "Will file permissions survive?",
+    "Not reliably. ZIP was designed around DOS and Windows attributes, so Unix executable bits and ownership are typically lost. For documents and photos this does not matter; for scripts and programs it can."
+   ],
+   [
+    "Does the ZIP come out smaller?",
+    "Usually yes, because TAR itself does not compress and ZIP does. A TAR of text and code shrinks a lot; one full of already-compressed media barely changes."
+   ],
+   [
+    "What happens to symbolic links?",
+    "They may be stored as the files they point to, or not preserved as links at all, depending on the tool. Check any archive where links matter before relying on the ZIP."
+   ],
+   [
+    "Can I convert back to TAR?",
+    "Yes, but the permissions and ownership lost on the way to ZIP cannot be recovered. Keep the original TAR if those details are part of the archive's value."
+   ]
+  ],
+  "tools": [
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ],
+   [
+    "tar-to-tgz",
+    "TAR to TGZ"
+   ],
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "zip-to-tgz",
+    "ZIP to TGZ"
+   ]
+  ]
+ },
+ "zip-to-tgz": {
+  "intro": [
+   "ZIP is the universal bundle: compressed, openable everywhere, the default for sending folders between people. TGZ — a TAR archive compressed with gzip, also written .tar.gz — is the Unix world's standard package, preserving permissions and structure, and what Linux servers, source releases and deployment tools expect.",
+   "Converting ZIP to TGZ is for delivering files into a Linux environment in its native packaging: a release tarball, an upload to a server tool, source code distributed the conventional way. The conversion runs in your browser, so the archive is repacked without being uploaded. It is also what many hosting panels and backup routines accept when they restore a site or move it between servers."
+  ],
+  "uses": [
+   "Packaging files as a tarball for a Linux server or deployment tool.",
+   "Distributing source code in the conventional .tar.gz form.",
+   "Meeting a system requirement that accepts TGZ but not ZIP.",
+   "Standardising archives in a Unix-based workflow."
+  ],
+  "watch": "Permissions are the catch: ZIP files created on Windows may carry no meaningful Unix permission bits, so the TGZ inherits defaults — scripts may arrive non-executable and need a chmod after extraction. Filenames with backslashes or drive-letter paths from Windows can also create odd folders on Linux. List the archive contents once before deploying it anywhere important.",
+  "faqs": [
+   [
+    "Is TGZ the same as tar.gz?",
+    "Yes, exactly. TGZ is just the shorter extension for a gzipped TAR archive; the contents and tools are identical, and Linux treats both names the same."
+   ],
+   [
+    "Will the TGZ be smaller than the ZIP?",
+    "Roughly the same. Both compress with similar algorithms, so expect comparable sizes rather than a dramatic saving either way."
+   ],
+   [
+    "Do executable permissions get set?",
+    "Only as well as the ZIP recorded them. Archives made on Unix usually carry permission bits; Windows-made ZIPs often do not, so scripts may need their executable bit restored after extraction."
+   ],
+   [
+    "Why do Linux tools prefer TGZ?",
+    "Because TAR preserves Unix permissions, ownership, links and structure, and gzip is universally available. It is the packaging the whole ecosystem's tooling assumes."
+   ]
+  ],
+  "tools": [
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ],
+   [
+    "tar-to-tgz",
+    "TAR to TGZ"
+   ],
+   [
+    "gz-to-tgz",
+    "GZ to TGZ"
+   ]
+  ]
+ },
+ "gz-to-tar": {
+  "intro": [
+   "Gzip compresses a single file — it does not bundle. That is why it almost always appears wrapped around a TAR archive as .tar.gz: TAR gathers many files with their permissions, gzip squeezes the result. A lone .gz might be one compressed document, log or data file, or a tarball whose name lost its .tar.",
+   "Converting GZ to TAR unwraps the compression to give you the plain archive: useful when a tool wants an uncompressed TAR, when you need to inspect or append to the bundle, or when a system accepts TAR but not gzip. The decompression happens in your browser, without uploading the archive."
+  ],
+  "uses": [
+   "Unwrapping a .tar.gz into plain TAR for a tool that requires it.",
+   "Inspecting or modifying an archive before recompressing it.",
+   "Feeding an uncompressed archive to a system without gzip support.",
+   "Recovering the TAR inside a misnamed or double-wrapped file."
+  ],
+  "watch": "If the .gz contains a TAR, you get that archive back exactly. If it contains a single ordinary file, wrapping it as TAR just bundles that one file — valid, but probably not what you meant, so check what is inside. The TAR will also be much larger than the .gz, since the compression is removed; that is expected, not a fault.",
+  "faqs": [
+   [
+    "Is my .gz actually a tarball?",
+    "Very likely, if it came from Linux software distribution — most are .tar.gz with the name shortened. Converting reveals the TAR; listing its contents confirms what you have."
+   ],
+   [
+    "Why is the TAR so much bigger?",
+    "Because gzip compression has been removed. Text-heavy archives expand several times over; that is the normal trade for an uncompressed, directly readable bundle."
+   ],
+   [
+    "Can I add files to the TAR afterwards?",
+    "Yes — that is one reason to unwrap it. TAR supports appending, whereas a gzipped archive must be decompressed first, which is exactly what this conversion does."
+   ],
+   [
+    "What if the GZ holds one document, not an archive?",
+    "Then the TAR will contain that single file. It is harmless but pointless; simply decompressing would have been the direct route."
+   ]
+  ],
+  "tools": [
+   [
+    "tar-to-gz",
+    "TAR to GZ"
+   ],
+   [
+    "gz-to-tgz",
+    "GZ to TGZ"
+   ],
+   [
+    "tgz-to-tar",
+    "TGZ to TAR"
+   ],
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ]
+  ]
+ }
+}

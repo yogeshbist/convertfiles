@@ -1,0 +1,1227 @@
+{
+ "csv-to-ods": {
+  "intro": [
+   "CSV tabular data ले जाने का सबसे सादा तरीक़ा है: field के बीच comma, हर line में एक row, और table कैसी दिखेगी इस बारे में कुछ भी नहीं। ODS OpenDocument spreadsheet format है, LibreOffice Calc की अपनी file और एक मान्यता-प्राप्त open standard, जिसमें असली cell, पहचाने गए number और date, column की चौड़ाई और formatting की जगह होती है।",
+   "CSV को ODS में तब बदला जाता है जब data कच्चे export के रूप में आया हो लेकिन आगे का काम spreadsheet वाला हो — total जाँचना, sort करना, एक column जोड़ना, या उसे ऐसे व्यक्ति को भेजना जो LibreOffice इस्तेमाल करता है। Workbook browser में बनती है, इसलिए customer list या salary sheet upload नहीं होती।"
+  ],
+  "uses": [
+   "Bank या portal से download CSV को Calc workbook बनाना जिसे edit करके total निकाला जा सके।",
+   "Open-source office को कच्चे text export के बजाय सही spreadsheet देना।",
+   "Export किए record को Calc में sort, filter और print layout के लिए तैयार करना।",
+   "CSV snapshot को typed cell वाली स्व-पूर्ण workbook के रूप में archive करना।"
+  ],
+  "watch": "CSV में type की कोई जानकारी नहीं होती, इसलिए conversion को अंदाज़ा लगाना पड़ता है कि हर field क्या है। लंबे account number और आगे zero वाले code number समझे जा सकते हैं और अंक या precision खो सकते हैं, और दिन-पहले लिखी date महीना-पहले पढ़ी जा सकती है। ODS में identifier और date वाले column जाँच लें, और मूल CSV को कच्चे record के रूप में वैसा ही रखें।",
+  "faqs": [
+   [
+    "XLSX के बजाय ODS क्यों?",
+    "ODS open standard है और LibreOffice Calc का अपना format है, इसलिए वहाँ बिना किसी translation के खुलता है। जिसे file मिलेगी वो Excel में काम करता है तो XLSX सुरक्षित है; वो Calc इस्तेमाल करता है या आपको archive के लिए open format चाहिए तो ODS बेहतर बैठता है।"
+   ],
+   [
+    "क्या workbook में formula आएँगे?",
+    "नहीं। CSV में सिर्फ़ value होती हैं, formula कभी नहीं, इसलिए ODS में वही value cell में रहती हैं। बाद में Calc में अपने formula जोड़ सकते हैं, और तब से workbook किसी भी spreadsheet की तरह व्यवहार करेगी।"
+   ],
+   [
+    "क्या पते के अंदर के comma row तोड़ देंगे?",
+    "सही quoting वाली CSV field एक ही value पढ़ी जाती हैं, भले उनमें comma हों, इसलिए पते और विवरण बच जाते हैं। दिक्कत तभी शुरू होती है जब CSV खुद बिना quoting के लिखी गई हो, क्योंकि तब row conversion से पहले ही टूटी होती हैं।"
+   ],
+   [
+    "क्या एक CSV कई sheet बन सकती है?",
+    "एक CSV एक सपाट table है, इसलिए एक sheet बनती है। हर export अलग convert करके Calc में sheet जोड़ लें अगर multi-sheet workbook चाहिए, या हर report की अलग workbook रखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ],
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ],
+   [
+    "xlsx-to-ods",
+    "XLSX to ODS"
+   ],
+   [
+    "csv-to-tsv",
+    "CSV to TSV"
+   ]
+  ]
+ },
+ "ods-to-json": {
+  "intro": [
+   "ODS workbook LibreOffice Calc में बैठे इंसान के लिए बनी है: sheet, format किए cell, formula और print setting। JSON program के लिए बना है — नाम वाली key वाले object की array, जिसे web page, app या script बिना बीच में spreadsheet library के सीधे पढ़ सके।",
+   "ODS को JSON में बदलना spreadsheet में data संभालने और उसे software को खिलाने के बीच का कदम है: Calc में रखी price list website का data बन जाती है, timetable app का input। Sheet आपके browser में ही पढ़ी जाती है, इसलिए workbook खुद किसी server पर नहीं भेजी जाती।"
+  ],
+  "uses": [
+   "Calc में संभाली price list या catalogue को website के लिए JSON के रूप में प्रकाशित करना।",
+   "Development के दौरान spreadsheet record को app, script या API में डालना।",
+   "हाथ से रखा register ऐसा structured data बनाना जिसे दूसरे tool ले सकें।",
+   "Workbook की एक sheet निकालकर data pipeline में इस्तेमाल करना।"
+  ],
+  "watch": "JSON को sheet, formula या formatting की कोई समझ नहीं, इसलिए सिर्फ़ value पार जाती हैं — formula वाला cell अपना निकाला हुआ परिणाम देता है, formula नहीं। Merged cell, बीच की खाली row और दोहरे या खाली header नाम अटपटी या एक-दूसरे पर चढ़ी key बना सकते हैं, इसलिए पहले header row साफ़ करें और शुरुआती कुछ object sheet से मिलाकर देखें।",
+  "faqs": [
+   [
+    "Row JSON में कैसे दिखती हैं?",
+    "हर row एक object बनती है, header row उसकी key बनती है, और पूरी sheet उन object की array बन जाती है। ज़्यादातर program tabular data लोड करते समय यही आकार चाहते हैं।"
+   ],
+   [
+    "Number और date का क्या होता है?",
+    "जो value sheet में number के रूप में हैं वो JSON number बनकर निकलती हैं, और text text रहता है। Date पेचीदा हिस्सा हैं: वो format की हुई string बनकर आ सकती हैं, इसलिए जिस program को मिलेगा वो क्या चाहता है, यह पहले जाँच लें।"
+   ],
+   [
+    "कई sheet हों तो कौन-सी convert होगी?",
+    "सपाट JSON array एक ही table दिखा सकती है, इसलिए conversion data की मुख्य sheet पर काम करता है। Workbook में कई table हों तो उन्हें अलग file में बाँटें या sheet-दर-sheet convert करके परिणाम जोड़ें।"
+   ],
+   [
+    "क्या formatting और रंग बचेंगे?",
+    "नहीं, और यह जानबूझकर है। JSON data ले जाता है, प्रस्तुति नहीं, इसलिए font, रंग, border और column की चौड़ाई छूट जाते हैं। ODS को इंसान के पढ़ने वाला मूल रखें और JSON को machine के पढ़ने वाली प्रति समझें।"
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ],
+   [
+    "ods-to-xlsx",
+    "ODS to XLSX"
+   ],
+   [
+    "xlsx-to-json",
+    "XLSX to JSON"
+   ],
+   [
+    "csv-to-json",
+    "CSV to JSON"
+   ]
+  ]
+ },
+ "tsv-to-json": {
+  "intro": [
+   "TSV — tab-separated value — वो है जो database, analytics tool और spreadsheet copy-paste तब बनाते हैं जब separator के लिए comma बहुत जोखिम भरा हो। JSON वो है जो लगभग हर चीज़ लेती है: web front end, mobile app, script और API सब उसे सीधे parse करते हैं, position के बजाय नाम वाले field के साथ।",
+   "TSV को JSON में बदलना system export और program के बीच का पुल है। हर consumer के लिए line को tab पर बाँटने और column क्रम कभी न बदलने की उम्मीद वाला parser लिखने के बजाय, आपको object की array मिलती है जहाँ हर value पर उसके column का नाम लिखा है, लोड या filter करने के लिए तैयार।"
+  ],
+  "uses": [
+   "Database के TSV export को web page या app के लिए JSON बनाना।",
+   "Analytics output को ऐसे script के लिए तैयार करना जो structured record चाहता है।",
+   "Spreadsheet copy-paste data को testing के लिए नाम वाले object बनाना।",
+   "Tab-separated log को ऐसे tool में डालना जो सिर्फ़ JSON input लेते हैं।"
+  ],
+  "watch": "TSV में सब कुछ text होता है, इसलिए converter को तय करना पड़ता है कि कौन-सा field number है, कौन-सा boolean और कौन-सा string — और 00123 जैसा code या लंबा ID number, number समझे जाने से बिगड़ सकता है। खाली trailing field और line के अंत के भटके tab नकली column भी बनाते हैं। इस्तेमाल से पहले output में identifier field और row की गिनती देख लें।",
+  "faqs": [
+   [
+    "Code में TSV सीधे parse क्यों न करूँ?",
+    "कर सकते हैं, लेकिन तब हर consumer को tab-बाँटने वाला logic और column-क्रम की धारणाएँ चाहिए। JSON हर value पर column का नाम लिख देता है, इसलिए program field नाम से पढ़ सकते हैं और बाद में column क्रम बदलने पर भी टिके रहते हैं।"
+   ],
+   [
+    "क्या number JSON number बन जाते हैं?",
+    "जो field साफ़ numeric लगते हैं वो number के रूप में निकलते हैं ताकि उनका योग और तुलना हो सके। जो identifier सिर्फ़ numeric दिखते हैं, वही जोखिम हैं — code और account number output में जाँचें और आगे के zero मायने रखते हों तो उन्हें string रखें।"
+   ],
+   [
+    "TSV में header row न हो तो?",
+    "Header के बिना key के नाम नहीं होते, इसलिए column को position वाले नाम मिलते हैं। पहले TSV में header row जोड़ने से JSON कहीं ज़्यादा पठनीय बनता है और पढ़ने वाले program में एक-आगे-पीछे की ग़लती बचती है।"
+   ],
+   [
+    "Value के अंदर के tab कैसे संभलते हैं?",
+    "Value के अंदर का असली tab TSV में separator से अलग पहचाना ही नहीं जा सकता, और यही इस format की कमज़ोरी है। आपके data में tab हैं तो वो source पर ही quote करके या दूसरे तरीक़े से export होना चाहिए था।"
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ],
+   [
+    "tsv-to-xlsx",
+    "TSV to XLSX"
+   ],
+   [
+    "csv-to-json",
+    "CSV to JSON"
+   ],
+   [
+    "ods-to-json",
+    "ODS to JSON"
+   ]
+  ]
+ },
+ "json-to-pdf": {
+  "intro": [
+   "JSON machine के लिए शानदार है और इंसान को थमाने के लिए भयानक: घोंसले जैसे brace, quote वाली key, और page, heading या table का कोई एहसास नहीं। PDF इसका उल्टा है — तय layout, किसी भी phone या computer पर पठनीय, छपने योग्य, और वो format जिसे दफ़्तर और अधिकारी सचमुच document के रूप में स्वीकार करते हैं।",
+   "JSON को PDF में तब बदला जाता है जब data को system से निकलकर सबूत, report या attachment बनना हो: API response जिस पर manager को sign-off करना है, record जो customer ने माँगे, file करने वाला snapshot। Document आपके browser में बनता है, इसलिए data typeset होने के लिए upload नहीं होता।"
+  ],
+  "uses": [
+   "API या database JSON को ग़ैर-technical पाठकों के लिए पठनीय report बनाना।",
+   "Transaction, order या form submission का छपने योग्य record तैयार करना।",
+   "Structured data को email में ऐसे रूप में जोड़ना जिसे कोई भी खोल सके।",
+   "JSON snapshot को तय document के रूप में archive करना जिसे चुपके से edit न किया जा सके।"
+  ],
+  "watch": "PDF layout को जमा देता है, इसलिए गहरे घोंसले वाले JSON को table या indent किए text में सपाट करना पड़ता है, और बहुत चौड़े record column को इतना दबा सकते हैं कि पढ़ना मुश्किल हो जाए। भेजने से पहले page break और लंबी value देख लें, और याद रखें PDF data की तस्वीर है — उसमें से मूल structure कोई भरोसेमंद तरीक़े से वापस नहीं निकाल सकता।",
+  "faqs": [
+   [
+    "क्या PDF में JSON structure दिखेगा?",
+    "Key और value पठनीय ढंग से रखे जाते हैं, घोंसला indentation या grouping से दिखता है, ताकि इंसान structure समझ सके। फिर भी यह पढ़ने वाली प्रति है; program को parse करने वाली प्रति JSON file ही रहती है।"
+   ],
+   [
+    "Record की बड़ी array का क्या होता है?",
+    "Record अपने आकार के हिसाब से table या दोहराए block के रूप में page-दर-page बहते हैं। बहुत लंबी array लंबे document बनाती है, इसलिए पाठक को सिर्फ़ हिस्सा जाना हो तो पहले JSON filter कर लें।"
+   ],
+   [
+    "क्या बाद में PDF edit कर सकता हूँ?",
+    "सार्थक रूप से नहीं — PDF अंतिम-रूप format है। Number बदलें तो document को patch करने के बजाय updated JSON से दोबारा बनाएँ, ताकि report और data कभी असहमत न हों।"
+   ],
+   [
+    "क्या विशेष character और Hindi text बचेंगे?",
+    "Text, text के रूप में जाता है, इसलिए दूसरी लिपियों के नाम और पते सही दिखने चाहिए। कोई character डिब्बा बनकर दिखे तो rendering वाले font में वो लिपि नहीं है, और JSON मूल फिर भी सही-सलामत है।"
+   ]
+  ],
+  "tools": [
+   [
+    "json-to-csv",
+    "JSON to CSV"
+   ],
+   [
+    "json-to-xlsx",
+    "JSON to XLSX"
+   ],
+   [
+    "csv-to-pdf",
+    "CSV to PDF"
+   ],
+   [
+    "xlsx-to-pdf",
+    "XLSX to PDF"
+   ]
+  ]
+ },
+ "yaml-to-csv": {
+  "intro": [
+   "YAML वो configuration और data format है जो इंसान हाथ से लिखते हैं — brace के बजाय indentation, setting file, automation playbook और लोगों द्वारा संभाली structured list के लिए। CSV सपाट table format है जिसे spreadsheet और import screen समझते हैं, हर row में एक record और हर column में एक field।",
+   "YAML को CSV में तब बदला जाता है जब हाथ से संभाली list अपनी file से बड़ी हो जाए: inventory, स्थानों का set, product entry या test data जिसे अब sort, filter, total या दूसरे system में import करना हो। उसे row में सपाट करने से वो उन लोगों के काम का हो जाता है जो YAML file कभी नहीं खोलेंगे।"
+  ],
+  "uses": [
+   "YAML inventory या catalogue को spreadsheet-तैयार table बनाना।",
+   "हाथ से संभाले YAML record को database या admin panel में import करना।",
+   "लंबी YAML list को row के रूप में sort और filter करके जाँचना।",
+   "Structured data ऐसे साथियों से साझा करना जो सिर्फ़ spreadsheet में काम करते हैं।"
+  ],
+  "watch": "YAML बनावट से घोंसले वाला है और CSV सपाट, इसलिए record के अंदर के nested section और list को सपाट करना, एक cell में जोड़ना या छोड़ना पड़ता है — और यह फ़ैसला बदल देता है कि table का मतलब क्या है। YAML के anchor और reference उनकी value में खुल जाते हैं, और जो key सिर्फ़ कुछ record में हों वो बाक़ी में खाली cell छोड़ती हैं। Import से पहले कुछ row source से मिलाकर देखें।",
+  "faqs": [
+   [
+    "किस आकार का YAML साफ़ convert होता है?",
+    "ऐसे record की list जहाँ हर record में वही साधारण key हों — नाम, दाम, शहर आदि — साफ़ table बनती है। गहरे घोंसले वाले structure भी convert होते हैं, लेकिन सपाट किए column नामों के साथ जिन्हें एक नज़र देखना बनता है।"
+   ],
+   [
+    "Record के अंदर की nested list का क्या होता है?",
+    "Field के अंदर की list अपना column नहीं बन सकती, इसलिए उसके item आमतौर पर एक ही cell में जोड़ दिए जाते हैं। हर item की अलग row चाहिए तो data को conversion से पहले दोबारा ढालना चाहिए।"
+   ],
+   [
+    "क्या number और boolean value बने रहते हैं?",
+    "हाँ, YAML के जो scalar number या true/false value हैं वो CSV में सादी value लिखे जाते हैं। Spreadsheet बाद में उन्हें कैसे समझता है — ख़ासकर आगे zero वाले code को — यह अलग कदम है जिस पर नज़र रखनी है।"
+   ],
+   [
+    "क्या YAML के comment बचेंगे?",
+    "नहीं। Comment file edit करने वाले इंसान के लिए मार्गदर्शन हैं, data का हिस्सा नहीं, इसलिए CSV में नहीं आते। YAML को संभाला जाने वाला मूल रखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "yaml-to-xlsx",
+    "YAML to XLSX"
+   ],
+   [
+    "json-to-csv",
+    "JSON to CSV"
+   ],
+   [
+    "xml-to-csv",
+    "XML to CSV"
+   ]
+  ]
+ },
+ "toml-to-json": {
+  "intro": [
+   "TOML हाथ से edit करने के लिए बना configuration format है — साफ़ key = value line और [section] heading, Cargo, Poetry और उन बढ़ते tool द्वारा इस्तेमाल होता है जो ऐसी setting चाहते हैं जिसे इंसान एक नज़र में पढ़ सके। JSON वो format है जो program आपस में बदलते हैं, ज़्यादा सख़्त और शोर भरा, लेकिन लगभग हर भाषा और API द्वारा सीधे parse होता है।",
+   "TOML को JSON में बदलना आमतौर पर tooling का कदम है: कोई script, dashboard या service वही setting चाहता है लेकिन सिर्फ़ JSON बोलता है, या आप configuration को JSON tool से देखना, जाँचना या मिलाना चाहते हैं। अनुवाद आपके browser में होता है, इसलिए path या token वाली value कहीं भेजी नहीं जातीं।"
+  ],
+  "uses": [
+   "TOML project setting को ऐसे script या service में डालना जो JSON चाहता है।",
+   "Config file को JSON tool और viewer से जाँचना और देखना।",
+   "अलग format चुनने वाले tool के बीच configuration ले जाना।",
+   "कई TOML file की setting को JSON processing से मिलाना।"
+  ],
+  "watch": "TOML में ऐसे type हैं जो JSON में नहीं — offset वाली date और time, मिसाल के तौर पर — इसलिए वो value string बन जाती हैं, और setting क्यों है यह समझाने वाले comment पूरी तरह खो जाते हैं। Dotted key nested object में खुल जाती हैं, जो सही है लेकिन चौंका सकता है। किसी चीज़ के इस पर निर्भर होने से पहले JSON को मूल section से मिलाकर देखें।",
+  "faqs": [
+   [
+    "क्या TOML section nested object बनते हैं?",
+    "हाँ। Host और port key वाला [server] section server object बन जाता है जिसमें वो key रहती हैं, और dotted key वही घोंसला बनाती हैं। Structure file की नक़ल करता है, उसे सपाट नहीं करता।"
+   ],
+   [
+    "Date और time का क्या होता है?",
+    "TOML उन्हें असली date-time value मानता है; JSON में ऐसा कोई type नहीं, इसलिए वो ISO-शैली string लिखे जाते हैं। JSON पढ़ने वाले program को असली date चाहिए तो उन्हें वापस parse करना होगा।"
+   ],
+   [
+    "क्या comment बचते हैं?",
+    "नहीं — JSON में comment का कोई syntax नहीं, इसलिए TOML की हर समझाने वाली टिप्पणी ग़ायब हो जाती है। Setting के पीछे की सोच मायने रखती हो तो TOML को सच्चाई का source रखें और JSON उससे बनाएँ।"
+   ],
+   [
+    "क्या बाद में TOML में वापस बदल सकता हूँ?",
+    "हाँ, उल्टा conversion JSON से section और key-value line दोबारा बना देता है। Value round trip में बच जाती हैं, लेकिन comment और हाथ से edit की file का मूल क्रम और spacing नहीं बचता।"
+   ]
+  ],
+  "tools": [
+   [
+    "json-to-toml",
+    "JSON to TOML"
+   ],
+   [
+    "toml-to-yaml",
+    "TOML to YAML"
+   ],
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "toml-to-xml",
+    "TOML to XML"
+   ]
+  ]
+ },
+ "xml-to-xlsx": {
+  "intro": [
+   "XML वो है जिससे पुराने enterprise system, bank, सरकारी service और invoicing standard structured record बदलते हैं — शब्दाडंबर भरा, घोंसले वाला, और hierarchy के बारे में सटीक। XLSX वो है जहाँ उन record को जाँचने वाले लोग सचमुच काम करते हैं: Excel cell जिन्हें angle bracket पढ़े बिना sort, filter, total और annotate किया जा सके।",
+   "XML को XLSX में बदलना machine feed को काम की sheet बनाता है: मिलान करने वाले transaction, जाँचने वाला catalogue, अपनी किताबों से tally करने वाले return। Workbook आपके browser में बनती है, जो तब मायने रखता है जब XML में पैसे या customer के record हों जिन्हें upload नहीं होना चाहिए।"
+  ],
+  "uses": [
+   "Bank या payment XML feed का Excel में अपने record से मिलान करना।",
+   "Supplier catalogue या दाम वाले XML को sort होने वाली row के रूप में जाँचना।",
+   "सरकारी या tax XML return को समीक्षा के लिए sheet बनाना।",
+   "ग़ैर-technical staff को XML data ऐसे रूप में देना जिसे वो filter और total कर सकें।"
+  ],
+  "watch": "XML उन तरीक़ों से घोंसला बनाता और दोहराता है जो सपाट sheet नहीं कर सकती, इसलिए दोहराए element row बन जाते हैं और nested value column में सपाट हो जाती हैं — attribute समेत, कभी ऐसे नामों के साथ जिन्हें साफ़ करना पड़ता है। बहुत गहरा या अनियमित XML, जहाँ पड़ोसी record के बच्चे अलग हों, विरल column बनाता है। पैसे का मिलान उस पर करने से पहले row की गिनती और कुछ जाने-पहचाने record source से जाँच लें।",
+  "faqs": [
+   [
+    "दोहराए element row कैसे बनते हैं?",
+    "दोहराया जाने वाला record element — हर transaction, item या entry — एक row बनता है, और उसके child element और attribute column बन जाते हैं। यही वो स्वाभाविक table है जो ज़्यादातर business XML के अंदर छिपी होती है।"
+   ],
+   [
+    "क्या XML attribute शामिल होते हैं?",
+    "हाँ, attribute भी element की तरह data ले जाते हैं, इसलिए वो element value के साथ column में आते हैं। किसी attribute और element का नाम एक ही हो तो बने header देखकर पहचानें कि कौन-सा कौन है।"
+   ],
+   [
+    "Text के रूप में रखे number का क्या होता है?",
+    "जो value numeric लगती हैं वो ऐसे रखी जाती हैं कि Excel उनका योग कर सके, लेकिन account number जैसे identifier text रहने चाहिए वरना आगे के zero और precision खो जाते हैं। Total पर भरोसा करने से पहले वो column देखें।"
+   ],
+   [
+    "क्या XLSX को वापस XML बनाया जा सकता है?",
+    "Sheet को XML में export किया जा सकता है, लेकिन वो मूल schema, namespace या घोंसला बिल्कुल वैसा दोबारा नहीं बनाएगा। Conversion को विश्लेषण के लिए एक-तरफ़ा समझें और मूल XML को record रखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "xml-to-csv",
+    "XML to CSV"
+   ],
+   [
+    "xml-to-json",
+    "XML to JSON"
+   ],
+   [
+    "xlsx-to-xml",
+    "XLSX to XML"
+   ],
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ]
+  ]
+ },
+ "mp3-to-ogg": {
+  "intro": [
+   "MP3 सबसे पुराना और सबसे संगत compressed audio format है — हर चीज़ उसे चलाती है, इसीलिए music library उससे भरी हैं। OGG, Vorbis audio लिए हुए, वो open विकल्प है जिसे browser, game और open-source tool पसंद करते हैं, उसी bitrate पर MP3 से आमतौर पर थोड़ा साफ़ सुनाई देता है और किसी licensing इतिहास से मुक्त है।",
+   "MP3 को OGG में बदलना आमतौर पर इस बारे में है कि audio कहाँ चलना है: web page या game engine जो OGG पसंद करता है, Linux-आधारित setup, या open format पर मानकीकरण करता project। Re-encoding आपके browser में होती है, इसलिए आपकी music file किसी server पर upload नहीं होतीं।"
+  ],
+  "uses": [
+   "Website, game या app के लिए audio तैयार करना जो OGG Vorbis चाहता है।",
+   "मिली-जुली library को Linux setup के लिए open format पर मानकीकृत करना।",
+   "उसी महसूस होने वाली गुणवत्ता पर voice या music file थोड़ी छोटी करना।",
+   "Sound effect उस format में देना जिसे game engine सीधे लोड करता है।"
+  ],
+  "watch": "लागत के बारे में ईमानदार रहें: MP3 पहले से lossy है, और उसे फिर OGG में encode करना और detail फेंकता है — प्रति की प्रति। परिणाम MP3 से बेहतर नहीं सुनाई देगा, और कम bitrate पर दूसरी सिकुड़न झांझ और आवाज़ पर सुनाई देती है। गुणवत्ता मायने रखती हो तो मूल CD या lossless file से convert करें, और bitrate उदार रखें।",
+  "faqs": [
+   [
+    "क्या OGG मेरे MP3 से बेहतर सुनाई देगा?",
+    "नहीं। MP3 पहले ही detail फेंक चुका है, और OGG उसे वापस नहीं गढ़ सकता। मिलते-जुलते bitrate पर OGG लगभग वैसा ही सुनाई दे सकता है, लेकिन हर lossy-से-lossy कदम थोड़ी स्पष्टता लेता है।"
+   ],
+   [
+    "फिर OGG चुनें ही क्यों?",
+    "मंज़िल से संगतता के लिए: browser, game और open-source tool अक्सर OGG पसंद करते या माँगते हैं, और यह patent के बोझ से मुक्त open format है। वजह यह है कि वो कहाँ चलता है, MP3 source से बेहतर आवाज़ नहीं।"
+   ],
+   [
+    "क्या title और artist जैसे tag साथ जाते हैं?",
+    "मूल metadata जहाँ format इजाज़त देते हैं वहाँ साथ जाता है, लेकिन MP3 और OGG के tag रिवाज अलग हैं, इसलिए बाद में अपने player में title, artist और album जाँचें और जो ग़लत field में उतरा हो उसे ठीक करें।"
+   ],
+   [
+    "कौन-सा bitrate चुनूँ?",
+    "MP3 के bitrate के बराबर या उससे ऊपर रहें — उससे नीचे re-encode करना नुक़सान को दोगुना करता है। Music के लिए उदार setting दूसरी पीढ़ी को पारदर्शी रखती है; बोलने के लिए मामूली bitrate काफ़ी है।"
+   ]
+  ],
+  "tools": [
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "wav-to-ogg",
+    "WAV to OGG"
+   ],
+   [
+    "flac-to-ogg",
+    "FLAC to OGG"
+   ]
+  ]
+ },
+ "mp3-to-aac": {
+  "intro": [
+   "MP3 ने portable music को परिभाषित किया, लेकिन यह 1990 के दशक का codec है: कम bitrate पर झांझ को फैला देता है और stereo से जूझता है। AAC उसका उत्तराधिकारी है, ज़्यादातर MP4 video के अंदर का audio और phone व streaming का default, उसी file size पर MP3 से साफ़ आवाज़ देता है — इसीलिए नए device और platform उसे माँगते हैं।",
+   "MP3 को AAC में तब बदला जाता है जब मंज़िल AAC पसंद करती हो: phone या car system, video project जिसे AAC track चाहिए, या platform जो AAC upload लेता है। यह संगतता का कदम है जो आपके browser में होता है, recording का upgrade नहीं।"
+  ],
+  "uses": [
+   "Phone, player या car system के लिए audio तैयार करना जो AAC पसंद करते हैं।",
+   "MP4 workflow में video के साथ जोड़ने के लिए AAC track बनाना।",
+   "Platform या device की वो शर्त पूरी करना जो AAC निर्दिष्ट करती है।",
+   "बोलने के लिए file size थोड़ा घटाना जहाँ AAC बेहतर टिका रहता है।"
+  ],
+  "watch": "ईमानदार चेतावनी पीढ़ीगत नुक़सान है: MP3 पहले ही detail फेंक चुका है, और AAC encoding और फेंकती है, इसलिए परिणाम source से कभी बेहतर नहीं होता और कम bitrate पर बदतर सुनाई दे सकता है। कच्ची AAC file MP3 या M4A की तुलना में tag भी कम भरोसे से ले जाती हैं, इसलिए title और artwork साथ न जाएँ, ऐसा हो सकता है। मंज़िल M4A लेती हो तो वो container आमतौर पर बेहतर व्यवहार करता है।",
+  "faqs": [
+   [
+    "क्या AAC MP3 से बेहतर गुणवत्ता है?",
+    "उसी मूल से, हाँ — AAC बराबर bitrate पर साफ़ सुनाई देता है, ख़ासकर कम पर। MP3 source से, नहीं: जो detail MP3 ने हटाई वो जा चुकी है, और re-encoding सिर्फ़ नुक़सान की एक और परत जोड़ता है।"
+   ],
+   [
+    "AAC या M4A — कौन-सा चुनूँ?",
+    "दोनों में वही audio रहता है; M4A वो container है जिसमें सही tagging और ज़्यादा player support है। कच्चा AAC सिर्फ़ तब चुनें जब कोई device या workflow ख़ास .aac file माँगे।"
+   ],
+   [
+    "क्या मेरे गाने के tag और artwork बचेंगे?",
+    "अक्सर सिर्फ़ आंशिक रूप से। कच्चे AAC की standard tagging MP3 के ID3 की तुलना में कमज़ोर है, इसलिए convert करने के बाद title, artist और cover art जाँचें, या metadata मायने रखता हो तो M4A इस्तेमाल करें।"
+   ],
+   [
+    "कौन-सा bitrate सुनाई देने वाले नुक़सान से बचाता है?",
+    "MP3 के bitrate पर या उससे ऊपर रहें। जगह बचाने के लिए उससे नीचे जाना ही वो जगह है जहाँ दोहरी compression साफ़ हो जाती है, ख़ासकर आवाज़, झांझ और तालियों पर।"
+   ]
+  ],
+  "tools": [
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ],
+   [
+    "wav-to-aac",
+    "WAV to AAC"
+   ]
+  ]
+ },
+ "wav-to-ogg": {
+  "intro": [
+   "WAV uncompressed audio है: हर sample पूरा रखा जाता है, जो उसे recording और editing का कामकाजी format बनाता है और भेजने या stream करने के लिए बहुत बड़ा। OGG Vorbis उस audio को open, browser-अनुकूल codec से उसके आकार के अंश तक सिकोड़ देता है जिसे game, website और open-source player सीधे संभालते हैं।",
+   "WAV को OGG में बदलना editing ख़त्म होने के बाद का प्रकाशन कदम है — तैयार voiceover, podcast हिस्सा, sound effect या music track जिसे हल्का सफ़र करना है। Source lossless है, इसलिए यह साफ़ पहली-पीढ़ी का encode है, master upload हुए बिना आपके browser में होता है।"
+  ],
+  "uses": [
+   "Record किया audio website पर प्रकाशित करना जहाँ OGG सीधे चलता है।",
+   "Game sound effect और music को engine के पसंदीदा format में बाँधना।",
+   "बड़ी WAV recording को छोटी file के रूप में भेजना जिसे कोई भी चला सके।",
+   "Voice note और interview को WAV आकार के अंश पर archive करना।"
+  ],
+  "watch": "OGG lossy है, इसलिए यह कदम एक-तरफ़ा है: फेंकी गई detail वापस नहीं मिल सकती, और WAV में वापस बदलना सिर्फ़ file फुलाता है। WAV master को कहीं सुरक्षित रखें और OGG को वितरण प्रति समझें। बोलने के लिए मामूली bitrate ठीक है; शांत हिस्सों वाले music के लिए encoder को ज़्यादा जगह दें।",
+  "faqs": [
+   [
+    "OGG कितना छोटा होगा?",
+    "Music के लिए आमतौर पर WAV आकार का दसवाँ हिस्सा या उससे कम, और कम bitrate पर बोलने के लिए उससे भी बहुत कम। सटीक अनुपात आपकी चुनी quality setting पर निर्भर है।"
+   ],
+   [
+    "क्या इसके लिए OGG MP3 से बेहतर है?",
+    "उसी bitrate पर Vorbis आमतौर पर थोड़ा साफ़ सुनाई देता है, और यह open format है जिसे browser सीधे support करते हैं। MP3 फिर भी सार्वभौमिक device संगतता में जीतता है, इसलिए मंज़िल को फ़ैसला करना चाहिए।"
+   ],
+   [
+    "क्या बाद में WAV गुणवत्ता वापस मिल सकती है?",
+    "नहीं। एक बार OGG में encode होने पर हटाई गई detail हमेशा के लिए जा चुकी होती है। इसीलिए OGG प्रति बाँटने से पहले WAV master archive होना चाहिए।"
+   ],
+   [
+    "क्या WAV से metadata बचता है?",
+    "WAV file में standard tagging बहुत कम होती है, इसलिए अक्सर साथ ले जाने को कुछ होता ही नहीं। Title और artist tag चाहिए तो convert करने के बाद अपने player या library tool में जोड़ लें।"
+   ]
+  ],
+  "tools": [
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ],
+   [
+    "wav-to-mp3",
+    "WAV to MP3"
+   ],
+   [
+    "flac-to-ogg",
+    "FLAC to OGG"
+   ],
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ]
+  ]
+ },
+ "m4a-to-wav": {
+  "intro": [
+   "M4A वो संक्षिप्त container है जो phone और recorder बनाते हैं — आमतौर पर AAC audio इतना सिकोड़ा हुआ कि घंटों के voice note और music समा जाएँ। WAV इसका उल्टा है: uncompressed sample जिन्हें हर editor, transcription tool और audio program बिना सवाल खोले, लगभग दस गुना आकार पर।",
+   "M4A को WAV में बदलना tool से संगतता के बारे में है, गुणवत्ता के बारे में नहीं: editor जो M4A ठुकराता है, transcription या विश्लेषण program जो कच्चा audio चाहता है, या WAV पर मानकीकृत project archive। Decoding आपके browser में होती है, इसलिए meeting या interview की recording कभी upload नहीं होती।"
+  ],
+  "uses": [
+   "Phone voice recording को ऐसे editor में खोलना जो सिर्फ़ WAV लेता है।",
+   "M4A audio को transcription या विश्लेषण tool में डालना जो कच्चे sample चाहते हैं।",
+   "Project audio को editing और archiving के लिए WAV पर मानकीकृत करना।",
+   "M4A से audio निकालकर दूसरे track के साथ मिलाना।"
+  ],
+  "watch": "WAV बहुत बड़ा होगा और बिल्कुल M4A जैसा सुनाई देगा — उससे बेहतर नहीं। AAC recording बनते समय ही detail फेंक चुका था, और decoding उसे बहाल नहीं कर सकती; बड़ी file वही आवाज़ है जो पूरी लिख दी गई है। M4A के tag और chapter को WAV में रहने की कोई standard जगह भी नहीं, इसलिए वो मायने रखते हों तो अलग से नोट कर लें।",
+  "faqs": [
+   [
+    "क्या WAV में बदलने से गुणवत्ता सुधरती है?",
+    "नहीं। WAV decode किए audio को वफ़ादारी से रखता है, लेकिन गुणवत्ता की छत M4A encode होते समय तय हो चुकी थी। आपको संगतता और editability मिलती है, fidelity नहीं।"
+   ],
+   [
+    "WAV इतना बड़ा क्यों है?",
+    "M4A audio को उसके कच्चे आकार के छोटे अंश तक सिकोड़ता है; WAV हर sample uncompressed रखता है। Stereo audio के कुछ minute आसानी से दसियों megabyte बन जाते हैं।"
+   ],
+   [
+    "क्या title, artist और chapter साथ जाएँगे?",
+    "आमतौर पर किसी भरोसेमंद तरीक़े से नहीं — WAV tagging सीमित है और program के बीच असंगत है। Metadata मायने रखता हो तो M4A रखें, और WAV को कामकाजी प्रति समझें।"
+   ],
+   [
+    "M4A कब रखना चाहिए?",
+    "Storage, साझा करने और phone पर चलाने के लिए M4A कहीं ज़्यादा व्यावहारिक है। WAV में तब बदलें जब कोई ख़ास tool माँगे, फिर दोनों version उनके अलग कामों के लिए रखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ],
+   [
+    "opus-to-wav",
+    "OPUS to WAV"
+   ]
+  ]
+ },
+ "aac-to-m4a": {
+  "intro": [
+   "AAC audio codec है; M4A उसे ले जाने के लिए बना साफ़-सुथरा container है, जिसमें title, artist, album art और chapter के लिए सही जगह है। कच्ची .aac file recorder, broadcast और निकाले गए video track से आती हैं, और कई player उन्हें बेमन से संभालते हैं — tag नहीं, अजीब duration, या सीधा इनकार।",
+   "AAC को M4A में बदलना ज़्यादातर दोबारा बाँधना है: वही AAC audio उस container में रखना जिसकी phone, music app और car system उम्मीद करते हैं। जहाँ stream को re-encode करने के बजाय copy किया जा सके, वहाँ गुणवत्ता का कोई नुक़सान नहीं, और काम आपके browser में ही होता है।"
+  ],
+  "uses": [
+   "कच्ची AAC recording को music app और phone पर चलने योग्य बनाना।",
+   ".aac के रूप में निकाले audio में सही tag और artwork जोड़ना।",
+   "उन player को ठीक करना जो ग़लत duration दिखाते या कच्ची AAC file ठुकराते हैं।",
+   "AAC library को उस M4A format में मानकीकृत करना जिसे device पसंद करते हैं।"
+  ],
+  "watch": "Audio container में बिना छुए copy हो जाए तो गुणवत्ता बिल्कुल वही रहती है — लेकिन आपका source कोई असामान्य AAC variant हो, जैसे कुछ broadcast profile, तो re-encode ज़रूरी हो सकता है और उसमें थोड़ी detail जाती है। किसी भी हाल में, जो tag कच्ची file में कभी थे ही नहीं वो जादू से नहीं आ सकते; title और artist बाद में आपको खुद जोड़ने होंगे।",
+  "faqs": [
+   [
+    "क्या इस conversion में गुणवत्ता जाती है?",
+    "आदर्श रूप से बिल्कुल नहीं: AAC stream बिना re-encode किए M4A container में लपेटी जाती है, इसलिए audio data अपरिवर्तित रहता है। सिर्फ़ असामान्य AAC profile जिन्हें player संभाल नहीं सकते, उन्हें re-encoding चाहिए होगी।"
+   ],
+   [
+    "Player कच्चे AAC को नापसंद क्यों करते हैं?",
+    "कच्ची stream में वो index और metadata structure नहीं होता जिस पर player seeking, duration और tag के लिए निर्भर हैं। M4A वो structure देता है, इसीलिए वही audio अचानक ठीक व्यवहार करने लगता है।"
+   ],
+   [
+    "क्या convert करने के बाद cover art जोड़ सकता हूँ?",
+    "हाँ — यही ऐसा करने की मुख्य वजहों में से एक है। M4A embedded artwork और पूरे tag support करता है, जिन्हें music app भरोसे से पढ़ते हैं, कच्चे AAC के विपरीत।"
+   ],
+   [
+    "क्या M4A MP4 ही है?",
+    "वो भाई-बहन हैं: दोनों MPEG-4 container हैं, M4A सिर्फ़-audio का संकेत देता है और MP4 आमतौर पर video भी ले जाता है। फिर भी सिर्फ़ नाम बदलना सही दोबारा-बाँधने जैसा नहीं है।"
+   ]
+  ],
+  "tools": [
+   [
+    "m4a-to-aac",
+    "M4A to AAC"
+   ],
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ]
+  ]
+ },
+ "flac-to-ogg": {
+  "intro": [
+   "FLAC उन लोगों के लिए lossless compression है जिन्हें परवाह है: WAV के लगभग आधे आकार पर CD-गुणवत्ता audio, हर sample बिल्कुल सटीक वापस मिल सकने वाला। OGG Vorbis lossy, open format है जिसे browser और game सीधे चलाते हैं, audio को FLAC के छोटे अंश तक सिकोड़ता है और सुनने में सुखद रखता है।",
+   "FLAC को OGG में बदलना lossless library का वितरण कदम है: website के लिए track, game के लिए, सीमित storage वाले phone के लिए, या ऐसे व्यक्ति से साझा करने के लिए जिसे master नहीं चाहिए। FLAC lossless है, इसलिए यह साफ़ पहली-पीढ़ी का encode है, आपका collection upload हुए बिना browser में होता है।"
+  ],
+  "uses": [
+   "Lossless track को website पर browser में चलने वाले format में प्रकाशित करना।",
+   "FLAC library को सीमित जगह वाले phone या player में समाना।",
+   "Music और effect ऐसे game को देना जो OGG सीधे लोड करता है।",
+   "घर पर FLAC master रखते हुए album जल्दी साझा करना।"
+  ],
+  "watch": "OGG detail हमेशा के लिए फेंक देता है, इसलिए FLAC ही एकमात्र सच्ची प्रति रहती है — उसे मिटाएँ और गुणवत्ता हमेशा के लिए गई। Vorbis tag आमतौर पर अच्छे से साथ जाते हैं क्योंकि दोनों format मिलते-जुलते comment field इस्तेमाल करते हैं, लेकिन embedded artwork और replay-gain value एक नज़र जाँचने लायक हैं। Bitrate मंज़िल के हिसाब से चुनें: music के लिए उदार, बोलने के लिए मामूली।",
+  "faqs": [
+   [
+    "OGG FLAC के मुक़ाबले कितनी जगह बचाता है?",
+    "25 MB का आम FLAC album track quality के हिसाब से लगभग 3 से 6 MB का OGG बन जाता है। यही फ़र्क़ है उस library में जो phone में समाती है और उसमें जो नहीं समाती।"
+   ],
+   [
+    "क्या यह FLAC जैसा सुनाई देगा?",
+    "उदार bitrate पर, ज़्यादातर श्रोता आम उपकरण पर फ़र्क़ नहीं बता पाते, लेकिन यह बिल्कुल वैसा नहीं है — शांत detail और जटिल हिस्से अनुमानित होते हैं। गंभीर सुनना और archiving फिर भी FLAC का काम है।"
+   ],
+   [
+    "क्या tag और artwork बचते हैं?",
+    "Title, artist और album आमतौर पर साफ़ स्थानांतरित होते हैं क्योंकि FLAC और OGG एक ही tagging शैली साझा करते हैं। Convert करने के बाद embedded cover art जाँचें, क्योंकि वही field है जिसे ध्यान चाहिए होने की सबसे ज़्यादा संभावना है।"
+   ],
+   [
+    "MP3 के बजाय OGG क्यों?",
+    "OGG open है और browser व कई game में सीधे चलता है, प्रति bit थोड़ी बेहतर गुणवत्ता के साथ। MP3 तब का विकल्प रहता है जब मंज़िल कोई पुराना device हो जो और कुछ जानता ही नहीं।"
+   ]
+  ],
+  "tools": [
+   [
+    "flac-to-mp3",
+    "FLAC to MP3"
+   ],
+   [
+    "flac-to-wav",
+    "FLAC to WAV"
+   ],
+   [
+    "wav-to-ogg",
+    "WAV to OGG"
+   ],
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ]
+  ]
+ },
+ "opus-to-wav": {
+  "intro": [
+   "Opus internet पर आवाज़ के लिए बना आधुनिक codec है — messaging app, call और streaming उसे इस्तेमाल करते हैं क्योंकि बोलना छोटे bitrate पर साफ़ रहता है। WAV कच्चा, uncompressed audio है जिसे हर editor, transcription service और विश्लेषण tool पहले Opus समझे बिना स्वीकार करता है।",
+   "Opus को WAV में बदलना voice note या call recording से उन tool तक का पुल है जो उसे खोल नहीं सकते: interview साफ़ करने के लिए editor, transcription program, या WAV पर मानकीकृत archive। Decoding आपके browser में होती है, इसलिए निजी recording कहीं upload नहीं होती।"
+  ],
+  "uses": [
+   "Voice note और call recording को Opus support के बिना वाले software में edit करना।",
+   "Opus audio को transcription या speech विश्लेषण tool के लिए तैयार करना।",
+   "महत्त्वपूर्ण recording को सार्वभौमिक रूप से पठनीय format में archive करना।",
+   "Voice recording को editor में music या दूसरे track के साथ मिलाना।"
+  ],
+  "watch": "WAV कहीं बड़ा होगा और उससे बेहतर नहीं सुनाई देगा — Opus पहले ही तय कर चुका है कि कौन-सी detail रखनी है, और decoding बस उस परिणाम को पूरा लिख देती है। Opus बोलने के लिए अक्सर mono और band-limited भी होता है, इसलिए WAV दिखा सकता है कि मूल recording कितनी पतली थी। छोटी Opus file को मूल रखें; WAV कामकाजी प्रति है।",
+  "faqs": [
+   [
+    "क्या WAV conversion गुणवत्ता बहाल करता है?",
+    "नहीं। यह बिल्कुल वही बचाता है जो Opus ने रखा, uncompressed लिखा हुआ। जो कुछ Opus encoder ने फेंका — ऊँची frequency, stereo detail — वो फेंका ही रहता है।"
+   ],
+   [
+    "File अचानक विशाल क्यों हो गई?",
+    "Opus बोलने को कुछ kilobyte प्रति second तक सिकोड़ सकता है; WAV हर sample कच्चा रखता है। Minute भर का audio दसियों megabyte बन जाता है, जो सामान्य है और बढ़ी गुणवत्ता का संकेत नहीं।"
+   ],
+   [
+    "क्या यह mono रहेगा या stereo बन जाएगा?",
+    "जैसा record हुआ वैसा रहता है। Mono voice note mono WAV बनता है; channel बदलना सिर्फ़ उसी signal को दोहराएगा, इसलिए project को stereo चाहिए हो तो editor वो संभाल सकते हैं।"
+   ],
+   [
+    "Recording की तारीख़ और भेजने वाले की जानकारी का क्या?",
+    "वो जानकारी messaging app में रहती है, audio file के अंदर भरोसे से नहीं, और WAV में उसे रखने की कोई standard जगह नहीं। Recording सबूत या archive item हो तो उसे अलग से नोट कर लें।"
+   ]
+  ],
+  "tools": [
+   [
+    "wav-to-opus",
+    "WAV to OPUS"
+   ],
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ],
+   [
+    "m4a-to-wav",
+    "M4A to WAV"
+   ]
+  ]
+ },
+ "ogg-to-m4a": {
+  "intro": [
+   "OGG file — आमतौर पर website, game, recorder और open-source tool से Vorbis audio — browser और Linux पर ख़ुशी से चलती हैं, फिर ऐसे iPhone, car stereo या music app से मिलती हैं जिन्होंने उनका नाम तक नहीं सुना। M4A वो container है जिसकी वो device उम्मीद करते हैं, सही tag और artwork के साथ AAC audio लिए हुए।",
+   "OGG को M4A में बदलना संगतता का बचाव है: audio जो आपके पास पहले से है, वहाँ चलने योग्य बनाना जहाँ आप सचमुच सुनते हैं। Re-encode आपके browser में होता है, इसलिए recording और music convert होने के लिए किसी तीसरी site पर upload नहीं होते।"
+  ],
+  "uses": [
+   "OGG recording और music को phone और car system पर चलाना।",
+   "OGG audio को M4A और AAC के इर्द-गिर्द बनी music library में जोड़ना।",
+   "ऐसे लोगों से audio साझा करना जिनके device OGG file ठुकराते हैं।",
+   "Voice recording को ऐसे app के लिए तैयार करना जो सिर्फ़ M4A upload लेते हैं।"
+  ],
+  "watch": "यह lossy-से-lossy है: Vorbis ने एक बार detail फेंकी, और AAC encoding थोड़ी और फेंकती है, इसलिए उदार bitrate इस्तेमाल करें और OGG मूल रखें। Tag आमतौर पर स्थानांतरित हो जाते हैं, लेकिन OGG file में कभी ऐसे असामान्य field होते हैं जिनका M4A में कोई समकक्ष नहीं, इसलिए convert करने के बाद title, artist और artwork जाँच लें।",
+  "faqs": [
+   [
+    "क्या गुणवत्ता गिरेगी?",
+    "सिद्धांत में थोड़ी — यह दूसरी lossy पीढ़ी है। स्वस्थ bitrate पर फ़र्क़ सुनना मुश्किल है, लेकिन OGG को आपकी master प्रति रहना चाहिए।"
+   ],
+   [
+    "सिर्फ़ .ogg का नाम .m4a क्यों न बदल दूँ?",
+    "अंदर का audio Vorbis है, AAC नहीं, और player असली data पढ़ते हैं, नाम नहीं। M4A के काम करने के लिए audio को decode करके AAC में re-encode करना पड़ता है।"
+   ],
+   [
+    "क्या मेरे tag बचते हैं?",
+    "Title, artist और album जैसे आम field आमतौर पर साथ जाते हैं। Custom OGG comment field का M4A समकक्ष न हो, ऐसा हो सकता है, इसलिए बाद में अपनी library में कुछ असामान्य हो तो जाँच लें।"
+   ],
+   [
+    "किन device को OGG के ऊपर M4A चाहिए?",
+    "Phone, tablet, कई car system और मुख्यधारा के music app AAC और M4A के इर्द-गिर्द बने हैं। Browser और open-source player इसके उल्टे हैं, OGG सीधे ख़ुशी से चलाते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "m4a-to-ogg",
+    "M4A to OGG"
+   ],
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ],
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ]
+  ]
+ },
+ "mp4-to-m4a": {
+  "intro": [
+   "MP4 सार्वभौमिक video container है, और ज़्यादातर MP4 के अंदर audio track पहले से AAC होता है — वही codec जो M4A ले जाता है। जब आपको सचमुच आवाज़ चाहिए — lecture, video से गाना, interview — तो video track मृत भार है जो file को ज़रूरत से कई गुना बड़ा बनाता है।",
+   "MP4 को M4A में बदलना उस audio को सही audio file में निकालता है जिसे आपका phone, music app या podcast player ठीक से संभालता है, seeking और tag के साथ। जहाँ AAC track को re-encode करने के बजाय copy किया जा सके, वहाँ गुणवत्ता अछूती रहती है, और निकालना आपके browser में होता है, video upload हुए बिना।"
+  ],
+  "uses": [
+   "Lecture, talk और interview का audio चलते-फिरते सुनने के लिए बचाना।",
+   "Music video को phone library के लिए track बनाना।",
+   "Video file से podcast या speech recording निकालना।",
+   "जिस video को आप सिर्फ़ सुनते हैं उसे छोटी audio file में सिकोड़ना।"
+  ],
+  "watch": "MP4 का audio AAC हो तो निकालना lossless हो सकता है; वो कुछ और हो तो उसे re-encode करना पड़ेगा और थोड़ा नुक़सान होगा। किसी भी हाल में नई file में तस्वीर हमेशा के लिए जाती है, और chapter marker या subtitle शायद ही बचते हैं। Video फिर चाहिए होने की कोई भी संभावना हो तो MP4 रखें।",
+  "faqs": [
+   [
+    "Audio निकालने में गुणवत्ता जाती है?",
+    "आमतौर पर नहीं: ज़्यादातर MP4 में पहले से AAC होता है, इसलिए track बिना बदले M4A में copy हो सकता है। सिर्फ़ ग़ैर-AAC audio को re-encoding चाहिए, छोटे गुणवत्ता मूल्य पर।"
+   ],
+   [
+    "M4A कितना छोटा होता है?",
+    "नाटकीय रूप से — video file size पर हावी होता है, इसलिए घंटा भर का video कुछ दसियों megabyte का audio बन सकता है। जब आप सिर्फ़ सुनते हैं तो यही बात है।"
+   ],
+   [
+    "क्या M4A से video वापस मिल सकता है?",
+    "नहीं। M4A में सिर्फ़ audio है; तस्वीर उसके अंदर छिपी नहीं है। Video बाद में मायने रख सकता हो तो मूल MP4 रखें।"
+   ],
+   [
+    "MP4 में audio track न हो तो?",
+    "तब निकालने को कुछ नहीं, और परिणाम ख़ामोशी या error होगा। ख़ामोश screen recording आम दोषी हैं — पहले जाँचें कि video में आवाज़ है भी।"
+   ]
+  ],
+  "tools": [
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "mp4-to-wav",
+    "MP4 to WAV"
+   ],
+   [
+    "mov-to-m4a",
+    "MOV to M4A"
+   ],
+   [
+    "mp3-to-m4a",
+    "MP3 to M4A"
+   ]
+  ]
+ },
+ "mov-to-png": {
+  "intro": [
+   "MOV वो container है जो iPhone और Mac screen recording बनाते हैं, ऐसा video लिए हुए जिसे Windows और Android अक्सर खोलने से इनकार करते हैं। PNG lossless still image है — हर pixel सटीक, transparency support के साथ — और वो format जो तब चाहिए जब एक frame को document, thumbnail या सबूत के लिए तस्वीर बनना हो।",
+   "MOV को PNG में बदलना frame को साफ़ image के रूप में पकड़ता है: tutorial के लिए screen recording का पल, report के लिए phone video की still, screen पर क्या था इसका सबूत। Frame आपके browser में निकाला जाता है, इसलिए video खुद कभी upload नहीं होता।"
+  ],
+  "uses": [
+   "iPhone video से document या presentation के लिए still पकड़ना।",
+   "Mac screen recording से screenshot-गुणवत्ता frame लेना।",
+   "Video के लिए thumbnail या poster image बनाना।",
+   "Error, message या पल के सबूत के रूप में frame बचाना।"
+  ],
+  "watch": "आपको एक frame मिलता है, video के resolution पर — 1080p video 1920 गुणा 1080 image देता है, और कोई conversion वो detail नहीं गढ़ सकता जो camera ने record नहीं की। Motion blur और video compression की कलाकृतियाँ उस frame में पकी होती हैं, इसलिए रुका हुआ, तेज़ पल हरकत के बीच के frame से कहीं बेहतर PNG बनाता है। PNG file बड़ी भी होती हैं; photograph के लिए JPG छोटा है।",
+  "faqs": [
+   [
+    "कौन-सा frame PNG बनता है?",
+    "Video का प्रतिनिधि frame — आमतौर पर शुरुआत या कोई साफ़ पल। सटीक क्षण के लिए, पहले MOV को उस पल तक trim करें, फिर convert करें, ताकि जो frame चाहिए वही पकड़ा जाए।"
+   ],
+   [
+    "Frame के लिए JPG के बजाय PNG क्यों?",
+    "PNG lossless है, इसलिए screen recording का text बिना compression फैलाव के तेज़ रहता है। Photograph जैसे frame के लिए जहाँ आकार ज़्यादा मायने रखता है, JPG कहीं छोटी file देता है।"
+   ],
+   [
+    "क्या image photo जितनी तेज़ होगी?",
+    "सिर्फ़ उतनी तेज़ जितना video frame, जो compressed है और संभवतः motion-blurred। Documentation के लिए यह शानदार है, लेकिन उसी पल ली गई still photograph से मेल नहीं खाएगा।"
+   ],
+   [
+    "क्या यहाँ MOV की आवाज़ मायने रखती है?",
+    "नहीं — PNG still image है जिसमें audio नहीं। आवाज़ भी चाहिए तो उसे अलग से M4A या MP3 में निकाल लें।"
+   ]
+  ],
+  "tools": [
+   [
+    "mov-to-jpg",
+    "MOV to JPG"
+   ],
+   [
+    "mov-to-mp4",
+    "MOV to MP4"
+   ],
+   [
+    "mp4-to-png",
+    "MP4 to PNG"
+   ],
+   [
+    "mov-to-gif",
+    "MOV to GIF"
+   ]
+  ]
+ },
+ "m4v-to-gif": {
+  "intro": [
+   "M4V Apple की MP4 video की किस्म है, iTunes download और Apple device से — Apple screen पर ठीक, बाक़ी जगह अटपटी। GIF वो प्राचीन looping animation है जो बिल्कुल हर जगह inline चलती है: chat, document, web page और issue tracker, बिना play button और बिना आवाज़ के।",
+   "M4V को GIF में बदलना छोटे clip को ऐसी चीज़ बनाता है जिसे आप message या page में डाल सकें और वो बस हिलता रहे — reaction, product demo, bug का पुनरुत्पादन। Conversion आपके browser में चलता है, इसलिए animation बनाने के लिए video upload नहीं होता।"
+  ],
+  "uses": [
+   "छोटा clip chat और document में साझा करना जहाँ video embed नहीं होगा।",
+   "Product feature या app interaction को looping animation के रूप में दिखाना।",
+   "Report या issue tracker में software bug प्रदर्शित करना।",
+   "Apple video file से reaction या highlight clip बनाना।"
+  ],
+  "watch": "GIF कठोर format है: प्रति frame सिर्फ़ 256 रंग, आवाज़ नहीं, और file जो लंबाई व resolution के साथ तेज़ी से फूलती हैं। दस second का HD clip विशाल, banded GIF बन जाता है, इसलिए clip छोटे, छोटे आकार के और साधारण रखें। Copy-protected M4V download convert भी नहीं हो सकते — file बंद है तो यह protection है जो इरादे के अनुसार काम कर रही है।",
+  "faqs": [
+   [
+    "Clip कितना लंबा होना चाहिए?",
+    "कुछ second। GIF file size अवधि और आयाम के साथ क्रूरता से बढ़ता है, इसलिए छोटे, छोटे आकार के clip smoothly loop होते और तेज़ लोड होते हैं, जबकि लंबे बेकार हो जाते हैं।"
+   ],
+   [
+    "रंग banded क्यों दिखते हैं?",
+    "GIF प्रति frame सिर्फ़ 256 रंग देता है, इसलिए त्वचा, आसमान और छाया के gradient दिखने वाले band में टूट जाते हैं। सपाट graphics और screen recording photograph जैसे video से कहीं बेहतर बचते हैं।"
+   ],
+   [
+    "आवाज़ का क्या होता है?",
+    "GIF में audio बिल्कुल नहीं — animation बनावट से ख़ामोश है। आवाज़ मायने रखती हो तो video खुद साझा करें या audio अलग से निकालें।"
+   ],
+   [
+    "मेरा M4V convert नहीं होगा — क्यों?",
+    "Store से ख़रीदी M4V file में copy protection हो सकती है जो conversion रोकती है, और उसे यहाँ bypass नहीं किया जा सकता। आपके अपने device की असुरक्षित M4V आम MP4 video की तरह convert होती है।"
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-mp4",
+    "M4V to MP4"
+   ],
+   [
+    "mp4-to-gif",
+    "MP4 to GIF"
+   ],
+   [
+    "mov-to-gif",
+    "MOV to GIF"
+   ],
+   [
+    "webm-to-gif",
+    "WEBM to GIF"
+   ]
+  ]
+ },
+ "webm-to-wav": {
+  "intro": [
+   "WebM open web video format है — screen recording, browser capture और streamed clip, आमतौर पर अंदर Opus या Vorbis audio के साथ। WAV कच्चा uncompressed audio है जिसे हर editor और transcription tool खोलता है। जब तस्वीर मायने नहीं रखती और आवाज़ रखती है, तो video track सिर्फ़ बोझ है।",
+   "WebM को WAV में बदलना audio उस रूप में निकालता है जो कामकाजी tool चाहते हैं: browser में record interview, webinar, lecture capture जिसे transcribe या साफ़ करना है। निकालना आपके browser में ही होता है — उपयुक्त भी, क्योंकि recording शायद वहीं शुरू हुई थी।"
+  ],
+  "uses": [
+   "WebM video से browser-record interview और meeting transcribe करना।",
+   "Webinar या lecture capture का audio WAV-आधारित editor में edit करना।",
+   "WebM recording की आवाज़ को सार्वभौमिक format में archive करना।",
+   "WebM audio को ऐसे विश्लेषण tool में डालना जिन्हें कच्चे sample चाहिए।"
+  ],
+  "watch": "WAV बड़ा होगा और बिल्कुल WebM के compressed audio जितना अच्छा — decoding वो बहाल नहीं कर सकती जो Opus या Vorbis ने फेंका, और browser recording शुरू से ही अक्सर mono और मामूली गुणवत्ता की होती हैं। नई file में आप तस्वीर भी छोड़ देते हैं, इसलिए visual फिर चाहिए हो सकें तो WebM रखें।",
+  "faqs": [
+   [
+    "क्या WAV audio गुणवत्ता सुधारता है?",
+    "नहीं। यह decode किए audio को वफ़ादारी से लिखता है, लेकिन छत WebM के compressed track ने तय की थी। आपको संगतता मिलती है, fidelity नहीं।"
+   ],
+   [
+    "MP3 या M4A में क्यों न निकालूँ?",
+    "वो सुनने और साझा करने के लिए बेहतर हैं — कहीं छोटे। WAV editing, transcription और archiving के लिए है, जहाँ tool कच्चा audio चाहते हैं और आकार गौण है।"
+   ],
+   [
+    "WebM में audio न हो तो?",
+    "ख़ामोश screen capture होते हैं, और तब निकालने को कुछ नहीं। पहले file चलाकर पुष्टि करें कि उसमें सचमुच वो आवाज़ है जिसकी आप उम्मीद करते हैं।"
+   ],
+   [
+    "क्या stereo stereo रहेगा?",
+    "हाँ, channel जैसे record हुए वैसे बचते हैं। कई browser recording mono आवाज़ होती हैं, इसलिए mono WAV ईमानदार परिणाम है, conversion की ख़ामी नहीं।"
+   ]
+  ],
+  "tools": [
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "webm-to-mp4",
+    "WEBM to MP4"
+   ],
+   [
+    "mp4-to-wav",
+    "MP4 to WAV"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ]
+  ]
+ },
+ "obj-to-stl": {
+  "intro": [
+   "OBJ 1980 के दशक के अंत का अनुभवी plain-text 3D format है: vertex और face जिन्हें कोई भी पढ़ सके, साथ वाली MTL file में material, साथ में texture। STL 3D printing की कुंद भाषा है — सतह जो सिर्फ़ triangle के रूप में वर्णित है, बिना रंग, बिना texture और, प्रसिद्ध रूप से, बिना इकाई के।",
+   "OBJ को STL में तब बदला जाता है जब rendering के लिए मिला या बना model भौतिक वस्तु बनना हो: slicer और print service STL चाहते हैं, और उन्हें सतह की परवाह है, material की नहीं। Mesh आपके browser में convert होता है, इसलिए आपकी model file upload नहीं होती।"
+  ],
+  "uses": [
+   "Download किए OBJ model को 3D printer या print service के लिए तैयार करना।",
+   "Scan या sculpt किए model को slicing software में भेजना।",
+   "Game या render asset को छपने योग्य रूप में बदलना।",
+   "Model ऐसे workshop से साझा करना जो STL file से काम करता है।"
+  ],
+  "watch": "Geometry के अलावा सब कुछ फेंक दिया जाता है: रंग, texture, material और smooth shading group ग़ायब हो जाते हैं, और घुमावदार face triangulate हो जाते हैं। ख़तरनाक हिस्सा इकाई है — STL यह नहीं कहता कि number millimetre हैं या inch, इसलिए model 25 गुना बड़ा या छोटा छप सकता है। छापने से पहले अपने slicer में आयाम जाँचें, और सुनिश्चित करें कि mesh watertight है।",
+  "faqs": [
+   [
+    "रंग और texture का क्या होता है?",
+    "वो छोड़ दिए जाते हैं। STL सिर्फ़ आकार वर्णित करता है, जो उस single-material print के लिए ठीक है जिसे आप रंगेंगे, लेकिन बहुरंगी model को ऐसा format चाहिए जो रंग जानकारी ले जाए।"
+   ],
+   [
+    "मेरा model ग़लत आकार पर क्यों छपा?",
+    "STL number बिना इकाई रखता है। OBJ metre या inch में model हुआ था और slicer millimetre मानता है तो scale बेतहाशा ग़लत हो जाता है — छापने से पहले हमेशा कुल आयाम जाँचें।"
+   ],
+   [
+    "क्या घुमाव smooth रहेंगे?",
+    "घुमावदार सतह कई छोटे triangle बन जाती हैं। विस्तृत OBJ बारीकी से triangulate होकर smoothly छपता है; मोटा वाला facet दिखाता है जिन्हें कोई conversion चिकना नहीं कर सकता।"
+   ],
+   [
+    "क्या MTL file मायने रखती है?",
+    "STL के लिए नहीं। Material साथ वाली MTL file में रहते हैं, और STL material को अनदेखा करता है, इसलिए सिर्फ़ OBJ geometry इस्तेमाल होती है।"
+   ]
+  ],
+  "tools": [
+   [
+    "stl-to-obj",
+    "STL to OBJ"
+   ],
+   [
+    "obj-to-glb",
+    "OBJ to GLB"
+   ],
+   [
+    "glb-to-stl",
+    "GLB to STL"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ]
+  ]
+ },
+ "stl-to-obj": {
+  "intro": [
+   "STL 3D printing format है: बिना रंग, texture, इकाई या structure का नंगा triangle ढेर, printer को यह बताने के लिए बना कि सतह कहाँ है। OBJ पुराना, दोस्ताना mesh format है जिसे 3D modelling, rendering और game tool सब पढ़ते हैं, material और texture coordinate की जगह के साथ जब आप उन्हें जोड़ें।",
+   "STL को OBJ में बदलना printing से वापस editing की ओर का कदम है: printer के लिए download model जिसे अब आप बदलना, render करना, दूसरी वस्तुओं से जोड़ना या scene में import करना चाहते हैं। Conversion आपके browser में चलता है, इसलिए model आपकी machine पर रहता है।"
+  ],
+  "uses": [
+   "छपने योग्य STL को editing के लिए modelling software में import करना।",
+   "Print model को 3D scene में दूसरी वस्तुओं से जोड़ना।",
+   "उस product या part को render करना जो सिर्फ़ STL file के रूप में है।",
+   "STL को ऐसे tool के लिए तैयार करना जो OBJ लेते हैं लेकिन STL नहीं।"
+  ],
+  "watch": "Conversion वो नहीं गढ़ सकता जो STL ने कभी रखा ही नहीं: वापस पाने के लिए रंग, texture या UV coordinate नहीं हैं, और triangle ढेर में दोहरे vertex हो सकते हैं जिन्हें editing tool तब तक नापसंद करते हैं जब तक weld न हों। इकाई भी अनुपस्थित है, इसलिए OBJ वही scale विरासत में पाता है जो number इंगित करते हैं — model के इर्द-गिर्द design करने से पहले import के बाद असली दुनिया के आयाम जाँच लें।",
+  "faqs": [
+   [
+    "क्या OBJ में रंग या texture होंगे?",
+    "नहीं। STL ने उन्हें कभी रखा ही नहीं, इसलिए OBJ सादी geometry है। आप अपने modelling tool में material दे और UV बना सकते हैं, लेकिन वो नया काम है, वापस पाया data नहीं।"
+   ],
+   [
+    "Edit करते समय mesh faceted क्यों दिखता है?",
+    "STL triangle कोई smoothing जानकारी नहीं ले जाते, इसलिए editor हर face को सपाट shade कर सकते हैं। Smooth shading लगाना या दोहरे vertex मिलाना आमतौर पर साफ़ सतह बहाल कर देता है।"
+   ],
+   [
+    "क्या scale बचता है?",
+    "Number बिल्कुल वैसे बचते हैं, लेकिन कोई format conversion यह नहीं जान सकता कि उनका मतलब millimetre था या inch। Import करने के बाद कोई जाना-पहचाना आयाम जाँच लें।"
+   ],
+   [
+    "क्या बाद में OBJ छाप सकता हूँ?",
+    "हाँ — छापने के लिए तैयार हों तो STL में वापस बदल लें। Round trip geometry रखता है, हालाँकि OBJ में जोड़े material फिर छोड़ दिए जाएँगे।"
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "stl-to-ply",
+    "STL to PLY"
+   ]
+  ]
+ },
+ "glb-to-stl": {
+  "intro": [
+   "GLB glTF का single-file रूप है, web 3D और augmented reality का format: geometry, material, texture और animation एक साथ बँधे हुए ताकि browser या phone में तेज़ लोड हों। STL उल्टा दर्शन है — सिर्फ़ triangle, रंग नहीं, animation नहीं, इकाई नहीं — क्योंकि 3D printer बस इतना ही माँगता है।",
+   "GLB को STL में बदलना screen के लिए बने model को भौतिक बनाता है: product visual, character, scan की वस्तु जिसे अब आप अपनी मेज़ पर चाहते हैं। Mesh निकाला और convert आपके browser में होता है, model कहीं upload हुए बिना।"
+  ],
+  "uses": [
+   "Web या AR देखने के लिए दिए model को छापना।",
+   "Product GLB को भौतिक prototype या display वस्तु बनाना।",
+   "AR asset को ऐसे print service में भेजना जो STL से काम करता है।",
+   "Scene file से छपने योग्य geometry निकालना।"
+  ],
+  "watch": "लगभग सब कुछ जो GLB को समृद्ध बनाता था फेंक दिया जाता है: texture, रंग, material, animation और scene structure सब जाते हैं, एक triangle सतह बचती है। Pose अपनी विश्राम स्थिति पर जम जाते हैं, पतली दीवार और तैरते हिस्से जो screen पर ठीक लगते थे शायद न छपें, और STL की अनुपस्थित इकाई scale को आपकी ज़िम्मेदारी बनाती है। Filament लगाने से पहले slicer में mesh को छेद और आकार के लिए देखें।",
+  "faqs": [
+   [
+    "Animation और pose का क्या होता है?",
+    "Animation छोड़ दिया जाता है और model उसकी स्थिर pose में लिया जाता है। Animation का कोई ख़ास frame छापना हो तो पहले 3D tool में pose करें, फिर convert करें।"
+   ],
+   [
+    "क्या रंग छपेंगे?",
+    "STL से नहीं — वो रंग जानकारी नहीं ले जाता। बहुरंगी print को ऐसा format और printer चाहिए जो रंग support करे, या छापने के बाद रंगना होगा।"
+   ],
+   [
+    "GLB ठीक लगने पर भी print क्यों fail हो सकता है?",
+    "Screen model में अक्सर काग़ज़-पतली सतह, अंदर की geometry और non-manifold किनारे होते हैं जो ख़ुशी से render होते हैं लेकिन slice नहीं हो सकते। आपके slicer या modelling tool में repair pass ज़रूरी हो सकता है।"
+   ],
+   [
+    "आकार सही कैसे करूँ?",
+    "GLB इकाई रिवाज से metre होती है जबकि slicer STL के लिए millimetre मानते हैं, इसलिए scale हज़ार गुना ग़लत हो सकता है। हमेशा slicer में model के आयाम जाँचें और जानबूझकर rescale करें।"
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ]
+  ]
+ },
+ "tar-to-zip": {
+  "intro": [
+   "TAR tape युग का Unix archiver है: यह file और folder को एक stream में बाँधता है, permission, ownership और directory structure वफ़ादारी से बचाता है, लेकिन कुछ compress नहीं करता। ZIP वो गठरी है जिसे बाक़ी दुनिया सीधे खोलती है — Windows, Mac और phone सब उसे संभालते हैं, compression अंतर्निहित के साथ।",
+   "TAR को ZIP में बदलना Linux-शैली गठरी को उन लोगों या system तक भेजने के लिए है जो ZIP चाहते हैं: Windows पर साथी, upload form जो सिर्फ़ .zip लेता है, ग़ैर-Unix उपयोगकर्ताओं के लिए release। दोबारा बाँधना आपके browser में होता है, इसलिए archive की सामग्री convert होने के लिए upload नहीं होती।"
+  ],
+  "uses": [
+   "TAR गठरी को Windows या Mac उपयोगकर्ताओं तक भेजना जो ZIP चाहते हैं।",
+   "Upload शर्त पूरी करना जो सिर्फ़ ZIP archive लेती है।",
+   "Uncompressed TAR को compress करना ताकि वो छोटा सफ़र करे।",
+   "Project file ग़ैर-technical प्राप्तकर्ताओं से साझा करना।"
+  ],
+  "watch": "ZIP Unix permission और ownership उस तरह नहीं बचाता जैसे TAR बचाता है, इसलिए executable bit और विशेष file type खो या सपाट हो सकते हैं — document के लिए ठीक, उस software के लिए समस्या जो उन पर निर्भर है। Symbolic link भी follow हो सकते हैं या अलग ढंग से रखे जा सकते हैं। Archive काग़ज़ात के बजाय program हो तो TAR मिटाने से पहले ZIP की सामग्री परख लें।",
+  "faqs": [
+   [
+    "क्या file permission बचेंगे?",
+    "भरोसे से नहीं। ZIP DOS और Windows attribute के इर्द-गिर्द बना था, इसलिए Unix executable bit और ownership आमतौर पर खो जाते हैं। Document और photo के लिए इससे फ़र्क़ नहीं पड़ता; script और program के लिए पड़ सकता है।"
+   ],
+   [
+    "क्या ZIP छोटा निकलता है?",
+    "आमतौर पर हाँ, क्योंकि TAR खुद compress नहीं करता और ZIP करता है। Text और code का TAR बहुत सिकुड़ता है; पहले से compressed media से भरा मुश्किल से बदलता है।"
+   ],
+   [
+    "Symbolic link का क्या होता है?",
+    "वो उन file के रूप में रखे जा सकते हैं जिनकी ओर इशारा करते हैं, या link के रूप में बिल्कुल नहीं बचते, tool पर निर्भर है। जहाँ link मायने रखते हों वहाँ ZIP पर निर्भर होने से पहले जाँच लें।"
+   ],
+   [
+    "क्या TAR में वापस बदल सकता हूँ?",
+    "हाँ, लेकिन ZIP की ओर जाते समय खोए permission और ownership वापस नहीं मिल सकते। वो विवरण archive के मूल्य का हिस्सा हों तो मूल TAR रखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ],
+   [
+    "tar-to-tgz",
+    "TAR to TGZ"
+   ],
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "zip-to-tgz",
+    "ZIP to TGZ"
+   ]
+  ]
+ },
+ "zip-to-tgz": {
+  "intro": [
+   "ZIP सार्वभौमिक गठरी है: compressed, हर जगह खुलने योग्य, लोगों के बीच folder भेजने का default। TGZ — gzip से compress किया TAR archive, .tar.gz भी लिखा जाता है — Unix दुनिया का standard package है, permission और structure बचाता है, और वो जो Linux server, source release और deployment tool चाहते हैं।",
+   "ZIP को TGZ में बदलना file को Linux वातावरण में उसकी अपनी packaging में पहुँचाने के लिए है: release tarball, server tool पर upload, पारंपरिक तरीक़े से बाँटा source code। Conversion आपके browser में चलता है, इसलिए archive upload हुए बिना दोबारा बँधता है।"
+  ],
+  "uses": [
+   "File को Linux server या deployment tool के लिए tarball के रूप में बाँधना।",
+   "Source code पारंपरिक .tar.gz रूप में बाँटना।",
+   "System शर्त पूरी करना जो TGZ लेती है लेकिन ZIP नहीं।",
+   "Unix-आधारित workflow में archive मानकीकृत करना।"
+  ],
+  "watch": "Permission ही पेच है: Windows पर बनी ZIP file में कोई सार्थक Unix permission bit न हों, ऐसा हो सकता है, इसलिए TGZ default विरासत में पाता है — script ग़ैर-executable आ सकती हैं और extraction के बाद chmod चाहिए हो सकता है। Windows के backslash या drive-letter path वाले filename Linux पर अजीब folder भी बना सकते हैं। उसे कहीं महत्त्वपूर्ण deploy करने से पहले archive सामग्री एक बार सूचीबद्ध कर लें।",
+  "faqs": [
+   [
+    "क्या TGZ tar.gz ही है?",
+    "हाँ, बिल्कुल। TGZ gzipped TAR archive का छोटा extension मात्र है; सामग्री और tool बिल्कुल वही हैं, और Linux दोनों नामों को एक जैसा मानता है।"
+   ],
+   [
+    "क्या TGZ ZIP से छोटा होगा?",
+    "लगभग उतना ही। दोनों मिलते-जुलते algorithm से compress करते हैं, इसलिए किसी भी दिशा में नाटकीय बचत के बजाय तुलनीय आकार की उम्मीद करें।"
+   ],
+   [
+    "क्या executable permission लग जाते हैं?",
+    "सिर्फ़ उतने अच्छे जितने ZIP ने दर्ज किए। Unix पर बने archive आमतौर पर permission bit ले जाते हैं; Windows-बनी ZIP अक्सर नहीं ले जातीं, इसलिए extraction के बाद script को उनका executable bit बहाल करना पड़ सकता है।"
+   ],
+   [
+    "Linux tool TGZ क्यों पसंद करते हैं?",
+    "क्योंकि TAR Unix permission, ownership, link और structure बचाता है, और gzip सार्वभौमिक रूप से उपलब्ध है। यही वो packaging है जिसे पूरे ecosystem का tooling मानकर चलता है।"
+   ]
+  ],
+  "tools": [
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ],
+   [
+    "tar-to-tgz",
+    "TAR to TGZ"
+   ],
+   [
+    "gz-to-tgz",
+    "GZ to TGZ"
+   ]
+  ]
+ },
+ "gz-to-tar": {
+  "intro": [
+   "Gzip एक file compress करता है — यह बाँधता नहीं। इसीलिए यह लगभग हमेशा TAR archive के इर्द-गिर्द .tar.gz के रूप में लिपटा दिखता है: TAR कई file उनके permission के साथ इकट्ठा करता है, gzip परिणाम को सिकोड़ता है। अकेला .gz एक compressed document, log या data file हो सकता है, या वो tarball जिसका नाम .tar खो बैठा।",
+   "GZ को TAR में बदलना compression खोलकर आपको सादा archive देता है: तब उपयोगी जब tool uncompressed TAR चाहे, जब आपको गठरी देखनी या उसमें जोड़ना हो, या जब system TAR लेता हो लेकिन gzip नहीं। Decompression आपके browser में होती है, archive upload हुए बिना।"
+  ],
+  "uses": [
+   ".tar.gz को ऐसे tool के लिए सादे TAR में खोलना जो वही माँगता है।",
+   "Archive को दोबारा compress करने से पहले देखना या बदलना।",
+   "Uncompressed archive ऐसे system में डालना जिसमें gzip support नहीं।",
+   "ग़लत नाम या दोहरी लिपटी file के अंदर का TAR वापस पाना।"
+  ],
+  "watch": ".gz में TAR हो तो आपको वो archive बिल्कुल वैसा वापस मिलता है। उसमें एक आम file हो तो उसे TAR के रूप में बाँधना बस उस एक file को गठरी बनाता है — वैध, लेकिन शायद वो नहीं जो आपका मतलब था, इसलिए अंदर क्या है जाँच लें। TAR .gz से बहुत बड़ा भी होगा, क्योंकि compression हट गया है; यह अपेक्षित है, ख़ामी नहीं।",
+  "faqs": [
+   [
+    "क्या मेरा .gz सचमुच tarball है?",
+    "बहुत संभव है, अगर वो Linux software वितरण से आया है — ज़्यादातर .tar.gz होते हैं जिनका नाम छोटा कर दिया गया। Convert करने से TAR सामने आता है; उसकी सामग्री सूचीबद्ध करना पुष्टि करता है कि आपके पास क्या है।"
+   ],
+   [
+    "TAR इतना बड़ा क्यों है?",
+    "क्योंकि gzip compression हट गया है। Text-भारी archive कई गुना फैल जाते हैं; uncompressed, सीधे पठनीय गठरी के लिए यही सामान्य सौदा है।"
+   ],
+   [
+    "क्या बाद में TAR में file जोड़ सकता हूँ?",
+    "हाँ — उसे खोलने की एक वजह यही है। TAR append support करता है, जबकि gzipped archive को पहले decompress करना पड़ता है, और यह conversion बिल्कुल वही करता है।"
+   ],
+   [
+    ".gz में archive नहीं, एक document हो तो?",
+    "तब TAR में वो एक file होगी। यह हानिरहित है लेकिन बेकार; सिर्फ़ decompress करना सीधा रास्ता होता।"
+   ]
+  ],
+  "tools": [
+   [
+    "tar-to-gz",
+    "TAR to GZ"
+   ],
+   [
+    "gz-to-tgz",
+    "GZ to TGZ"
+   ],
+   [
+    "tgz-to-tar",
+    "TGZ to TAR"
+   ],
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ]
+  ]
+ }
+}

@@ -1978,7 +1978,7 @@
       attempted: S.att, correct: S.cor, accuracy: S.acc, auto_submit: auto ? 1 : 0 });
     track('result_view', { score: Math.round(S.score * 100) / 100 });
     h += shareRowHtml('Apna result share karo:',
-      'Maine ' + DATA.title + ' me ' + (Math.round(S.score * 100) / 100) + '/' + QUESTIONS.length + ' score kiya! Tum bhi ye free mock test do:');
+      'Maine ' + DATA.title + ' me ' + (Math.round(S.score * 100) / 100) + '/' + QUESTIONS.length + ' score kiya! Tum kitne laoge? Wahi free mock test do aur apna score batao:');
     h += '<div class="mt-btnrow"><button class="btn primary" onclick="location.reload()">Dobara Test Do</button>' +
       '<a class="btn" href="/mock-tests/">Saare Mock Tests</a></div></div>';
     // Tool strip (Master Fix Plan, 6 Dec 2026): result screen only —
@@ -2006,7 +2006,7 @@
     res.innerHTML = h;
     res.hidden = false;
     bindWebShare($('mt-share-res'),
-      'Maine ' + DATA.title + ' me ' + (Math.round(S.score * 100) / 100) + '/' + QUESTIONS.length + ' score kiya! Tum bhi ye free mock test do:');
+      'Maine ' + DATA.title + ' me ' + (Math.round(S.score * 100) / 100) + '/' + QUESTIONS.length + ' score kiya! Tum kitne laoge? Wahi free mock test do aur apna score batao:');
     function draw(f) {
       var r = '';
       QUESTIONS.forEach(function (q, i) {
@@ -2032,7 +2032,7 @@
   }
   $('mt-start').onclick = startTest;
   bindWebShare($('mt-share-web'),
-    'Free online mock test — ' + DATA.title + ': timer, instant result aur topic-wise feedback ke saath. Tum bhi do!');
+    'Main ye free mock test de raha hoon — ' + DATA.title + '. Tum kitne score laoge? Challenge accept karo!');
   window.addEventListener('beforeunload', function () { dropOff('unload'); });
   window.addEventListener('pagehide', function (e) {
     /* persisted = page bfcache me gaya, user back aakar test poora kar

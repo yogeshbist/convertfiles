@@ -1733,6 +1733,49 @@ def _search_text(e):
     return esc(_dedupe_words(' '.join(parts).lower()))
 
 
+def share_btns(text, url, lang, small=False):
+    """WhatsApp + Telegram share buttons (Yogesh, 21 Dec 2026): user jis
+    exam/mock test ko share kare, wahi page seedha khule — site ka naam
+    alag se batane ki zaroorat na pade. text me URL mat jodo; WhatsApp
+    text ke aakhir me url lagta hai, Telegram url alag parameter me."""
+    hi = lang == 'hi'
+    cls = 'btn sm' if small else 'btn'
+    wa = 'https://wa.me/?text=' + _urlquote(text + '\n' + url)
+    tg = ('https://t.me/share/url?url=' + _urlquote(url) +
+          '&text=' + _urlquote(text))
+    if small:
+        return ('<a class="%s wa-share share-ico" href="%s" target="_blank" '
+                'rel="noopener" aria-label="%s" title="%s">💬</a>'
+                '<a class="%s tg-share share-ico" href="%s" target="_blank" '
+                'rel="noopener" aria-label="%s" title="%s">📢</a>' % (
+                    cls, wa,
+                    'WhatsApp par share karo' if hi else 'Share on WhatsApp',
+                    'WhatsApp par share karo' if hi else 'Share on WhatsApp',
+                    cls, tg,
+                    'Telegram par share karo' if hi else 'Share on Telegram',
+                    'Telegram par share karo' if hi else 'Share on Telegram'))
+    return ('<a class="%s wa-share" href="%s" target="_blank" rel="noopener">'
+            '💬 %s</a> <a class="%s tg-share" href="%s" target="_blank" '
+            'rel="noopener">📢 %s</a>' % (
+                cls, wa,
+                'WhatsApp par share karo' if hi else 'Share on WhatsApp',
+                cls, tg,
+                'Telegram par share karo' if hi else 'Share on Telegram'))
+
+
+def exam_share_text(e, lang, bit):
+    """Exam share text: naam + posts + last date/status + converter tool
+    ki baat, taaki dost ko form ke saath photo/sign resizer bhi mile."""
+    hi = lang == 'hi'
+    c = e[lang]
+    posts = '{:,}'.format(e['posts']) if e.get('posts') else ''
+    tool = ('Photo/Signature exact KB me resize bhi yahi free hai.'
+            if hi else
+            'Photo/Signature resize to exact KB is free here too.')
+    return '%s%s — %s\n%s' % (
+        c['name'], (' (%s posts)' % posts) if posts else '', bit, tool)
+
+
 def exam_card(e, lang, mini=False):
     c = e[lang]
     hi = lang == 'hi'
@@ -1759,14 +1802,22 @@ def exam_card(e, lang, mini=False):
     if gsl and gsl in GUIDE_BY_SLUG:
         gbtn = '<a class="btn" href="/%s">%s</a>' % ((('hi/guides/%s/' if hi else 'guides/%s/') % gsl), '\u0917\u093e\u0907\u0921' if hi else 'Guide')
     tag = '' if mini else '<p>%s</p>' % esc(c['tagline'])
+    # Card share icons (21 Dec 2026): bina page khole wahi exam share ho.
+    # Result-out exam par share nahi (Yogesh: result par share nahi).
+    sbtn = ''
+    if not mini and exam_stage(e) != 'result-out':
+        _bit = (('Last date: %s' % dstr(e['dates']['apply_end'], lang))
+                if exam_stage(e) == 'open' else status)
+        sbtn = share_btns(exam_share_text(e, lang, _bit),
+                          '%s/%s' % (DOMAIN, path), lang, small=True)
     return ('<article class="ecard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
             '<span class="status-chip %s">%s</span></div>'
             '<span class="cat">%s</span><h3><a href="/%s">%s</a></h3>%s'
             '<div class="ecard-grid">%s</div>'
-            '<div class="ecard-foot"><a class="btn primary" href="/%s">%s</a>%s</div></article>'
+            '<div class="ecard-foot"><a class="btn primary" href="/%s">%s</a>%s%s</div></article>'
             % (_search_text(e), esc(e['advt']), cls, esc(status), esc(e['board_hi' if hi else 'board_en']),
                path, esc(c['name']), tag, grid, path,
-               '\u092a\u0942\u0930\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u2192' if hi else 'Full details \u2192', gbtn))
+               '\u092a\u0942\u0930\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u2192' if hi else 'Full details \u2192', gbtn, sbtn))
 
 
 def result_card(e, lang):
@@ -2381,19 +2432,18 @@ def exam_detail(e, lang):
         _share_bit = 'Result ka intezaar hai' if hi else 'Result awaited'
     else:
         _share_bit = ('Last date: %s' % dstr(d['apply_end'], 'hi')) if hi else ('Last date: %s' % dstr(d['apply_end']))
-    _share_text = '%s%s — %s\n%s/%s' % (
-        c['name'], (' (%s posts)' % _posts_txt) if _posts_txt else '',
-        _share_bit, DOMAIN, path)
+    _share_text = exam_share_text(e, lang, _share_bit)
     # Language twin as a real <a> link, not only the hreflang <link> tag
     # (crawling audit 21 Dec 2026: Hindi exam pages sat at crawl depth 4-5
     # because nothing linked to them except the Hindi hub, itself reached
     # only through the JS language picker).
-    body.append('<p class="share-row"><a class="btn wa-share" href="https://wa.me/?text=%s" '
-                'target="_blank" rel="noopener">💬 %s</a> '
+    # WhatsApp + Telegram share (21 Dec 2026); result-out page par share
+    # nahi (Yogesh: result par share button nahi chahiye).
+    _share_btns = ('' if _stage == 'result-out' else
+                   share_btns(_share_text, '%s/%s' % (DOMAIN, path), lang) + ' ')
+    body.append('<p class="share-row">%s'
                 '<a class="btn" href="/%s" hreflang="%s" lang="%s">%s</a></p>' % (
-                    _urlquote(_share_text),
-                    'WhatsApp par share karo — doston ko bhejo' if hi else
-                    'Share on WhatsApp — send it to your friends',
+                    _share_btns,
                     exam_path(e, 'en' if hi else 'hi'),
                     'en' if hi else 'hi', 'en' if hi else 'hi',
                     'Read in English' if hi else 'हिंदी में पढ़ो'))
@@ -3297,14 +3347,16 @@ def _mock_test_card(m, lang):
             '<div class="ecell"><span>%s</span><b>%d min</b></div>'
             '<div class="ecell"><span>Negative</span><b>−%s</b></div>'
             '<div class="ecell"><span>%s</span><b>%s</b></div></div>'
-            '<p><a class="btn primary" href="/mock-tests/%s/">%s</a></p></article>' % (
+            '<p class="ecard-foot"><a class="btn primary" href="/mock-tests/%s/">%s</a>%s</p></article>' % (
         _srch,
         'MODEL · Sample Paper' if m.get('kind') == 'model' else 'PYQ · Previous Year Paper', 'TEST LIVE' if not hi else 'TEST LIVE',
         m['slug'], esc(m['title_' + lang]), esc(m['paper_' + lang]),
         'सवाल' if hi else 'Questions', nq,
         'समय' if hi else 'Time', m['minutes'], m['neg'],
         'फीस' if hi else 'Fee', 'Free',
-        m['slug'], 'Mock Test शुरू करो' if hi else 'Start Mock Test'))
+        m['slug'], 'Mock Test शुरू करो' if hi else 'Start Mock Test',
+        share_btns('Main ye free mock test de raha hoon — %s. Tum kitne score laoge? Challenge accept karo!' % m['title_' + lang],
+                   '%s/mock-tests/%s/' % (DOMAIN, m['slug']), lang, small=True)))
 
 
 def _mock_exam_card(e, lang):
@@ -3348,9 +3400,15 @@ def _mock_exam_card(e, lang):
             '<span class="status-chip %s">%s</span></div>'
             '<span class="cat">%s</span><h3><a href="%s">%s</a></h3>'
             '<div class="ecard-grid">%s</div>'
-            '<p>%s</p></article>' % (
+            '<p class="ecard-foot">%s%s</p></article>' % (
         _search_text(e), esc(e['advt']), 'open' if ready else 'closed', chip,
-        esc(e['board_' + lang]), link, esc(c['name']), cells, btn))
+        esc(e['board_' + lang]), link, esc(c['name']), cells, btn,
+        # Card share (21 Dec 2026): ready test ho to wahi mock test share
+        # ho (competition), warna exam page. Result-out par share nahi.
+        '' if stage == 'result-out' else share_btns(
+            ('Main ye free mock test de raha hoon — %s. Tum kitne score laoge? Challenge accept karo!' % c['name'])
+            if ready else exam_share_text(e, lang, when),
+            DOMAIN + link, lang, small=True)))
 
 
 _MOCK_FAQS = {
@@ -3529,9 +3587,9 @@ for _m in MOCKTESTS:
          '<button class="btn sm" id="mt-share-web" hidden>Share karo</button>'
          '<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=%s">WhatsApp</a>'
          '<a class="btn sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=%s&text=%s">Telegram</a></div>'
-         % (_urlquote('Free online mock test — %s: timer, instant result aur topic-wise feedback ke saath. Tum bhi do: %s/mock-tests/%s/' % (_m['title_en'], DOMAIN, _m['slug'])),
+         % (_urlquote('Main ye free mock test de raha hoon — %s. Timer, instant result aur topic-wise feedback ke saath. Tum kitne score laoge? Challenge accept karo: %s/mock-tests/%s/' % (_m['title_en'], DOMAIN, _m['slug'])),
             _urlquote('%s/mock-tests/%s/' % (DOMAIN, _m['slug'])),
-            _urlquote('Free online mock test — %s: timer, instant result aur topic-wise feedback ke saath. Tum bhi do!' % _m['title_en']))) +
+            _urlquote('Main ye free mock test de raha hoon — %s. Tum kitne score laoge? Challenge accept karo!' % _m['title_en']))) +
         '</div></section>')
     _tb.append(
         '<section id="mt-screen-test" hidden><div class="mt-topbar"><div class="mt-topbar-in">'

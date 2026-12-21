@@ -9196,5 +9196,136 @@
    ]
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 200 questions were written by ConvertFiles on the <b>official pattern</b> (KEA notification ED/KEA/31/NE.VI/2026(KK) dated 17 November 2026, clauses 8-12: Paper-1 General Knowledge 100 questions/100 marks/2 hours + Paper-2 Specific Paper 100 questions/100 marks/2 hours, offline OMR, −0.25 mark per wrong answer and also for a question left wholly unshaded, minimum 35% in the competitive examination to qualify; Paper-1 syllabus topics and the separate Sericulture syllabus published by KEA on 18 November 2026). These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> Paper-2 here is for the <b>Sericulture Inspector</b> post (34 of 38 posts) — Marketing Overseer candidates have a different Paper-2 syllabus (Agricultural Marketing); Paper-1 is common to both. The <b>compulsory Kannada Language Test</b> (150 marks, minimum 50 to qualify, for non-exempt candidates) is separate and is <b>not</b> part of this practice test. In the real exam the two papers are taken in separate sittings; this practice test gives both together. The subject-wise split inside each paper is our model's own. Questions are in English. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "kea-sericulture-model-2",
+  "exam_slug": "kea-sericulture-inspector-marketing-overseer-kk-2026",
+  "kind": "model",
+  "title_en": "KEA Sericulture Inspector & Marketing Overseer (KK) — Model Paper 2 (Sample Test)",
+  "title_hi": "KEA Sericulture Inspector & Marketing Overseer (KK) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "KEA Sericulture Inspector (KK)",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Paper-1: General Knowledge 100 · Paper-2: Specific Paper (Sericulture) 100 · 200 questions · 200 marks · 240 minutes (2 hours per paper) · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Paper-1: General Knowledge 100 सवाल · Paper-2: Specific Paper (Sericulture) 100 सवाल · 200 सवाल · 200 अंक · 240 मिनट (प्रति paper 2 घंटे) · galat jawab par −0.25",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/kea-sericulture-model-2.json",
+  "sections": [
+   [
+    "Paper-1: General Knowledge",
+    100
+   ],
+   [
+    "Paper-2: Specific Paper (Sericulture)",
+    100
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 200 questions were written by ConvertFiles on the <b>official pattern</b> (KEA notification ED/KEA/31/NE.VI/2026(KK) dated 17 November 2026, clauses 8-12: Paper-1 General Knowledge 100 questions/100 marks/2 hours + Paper-2 Specific Paper 100 questions/100 marks/2 hours, offline OMR, −0.25 mark per wrong answer and also for a question left wholly unshaded, minimum 35% in the competitive examination to qualify; Paper-1 syllabus topics and the separate Sericulture syllabus published by KEA on 18 November 2026). These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> Paper-2 here is for the <b>Sericulture Inspector</b> post (34 of 38 posts) — Marketing Overseer candidates have a different Paper-2 syllabus (Agricultural Marketing); Paper-1 is common to both. The <b>compulsory Kannada Language Test</b> (150 marks, minimum 50 to qualify, for non-exempt candidates) is separate and is <b>not</b> part of this practice test. In the real exam the two papers are taken in separate sittings; this practice test gives both together. The subject-wise split inside each paper is our model's own. Questions are in English. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "nscl-trainee-model-2",
+  "exam_slug": "nscl-trainee-recruitment-2026",
+  "kind": "model",
+  "title_en": "NSCL Trainee (Agriculture) — Model Paper 2 (Sample Test)",
+  "title_hi": "NSCL Trainee (Agriculture) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "NSCL Trainee",
+  "paper_en": "Model paper 2 (sample test) on the official CBT pattern · Part I Agriculture (Professional) 70 · Part II Reasoning 5, Current Affairs 5, General Knowledge 5, Computer / MS Office 5, English Language 5, Quantitative Aptitude 5 · 100 questions · 90 minutes · Negative marking 0.25",
+  "paper_hi": "Official CBT pattern par bana model paper 2 (sample test) · Part I Agriculture (Professional) 70 · Part II Reasoning 5, Current Affairs 5, General Knowledge 5, Computer / MS Office 5, English Language 5, Quantitative Aptitude 5 · 100 सवाल · 90 मिनट · Negative marking 0.25",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/nscl-trainee-model-2.json",
+  "sections": [
+   [
+    "Agriculture (Professional)",
+    70
+   ],
+   [
+    "Reasoning",
+    5
+   ],
+   [
+    "Current Affairs",
+    5
+   ],
+   [
+    "General Knowledge",
+    5
+   ],
+   [
+    "Computer / MS Office",
+    5
+   ],
+   [
+    "English Language",
+    5
+   ],
+   [
+    "Quantitative Aptitude",
+    5
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne NSCL Trainee Recruitment 2026 (Advt. No. RECTT/2/NSC/2026) ke <b>official CBT pattern</b> ke hisaab se khud banaye hain: kul 100 sawal, 100 ank, 90 minute; <b>Part I</b> me 70 subject/professional sawal (60 minute) aur <b>Part II</b> me 30 aptitude sawal (30 minute — Reasoning, Current Affairs, GK, Computer/MS Office, English, Quant, har ek 5); har sahi jawab 1 ank, har galat par <b>0.25 ank negative</b>; minimum qualifying 35/100. Ye board ke asal sawal <b>nahi</b> hain. Dhyaan dein: is model ka Part I <b>Trainee (Agriculture)</b> ke liye hai (sabse badi post, 87 vacancies; Trainee Marketing/Quality Control ke liye bhi kaam ka hai) — baaki posts (Accounts, HR, Official Language, Diploma) ke Part I subjects alag hain, Part II sabke liye ek jaisa hai. Asli CBT me Part I aur Part II ka samay alag-alag (60 + 30 minute) hota hai; yahan practice ke liye kul 90 minute diye gaye hain.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare sawal ConvertFiles ne NSCL Trainee Recruitment 2026 (Advt. No. RECTT/2/NSC/2026) ke <b>official CBT pattern</b> par khud banaye hain: kul 100 sawal, 100 ank, 90 minute; <b>Part I</b> 70 professional sawal (60 minute), <b>Part II</b> 30 aptitude sawal (30 minute, har subject 5); sahi par 1 ank, galat par <b>0.25 negative</b>; qualifying 35/100. Ye board ke asal sawal <b>nahi</b> hain. Is model ka Part I <b>Trainee (Agriculture)</b> ke liye hai — baaki posts ke Part I subjects alag hain, Part II sabke liye common hai. Asli CBT me Part I/II ka time alag (60+30 minute) hota hai; yahan kul 90 minute practice ke liye hain."
+ },
+ {
+  "slug": "uksssc-graduate-level-model-2",
+  "exam_slug": "uksssc-graduate-level-2026",
+  "kind": "model",
+  "title_en": "UKSSSC Graduate Level — Model Paper 2 (Sample Test)",
+  "title_hi": "UKSSSC स्नातक स्तरीय — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UKSSSC Graduate Level",
+  "paper_en": "Model paper 2 (sample test) on the official Graduate Level pattern (Advt. 87/UKSSSC/2026) · General Hindi 20 · General Knowledge & General Studies 40 · Uttarakhand Related Knowledge 40 · 100 questions · 100 marks · 120 minutes · Negative marking 0.25",
+  "paper_hi": "Official Graduate Level pattern (Advt. 87/UKSSSC/2026) par bana model paper 2 (sample test) · सामान्य हिंदी 20 · सामान्य ज्ञान एवं सामान्य अध्ययन 40 · उत्तराखण्ड सामान्य ज्ञान 40 · 100 सवाल · 100 अंक · 120 मिनट · Negative marking 0.25",
+  "minutes": 120,
+  "neg": 0.25,
+  "data": "mock/uksssc-graduate-level-model-2.json",
+  "sections": [
+   [
+    "General Hindi",
+    20
+   ],
+   [
+    "General Knowledge and General Studies",
+    40
+   ],
+   [
+    "Uttarakhand Related Knowledge",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — saare questions ConvertFiles ne UKSSSC Graduate Level ke <b>official pattern</b> (Advt. No. 87/UKSSSC/2026 aur Commission ke uploaded स्नातक स्तरीय syllabus par: 100 objective questions, 100 marks, 2 ghante, har galat jawab par <b>1/4 ank negative</b>; General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40) ke hisaab se khud banaye hain. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain. Ek hi common written paper sab posts ke liye hai (Gram Panchayat Vikas Adhikari, Supervisor, Revenue Sub-Inspector Patwari/Lekhpal, Office Assistant-III aadi); kuch posts par typing test sirf qualifying hai aur Patwari/Lekhpal jaise posts par physical test alag se hoga — ye model sirf written MCQ paper ka hai. Qualifying minimum: UR/OBC 45%, SC/ST 35%. GK/GS section ke andar up-vishay bantwara model ka apna hai. Sirf practice ke liye hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — saare sawal ConvertFiles ne UKSSSC स्नातक स्तरीय ke <b>official pattern</b> (विज्ञापन संख्या 87/UKSSSC/2026 aur आयोग ke uploaded स्नातक स्तरीय पाठ्यक्रम par: 100 वस्तुनिष्ठ प्रश्न, 100 अंक, 2 घंटे, har galat jawab par <b>1/4 अंक negative</b>; सामान्य हिंदी 20, सामान्य ज्ञान एवं सामान्य अध्ययन 40, उत्तराखण्ड सामान्य ज्ञान 40) ke hisaab se khud banaye hain. Ye आयोग ke asal (previous-year) sawal <b>NAHI</b> hain. Ek hi common written paper sab posts ke liye hai; kuch posts par typing test sirf qualifying hai aur Patwari/Lekhpal jaise posts par physical test alag se hoga — ye model sirf written MCQ paper ka hai. Qualifying minimum: UR/OBC 45%, SC/ST 35%. Sirf practice ke liye hai."
+ },
+ {
+  "slug": "up-police-constable-model-2",
+  "exam_slug": "up-police-constable-2026",
+  "kind": "model",
+  "title_en": "UP Police Constable — Model Paper 2 (Sample Test)",
+  "title_hi": "UP पुलिस कांस्टेबल — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "UP Police Constable",
+  "paper_en": "Model paper 2 (sample test) on the official written-exam pattern · General Knowledge 38 · General Hindi 37 · Numerical and Mental Ability 38 · Mental Aptitude, Intelligence and Reasoning 37 · 150 questions · 120 minutes · no negative marking stated in the notice",
+  "paper_hi": "Official written-exam pattern par bana model paper 2 (sample test) · General Knowledge 38 · General Hindi 37 · Numerical and Mental Ability 38 · Mental Aptitude, Intelligence and Reasoning 37 · 150 सवाल · 120 मिनट · notice me negative marking ka ullekh nahi",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/up-police-constable-model-2.json",
+  "sections": [
+   [
+    "General Knowledge",
+    38
+   ],
+   [
+    "General Hindi",
+    37
+   ],
+   [
+    "Numerical and Mental Ability",
+    38
+   ],
+   [
+    "Mental Aptitude, Intelligence and Reasoning",
+    37
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Constable Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notice No. PRPB-B (Constable Cadre)-18/2026, dated 10 December 2026, §3.1 aur Parishisht-1: kul 150 objective questions, 300 marks — har sawal 2 marks, 120 minutes, 4 vishay — General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence and Reasoning) ke hisaab se khud banaye hain. Notice me vishay-wise sawal bantwara <b>diya hi nahi gaya</b> hai — is test ka 38/37/38/37 bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notice me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain — board ki antim suchna hi final hogi. Written exam me category-wise minimum marks (UR 30%, EWS/OBC 25%, SC/ST 20%) chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Constable Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notice No. PRPB-B (Constable Cadre)-18/2026, dated 10 December 2026, §3.1 aur Parishisht-1: kul 150 objective questions, 300 marks — har sawal 2 marks, 120 minutes, 4 vishay — General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence and Reasoning) ke hisaab se khud banaye hain. Notice me vishay-wise sawal bantwara <b>diya hi nahi gaya</b> hai — is test ka 38/37/38/37 bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notice me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain — board ki antim suchna hi final hogi. Written exam me category-wise minimum marks (UR 30%, EWS/OBC 25%, SC/ST 20%) chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

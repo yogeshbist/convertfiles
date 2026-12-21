@@ -1,0 +1,1211 @@
+{
+  "json-to-csv": {
+    "intro": [
+      "JSON में data nested keys और values के रूप में रहता है, इसलिए यह apps, APIs और configuration files के लिए बढ़िया है, लेकिन जब आपको बस rows देखकर numbers की तुलना करनी हो तो इसे पढ़ना मुश्किल लगता है। CSV इसका उल्टा है — सीधी rows और columns, जो spreadsheet में साफ़ खुलते हैं, seconds में sort हो जाते हैं और reporting tools में आसानी से import हो जाते हैं। JSON को CSV में बदलने से developer के लिए बनी structure ऐसी table बन जाती है जिस पर manager, accountant या analyst सच में काम कर सके।",
+      "यह सबसे ज़्यादा तब काम आता है जब data किसी इंसान से नहीं, किसी system से आता है। API export, form submissions का dump या product catalogue की feed अक्सर JSON में मिलती है, लेकिन अगला काम आमतौर पर उसे filter करना, total निकालना या spreadsheet में रहने वाले किसी व्यक्ति के साथ share करना होता है। उसे CSV में flatten करने से brackets और quotes हट जाते हैं और एक साफ़-सुथरी table बचती है, जिसे आप email कर सकते हैं, chart बना सकते हैं या कहीं और upload कर सकते हैं।"
+    ],
+    "uses": [
+      "API response या app export को ऐसी spreadsheet में बदलें जिसे आप sort, filter और total कर सकें।",
+      "Product, order या user records उस साथी के साथ share करें जो raw JSON नहीं पढ़ता।",
+      "Accounting, CRM या reporting tools में import के लिए rows तैयार करें, जो CSV मांगते हैं।",
+      "हज़ारों records में missing fields, duplicates या अजीब values जल्दी से जांचें।"
+    ],
+    "watch": "CSV flat होता है, इसलिए गहराई तक nested JSON अपनी पूरी structure नहीं रख सकता। Nested objects आमतौर पर extra columns में flatten हो जाते हैं और arrays एक ही cell में जुड़ सकते हैं, जिससे कुछ detail सिमटी हुई या अस्पष्ट लग सकती है। अगर records की keys एक जैसी न हों तो बहुत बड़ी files में सैकड़ों columns भी बन सकते हैं। Convert करने के बाद header row और कुछ sample rows देखकर पक्का कर लें कि कुछ ज़रूरी चीज़ merge या drop तो नहीं हो गई।",
+    "faqs": [
+      [
+        "मेरे JSON के nested objects और arrays का क्या होता है?",
+        "Nested objects आमतौर पर flatten हो जाते हैं, जैसे address.city अपना अलग column बन जाता है। Arrays अक्सर एक cell में जुड़ जाते हैं या कई columns में फैल जाते हैं। CSV में गहरी hierarchy रखने का कोई तरीका नहीं है, इसलिए output ध्यान से जांचें।"
+      ],
+      [
+        "कुछ columns ज़्यादातर खाली क्यों दिखते हैं?",
+        "ऐसा आमतौर पर तब होता है जब सभी records में एक जैसी keys नहीं होतीं। Converter हर मिली हुई key के लिए column बनाता है, इसलिए जो field सिर्फ़ कुछ records में है, वह बाकी जगह खाली रहता है। ये खाली जगहें source data की असली कमी हैं, खोई हुई values नहीं।"
+      ],
+      [
+        "क्या numbers और dates spreadsheet में काम के रहेंगे?",
+        "Numbers आमतौर पर numbers ही रहते हैं और उन्हें तुरंत जोड़ा या chart किया जा सकता है। Dates JSON के format में text के रूप में रहती हैं, इसलिए date के हिसाब से sort करने से पहले उस column को reformat करें। ID columns को text की तरह रखें ताकि शुरू के zeros बचे रहें।"
+      ],
+      [
+        "क्या बाद में CSV को वापस JSON में बदल सकता हूँ?",
+        "हाँ, लेकिन यह वापसी का सफ़र perfect नहीं होता। Flatten हुए columns और जुड़े हुए arrays अपने आप original nesting नहीं बनाएंगे। अगर आपको exact structure फिर चाहिए हो सकती है, तो original JSON file संभालकर रखें।"
+      ]
+    ],
+    "tools": [
+      [
+        "csv-to-json",
+        "CSV to JSON"
+      ],
+      [
+        "json-to-xlsx",
+        "JSON to XLSX"
+      ],
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ]
+    ]
+  },
+  "csv-to-json": {
+    "intro": [
+      "CSV वह format है जिसे लोग edit करते हैं — सीधी rows और columns, जिन्हें कोई भी spreadsheet से खोलकर ठीक करके save कर सकता है। JSON वह format है जिसे software इस्तेमाल करता है — structured key-value pairs, जिन्हें websites, mobile apps और APIs बिना अंदाज़ा लगाए पढ़ सकती हैं कि एक field कहाँ खत्म होता है और दूसरा कहाँ शुरू। CSV को JSON में बदलना इसी खाई को पाटता है और इंसान के संभाले हुए table को ऐसा data बना देता है जिसे program सीधे इस्तेमाल कर सके।",
+      "जब जानकारी offline इकट्ठी करके online publish करनी हो, तो यह conversion रोज़ का काम है। Spreadsheet में संभाली गई price list, branches की directory, या हाथ से साफ़ किए गए survey results — website या app पर दिखने से पहले इन सबको JSON बनना पड़ता है। हाथ से करने पर commas छूटने और quotes टूटने का डर रहता है, जबकि converter हर row से एक जैसी, valid structure बनाता है।"
+    ],
+    "uses": [
+      "Spreadsheet में संभाली गई price list या catalogue को website या app में डालें।",
+      "Survey या form exports को analysis scripts के लिए structured data में बदलें।",
+      "Development project के लिए test data या seed records तैयार करें।",
+      "Developer के साथ tabular data उसी format में share करें जो उसका code मांगता है।"
+    ],
+    "watch": "CSV में type की जानकारी नहीं होती, इसलिए converter को अंदाज़ा लगाना पड़ता है कि cell number है, boolean है या सीधा text। 00123 जैसी values, phone numbers और लंबे ID codes के शुरू के zeros गायब हो सकते हैं या वे numbers मान लिए जा सकते हैं, अगर ध्यान न दिया जाए। Column headings ठीक वैसे ही JSON keys बन जाती हैं जैसी लिखी हैं, इसलिए header row में spaces, duplicates या अजीब characters output तक साथ जाएंगे। पहले header row साफ़ कर लें।",
+    "faqs": [
+      [
+        "Column headings JSON में क्या बनती हैं?",
+        "हर heading एक key बनती है और हर row उन्हीं keys से बना एक object बन जाती है। बिना spaces वाली साफ़, छोटी headings से बना JSON code में इस्तेमाल करना कहीं आसान होता है। Duplicate headings समस्या हैं, क्योंकि बाद वाली values पहले वाली को overwrite कर सकती हैं।"
+      ],
+      [
+        "मेरे phone numbers या codes का format क्यों बदल गया?",
+        "जो cells numbers जैसी दिखती हैं, वे JSON numbers में बदल सकती हैं, जिससे शुरू के zeros और plus signs हट जाते हैं। अगर किसी column में codes, phone numbers या PINs हैं, तो original CSV संभालकर रखें और इस्तेमाल से पहले output में वे fields जांच लें।"
+      ],
+      [
+        "खाली cells का क्या होता है?",
+        "खाली cell आमतौर पर empty string या null value बन जाता है, यह conversion पर निर्भर करता है। अगर आपका code missing data की जांच करता है तो यह फ़र्क़ मायने रखता है। खाली जगहों वाला कोई record देखकर जान लें कि कौन-सा रूप बना है।"
+      ],
+      [
+        "अगर मेरे CSV में commas की जगह semicolons हों तो?",
+        "कुछ इलाकों में spreadsheet exports separator के रूप में semicolons इस्तेमाल करते हैं, ख़ासकर जब numbers के अंदर commas आते हैं। अगर output एक ही चौड़े field में सिमट जाए, तो separator ग़लत पढ़ा गया है और file को commas के साथ फिर export करना होगा या सही delimiter से convert करना होगा।"
+      ]
+    ],
+    "tools": [
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ],
+      [
+        "xlsx-to-json",
+        "XLSX to JSON"
+      ],
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ]
+    ]
+  },
+  "md-to-pdf": {
+    "intro": [
+      "Markdown plain text में structured documents लिखने का हल्का-फुल्का तरीका है — heading के लिए hash, ज़ोर देने के लिए asterisks, lists के लिए hyphens। Developers और writers इसे पसंद करते हैं क्योंकि source पढ़ने लायक रहता है और version संभालना आसान होता है, लेकिन जिसे polished document की उम्मीद हो, उसे यह अधूरा लगता है। PDF इसका उल्टा है — fixed, print के लिए तैयार layout, जो हर device पर एक जैसा दिखता है।",
+      "Markdown को PDF में बदलना ही notes, documentation और drafts को share करने लायक बनाता है। Markdown में लिखा README, study note, project report या meeting minutes साफ़ PDF बनकर teacher, client या manager तक जा सकता है, जो .md file कभी नहीं खोलेगा। आप अपने पसंद के आसान format में लिखते रहते हैं और पढ़ने वाले को ऐसा document मिलता है जो बस खुल जाता है।"
+    ],
+    "uses": [
+      "Project documentation या README को साफ़-सुथरी PDF बनाकर client या reviewer को भेजें।",
+      "Study notes और revision sheets को offline पढ़ने के लिए printable PDFs में बदलें।",
+      "Markdown में लिखे meeting minutes या proposal ग़ैर-तकनीकी पढ़ने वालों के साथ share करें।",
+      "तैयार draft को fixed layout में archive करें, जो devices के बीच न हिले।"
+    ],
+    "watch": "Markdown जानबूझकर exact layout के बारे में कम ही कहता है, इसलिए fonts, margins और page breaks PDF renderer तय करता है। लंबी tables page की चौड़ाई से बाहर जा सकती हैं, code blocks अजीब ढंग से wrap हो सकते हैं, और relative paths से जुड़ी images, अगर embedded न हों, तो दिख ही नहीं सकतीं। Final document के रूप में भेजने से पहले PDF को page दर page जांचें, ख़ासकर tables और code।",
+    "faqs": [
+      [
+        "क्या मेरी headings, lists और links conversion में बचेंगे?",
+        "Headings, bold और italic text, lists, blockquotes और links standard Markdown हैं और भरोसेमंद ढंग से आगे जाते हैं। Links आमतौर पर PDF में clickable रहते हैं। Footnotes या custom callouts जैसे ज़्यादा ख़ास extensions renderer पर निर्भर करते हैं और plain text के रूप में दिख सकते हैं।"
+      ],
+      [
+        "Code blocks और tables का क्या होता है?",
+        "Code blocks monospaced font में रहते हैं, जिससे छोटे snippets की indentation बनी रहती है। चौड़ी tables कमज़ोर कड़ी हैं — कई columns text को दबा सकते हैं या margin से बाहर जा सकते हैं। बहुत चौड़ी table को दो संकरी tables में बांटने से PDF कहीं साफ़ बनती है।"
+      ],
+      [
+        "क्या मैं fonts, margins या page size तय कर सकता हूँ?",
+        "Plain Markdown में ये बताने की कोई जगह नहीं होती, इसलिए ये converter के defaults से आते हैं। अगर आपको ख़ास look चाहिए, जैसे letterhead या exact margins, तो पहले convert करके देखें कि default layout काम का है या नहीं, या document को word processor में फिर से सजाएं।"
+      ],
+      [
+        "PDF से कोई image गायब क्यों हो गई?",
+        "Markdown आमतौर पर images को embed करने के बजाय file path या web address से जोड़ता है। अगर conversion के समय वह path न मिले, तो image लग ही नहीं सकती। Image के लिए पूरा web address इस्तेमाल करना, या share करने से पहले PDF जांच लेना, ऐसे चुपचाप रह गए खाली स्थानों से बचाता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "md-to-docx",
+        "Markdown to DOCX"
+      ],
+      [
+        "md-to-html",
+        "Markdown to HTML"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  },
+  "html-to-pdf": {
+    "intro": [
+      "HTML screens के लिए बना है — यह phone, tablet या चौड़े monitor के हिसाब से खुद को ढाल लेता है, और इसमें menus, buttons और scripts हो सकते हैं जो सिर्फ़ browser में मतलब रखते हैं। PDF पक्केपन के लिए बना है — हर page fixed, printable और हर पढ़ने वाले के लिए एक जैसा। HTML को PDF में बदलना किसी web page या generated report को ऐसा document बना देता है जिसे आप file कर सकते हैं, print कर सकते हैं या attachment के रूप में भेज सकते हैं।",
+      "लोग इस conversion की ओर तब बढ़ते हैं जब content पहले से web page के रूप में मौजूद हो, लेकिन audience को document चाहिए। Billing system से बने invoices, certificates, saved articles, order confirmations और internal dashboards — सब HTML के रूप में शुरू होते हैं। PDF version records के लिए archive किया जा सकता है, email में attach किया जा सकता है, या browser के अपने headers और कटे किनारों के बिना print किया जा सकता है।"
+    ],
+    "uses": [
+      "Online invoice, receipt या booking confirmation को printable PDF record के रूप में save करें।",
+      "Generated report या certificate page को ऐसा document बनाएं जिसे आप email कर सकें।",
+      "Web article या help page को browser की भीड़-भाड़ के बिना offline पढ़ने के लिए archive करें।",
+      "Dashboard या form summary को scroll होती screen की जगह fixed pages में print करें।"
+    ],
+    "watch": "Web pages scroll होने के लिए बने हैं, pages में बंटने के लिए नहीं, इसलिए लंबे pages PDF pages पर अजीब जगहों से टूट सकते हैं और tables या images आधे कट सकते हैं। स्याही बचाने के लिए background colours और images छूट सकते हैं, और scripts से load हुआ या login के पीछे छिपा content बिल्कुल नहीं दिखेगा। Page breaks हमेशा जांचें और देख लें कि totals, signatures और footers वहीं उतरे हैं जहाँ उन्हें होना चाहिए।",
+    "faqs": [
+      [
+        "क्या page के links PDF में भी काम करेंगे?",
+        "आम links आमतौर पर converted PDF में clickable रहते हैं, जो references और source pages के लिए काम का है। Scripts पर टिके buttons, जैसे खुलने वाले sections, काम नहीं करते — सिर्फ़ उनका दिखता हुआ text पकड़ा जाता है।"
+      ],
+      [
+        "PDF screen पर दिखे page से अलग क्यों दिखती है?",
+        "Print layouts अक्सर screen layouts से अलग styles इस्तेमाल करते हैं — navigation और sidebars छिपा देते हैं और संकरी, स्याही-बचाने वाली formatting पर चले जाते हैं। Document के लिए यह आमतौर पर सुधार ही होता है, लेकिन colours, fonts और spacing browser में दिखे जैसा न भी हो।"
+      ],
+      [
+        "बहुत लंबे page या चौड़ी table का क्या होता है?",
+        "लंबा content आगे के PDF pages पर चला जाता है, कभी-कभी table की row या image break पर कट जाती है। चौड़ी tables सिकुड़कर समा सकती हैं या margin से बाहर जा सकती हैं। Share करने से पहले वे pages जांच लेने से अपठनीय attachment से बचाव होता है।"
+      ],
+      [
+        "क्या मैं login मांगने वाले page को convert कर सकता हूँ?",
+        "सिर्फ़ वही content convert हो सकता है जो आपके दिए HTML में मौजूद हो। Login के पीछे के pages, या click करने के बाद load होने वाले sections, तब तक गायब रहेंगे जब तक saved HTML में वे पहले से न हों। पूरी तरह load हुए page को पहले save करने से सबसे पूरा result मिलता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "html-to-docx",
+        "HTML to DOCX"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ],
+      [
+        "pdf-to-html",
+        "PDF to HTML"
+      ]
+    ]
+  },
+  "epub-to-pdf": {
+    "intro": [
+      "EPUB ebooks का format है — ऐसा text जो screen, font size और reading app के हिसाब से खुद को ढाल लेता है, जो e-reader पर शानदार है और बाकी हर जगह परेशान करने वाला। PDF हर page को जगह पर जमा देता है, इसलिए यह phone, laptop या printer पर एक जैसा खुलता है, और documents share होने वाली लगभग हर जगह स्वीकार किया जाता है। EPUB को PDF में बदलना लचीली reading को हर जगह चलने वाली compatibility से बदल देता है।",
+      "ज़रूरत आमतौर पर तब पड़ती है जब किताब को e-reader से बाहर निकलना हो। किसी student को annotation के लिए chapters print करने हों, teacher को ऐसी class के साथ reading share करनी हो जिसके पास ebook app न हो, या office को manual उसी format में archive करना हो जिसमें बाकी documents हैं। PDF version attach, print, highlight और store किया जा सकता है, बिना पढ़ने वाले से कुछ install करवाए।"
+    ],
+    "uses": [
+      "Ebook के चुने हुए chapters annotation, revision या classroom इस्तेमाल के लिए print करें।",
+      "किताब या manual उन पढ़ने वालों के साथ share करें जिनके पास ebook app installed नहीं है।",
+      "EPUB publication को records के लिए बाकी PDF documents के साथ archive करें।",
+      "उस device या app पर पढ़ें जो PDF चलाता है लेकिन EPUB नहीं।"
+    ],
+    "watch": "Reflow होने वाले text को fixed pages में जमाना पड़ता है, इसलिए PDF के page numbers किसी printed edition से नहीं मिलेंगे, और table of contents अलग जगहों की ओर इशारा कर सकता है। Images, tables और footnotes खिसक सकते हैं या pages पर टूट सकते हैं, और लंबी किताब हैरान करने वाली बड़ी PDF बना सकती है। अगर EPUB DRM से protected है, तो वह convert ही नहीं हो सकती — सिर्फ़ DRM-free files, जो आपकी हों, काम करेंगी।",
+    "faqs": [
+      [
+        "क्या chapters और table of contents बने रहेंगे?",
+        "Chapter headings और पढ़ने का क्रम आमतौर पर बना रहता है, और कई converters EPUB structure से contents list फिर बना देते हैं। Exact page references अलग होंगे क्योंकि PDF की pagination नई बनती है। Internal links clickable रह भी सकते हैं और नहीं भी।"
+      ],
+      [
+        "PDF EPUB से इतनी बड़ी क्यों है?",
+        "EPUB text और images को compact रखता है और उन्हें मौके पर जमाता है। PDF हर तैयार page को store करता है, अक्सर embedded fonts के साथ, इसलिए file बढ़ जाती है। अगर email करनी हो तो बाद में PDF को compress करने से size घट सकता है।"
+      ],
+      [
+        "क्या मैं DRM वाली खरीदी हुई ebook convert कर सकता हूँ?",
+        "नहीं। DRM-protected ebooks ख़ास apps और accounts के लिए encrypted होती हैं, और conversion tools उस protection को हटा नहीं सकते और न हटाना चाहिए। यह converter DRM-free EPUB files के लिए है, जैसे आपकी अपनी publications या openly licensed किताबें।"
+      ],
+      [
+        "क्या text selectable और searchable रहेगा?",
+        "हाँ, जब EPUB में असली text हो, तो PDF pages की तस्वीरों के बजाय वही text रखता है, इसलिए search और copy काम करते रहते हैं। Scanned-image ebooks अपवाद हैं — OCR लगाए बिना उनके pages images ही रहते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "pdf-to-epub",
+        "PDF to EPUB"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "split-pdf",
+        "Split PDF"
+      ],
+      [
+        "epub-to-txt",
+        "EPUB to TXT"
+      ]
+    ]
+  },
+  "pdf-to-txt": {
+    "intro": [
+      "PDF document के दिखने का ढंग ठीक-ठाक संभालकर रखता है — fonts, columns, headers और page breaks सब अपनी जगह रहते हैं। यही सटीकता तब झंझट बन जाती है जब आपको सिर्फ़ शब्द चाहिए हों। Plain text सब कुछ हटाकर सिर्फ़ characters छोड़ देता है, जिससे यह बहुत छोटा, searchable और किसी भी दूसरे program में paste करने लायक बन जाता है। PDF को TXT में बदलना पढ़ने की सामग्री निकालता है और layout पीछे छोड़ देता है।",
+      "जब appearance से ज़्यादा content मायने रखता हो, तो यही सही कदम है। Researchers papers से text निकालकर quote या analyse करते हैं, students notes निकालकर revision करते हैं या flashcards में डालते हैं, और offices पुरानी PDF की wording बिना फिर type किए नए system में ले जाते हैं। Text file screen readers, translation tools और उन scripts के साथ भी काम करती है जो formatted page को समझ नहीं पातीं।"
+    ],
+    "uses": [
+      "Report या paper से wording निकालकर quote, summarise या analyse करें।",
+      "पुरानी PDF का text बिना फिर type किए नए document में ले जाएं।",
+      "Content को translation, text-to-speech या flashcard apps के लिए तैयार करें।",
+      "लंबे document को scripts और text tools से search या process करें।"
+    ],
+    "watch": "Layout नहीं बचता — columns आपस में गुथ सकते हैं, tables values की lines में ढह जाती हैं, और headers, footers व page numbers वाक्यों के बीच में आ सकते हैं। Scanned PDFs में text के बजाय pages की तस्वीरें होती हैं, इसलिए OCR चलाए बिना extraction में बहुत कम या कुछ नहीं मिलता। Text को कहीं औपचारिक रूप से फिर इस्तेमाल करने से पहले line breaks और hyphen से टूटे शब्द ठीक करने की तैयारी रखें।",
+    "faqs": [
+      [
+        "निकाला गया text खाली या गड़बड़ क्यों है?",
+        "PDF शायद scan है, यानी हर page एक image है जिसमें निकालने के लिए embedded text है ही नहीं। गड़बड़ characters अजीब embedded fonts से भी आ सकते हैं। PDF को पहले OCR से गुज़ारने से text layer बन जाती है जिसे extraction फिर पढ़ सकता है।"
+      ],
+      [
+        "Tables और multi-column pages का क्या होता है?",
+        "Tables अपना grid खोकर अलग-अलग values की rows बन जाती हैं, जिन्हें original पास रखे बिना समझना मुश्किल हो सकता है। Multi-column layouts हर column के नीचे जाने के बजाय page के आर-पार पढ़ सकते हैं। Data से भरे pages के लिए spreadsheet conversion structure को बेहतर संभालता है।"
+      ],
+      [
+        "क्या headings और bullet points पहचाने जाएंगे?",
+        "शब्द रहते हैं, लेकिन styling नहीं — heading सीधी line बन जाती है और bullets साधारण characters बन जाते हैं या गायब हो जाते हैं। Wording और spacing से structure फिर भी समझा जा सकता है, लेकिन text से document फिर बनाएं तो formatting फिर लगानी पड़ेगी।"
+      ],
+      [
+        "क्या text file Hindi या दूसरी ग़ैर-अंग्रेज़ी scripts रखती है?",
+        "हाँ, बशर्ते PDF में उस script की ठीक-ठाक text layer हो — output Unicode text के रूप में save होता है। किसी भी भाषा के scanned pages को, extraction से पढ़ने लायक result मिलने से पहले, सही भाषा चुनकर OCR की ज़रूरत फिर भी पड़ती है।"
+      ]
+    ],
+    "tools": [
+      [
+        "pdf-ocr",
+        "PDF OCR"
+      ],
+      [
+        "pdf-to-docx",
+        "PDF to DOCX"
+      ],
+      [
+        "image-to-text",
+        "Image to Text"
+      ],
+      [
+        "docx-to-txt",
+        "DOCX to TXT"
+      ]
+    ]
+  },
+  "docx-to-txt": {
+    "intro": [
+      "DOCX document fonts, styles, images, tables और tracked formatting साथ लेकर चलता है — ये सब उसे professional दिखने में मदद करते हैं और जब सिर्फ़ शब्द मायने रखते हों तो यही सब रास्ते में आते हैं। Plain text characters के सिवा कुछ नहीं रखता। DOCX को TXT में बदलने से आपको शुद्ध content मिलता है — छोटा, हर जगह चलने वाला और styles घसीटे बिना कहीं भी paste करने के लिए तैयार।",
+      "Writers और offices यह जितना मानते हैं, उससे ज़्यादा करते हैं। Formatted document से निकाला text website form, email या content system में साफ़ paste होता है, जहाँ वह वरना अजीब fonts और spacing ले आता। यह content को translator, developer या AI tool को सौंपने का सबसे सुरक्षित तरीका भी है, और document की wording को ऐसे रूप में archive करने का भी, जो दशकों तक किसी भी device पर खुलेगा।"
+    ],
+    "uses": [
+      "Document का text web form या CMS में बिना भटके fonts और spacing के paste करें।",
+      "Translator, developer या content team को साफ़ copy सौंपें।",
+      "Wording को analysis, summarising या text-to-speech tools में डालें।",
+      "पुराने document के content को ऐसे format में archive करें जिसे कुछ भी खोल सके।"
+    ],
+    "watch": "दिखने वाली हर चीज़ छोड़ दी जाती है — bold, headings, tables, images, footnotes और page layout सब text की lines में समतल हो जाते हैं। Tables अलग-अलग values की rows बन जाती हैं जिन्हें समझने के लिए labels चाहिए हो सकते हैं, और text boxes या headers के अंदर का text क्रम से बाहर आ सकता है या बिल्कुल नहीं आ सकता। अगर document का मतलब उसकी formatting पर टिका है, तो DOCX को master copy बनाकर रखें।",
+    "faqs": [
+      [
+        "Tables, images और footnotes का क्या होता है?",
+        "Images पूरी तरह हट जाती हैं और tables values की lines में समतल हो जाती हैं, आमतौर पर tabs या spaces से अलग। Footnotes document structure के हिसाब से छूट सकते हैं या अंत में इकट्ठे हो सकते हैं। हर वह section जांचें जहाँ table ने ज़रूरी मतलब संभाला था।"
+      ],
+      [
+        "क्या Hindi या दूसरी scripts plain text में बचेंगी?",
+        "हाँ। Text file Unicode में save होती है, इसलिए Devanagari और दूसरी scripts characters के रूप में संभली रहती हैं। आपको बस ऐसा editor चाहिए जो script दिखाए, जो लगभग सभी आधुनिक editors करते हैं।"
+      ],
+      [
+        "Line breaks original से अलग क्यों दिखते हैं?",
+        "Word processors text को page में समाने के लिए wrap करते हैं, जबकि plain text lines सिर्फ़ paragraph के अंत पर तोड़ता है। इससे कुछ editors में बहुत लंबी lines दिख सकती हैं, जब तक word wrap चालू न किया जाए। Wording खुद नहीं बदलती।"
+      ],
+      [
+        "क्या तैयार document share करने के लिए TXT PDF से बेहतर है?",
+        "नहीं। TXT content के फिर इस्तेमाल के लिए है, उसे पेश करने के लिए नहीं, क्योंकि इसमें layout बिल्कुल नहीं होता। तैयार document के लिए, जो हर जगह एक जैसा दिखना चाहिए, PDF सही चुनाव है — साफ़ copy के लिए, जिसे आप कहीं और paste करना चाहते हैं, TXT जीतता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "pdf-to-txt",
+        "PDF to TXT"
+      ],
+      [
+        "txt-to-pdf",
+        "TXT to PDF"
+      ],
+      [
+        "image-to-text",
+        "Image to Text"
+      ]
+    ]
+  },
+  "svg-to-png": {
+    "intro": [
+      "SVG vector format है — image shapes और paths के रूप में store होती है, इसलिए किसी भी size पर बिल्कुल sharp रहती है और वज़न बहुत कम होता है। इससे यह websites पर logos और icons के लिए बेहतरीन है, लेकिन रोज़ की कई जगहें इसे अब भी मना कर देती हैं। Social platforms, presentation tools, document editors और पुराने apps अक्सर इसके बजाय raster image मांगते हैं। PNG वही हर जगह चलने वाला raster format है — साफ़ किनारे और transparent backgrounds का support।",
+      "SVG को PNG में बदलना ही scalable logo को काम की तस्वीर बनाता है। आपको profile image, slide graphic, chat app के लिए sticker, या document के लिए icon चाहिए हो सकता है, वह भी किसी ख़ास pixel size पर। सही dimensions पर rasterise करने से design ठीक वैसा ही रहता है जैसा बनाया गया था, और ऐसी file बनती है जो बिना बहस हर जगह खुलती है।"
+    ],
+    "uses": [
+      "Website logo को presentations, documents या social profiles के लिए PNG में बदलें।",
+      "App, form या listing के लिए icon exact pixel size पर export करें।",
+      "Vector illustration उस व्यक्ति के साथ share करें जिसके tools SVG नहीं खोल सकते।",
+      "Overlays और thumbnails के लिए transparent-background graphic बनाएं।"
+    ],
+    "watch": "एक बार rasterise हो जाने पर image के pixels fixed हो जाते हैं और export किए size से आगे खींचने पर वह blur होगी, इसलिए dimensions कम से कम उतने बड़े चुनें जितनी सबसे बड़ी जगह वह दिखेगी। SVG के अंदर इस्तेमाल हुए fonts, अगर embedded न हों, तो बदल सकते हैं और lettering हल्की-सी बदल सकती है। बहुत बारीक lines छोटे sizes पर फीकी भी लग सकती हैं, इसलिए PNG को उसके असली display size पर preview करके देखें।",
+    "faqs": [
+      [
+        "PNG किस size पर export करूँ?",
+        "सबसे बड़े size पर export करें जिस पर आप सच में इस्तेमाल करेंगे, या high-density screens पर sharpness के लिए उससे दो से तीन गुना बड़ा। 400 pixels चौड़ा दिखने वाला logo 800 या 1200 pixels पर export होकर crisp लगता है। ज़रूरत से कहीं बड़ा export करने से सिर्फ़ file फूलती है।"
+      ],
+      [
+        "क्या transparent background बना रहेगा?",
+        "हाँ, PNG transparency का support करता है और SVG की खाली जगहें transparent रहती हैं, जो logos और overlays के लिए ठीक वही है जो आपको चाहिए। अगर form या profile picture के लिए solid background चाहिए, तो बाद में PNG को किसी रंगीन background पर रख दें।"
+      ],
+      [
+        "मेरे SVG का text PNG में अलग क्यों दिखता है?",
+        "SVG किसी ऐसे font की ओर इशारा कर सकता है जो conversion के समय उपलब्ध न हो, इसलिए substitute font इस्तेमाल हो जाता है। Export करने से पहले अपने design tool में text को outlines में बदल देने से lettering जगह पर जम जाती है और यह हैरानी नहीं होती।"
+      ],
+      [
+        "क्या बाद में PNG को वापस SVG में बदल सकता हूँ?",
+        "साफ़ ढंग से नहीं। PNG को वापस vectors में trace करना अंदाज़े का काम है और original paths व सटीकता खो जाती है। Source SVG हमेशा संभालकर रखें — वही master file है जिसे आप किसी भी size पर फिर export कर सकते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "svg-to-jpg",
+        "SVG to JPG"
+      ],
+      [
+        "png-to-ico",
+        "PNG to ICO"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "png-to-ico": {
+    "intro": [
+      "PNG logos और graphics के लिए रोज़ का image format है, लेकिन browsers और operating systems को जब icon चाहिए होता है तो वे कुछ ख़ास मांगते हैं — ICO। ICO file एक container है जो एक ही icon को कई sizes में रख सकती है, ताकि browser tab, bookmark bar और desktop shortcut हर एक वह version चुने जो सबसे sharp दिखे। PNG logo को ICO में बदलना favicon बनाने का standard तरीका है।",
+      "यह तब मायने रखता है जब website या app को उसका छोटा-सा पहचान वाला निशान चाहिए हो। गायब या धुंधला favicon site को tabs और search results में अधूरा दिखाता है, और सही icon के बिना Windows shortcuts generic symbol पर लौट जाते हैं। साफ़, चौकोर PNG से शुरू करके उसे ICO में बदलने से हर सतह को आपके logo का crisp version मिलता है।"
+    ],
+    "uses": [
+      "Favicon बनाएं ताकि आपकी website browser tabs और bookmarks में अपना logo दिखाए।",
+      "Windows shortcut या application के लिए desktop या folder icon बनाएं।",
+      "Logo को कई sizes में pack करें ताकि वह tab से taskbar तक sharp रहे।",
+      "Generic placeholder icon को अपनी branding से बदलें।"
+    ],
+    "watch": "Icons को बहुत छोटे sizes पर परखा जाता है, इसलिए बारीक lines या छोटे text वाला detailed logo 16 गुणा 16 pixels पर गूदे जैसा हो जाता है। चौकोर PNG से शुरू करें, आदर्श रूप से 256 गुणा 256 या उससे बड़ी, bold shapes और भरपूर padding के साथ। Transparency का support है और आमतौर पर वही चाहिए भी होती है, लेकिन icon को हल्के और गहरे दोनों backgrounds पर जांच लें ताकि वह किसी एक पर गायब न हो जाए।",
+    "faqs": [
+      [
+        "मुझे किस size की PNG से शुरू करना चाहिए?",
+        "कम से कम 256 गुणा 256 pixels की चौकोर image converter को हर icon size साफ़ बनाने के लिए काफ़ी detail देती है। छोटी sources scale up होकर नरम दिखती हैं। सीधी, bold artwork tab size तक सिकुड़ने को detailed illustration से कहीं बेहतर झेलती है।"
+      ],
+      [
+        "ICO file में कौन-से sizes होते हैं?",
+        "अच्छी ICO कई sizes बांधकर रखती है, आमतौर पर 16, 32, 48 और 256 pixels, और system हर जगह के लिए सबसे नज़दीकी match चुनता है। यही बांधकर रखना इस format का पूरा मतलब है और यही वजह है कि अकेली PNG इसकी जगह पूरी तरह नहीं ले सकती।"
+      ],
+      [
+        "मेरा favicon browser tab में धुंधला क्यों दिखता है?",
+        "Source शायद 16-pixel display के लिए बहुत छोटी या बहुत detailed थी, या browser अब भी cached पुराना icon दिखा रहा है। ज़्यादा सीधा निशान इस्तेमाल करें, बड़ी चौकोर PNG से export करें, और cache साफ़ करने के लिए hard-refresh करें या file का नाम बदल दें।"
+      ],
+      [
+        "क्या मुझे phones और social sharing के लिए अब भी PNG icons चाहिए?",
+        "हाँ। ICO browsers और Windows को संभालता है, लेकिन phone home screens और social previews अपने sizes पर PNG images मांगते हैं। Original PNG रखने से आप उसी master artwork से वे सब बना सकते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "ico-to-png",
+        "ICO to PNG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ]
+    ]
+  },
+  "tiff-to-jpg": {
+    "intro": [
+      "TIFF image formats का भारी-भरकम पहलवान है — यह हर pixel को बहुत कम या बिना किसी loss के store करता है, इसीलिए scanners, photographers और print workflows इस पर भरोसा करते हैं, और इसीलिए एक ही file दसियों megabytes की हो सकती है। JPG उल्टा सौदा करता है — आंख मुश्किल से नोटिस करे, वह detail छोड़कर बदले में file का छोटा-सा हिस्सा दे देता है। TIFF को JPG में बदलना archival master को ऐसी चीज़ बनाता है जिसे आप सच में भेज सकें।",
+      "टकराव तब सामने आता है जब scanned document या camera file किसी upload limit से टकराती है। Email attachments लौट आते हैं, forms file को मना कर देते हैं, और messaging apps उसे सीधे ठुकरा देते हैं। JPG version image को screen पर मूल रूप से वैसा ही दिखाता है और उसे इतना छोटा कर देता है कि बिना ड्रामे के attach, upload या share हो जाए, जबकि TIFF original के रूप में सुरक्षित रखा रहता है।"
+    ],
+    "uses": [
+      "Scanned document को छोटा करें ताकि वह email attachment या upload limit में समा जाए।",
+      "High-resolution photo परिवार या clients के साथ ऐसे format में share करें जिसे phones आसानी से खोलें।",
+      "उन forms और portals पर images upload करें जो JPG लेते हैं लेकिन TIFF नहीं।",
+      "Scanned pages के बड़े batch के लिए storage और bandwidth घटाएं।"
+    ],
+    "watch": "JPG compression lossy है, इसलिए बारीक text, line art और हल्के gradients के किनारे धुंधले हो सकते हैं और banding आ सकती है, ख़ासकर जब छोटे size तक पहुंचने के लिए ज़ोर से compress किया जाए। Transparency और multiple pages, दोनों TIFF में संभव हैं, खो जाते हैं — सिर्फ़ पहला page या समतल की गई image बचती है। Print या legal records के लिए TIFF original रखें और JPG को sharing copy मानें।",
+    "faqs": [
+      [
+        "JPG कितनी छोटी होगी?",
+        "आमतौर पर नाटकीय रूप से छोटी, अक्सर TIFF size की दसवीं या उससे भी कम, यह image और quality setting पर निर्भर करता है। Photographs ख़ास तौर पर अच्छी compress होती हैं। Scanned text pages कम सिकुड़ते हैं क्योंकि साफ़ किनारों को साफ़ रहने के लिए ज़्यादा data चाहिए।"
+      ],
+      [
+        "Multi-page TIFF scan का क्या होता है?",
+        "JPG एक ही image रखती है, इसलिए multi-page TIFF को एक file के रूप में नहीं रखा जा सकता। Page दर page convert करें, या अगर pages को एक document के रूप में साथ रहना है तो scan को PDF में बदल दें।"
+      ],
+      [
+        "क्या JPG print करने लायक अच्छी रहेगी?",
+        "High quality settings पर JPG आम sizes में अच्छी print होती है, इसीलिए photo labs उसे लेते हैं। बड़े format की printing या archival काम के लिए TIFF ज़्यादा सुरक्षित master रहती है क्योंकि उसने कोई detail नहीं छोड़ी।"
+      ],
+      [
+        "Converted image धुली-सी क्यों दिखती है?",
+        "TIFF files कभी-कभी ऐसे colour profiles या bit depths इस्तेमाल करती हैं जिन्हें JPG अलग ढंग से संभालता है, जिससे tones खिसक सकते हैं। अगर colour की सटीकता मायने रखती है, तो result को original से मिलाकर देखें और colour के लिए नाज़ुक हर इस्तेमाल के लिए TIFF रखें।"
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-tiff",
+        "JPG to TIFF"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "webm-to-mp3": {
+    "intro": [
+      "WebM web के लिए बना आधुनिक video format है, जो screen recordings, browser captures और downloaded clips में आम है। यह browsers में खुशी से चलता है लेकिन बाकी जगह अटकता है — कई music players, car stereos और editing tools इसे पहचानते ही नहीं। MP3 वह हर जगह चलने वाला audio format है जिसे सब चलाते हैं। WebM को MP3 में बदलना आवाज़ निकालता है और video पीछे छोड़ देता है।",
+      "अक्सर तस्वीर कभी मक़सद थी ही नहीं। Recorded lecture, interview, video के रूप में पकड़ा गया podcast, या web से save किया गया गाने का clip असल में video container पहने हुए audio है, जो ज़रूरत से कहीं ज़्यादा जगह ले रहा है। MP3 के रूप में यह किसी भी phone में समाता है, background में चलता है, और किसी भी दूसरी audio file की तरह trim, transcribe या share किया जा सकता है।"
+    ],
+    "uses": [
+      "Recorded lecture या webinar से audio निकालकर चलते-फिरते सुनें।",
+      "Screen-recorded interview को transcription या notes के लिए MP3 में बदलें।",
+      "WebM के रूप में पकड़े गए music या podcast episode को player के अनुकूल format में save करें।",
+      "जब सिर्फ़ आवाज़ मायने रखती हो तो भारी video file को छोटा करें।"
+    ],
+    "watch": "Video track हमेशा के लिए छोड़ दिया जाता है, इसलिए अगर बाद में तस्वीर चाहिए हो सकती है तो WebM संभालकर रखें। MP3 encoding lossy है — पहले से compressed source को low bitrate पर convert करने से आवाज़ें पानी-सी लग सकती हैं, इसलिए moderate bitrate थोड़ी बड़ी file के लायक है। अगर WebM में audio track है ही नहीं, तो निकालने को कुछ नहीं है और result silent होगा या fail हो जाएगा।",
+    "faqs": [
+      [
+        "क्या MP3 original जितनी अच्छी सुनाई देगी?",
+        "Speech और रोज़ की listening के लिए यह बहुत नज़दीक सुनाई देगी, क्योंकि ठीक-ठाक bitrate पर MP3 वही संभालता है जो कान सबसे ज़्यादा नोटिस करते हैं। यह वह quality नहीं जोड़ सकती जो WebM में थी ही नहीं, और lossy formats के बीच बार-बार conversion से आवाज़ धीरे-धीरे बिगड़ती है।"
+      ],
+      [
+        "अगर मेरी WebM silent screen recording हो तो?",
+        "तब निकालने के लिए audio है ही नहीं, और conversion उसे गढ़ नहीं सकता। पहले जांच लें कि file आवाज़ के साथ चलती है — अगर वह silent है, तो आपको अलग से voiceover record करके उसे video के साथ merge करना पड़ सकता है।"
+      ],
+      [
+        "क्या convert करने के बाद MP3 को trim कर सकता हूँ?",
+        "हाँ, और conversion के बाद trim करना आमतौर पर आसान होता है क्योंकि MP3 editors और cutters हर जगह हैं। पहले पूरी file convert करें, फिर ringtone, clip या quote के लिए ठीक वही हिस्सा काटें जो आपको चाहिए।"
+      ],
+      [
+        "MP3 WebM से इतनी छोटी क्यों है?",
+        "Video data file size पर हावी रहता है, अक्सर audio से दस गुना या उससे ज़्यादा। Picture track हटाकर सिर्फ़ आवाज़ encode करना ही MP3 को तुलना में छोटा बनाता है, अच्छी quality पर भी।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "webm-to-mp4",
+        "WebM to MP4"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ]
+    ]
+  },
+  "png-to-pdf": {
+    "intro": [
+      "PNG screenshots, diagrams और साफ़ किनारों या transparent backgrounds वाले graphics के लिए perfect है, लेकिन खुली हुई image submit करने, print करने या file करने के लिए अटपटी चीज़ है। PDF image को fixed size और margins वाले ठीक-ठाक document page में लपेट देता है, जिसे offices, portals और printers हर जगह स्वीकार करते हैं। PNG को PDF में बदलना तस्वीर को काग़ज़ी काम बना देता है।",
+      "यह तब सामने आता है जब सबूत या artwork को document के रूप में सफ़र करना हो। Payment का screenshot, scanned signature, report के लिए chart, या design proof — सब PDF के रूप में संभालने में आसान हो जाते हैं — यह अंदाज़े के मुताबिक print होता है, email में साफ़ attach होता है, और बाकी pages के साथ merge होकर एक file बन सकता है। Image खुद उतनी ही sharp रहती है जितनी थी।"
+    ],
+    "uses": [
+      "Screenshot या scanned image उस portal पर submit करें जो सिर्फ़ PDF लेता है।",
+      "Chart, diagram या design proof को printable document page के रूप में भेजें।",
+      "कई PNG images को records या sharing के लिए एक PDF file में जोड़ें।",
+      "Image को printer के अंदाज़े के बजाय नियंत्रित page size पर print करें।"
+    ],
+    "watch": "PNG के पास pixels होते हैं, भौतिक size नहीं, इसलिए PDF page के dimensions conversion के समय मानी गई resolution पर निर्भर करते हैं — छोटी image को पूरे page तक खींचने पर वह print में नरम दिखेगी। Transparency किसी background पर समतल हो जाती है, आमतौर पर सफ़ेद पर। बड़ी PNGs बड़ी PDFs भी बनाती हैं, इसलिए अगर PDF को upload limit में समाना है तो पहले image को compress करना मदद करता है।",
+    "faqs": [
+      [
+        "क्या मैं कई PNGs को एक PDF में डाल सकता हूँ?",
+        "हाँ, हर image एक ही PDF में अपना page बन सकती है, जो scanned pages या screenshots के set के लिए बेहतरीन है। Convert करने से पहले images को सही क्रम में रखें, या बाद में organise tool से pages फिर से जमाएं।"
+      ],
+      [
+        "मेरी image PDF page पर छोटी क्यों दिखती है?",
+        "Converter pixels को resolution के अंदाज़े से page size पर जमाता है, इसलिए low-resolution PNG page का सिर्फ़ एक हिस्सा घेर सकती है। बड़ी source image, या page में समाने के लिए scale करना, detail गढ़े बिना sheet को ठीक से भर देता है।"
+      ],
+      [
+        "क्या screenshot का text sharp रहेगा?",
+        "हाँ, PNG text के किनारे crisp रखता है और PDF उन pixels को संभालता है, इसलिए screenshots zoom करने पर पढ़ने लायक रहते हैं। फिर भी text image का हिस्सा ही है, इसलिए OCR लगाए बिना उसे select या search नहीं किया जा सकता।"
+      ],
+      [
+        "Transparent background का क्या होता है?",
+        "PDF pages opaque होते हैं, इसलिए transparency समतल हो जाती है, आमतौर पर सफ़ेद पर। Logos और stickers सफ़ेद page पर दिखेंगे, उनके पीछे जो है उस पर तैरते हुए नहीं, जो आमतौर पर documents को चाहिए भी यही होता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ],
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  },
+  "pdf-to-png": {
+    "intro": [
+      "PDF document format है — pages पढ़ने, print करने और file करने के लिए बने हैं, लेकिन slide, chat message या web page में आसानी से नहीं डाले जा सकते। PNG image format है जो उन सभी जगहों में समाता है, साफ़ किनारों और text व diagrams की साफ़ rendering के साथ। PDF को PNG में बदलना हर page को ऐसी तस्वीर बना देता है जिसे आप वहाँ इस्तेमाल कर सकते हैं जहाँ images का स्वागत है।",
+      "ज़रूरत आमतौर पर presentation और sharing की होती है। Report का एक page slide का visual बन जाता है, certificate profile या portfolio के लिए image बन जाता है, और chart वाला page messaging app में भेजा जा सकता है जहाँ पाने वाले सच में उसे देखेंगे। यह तब भी मदद करता है जब form या website image upload मांगता है और documents मना कर देता है।"
+    ],
+    "uses": [
+      "Report page या chart को slides या presentation के लिए image में बदलें।",
+      "Certificate या notice को chat या social media में तस्वीर के रूप में share करें।",
+      "Document page को उस form पर upload करें जो images लेता है लेकिन PDF नहीं।",
+      "Website या listing के लिए document का preview thumbnail बनाएं।"
+    ],
+    "watch": "Page pixels बन जाता है, इसलिए text selectable या searchable नहीं रहता और links काम करना बंद कर देते हैं। Resolution सब तय करता है — बहुत कम हो तो छोटा print धुंधला हो जाता है, बहुत ज़्यादा हो तो file फूल जाती है। Multi-page PDFs हर page के लिए एक image बनाती हैं, जो संभालने के लिए बहुत-सी files हो सकती हैं। PDF को master रखें और PNGs को presentation copies मानें।",
+    "faqs": [
+      [
+        "मुझे कौन-सी resolution चुननी चाहिए?",
+        "Screen इस्तेमाल और slides के लिए, page को लगभग 1500 से 2000 pixels चौड़ा render करने वाली moderate resolution बिना विशाल file के sharp दिखती है। Print के लिए इससे ऊपर जाएं। अगर छोटा text मायने रखता है, तो बड़ी तरफ़ झुकें और ज़रूरत हो तो बाद में compress कर लें।"
+      ],
+      [
+        "Multi-page PDF के साथ क्या होता है?",
+        "हर page अलग PNG बनता है, आमतौर पर क्रम में numbered। अगर आपको सिर्फ़ एक page चाहिए, तो पहले उस page को split या extract करने से आप दर्जनों images छांटने से बच जाते हैं।"
+      ],
+      [
+        "क्या PNG background transparent होगा?",
+        "PDF pages आमतौर पर सफ़ेद पर render होते हैं, इसलिए PNG का background transparency के बजाय सफ़ेद होगा। यह वैसा ही है जैसा document print होने पर दिखता है और ज़्यादातर slides व uploads के अनुकूल है।"
+      ],
+      [
+        "क्या मैं इसके बजाय PDF के अंदर की सिर्फ़ images निकाल सकता हूँ?",
+        "Convert करना पूरे page को, text समेत, एक तस्वीर के रूप में render करता है। अगर आपको PDF में embedded photo या logo उसकी original quality पर चाहिए, तो images निकालना अलग काम है — page render उसे सिर्फ़ page resolution पर शामिल कर सकता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "pdf-to-jpg",
+        "PDF to JPG"
+      ],
+      [
+        "split-pdf",
+        "Split PDF"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ]
+    ]
+  },
+  "heic-to-png": {
+    "intro": [
+      "HEIC वह photo format है जो आधुनिक iPhones default रूप से save करते हैं। यह बेहतरीन quality को छोटी files में दबा देता है, लेकिन बाकी दुनिया अभी साथ नहीं आई है — कई Windows PCs, Android phones, websites और office tools इसे अब भी नहीं खोल सकते। PNG सुरक्षित उल्टा है, lossless image format जिसे लगभग सब कुछ दिखा देता है। HEIC को PNG में बदलना iPhone photo को हर जगह पढ़ने लायक बना देता है।",
+      "समस्या आमतौर पर सबसे बुरे समय पर सामने आती है — photo form में attach नहीं होती, साथी को खाली file दिखती है, या website upload मना कर देती है। PNG में बदलना compatibility सुलझाता है और हर pixel संभालकर रखता है, जो screenshots, documents और graphics के अनुकूल है जहाँ sharpness मायने रखती है। सौदा size का है, क्योंकि PNG files HEIC originals से कहीं बड़ी होती हैं।"
+    ],
+    "uses": [
+      "iPhone photo को उस Windows PC या Android phone पर खोलें जो HEIC मना करता है।",
+      "Photo को उस website या form पर upload करें जो PNG लेता है लेकिन HEIC नहीं।",
+      "iPhone picture को बिना HEIC support वाले software में, बिना loss के, edit करें।",
+      "Screenshot या document photo को अधिकतम sharpness के साथ share करें।"
+    ],
+    "watch": "PNG lossless है और इसलिए भारी है — एक ही photo कई गुना बड़ी हो सकती है, जो email limits और storage के लिए मायने रखता है। आम photographs के लिए JPG आमतौर पर ज़्यादा व्यावहारिक conversion है, जो size के छोटे-से हिस्से में quality ऊंची रखता है। यह भी नोट करें कि location और camera metadata PNG में साथ आ सकता है, इसलिए संवेदनशील photos सार्वजनिक रूप से share करने से पहले EXIF data हटा दें।",
+    "faqs": [
+      [
+        "मुझे अपनी iPhone photos के लिए PNG चुनना चाहिए या JPG?",
+        "रोज़ की उन photographs के लिए JPG चुनें जिन्हें आप share या store करना चाहते हैं, क्योंकि मिलती-जुलती visual quality पर files कहीं छोटी होती हैं। PNG तब चुनें जब image screenshot, diagram या document हो जहाँ crisp किनारे मायने रखते हैं, या जब आप उसे आगे edit करेंगे और कोई compression loss नहीं चाहते।"
+      ],
+      [
+        "क्या converted photo बिल्कुल वैसी ही दिखेगी?",
+        "हाँ, PNG lossless है, इसलिए pixels ठीक वैसे संभले रहते हैं जैसे HEIC से decode हुए थे। Colours का काफ़ी मेल खाना चाहिए, हालांकि wide-gamut displays पर बहुत हल्के फ़र्क़ दिख सकते हैं। दिखने वाला बदलाव file size है, quality नहीं।"
+      ],
+      [
+        "क्या conversion photo से location data हटा देता है?",
+        "अपने आप नहीं। GPS coordinates जैसी metadata नई file में copy हो सकती है। अगर आप सार्वजनिक रूप से share कर रहे हैं, तो पहले image को EXIF remover से गुज़ारें ताकि आपके घर या काम की जगह की location तस्वीर में embedded न रहे।"
+      ],
+      [
+        "मेरी iPhone photos पहले HEIC होती ही क्यों हैं?",
+        "Phone की camera settings storage बचाने के लिए high-efficiency format को तरजीह देती हैं और quality बनाए रखती हैं। आप settings में camera को ज़्यादा compatible mode पर बदल सकते हैं, लेकिन मौजूदा photos को, जब दूसरे devices उन्हें न खोल सकें, तब भी convert करना पड़ेगा।"
+      ]
+    ],
+    "tools": [
+      [
+        "heic-to-jpg",
+        "HEIC to JPG"
+      ],
+      [
+        "heic-to-pdf",
+        "HEIC to PDF"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "remove-exif",
+        "Remove EXIF"
+      ]
+    ]
+  },
+  "heic-to-pdf": {
+    "intro": [
+      "iPhone से आई HEIC photos छोटी और sharp होती हैं, लेकिन यही वे files भी हैं जिन्हें form, portal या office computer सबसे ज़्यादा मना करता है। PDF वह format है जिस पर वही systems सबसे ज़्यादा भरोसा करते हैं। HEIC को PDF में बदलना आपकी photo को ऐसे document page में डाल देता है जो upload, print और खुल जाता है, बिना किसी को यह जाने कि HEIC क्या है।",
+      "यह photo का नहीं, document का workflow है। Photographed ID proof, phone पर खींचा गया signed form, receipt, या handwritten notes का page अक्सर PDF के रूप में submit करना पड़ता है, और phone सिर्फ़ HEIC देता है। Conversion एक कदम में यह खाई पाट देता है, और कई photos एक ही submission के लिए तैयार file के लगातार pages बन सकती हैं।"
+    ],
+    "uses": [
+      "Photographed ID, certificate या signed form को PDF upload के रूप में submit करें।",
+      "Documents की कई phone photos को एक multi-page PDF में जोड़ें।",
+      "Receipt या bill की photo को reimbursement के लिए printable document के रूप में भेजें।",
+      "Photographed records को अपने बाकी documents वाले ही format में archive करें।"
+    ],
+    "watch": "Photo document page पर रखी जाती है, इसलिए orientation मायने रखता है — टेढ़ी खींची गई capture, rotate किए बिना, टेढ़ी ही रहती है, और दूर से लिया गया shot document को page पर छोटा छोड़ देता है और margins बर्बाद करता है। Convert करने से पहले document तक कसकर crop करने से PDF कहीं ज़्यादा पढ़ने लायक बनती है। याद रखें कि PDF अब भी photo metadata साथ रख सकती है, इसलिए location privacy मायने रखती हो तो EXIF data हटा दें।",
+    "faqs": [
+      [
+        "क्या मैं कई HEIC photos को एक PDF में जोड़ सकता हूँ?",
+        "हाँ, हर photo क्रम में एक page बनती है, जो multi-page document submissions को ठीक यही चाहिए। Photos को पहले पढ़ने के क्रम में जमाएं, और submit करने से पहले जांच लें कि हर page सीधा है।"
+      ],
+      [
+        "मेरा document PDF में छोटा या टेढ़ा क्यों दिखता है?",
+        "Converter पूरी photo को page पर रखता है, table के किनारों और background समेत। Convert करने से पहले document की सीमाओं तक crop करना और shot को सीधा करना ऐसा page बनाता है जो ठीक-ठाक scan जैसा दिखता है।"
+      ],
+      [
+        "जहाँ scan मांगा गया हो, वहाँ क्या photo PDF स्वीकार होती है?",
+        "आमतौर पर हाँ, अगर image sharp, पूरी और पढ़ने लायक हो, क्योंकि पाने वाला system सिर्फ़ PDF देखता है। चमक, परछाइयां और कटे हुए कोने मना किए जाने की आम वजहें हैं, इसलिए जो page साफ़ पढ़ने लायक न हो, उसे फिर खींचें।"
+      ],
+      [
+        "लोगों के साथ photos share करने के लिए PDF में बदलूँ या JPG में?",
+        "लोगों के लिए JPG ज़्यादा दोस्ताना है — यह chats और galleries में inline दिखती है। PDF systems और काग़ज़ी काम के लिए है — uploads, printing और filing। यह चुनें कि file किसे या किस चीज़ को मिलती है।"
+      ]
+    ],
+    "tools": [
+      [
+        "heic-to-jpg",
+        "HEIC to JPG"
+      ],
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ],
+      [
+        "scan-document",
+        "Scan Document"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "bmp-to-jpg": {
+    "intro": [
+      "BMP सबसे पुराने image formats में से एक है, जो pixels को लगभग बिना compression के store करता है। इसी सादगी ने इसे शुरुआती Windows software और कुछ scanners व instruments में default बनाया, लेकिन यह बहुत आम तस्वीरों के लिए भी विशाल files बनाता है। JPG photographs को समझदारी से compress करता है — visual quality ऊंची रखता है और size नाटकीय रूप से घटा देता है। BMP को JPG में बदलना ज़्यादातर image को ले जाने लायक बनाने के बारे में है।",
+      "आपको BMP आमतौर पर तब मिलती है जब पुराना software, screenshot tool या कोई ख़ास device बिना पूछे एक save कर देता है। फिर file email में attach होने से मना करती है, uploads में रेंगती है, और phone पर preview भी नहीं हो सकती। JPG version हर जगह खुलता है, seconds में upload होता है, और screen पर वैसा ही दिखता है, इसीलिए यह conversion office और lab के काम का चुपचाप चलने वाला मुख्य काम है।"
+    ],
+    "uses": [
+      "विशाल BMP screenshot या scan को छोटा करें ताकि वह email या upload हो सके।",
+      "पुराने software से आई image को phones और आधुनिक apps पर मौजूद लोगों के साथ share करें।",
+      "Uncompressed BMP files के archives को convert करके storage खाली करें।",
+      "उन websites और forms के लिए images तैयार करें जो JPG लेते हैं लेकिन BMP नहीं।"
+    ],
+    "watch": "JPG lossy है, इसलिए crisp line art, diagrams और text screenshots के किनारों के आसपास धुंधले घेरे आ सकते हैं, ख़ासकर आक्रामक compression पर। ऐसे graphics के लिए PNG अक्सर बेहतर target है। दूसरी ओर, photographs खूबसूरती से convert होती हैं। अगर BMP measurement या print के लिए master copy है, तो उसे रखें और JPG को working copy के रूप में share करें।",
+    "faqs": [
+      [
+        "JPG कितनी छोटी होगी?",
+        "Photographs के लिए अक्सर दस से बीस गुना छोटी, क्योंकि BMP लगभग हर pixel raw store करता है जबकि JPG वह detail छोड़ देता है जिसे आंख नज़रअंदाज़ करती है। Flat colours वाले सीधे graphics और भी नाटकीय रूप से compress होते हैं, हालांकि उनके लिए PNG ज़्यादा अनुकूल हो सकता है।"
+      ],
+      [
+        "मेरे converted screenshot का text धुंधला क्यों दिखता है?",
+        "JPG compression सफ़ेद पर काले text जैसे साफ़, high-contrast किनारों से जूझता है और अक्षरों के आसपास हल्के artefacts बना देता है। ऊंची quality setting इसे घटाती है, और text से भरे screenshots के लिए PNG हर किनारा बिल्कुल crisp रखता है।"
+      ],
+      [
+        "क्या conversion के दौरान colours बदलेंगे?",
+        "आम viewing के लिए उन्हें मूल रूप से एक जैसा ही रहना चाहिए। Low quality settings पर smooth gradients में बहुत हल्के खिसकाव हो सकते हैं, जो आसमान या परछाइयों में banding के रूप में दिखते हैं। Moderate से high quality setting व्यवहार में इससे बचाती है।"
+      ],
+      [
+        "क्या ज़रूरत पड़ने पर बाद में वापस BMP में बदल सकता हूँ?",
+        "आप बदल सकते हैं, लेकिन JPG ने जो detail छोड़ी, वह वापस नहीं आती — नई BMP बस एक बड़ी file होगी जिसमें image का JPG वाला version होगा। Original BMPs सिर्फ़ वहाँ रखें जहाँ उनके exact pixels सच में मायने रखते हों।"
+      ]
+    ],
+    "tools": [
+      [
+        "bmp-to-png",
+        "BMP to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "jpg-to-bmp",
+        "JPG to BMP"
+      ]
+    ]
+  },
+  "gif-to-jpg": {
+    "intro": [
+      "GIF छोटी looping animations के लिए मशहूर है, लेकिन यह 256 colours तक सीमित पुराना still-image format भी है। JPG photographs के लिए बनाया गया था — लाखों colours और कुशल compression के साथ — और इसे हर upload form और gallery स्वीकार करती है। GIF को JPG में बदलना still image को उस format में निकालता है जिसकी बाकी दुनिया उम्मीद करती है।",
+      "ज़रूरत तब पड़ती है जब GIF को photograph जैसा व्यवहार करना हो। Product image, saved graphic या animation का सबसे अच्छा frame किसी document, listing या form में जाना पड़ सकता है जो GIF को सीधे मना करता है। JPG version photo जैसी content के लिए छोटा होता है, एक जैसा दिखता है, और उस दानेदार dithering से बचता है जिससे GIF उन colours का दिखावा करता है जिन्हें वह store नहीं कर सकता।"
+    ],
+    "uses": [
+      "GIF graphic को उस document, listing या form में इस्तेमाल करें जो सिर्फ़ JPG लेता है।",
+      "Animated GIF से still frame को share करने लायक photo के रूप में save करें।",
+      "Photo जैसी GIF का size घटाएं ताकि uploads और pages तेज़ हों।",
+      "GIF के रूप में store हुई image को ज़्यादा smooth, समृद्ध colour के साथ print करें।"
+    ],
+    "watch": "Animation नहीं बचती — JPG एक frame रखती है, आमतौर पर पहला, जो वह frame न भी हो जो आपको चाहिए था। Transparency भी खो जाती है और किसी background पर समतल हो जाती है। और क्योंकि GIF ने colours पहले ही सीमित कर दिए थे, conversion वे shades वापस नहीं ला सकता जो कभी store हुए ही नहीं — banded या dithered original वैसा ही रहता है, बस नए container में।",
+    "faqs": [
+      [
+        "Animated GIF का कौन-सा frame JPG बनता है?",
+        "आमतौर पर पहला frame, जो कभी-कभी खाली या fade-in होता है। अगर आपको चाहिए वाला frame animation में बाद में है, तो आपको पहले वह ख़ास frame निकालना होगा, फिर उसे JPG में बदलना होगा।"
+      ],
+      [
+        "Transparent background का क्या होता है?",
+        "JPG में transparency नहीं होती, इसलिए transparent जगहें भर दी जाती हैं, आमतौर पर सफ़ेद से। उन logos और stickers के लिए जिन्हें दूसरी content के ऊपर तैरना हो, PNG सही target है।"
+      ],
+      [
+        "क्या JPG GIF से बेहतर दिखेगी?",
+        "यह लगभग वैसी ही दिखेगी, क्योंकि GIF की 256-colour सीमा ने quality पहले ही तय कर दी थी। फ़ायदे compatibility और, photographic content के लिए, अक्सर file size के हैं — extra detail के नहीं।"
+      ],
+      [
+        "GIF को वैसा ही कब रखना चाहिए?",
+        "उसे तब रखें जब animation खुद ही मक़सद हो, जैसे reaction clip या looping demonstration। सिर्फ़ तब convert करें जब हर जगह स्वीकार होने वाले format में still image ही वह हो जो आपको सच में चाहिए।"
+      ]
+    ],
+    "tools": [
+      [
+        "gif-to-png",
+        "GIF to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ],
+      [
+        "mp4-to-gif",
+        "MP4 to GIF"
+      ]
+    ]
+  },
+  "svg-to-jpg": {
+    "intro": [
+      "SVG artwork को scalable shapes के रूप में store करता है, जो web पर logos और illustrations के लिए perfect है, लेकिन रोज़ की कई मंज़िलें अब भी सीधी photograph जैसी image मांगती हैं। JPG उनमें सबसे ज़्यादा स्वीकार होने वाला है — हर form, gallery, document और social platform उसे लेता है। SVG को JPG में बदलना आपकी vector artwork को ऐसी fixed image में render करता है जो कहीं भी जाती है।",
+      "यह व्यावहारिक चुनाव तब है जब मंज़िल ख़ास तौर पर JPG पर अड़ी हो, जैसा कई upload forms, marketplaces और पुराने systems करते हैं। Listing के लिए logo, document के लिए illustration, या presentation के लिए diagram अंदाज़ा लगाने लायक size वाली सीधी image file बन जाता है। Artwork ठीक वैसी render होती है जैसी बनाई गई थी, उस resolution पर जो आप चुनते हैं। यही अंदाज़ा लगाने लायक होना वह है जो fixed layouts, listings और document templates को image से चाहिए।"
+    ],
+    "uses": [
+      "Logo या illustration को उस form या marketplace पर upload करें जो JPG मांगता है।",
+      "Vector artwork को documents और slides में standard image के रूप में रखें।",
+      "Design उन clients के साथ share करें जिनके tools SVG files नहीं खोल सकते।",
+      "Listings या portfolios के लिए artwork की fixed-size preview image बनाएं।"
+    ],
+    "watch": "JPG में transparency नहीं होती, इसलिए artwork किसी background पर समतल हो जाती है, आमतौर पर सफ़ेद पर — गहरे backgrounds के लिए बना logo अपने आसपास सफ़ेद डिब्बा लेकर आएगा। Compression साफ़ किनारों और flat colour सीमाओं को भी नरम कर सकता है, जिनसे vector art भरी होती है। अगर transparency या बिल्कुल crisp किनारे मायने रखते हैं, तो PNG बेहतर export है — JPG तब चुनें जब compatibility या कोई ख़ास ज़रूरत उसे मांगे।",
+    "faqs": [
+      [
+        "मेरे logo के आसपास सफ़ेद डिब्बा क्यों है?",
+        "क्योंकि JPG transparency store नहीं कर सकती, artwork के आसपास की खाली जगह सफ़ेद से भर दी गई। अगर logo को colours या photos के ऊपर बैठना है, तो इसके बजाय PNG में export करें, जो transparent background संभालकर रखता है।"
+      ],
+      [
+        "JPG किस size पर render करूँ?",
+        "कम से कम उतनी बड़ी render करें जितनी सबसे बड़ी जगह वह दिखाई जाएगी, आदर्श रूप से sharp screens के लिए दोगुनी। SVG के विपरीत, JPG बाद में बिना blur हुए scale up नहीं हो सकती, इसलिए अभी का उदार size फिर export करने से बचाता है।"
+      ],
+      [
+        "Flat colours किनारों के पास हल्के गंदे क्यों दिखते हैं?",
+        "JPG compression photographs के लिए tuned है और जहाँ flat colours मिलते हैं वहाँ हल्के artefacts ला सकता है। ऊंची quality setting इसे कम से कम करती है। Logos और diagrams के लिए PNG इस समस्या से पूरी तरह बचता है और ठीक-ठाक छोटा भी रहता है।"
+      ],
+      [
+        "क्या JPG को वापस editable vector बनाया जा सकता है?",
+        "वफ़ादारी से नहीं। Tracing tools shapes का अंदाज़ा लगा सकते हैं, लेकिन original paths, layers और text चले गए। SVG को अपना master रखें और हर JPG को फेंक देने लायक export मानें।"
+      ]
+    ],
+    "tools": [
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ]
+    ]
+  },
+  "xls-to-xlsx": {
+    "intro": [
+      "XLS spreadsheet software के पुराने versions का legacy spreadsheet format है, जो archives, government downloads और लंबे समय से चली आ रही office files में अब भी मिलता है। XLSX उसका आधुनिक उत्तराधिकारी है — छोटी files, कहीं बड़ी row और column सीमाएं, और नए features का बेहतर support। XLS को XLSX में बदलना पुरानी workbook को उस format में लाता है जिसकी मौजूदा tools उम्मीद करते हैं।",
+      "पुरानी files आधुनिक घर्षण पैदा करती हैं। Bank statement, supplier से आई price list, या दशक पुराना record warnings के साथ खुल सकता है, नए functions खो सकता है, या उन upload systems द्वारा मना किया जा सकता है जो सिर्फ़ XLSX लेते हैं। एक बार, ठीक से convert करने से data और formulas बने रहते हैं, compatibility warnings हट जाती हैं, और आमतौर पर file उसी समय छोटी भी हो जाती है। यह एक बार की सफ़ाई है जो file के हर बार खुलने पर बार-बार की warnings बचाती है।"
+    ],
+    "uses": [
+      "Archived workbook को आधुनिक बनाएं ताकि मौजूदा spreadsheet apps उसे साफ़ खोलें।",
+      "Spreadsheet को उस portal या system पर upload करें जो सिर्फ़ XLSX लेता है।",
+      "जब बढ़ता dataset अब XLS में न समाए तो पुरानी row सीमा से निकलें।",
+      "Data उन साथियों के साथ share करें जिन्हें legacy files से errors या warnings दिखती हैं।"
+    ],
+    "watch": "बहुत पुरानी workbooks में macros, custom formats या ऐसे features हो सकते हैं जो perfect ढंग से नहीं बदलते, और दूसरी files के external links टूट सकते हैं अगर paths बदल गए हों। Formulas आमतौर पर आगे जाते हैं, लेकिन conversion के बाद कुछ calculated cells को original से मिलाकर जांच लें। जब तक नई file में totals, dates और कोई charts जांच न लें, XLS को छुए बिना रखें।",
+    "faqs": [
+      [
+        "क्या मेरे formulas और formatting बचेंगे?",
+        "Standard formulas, number formats, colours और merged cells भरोसेमंद ढंग से convert होते हैं। Macros अपवाद हैं — XLSX उन्हें store नहीं करता, इसलिए macro से चलने वाली workbook को इसके बजाय macro-enabled format चाहिए। Charts आमतौर पर आगे जाते हैं लेकिन उन्हें आंख से जांचना बनता है।"
+      ],
+      [
+        "XLSX file छोटी क्यों है?",
+        "XLSX अपनी content को compress करता है, जबकि पुराना binary format data को कम कुशलता से store करता था। वही workbook आमतौर पर ध्यान देने लायक छोटी हो जाती है, जो email limits और storage में मदद करता है।"
+      ],
+      [
+        "XLS कौन-सी सीमाएं लगाता है जिन्हें XLSX हटाता है?",
+        "पुराना format sheet को लगभग 65,536 rows और 256 columns पर रोक देता है, जिन्हें आधुनिक datasets जल्दी पार कर जाते हैं। XLSX उन सीमाओं को दस लाख से ज़्यादा rows और सोलह हज़ार से ज़्यादा columns तक उठा देता है।"
+      ],
+      [
+        "क्या conversion के बाद नए spreadsheet features आ सकते हैं?",
+        "हाँ। File के XLSX होते ही मौजूदा functions, conditional formatting के विकल्प और बड़ी tables उपलब्ध हो जाती हैं। Conversion खुद features नहीं जोड़ता — यह वह छत हटाता है जो उन्हें रोकती थी।"
+      ]
+    ],
+    "tools": [
+      [
+        "xlsx-to-xls",
+        "XLSX to XLS"
+      ],
+      [
+        "xls-to-csv",
+        "XLS to CSV"
+      ],
+      [
+        "xlsx-to-csv",
+        "XLSX to CSV"
+      ],
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ]
+    ]
+  },
+  "xlsx-to-xls": {
+    "intro": [
+      "XLSX मौजूदा spreadsheet standard है, लेकिन हर system आगे नहीं बढ़ा है। पुराने accounting packages, legacy office software और कुछ संस्थागत upload portals अब भी पुराने XLS format पर अड़े हैं। XLSX को XLS में बदलना ऐसी workbook बनाता है जिसे वे systems पढ़ सकें, नए format की बड़ी सीमाओं और features की कीमत पर।",
+      "यह पीछे की ओर का conversion compatibility की मरम्मत है, upgrade नहीं। आप यह तब करते हैं जब पाने वाले का software आपकी file मना कर दे, जब पुरानी machine को data खोलना हो, या जब portal की validation सिर्फ़ legacy extension लेती हो। ध्यान से किया जाए तो numbers, formulas और बुनियादी formatting सही-सलामत पहुंचते हैं और दूसरी तरफ़ आख़िरकार आपकी spreadsheet खोल सकती है। मक़सद बस ऐसी file है जिसे दूसरी तरफ़ बिना phone call के खोल सके।"
+    ],
+    "uses": [
+      "Workbook को उस पुराने accounting या office software को भेजें जो XLSX मना करता है।",
+      "उस legacy portal पर upload करें जो सिर्फ़ XLS extension को validate करता है।",
+      "Data उस office के साथ share करें जो अब भी बहुत पुराने spreadsheet versions चला रहा है।",
+      "उस legacy system में डालें जो XLS import करता है लेकिन आधुनिक formats नहीं।"
+    ],
+    "watch": "पुराने format की कठोर छतें हैं — प्रति sheet लगभग 65,536 rows और 256 columns — इसलिए बड़ा data काट दिया जाएगा या मना कर दिया जाएगा। नए functions, कुछ conditional formatting और आधुनिक chart types छूट सकते हैं या static values में बदल सकते हैं। अपना XLSX master हमेशा रखें, और XLS को कहीं ज़रूरी जगह भेजने से पहले उसमें row counts और totals जांच लें।",
+    "faqs": [
+      [
+        "अगर मेरी sheet में XLS की अनुमति से ज़्यादा rows हों तो क्या होता है?",
+        "पुरानी सीमा से आगे की rows store नहीं हो सकतीं और खो जाएंगी या conversion को fail कर देंगी। बहुत बड़े data को sheets या files में बांटें, या जांचें कि पाने वाला system इसके बजाय CSV ले सकता है या नहीं, जिसकी ऐसी कोई छत नहीं है।"
+      ],
+      [
+        "क्या नए formulas अब भी calculate करेंगे?",
+        "पुराने format के बाद आए functions अपने आख़िरी calculated values में बदल सकते हैं या पुराने software में errors दे सकते हैं। अगर पाने वाले को सिर्फ़ numbers चाहिए, तो values ठीक हैं — अगर उन्हें formulas edit करने हैं, तो classic functions पर ही रहें।"
+      ],
+      [
+        "कोई अब भी XLS क्यों मांगेगा?",
+        "लंबे समय से चले आ रहे संस्थागत systems, पुराने accounting packages और fixed upload validations धीरे बदलते हैं। ज़रूरत आमतौर पर पाने वाले system की उम्र के बारे में होती है, format के बेहतर होने के बारे में नहीं।"
+      ],
+      [
+        "क्या आगे-पीछे convert करने से हर बार quality खोती है?",
+        "XLS की ओर जाने में छूटे features XLSX में वापस convert करने पर लौटते नहीं। इसीलिए XLS को delivery copy मानना चाहिए, और आपका XLSX वह master रहना चाहिए जिसे आप edit करते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "xls-to-xlsx",
+        "XLS to XLSX"
+      ],
+      [
+        "xlsx-to-csv",
+        "XLSX to CSV"
+      ],
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ],
+      [
+        "csv-to-xls",
+        "CSV to XLS"
+      ]
+    ]
+  },
+  "pdf-to-epub": {
+    "intro": [
+      "PDF document को किसी ख़ास size के लिए बने pages में जमा देता है, जो print के लिए बढ़िया है और phone पर अटपटा — छोटा text, लगातार pinching और zooming, screen से बाहर भागती lines। EPUB पढ़ने के लिए बना है, text को screen और आपके चुने font size के हिसाब से reflow करता है। PDF को EPUB में बदलना कठोर document को आरामदायक ebook बना देता है।",
+      "लंबे documents में ही इसका फ़ायदा मिलता है। Novel, textbook का chapter, लंबी report या study notes का set e-reader या phone app पर पढ़ने लायक बन जाता है — adjustable text, bookmarks और night mode के साथ। A4 paper के लिए बने page से लड़ने के बजाय आपको बहता हुआ text मिलता है जो वहाँ और वैसे ढल जाता है जहाँ और जैसे आप पढ़ते हैं। Commutes और सोने से पहले की reading के लिए यही फ़र्क़ तय करता है कि document पढ़ा भी जाएगा या नहीं।"
+    ],
+    "uses": [
+      "लंबी PDF किताब या report को phone या e-reader पर आराम से पढ़ें।",
+      "Study material को adjustable font size और bookmarks वाली ebook में बदलें।",
+      "Document को उन पढ़ने वालों के लिए सुलभ बनाएं जिन्हें बड़ा text चाहिए।",
+      "खुली PDFs के बजाय reading app में documents की library साथ रखें।"
+    ],
+    "watch": "Reflow करना व्याख्या है, जादू नहीं। Multi-column layouts, tables, footnotes और page headers गड़बड़ हो सकते हैं या मुख्य text के साथ गुथ सकते हैं, और scanned PDFs को, reflow होने लायक कोई text मौजूद होने से पहले, OCR चाहिए। जिन documents में exact layout मायने रखता है, जैसे forms, slides या illustrated manuals, उन्हें आमतौर पर PDF ही छोड़ना बेहतर है। EPUB पर भरोसा करने से पहले कुछ chapters जांच लें।",
+    "faqs": [
+      [
+        "Text का क्रम कुछ जगहों पर गड़बड़ क्यों है?",
+        "Converter को page पर positions से पढ़ने के क्रम का अंदाज़ा लगाना पड़ता है, और columns, sidebars, headers व footers उस अंदाज़े को भटका सकते हैं। सीधे single-column documents साफ़ convert होते हैं — जटिल magazine जैसे layouts में ही errors घुसते हैं।"
+      ],
+      [
+        "Images और tables का क्या होता है?",
+        "Images EPUB में साथ जाती हैं और अपनी original जगह के पास रखी जाती हैं, हालांकि size बदल सकता है। Tables कमज़ोर कड़ी हैं और पढ़ने में मुश्किल lines में टूट सकती हैं, ख़ासकर चौड़ी वाली। Tables से भरे documents के लिए PDF को साथ रखना समझदारी है।"
+      ],
+      [
+        "क्या मैं scanned PDF किताब convert कर सकता हूँ?",
+        "सिर्फ़ तब जब OCR text layer बना दे — scan pages की तस्वीरें है, और EPUB को reflow होने के लिए असली text चाहिए। OCR quality result तय करती है, इसलिए पुराने या ख़राब quality के scans में कुछ errors की उम्मीद रखें।"
+      ],
+      [
+        "क्या page numbers original PDF से मिलेंगे?",
+        "नहीं। EPUB text reflow होता है, इसलिए मिलाने के लिए fixed pages हैं ही नहीं। 'Page 42 देखें' जैसे references नहीं जमेगे, जो citations के लिए मायने रखता है — इसके बजाय chapter या section के references नोट करें।"
+      ]
+    ],
+    "tools": [
+      [
+        "epub-to-pdf",
+        "EPUB to PDF"
+      ],
+      [
+        "pdf-ocr",
+        "PDF OCR"
+      ],
+      [
+        "pdf-to-txt",
+        "PDF to TXT"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "mov-to-mp3": {
+    "intro": [
+      "MOV वह video format है जो phones और cameras आमतौर पर record करते हैं — तस्वीर और आवाज़ साथ लिए हुए ऐसी file में जो जल्दी बढ़ सकती है। MP3 सिर्फ़ आवाज़ रखता है, उस format में जिसे हर player, phone और car stereo समझता है। MOV को MP3 में बदलना ही recorded पल को सुनने लायक audio file बनाता है।",
+      "अक्सर audio ही संभालकर रखने वाली चीज़ होती है — phone पर filmed बच्चे की recitation, पीछे की कतार से recorded lecture, interview, या live गाया गया गाना। Video के रूप में यह store करने में भारी और फिर चलाने में अटपटा है — MP3 के रूप में यह background में चलता है, playlist में समाता है, और seconds में transcribe, trim या share किया जा सकता है। Conversion बस वह आवाज़ अलग कर देता है जो आपको चाहिए, उस तस्वीर से जिसकी आपको ज़रूरत नहीं।"
+    ],
+    "uses": [
+      "Phone पर recorded lecture, interview या performance से audio निकालें।",
+      "Filmed recitation या speech को आसान replay और sharing के लिए MP3 में बदलें।",
+      "Recorded audio को transcription या note-taking tools के लिए तैयार करें।",
+      "जब video track की अब ज़रूरत न हो तो storage बचाएं।"
+    ],
+    "watch": "तस्वीर छोड़ दी जाती है, इसलिए अगर video बाद में मायने रख सकता है तो MOV संभालकर रखें। Phone recordings में अक्सर असमान volume और background noise होता है — conversion उसे साफ़ करने के बजाय वफ़ादारी से संभालता है, और low bitrate उसे और बिगाड़ देगा। Music के लिए ठीक-ठाक bitrate चुनें, और लंबी file convert करने से पहले जांच लें कि recording में सच में audio है।",
+    "faqs": [
+      [
+        "क्या MP3 वैसी ही सुनाई देगी जैसी video सुनाई देती थी?",
+        "हाँ, रोज़ के मक़सदों के लिए। Audio track MP3 के रूप में फिर encode होती है, जो ठीक-ठाक bitrate पर speech के लिए पहचान में नहीं आती और music के लिए बहुत नज़दीक होती है। यह शोर भरी या दूर की recording को बेहतर नहीं बना सकती।"
+      ],
+      [
+        "क्या मैं video के सिर्फ़ एक हिस्से से audio निकाल सकता हूँ?",
+        "पहले पूरी file convert करें, फिर MP3 को उस हिस्से तक trim करें जो आपको चाहिए — audio cutters इसे सटीक और आसान बनाते हैं। Conversion के बाद trim करने से आप ठीक सुन भी सकते हैं कि कहाँ काटना है।"
+      ],
+      [
+        "MP3 MOV size का छोटा-सा हिस्सा क्यों है?",
+        "Video frames MOV file का भारी बहुमत खा जाते हैं। सिर्फ़ आवाज़ रखने से वह भारीपन हट जाता है, इसलिए लंबी recording भी छोटी audio file बन जाती है।"
+      ],
+      [
+        "अगर MOV में आवाज़ न हो या ग़लत audio track हो तो?",
+        "Silent recording silent या fail हुई MP3 बनाती है, क्योंकि निकालने को कुछ है ही नहीं। कुछ camera files में कई audio tracks होते हैं — अगर result ग़लत सुनाई दे, तो source track का चुनाव सबसे पहले जांचने वाली चीज़ है।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "mov-to-mp4",
+        "MOV to MP4"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ]
+    ]
+  },
+  "mp4-to-jpg": {
+    "intro": [
+      "MP4 frames का चलता हुआ क्रम है, लेकिन कभी-कभी एक ही frame काफ़ी होता है — goal का ठीक वही पल, whiteboard का साफ़ shot, product का वह angle जो झलककर निकल गया। JPG वह still image format है जिसे हर gallery, document और upload form स्वीकार करता है। MP4 को JPG में बदलना video से frames को काम की photographs के रूप में पकड़ता है।",
+      "यह बचाव और फिर इस्तेमाल का tool है। पारिवारिक कार्यक्रम की video से print करने लायक still मिलता है, recorded lesson अपना diagram slide दे देता है, security clip share करने लायक image बनाती है, और content creator अपनी ही footage से thumbnail निकालता है। Player controls के रास्ते में आए अटपटे screenshots के बजाय आपको video की अपनी resolution पर साफ़ frames मिलते हैं।"
+    ],
+    "uses": [
+      "अपनी video footage से thumbnail या cover image निकालें।",
+      "Recorded lesson से whiteboard, slide या diagram वाला frame save करें।",
+      "परिवार या कार्यक्रम की video से print या share करने के लिए still निकालें।",
+      "Clip से frame पकड़कर report या message में attach करें।"
+    ],
+    "watch": "Video frame उतना ही sharp होता है जितनी video — 720p clip मामूली image देती है जो बड़े print में नरम दिखेगी, और जहाँ चीज़ें तेज़ हिलीं वहाँ motion blur frames में जमा होता है। Video के compression artefacts भी still में साथ आते हैं। ऐसा पल चुनें जहाँ subject स्थिर और अच्छी रोशनी में हो, और camera-quality photograph के बजाय अच्छी screen image की उम्मीद रखें।",
+    "faqs": [
+      [
+        "मुझे ठीक वही frame कैसे मिलेगा जो चाहिए?",
+        "Video में उस पल का timestamp नोट करें और उसके आसपास frames निकालें, फिर सबसे sharp चुनें। Second के छोटे-से हिस्से के फ़र्क़ वाले frames, जब हलचल हो, बहुत अलग हो सकते हैं, इसलिए कई पकड़कर सबसे अच्छा चुनना भरोसेमंद तरीका है।"
+      ],
+      [
+        "JPG की resolution क्या होगी?",
+        "वही जो video frame की है — 1080p video 1920 गुणा 1080 की image देती है, 720p video 1280 गुणा 720 की। यह screens, thumbnails और छोटे prints के लिए भरपूर है, लेकिन बड़े posters के लिए नहीं।"
+      ],
+      [
+        "Still video से ज़्यादा धुंधला क्यों दिखता है जितना video लगता था?",
+        "हलचल बहुत कुछ छिपाती है — रुके हुए में आप वह blur और compression देखते हैं जिसे हलचल ने छिपा रखा था। स्थिर पल, अच्छी रोशनी और सबसे ऊंची resolution वाली source video चुनने से सबसे साफ़ result मिलता है।"
+      ],
+      [
+        "क्या मैं एक साथ कई frames निकाल सकता हूँ?",
+        "हाँ, frames अंतराल पर निकाले जा सकते हैं ताकि आप उन्हें देखकर चुन सकें, जो लंबी footage में पल ढूंढने के अनुकूल है। बहुत-सी image files के लिए तैयार रहें, और अपनी पसंद मिल जाने पर लगभग एक जैसी duplicates हटा दें।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp4-to-png",
+        "MP4 to PNG"
+      ],
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "aac-to-mp3": {
+    "intro": [
+      "AAC आधुनिक audio format है जो phones, voice recorders और कई streaming व video services इस्तेमाल करती हैं। यह छोटे sizes पर अच्छा सुनाई देता है, लेकिन support असमान है — पुराने players, car stereos, editing tools और कुछ upload systems अब भी MP3 की उम्मीद करते हैं। AAC को MP3 में बदलना थोड़ी कुशलता देकर यह गारंटी लेता है कि file सच में हर जगह चलेगी।",
+      "घर्षण आमतौर पर तब सामने आता है जब audio phone से बाहर निकलता है। AAC में voice note, recorded interview या downloaded track editor, presentation या किसी रिश्तेदार के music player में load होने से मना कर सकता है। MP3 के रूप में यह audio की आम मुद्रा बन जाता है, जिसे पिछले पच्चीस वर्षों में बने लगभग हर device और program ने स्वीकार किया है। एक conversion यह अंदाज़ा खत्म कर देता है कि recording कहाँ चलेगी।"
+    ],
+    "uses": [
+      "Phone पर recorded audio को पुराने players, stereos या car systems पर चलाएं।",
+      "Voice recording को उन editing या transcription tools में load करें जो MP3 मांगते हैं।",
+      "Audio उन लोगों के साथ share करें जिनके devices AAC files नहीं पहचानते।",
+      "MP3 के आसपास बनी music library या playlist में tracks जोड़ें।"
+    ],
+    "watch": "दोनों formats lossy हैं, इसलिए convert करना उस audio को फिर compress करता है जो पहले ही compressed था — low bitrates पर यह दोहरी दबाव detail को मंद कर सकती है, ख़ासकर music में। आगे का loss कम से कम करने के लिए कम से कम source जितना ऊंचा bitrate इस्तेमाल करें। Tags और cover art सब साथ न भी आएं, इसलिए music collection convert करने के बाद titles जांच लें।",
+    "faqs": [
+      [
+        "क्या MP3 में बदलने से आवाज़ की quality घटेगी?",
+        "थोड़ी-सी, सिद्धांत में, क्योंकि audio decode होकर अलग lossy तरीके से फिर encode होता है। उदार bitrate पर फ़र्क़ speech के लिए सुनाई नहीं देता और ज़्यादातर music के लिए नगण्य होता है। बार-बार आगे-पीछे convert करने से बचें।"
+      ],
+      [
+        "MP3 कभी-कभी AAC से बड़ी क्यों होती है?",
+        "AAC ज़्यादा कुशलता से compress करता है, इसलिए MP3 से उसकी quality का मेल खाने के लिए ऊंचा bitrate और बड़ी file चाहिए हो सकती है। यही हर जगह चलने वाली compatibility की कीमत है, और storage अब शायद ही वह रुकावट है जो कभी हुआ करती थी।"
+      ],
+      [
+        "क्या गानों के titles और cover art बचते हैं?",
+        "Title और artist जैसे बुनियादी tags आमतौर पर साथ आते हैं, लेकिन embedded artwork और कम आम fields छूट सकते हैं। पूरी library batch-convert करने से पहले अपने player में एक converted track जांच लें।"
+      ],
+      [
+        "AAC file को रखना कब बेहतर है?",
+        "AAC तब रखें जब आपके इस्तेमाल की हर चीज़ उसे पहले ही चलाती हो और storage या size के हिसाब से quality मायने रखती हो, जैसे phone पर। तब convert करें जब compatibility ही वह समस्या हो जिसे आप सच में सुलझा रहे हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "aac-to-wav",
+        "AAC to WAV"
+      ],
+      [
+        "m4a-to-mp3",
+        "M4A to MP3"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ]
+    ]
+  },
+  "ttf-to-woff": {
+    "intro": [
+      "TTF classic desktop font format है, जो computer पर installed होता है और documents व design software इस्तेमाल करते हैं। WOFF उसका web साथी है — वही letterforms, compress करके ऐसे pack किए गए कि browsers website के हिस्से के रूप में उन्हें जल्दी download कर सकें। TTF को WOFF में बदलना ही आपके font को ऐसा font बनाता है जिसे आपकी website serve कर सके।",
+      "Websites इस पर भरोसा नहीं कर सकतीं कि visitors के पास आपका चुना font installed होगा, इसलिए font page के साथ सफ़र करता है। Raw TTF serve करना काम करता है लेकिन हर visit पर bandwidth बर्बाद करता है — WOFF font को काफ़ी compress कर देता है, इसलिए pages तेज़ load होते हैं और text जल्दी दिखता है। विशिष्ट typeface के साथ site बनाने वाले किसी के लिए भी यह conversion font चुनने और उसे publish करने के बीच का standard कदम है। एक बार किया जाए तो यह typeface इस्तेमाल करने वाले हर page पर हर visitor को फ़ायदा देता है।"
+    ],
+    "uses": [
+      "Website पर custom font कहीं छोटे download size के साथ serve करें।",
+      "Raw TTF file serve करने की तुलना में page loading तेज़ करें।",
+      "Brand typeface को web pages और web apps में इस्तेमाल के लिए pack करें।",
+      "Theme, template या design system के लिए font files तैयार करें।"
+    ],
+    "watch": "पहले font licence जांचें — कई desktop licences web embedding की अनुमति नहीं देते, और convert करना यह नहीं बदलता कि आपको क्या करने की इजाज़त है। WOFF सभी आधुनिक browsers में supported है, हालांकि बहुत पुराने browsers को fallback formats चाहिए हो सकते हैं। Subsetting, यानी सिर्फ़ वे characters रखना जो आप इस्तेमाल करते हैं, files को और छोटा करता है, लेकिन उसमें हर script और symbol शामिल होना चाहिए जो आपके pages को चाहिए, Hindi समेत अगर आप उसे publish करते हैं।",
+    "faqs": [
+      [
+        "WOFF TTF से कितना छोटा है?",
+        "आमतौर पर compression की वजह से चालीस प्रतिशत या उससे ज़्यादा छोटा, कभी-कभी बड़े fonts के लिए कहीं ज़्यादा। कई page views में वह बचत असली bandwidth है और ध्यान देने लायक तेज़ पहला text rendering।"
+      ],
+      [
+        "क्या मुझे WOFF2 भी चाहिए?",
+        "WOFF2 और भी बेहतर compress करता है और सभी मौजूदा browsers में supported है, इसलिए कई sites WOFF2 पहले और WOFF fallback के रूप में serve करती हैं। दोनों देने से पुराने browsers भी संभल जाते हैं और आधुनिक वालों को सबसे छोटी file मिलती है।"
+      ],
+      [
+        "क्या converted font web पर बिल्कुल वैसा ही दिखेगा?",
+        "हाँ, letterforms वही हैं — WOFF compressed wrapper है, फिर से बनाया गया रूप नहीं। Browsers और operating systems के बीच rendering के फ़र्क़ format चाहे जो हो, रहते हैं और आमतौर पर हल्के होते हैं।"
+      ],
+      [
+        "क्या मैं अपने पास का कोई भी TTF convert कर सकता हूँ?",
+        "तकनीकी रूप से हाँ, लेकिन कानूनी रूप से यह licence पर निर्भर करता है। Open-licensed fonts आमतौर पर web इस्तेमाल की अनुमति देते हैं, जबकि कई commercial desktop licences को अलग web licence चाहिए। Font को site पर publish करने से पहले अनुमति पक्की कर लें।"
+      ]
+    ],
+    "tools": [
+      [
+        "woff-to-ttf",
+        "WOFF to TTF"
+      ],
+      [
+        "otf-to-woff",
+        "OTF to WOFF"
+      ]
+    ]
+  }
+}

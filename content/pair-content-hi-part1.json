@@ -1,0 +1,1227 @@
+{
+  "pdf-to-docx": {
+    "intro": [
+      "PDF इसलिए बनाया गया है कि हर जगह बिल्कुल एक जैसा दिखे — और यही वजह है कि उसे edit करना मुश्किल होता है। उसमें text page पर तय जगहों पर होता है, ऐसे paragraphs की तरह नहीं जिन्हें आप आराम से बदल सकें। DOCX इसके उल्टा एक जीवंत document है: heading, list, table और लाइनें किसी भी word processor में दोबारा लिखी, इधर-उधर की या हटाई जा सकती हैं। PDF को DOCX में convert करने से बंद, print के लिए तैयार page फिर से ऐसी चीज़ बन जाता है जिस पर आप सच में काम कर सकते हैं।",
+      "यह ज़रूरत तब पड़ती है जब असली editable file खो गई हो, कोई form या agreement सिर्फ़ PDF में आया हो, या किसी पुरानी report का content दोबारा इस्तेमाल करना हो। Page हाथ से दोबारा type करने के बजाय एक बार convert कीजिए और edit शुरू कीजिए। ConvertFiles पर conversion पूरी तरह आपके browser में होता है, इसलिए document आपके device से बाहर जाता ही नहीं — कुछ भी upload नहीं होता, कभी नहीं।"
+    ],
+    "uses": [
+      "सिर्फ़ PDF में भेजे गए contract या agreement को edit करना, बिना हर शर्त दोबारा type किए।",
+      "PDF में save पुराने resume या biodata को update करना, जब असली document file न मिल रही हो।",
+      "Report से table और paragraph उठाकर अपने नए document में लगाना।",
+      "PDF में दिए गए form में typed जवाब भरना, जहाँ document में जवाब चाहिए।"
+    ],
+    "watch": "PDF paragraphs को document की तरह save नहीं करता, इसलिए मुश्किल layout — कई column वाले page, तैरते हुए text box, घने table — convert होने के बाद थोड़े इधर-उधर हो सकते हैं। Scan की हुई PDF असल में page की तस्वीर होती है, उसमें निकालने लायक असली text होता ही नहीं; उसे पहले OCR से गुज़ारिए। Result भेजने से पहले हमेशा पढ़कर जाँच लें, ख़ासकर number, तारीख़ और नाम।",
+    "faqs": [
+      [
+        "PDF को DOCX में convert करने पर formatting बिल्कुल वैसी ही रहेगी?",
+        "Heading, paragraph और सादे table वाले simple document आम तौर पर बहुत साफ़ convert होते हैं। Column या एक के ऊपर एक चढ़े हिस्सों वाले सजावटी page थोड़े हिल सकते हैं, क्योंकि PDF ने असली editing structure कभी record ही नहीं किया था।"
+      ],
+      [
+        "क्या scan की हुई PDF को editable DOCX बना सकता हूँ?",
+        "सीधे तौर पर काम लायक नहीं, क्योंकि scan एक image है, text नहीं। पहले file को PDF OCR tool से गुज़ारकर शब्द पहचानवाइए, फिर convert कीजिए। हाथ की लिखाई और ख़राब quality के scan में फिर भी हाथ से सुधार करना पड़ेगा।"
+      ],
+      [
+        "कुछ text ग़लत क्रम में क्यों आ जाता है?",
+        "PDF हर लाइन को उसकी जगह के हिसाब से रखता है, और conversion को पढ़ने का क्रम अंदाज़े से लगाना पड़ता है। कई column या magazine जैसे page पर यह अंदाज़ा लाइनों को आपस में मिला सकता है। असर वाले paragraph editor में सही क्रम में रखने से यह आम तौर पर एक मिनट में ठीक हो जाता है।"
+      ],
+      [
+        "क्या DOCX में मेरे font बचे रहेंगे?",
+        "आम font क़रीब-क़रीब मिलते-जुलते लग जाते हैं, लेकिन अगर PDF में ऐसा font था जो आपके device में नहीं है, तो उसकी जगह मिलता-जुलता दूसरा font लग जाता है। Text दोनों हाल में पूरी तरह editable रहता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "pdf-ocr",
+        "PDF OCR"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  },
+  "docx-to-pdf": {
+    "intro": [
+      "DOCX document edit करने के लिए बना है, लेकिन वही आज़ादी बाँटते वक़्त परेशानी बन जाती है: font बदल सकते हैं, page break इधर-उधर हो सकते हैं, और पढ़ने वाला ग़लती से आपके शब्द बदल सकता है। PDF layout को बिल्कुल वैसा ही जमाकर रख देता है जैसा आपने बनाया था, इसलिए जो आपको दिखता है वही हर पाने वाले को दिखता है — किसी भी phone, computer या printer पर। DOCX को PDF में convert करना ही draft को तैयार, भेजने लायक document बनाता है।",
+      "Office, college और सरकारी portal PDF इसलिए माँगते हैं क्योंकि यह भरोसेमंद होता है और आसानी से बदला नहीं जाता। Resume, assignment, invoice या application भेजने से पहले convert कर लेने से वह आम परेशानी नहीं होती कि document आपकी screen पर perfect दिखे और दूसरे के यहाँ टूटा हुआ। Conversion आपके browser में होता है, इसलिए आपकी file कहीं upload नहीं होती।"
+    ],
+    "uses": [
+      "Resume या application इस तरह भेजना कि recruiter के device पर layout और font न हिलें।",
+      "Assignment और project report उस PDF format में जमा करना जो ज़्यादातर portal माँगते हैं।",
+      "Invoice, quotation और letter बाँटना जिन्हें पाने वाला आराम से edit न कर सके।",
+      "Document बिल्कुल वैसा ही print करना जैसा बनाया था, page break अपनी जगह जमे हुए।"
+    ],
+    "watch": "भेजने से पहले PDF को page-दर-page देख लें: जो table editor में साफ़ बैठा था, margin अलग होने पर वह page के बीच से कट सकता है। बहुत बड़ी लगी हुई image PDF को भारी बना देती हैं, इसलिए file portal की size limit के अंदर रखनी हो तो पहले image compress कर लें। Hyperlink आम तौर पर बच जाते हैं, फिर भी जो link ज़रूरी हो उसे जाँच लें।",
+    "faqs": [
+      [
+        "क्या मेरा DOCX PDF में बिल्कुल वैसा ही दिखेगा?",
+        "हाँ, format का मतलब ही यही है — font, spacing और page break PDF में जम जाते हैं। हल्का फ़र्क़ सिर्फ़ तब आ सकता है जब असली file में अजीब font या ऐसे effect हों जो उसी तरह न बनें।"
+      ],
+      [
+        "क्या कोई मेरे भेजे PDF को edit कर सकता है?",
+        "DOCX जितनी आसानी से नहीं। PDF को वापस convert या उस पर note तो किया जा सकता है, इसलिए यह कोई सुरक्षा ताला नहीं है, लेकिन आराम से edit करना और ग़लती से बदलाव रुक जाता है। असली सुरक्षा के लिए password protection अलग से लगाएँ।"
+      ],
+      [
+        "मेरा PDF DOCX से इतना बड़ा क्यों है?",
+        "Document में लगी high-resolution image पूरे size में साथ आ जाती हैं। Image compress करने, या तैयार PDF को Compress PDF से गुज़ारने से size आम तौर पर तेज़ी से घट जाता है।"
+      ],
+      [
+        "क्या table और image वाले document भी convert होते हैं?",
+        "हाँ। Table, image, header और footer PDF में आ जाते हैं। बहुत चौड़े table page में fit होने के लिए सिकुड़ सकते हैं, इसलिए जमा करने से पहले उन pageों पर एक नज़र डाल लें।"
+      ]
+    ],
+    "tools": [
+      [
+        "pdf-to-docx",
+        "PDF to DOCX"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ],
+      [
+        "sign-pdf",
+        "Sign PDF"
+      ]
+    ]
+  },
+  "jpg-to-pdf": {
+    "intro": [
+      "JPG तस्वीरों का format है: photo के लिए बढ़िया, काग़ज़ी काम के लिए अजीब। PDF इसका उल्टा है — page वाला document जिसे office, portal और printer भरोसे से संभालते हैं। JPG को PDF में convert करने से आपकी photo या scan सही document page बन जाता है, ताकि marksheet, ID या sign किए form की तस्वीर वहाँ जमा हो सके जहाँ PDF माँगा जाता है।",
+      "Phone camera JPG बनाता है, लेकिन application portal, रस्मी काम के email attachment और print की दुकानें लगभग हमेशा PDF माँगती हैं। Convert करने से कई photo एक साफ़-सुथरी file में सफ़र कर सकती हैं, बिखरी हुई image के गट्ठर की तरह नहीं। यहाँ सब कुछ आपके browser में होता है, इसलिए ID card जैसे निजी document कभी server पर upload नहीं होते। असली photo भी ज्यों की त्यों रहती है, ताकि portal कुछ और माँगे तो आप दूसरे size या quality पर दोबारा convert कर सकें।"
+    ],
+    "uses": [
+      "Marksheet, certificate या ID card की phone photo को जमा करने लायक PDF बनाना।",
+      "Document के कई pageों की photo को application form के लिए एक file में जोड़ना।",
+      "Sign किए page या हाथ के note को रस्मी document attachment की तरह भेजना।",
+      "उस print दुकान के लिए image तैयार करना जो सिर्फ़ PDF file लेती है।"
+    ],
+    "watch": "PDF उतना ही साफ़ होगा जितनी उसके अंदर की photo। धुंधली, टेढ़ी या परछाईं वाली photo PDF में भी धुंधली ही रहती है, इसलिए अच्छी रोशनी में, सीधे सामने से, frame भरकर photo लें। बहुत high-resolution photo PDF को भारी भी बना देती है; portal file size पर रोक लगाए तो पहले image compress कीजिए, फिर convert कीजिए।",
+    "faqs": [
+      [
+        "क्या कई JPG एक PDF में डाल सकता हूँ?",
+        "हाँ, कई image जोड़िए और वे आपके रखे क्रम में एक ही PDF के page बन जाएँगी। Page-दर-page photo लिए गए कई page वाले document के लिए यह बिल्कुल सही है।"
+      ],
+      [
+        "JPG को PDF में convert करने पर image quality घटेगी?",
+        "Photo को बिना ज़ोरदार दोबारा compression के PDF में रखा जाता है, इसलिए quality असली के क़रीब रहती है। जो धुंधलापन दिखे वह आम तौर पर photo का होता है, conversion का नहीं।"
+      ],
+      [
+        "मेरा PDF upload limit से बड़ा है। क्या करूँ?",
+        "पहले JPG को Compress Image से compress कीजिए, फिर दोबारा convert कीजिए। आजकल के phone की photo अक्सर कई megabyte की होती है, और हल्का compression दिखने वाली quality को मुश्किल से बदलता है।"
+      ],
+      [
+        "क्या screenshot को भी इसी तरह PDF बना सकता हूँ?",
+        "हाँ, screenshot आम तौर पर PNG या JPG होते हैं और बिल्कुल वैसे ही convert होते हैं। बस देख लें कि PDF page जिस size में देखा जाएगा, उसमें text पढ़ा जा सके।"
+      ]
+    ],
+    "tools": [
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "scan-document",
+        "Scan Document"
+      ]
+    ]
+  },
+  "pdf-to-jpg": {
+    "intro": [
+      "PDF pageों को document में बंद रखता है, लेकिन कभी-कभी page एक सादी तस्वीर के रूप में चाहिए होता है। JPG सबके काम का image format है — हर phone, chat app और website उसे बिना झंझट दिखा देती है। PDF को JPG में convert करने से हर page एक image बन जाता है जिसे आप वहाँ बाँट, post या लगा सकते हैं जहाँ document file मना कर दी जाए या नज़रअंदाज़ हो जाए।",
+      "यह रास्ता तब काम आता है जब form image upload माँगे लेकिन आपका document PDF हो, जब एक page chat में बाँटना हो, या listing या presentation के लिए thumbnail preview चाहिए हो। Conversion आपके browser में ही चलता है, इसलिए नाज़ुक page भी कभी upload नहीं होते। Image preview में तुरंत खुल भी जाती है जहाँ PDF के लिए viewer चाहिए होता, इसलिए जल्दी मंज़ूरी और reference बाँटने में यह काम की है।"
+    ],
+    "uses": [
+      "Document का page उस form में upload करना जो सिर्फ़ image file लेता है, PDF नहीं।",
+      "एक page — notice, certificate या timetable — chat या social post में बाँटना।",
+      "PDF page को presentation या document में तस्वीर की तरह लगाना।",
+      "Listing या archive कर रही file के लिए preview image बनाना।"
+    ],
+    "watch": "JPG एक snapshot है: उसके text को फिर चुना, खोजा या copy नहीं किया जा सकता, और बनाई गई resolution से ज़्यादा zoom करने पर अक्षर धुंधले हो जाते हैं। Page में छोटा print हो तो ज़्यादा resolution चुनें। याद रखें हर page अपनी अलग image बनता है, इसलिए लंबी PDF से बहुत सी file संभालनी पड़ती हैं।",
+    "faqs": [
+      [
+        "क्या PDF का हर page अलग JPG बनता है?",
+        "हाँ, हर page अपनी अलग image बनता है, इससे page साफ़ रहते हैं और अलग-अलग बाँटना आसान होता है। आप सिर्फ़ ज़रूरी page download कर सकते हैं।"
+      ],
+      [
+        "Zoom करने पर text धुंधला क्यों दिखता है?",
+        "Page एक तय resolution पर बनाया गया था, और JPG उससे ज़्यादा detail गढ़ नहीं सकता। छोटा print क़रीब से पढ़ना हो तो ज़्यादा resolution पर दोबारा convert कीजिए।"
+      ],
+      [
+        "क्या इस तरह PDF के अंदर की photo निकाल सकता हूँ?",
+        "यह पूरे page बनाता है, उन पर की photo समेत, असली लगी हुई image file अलग से नहीं निकालता। ज़्यादातर बाँटने के काम के लिए page की image ही वह है जो लोग चाहते हैं।"
+      ],
+      [
+        "PDF page के लिए JPG बेहतर है या PNG?",
+        "JPG से file छोटी बनती है और photo और बाँटने के लिए सही है। PNG text के किनारे ज़्यादा साफ़ रखता है लेकिन file बड़ी बनाता है, इसलिए जिन text-भरे pageों में zoom करना हो उनके लिए PNG चुनें।"
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "pdf-ocr",
+        "PDF OCR"
+      ]
+    ]
+  },
+  "heic-to-jpg": {
+    "intro": [
+      "HEIC वह photo format है जो iPhone default में इस्तेमाल करता है। यह बढ़िया quality को हैरान करने वाली छोटी file में भर देता है, लेकिन बाक़ी दुनिया अभी वहाँ तक नहीं पहुँची: कई Windows PC, Android phone, website और सरकारी portal उसे खोलने से सीधा मना कर देते हैं। JPG पुराना, सबके काम का format है जिसे सब समझते हैं। HEIC को JPG में convert करना थोड़ी कार्यकुशलता देकर पूरी संगतता लेना है।",
+      "परेशानी आम तौर पर upload के समय आती है — form आपकी photo मना कर देता है, रिश्तेदार भेजी तस्वीरें देख नहीं पाता, या editing app उन्हें ले नहीं पाता। पहले convert कर लेने से यह सब secondों में सुलझ जाता है। आपकी photo आपके browser के अंदर convert होती है, इसलिए निजी तस्वीरें कभी किसी के server पर upload नहीं होतीं। Convert होने के बाद photo किसी भी JPG की तरह बर्ताव करती है: बिना ख़ास संभाल के edit, print, upload और archive हो जाती है।"
+    ],
+    "uses": [
+      "iPhone photo उन application form और portal पर upload करना जो सिर्फ़ JPG या PNG लेते हैं।",
+      "Photo उन परिवार वालों या साथियों के साथ बाँटना जिनके device HEIC file नहीं खोल सकते।",
+      "iPhone तस्वीरें उस पुराने editing software में खोलना जो HEIC support से पहले का है।",
+      "Email में photo लगाना जहाँ पाने वाले का system HEIC रोक सकता है।"
+    ],
+    "watch": "मिलती-जुलती quality पर JPG file आम तौर पर HEIC असली से बड़ी होती है, इसलिए photo का गट्ठर size में बढ़ जाएगा। Conversion अमल में एकतरफ़ा भी है: बाद में छोटी, ज़्यादा quality वाली master चाहिए हो सकती है तो HEIC असली संभालकर रखें। Photo में save जगह और camera की जानकारी साथ आ सकती है — सार्वजनिक रूप से बाँटने से पहले वह बात मायने रखे तो Remove EXIF से उसे हटा दें।",
+    "faqs": [
+      [
+        "मेरी HEIC photo form में upload क्यों नहीं होती?",
+        "ज़्यादातर portal सिर्फ़ JPG और PNG की इजाज़त देते हैं, और HEIC उस list में नहीं है। JPG में convert करने से वही photo बिना दिखने में बदले मंज़ूर हो जाती है।"
+      ],
+      [
+        "HEIC को JPG में convert करने से quality घटेगी?",
+        "दोबारा compression का एक छोटा सा क़दम है, लेकिन high quality setting पर आम देखने और print करने में फ़र्क़ दिखाई नहीं देता। आप बारीकी पसंद करते हैं तो HEIC को अपनी archive copy रखें।"
+      ],
+      [
+        "क्या iPhone को HEIC file बनाने से रोक सकता हूँ?",
+        "हाँ, camera setting में Most Compatible विकल्प है जो सीधा JPG खींचता है, बड़ी file की क़ीमत पर। पहले से ली गई तस्वीरों के लिए convert करना फिर भी पड़ेगा।"
+      ],
+      [
+        "क्या convert हुए JPG में photo की तारीख़ और जगह रहती है?",
+        "आम तौर पर हाँ, क्योंकि वह जानकारी साथ copy हो जाती है। सार्वजनिक रूप से post कर रहे हैं और उसे हटाना चाहते हैं तो बाद में JPG को Remove EXIF से गुज़ारिए।"
+      ]
+    ],
+    "tools": [
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "remove-exif",
+        "Remove EXIF"
+      ],
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ],
+      [
+        "passport-photo",
+        "Passport Photo"
+      ]
+    ]
+  },
+  "png-to-jpg": {
+    "intro": [
+      "PNG एक lossless image format है जो साफ़ किनारों और transparency के लिए पसंद किया जाता है, लेकिन वही सटीकता file को भारी बना देती है — एक screenshot या graphic कई megabyte का हो सकता है। JPG photo के लिए बनी समझदार compression इस्तेमाल करता है, जिससे कहीं छोटी file बनती है जो जल्दी upload और load होती है। PNG को JPG में convert करना वह आम क़दम है जब file size pixel-दर-pixel किनारों से ज़्यादा मायने रखे।",
+      "सख़्त size limit वाले form, email attachment और PNG मना करने वाली website सब आपको JPG की ओर धकेलती हैं। PNG में save photo को format से कुछ नहीं मिलता और convert करने से सब कुछ मिलता है। Conversion आपके browser में चलता है, इसलिए आपकी image पूरे समय आपके device पर रहती है। ख़ासकर photo के लिए दिखने वाला फ़र्क़ न के बराबर होता है, जबकि size और upload समय की बचत तुरंत मिलती है।"
+    ],
+    "uses": [
+      "भारी PNG screenshot या photo को छोटा करना ताकि वह form की upload size limit में fit हो।",
+      "Website या listing के लिए image तैयार करना जहाँ तेज़ loading मायने रखती है।",
+      "Attachment size की रोक से टकराए बिना email में तस्वीरें लगाना।",
+      "उन platform के लिए graphic convert करना जो JPG लेते हैं लेकिन PNG नहीं।"
+    ],
+    "watch": "JPG में transparency नहीं होती: PNG के पारदर्शी हिस्से ठोस background बन जाते हैं, आम तौर पर सफ़ेद। बारीक text और line art के किनारों के आसपास हल्के धब्बे भी पड़ सकते हैं, क्योंकि JPG compression photo के लिए बनी है, diagram के लिए नहीं। आपका PNG transparency वाला logo या chart है तो convert करने से पहले दो बार सोच लें।",
+    "faqs": [
+      [
+        "मेरे PNG के transparent background का क्या होगा?",
+        "वह एक ठोस रंग पर छप जाता है, आम तौर पर सफ़ेद, क्योंकि JPG transparency save नहीं कर सकता। Transparency मायने रखती है तो PNG रखें या उसे पहले अपने चुने background पर रख लें।"
+      ],
+      [
+        "JPG कितना छोटा होगा?",
+        "Photo और screenshot के लिए अक्सर पाँच से दस गुना छोटा। सादे रंग वाले simple graphic कम सिकुड़ते हैं, क्योंकि PNG उन्हें पहले से ही कुशलता से compress करता है।"
+      ],
+      [
+        "क्या मेरे screenshot का text पढ़ा जाता रहेगा?",
+        "High quality setting पर, आम देखने के लिए हाँ। बहुत छोटा text थोड़ा नरम पड़ सकता है; सफ़ाई ज़रूरी हो तो कम resize करें और quality ऊँची रखें।"
+      ],
+      [
+        "क्या logo को PNG से JPG में convert करना चाहिए?",
+        "आम तौर पर नहीं। Logo को साफ़ किनारे और अक्सर transparency चाहिए, दोनों JPG ख़राब संभालता है। JPG photo के लिए सही है; PNG logo और diagram के लिए।"
+      ]
+    ],
+    "tools": [
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ]
+    ]
+  },
+  "jpg-to-png": {
+    "intro": [
+      "JPG internet का photo format है, लेकिन उसकी compression किनारों के आसपास हल्के निशान छोड़ती है और वह transparency कर ही नहीं सकता। PNG हर pixel बिल्कुल वैसा ही save करता है और पारदर्शी background support करता है, इसीलिए वह graphic, screenshot, diagram और आगे edit होने वाली image के लिए सही format है। JPG को PNG में convert करना तस्वीर को उस lossless, edit के दोस्त दुनिया में ले जाना है।",
+      "लोग तब convert करते हैं जब portal PNG माँगे, जब image बार-बार edit होगी और और ख़राब नहीं होनी चाहिए, या जब graphic में transparent background जोड़ना हो। एक ईमानदार बात: convert करने से वह detail वापस नहीं आ सकती जो JPG पहले ही फेंक चुका है। Process आपके browser में चलता है, बिना किसी upload के। Designer भी जोड़ने-घटाने के काम में PNG पसंद करते हैं, क्योंकि उसके सटीक pixel दूसरी परतों और effect के साथ साफ़ मिल जाते हैं।"
+    ],
+    "uses": [
+      "उस form या portal की शर्त पूरी करना जो सिर्फ़ PNG upload लेता है।",
+      "Image को बार-बार edit के लिए तैयार करना, बिना हर save पर और quality खोए।",
+      "Graphic को PNG बनाना ताकि उसका background transparent किया जा सके।",
+      "Screenshot या diagram को documentation के लिए साफ़ text किनारों के साथ बचाना।"
+    ],
+    "watch": "File कहीं बड़ी होने की उम्मीद रखें: PNG photo को अकुशलता से save करता है, इसलिए 300 KB का JPG कई megabyte का बन सकता है। Conversion JPG के निशान भी मिटा नहीं सकता — धुंधले किनारे धुंधले ही रहते हैं, बस अब lossless save होते हैं। Size limit लागू हो तो यह आम तौर पर ग़लत दिशा है; उसके बजाय compress कीजिए। पूरा folder एक साथ convert करने से पहले यह ध्यान में रखें।",
+    "faqs": [
+      [
+        "क्या JPG को PNG में convert करने से quality बेहतर होती है?",
+        "नहीं। PNG वफ़ादारी से बिल्कुल वही बचाता है जो JPG में है, निशानों समेत। वह जो रोकता है वह है आगे edit और दोबारा save करने पर और नुक़सान।"
+      ],
+      [
+        "मेरी file इतनी बड़ी क्यों हो गई?",
+        "PNG बिना कुछ फेंके compress करता है, जो रंग के बारीक बदलाव से भरी photo के लिए अकुशल है। JPG वह detail फेंक देता है जो आँख मुश्किल से देखती है, इसीलिए उसका size छोटा होता है।"
+      ],
+      [
+        "क्या मेरे JPG को PNG में transparent background मिल जाएगा?",
+        "अपने आप नहीं — background पहले की तरह image का हिस्सा बना रहता है। PNG सिर्फ़ transparency को मुमकिन बनाता है; background हटाना अलग editing क़दम है।"
+      ],
+      [
+        "PNG सच में बेहतर चुनाव कब है?",
+        "Screenshot, diagram, logo, और text, साफ़ किनारे या transparency वाली किसी भी image के लिए। आम photo के लिए JPG छोटा और पूरी तरह काफ़ी रहता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ],
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ]
+    ]
+  },
+  "webp-to-jpg": {
+    "intro": [
+      "WebP web के लिए बना आधुनिक image format है: यह JPG से ध्यान देने लायक छोटे size में photo quality देता है, इसीलिए इतनी सारी website अब तस्वीरें इसी में देती हैं। पकड़ तब आती है जब आप उनमें से कोई image save करते हैं — पुराना software, कई upload form और कुछ phone अब भी WebP खोल ही नहीं सकते। JPG वह format है जिसे दुनिया की हर चीज़ मान लेती है।",
+      "WebP को JPG में convert करना download की गई image को document, form, presentation या पुराने device वालों के साथ बाँटने के काम लायक बनाता है। यह संगतता का इलाज है, quality का सुधार नहीं। यहाँ हमेशा की तरह conversion आपके browser में होता है और image कभी upload नहीं होती। JPG बन जाने पर तस्वीर document, chat और form में बिना किसी को यह जाने गिर जाती है कि वह आई कहाँ से थी।"
+    ],
+    "uses": [
+      "Download की गई WebP image को उस document या presentation में इस्तेमाल करना जो format मना करता है।",
+      "तस्वीर उस form या portal पर upload करना जो सिर्फ़ JPG और PNG लेता है।",
+      "Image उसके साथ बाँटना जिसका phone या computer WebP दिखा नहीं सकता।",
+      "WebP file पुराने photo editing software में खोलना।"
+    ],
+    "watch": "मिलती-जुलती quality पर JPG आम तौर पर WebP से बड़ा होगा, क्योंकि WebP compression ज़्यादा कुशल है। WebP animated था तो JPG में सिर्फ़ एक स्थिर frame बचेगा। WebP की transparency भी छप जाती है, क्योंकि JPG उसे save नहीं कर सकता। Storage इजाज़त दे तो WebP असली संभालकर रखें, कहीं छोटी file फिर चाहिए पड़े।",
+    "faqs": [
+      [
+        "Website WebP क्यों इस्तेमाल करती हैं अगर इससे परेशानी होती है?",
+        "क्योंकि इससे page छोटी file के साथ तेज़ load होते हैं, और आधुनिक browser उसे perfect दिखाते हैं। परेशानी तभी शुरू होती है जब आप image download करके कहीं और इस्तेमाल करने जाएँ।"
+      ],
+      [
+        "क्या JPG WebP जितना अच्छा दिखेगा?",
+        "High quality setting पर, दिखने में हाँ। File कुछ बड़ी होगी, और pixel ग़ौर से देखने वालों को छोटे फ़र्क़ दिख सकते हैं, लेकिन आम देखना असर से बाहर रहता है।"
+      ],
+      [
+        "मेरा WebP animated हो तो क्या होगा?",
+        "JPG स्थिर image का format है, इसलिए आपको एक frame मिलेगा। Animation मायने रखती है तो WebP रखें या उसके बजाय GIF में convert कीजिए।"
+      ],
+      [
+        "क्या बाद में JPG को वापस WebP बना सकता हूँ?",
+        "हाँ, JPG to WebP converter से। बस जान लें हर lossy conversion थोड़ी quality काट देता है, इसलिए जहाँ मुमकिन हो असली संभालकर रखें।"
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-webp",
+        "JPG to WebP"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "webp-to-png": {
+    "intro": [
+      "WebP website पर image कुशलता से देता है, लेकिन बहुत सी जगह अब भी उसका स्वागत नहीं है: design tool, document editor, पुराने operating system और सख़्त upload form। PNG सुरक्षित, lossless विकल्प है जो साफ़ किनारे और transparency बचाकर रखता है। WebP को PNG में convert करना तब का चुनाव है जब image graphic, logo, screenshot या पारदर्शी background वाली कोई चीज़ हो।",
+      "जहाँ JPG बारीक लाइनों को धुंधला कर देता और transparency को सफ़ेद पर छाप देता, वहाँ PNG image को बिल्कुल वैसा रखता है जैसी वह थी। इसीलिए यह उन graphic के लिए सही conversion है जिन्हें आप edit करने, ऊपर रखने या print करने वाले हैं। Conversion आपके browser में ही चलता है; कुछ upload नहीं होता। Graphic के लिए यह सुरक्षित archive चुनाव भी है, क्योंकि PNG दशकों से हर जगह support होता आया है और पढ़ा जाता रहेगा।"
+    ],
+    "uses": [
+      "Design काम के लिए WebP में download हुए logo या graphic को बचाना।",
+      "Image को WebP से बाहर ले जाते हुए transparent background ज्यों का त्यों रखना।",
+      "Screenshot या diagram को text के आसपास JPG निशानों के बिना edit करना।",
+      "Image उस software या portal को देना जो PNG लेता है लेकिन WebP नहीं।"
+    ],
+    "watch": "PNG file WebP से काफ़ी बड़ी होती है, ख़ासकर photo के लिए — छोटी web image कई megabyte तक फूल सकती है। बिना transparency वाली सादी photo के लिए JPG आम तौर पर समझदार लक्ष्य है। Animated WebP file अपनी हरकत भी खो देती है; PNG एक frame रखता है। Photo को JPG में convert कीजिए, जब तक आपको ख़ास तौर पर lossless pixel न चाहिए हों।",
+    "faqs": [
+      [
+        "WebP को PNG में convert करूँ या JPG में?",
+        "Graphic, text, logo और transparency के लिए PNG चुनें; photo के लिए JPG, जहाँ छोटा size मायने रखता है। फ़ैसला image का content करे, आदत नहीं।"
+      ],
+      [
+        "क्या PNG conversion transparency बचाता है?",
+        "हाँ, JPG के उल्टा। Transparent WebP transparent PNG बन जाता है, किसी भी background पर रखने के लिए तैयार।"
+      ],
+      [
+        "PNG WebP से इतना बड़ा क्यों है?",
+        "PNG lossless है और हर pixel बिल्कुल वैसा save करता है, जबकि WebP detail चालाकी से फेंक देता है। Photo के लिए यह फ़र्क़ नाटकीय होता है; simple graphic के लिए मामूली।"
+      ],
+      [
+        "PNG में convert करने से quality बेहतर होगी?",
+        "नहीं, PNG WebP के pixel बिल्कुल वैसे बचाता है, पहले से मौजूद compression की नरमी समेत। वह edit के दौरान और नुक़सान रोकता है, इससे ज़्यादा कुछ नहीं।"
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ],
+      [
+        "webp-to-jpg",
+        "WebP to JPG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ]
+    ]
+  },
+  "png-to-webp": {
+    "intro": [
+      "PNG image साफ़ और lossless होती है, लेकिन भारी होती है — और भारी image web page को धीमा करती है, storage भरती है और upload limit से टकरा जाती है। WebP बिल्कुल इसे ठीक करने के लिए बनाया गया था, मिलती-जुलती दिखने वाली quality size के एक हिस्से में देता हुआ, उस transparency support के साथ जो JPG में नहीं है। PNG को WebP में convert करना image को बिना उसका पारदर्शी background दिए पतला करना है।",
+      "Website मालिक, बेचने वाले और online image बाँटने वाला हर कोई तेज़ loading और छोटे attachment के लिए WebP में convert करता है। आधुनिक browser और phone उसे ख़ुशी से दिखाते हैं। Conversion आपके browser में होता है, इसलिए आपकी image आपके device से बाहर जाती ही नहीं। Online दुकान और portfolio के लिए वह हल्कापन सीधा उन pageों में बदल जाता है जो तेज़ महसूस होते हैं और उन मुलाक़ाती में जो ज़्यादा देर रुकते हैं।"
+    ],
+    "uses": [
+      "भारी PNG की जगह हल्की WebP image लगाकर website या blog को तेज़ करना।",
+      "Transparent background रखते हुए product या portfolio image छोटी करना।",
+      "Image को उन upload limit के अंदर fit करना जिनसे असली PNG बाहर निकल जाता है।",
+      "दिखने वाली quality खोए बिना बड़े image संग्रह पर storage बचाना।"
+    ],
+    "watch": "संगतता ही सौदा है: कुछ पुराना software, portal और printer अब भी WebP मना कर देते हैं, इसलिए image रस्मी form में जानी हो तो PNG रखें। ज़ोरदार compression setting पर बारीक text नरम पड़ सकता है — screenshot और diagram के लिए high quality इस्तेमाल करें। जो चीज़ दोबारा नहीं मिल सकती उसकी असली संभालकर रखें। शक हो तो अधिकारियों को JPG भेजें और website को WebP।",
+    "faqs": [
+      [
+        "WebP PNG से कितना छोटा है?",
+        "Graphic के लिए आम तौर पर 50 से 80 प्रतिशत छोटा, और photo जैसे PNG के लिए उससे भी ज़्यादा, उस quality पर जिसे ज़्यादातर देखने वाले असली से अलग नहीं कर सकते।"
+      ],
+      [
+        "क्या WebP मेरा transparent background रखेगा?",
+        "हाँ। JPG के उल्टा, WebP transparency support करता है, जो logo और product cut-out के लिए उसके सबसे बड़े फ़ायदों में से एक है।"
+      ],
+      [
+        "क्या हर कोई WebP खोल पाएगा?",
+        "सारे आधुनिक browser और हाल के phone उसे संभाल लेते हैं। पुराना desktop software और कुछ सरकारी portal शायद न संभालें, वही वह जगह है जहाँ JPG या PNG सुरक्षित है।"
+      ],
+      [
+        "क्या conversion lossless है?",
+        "WebP high quality setting पर लगभग lossless हो सकता है। Size के लिए detail का छोटा सा हिस्सा कट सकता है, आम इस्तेमाल में न दिखने वाला लेकिन archive master के लिए जानने लायक।"
+      ]
+    ],
+    "tools": [
+      [
+        "webp-to-png",
+        "WebP to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "jpg-to-webp": {
+    "intro": [
+      "JPG दशकों से internet पर photo ढोता आया है, लेकिन अब वह सबसे कुशल विकल्प नहीं रहा। WebP photo को उसी दिखने वाली quality पर काफ़ी छोटा compress करता है, जिसका मतलब है तेज़ load होने वाले page, जल्दी upload और कम storage। JPG को WebP में convert करना web के लिए जा रही image का सीधा सुधार है।",
+      "Blogger, दुकान मालिक और website संभालने वाला हर कोई page को फुर्तीला रखने के लिए photo library को WebP में convert करता है, ख़ासकर धीमे mobile connection वाले मुलाक़ातियों के लिए। वही photo बिना दिखने वाले बदलाव के चौथाई या उससे ज़्यादा सिकुड़ सकती है। Conversion आपके browser में चलता है, इसलिए process में कुछ upload नहीं होता। Search engine भी तेज़ pageों को इनाम देते हैं, इसलिए हल्की image दिखाई देने के साथ-साथ मुलाक़ाती के अनुभव में भी मदद करती है।"
+    ],
+    "uses": [
+      "हल्की WebP photo देकर website और blog page को तेज़ करना।",
+      "दिखने वाली quality खोए बिना online store के product image का size घटाना।",
+      "Photo को सख़्त upload या attachment size limit के अंदर fit करना।",
+      "Online बाँटने के लिए रखे बड़े photo संग्रह में storage बचाना।"
+    ],
+    "watch": "WebP अभी हर जगह मंज़ूर नहीं है: कुछ portal, पुराने editing program और print दुकानें अब भी JPG चाहती हैं। पहले से compress JPG को convert करना उसे दोबारा compress भी करता है, इसलिए high quality setting इस्तेमाल करें और असली JPG को अपनी master रखें। रस्मी form upload के लिए JPG सुरक्षित दाँव रहता है। एक जल्दी test upload किसी ख़ास मंज़िल के बारे में सारा शक मिटा देता है।",
+    "faqs": [
+      [
+        "मेरी photo WebP में कितनी छोटी हो जाएगी?",
+        "आम तौर पर बराबर के JPG से 25 से 35 प्रतिशत छोटी, कभी उससे ज़्यादा। बचत web page पर बहुत सी image के साथ सबसे ज़्यादा क़ीमती होती है।"
+      ],
+      [
+        "क्या मुलाक़ातियों को quality में कोई फ़र्क़ दिखेगा?",
+        "समझदार quality setting पर, नहीं। WebP की compression बस ज़्यादा कुशल है, इसलिए वही दिखने वाली quality कम byte में fit हो जाती है।"
+      ],
+      [
+        "क्या WebP photo हर जगह इस्तेमाल कर सकता हूँ जहाँ JPG चलता है?",
+        "लगभग — आधुनिक browser और phone उससे ठीक हैं। पुराना software और कुछ रस्मी portal अपवाद हैं, इसलिए उन मंज़िलों के लिए JPG रखें।"
+      ],
+      [
+        "क्या अपना पूरा photo archive WebP में convert कर दूँ?",
+        "Web इस्तेमाल के लिए हाँ; अपनी एकमात्र archive copy के रूप में नहीं। असली JPG को master रखें और WebP को हल्का publish करने वाला format समझें।"
+      ]
+    ],
+    "tools": [
+      [
+        "webp-to-jpg",
+        "WebP to JPG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ]
+    ]
+  },
+  "mov-to-mp4": {
+    "intro": [
+      "MOV वह video format है जिसमें Apple device record और edit करते हैं, और उस दुनिया के अंदर यह ख़ूबसूरती से काम करता है। उसके बाहर परेशानी शुरू होती है: कई Android phone, Windows player, website और upload form या तो MOV मना कर देते हैं या उसे बिना आवाज़ चलाते हैं। MP4 सबके काम का video format है जो लगभग हर जगह चलता है। MOV को MP4 में convert करना iPhone या Mac video को किसी भी device पर स्वागत योग्य बनाना है।",
+      "Conversion तब मायने रखता है जब आप पारिवारिक video Android इस्तेमाल करने वालों के साथ बाँटें, उस portal पर upload करें जो सिर्फ़ MP4 लिखता है, या उस software में edit करें जो MOV को ख़राब संभालता है। क्योंकि दोनों format आम तौर पर अंदर मिलता-जुलता video रखते हैं, conversion जल्दी होता है और quality ऊँची रहती है। यह आपके browser में चलता है, इसलिए निजी video कभी upload नहीं होते। MP4 copy store करने में छोटी भी होती है और दूसरे device के video के साथ backup करना आसान।"
+    ],
+    "uses": [
+      "iPhone से record video उन Android और Windows इस्तेमाल करने वालों के साथ बाँटना जो MOV नहीं चला सकते।",
+      "Video उस portal, course platform या form पर upload करना जो सिर्फ़ MP4 लेता है।",
+      "Apple footage उस software में edit करना जो MP4 file के साथ बेहतर काम करता है।",
+      "Video को एक standard format में archive करना जिसे आने वाले device भी चलाएँगे।"
+    ],
+    "watch": "ज़्यादातर MOV file साफ़ convert होती हैं, लेकिन MOV के अंदर के अजीब पेशेवर codec को पूरी दोबारा encoding चाहिए पड़ सकती है, जिसमें ज़्यादा समय लगता है और quality थोड़ी कट सकती है। बहुत लंबे या 4K video browser tab के लिए भारी काम हैं — tab खुला रखें और उसे ख़त्म होने दें। असली मिटाने से पहले result चलाकर जाँच लें कि audio बचा है।",
+    "faqs": [
+      [
+        "Windows पर मेरे MOV video में आवाज़ क्यों नहीं है?",
+        "MOV के अंदर का audio ऐसा codec इस्तेमाल कर सकता है जो player के पास नहीं है। MP4 में convert करना आवाज़ को बड़े पैमाने पर support हुए रूप में दोबारा बाँधता है, जो आम तौर पर उसे वापस ला देता है।"
+      ],
+      [
+        "MOV को MP4 में convert करने से quality घटेगी?",
+        "मुश्किल से, अगर घटे तो। Video आम तौर पर high quality पर दोबारा encode होता है या दोबारा बाँधा जाता है, इसलिए MP4 आम देखने में असल में एक जैसा दिखता है।"
+      ],
+      [
+        "क्या MP4 MOV से छोटा होता है?",
+        "अक्सर हाँ, क्योंकि MP4 encoding कुशल बाँटने के लिए तैयार की गई है। फ़र्क़ असली recording setting पर निर्भर करता है।"
+      ],
+      [
+        "क्या लंबी MOV recording browser में convert कर सकता हूँ?",
+        "हाँ, लेकिन बड़ी file समय और memory लेती है। बहुत लंबे video के लिए पहले ज़रूरी हिस्से काट लें, फिर छोटी clip convert करें।"
+      ]
+    ],
+    "tools": [
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "mp4-to-gif",
+        "MP4 to GIF"
+      ],
+      [
+        "mp4-to-webm",
+        "MP4 to WebM"
+      ]
+    ]
+  },
+  "mp4-to-mp3": {
+    "intro": [
+      "MP4 तस्वीर और आवाज़ साथ रखता है, लेकिन अक्सर सिर्फ़ आवाज़ मायने रखती है: lecture, गाना, podcast recording, video में फँसी voice note। MP3 सबके काम का audio format है — छोटा, और हर phone, car stereo और music app पर चलने वाला। MP4 को MP3 में convert करना video को हटाकर हल्की audio file रखना है जिसे आप कहीं भी सुन सकते हैं।",
+      "Audio file video से कहीं छोटी भी होती है, इसलिए store करना, बाँटना और screen बंद करके चलाना आसान होता है। छात्र record की गई class convert करते हैं, और संगीत प्रेमी अपने पास के video से गाने निकालते हैं। निकालना आपके browser में होता है, इसलिए video आपके device से बाहर जाता ही नहीं। सुनना screen बंद करके भी चलता है, जो लंबे lecture, प्रवचन या audiobook के दौरान battery बचाता है।"
+    ],
+    "uses": [
+      "Record किए lecture या class video को चलते-फिरते दोहराने के लिए audio बनाना।",
+      "अपने पास की video file से गाना या भाषण निकालकर music library में रखना।",
+      "बातचीत भरे video का सिर्फ़ audio रखकर storage बचाना।",
+      "पसंदीदा video पल से ringtone या voice clip बनाना।"
+    ],
+    "watch": "MP3 उतना ही अच्छा सुनाई देगा जितना MP4 के अंदर का audio; दबी हुई recording दबी ही रहती है। ठीक-ठाक bitrate चुनें — संगीत के लिए 192 kbps या ज़्यादा — क्योंकि बहुत कम setting आवाज़ को पानी जैसा बना देती है। याद रखें audio निकालने से यह नहीं बदलता कि content का मालिक कौन है; conversion उसी सामग्री तक रखें जिसे इस्तेमाल करने का आपको हक़ है।",
+    "faqs": [
+      [
+        "MP3 MP4 से कितना छोटा होता है?",
+        "बहुत ज़्यादा — अक्सर दस से बीस गुना छोटा, क्योंकि video track ग़ायब हो जाता है। एक घंटे का भाषण मामूली audio file बन जाता है।"
+      ],
+      [
+        "कौन सा bitrate चुनूँ?",
+        "भाषण के लिए 96 से 128 kbps साफ़ और छोटा है। संगीत के लिए 192 से 320 kbps detail बचाता है। ज़्यादा bitrate मतलब बड़ी file लेकिन बेहतर आवाज़।"
+      ],
+      [
+        "क्या video के सिर्फ़ एक हिस्से का audio निकाल सकता हूँ?",
+        "पहले video को चाहिए हिस्से तक काट लें, फिर convert करें। इससे MP3 केंद्रित रहता है और बाद में audio edit करने से बचते हैं।"
+      ],
+      [
+        "क्या MP3 मेरे phone और car stereo पर चलेगा?",
+        "हाँ। MP3 मौजूद सबसे बड़े पैमाने पर support हुआ audio format है, बिल्कुल इसीलिए वह निकालने का लक्ष्य है।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ]
+    ]
+  },
+  "mp4-to-gif": {
+    "intro": [
+      "MP4 सही video है: उसे player, play button और आम तौर पर आवाज़ चाहिए। GIF घूमती हुई ख़ामोश animation है जो chat, web page, document और social post के अंदर अपने आप चलती है। छोटी MP4 clip को GIF में convert करना एक पल को — reaction, product demo, मज़ेदार कुछ second — ऐसी चीज़ बनाना है जो वहाँ animate हो जहाँ image जा सकती है।",
+      "GIF वहाँ चमकता है जहाँ video नहीं जा सकता: email, chat sticker, जल्दी क़दम दिखाने वाले help article, और meme। सौदा size और रंग का है, इसलिए GIF छोटी clip के लिए सबसे अच्छा काम करता है। Conversion आपके browser में होता है, आपका video निजी रखता हुआ। क्योंकि GIF को player control नहीं चाहिए, पल तुरंत उतरता है, बिल्कुल जैसे सोचा था, जहाँ भी चिपकाया जाए।"
+    ],
+    "uses": [
+      "Chat और social post में बाँटने के लिए घूमती reaction या meme clip बनाना।",
+      "Help article या email के अंदर जल्दी product feature या app क़दम दिखाना।",
+      "Video या listing thumbnail के लिए animated preview बनाना।",
+      "ख़ामोश, अपने आप चलने वाला पल वहाँ बाँटना जहाँ video upload की इजाज़त नहीं।"
+    ],
+    "watch": "GIF पुराना format है जिसमें हर frame में सिर्फ़ 256 रंग होते हैं, इसलिए अमीर video दाना-दार या पट्टी-दार दिख सकता है, और file तेज़ी से बढ़ती है: पूरे size पर कुछ second असली MP4 से कई गुना भारी पड़ सकते हैं। Clip छोटी रखें, size घटाएँ, और frame rate कम करें ताकि GIF बाँटने लायक रहे।",
+    "faqs": [
+      [
+        "अच्छे GIF के लिए मेरी clip कितनी लंबी होनी चाहिए?",
+        "दो से छह second सबसे सही जगह है। लंबी clip विशाल file बनाती है और वह ज़ोरदार loop खो देती है जो GIF को काम कराता है।"
+      ],
+      [
+        "मेरा GIF MP4 से बड़ा क्यों है?",
+        "MP4 video को शानदार compress करता है; GIF मुश्किल से compress करता है। Clip छोटी करना, size सिकोड़ना और frame rate काटना वे lever हैं जो size संभालते हैं।"
+      ],
+      [
+        "GIF में रंग फीके क्यों दिखते हैं?",
+        "GIF हर frame में सिर्फ़ 256 रंग support करता है, इसलिए gradient और अमीर दृश्य अंदाज़े से बनते हैं। Simple, ज़ोरदार visual सबसे अच्छे बचते हैं।"
+      ],
+      [
+        "क्या GIF में आवाज़ होगी?",
+        "नहीं, GIF design से ख़ामोश होते हैं। Audio मायने रखता है तो उसके बजाय MP4 बाँटें, या GIF के साथ caption जोड़ें।"
+      ]
+    ],
+    "tools": [
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "mov-to-mp4",
+        "MOV to MP4"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "webm-to-mp4": {
+    "intro": [
+      "WebM web के लिए बना खुला video format है, और browser उसे पसंद करते हैं: छोटी file, अच्छी quality, license का कोई झंझट नहीं। Browser से दूर support पतला पड़ जाता है — कई phone, TV, editing app और upload form WebM संभाल ही नहीं सकते। MP4 वह format है जो बाक़ी दुनिया बोलती है। WebM को MP4 में convert करना web video को हर जगह चलने और edit होने लायक बनाना है।",
+      "Screen recording और download की गई web clip अक्सर WebM में आती हैं, फिर editor में खुलने या upload होने से मना कर देती हैं। Conversion उसे एक क़दम में ठीक कर देता है। यह आपके browser में ही चलता है, इसलिए आपकी screen की recording कहीं upload नहीं होती। यह clip को भविष्य के लिए सुरक्षित भी करता है: MP4 support इतना सबके काम का है कि file सालों तक चलती रहेगी।"
+    ],
+    "uses": [
+      "WebM screen recording उस video editing software में खोलना जो format मना करता है।",
+      "Web clip उनके साथ बाँटना जिनके phone या TV WebM नहीं चला सकते।",
+      "Video उन platform और portal पर upload करना जो सिर्फ़ MP4 लेते हैं।",
+      "Recording सबसे बड़े पैमाने पर support हुए video format में archive करना।"
+    ],
+    "watch": "Conversion video को दोबारा encode करता है, इसलिए बहुत बड़ी file browser tab में कुछ समय लेती है — ख़त्म होने तक उसे खुला रखें। WebM में transparency है तो MP4 उसे रख नहीं सकता और background ठोस हो जाता है। समझदार setting पर quality असली के क़रीब रहती है, लेकिन formatों के बीच बार-बार conversion तस्वीर को धीरे-धीरे नरम कर देता है।",
+    "faqs": [
+      [
+        "मेरा WebM editor में क्यों नहीं खुलता?",
+        "कई editor, ख़ासकर पुराने, ने कभी WebM support जोड़ा ही नहीं। MP4 उनकी माँ-बोली है, इसलिए पहले convert करना रुकावट हटा देता है।"
+      ],
+      [
+        "क्या MP4 WebM से बड़ा होगा?",
+        "अक्सर कुछ बड़ा, क्योंकि WebM की compression बहुत कुशल है। लाभ संगतता है, और size का फ़र्क़ आम तौर पर मंज़ूर होता है।"
+      ],
+      [
+        "क्या conversion audio को sync में रखता है?",
+        "हाँ, audio और video साथ convert होते हैं और मिले हुए रहते हैं। असली मिटाने से पहले result एक बार चलाकर पक्का कर लें।"
+      ],
+      [
+        "क्या transparent background वाला WebM convert कर सकता हूँ?",
+        "कर सकते हैं, लेकिन MP4 में transparency नहीं होती, इसलिए पारदर्शी हिस्से ठोस रंग बन जाते हैं। Transparency ज़रूरी है तो WebM रखें।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp4-to-webm",
+        "MP4 to WebM"
+      ],
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "mov-to-mp4",
+        "MOV to MP4"
+      ]
+    ]
+  },
+  "mp4-to-webm": {
+    "intro": [
+      "MP4 हर जगह चलता है, लेकिन web के लिए वह सबसे हल्का format नहीं है। WebM ख़ास online video के लिए बनाया गया था, मिलती-जुलती quality छोटी file में भरता हुआ जो तेज़ stream होती है और कम bandwidth ख़र्च करती है। MP4 को WebM में convert करना वह है जिससे website मालिक और creator video वाले page को जल्दी load कराते हैं, ख़ासकर mobile data वाले मुलाक़ातियों के लिए।",
+      "छोटी file का मतलब सस्ती hosting और धीमे connection पर नरम playback भी है। सारे आधुनिक browser WebM को सीधा चलाते हैं, इसलिए web publish करने के लिए यह आसान जीत है। Conversion आपके browser में चलता है, server पर कुछ upload हुए बिना। Tutorial या product clip publish करने वाले creator के लिए उस कुशलता का मतलब है ज़्यादा दर्शक load पूरा करके सच में देखते हैं। यह publish करने का सुधार है, आपकी master file का बदलाव नहीं।"
+    ],
+    "uses": [
+      "Website या landing page पर video लगाना बिना उसे धीमा किए।",
+      "अक्सर देखे जाने वाले product या demo video के लिए bandwidth ख़र्च घटाना।",
+      "Clip online बाँटना जहाँ छोटी file जल्दी upload और stream होती है।",
+      "Web page के लिए घूमते background video तैयार करना।"
+    ],
+    "watch": "WebM की कमज़ोरी browser के बाहर की ज़िंदगी है: कुछ phone, TV, editor और portal अब भी उसे खोल नहीं सकते, इसलिए MP4 को अपनी master copy रखें। WebM encode करना गणना में भारी भी है, मतलब बड़े video convert होने में ज़्यादा समय लेते हैं। परिवार के साथ बाँटने या रस्मी portal पर upload करने के लिए MP4 सुरक्षित रहता है।",
+    "faqs": [
+      [
+        "WebM MP4 से कितना छोटा है?",
+        "मिलती-जुलती quality पर अक्सर 20 से 40 प्रतिशत छोटा, जो व्यस्त web page या बड़ी video library पर जल्दी जुड़ जाता है।"
+      ],
+      [
+        "क्या मेरी website के सारे मुलाक़ाती WebM चला पाएँगे?",
+        "Phone और computer पर आधुनिक browser सब उसे support करते हैं। बहुत पुराने device दुर्लभ अपवाद हैं, और कई site MP4 को विकल्प के रूप में देती हैं।"
+      ],
+      [
+        "क्या WebM transparency support करता है?",
+        "हाँ, MP4 के उल्टा। इसीलिए यह web page पर animated graphic और overlay के लिए लोकप्रिय है।"
+      ],
+      [
+        "क्या convert करने के बाद MP4 मिटा दूँ?",
+        "नहीं। MP4 को सबके काम की master रखें और WebM को web के लिए सुधरी publish copy समझें।"
+      ]
+    ],
+    "tools": [
+      [
+        "webm-to-mp4",
+        "WebM to MP4"
+      ],
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-gif",
+        "MP4 to GIF"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ]
+    ]
+  },
+  "wav-to-mp3": {
+    "intro": [
+      "WAV बिना compression का audio है: recording की हर detail बिल्कुल वैसी save, इसीलिए studio और recorder उसे पसंद करते हैं — और इसीलिए file विशाल होती हैं। कुछ minute का WAV MP3 में पूरे album से भारी पड़ सकता है। MP3 audio को चालाकी से compress करता है, वह detail फेंकता हुआ जो ज़्यादातर कान कभी देखते ही नहीं, दसवें हिस्से के size की file बनाता हुआ जो बिल्कुल हर चीज़ पर चलती है।",
+      "WAV को MP3 में convert करना recording और बाँटने के बीच का क़दम है: voice note, interview, lecture और music demo सब email, upload और phone के दोस्त बन जाते हैं। Conversion आपके browser में होता है, इसलिए recording आपके device पर निजी रहती है। Podcaster और शिक्षक phone पर सुनने वालों के लिए episode और पाठ publish करने से पहले बिल्कुल इसी क़दम पर भरोसा करते हैं। छोटी file hosting platform और messaging app दोनों पर जल्दी upload भी होती है।"
+    ],
+    "uses": [
+      "Voice recording या interview को छोटा करना ताकि उसे email या message किया जा सके।",
+      "Recorder या studio audio को phone और car stereo पर चलने लायक बनाना।",
+      "Audio उन platform पर upload करना जिनकी file-size limit WAV पार कर जाता है।",
+      "Recording की library में storage बचाना, उन्हें सुनने लायक रखते हुए।"
+    ],
+    "watch": "MP3 conversion lossy है: फेंकी गई detail वापस नहीं मिल सकती, इसलिए क़ीमती चीज़ की WAV master रखें, जैसे असली संगीत या ज़रूरी interview। संगीत के लिए कम से कम 192 kbps चुनें ताकि पानी जैसी झनझनाहट और फैला stereo न आए; भाषण कम पर ठीक है। MP3 को बाद में वापस WAV में convert करने से quality वापस नहीं आएगी।",
+    "faqs": [
+      [
+        "MP3 कितना छोटा होगा?",
+        "अच्छी quality setting पर लगभग दस गुना छोटा। 50 MB की WAV recording आम तौर पर 5 MB का MP3 बनती है जो लगभग एक जैसा सुनाई देता है।"
+      ],
+      [
+        "कौन सा bitrate चुनूँ?",
+        "संगीत के लिए 192 से 320 kbps, भाषण और lecture के लिए 96 से 128 kbps। ज़्यादा bitrate मतलब बेहतर आवाज़ और बड़ी file।"
+      ],
+      [
+        "क्या WAV से फ़र्क़ सुनाई देगा?",
+        "192 kbps और उससे ऊपर, ज़्यादातर सुनने वाले आम speaker और earphone पर बता नहीं सकते। Studio monitor और प्रशिक्षित कान अपवाद हैं।"
+      ],
+      [
+        "क्या WAV file रखूँ?",
+        "हाँ, अगर recording मायने रखती है या बाद में edit हो सकती है। WAV को master और MP3 को बाँटने वाली copy समझें।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-to-wav",
+        "MP3 to WAV"
+      ],
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "flac-to-mp3",
+        "FLAC to MP3"
+      ]
+    ]
+  },
+  "m4a-to-mp3": {
+    "intro": [
+      "M4A वह audio format है जिसमें Apple device record करते और संगीत रखते हैं। यह बढ़िया सुनाई देता है और कुशलता से compress करता है, लेकिन उस दुनिया से बाहर क़दम रखते ही संगतता डगमगाने लगती है: पुराने car stereo, कुछ Android player, TV और upload form उसे मना कर सकते हैं। MP3 पुराना सबके काम का standard है जिसे कोई मना नहीं करता। M4A को MP3 में convert करना शुद्ध संगतता का इलाज है।",
+      "iPhone पर record voice memo, Apple library के गाने और lecture recording बाँटते वक़्त सब इस दीवार से टकराते हैं। एक conversion उन्हें हर किसी के लिए चलने लायक बना देता है। यह आपके browser में चलता है, इसलिए निजी recording कभी upload नहीं होती। Record lecture बाँटने वाले छात्र और meeting audio घुमाने वाले पेशेवर भी उसी दीवार से टकराते हैं, और वही इलाज लागू होता है। Convert होने के बाद file बस चलती है, जहाँ भी उतरे।"
+    ],
+    "uses": [
+      "iPhone voice memo उसके साथ बाँटना जिसका device M4A नहीं चला सकता।",
+      "Apple से record audio car stereo, TV या पुराने music player पर चलाना।",
+      "Audio उस portal या platform पर upload करना जो सिर्फ़ MP3 लेता है।",
+      "मिली-जुली music library को एक सबके काम के चलने वाले format में जोड़ना।"
+    ],
+    "watch": "दोनों format lossy हैं, इसलिए convert करना पहले से compress audio को दोबारा compress करता है; ऊँचा bitrate इस्तेमाल करें, 192 kbps या ज़्यादा, ताकि दूसरी सिकुड़न सुनाई न दे। गाने की detail जैसे title और artist सब साथ नहीं आ सकते, इसलिए आपकी library उन पर निर्भर है तो MP3 के tag जाँच लें। ज़रूरी चीज़ की असली संभालकर रखें।",
+    "faqs": [
+      [
+        "मेरा M4A कुछ device पर क्यों नहीं चलता?",
+        "M4A support Apple और आधुनिक Android device पर मज़बूत है लेकिन बहुत से पुराने player, stereo और TV में ग़ायब है। MP3 support असल में सबके काम का है।"
+      ],
+      [
+        "M4A को MP3 में convert करने पर quality घटेगी?",
+        "सिद्धांत में थोड़ी, क्योंकि audio दो बार compress होता है। 192 kbps या ज़्यादा पर फ़र्क़ आम सुनने में सुनाई नहीं देता।"
+      ],
+      [
+        "क्या M4A और MP4 एक ही चीज़ हैं?",
+        "वे रिश्तेदार हैं: M4A सिर्फ़ audio है, जबकि MP4 आम तौर पर video भी रखता है। M4A को MP3 में convert करना audio format बदलता है, सिर्फ़ नाम नहीं।"
+      ],
+      [
+        "क्या लंबी voice memo इस तरह convert कर सकता हूँ?",
+        "हाँ। लंबी recording ठीक convert होती है; बस file download के लिए तैयार होने तक browser tab खुला रखें।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ]
+    ]
+  },
+  "mp3-to-wav": {
+    "intro": [
+      "MP3 सुनने के लिए बना है: छोटी file, सब जगह playback। WAV काम के लिए बना है: बिना compression का audio जिसे editing software, studio और कुछ hardware बिना किसी decoding क़दम के संभालते हैं। MP3 को WAV में convert करने से quality नहीं जुड़ती — जो MP3 ने फेंका उसे कुछ वापस नहीं ला सकता — लेकिन यह audio को उस कच्चे format में रख देता है जो कुछ tool और workflow माँगते हैं।",
+      "Sample-दर-sample सटीक काट चाहने वाले editor, सिर्फ़ WAV लेने वाले पुराने उपकरण, और MP3 import पर अटकने वाला software सब इस conversion को बुलाते हैं। बनी file बड़ी होती है लेकिन पेशेवर tool के साथ सबसे ज़्यादा संगत। Conversion आपके browser में चलता है; आपका audio कभी upload नहीं होता। Broadcast और presentation system भी अक्सर WAV पर standard रखते हैं, इसलिए conversion आख़िरी पल की playback परेशानी रोकता है।"
+    ],
+    "uses": [
+      "Audio उस editing software में लेना जो बिना compression के WAV के साथ सबसे अच्छा काम करता है।",
+      "Audio उन पुराने hardware, sampler या player को देना जो सिर्फ़ WAV लेते हैं।",
+      "Clip को सटीक editing, loop या sound design काम के लिए तैयार करना।",
+      "WAV format बताने वाली जमा शर्त पूरी करना।"
+    ],
+    "watch": "Size और quality के बारे में साफ़ रहें: WAV MP3 से लगभग दस गुना बड़ा होगा, और वह बिल्कुल MP3 जैसा सुनाई देगा, निशानों समेत। आप quality के लिए convert कर रहे हैं तो रुक जाएँ — उसके बजाय असली recording खोजें। संगतता और editing के लिए convert कीजिए, और format अपना भार कमा लेता है।",
+    "faqs": [
+      [
+        "क्या MP3 को WAV में convert करने से आवाज़ की quality बेहतर होती है?",
+        "नहीं। WAV MP3 की आवाज़ को वफ़ादारी से save करता है, उसके compression निशानों समेत। MP3 बनते वक़्त खोई quality वापस नहीं आ सकती।"
+      ],
+      [
+        "WAV file इतनी बड़ी क्यों है?",
+        "WAV हर audio sample बिना compression के save करता है, जबकि MP3 ज़्यादातर data फेंक देता है। Size की छलांग आम और उम्मीद की है।"
+      ],
+      [
+        "Editor WAV क्यों माँगेगा?",
+        "बिना compression का audio साफ़ edit होता है, सटीक loop होता है और save करते वक़्त बार-बार compression नुक़सान से बचता है। Editor सिर्फ़ एक बार, बिल्कुल आख़िर में compress करना पसंद करते हैं।"
+      ],
+      [
+        "क्या बाद में WAV को वापस MP3 बना सकता हूँ?",
+        "हाँ, लेकिन हर MP3 compression quality फिर काट देता है। अपने पास की सबसे अच्छी असली रखें और हर बार उसी से convert करें।"
+      ]
+    ],
+    "tools": [
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "flac-to-mp3",
+        "FLAC to MP3"
+      ]
+    ]
+  },
+  "ogg-to-mp3": {
+    "intro": [
+      "OGG खुला audio format है जिसे game, open-source software और कुछ messaging app पसंद करते हैं, जहाँ यह छोटे size में अच्छी quality देता है। उसकी कमज़ोरी बड़ी दुनिया है: कई phone, car stereo, TV और upload form ने उसका नाम तक नहीं सुना। MP3, इसके उल्टा, बनी हर चीज़ पर चलता है। OGG को MP3 में convert करना उस audio को बचाना है जो उस format में फँसा है जिसे आपके दूसरे device मना करते हैं।",
+      "OGG में save voice note, game soundtrack और कुछ app की recording convert होने के बाद बाँटने और चलने लायक हो जाती हैं। Process पूरी तरह आपके browser में चलता है, इसलिए आपकी audio file आपके device पर रहती है। अलग app से recording जोड़ने वाले archive रखने वाले भी एक स्थिर, चलने वाली library के लिए MP3 पर standard रखते हैं। यह हर आने वाले बाँटने से format का अंदाज़ा हटा देता है।"
+    ],
+    "uses": [
+      "OGG voice note या recording उस phone या player पर चलाना जो उन्हें मना करता है।",
+      "Game या app का audio standard device वालों के साथ बाँटना।",
+      "Audio उन platform और form पर upload करना जो सिर्फ़ MP3 लेते हैं।",
+      "OGG से आए गाने MP3 के आसपास बनी music library में जोड़ना।"
+    ],
+    "watch": "M4A conversion की तरह, यह पहले से compress audio को दोबारा compress करता है, इसलिए उदार bitrate चुनें — संगीत के लिए 192 kbps या ज़्यादा — ताकि नुक़सान सुनाई न दे। आपके OGG में कई channel या अजीब sample rate हैं तो असली मिटाने से पहले जाँच लें कि MP3 सही चलता है। जो दोबारा नहीं मिल सकता उसकी master रखें। Convert करने के बाद छोटा test सुनना किसी भी हैरानी को जल्दी पकड़ लेता है।",
+    "faqs": [
+      [
+        "मेरा device OGG file को पहचानता क्यों नहीं?",
+        "OGG support browser और open-source app में आम है लेकिन hardware player और कुछ phone software में दुर्लभ। MP3 support सबके काम का है, इसीलिए conversion।"
+      ],
+      [
+        "क्या MP3 OGG से ख़राब सुनाई देगा?",
+        "ऊँचे bitrate पर, महसूस होने लायक नहीं। दोनों lossy format हैं, इसलिए उदार bitrate पक्का करता है कि दूसरी compression सुनाई न दे।"
+      ],
+      [
+        "क्या messaging app के voice note सच में OGG होते हैं?",
+        "अक्सर हाँ, .ogg या .opus extension के साथ save। MP3 में convert करना उन्हें कहीं भी चलने और बाँटने लायक बना देता है।"
+      ],
+      [
+        "क्या बाद में MP3 से वापस OGG बना सकता हूँ?",
+        "बना सकते हैं, लेकिन quality हर दिशा में थोड़ी कटती है। फिर चाहिए पड़ सकता है तो असली OGG रखें।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "m4a-to-mp3",
+        "M4A to MP3"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ]
+    ]
+  },
+  "flac-to-mp3": {
+    "intro": [
+      "FLAC शौक़ीन सुनने वालों का format है: lossless compression जो असली recording की हर detail कच्चे audio की लगभग आधी जगह में बचाकर रखता है। क़ीमत size और संगतता है — FLAC file बड़ी होती है, और कई phone, car stereo और app अब भी उन्हें चला नहीं सकते। MP3 न सुनाई देने वाली detail देकर छोटी file लेता है जो हर जगह चलती है। FLAC को MP3 में convert करना साफ़-सुथरे संग्रह को ले जाने लायक बनाना है।",
+      "यह library का classic क़दम है: FLAC master घर पर रखो, MP3 copy phone पर ले जाओ। Track बाँटना, छोटे device में संगीत fit करना, या size-limit वाले platform पर upload करना सब MP3 बुलाते हैं। Conversion आपके browser में चलता है, इसलिए आपका संगीत कभी upload नहीं होता। आना-जाना, कसरत और सफ़र वह जगह हैं जहाँ MP3 copy चमकती है, जबकि FLAC असली घर पर सुरक्षित रहती है।"
+    ],
+    "uses": [
+      "Lossless music संग्रह को सीमित storage वाले phone पर ले जाना।",
+      "FLAC से आया संगीत उन car stereo और player पर चलाना जिनके पास FLAC support नहीं।",
+      "Track दोस्तों के साथ उस size में बाँटना जो messaging app मान लें।",
+      "Audio उन platform पर upload करना जो file size पर रोक लगाते हैं या सिर्फ़ MP3 लेते हैं।"
+    ],
+    "watch": "MP3 lossy है, इसलिए convert हुई copy सुनने वाली copy है, archive नहीं — convert करने के बाद FLAC master कभी न मिटाएँ। Source quality का सम्मान करने के लिए 256 से 320 kbps इस्तेमाल करें; कम bitrate FLAC से शुरू करने का पूरा मतलब बर्बाद कर देता है। Album art और tag आम तौर पर साथ आ जाते हैं, लेकिन अपने player में उन्हें जाँच लें।",
+    "faqs": [
+      [
+        "MP3 FLAC से कितना छोटा है?",
+        "High quality पर, FLAC size का लगभग चौथाई से पाँचवाँ हिस्सा। 30 MB का track लगभग 7 MB बन जाता है, उन फ़र्क़ों के साथ जो ज़्यादातर सुनने वाले सुन नहीं सकते।"
+      ],
+      [
+        "कौन सा bitrate FLAC source का सम्मान करता है?",
+        "256 या 320 kbps। Lossless master से शुरू करके उदारता से encode करना उस track का सबसे अच्छा MP3 देता है जो वह बना सकता है।"
+      ],
+      [
+        "क्या मुझे फ़र्क़ सुनाई देगा?",
+        "रोज़ के earphone और speaker पर, लगभग पक्का नहीं। ऊँचे दर्जे के system और ध्यान से सुनना वह जगह है जहाँ FLAC अपनी जगह कमाता है।"
+      ],
+      [
+        "क्या अपनी पूरी FLAC library convert कर दूँ?",
+        "ले जाने के इस्तेमाल के लिए copy convert कीजिए, हाँ — लेकिन FLAC library को अपने master archive के रूप में ज्यों का त्यों रखें।"
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "mp3-to-wav",
+        "MP3 to WAV"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ]
+    ]
+  },
+  "csv-to-xlsx": {
+    "intro": [
+      "CSV file data अपने सबसे सादे रूप में है: comma से अलग मूल्यों की क़तारें, बिना formatting, बिना formula और बिना कई sheet के। वह सादगी उसे systemों के बीच data के आदान-प्रदान के लिए perfect बनाती है, लेकिन इंसानों के काम के लिए अजीब। XLSX वह spreadsheet format है जिसमें लोग सच में edit करते हैं, format किए cell, जमे header, filter और formula के साथ। CSV को XLSX में convert करना कच्चे export हुए data को काम लायक spreadsheet बनाना है।",
+      "Bank statement, बिक्री export, form जवाब और database dump सब CSV में आते हैं, और पहली चीज़ जो कोई चाहता है वह है sort, filter, format और हिसाब। पहले convert करना यह सब आरामदायक बना देता है और आगे के शून्य जैसी चीज़ें बचाता है जिन्हें spreadsheet वरना बिगाड़ देती है। Conversion आपके browser में होता है, इसलिए आर्थिक या निजी data कभी upload नहीं होता।"
+    ],
+    "uses": [
+      "Bank या payment export को हिसाब काम के लिए format की गई spreadsheet बनाना।",
+      "Survey या form जवाब filter, जमे header और साफ़ column के साथ खोलना।",
+      "कच्चे data को हिसाब, chart और pivot जैसे सार के लिए तैयार करना।",
+      "Data उन साथियों के साथ बाँटना जो सही spreadsheet की उम्मीद करते हैं, text file की नहीं।"
+    ],
+    "watch": "CSV कोई type जानकारी नहीं रखता, इसलिए account ID या phone number जैसे लंबे number मात्रा समझे जा सकते हैं, और तारीख़ जगह के हिसाब से format पलट सकती है। Convert करने के बाद, हिसाब पर भरोसा करने से पहले ID column और तारीख़ पर नज़र डालें। बहुत बड़े CSV browser tab में धीरे भी convert होते हैं — उसे एक पल दें।",
+    "faqs": [
+      [
+        "मेरे ID number आगे के शून्य क्यों खो देते हैं?",
+        "Spreadsheet 00123 को number 123 समझती है जब तक cell को text न बताया जाए। ध्यान से convert करना ऐसे मूल्य बचाता है; convert करने के बाद ID और PIN-code column हमेशा जाँचें।"
+      ],
+      [
+        "क्या CSV की XLSX में कई sheet हो सकती हैं?",
+        "CSV एक ही table है, इसलिए वह एक sheet बनता है। आप बाद में अपने spreadsheet app में और sheet जोड़ सकते हैं।"
+      ],
+      [
+        "मेरा CSV comma के बजाय semicolon इस्तेमाल करे तो?",
+        "कई European export करते हैं। अच्छा converter अलग करने वाले को अपने आप पहचान लेता है; column एक में सिमट जाएँ तो अलग करने वाला ग़लत पढ़ा गया।"
+      ],
+      [
+        "क्या convert हुई file में formula आएँगे?",
+        "नहीं, CSV सिर्फ़ मूल्य save करता है। XLSX आपको साफ़ table देता है जिसमें आप formula, formatting और chart जोड़ सकते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "xlsx-to-csv",
+        "XLSX to CSV"
+      ],
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ],
+      [
+        "csv-to-pdf",
+        "CSV to PDF"
+      ],
+      [
+        "unzip",
+        "Unzip"
+      ]
+    ]
+  },
+  "xlsx-to-csv": {
+    "intro": [
+      "XLSX वह जगह है जहाँ spreadsheet रहती है: format की गई, formula से चलने वाली, अक्सर कई sheet गहरी। CSV वह जगह है जहाँ data सफ़र करता है: comma से अलग मूल्यों की एक सादी table जिसे हर system, database और script पढ़ सकता है। XLSX को CSV में convert करना spreadsheet को उसके कच्चे मूल्यों तक उतारना है ताकि दूसरा system उसे formatting पर अटके बिना ले सके।",
+      "Product list, छात्र record, संपर्क या inventory software में upload करना लगभग हमेशा CSV माँगता है। यह वह format भी है जिसे programmer और data tool पसंद करते हैं। Conversion आपके browser में चलता है, इसलिए निजी detail वाली list कभी server पर upload नहीं होती। यह data developer या विश्लेषक को देने का सबसे सुरक्षित तरीक़ा भी है, क्योंकि मूल्यों के साथ कुछ छिपा नहीं चलता। जो table में दिखता है बिल्कुल वही दूसरा system पाता है।"
+    ],
+    "uses": [
+      "Product, क़ीमत या inventory list दुकान या billing software में लेने के लिए तैयार करना।",
+      "छात्र, कर्मचारी या संपर्क record दूसरे system के लेने के लिए export करना।",
+      "Spreadsheet data script, database या विश्लेषण tool में देना।",
+      "सादी data table बाँटना जो हर program में एक जैसी खुलती है।"
+    ],
+    "watch": "CSV एक sheet और सिर्फ़ मूल्य रखता है: extra sheet, formula, रंग और formatting पीछे छूट जाते हैं, और formula cell अपने हिसाब किए result export करते हैं। तारीख़ और लंबे number जाँच के हक़दार हैं, क्योंकि system तारीख़ क्रम पर अलग होते हैं और आगे के शून्य काट सकते हैं। आपकी workbook में कई sheet हैं तो जो चाहिए हर एक को convert कीजिए।",
+    "faqs": [
+      [
+        "CSV में मेरे formula का क्या होता है?",
+        "उनकी जगह उनके हिसाब किए मूल्य आ जाते हैं। CSV formula save नहीं कर सकता, जो लेने के काम के लिए ठीक है लेकिन मतलब है CSV editable master नहीं है।"
+      ],
+      [
+        "कई sheet हों तो कौन सी convert होती है?",
+        "CSV एक ही table support करता है, इसलिए एक बार में एक sheet export होती है। हर ज़रूरी sheet अलग convert कीजिए और file को साफ़ नाम दें।"
+      ],
+      [
+        "लेने के बाद ख़ास अक्षर टूटे क्यों दिखते हैं?",
+        "वह encoding का बेमेल है, आम तौर पर हिंदी या दूसरी लिपि के नामों के साथ। UTF-8 encoding उन्हें बचाती है; अक्षर बिगड़ें तो लेने वाले system की setting जाँचें।"
+      ],
+      [
+        "क्या मेरे text के अंदर के comma column तोड़ देंगे?",
+        "नहीं, comma वाले मूल्य अपने आप quote में लपेट दिए जाते हैं, जो column को ज्यों का त्यों रखने का standard CSV तरीक़ा है।"
+      ]
+    ],
+    "tools": [
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ],
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ],
+      [
+        "csv-to-pdf",
+        "CSV to PDF"
+      ],
+      [
+        "qr-code-generator",
+        "QR Code Generator"
+      ]
+    ]
+  },
+  "xlsx-to-pdf": {
+    "intro": [
+      "Spreadsheet काम का औज़ार है, बिना अंत edit होने वाली — बिल्कुल वह जो आप नहीं चाहते जब आँकड़े client, auditor या manager को भेजें। PDF sheet को तय pageों में जमा देता है जो हर जगह एक जैसे दिखते हैं और आराम से बदले नहीं जा सकते। XLSX को PDF में convert करना जीते-जागते number को पेश करने लायक, भरोसेमंद document बनाना है।",
+      "Report, price list, mark sheet, invoice और statement सब PDF में बेहतर सफ़र करते हैं: न हिले column, न ग़ायब font, न कुल योग में ग़लती से edit। Conversion आपके browser में चलता है, इसलिए नाज़ुक आर्थिक sheet कभी upload नहीं होती। यह भरोसे से print भी होता है, जो notice, record और काग़ज़ पर चिपकाई या file की गई किसी भी चीज़ के लिए मायने रखता है। पाने वालों को उसे खोलने के लिए ख़ास software नहीं चाहिए।"
+    ],
+    "uses": [
+      "बिक्री report, price list या statement भेजना जिसे edit नहीं होना चाहिए।",
+      "Number, हाज़िरी या record तय, print होने वाले format में जमा करना।",
+      "आँकड़े उनके साथ बाँटना जिनके पास spreadsheet software नहीं है।",
+      "महीने के अंत की sheet बिल्कुल वैसी archive करना जैसी वह उस तारीख़ पर थी।"
+    ],
+    "watch": "चौड़ी sheet classic जाल है: column न पढ़ने लायक सिकुड़ सकते हैं या extra pageों पर फैल सकते हैं। PDF की page गिनती और पढ़ने लायक होना जाँचें, और चौड़ी table के लिए landscape दिशा पर विचार करें। यह भी पक्का करें कि कुल योग हिसाब किए मूल्य दिखाते हैं, और convert करने से पहले वे मददगार column छिपा दें जिन्हें आप पाने वालों को दिखाना नहीं चाहते।",
+    "faqs": [
+      [
+        "क्या मेरी सारी sheet PDF में आएँगी?",
+        "हाँ, हर sheet क्रम में अपना pageों का set बनती है। Convert करने से पहले सिर्फ़ अपने काम के लिए रखी sheet हटाएँ या छिपाएँ।"
+      ],
+      [
+        "मेरी table PDF में छोटी क्यों दिखती है?",
+        "बहुत चौड़ी sheet को एक page चौड़ाई में निचोड़ा गया था। Pageों में बाँटना या landscape इस्तेमाल करना text को पढ़ने लायक रखता है; भेजने से पहले result जाँचें।"
+      ],
+      [
+        "क्या पाने वाले PDF से number निकाल सकते हैं?",
+        "वे कुछ मेहनत से text copy कर सकते हैं, लेकिन cell या formula edit नहीं कर सकते। जिन आँकड़ों को तय रहना है, उनके लिए यही मतलब है।"
+      ],
+      [
+        "क्या chart और रंग conversion में बचते हैं?",
+        "हाँ, chart, भराव और किनारे PDF में वैसे बनते हैं जैसे sheet में दिखते हैं। कटे label के लिए chart को जल्दी नज़र से जाँच लें।"
+      ]
+    ],
+    "tools": [
+      [
+        "csv-to-pdf",
+        "CSV to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ],
+      [
+        "xlsx-to-csv",
+        "XLSX to CSV"
+      ]
+    ]
+  },
+  "csv-to-pdf": {
+    "intro": [
+      "CSV कच्चा data है — comma और मूल्य, बिना किसी पेशकश के। उसे खोलना text की दीवार दिखाता है जो किसी को प्रभावित नहीं करती और print और भी ख़राब होती है। PDF पेशकश का format है: तय page, साफ़ table, हर device पर एक जैसा। CSV को PDF में convert करना सादे export हुए data को उस document की तरह सजाना है जिसे आप भेज, print या file कर सकते हैं।",
+      "लेन-देन list, हाज़िरी export, inventory dump और form जवाब अक्सर उन लोगों तक पहुँचने होते हैं जो कभी spreadsheet नहीं खोलेंगे। PDF table जिसे वे पढ़ और print कर सकें उसे तुरंत सुलझा देता है। Conversion आपके browser में होता है, इसलिए data आपके device से बाहर जाता ही नहीं। Email और printout में रहने वाले manager और client को कुछ ऐसा मिलता है जिसे वे सच में पढ़ सकें, spreadsheet सीखे बिना। नीचे का data उसके लिए ज्यों का त्यों रहता है जिसे आगे उसकी ज़रूरत है।"
+    ],
+    "uses": [
+      "लेन-देन या payment export को बाँटने के लिए पढ़ने लायक statement बनाना।",
+      "हाज़िरी, inventory या number data को साफ़ table की तरह print करना।",
+      "Form जवाब या record बिना spreadsheet software वालों को भेजना।",
+      "Data की तारीख़ वाला snapshot file करना जो ग़लती से edit न हो सके।"
+    ],
+    "watch": "CSV के पास विरासत में देने के लिए formatting नहीं है, इसलिए column चौड़ाई और page break आपके लिए तय होते हैं — बहुत चौड़ा data pageों में बँट सकता है या सिकुड़ सकता है। लंबे text मूल्य अजीब तरह लिपट सकते हैं, और आगे के शून्य या तारीख़ format जल्दी नज़र के हक़दार हैं। सजीली report के लिए, पहले spreadsheet में formatting ज़्यादा नियंत्रण देती है।",
+    "faqs": [
+      [
+        "क्या PDF heading के साथ सही table दिखाएगा?",
+        "हाँ, पहली क़तार को header माना जाता है और data pageों में table की तरह रखा जाता है। आपके CSV में साफ़ column नाम PDF को कहीं ज़्यादा पढ़ने लायक बनाते हैं।"
+      ],
+      [
+        "मेरे CSV में एक page के लिए बहुत ज़्यादा column हों तो?",
+        "Table extra pageों पर बहता है या सिकुड़ जाता है। बहुत चौड़ा export पहले बिना ज़रूरत के column हटाने के बाद बेहतर पढ़ा जाता है।"
+      ],
+      [
+        "क्या बाद में PDF में data edit कर सकता हूँ?",
+        "Data के रूप में नहीं — PDF पढ़ने और print करने के लिए है। CSV को अपनी editable master रखें और आँकड़े बदलें तो PDF दोबारा बनाएँ।"
+      ],
+      [
+        "कुछ number PDF में अलग क्यों दिखते हैं?",
+        "मूल्य वैसे दिखाए जाते हैं जैसे CSV में save हैं। तारीख़ या ID source export में बिगड़े थे तो PDF वफ़ादारी से वही दिखाता है; source ठीक करके दोबारा convert कीजिए।"
+      ]
+    ],
+    "tools": [
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ],
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  }
+}

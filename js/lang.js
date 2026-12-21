@@ -160,7 +160,19 @@
 
   function currentCode() {
     var m = location.search.match(/[?&]_x_tr_tl=([^&]+)/);
-    return m ? decodeURIComponent(m[1]) : 'en';
+    if (m) return decodeURIComponent(m[1]);
+    /* Real Hindi pages live under /hi/ (exam, guide and top converter
+       pages) — on those, the active language is Hindi, not English. */
+    if (location.pathname.indexOf('/hi/') === 0) return 'hi';
+    return 'en';
+  }
+
+  /* Pages with a real twin in another language carry hreflang alternates.
+     Picking that language goes to the twin itself — hand-written Hindi,
+     not machine translation. */
+  function alternateUrl(code) {
+    var link = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
+    return link ? link.getAttribute('href') : null;
   }
 
   /* Drop Google's _x_tr_* params so the canonical URL stays clean. */
@@ -174,6 +186,8 @@
   }
 
   function targetUrl(code) {
+    var alt = alternateUrl(code);
+    if (alt) return alt;
     var path = location.pathname + cleanSearch() + location.hash;
     if (code === 'en') return CANONICAL + path;
     var host = onProxy() ? location.hostname : PROXY_HOST;

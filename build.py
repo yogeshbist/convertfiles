@@ -1015,6 +1015,14 @@ PAIR_CONTENT = {}
 for _part in ('content/pair-content-part1.json', 'content/pair-content-part2.json'):
     if os.path.exists(_part):
         PAIR_CONTENT.update(json.load(open(_part)))
+# Hindi twins of the same top-50 pages (Yogesh, 21 Dec 2026: content in the
+# language the visitor selects — English, and Hindi when Hindi is chosen).
+# Each pair with Hindi content also gets a /hi/<slug>/ page, mirroring the
+# /hi/ exam and guide routes, with hreflang both ways.
+PAIR_CONTENT_HI = {}
+for _part in ('content/pair-content-hi-part1.json', 'content/pair-content-hi-part2.json'):
+    if os.path.exists(_part):
+        PAIR_CONTENT_HI.update(json.load(open(_part)))
 
 # shared by the tool pages, the guides and the hubs
 TOOL_BY_SLUG = {t['slug']: t for t in TOOLPAGES.all_pages()}
@@ -1174,8 +1182,16 @@ for f, t in SEO_PAIRS:
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
               'mainEntity': [{'@type': 'Question', 'name': q,
                               'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa]}
+    slug = '%s-to-%s' % (f, t)
+    rich_hi = PAIR_CONTENT_HI.get(slug)
+    pair_hreflang = ''
+    if rich_hi:
+        pair_hreflang = ('<link rel="alternate" hreflang="en" href="%s/%s/">'
+                         '<link rel="alternate" hreflang="hi" href="%s/hi/%s/">'
+                         '<link rel="alternate" hreflang="x-default" href="%s/%s/">'
+                         % (DOMAIN, slug, DOMAIN, slug, DOMAIN, slug))
     meta = page_meta(title, desc, path,
-                     extra_meta='<meta name="cf-preset" content="%s>%s">' % (f, t),
+                     extra_meta='<meta name="cf-preset" content="%s>%s">' % (f, t) + pair_hreflang,
                      jsonld=[crumb_ld, howto_ld, faq_ld])
     page = replace_block(BASE, 'page:meta', meta)
     page = replace_block(page, 'page:body', '\n'.join(body))
@@ -1183,6 +1199,73 @@ for f, t in SEO_PAIRS:
     page = page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                         '<p>Convert %s to %s free, in your browser, in seconds &mdash; nothing uploaded anywhere.</p>' % (esc(fname), esc(tname)))
     write(path + 'index.html', strip_home(page))
+
+    # ---- Hindi twin (/hi/<slug>/): same converter, Hindi content.
+    if rich_hi:
+        qa_hi = [tuple(x) for x in rich_hi.get('faqs', [])]
+        steps_hi = [
+            ('अपनी %s file चुनें' % F, 'ऊपर वाले box पर file डालें, या tap करके चुनें। एक साथ कई files भी चुन सकते हैं।'),
+            ('देख लें कि target .%s है' % t, 'यह पहले से चुना होता है जब आपका browser उसे बना सकता है; नहीं तो सबसे नज़दीकी उपलब्ध target चुन लिया जाता है। चाहें तो quality, size या बाकी options बदल लें।'),
+            ('Convert करके download करें', 'Convert दबाएँ, फिर Download। आपकी file पूरे समय आपके device पर ही रहती है।'),
+        ]
+        crumb_hi, crumb_hi_ld = crumbs([('मुख्य पृष्ठ', '/'), ('सभी conversions', '/formats/'),
+                                        ('%s से %s' % (F, T), None)])
+        body_hi = ['<section class="seo">', crumb_hi,
+                   '<h2>%s को %s में क्यों बदलें?</h2>' % (F, T)]
+        for para in rich_hi.get('intro', []):
+            body_hi.append('<p>%s</p>' % esc(para))
+        if rich_hi.get('uses'):
+            body_hi.append('<h2>लोग %s को %s में कब बदलते हैं</h2><ul>' % (F, T)
+                           + ''.join('<li>%s</li>' % esc(u) for u in rich_hi['uses']) + '</ul>')
+        if rich_hi.get('watch'):
+            body_hi.append('<h2>ध्यान देने वाली बात</h2><p>%s</p>' % esc(rich_hi['watch']))
+        body_hi.append('<h2>%s को %s में कैसे बदलें</h2><ol class="howto">' % (F, T))
+        for st, sd in steps_hi:
+            body_hi.append('<li><strong>%s।</strong> %s</li>' % (esc(st), esc(sd)))
+        body_hi.append('</ol>')
+        body_hi.append('<h2>क्या यह private है?</h2><p>हाँ, by design। हर conversion आपके अपने browser के अंदर, '
+                       'आपके device के processor से होता है — कोई server आपकी %s file लेता ही नहीं, इसलिए '
+                       'किसी के पास store, scan या leak करने को कुछ है ही नहीं। खुद देख सकते हैं: browser के '
+                       'developer tools खोलकर convert करते समय Network tab देखें, कोई upload नहीं दिखेगा।</p>' % F)
+        body_hi.append('<h2>%s से %s के बारे में सवाल</h2><dl class="faq-list">' % (F, T))
+        for q, a in qa_hi:
+            body_hi.append('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)))
+        body_hi.append('</dl>')
+        if rich_hi.get('tools'):
+            body_hi.append('<h2>इसके साथ काम आने वाले tools</h2><div class="rel">' + ''.join(
+                '<a href="/%s/">%s</a>' % (tslug, esc(label)) for tslug, label in rich_hi['tools']) + '</div>')
+        if rel:
+            body_hi.append('<h2>जुड़े हुए conversions</h2><div class="rel">' + ''.join(
+                '<a href="/%s-to-%s/">%s to %s</a>' % (a, b, a.upper(), b.upper()) for a, b in rel) + '</div>')
+        body_hi.append('<p class="seo-more"><a href="/formats/">सभी %s conversions देखें</a> &middot; '
+                       '<a href="/hi/guides/">हिन्दी में गाइड पढ़ें</a></p>' % len(SEO_PAIRS))
+        body_hi.append('</section>')
+        howto_hi_ld = {'@context': 'https://schema.org', '@type': 'HowTo', 'inLanguage': 'hi',
+                       'name': '%s को %s में कैसे बदलें' % (F, T),
+                       'description': 'Browser में %s file को %s में बदलें, बिना कहीं upload किए।' % (F, T),
+                       'totalTime': 'PT1M', 'supply': [{'@type': 'HowToSupply', 'name': 'एक %s file' % F}],
+                       'tool': [{'@type': 'HowToTool', 'name': 'एक web browser'}],
+                       'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': st, 'text': sd,
+                                 'url': '%s/hi/%s#step%d' % (DOMAIN, path, i + 1)}
+                                for i, (st, sd) in enumerate(steps_hi)]}
+        faq_hi_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'hi',
+                     'mainEntity': [{'@type': 'Question', 'name': q,
+                                     'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa_hi]}
+        title_hi = '%s से %s Converter — मुफ़्त Online, Sign-up नहीं, कुछ Upload नहीं होता' % (SF, ST)
+        desc_hi = ('%s को %s में मुफ़्त बदलें, सीधे अपने browser में। कुछ भी upload नहीं होता — '
+                   'file आपके device पर ही रहती है।' % (F, T))
+        meta_hi = page_meta(title_hi, desc_hi, 'hi/' + path,
+                            extra_meta='<meta name="cf-preset" content="%s>%s">' % (f, t) + pair_hreflang,
+                            jsonld=[crumb_hi_ld, howto_hi_ld, faq_hi_ld])
+        page_hi = replace_block(BASE, 'page:meta', meta_hi)
+        page_hi = replace_block(page_hi, 'page:body', '\n'.join(body_hi))
+        page_hi = page_hi.replace('<html lang="en">', '<html lang="hi">', 1)
+        page_hi = page_hi.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>',
+                                  '<h1>मुफ़्त %s से %s converter</h1>' % (esc(SF + (' (%s)' % F if SF != F else '')),
+                                                                       esc(ST + (' (%s)' % T if ST != T else ''))))
+        page_hi = page_hi.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
+                                  '<p>%s को %s में मुफ़्त बदलें, अपने browser में, कुछ seconds में — कुछ भी कहीं upload नहीं होता।</p>' % (esc(fname), esc(tname)))
+        write('hi/' + path + 'index.html', strip_home(page_hi))
 
 
 # ------------------------------------------------------------- hub page

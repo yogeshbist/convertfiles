@@ -1,0 +1,1227 @@
+{
+  "avif-to-jpg": {
+    "intro": [
+      "AVIF is one of the newest image formats on the web, and it squeezes photos into remarkably small files. The catch is support: older phones, office computers, printers and many upload forms still refuse to open an .avif file at all. JPG, by contrast, opens practically everywhere — every gallery app, email client and photo printer understands it. Converting AVIF to JPG trades a little file size for the guarantee that whoever receives the picture can actually see it.",
+      "This usually matters when a website or a newer phone hands you an AVIF and the place you need it — a job application form, a print shop, an older relative's phone — asks for JPG instead. Convert once and the problem disappears. The conversion happens right inside your browser on ConvertFiles, so the photo is never uploaded to a server and stays on your own device."
+    ],
+    "uses": [
+      "Uploading a photo to a government or job form that accepts only JPG, when the saved image is AVIF.",
+      "Sending pictures to family members whose older phones cannot open AVIF files.",
+      "Getting prints made at a photo studio that works only with JPG.",
+      "Attaching images to emails or documents where the receiving software rejects newer formats."
+    ],
+    "watch": "JPG has no transparency, so any see-through areas in the AVIF become a solid background, usually white. AVIF can also store richer colour and brightness (HDR) than JPG; that extra range is flattened during conversion, so very bright highlights may look slightly duller. If the AVIF is animated, only a still image comes out — JPG cannot move.",
+    "faqs": [
+      [
+        "Will the JPG look as good as the original AVIF?",
+        "For normal photos, yes, to the eye. JPG is a lossy format, so a small amount of detail is discarded, but at good quality settings the difference is hard to spot unless you zoom right in."
+      ],
+      [
+        "Why is the JPG file bigger than the AVIF?",
+        "AVIF compresses far more efficiently than JPG, which dates from the early 1990s. The same photo commonly becomes two or three times larger as a JPG. That is normal, not a sign something went wrong."
+      ],
+      [
+        "What happens to transparent parts of my AVIF?",
+        "They are filled with a solid colour because JPG simply has no way to store transparency. If you need the see-through background kept, convert to PNG instead."
+      ],
+      [
+        "Can I convert an animated AVIF to JPG?",
+        "You will get a single still frame, not the animation. JPG is a still-photo format. Keep the original AVIF if the movement matters."
+      ]
+    ],
+    "tools": [
+      [
+        "avif-to-png",
+        "AVIF to PNG"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "avif-to-png": {
+    "intro": [
+      "AVIF gives you tiny files and modern colour, but plenty of software still cannot open it — older editors, office tools and some upload portals included. PNG is the safe opposite: it opens everywhere, and unlike JPG it keeps transparency and every pixel exactly as it was. Converting AVIF to PNG is the right move when the image has a see-through background, sharp edges, text or a logo that must not get blurry compression marks.",
+      "Designers hit this when a client sends an AVIF logo or product cut-out and the tool they work in only accepts PNG. The same applies to screenshots and diagrams saved as AVIF that need to go into a document. On ConvertFiles the file is converted locally in your browser, so nothing is uploaded and the image never leaves your device."
+    ],
+    "uses": [
+      "Keeping a transparent logo or product cut-out usable in editors that do not read AVIF.",
+      "Putting an AVIF screenshot or diagram into a document or presentation as PNG.",
+      "Preparing images for a website or app whose upload system accepts PNG but not AVIF.",
+      "Archiving a graphic losslessly so later edits start from exact pixels, not recompressed ones."
+    ],
+    "watch": "PNG files are much larger than AVIF — a photo that was 200 KB as AVIF can become several megabytes as PNG, because PNG stores pixels without throwing detail away. For ordinary photographs that size jump buys you nothing visible; JPG is usually the smarter target there. Animated AVIFs also come out as a single still frame.",
+    "faqs": [
+      [
+        "Does PNG keep the transparency of my AVIF?",
+        "Yes. PNG fully supports transparent and semi-transparent pixels, so cut-outs, logos and overlays keep their see-through areas exactly as they were."
+      ],
+      [
+        "Will quality be lost converting AVIF to PNG?",
+        "No further quality is lost: PNG is lossless, so it stores the decoded AVIF pixels exactly. Any detail the original AVIF compression already discarded, though, cannot come back."
+      ],
+      [
+        "Why did my small AVIF become a huge PNG?",
+        "AVIF is built for tiny files; PNG is built for exactness. Photos especially balloon in size. If the image is a plain photo with no transparency, JPG will be far smaller."
+      ],
+      [
+        "Can I convert an animated AVIF to PNG?",
+        "Only as a still image — you get one frame. PNG itself does not animate in normal use, so keep the AVIF if you need the movement."
+      ]
+    ],
+    "tools": [
+      [
+        "avif-to-jpg",
+        "AVIF to JPG"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "gif-to-webp": {
+    "intro": [
+      "GIF is ancient — it dates from 1987, holds only 256 colours, and yet it is still everywhere because it animates. WebP is its modern replacement: far smaller files, full colour, and transparency that can fade smoothly instead of being simply on or off. Converting a GIF to WebP is mainly about weight — the same picture typically shrinks a lot, which means faster-loading pages and smaller attachments.",
+      "People do this when a GIF is too heavy for a website, a chat app limit or an email attachment, or when they only need the picture itself rather than the movement. Be clear about one thing first, though: this converter produces a still WebP image. On ConvertFiles everything runs in your browser, so the file is never uploaded anywhere."
+    ],
+    "uses": [
+      "Shrinking a heavy GIF so a web page or blog post loads faster.",
+      "Fitting an image under an upload size limit that the GIF version breaks.",
+      "Using a GIF's picture as a static image in a document or presentation.",
+      "Replacing a grainy 256-colour GIF still with a cleaner full-colour WebP."
+    ],
+    "watch": "The animation does not survive: the result is a single still frame of the GIF, saved as WebP. If the movement is the whole point of your GIF, do not convert it this way — keep the original file. Also note that very old software may not open WebP, whereas GIF opens almost everywhere.",
+    "faqs": [
+      [
+        "Will my animated GIF still move as WebP?",
+        "Not from this conversion — you get one still frame. WebP as a format can animate, but this tool converts the picture, not the frame sequence, so keep the GIF if motion matters."
+      ],
+      [
+        "How much smaller will the WebP be?",
+        "Usually a lot smaller for the same picture, because WebP compresses far better than GIF's 1980s method. Exact savings depend on the image; busy photos shrink less than flat graphics."
+      ],
+      [
+        "Does WebP keep transparency like GIF?",
+        "Yes, and better: WebP supports smooth semi-transparency, while GIF transparency is all-or-nothing per pixel, which causes jagged edges."
+      ],
+      [
+        "Will every app open the WebP file?",
+        "Most modern browsers, phones and editors do. Very old software may not, which is the one situation where sticking with GIF or using PNG makes sense."
+      ]
+    ],
+    "tools": [
+      [
+        "gif-to-png",
+        "GIF to PNG"
+      ],
+      [
+        "gif-to-jpg",
+        "GIF to JPG"
+      ],
+      [
+        "webp-to-png",
+        "WebP to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "gif-to-png": {
+    "intro": [
+      "Sometimes you do not want the animation at all — you want one clean still picture from a GIF: a frame to print, paste into a document, or upload somewhere that rejects GIF. PNG is ideal for that job because it is lossless, keeps transparency, and opens in virtually every app. Converting GIF to PNG freezes the picture into a crisp, editable still image.",
+      "This comes up with reaction GIFs you want as a sticker or thumbnail, diagrams shared as GIF, and old web graphics that need to go into slides or a report. The conversion runs entirely in your browser on ConvertFiles, so the file stays on your device and nothing is uploaded to a server."
+    ],
+    "uses": [
+      "Saving one frame of a GIF as a picture for a document, slide or thumbnail.",
+      "Uploading an image to a form or site that accepts PNG but not GIF.",
+      "Editing a GIF graphic in an image editor that works better with PNG.",
+      "Printing a diagram or chart that was shared as a GIF."
+    ],
+    "watch": "You get a single still frame — the animation is gone, and there is no way to recover the other frames from the PNG. GIF also holds only 256 colours, so if the original looked grainy or banded, the PNG will faithfully keep that grain; converting cannot invent colours that were never stored.",
+    "faqs": [
+      [
+        "Which frame of the GIF do I get?",
+        "A single still frame, typically the first one the browser displays. If you need a specific later moment, capture that frame separately rather than expecting the converter to pick it."
+      ],
+      [
+        "Will the PNG be better quality than the GIF?",
+        "It will be exactly as good as the GIF frame — no worse, because PNG is lossless, but no better either. The 256-colour limit of the original stays baked in."
+      ],
+      [
+        "Does PNG keep the GIF's transparency?",
+        "Yes, transparent areas stay transparent in the PNG, with the same hard edges GIF uses."
+      ],
+      [
+        "Why is the PNG sometimes bigger than the GIF?",
+        "A GIF of a flat graphic compresses extremely well. PNG stores every pixel exactly, so simple images can grow. For photos, PNG is usually much larger than JPG or WebP."
+      ]
+    ],
+    "tools": [
+      [
+        "gif-to-jpg",
+        "GIF to JPG"
+      ],
+      [
+        "gif-to-webp",
+        "GIF to WebP"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "png-to-gif",
+        "PNG to GIF"
+      ]
+    ]
+  },
+  "jpg-to-ico": {
+    "intro": [
+      "ICO is the icon format Windows and web browsers use for favicons — the little picture in a browser tab, on a desktop shortcut or beside a program name. A JPG photo cannot serve as one until it is converted, because an ICO file packages the image at the small sizes icons are actually shown at. Converting JPG to ICO turns your logo or picture into a proper icon file ready to use.",
+      "Website owners do this when they have a logo as a JPG and need a favicon.ico for their site. It also comes up for desktop shortcuts and small Windows programs that want a custom icon. The conversion happens in your browser on ConvertFiles, so your logo file is never uploaded anywhere."
+    ],
+    "uses": [
+      "Making a favicon.ico for a website from a JPG logo.",
+      "Creating a custom icon for a Windows desktop shortcut or folder.",
+      "Supplying an icon file for a small program or installer.",
+      "Replacing a default browser-tab icon with your own branding."
+    ],
+    "watch": "Icons are shown tiny — often 16×16 pixels — so a detailed photo turns into mush at that size. Simple, bold shapes with strong contrast work best, and a square source image avoids squashing. JPG also has no transparency, so your icon will have a solid background; if you need see-through corners, start from a PNG instead.",
+    "faqs": [
+      [
+        "What size should my JPG be before converting to ICO?",
+        "Square and at least 256×256 pixels is a good starting point. The ICO can then hold the smaller sizes browsers and Windows ask for without looking blurry."
+      ],
+      [
+        "Can the icon have a transparent background?",
+        "Not from a JPG, because JPG stores no transparency. Convert a transparent PNG to ICO instead if you want the background to disappear."
+      ],
+      [
+        "Where do I put the favicon.ico file?",
+        "Usually in the root folder of your website, and many site builders also have an upload option in their settings. Browsers then pick it up for the tab icon automatically."
+      ],
+      [
+        "Why does my icon look blurry or unclear?",
+        "At 16×16 pixels there is almost no room for detail. Simplify the design — one bold symbol or letter reads far better than a full photo or wordy logo."
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-ico",
+        "PNG to ICO"
+      ],
+      [
+        "ico-to-png",
+        "ICO to PNG"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "jpg-to-svg": {
+    "intro": [
+      "A JPG is a grid of pixels: enlarge it enough and it turns blocky. An SVG is built from shapes and paths, so it can scale from a phone screen to a shop board without losing sharpness — which is why websites and printers ask for logos in SVG. Converting JPG to SVG attempts to redraw your picture as vector shapes. For simple artwork like a logo, icon or line drawing, that can work surprisingly well.",
+      "People reach for this when the only copy of a logo is a JPG but a website, T-shirt print or signboard needs a scalable file. Set expectations honestly, though: a photograph cannot truly become clean vector art, and the converter will fall back to embedding the picture inside an SVG wrapper. Everything runs in your browser on ConvertFiles; the image is never uploaded."
+    ],
+    "uses": [
+      "Turning a simple JPG logo into a scalable SVG for a website header.",
+      "Preparing artwork for T-shirt, mug or signboard printing that asks for vector files.",
+      "Making an icon that stays sharp at every screen size and resolution.",
+      "Getting an editable starting point for redrawing a simple graphic in a vector editor."
+    ],
+    "watch": "Tracing works on flat colours and clear edges. Photographs, gradients and busy detail either produce a messy tangle of paths or an SVG that simply contains the original raster picture inside — such a file will not scale cleanly and may be larger than the JPG. Always open the result and zoom in before sending it to a printer.",
+    "faqs": [
+      [
+        "Will my JPG photo become a true vector?",
+        "No. Photos have millions of colour transitions that paths cannot reproduce sensibly. Simple logos and drawings trace well; photos end up embedded as a picture inside the SVG instead."
+      ],
+      [
+        "Why is the SVG bigger than the JPG sometimes?",
+        "Tracing detailed images creates thousands of tiny paths, and each path adds file weight. Flat, simple artwork produces small SVGs; complex images produce large ones."
+      ],
+      [
+        "Can I edit the SVG afterwards?",
+        "If it was traced into paths, yes — colours and shapes can be changed in a vector editor. If the picture was embedded as-is, there are no paths to edit."
+      ],
+      [
+        "What kind of JPG converts best to SVG?",
+        "High-contrast logos, icons, signatures and line art with few flat colours and a clean background. Blurry, noisy or photographic JPGs give poor results."
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-svg",
+        "PNG to SVG"
+      ],
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "svg-to-jpg",
+        "SVG to JPG"
+      ]
+    ]
+  },
+  "png-to-svg": {
+    "intro": [
+      "PNG logos and icons look perfect at the size they were made — and fuzzy the moment a website, banner or print job needs them bigger. SVG solves that by describing the artwork as scalable shapes instead of pixels. Converting PNG to SVG traces your image into vector paths, and because PNG often carries transparency and crisp edges, it is usually the best starting point for this conversion.",
+      "This is the classic situation: a business has its logo only as a PNG, but the website developer, printing press or merchandise vendor asks for SVG. A clean, flat-colour PNG traces into a genuinely useful vector. The conversion runs locally in your browser on ConvertFiles, so your artwork is never uploaded to a server."
+    ],
+    "uses": [
+      "Converting a PNG logo into a scalable SVG for a website or app.",
+      "Supplying vector artwork for banners, hoardings and large-format printing.",
+      "Making icons that stay sharp on high-resolution phone and laptop screens.",
+      "Getting editable paths from a flat graphic so colours can be changed later."
+    ],
+    "watch": "Tracing loves flat colour and hates photographs. A PNG photo or a graphic full of gradients and shadows will either trace into thousands of messy paths or be embedded unchanged inside the SVG, gaining nothing. Check the result at large zoom, and keep the original PNG as your backup either way.",
+    "faqs": [
+      [
+        "Does the SVG keep my PNG's transparency?",
+        "Traced shapes keep the see-through background, since only the artwork itself becomes paths. That is one reason PNG is a better source than JPG for this conversion."
+      ],
+      [
+        "Will the traced SVG look identical to the PNG?",
+        "For simple flat artwork, very close. Fine detail, soft shadows and gradients are simplified by tracing, so compare side by side before using it commercially."
+      ],
+      [
+        "Why is my SVG file so large?",
+        "Detailed images need many paths to describe them. Simplifying the artwork or reducing colours before converting usually shrinks the SVG a lot."
+      ],
+      [
+        "Can I change colours in the SVG later?",
+        "Yes, if it traced into paths — each shape's fill can be edited in a vector editor or even in code. An embedded raster picture cannot be recoloured that way."
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-svg",
+        "JPG to SVG"
+      ],
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "svg-to-pdf",
+        "SVG to PDF"
+      ]
+    ]
+  },
+  "png-to-gif": {
+    "intro": [
+      "GIF is old, limited to 256 colours, and still demanded by plenty of places: older forums, some email tools, legacy websites and systems that simply never learned newer formats. When your image is a PNG and the destination insists on GIF, converting PNG to GIF is the straightforward fix. For flat graphics, logos and diagrams, the result usually looks nearly identical.",
+      "It also comes up when a file-size limit is tight and the image is simple — a flat-colour GIF can be tiny. Just remember the trade: colours get reduced to a 256-colour palette. On ConvertFiles the conversion happens in your browser, so the image stays on your device and nothing is uploaded."
+    ],
+    "uses": [
+      "Uploading a graphic to an older forum or website that accepts GIF but not PNG.",
+      "Making a small file for a strict size limit when the image uses few colours.",
+      "Supplying an image to legacy software or email systems built around GIF.",
+      "Preparing a simple logo or diagram in the format a client specifically asked for."
+    ],
+    "watch": "The 256-colour limit is the big one: photographs and smooth gradients will show banding and grain after conversion, and that lost colour cannot be recovered. Semi-transparent edges also become hard, jagged ones, because GIF transparency is on-or-off per pixel. A single PNG also cannot become an animated GIF — animation needs multiple frames.",
+    "faqs": [
+      [
+        "Will my PNG animate after converting to GIF?",
+        "No. One still PNG becomes one still GIF. Animation requires a sequence of frames, which a single image does not contain."
+      ],
+      [
+        "Why do colours look grainy in the GIF?",
+        "GIF can hold only 256 colours, so the converter must approximate the rest. Flat graphics barely change; photos and gradients show visible banding."
+      ],
+      [
+        "Does transparency survive PNG to GIF?",
+        "Mostly, but soft semi-transparent edges turn into hard jagged edges, because GIF pixels are either fully transparent or fully solid."
+      ],
+      [
+        "Is GIF smaller than PNG?",
+        "For simple flat graphics, often yes. For photos, GIF is usually both larger and worse-looking than JPG or WebP."
+      ]
+    ],
+    "tools": [
+      [
+        "gif-to-png",
+        "GIF to PNG"
+      ],
+      [
+        "jpg-to-gif",
+        "JPG to GIF"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ]
+    ]
+  },
+  "webp-to-pdf": {
+    "intro": [
+      "WebP images are everywhere on modern websites, but PDF is still the format offices, printers and official portals ask for. A WebP saved from a website often cannot be attached where a document is expected, and it does not print as predictably as a PDF page. Converting WebP to PDF wraps the image into a proper document page that opens identically on any device.",
+      "This happens with screenshots, scanned pages saved as WebP, product photos and receipts that need to go into an application, expense claim or printout. On ConvertFiles the PDF is built right in your browser — the image is never uploaded, which matters when the picture is a personal document."
+    ],
+    "uses": [
+      "Attaching a WebP screenshot or scan to an application that expects a PDF.",
+      "Printing an image saved from a website in a predictable page layout.",
+      "Sending a receipt or bill image as a document instead of a loose picture.",
+      "Combining an image into paperwork where PDF is the accepted format."
+    ],
+    "watch": "The PDF contains the image as a picture on a page — any text inside it stays part of the picture, not selectable or searchable text. If you need the words as text, run OCR on it afterwards. Also check the page orientation and margins before printing, especially for tall phone screenshots.",
+    "faqs": [
+      [
+        "Can I put several WebP images into one PDF?",
+        "This conversion handles the image you give it as a document page. For many images in one file, the Images to PDF tool is built for exactly that."
+      ],
+      [
+        "Will the text in my image become selectable in the PDF?",
+        "No, the image stays a picture. Use the PDF OCR tool afterwards if you need searchable, copyable text."
+      ],
+      [
+        "Does converting to PDF improve image quality?",
+        "No — the PDF holds the same pixels. It changes the packaging, not the sharpness. A blurry WebP makes a blurry PDF page."
+      ],
+      [
+        "Is my image uploaded during conversion?",
+        "No. The PDF is created inside your browser on ConvertFiles, so the file never leaves your device."
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ],
+      [
+        "png-to-pdf",
+        "PNG to PDF"
+      ],
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "svg-to-pdf": {
+    "intro": [
+      "SVG is perfect for screens — infinitely scalable, tiny, crisp — but the printing and office world runs on PDF. Print shops, clients and document workflows often cannot open an SVG at all, or render it unpredictably. Converting SVG to PDF puts your vector artwork into the universal document format while keeping its sharpness, because PDF understands vector shapes too.",
+      "Designers do this to send a logo or illustration to a printer, to include artwork in a document pack, or to share a design with someone who has no vector software. The conversion runs in your browser on ConvertFiles, so the artwork file is never uploaded to a server."
+    ],
+    "uses": [
+      "Sending a logo or illustration to a print shop that works only with PDF.",
+      "Sharing vector artwork with clients who cannot open SVG files.",
+      "Including a diagram or chart in a document set as a PDF page.",
+      "Archiving artwork in a format that opens identically years later."
+    ],
+    "watch": "Fonts are the usual trap: if the SVG uses a font the converting browser does not have, text may be substituted or shift. Converting text to outlines in your editor beforehand avoids that. Very complex SVGs with filters or effects can also render slightly differently, so always eyeball the PDF before sending it to print.",
+    "faqs": [
+      [
+        "Will the PDF stay sharp like the SVG?",
+        "Yes, vector shapes carry over as vectors, so the PDF scales and prints crisply at any size — unlike converting to JPG or PNG, which fixes one resolution."
+      ],
+      [
+        "Why does my text look different in the PDF?",
+        "The SVG probably references a font that is not available during conversion, so a substitute is used. Outlining the text in your editor first prevents this."
+      ],
+      [
+        "Can I edit the artwork in the PDF?",
+        "PDF is a delivery format, not an editing one. Keep the SVG as your editable master and treat the PDF as the copy you send out."
+      ],
+      [
+        "What page size will the PDF be?",
+        "It follows the SVG's own dimensions. If a printer needs a specific page size with margins, set that up in your design tool before converting."
+      ]
+    ],
+    "tools": [
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "svg-to-jpg",
+        "SVG to JPG"
+      ],
+      [
+        "png-to-pdf",
+        "PNG to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "odt-to-pdf": {
+    "intro": [
+      "ODT is the open document format used by LibreOffice and similar free office suites. It is a perfectly good editing format, but the person receiving your file may not have software that opens it — and even if they do, fonts and layout can shift between machines. PDF fixes the page exactly as you see it, which is why offices, colleges and government portals ask for PDF when a document is final.",
+      "Converting ODT to PDF is the last step before submitting an assignment, sending a letter, or uploading a form where the layout must not move. On ConvertFiles the conversion runs inside your browser, so the document is never uploaded — useful when the file is a personal letter or an official application."
+    ],
+    "uses": [
+      "Submitting an assignment or application written in LibreOffice as a PDF.",
+      "Sending a letter or notice that must look identical on the receiver's screen.",
+      "Uploading a document to a portal that accepts PDF but not ODT.",
+      "Printing a document with the layout locked exactly as designed."
+    ],
+    "watch": "Once it is a PDF, easy editing is over — that is the point, but keep your ODT as the editable master. Unusual fonts may be substituted if they are not available during conversion, which can shift line breaks. Give the PDF a quick read-through, especially tables and page breaks, before submitting.",
+    "faqs": [
+      [
+        "Will the PDF look exactly like my ODT?",
+        "Headings, paragraphs, lists and tables normally carry over faithfully. Rare fonts or very complex layouts can shift slightly, so check the result before sending."
+      ],
+      [
+        "Can the receiver edit the PDF?",
+        "Not easily, which protects your final version. If they need to edit, send the ODT or convert it to DOCX instead."
+      ],
+      [
+        "Is my document uploaded during conversion?",
+        "No. ConvertFiles converts in your browser, so the file stays on your device the whole time."
+      ],
+      [
+        "What if the PDF is too large to upload?",
+        "Run it through the Compress PDF tool afterwards; documents with many images shrink a lot without visible loss."
+      ]
+    ],
+    "tools": [
+      [
+        "odt-to-docx",
+        "ODT to DOCX"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  },
+  "odt-to-docx": {
+    "intro": [
+      "ODT and DOCX are both editable document formats, but they belong to different worlds: ODT is the open standard used by LibreOffice, while DOCX is what most offices, colleges and clients expect. When someone says 'send it in Word format', an ODT attachment often bounces back unopened. Converting ODT to DOCX translates your document into the format the rest of the world can edit.",
+      "This comes up when you write at home in free software but must submit to an office or teacher who works in DOCX, or when collaborating with people who will track changes in a DOCX workflow. The conversion happens in your browser on ConvertFiles — nothing is uploaded, so private documents stay private."
+    ],
+    "uses": [
+      "Sending a LibreOffice document to an office or client that expects DOCX.",
+      "Submitting coursework where the institution accepts only DOCX files.",
+      "Collaborating with colleagues who edit and comment in DOCX.",
+      "Moving an old ODT archive into the format your current tools use."
+    ],
+    "watch": "The two formats describe documents slightly differently, so fancy layouts — floating frames, complex tables, unusual fonts — may shift a little in translation. Everyday documents with headings, lists and simple tables convert cleanly. Open the DOCX and scan it once before sending, and keep the ODT original as backup.",
+    "faqs": [
+      [
+        "Will formatting survive ODT to DOCX conversion?",
+        "Ordinary formatting — headings, bold, lists, tables, images — carries over well. Exotic layouts may move slightly because the formats model pages differently."
+      ],
+      [
+        "Can I convert the DOCX back to ODT later?",
+        "Yes, conversion works both ways, though repeated round-trips can gradually nudge formatting. Keep one master copy in a single format."
+      ],
+      [
+        "Are tracked changes and comments preserved?",
+        "Basic content converts reliably; comments and revision history are the fragile parts in any format translation. Accept or resolve them first if they matter."
+      ],
+      [
+        "Is the document uploaded to a server?",
+        "No. Conversion runs locally in your browser on ConvertFiles, so the file never leaves your device."
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-odt",
+        "DOCX to ODT"
+      ],
+      [
+        "odt-to-pdf",
+        "ODT to PDF"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "odt-to-txt",
+        "ODT to TXT"
+      ]
+    ]
+  },
+  "rtf-to-pdf": {
+    "intro": [
+      "RTF — Rich Text Format — is an old, simple document format that almost every word processor can open, which is why it still turns up in emails, downloads and legacy systems. Its weakness is that it looks slightly different in every program that opens it. PDF removes that uncertainty: the page is fixed, prints identically everywhere, and is what portals and offices actually ask for.",
+      "Converting RTF to PDF makes sense when an RTF document is finished and needs to be submitted, archived or printed without layout surprises. On ConvertFiles the file is converted inside your browser and never uploaded, so even a personal or official RTF stays on your own device."
+    ],
+    "uses": [
+      "Submitting a finished RTF document to a portal that accepts only PDF.",
+      "Archiving an old RTF letter or report in a fixed, printable form.",
+      "Sending a document that must look the same on every screen and printer.",
+      "Printing an RTF file without worrying which program renders it."
+    ],
+    "watch": "RTF carries limited layout information, so complex tables or floating elements may not land exactly as the original author saw them. Fonts not available during conversion get substituted, which can change line breaks. Read through the PDF once — particularly page breaks and tables — before you submit it anywhere.",
+    "faqs": [
+      [
+        "Will the PDF match the RTF exactly?",
+        "Text, basic formatting and simple tables convert faithfully. Unusual fonts or complex layouts can shift a little, because RTF itself describes pages loosely."
+      ],
+      [
+        "Can I edit the document after converting to PDF?",
+        "Not conveniently — PDF is for final delivery. Keep the RTF, or convert it to DOCX, if you still need to make changes."
+      ],
+      [
+        "Why not just send the RTF file?",
+        "Because it may open differently — or not at all — on the receiver's device, and most official portals refuse it. PDF is accepted almost everywhere."
+      ],
+      [
+        "Is my file uploaded during conversion?",
+        "No. ConvertFiles does the conversion in your browser, so nothing leaves your device."
+      ]
+    ],
+    "tools": [
+      [
+        "rtf-to-docx",
+        "RTF to DOCX"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "rtf-to-txt",
+        "RTF to TXT"
+      ]
+    ]
+  },
+  "rtf-to-docx": {
+    "intro": [
+      "RTF files arrive from older software, email attachments and systems that value compatibility over features. They open almost anywhere, but they are a poor format to actually work in: limited styling, awkward tables and none of the modern document features. DOCX is the format today's offices and colleges edit, comment on and track changes in. Converting RTF to DOCX brings an old document into your current workflow.",
+      "This is common when a client, teacher or government office sends an RTF that you must edit and return, or when you are rescuing documents from an old computer. The conversion runs in your browser on ConvertFiles, so the document is never uploaded to a server."
+    ],
+    "uses": [
+      "Editing an RTF attachment in a modern word processor and returning it as DOCX.",
+      "Bringing documents from old software into a current DOCX-based workflow.",
+      "Adding proper headings, styles and tables that RTF handles poorly.",
+      "Sharing a document with colleagues who collaborate in DOCX."
+    ],
+    "watch": "RTF's simple model means some formatting — precise spacing, complex tables, embedded objects — may translate approximately rather than exactly. Check headings, lists and tables in the DOCX before you build on it. Also, very old RTF files sometimes carry odd character encoding; scan names and special symbols for garbling.",
+    "faqs": [
+      [
+        "Will bold, italics and lists survive conversion?",
+        "Yes, everyday formatting converts cleanly. It is the exotic layout elements that RTF itself stores loosely which may shift slightly."
+      ],
+      [
+        "Can I convert DOCX back to RTF if needed?",
+        "Yes, though modern DOCX features like advanced styles will be simplified on the way back, since RTF cannot represent them."
+      ],
+      [
+        "What about images inside the RTF?",
+        "Embedded pictures generally carry over into the DOCX. Very old RTFs occasionally store images in obsolete ways, so verify they appear."
+      ],
+      [
+        "Is my document uploaded anywhere?",
+        "No. The conversion happens locally in your browser on ConvertFiles."
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-rtf",
+        "DOCX to RTF"
+      ],
+      [
+        "rtf-to-pdf",
+        "RTF to PDF"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "rtf-to-txt",
+        "RTF to TXT"
+      ]
+    ]
+  },
+  "txt-to-pdf": {
+    "intro": [
+      "A TXT file is the simplest document there is: plain characters, no fonts, no layout, no page. That simplicity is great for notes and data, but it looks unfinished when submitted anywhere, and every device displays it differently. Converting TXT to PDF lays the text out on proper pages that print and display identically everywhere — the difference between a rough note and a presentable document.",
+      "People do this with notes, logs, exported messages, code listings and plain-text reports that need to be submitted, printed or archived as documents. On ConvertFiles the PDF is generated in your browser, so the text file is never uploaded — handy when the contents are private."
+    ],
+    "uses": [
+      "Submitting plain-text notes or a report as a proper PDF document.",
+      "Printing a text file with clean, predictable page layout.",
+      "Archiving exported messages or logs in a fixed, readable form.",
+      "Sending text content to someone as a document instead of a raw file."
+    ],
+    "watch": "Plain text carries no formatting, so the PDF uses a standard font and layout — headings, bold and tables cannot be invented from nothing. Long lines may wrap, and columns aligned with spaces can look uneven in a proportional font. If exact spacing matters, check the result before sending.",
+    "faqs": [
+      [
+        "Will my line breaks be preserved in the PDF?",
+        "Yes, the structure of your lines and paragraphs is kept, laid out across pages. Very long lines wrap to fit the page width."
+      ],
+      [
+        "Can I choose fonts or add headings?",
+        "Not from a TXT file, because it contains no formatting information. Convert to DOCX instead if you want to style the document first."
+      ],
+      [
+        "Is the text in the PDF selectable?",
+        "Yes — unlike a scanned image, the words are real text that can be selected, searched and copied."
+      ],
+      [
+        "Is my text file uploaded during conversion?",
+        "No. The PDF is built inside your browser on ConvertFiles, so nothing leaves your device."
+      ]
+    ],
+    "tools": [
+      [
+        "txt-to-docx",
+        "TXT to DOCX"
+      ],
+      [
+        "pdf-to-txt",
+        "PDF to TXT"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "txt-to-docx": {
+    "intro": [
+      "Plain text is where a lot of writing starts — notes, drafts, exported chats, data dumps — but it is not a format you can present or properly format. DOCX gives you headings, styles, page numbers, tables and all the tools of a real document. Converting TXT to DOCX is the bridge: your words arrive in an editable document, ready to be shaped into something finished.",
+      "This is the move when rough notes must become a report, when text exported from an app needs editing and sharing, or when an assignment draft written in a text editor has to be submitted as DOCX. The conversion runs in your browser on ConvertFiles, so the file is never uploaded anywhere."
+    ],
+    "uses": [
+      "Turning rough plain-text notes into a formatted, presentable document.",
+      "Editing text exported from an app in a proper word processor.",
+      "Preparing a draft written in a text editor for DOCX submission.",
+      "Sharing text content with colleagues who work in DOCX."
+    ],
+    "watch": "A TXT file contains no formatting, so the DOCX starts plain — headings, bold and lists are yours to add. Text aligned in columns with spaces will not become a real table automatically, and lines broken mid-sentence stay broken. A quick cleanup pass after conversion makes the document look intentional.",
+    "faqs": [
+      [
+        "Will paragraphs and line breaks be kept?",
+        "Yes, your line and paragraph structure carries into the DOCX. You then apply headings and styles on top of that foundation."
+      ],
+      [
+        "Can the converter detect headings automatically?",
+        "No — plain text gives no signal about what is a heading. The conversion gives you clean editable text; styling it takes a minute in your editor."
+      ],
+      [
+        "What about Hindi or other non-English text?",
+        "Unicode text converts fine, so Hindi, and other scripts, come through as editable text. Very old files in legacy encodings may show garbled characters."
+      ],
+      [
+        "Is my file uploaded during conversion?",
+        "No. ConvertFiles converts locally in your browser, so the text stays on your device."
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-txt",
+        "DOCX to TXT"
+      ],
+      [
+        "txt-to-pdf",
+        "TXT to PDF"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "txt-to-rtf",
+        "TXT to RTF"
+      ]
+    ]
+  },
+  "epub-to-docx": {
+    "intro": [
+      "EPUB is the format of ebooks — designed to reflow on phones and e-readers, with chapters, a table of contents and text that adapts to screen size. That is wonderful for reading and awkward for editing, quoting or printing. DOCX is where documents get edited, annotated and reshaped. Converting EPUB to DOCX pulls a book's text into a document you can actually work with.",
+      "Students and researchers do this to quote and annotate material, teachers to adapt reading content into handouts, and writers to recover their own manuscript from an ebook file. On ConvertFiles the conversion happens in your browser, so the book file is never uploaded to a server."
+    ],
+    "uses": [
+      "Quoting and annotating ebook content in an editable document.",
+      "Turning reading material into a printable handout or worksheet.",
+      "Recovering your own writing from an EPUB when the manuscript is lost.",
+      "Extracting chapters to edit, translate or summarise in DOCX."
+    ],
+    "watch": "An EPUB has no fixed pages, so page numbers and exact layout do not transfer — the DOCX flows as one document. Complex ebook styling, interactive elements and some images may simplify or drop. Also respect copyright: converting a book you own for personal study is one thing, redistributing it is another. If the book is long, converting chapter by chapter in your editor afterwards keeps the document manageable.",
+    "faqs": [
+      [
+        "Will chapters and headings be preserved?",
+        "Chapter structure and headings generally carry over as document headings, so the DOCX stays navigable. Exact ebook styling is simplified."
+      ],
+      [
+        "Do images from the EPUB come across?",
+        "Embedded images usually transfer into the document. Decorative or interactive ebook elements may not, since DOCX cannot represent them."
+      ],
+      [
+        "Can I convert a DRM-protected ebook?",
+        "No. If the EPUB is locked with DRM, it cannot be opened for conversion. Only unprotected EPUB files work."
+      ],
+      [
+        "Is the ebook uploaded during conversion?",
+        "No. The conversion runs inside your browser on ConvertFiles, so the file stays on your device."
+      ]
+    ],
+    "tools": [
+      [
+        "epub-to-pdf",
+        "EPUB to PDF"
+      ],
+      [
+        "epub-to-txt",
+        "EPUB to TXT"
+      ],
+      [
+        "docx-to-epub",
+        "DOCX to EPUB"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ]
+    ]
+  },
+  "docx-to-html": {
+    "intro": [
+      "A DOCX is built for editing on a computer; HTML is the language web pages are written in. When content written in a document needs to live on a website, blog or help centre, it has to become HTML — headings as heading tags, lists as list markup, links as anchors. Converting DOCX to HTML does that translation instead of you retyping the content into a web editor.",
+      "Writers and teams do this when a document becomes a web page, a newsletter or online documentation. The result is clean markup you can paste into your site. On ConvertFiles the conversion runs in your browser, so the document is never uploaded — important for unpublished or internal content."
+    ],
+    "uses": [
+      "Publishing a document's content as a web page or blog post.",
+      "Moving help articles or documentation from DOCX onto a website.",
+      "Preparing content for a newsletter or CMS that accepts HTML.",
+      "Handing web-ready markup to a developer instead of a document."
+    ],
+    "watch": "Word processors and web pages model layout differently, so pixel-perfect design does not transfer — the goal is clean structure, not identical appearance. Complex tables, floating text boxes and exact spacing may simplify. Check the HTML in a browser and let your site's own styling handle the looks.",
+    "faqs": [
+      [
+        "Will headings and lists become proper HTML tags?",
+        "Yes, document headings, paragraphs, lists and links convert to their HTML equivalents, which is what makes the output usable on a website."
+      ],
+      [
+        "What happens to images in the DOCX?",
+        "Images are the fragile part of document-to-web conversion and may need to be placed separately in your CMS. Check the output before publishing."
+      ],
+      [
+        "Will the HTML look exactly like my document?",
+        "No, and it should not try to. HTML carries structure; your website's CSS decides fonts and spacing. Clean structure is the win here."
+      ],
+      [
+        "Is my document uploaded during conversion?",
+        "No. ConvertFiles converts in your browser, so unpublished content stays on your device."
+      ]
+    ],
+    "tools": [
+      [
+        "html-to-docx",
+        "HTML to DOCX"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "html-to-pdf",
+        "HTML to PDF"
+      ],
+      [
+        "docx-to-md",
+        "DOCX to Markdown"
+      ]
+    ]
+  },
+  "html-to-txt": {
+    "intro": [
+      "An HTML file is full of markup — tags, scripts, styling instructions — wrapped around the actual words. When you only want the words, that markup is noise. Converting HTML to TXT strips away every tag and leaves clean plain text: the readable content, nothing else. It is the fastest way to rescue text from a saved web page or an HTML email.",
+      "This comes up when analysing content, feeding text into another tool, reading a saved page without distractions, or extracting the words from HTML files you have been sent. The conversion runs in your browser on ConvertFiles, so the file is never uploaded anywhere."
+    ],
+    "uses": [
+      "Extracting the readable text from a saved web page or HTML email.",
+      "Feeding clean text into analysis, translation or summarising tools.",
+      "Reading web content without layout, ads or markup distractions.",
+      "Archiving the words of a page in the simplest possible format."
+    ],
+    "watch": "Everything that is not text disappears: images, links' destinations, tables' structure and all formatting. Table contents may arrive as lines of separated values rather than neat columns. If you need structure preserved, convert to DOCX or Markdown instead; TXT is for the words alone. It is also a good first step before word counts, readability checks or feeding content into a spreadsheet, because every downstream tool works better with clean text than with markup.",
+    "faqs": [
+      [
+        "Are links preserved in the text output?",
+        "The link text remains, but the web address behind it is markup, so it is stripped away. Convert to Markdown if you need URLs kept."
+      ],
+      [
+        "What happens to tables in the HTML?",
+        "Their cell contents come out as plain lines of text. The row-and-column structure is lost, because plain text has no way to represent it."
+      ],
+      [
+        "Will scripts and styles pollute the output?",
+        "No — the point of the conversion is removing markup, scripts and styling, leaving only the human-readable words."
+      ],
+      [
+        "Is my HTML file uploaded during conversion?",
+        "No. ConvertFiles does the stripping locally in your browser."
+      ]
+    ],
+    "tools": [
+      [
+        "html-to-docx",
+        "HTML to DOCX"
+      ],
+      [
+        "html-to-md",
+        "HTML to Markdown"
+      ],
+      [
+        "txt-to-html",
+        "TXT to HTML"
+      ],
+      [
+        "pdf-to-txt",
+        "PDF to TXT"
+      ]
+    ]
+  },
+  "md-to-html": {
+    "intro": [
+      "Markdown is how developers and writers draft content — plain text with simple symbols for headings, lists and links. But browsers do not display Markdown; they display HTML. Converting MD to HTML renders your Markdown into the markup a website, blog or documentation page actually serves, with headings, code blocks and links properly formed.",
+      "This is the everyday step behind publishing notes, README files and documentation written in Markdown. Doing it in the browser is handy for a quick preview or a one-off page without setting up build tools. On ConvertFiles the conversion runs locally, so your draft is never uploaded."
+    ],
+    "uses": [
+      "Publishing Markdown notes or documentation as a web page.",
+      "Previewing how a README or article will render before committing it.",
+      "Preparing HTML for a blog or CMS from a Markdown draft.",
+      "Sharing formatted content with someone who has no Markdown viewer."
+    ],
+    "watch": "Markdown flavours differ slightly — tables, footnotes and task lists are extensions that not every renderer supports identically. The output is an HTML fragment of your content, not a full designed web page; fonts and layout come from whatever site you paste it into. Check code blocks and tables after converting. That makes it useful for quick one-page announcements and internal docs too, where standing up a full site generator would be overkill.",
+    "faqs": [
+      [
+        "Will tables and code blocks convert correctly?",
+        "Standard Markdown tables and fenced code blocks convert to proper HTML table and code markup. Exotic extensions may render as plain text."
+      ],
+      [
+        "Is the output a complete web page?",
+        "It is the HTML for your content. To publish it, place it inside your site's page template, which supplies the design and navigation."
+      ],
+      [
+        "Do links and images carry over?",
+        "Yes, Markdown links and image references become HTML anchors and image tags pointing at the same addresses."
+      ],
+      [
+        "Is my Markdown file uploaded?",
+        "No. The rendering happens in your browser on ConvertFiles, so drafts stay private."
+      ]
+    ],
+    "tools": [
+      [
+        "html-to-md",
+        "HTML to Markdown"
+      ],
+      [
+        "md-to-pdf",
+        "Markdown to PDF"
+      ],
+      [
+        "md-to-docx",
+        "Markdown to DOCX"
+      ],
+      [
+        "html-to-txt",
+        "HTML to TXT"
+      ]
+    ]
+  },
+  "md-to-docx": {
+    "intro": [
+      "Markdown is a wonderful writing format — fast, plain, version-friendly — right up until someone asks for the document 'in Word format'. Teachers, offices and clients live in DOCX, and a raw .md file with its hashes and asterisks looks broken to them. Converting MD to DOCX renders your Markdown into a proper document: real headings, formatted lists, working links and tidy tables.",
+      "Writers and developers do this when notes, documentation or a draft written in Markdown must be submitted, reviewed or shared with non-technical readers. On ConvertFiles the conversion runs in your browser, so the draft is never uploaded to a server. Because the output is a normal document, reviewers can add comments and tracked changes in the tools they already know, and you can fold their feedback back into your Markdown source afterwards. It keeps one writing workflow for you and a familiar review workflow for everyone else, without anyone retyping a word."
+    ],
+    "uses": [
+      "Submitting a Markdown draft to a teacher or office that expects DOCX.",
+      "Sharing technical notes with colleagues who do not use Markdown.",
+      "Turning documentation into a document for review and comments.",
+      "Preparing a report written in Markdown for formal circulation."
+    ],
+    "watch": "Markdown is intentionally minimal, so the DOCX gets clean default styling rather than a designed layout — apply your own styles if presentation matters. Extensions like footnotes or task lists may simplify. Images referenced by web address may not embed, so check they appear before sending.",
+    "faqs": [
+      [
+        "Will headings, lists and tables convert properly?",
+        "Yes, standard Markdown structure becomes real document headings, lists and tables that you can restyle in your editor."
+      ],
+      [
+        "What happens to code blocks?",
+        "They come across as preformatted text, keeping the code readable and monospaced in the document."
+      ],
+      [
+        "Do links stay clickable in the DOCX?",
+        "Yes, Markdown links become clickable hyperlinks in the document."
+      ],
+      [
+        "Is my Markdown file uploaded during conversion?",
+        "No. ConvertFiles converts locally in your browser, so drafts stay on your device."
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-md",
+        "DOCX to Markdown"
+      ],
+      [
+        "md-to-pdf",
+        "Markdown to PDF"
+      ],
+      [
+        "md-to-html",
+        "Markdown to HTML"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ]
+    ]
+  },
+  "json-to-xlsx": {
+    "intro": [
+      "JSON is how apps and APIs exchange data — nested, structured, machine-friendly. It is miserable to read in bulk and impossible to sort, filter or total by eye. XLSX spreadsheets are where humans actually work with data: rows, columns, filters and formulas. Converting JSON to XLSX flattens your data into a spreadsheet you can inspect, clean and share with people who will never open a JSON file.",
+      "This comes up with API exports, app data dumps, product lists and reports that arrive as JSON but need analysis or presentation. The conversion runs in your browser on ConvertFiles, so the data is never uploaded — important when it contains customer or business records."
+    ],
+    "uses": [
+      "Analysing API or app-exported JSON data in a spreadsheet.",
+      "Sharing data with colleagues who work in Excel-style sheets, not code.",
+      "Sorting, filtering and totalling records that arrived as JSON.",
+      "Preparing a product, order or user list for reporting."
+    ],
+    "watch": "Spreadsheets are flat and JSON is nested, so deeply nested objects and arrays have to be flattened or squeezed into cells — check how your particular structure lands. Very large JSON files also make heavy spreadsheets. And numbers stored as text in JSON stay text, so formulas may need a cleanup pass.",
+    "faqs": [
+      [
+        "What shape of JSON converts best to XLSX?",
+        "A list of similar records — an array of objects with the same fields — maps perfectly to rows and columns. Deeply nested structures flatten less neatly."
+      ],
+      [
+        "Will numbers stay numbers in the spreadsheet?",
+        "Values that are numbers in JSON arrive as numbers you can sum and sort. Numbers stored as quoted text remain text until you convert them."
+      ],
+      [
+        "Can I convert the spreadsheet back to JSON?",
+        "Yes, with the XLSX to JSON tool, though nested structure flattened on the way in will not magically re-nest on the way back."
+      ],
+      [
+        "Is my data uploaded during conversion?",
+        "No. The spreadsheet is built in your browser on ConvertFiles, so records never leave your device."
+      ]
+    ],
+    "tools": [
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ],
+      [
+        "xlsx-to-json",
+        "XLSX to JSON"
+      ],
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ],
+      [
+        "json-to-xml",
+        "JSON to XML"
+      ]
+    ]
+  },
+  "json-to-xml": {
+    "intro": [
+      "JSON and XML are the two great data-exchange formats, and plenty of systems speak only one of them. Modern APIs favour JSON; older enterprise, banking, government and configuration systems often demand XML, with its tagged, self-describing structure. When data must cross from a JSON-speaking system into an XML-speaking one, converting JSON to XML is the translation step.",
+      "Developers and integrators hit this when feeding data into legacy software, generating XML configuration or feed files, or meeting a partner's strict format requirement. The conversion runs in your browser on ConvertFiles, so the data is never uploaded to a server."
+    ],
+    "uses": [
+      "Feeding JSON data into legacy or enterprise systems that require XML.",
+      "Generating XML configuration or feed files from JSON sources.",
+      "Meeting a partner or government system's XML format requirement.",
+      "Testing how data looks in XML while building an integration."
+    ],
+    "watch": "JSON and XML model data differently: JSON has arrays and plain values, XML has elements and attributes. Arrays become repeated elements, and some structural choices are judgement calls, so validate the output against the receiving system's expectations. Special characters are escaped properly, but always test with real data before production use. Keeping a sample of the expected XML beside your output while you test saves a lot of back-and-forth with the receiving team.",
+    "faqs": [
+      [
+        "How do JSON arrays appear in XML?",
+        "As repeated elements with the same tag, one per item — the standard way XML represents a list. The receiving system usually expects exactly that."
+      ],
+      [
+        "Will numbers and booleans keep their types?",
+        "XML is text-based, so values become text inside tags. The receiving system interprets them; the characters themselves are preserved faithfully."
+      ],
+      [
+        "Can I convert XML back to JSON?",
+        "Yes, with the XML to JSON tool. Round-tripping can shift structure slightly because the formats model data differently."
+      ],
+      [
+        "Is my data uploaded during conversion?",
+        "No. ConvertFiles converts in your browser, so the data stays on your device."
+      ]
+    ],
+    "tools": [
+      [
+        "xml-to-json",
+        "XML to JSON"
+      ],
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ],
+      [
+        "xml-to-csv",
+        "XML to CSV"
+      ],
+      [
+        "csv-to-xml",
+        "CSV to XML"
+      ]
+    ]
+  },
+  "xml-to-json": {
+    "intro": [
+      "XML powered a generation of enterprise systems, feeds and configuration files, but modern apps, APIs and JavaScript tooling speak JSON natively. Working with XML in a modern codebase means verbose parsing and awkward structures. Converting XML to JSON gives you the same data in the format today's tools expect — clean objects and arrays you can use immediately.",
+      "This comes up when integrating with older banking, government or partner systems, reading XML feeds, or migrating configuration to a modern stack. On ConvertFiles the conversion runs in your browser, so the data is never uploaded — valuable when the XML contains business records."
+    ],
+    "uses": [
+      "Using data from legacy XML systems in a modern app or API.",
+      "Reading XML feeds or exports with JSON-based tooling.",
+      "Migrating XML configuration files to a modern format.",
+      "Inspecting XML data in a cleaner, more readable structure."
+    ],
+    "watch": "XML has attributes and mixed content that JSON cannot represent one-to-one, so attributes typically become specially named fields and repeated elements become arrays — check the shape before coding against it. All values arrive as text, since XML has no number or boolean types; convert them in your code where needed. Once in JSON, the data drops straight into JavaScript, Python and most API tooling without extra parsing libraries.",
+    "faqs": [
+      [
+        "What happens to XML attributes in JSON?",
+        "They are preserved as fields, usually marked distinctly from child elements so nothing is lost. Inspect the output once to learn the naming used."
+      ],
+      [
+        "Will repeated XML elements become arrays?",
+        "Yes, elements that repeat under the same parent become a JSON array, which is the natural way to represent them."
+      ],
+      [
+        "Are numbers converted to JSON numbers?",
+        "XML values are text, so they generally stay strings in JSON. Cast them in your code if you need arithmetic."
+      ],
+      [
+        "Is my XML uploaded during conversion?",
+        "No. The conversion happens in your browser on ConvertFiles, so data stays on your device."
+      ]
+    ],
+    "tools": [
+      [
+        "json-to-xml",
+        "JSON to XML"
+      ],
+      [
+        "xml-to-csv",
+        "XML to CSV"
+      ],
+      [
+        "csv-to-json",
+        "CSV to JSON"
+      ],
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ]
+    ]
+  },
+  "xml-to-csv": {
+    "intro": [
+      "XML files from banks, government systems, e-commerce platforms and old software often contain exactly the records you need — locked in a tagged structure no spreadsheet can open directly. CSV is the universal tabular format: every spreadsheet, database and analysis tool reads it. Converting XML to CSV pulls the repeating records out of the XML and lays them into rows and columns you can actually work with.",
+      "People do this with transaction exports, product feeds, order data and reports that arrive as XML but need sorting, filtering or importing elsewhere. The conversion runs in your browser on ConvertFiles, so the data is never uploaded — important for financial or customer records."
+    ],
+    "uses": [
+      "Opening XML transaction or order exports in a spreadsheet.",
+      "Importing XML product or inventory feeds into other systems as CSV.",
+      "Analysing records from government or banking XML files.",
+      "Sharing tabular data with people who cannot read XML."
+    ],
+    "watch": "CSV is flat, so nested XML has to be flattened: deeply nested or irregular records may produce many columns or squeezed values. If different records have different fields, expect blank cells where data is missing. Check the first rows carefully, especially dates and long numbers that spreadsheets love to mangle.",
+    "faqs": [
+      [
+        "What shape of XML converts best to CSV?",
+        "XML with a repeating record element — many orders, products or transactions with the same fields — maps cleanly to rows and columns."
+      ],
+      [
+        "What happens to nested elements and attributes?",
+        "They are flattened into columns so the data is not lost. Very deep nesting makes wide, sparse tables, so inspect the result."
+      ],
+      [
+        "Will my numbers and dates survive?",
+        "The values are written faithfully to the CSV. Spreadsheets may reinterpret dates or long ID numbers on opening — import those columns as text if that bites."
+      ],
+      [
+        "Is my data uploaded during conversion?",
+        "No. ConvertFiles converts in your browser, so records never leave your device."
+      ]
+    ],
+    "tools": [
+      [
+        "xml-to-json",
+        "XML to JSON"
+      ],
+      [
+        "csv-to-xml",
+        "CSV to XML"
+      ],
+      [
+        "xml-to-xlsx",
+        "XML to XLSX"
+      ],
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ]
+    ]
+  }
+}

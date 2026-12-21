@@ -1,0 +1,1227 @@
+{
+  "avif-to-jpg": {
+    "intro": [
+      "AVIF web के सबसे नए image format में से एक है, और यह photo को बहुत ही छोटी file में समेट देता है। दिक्कत support की है: पुराने phone, office के computer, printer और कई upload form .avif file खोलने से ही मना कर देते हैं। JPG इसके उल्टा लगभग हर जगह खुलता है — हर gallery app, email और photo printer उसे समझता है। AVIF को JPG में convert करने से file थोड़ी बड़ी हो जाती है, लेकिन यह पक्का हो जाता है कि जिसे photo भेज रहे हैं, वह उसे देख तो पाएगा।",
+      "यह ज़रूरत तब पड़ती है जब कोई website या नया phone आपको AVIF दे दे, और जहाँ photo चाहिए — नौकरी का form, print की दुकान, किसी बुज़ुर्ग के पुराने phone पर — वहाँ JPG माँगा जाए। एक बार convert कीजिए और समस्या ख़त्म। ConvertFiles पर conversion आपके browser के अंदर ही होता है, इसलिए photo किसी server पर upload नहीं होती और आपके device पर ही रहती है।"
+    ],
+    "uses": [
+      "सरकारी या नौकरी के form में photo upload करना, जहाँ सिर्फ़ JPG चलता है और save हुई image AVIF है।",
+      "परिवार के उन लोगों को photo भेजना जिनके पुराने phone AVIF खोल ही नहीं पाते।",
+      "Photo studio से print निकलवाना, जहाँ सिर्फ़ JPG पर काम होता है।",
+      "Email या document में image लगाना, जहाँ सामने वाला software नए format को ठुकरा देता है।"
+    ],
+    "watch": "JPG में transparency नहीं होती, इसलिए AVIF के see-through हिस्से ठोस background बन जाएँगे, आम तौर पर सफ़ेद। AVIF JPG से ज़्यादा रंग और रोशनी (HDR) भी रख सकता है; वह अतिरिक्त range conversion में समतल हो जाती है, इसलिए बहुत चमकीले हिस्से थोड़े फीके लग सकते हैं। AVIF animated हो तो सिर्फ़ एक still image मिलेगा — JPG हिल नहीं सकता।",
+    "faqs": [
+      [
+        "क्या JPG असली AVIF जितना ही अच्छा दिखेगा?",
+        "आम photo में आँख से देखने पर हाँ। JPG lossy format है, इसलिए थोड़ी detail जाती है, लेकिन अच्छी quality पर zoom किए बिना फ़र्क पकड़ना मुश्किल है।"
+      ],
+      [
+        "JPG file AVIF से बड़ी क्यों हो गई?",
+        "AVIF JPG के मुकाबले कहीं बेहतर compress करता है — JPG 1990 के दशक की शुरुआत का है। वही photo JPG में दो-तीन गुना बड़ी हो जाना आम बात है, गड़बड़ी नहीं।"
+      ],
+      [
+        "मेरे AVIF के transparent हिस्सों का क्या होगा?",
+        "वे ठोस रंग से भर जाएँगे, क्योंकि JPG में transparency रखने का कोई तरीका ही नहीं है। See-through background चाहिए तो PNG में convert कीजिए।"
+      ],
+      [
+        "क्या animated AVIF को JPG बना सकता हूँ?",
+        "आपको एक still frame मिलेगा, animation नहीं। JPG still photo का format है। Movement ज़रूरी हो तो असली AVIF संभालकर रखिए।"
+      ]
+    ],
+    "tools": [
+      [
+        "avif-to-png",
+        "AVIF to PNG"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "avif-to-png": {
+    "intro": [
+      "AVIF से file छोटी मिलती है और रंग आधुनिक, लेकिन बहुत-सा software उसे अब भी खोल नहीं पाता — पुराने editor, office के tool और कुछ upload portal समेत। PNG इसका सुरक्षित उल्टा है: हर जगह खुलता है, और JPG से अलग transparency भी रखता है और हर pixel बिल्कुल वैसा ही। AVIF को PNG में convert करना तब सही है जब image में see-through background, तीखे किनारे, text या ऐसा logo हो जिस पर धुंधले compression के निशान नहीं चलेंगे।",
+      "Designer के साथ यह तब होता है जब client AVIF logo या product की कटी हुई photo भेजे और उनके tool में सिर्फ़ PNG चलता हो। यही बात AVIF में save screenshot और diagram पर भी लागू होती है जिन्हें document में डालना हो। ConvertFiles पर file आपके browser में ही convert होती है, इसलिए कुछ भी upload नहीं होता और image device से बाहर नहीं जाती।"
+    ],
+    "uses": [
+      "Transparent logo या product cut-out को उन editor में चलाना जो AVIF नहीं पढ़ते।",
+      "AVIF screenshot या diagram को document या presentation में PNG बनाकर डालना।",
+      "ऐसी website या app के लिए image तैयार करना जिसका upload system PNG लेता है, AVIF नहीं।",
+      "Graphic को lossless save रखना, ताकि आगे की editing exact pixel से शुरू हो, दोबारा compress हुए से नहीं।"
+    ],
+    "watch": "PNG file AVIF से बहुत बड़ी होती है — जो photo AVIF में 200 KB की थी, वह PNG में कई megabyte की हो सकती है, क्योंकि PNG detail फेंके बिना pixel रखता है। आम photograph में इस आकार से कुछ दिखने लायक नहीं मिलता; वहाँ JPG ज़्यादा समझदारी है। Animated AVIF भी एक still frame बनकर ही आएगा।",
+    "faqs": [
+      [
+        "क्या PNG मेरे AVIF की transparency रखेगा?",
+        "हाँ। PNG transparent और semi-transparent pixel पूरी तरह support करता है, इसलिए cut-out, logo और overlay के see-through हिस्से बिल्कुल वैसे ही रहते हैं।"
+      ],
+      [
+        "AVIF से PNG में quality जाएगी?",
+        "आगे और quality नहीं जाएगी: PNG lossless है, इसलिए decode हुए AVIF pixel exact रखता है। हाँ, जो detail असली AVIF compression पहले ही फेंक चुका है, वह वापस नहीं आ सकती।"
+      ],
+      [
+        "मेरी छोटी-सी AVIF इतनी बड़ी PNG क्यों बन गई?",
+        "AVIF छोटी file के लिए बना है, PNG exactness के लिए। ख़ासकर photo आकार में फूल जाती है। Image सादी photo हो और transparency न हो, तो JPG कहीं छोटा रहेगा।"
+      ],
+      [
+        "क्या animated AVIF को PNG बना सकता हूँ?",
+        "सिर्फ़ still image के रूप में — एक frame मिलेगा। PNG आम इस्तेमाल में animate नहीं होता, इसलिए movement चाहिए तो AVIF रखिए।"
+      ]
+    ],
+    "tools": [
+      [
+        "avif-to-jpg",
+        "AVIF to JPG"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "gif-to-webp": {
+    "intro": [
+      "GIF बहुत पुराना है — 1987 का, सिर्फ़ 256 रंग रखता है — और फिर भी हर जगह है, क्योंकि वह animate होता है। WebP उसका आधुनिक विकल्प है: कहीं छोटी file, पूरे रंग, और ऐसी transparency जो धीरे-धीरे घुल सकती है, सिर्फ़ चालू-बंद नहीं। GIF को WebP में convert करना असल में वज़न घटाना है — वही picture आम तौर पर काफ़ी छोटी हो जाती है, यानी page तेज़ खुलेगा और attachment हल्का रहेगा।",
+      "लोग यह तब करते हैं जब GIF website, chat app की limit या email attachment के लिए भारी पड़ जाए, या जब उन्हें movement नहीं, सिर्फ़ picture चाहिए। एक बात पहले साफ़ समझ लीजिए: यह converter still WebP image बनाता है। ConvertFiles पर सब कुछ आपके browser में होता है, इसलिए file कहीं upload नहीं होती।"
+    ],
+    "uses": [
+      "भारी GIF को छोटा करना, ताकि web page या blog post तेज़ खुले।",
+      "Image को upload size limit के अंदर लाना, जिसे GIF version तोड़ रहा हो।",
+      "GIF की picture को document या presentation में static image की तरह इस्तेमाल करना।",
+      "दानेदार 256-रंग वाले GIF still की जगह साफ़ full-colour WebP लगाना।"
+    ],
+    "watch": "Animation नहीं बचेगा: नतीजा GIF का एक still frame होगा, WebP में save हुआ। आपके GIF की जान ही movement है, तो इस तरह convert मत कीजिए — असली file रखिए। यह भी ध्यान रहे कि बहुत पुराना software WebP शायद न खोले, जबकि GIF लगभग हर जगह खुलता है।",
+    "faqs": [
+      [
+        "क्या मेरा animated GIF WebP में भी हिलेगा?",
+        "इस conversion से नहीं — एक still frame मिलेगा। WebP format animate हो सकता है, लेकिन यह tool picture convert करता है, frame की कड़ी नहीं, इसलिए movement ज़रूरी हो तो GIF रखिए।"
+      ],
+      [
+        "WebP कितना छोटा होगा?",
+        "आम तौर पर वही picture काफ़ी छोटी हो जाती है, क्योंकि WebP GIF के 1980 के दशक वाले तरीके से कहीं बेहतर compress करता है। असली बचत image पर निर्भर है; भरी हुई photo कम सिकुड़ती है, सादा graphic ज़्यादा।"
+      ],
+      [
+        "क्या WebP GIF जैसी transparency रखता है?",
+        "हाँ, और बेहतर: WebP smooth semi-transparency देता है, जबकि GIF की transparency हर pixel पर या तो पूरी होती है या बिल्कुल नहीं, जिससे किनारे दाँतेदार लगते हैं।"
+      ],
+      [
+        "क्या हर app WebP file खोलेगा?",
+        "ज़्यादातर आधुनिक browser, phone और editor खोलते हैं। बहुत पुराना software शायद न खोले — यही वह एक हालत है जहाँ GIF पर रहना या PNG इस्तेमाल करना ठीक है।"
+      ]
+    ],
+    "tools": [
+      [
+        "gif-to-png",
+        "GIF to PNG"
+      ],
+      [
+        "gif-to-jpg",
+        "GIF to JPG"
+      ],
+      [
+        "webp-to-png",
+        "WebP to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "gif-to-png": {
+    "intro": [
+      "कभी-कभी animation चाहिए ही नहीं होता — GIF से एक साफ़ still picture चाहिए होती है: print करने के लिए, document में चिपकाने के लिए, या वहाँ upload करने के लिए जहाँ GIF नहीं चलता। PNG इस काम के लिए बेहतरीन है, क्योंकि वह lossless है, transparency रखता है, और लगभग हर app में खुलता है। GIF को PNG में convert करना picture को एक साफ़, edit होने वाली still image में जमा देता है।",
+      "यह reaction GIF को sticker या thumbnail बनाने, GIF में आए diagram, और slides या report में डालने वाले पुराने web graphic के साथ होता है। Conversion पूरी तरह आपके browser में होता है ConvertFiles पर, इसलिए file आपके device पर रहती है और किसी server पर upload नहीं होती।"
+    ],
+    "uses": [
+      "GIF का एक frame document, slide या thumbnail के लिए picture बनाकर save करना।",
+      "ऐसे form या site पर image upload करना जो PNG लेता है, GIF नहीं।",
+      "GIF graphic को ऐसे image editor में edit करना जो PNG के साथ बेहतर काम करता है।",
+      "GIF में आए diagram या chart का print निकालना।"
+    ],
+    "watch": "आपको एक still frame मिलेगा — animation गया, और PNG से बाकी frame वापस पाने का कोई तरीका नहीं। GIF में सिर्फ़ 256 रंग होते हैं, इसलिए असली image दानेदार या पट्टेदार दिखती थी, तो PNG उस दाने को ईमानदारी से रखेगा; convert करने से वे रंग पैदा नहीं हो सकते जो कभी save ही नहीं हुए।",
+    "faqs": [
+      [
+        "GIF का कौन-सा frame मुझे मिलेगा?",
+        "एक still frame, आम तौर पर वही पहला जो browser दिखाता है। किसी ख़ास बाद वाले पल की ज़रूरत हो, तो वह frame अलग से capture कीजिए, converter से उसके चुनने की उम्मीद मत रखिए।"
+      ],
+      [
+        "क्या PNG GIF से बेहतर quality का होगा?",
+        "वह GIF frame जितना ही अच्छा होगा — बुरा नहीं, क्योंकि PNG lossless है, लेकिन बेहतर भी नहीं। असली 256-रंग वाली सीमा उसमें बनी रहती है।"
+      ],
+      [
+        "क्या PNG GIF की transparency रखता है?",
+        "हाँ, transparent हिस्से PNG में भी transparent रहते हैं, GIF वाले ही तीखे किनारों के साथ।"
+      ],
+      [
+        "PNG कभी-कभी GIF से बड़ा क्यों होता है?",
+        "सादे graphic का GIF बेहद अच्छे से compress होता है। PNG हर pixel exact रखता है, इसलिए simple image बड़ी हो सकती है। Photo में PNG आम तौर पर JPG या WebP से बहुत बड़ा होता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "gif-to-jpg",
+        "GIF to JPG"
+      ],
+      [
+        "gif-to-webp",
+        "GIF to WebP"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "png-to-gif",
+        "PNG to GIF"
+      ]
+    ]
+  },
+  "jpg-to-ico": {
+    "intro": [
+      "ICO वह icon format है जो Windows और web browser favicon के लिए इस्तेमाल करते हैं — browser tab में, desktop shortcut पर या program के नाम के बगल में दिखने वाली छोटी-सी तस्वीर। JPG photo तब तक icon नहीं बन सकती, जब तक convert न हो, क्योंकि ICO file image को उन छोटे size में पैक करती है जिनमें icon असल में दिखता है। JPG को ICO में convert करना आपके logo या picture को इस्तेमाल के लिए तैयार असली icon file बना देता है।",
+      "Website मालिक यह तब करते हैं जब उनके पास logo JPG में हो और site के लिए favicon.ico चाहिए। यही desktop shortcut और छोटे Windows program के लिए भी होता है जिन्हें custom icon चाहिए। Conversion आपके browser में होता है ConvertFiles पर, इसलिए आपकी logo file कहीं upload नहीं होती।"
+    ],
+    "uses": [
+      "JPG logo से website के लिए favicon.ico बनाना।",
+      "Windows desktop shortcut या folder के लिए custom icon बनाना।",
+      "छोटे program या installer के लिए icon file देना।",
+      "Default browser-tab icon की जगह अपनी branding लगाना।"
+    ],
+    "watch": "Icon बहुत छोटे दिखते हैं — अक्सर 16×16 pixel — इसलिए detail वाली photo उस size में गूदड़ बन जाती है। Simple, बोल्ड आकार और तेज़ contrast सबसे अच्छा काम करते हैं, और चौकोर source image से तस्वीर दबती नहीं। JPG में transparency भी नहीं होती, इसलिए icon का background ठोस रहेगा; see-through कोने चाहिए तो PNG से शुरू कीजिए।",
+    "faqs": [
+      [
+        "ICO में convert करने से पहले मेरी JPG कितनी बड़ी होनी चाहिए?",
+        "चौकोर और कम से कम 256×256 pixel अच्छा शुरुआती बिंदु है। फिर ICO browser और Windows के माँगे छोटे size बिना धुंधला हुए रख सकता है।"
+      ],
+      [
+        "क्या icon का background transparent हो सकता है?",
+        "JPG से नहीं, क्योंकि JPG transparency रखता ही नहीं। Background ग़ायब चाहिए तो transparent PNG को ICO में convert कीजिए।"
+      ],
+      [
+        "favicon.ico file कहाँ रखूँ?",
+        "आम तौर पर अपनी website के root folder में, और कई site builder की settings में upload का option भी होता है। फिर browser tab icon के लिए उसे अपने-आप उठा लेता है।"
+      ],
+      [
+        "मेरा icon धुंधला या अस्पष्ट क्यों दिखता है?",
+        "16×16 pixel में detail की लगभग कोई जगह नहीं होती। Design simple कीजिए — एक बोल्ड निशान या अक्षर पूरी photo या शब्दों भरे logo से कहीं बेहतर पढ़ा जाता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-ico",
+        "PNG to ICO"
+      ],
+      [
+        "ico-to-png",
+        "ICO to PNG"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "jpg-to-svg": {
+    "intro": [
+      "JPG pixel की जाली है: उसे काफ़ी बड़ा कीजिए और वह चौकोर-चौकोर हो जाता है। SVG आकारों और path से बनता है, इसलिए phone की screen से दुकान के board तक बिना तीखापन खोए बढ़ सकता है — यही वजह है कि website और printer logo SVG में माँगते हैं। JPG को SVG में convert करना आपकी picture को vector आकारों में दोबारा बनाने की कोशिश है। Logo, icon या line drawing जैसी simple artwork में यह हैरान करने जितना अच्छा काम कर सकता है।",
+      "लोग यहाँ तब आते हैं जब logo की इकलौती copy JPG हो, लेकिन website, T-shirt print या signboard को scalable file चाहिए। उम्मीद ईमानदारी से रखिए: photograph सच में साफ़ vector art नहीं बन सकती, और converter picture को SVG के खोल के अंदर रख देने पर आ जाएगा। सब कुछ आपके browser में होता है ConvertFiles पर; image कभी upload नहीं होती।"
+    ],
+    "uses": [
+      "Simple JPG logo को website header के लिए scalable SVG बनाना।",
+      "T-shirt, mug या signboard printing के लिए artwork तैयार करना, जहाँ vector file माँगी जाती है।",
+      "ऐसा icon बनाना जो हर screen size और resolution पर तीखा रहे।",
+      "Simple graphic को vector editor में दोबारा बनाने के लिए editable शुरुआत पाना।"
+    ],
+    "watch": "Tracing सपाट रंगों और साफ़ किनारों पर काम करती है। Photograph, gradient और भरी हुई detail या तो path का उलझा हुआ जाल बनाती है, या ऐसा SVG जिसमें असली raster picture अंदर रखी होती है — ऐसी file साफ़ scale नहीं होगी और JPG से बड़ी भी हो सकती है। Printer को भेजने से पहले नतीजा खोलकर zoom करके ज़रूर देखिए।",
+    "faqs": [
+      [
+        "क्या मेरी JPG photo असली vector बन जाएगी?",
+        "नहीं। Photo में लाखों रंग-बदलाव होते हैं जिन्हें path समझदारी से नहीं बना सकते। Simple logo और drawing अच्छे trace होते हैं; photo SVG के अंदर picture बनकर रह जाती है।"
+      ],
+      [
+        "SVG कभी-कभी JPG से बड़ा क्यों होता है?",
+        "Detail वाली image को trace करने से हज़ारों छोटे path बनते हैं, और हर path file का वज़न बढ़ाता है। सपाट, simple artwork से छोटे SVG बनते हैं; पेचीदा image से बड़े।"
+      ],
+      [
+        "क्या बाद में SVG edit कर सकता हूँ?",
+        "अगर वह path में trace हुआ है, तो हाँ — रंग और आकार vector editor में बदले जा सकते हैं। अगर picture जैसी की तैसी अंदर रखी गई है, तो edit करने के लिए path हैं ही नहीं।"
+      ],
+      [
+        "किस तरह की JPG SVG में सबसे अच्छी convert होती है?",
+        "तेज़ contrast वाले logo, icon, signature और line art, जिनमें कुछ सपाट रंग और साफ़ background हो। धुंधली, शोर भरी या photographic JPG से नतीजा ख़राब आता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-svg",
+        "PNG to SVG"
+      ],
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "svg-to-jpg",
+        "SVG to JPG"
+      ]
+    ]
+  },
+  "png-to-svg": {
+    "intro": [
+      "PNG logo और icon जिस size में बने हों, वहाँ perfect दिखते हैं — और जिस पल website, banner या print को वे बड़े चाहिए, धुंधले पड़ जाते हैं। SVG इसका हल है: वह artwork को pixel की जगह scalable आकारों में बताता है। PNG को SVG में convert करना आपकी image को vector path में trace करता है, और क्योंकि PNG में अक्सर transparency और तीखे किनारे होते हैं, यह conversion के लिए आम तौर पर सबसे अच्छी शुरुआत है।",
+      "यह वही classic हालत है: business के पास logo सिर्फ़ PNG में है, लेकिन website developer, printing press या merchandise वाला SVG माँगता है। साफ़, सपाट रंगों वाला PNG सच में काम के vector में trace हो जाता है। Conversion आपके browser में ही होता है ConvertFiles पर, इसलिए आपकी artwork किसी server पर upload नहीं होती।"
+    ],
+    "uses": [
+      "PNG logo को website या app के लिए scalable SVG में बदलना।",
+      "Banner, hoarding और बड़े format की printing के लिए vector artwork देना।",
+      "ऐसे icon बनाना जो high-resolution phone और laptop screen पर तीखे रहें।",
+      "सपाट graphic से editable path पाना, ताकि बाद में रंग बदले जा सकें।"
+    ],
+    "watch": "Tracing को सपाट रंग पसंद हैं और photograph से नफ़रत। PNG photo या gradient और shadow से भरा graphic या तो हज़ारों उलझे path में trace होगा, या बिना बदले SVG के अंदर रख दिया जाएगा, जिससे कुछ हासिल नहीं होगा। नतीजे को बड़े zoom पर जाँचिए, और असली PNG backup के तौर पर रखिए ही।",
+    "faqs": [
+      [
+        "क्या SVG मेरे PNG की transparency रखेगा?",
+        "Trace हुए आकार see-through background रखते हैं, क्योंकि सिर्फ़ artwork ही path बनता है। यही एक वजह है कि इस conversion के लिए PNG JPG से बेहतर source है।"
+      ],
+      [
+        "क्या trace हुआ SVG PNG जैसा ही दिखेगा?",
+        "Simple सपाट artwork में बहुत क़रीब। बारीक detail, हल्की shadow और gradient tracing में simple हो जाते हैं, इसलिए commercial इस्तेमाल से पहले आमने-सामने मिलाकर देखिए।"
+      ],
+      [
+        "मेरी SVG file इतनी बड़ी क्यों है?",
+        "Detail वाली image को बताने के लिए बहुत-से path चाहिए। Artwork को simple करना या convert करने से पहले रंग घटाना आम तौर पर SVG को बहुत छोटा कर देता है।"
+      ],
+      [
+        "क्या बाद में SVG में रंग बदल सकता हूँ?",
+        "हाँ, अगर वह path में trace हुआ है — हर आकार का रंग vector editor में, यहाँ तक कि code में भी, बदला जा सकता है। अंदर रखी raster picture इस तरह रंगी नहीं जा सकती।"
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-svg",
+        "JPG to SVG"
+      ],
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "svg-to-pdf",
+        "SVG to PDF"
+      ]
+    ]
+  },
+  "png-to-gif": {
+    "intro": [
+      "GIF पुराना है, 256 रंगों तक सीमित है, और फिर भी बहुत-सी जगहों पर माँगा जाता है: पुराने forum, कुछ email tool, legacy website और वे system जिन्होंने नए format सीखे ही नहीं। जब आपकी image PNG हो और मंज़िल GIF पर अड़ी हो, तो PNG को GIF में convert करना सीधा हल है। सपाट graphic, logo और diagram में नतीजा आम तौर पर लगभग वैसा ही दिखता है।",
+      "यह तब भी होता है जब file-size limit कड़ी हो और image simple हो — सपाट रंगों वाला GIF बहुत छोटा हो सकता है। बस सौदा याद रखिए: रंग 256-रंग वाली palette तक घट जाएँगे। ConvertFiles पर conversion आपके browser में होता है, इसलिए image आपके device पर रहती है और कुछ upload नहीं होता।"
+    ],
+    "uses": [
+      "ऐसे पुराने forum या website पर graphic upload करना जो GIF लेता है, PNG नहीं।",
+      "कड़ी size limit के लिए छोटी file बनाना, जब image में रंग कम हों।",
+      "GIF पर बने legacy software या email system को image देना।",
+      "Simple logo या diagram उस format में तैयार करना जो client ने ख़ास तौर पर माँगा हो।"
+    ],
+    "watch": "256-रंग वाली सीमा सबसे बड़ी बात है: photograph और smooth gradient conversion के बाद पट्टेदार और दानेदार दिखेंगे, और वह गया हुआ रंग वापस नहीं आ सकता। Semi-transparent किनारे भी तीखे, दाँतेदार हो जाते हैं, क्योंकि GIF की transparency हर pixel पर चालू या बंद होती है। एक अकेला PNG animated GIF भी नहीं बन सकता — animation को कई frame चाहिए।",
+    "faqs": [
+      [
+        "क्या मेरा PNG GIF बनकर animate होगा?",
+        "नहीं। एक still PNG एक still GIF बनता है। Animation को frame की कड़ी चाहिए, जो एक अकेली image में होती ही नहीं।"
+      ],
+      [
+        "GIF में रंग दानेदार क्यों दिखते हैं?",
+        "GIF सिर्फ़ 256 रंग रख सकता है, इसलिए converter को बाकी का अंदाज़ा लगाना पड़ता है। सपाट graphic मुश्किल से बदलता है; photo और gradient में पट्टियाँ साफ़ दिखती हैं।"
+      ],
+      [
+        "क्या transparency PNG से GIF में बचती है?",
+        "ज़्यादातर हाँ, लेकिन हल्के semi-transparent किनारे तीखे दाँतेदार किनारे बन जाते हैं, क्योंकि GIF pixel या तो पूरी तरह transparent होता है या पूरी तरह ठोस।"
+      ],
+      [
+        "क्या GIF PNG से छोटा होता है?",
+        "Simple सपाट graphic में अक्सर हाँ। Photo में GIF आम तौर पर JPG या WebP से बड़ा भी होता है और दिखता भी बुरा है।"
+      ]
+    ],
+    "tools": [
+      [
+        "gif-to-png",
+        "GIF to PNG"
+      ],
+      [
+        "jpg-to-gif",
+        "JPG to GIF"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ]
+    ]
+  },
+  "webp-to-pdf": {
+    "intro": [
+      "WebP image आधुनिक website पर हर जगह हैं, लेकिन PDF अब भी वह format है जो office, printer और सरकारी portal माँगते हैं। Website से save हुई WebP अक्सर वहाँ attach नहीं हो पाती जहाँ document चाहिए, और वह PDF page जितनी भरोसेमंद print भी नहीं होती। WebP को PDF में convert करना image को एक proper document page में लपेट देता है जो हर device पर एक जैसा खुलता है।",
+      "यह screenshot, WebP में save scan हुए page, product photo और रसीदों के साथ होता है जिन्हें application, ख़र्च के दावे या printout में जाना हो। ConvertFiles पर PDF आपके browser के अंदर बनता है — image कभी upload नहीं होती, जो तब मायने रखता है जब तस्वीर कोई personal document हो।"
+    ],
+    "uses": [
+      "WebP screenshot या scan को ऐसे application में लगाना जो PDF माँगता है।",
+      "Website से save image को तय page layout में print करना।",
+      "रसीद या bill की image को loose तस्वीर की जगह document बनाकर भेजना।",
+      "Image को काग़ज़ात में शामिल करना जहाँ PDF ही स्वीकृत format है।"
+    ],
+    "watch": "PDF में image page पर एक तस्वीर की तरह होती है — उसके अंदर का text तस्वीर का हिस्सा ही रहता है, चुनने या खोजने लायक text नहीं बनता। शब्द text के रूप में चाहिए तो बाद में उस पर OCR चलाइए। Print करने से पहले page का रुख़ और margin भी देख लीजिए, ख़ासकर लंबे phone screenshot में।",
+    "faqs": [
+      [
+        "क्या कई WebP image एक PDF में डाल सकता हूँ?",
+        "यह conversion दी गई image को document page बनाता है। एक file में कई image के लिए Images to PDF tool ठीक इसी काम के लिए बना है।"
+      ],
+      [
+        "क्या मेरी image का text PDF में चुनने लायक बनेगा?",
+        "नहीं, image तस्वीर ही रहती है। खोजने और copy करने लायक text चाहिए तो बाद में PDF OCR tool इस्तेमाल कीजिए।"
+      ],
+      [
+        "क्या PDF में convert करने से image quality बढ़ती है?",
+        "नहीं — PDF में वही pixel होते हैं। वह पैकिंग बदलता है, तीखापन नहीं। धुंधली WebP से धुंधला PDF page बनेगा।"
+      ],
+      [
+        "क्या conversion में मेरी image upload होती है?",
+        "नहीं। PDF आपके browser के अंदर बनता है ConvertFiles पर, इसलिए file आपके device से बाहर नहीं जाती।"
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ],
+      [
+        "png-to-pdf",
+        "PNG to PDF"
+      ],
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "svg-to-pdf": {
+    "intro": [
+      "SVG screen के लिए perfect है — बिना सीमा के scalable, छोटा, तीखा — लेकिन printing और office की दुनिया PDF पर चलती है। Print की दुकान, client और document workflow अक्सर SVG खोल ही नहीं पाते, या उसे अंदाज़े से render करते हैं। SVG को PDF में convert करना आपकी vector artwork को universal document format में डाल देता है और उसका तीखापन भी रखता है, क्योंकि PDF भी vector आकार समझता है।",
+      "Designer यह logo या illustration printer को भेजने, artwork को document pack में शामिल करने, या design ऐसे किसी के साथ साझा करने के लिए करते हैं जिसके पास vector software नहीं है। Conversion आपके browser में होता है ConvertFiles पर, इसलिए artwork file किसी server पर upload नहीं होती।"
+    ],
+    "uses": [
+      "Logo या illustration ऐसी print दुकान को भेजना जो सिर्फ़ PDF पर काम करती है।",
+      "Vector artwork उन client के साथ साझा करना जो SVG file खोल नहीं सकते।",
+      "Diagram या chart को document set में PDF page बनाकर शामिल करना।",
+      "Artwork को ऐसे format में archive करना जो सालों बाद भी एक जैसा खुले।"
+    ],
+    "watch": "Font आम जाल है: SVG ऐसा font इस्तेमाल करे जो convert करने वाले browser के पास न हो, तो text बदल सकता है या हिल सकता है। पहले अपने editor में text को outline में बदल देने से यह टल जाता है। Filter या effect वाले बहुत पेचीदा SVG भी थोड़े अलग render हो सकते हैं, इसलिए print पर भेजने से पहले PDF को आँख से ज़रूर देखिए।",
+    "faqs": [
+      [
+        "क्या PDF SVG जितना ही तीखा रहेगा?",
+        "हाँ, vector आकार vector बनकर ही जाते हैं, इसलिए PDF हर size पर साफ़ scale और print होता है — JPG या PNG में बदलने से अलग, जहाँ एक resolution तय हो जाता है।"
+      ],
+      [
+        "मेरा text PDF में अलग क्यों दिखता है?",
+        "SVG शायद ऐसा font बता रहा है जो conversion के समय उपलब्ध नहीं है, इसलिए विकल्प इस्तेमाल हो गया। पहले editor में text outline कर देने से यह रुक जाता है।"
+      ],
+      [
+        "क्या PDF में artwork edit कर सकता हूँ?",
+        "PDF देने का format है, edit करने का नहीं। SVG को अपना editable master रखिए और PDF को वह copy समझिए जो आप बाहर भेजते हैं।"
+      ],
+      [
+        "PDF का page size क्या होगा?",
+        "वह SVG के अपने आकार के हिसाब से होगा। Printer को margin के साथ कोई ख़ास page size चाहिए, तो convert करने से पहले अपने design tool में वह तय कीजिए।"
+      ]
+    ],
+    "tools": [
+      [
+        "svg-to-png",
+        "SVG to PNG"
+      ],
+      [
+        "svg-to-jpg",
+        "SVG to JPG"
+      ],
+      [
+        "png-to-pdf",
+        "PNG to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "odt-to-pdf": {
+    "intro": [
+      "ODT वह open document format है जो LibreOffice और ऐसे ही मुफ़्त office suite इस्तेमाल करते हैं। यह edit करने का बिल्कुल ठीक format है, लेकिन जिसे आप file भेज रहे हैं, उसके पास शायद उसे खोलने का software न हो — और हो भी, तो font और layout machine बदलते ही हिल सकते हैं। PDF page को बिल्कुल वैसा ही तय कर देता है जैसा आपको दिखता है, यही वजह है कि document final होने पर office, college और सरकारी portal PDF माँगते हैं।",
+      "ODT को PDF में convert करना assignment जमा करने, पत्र भेजने, या ऐसा form upload करने से पहले का आख़िरी कदम है जहाँ layout हिलना नहीं चाहिए। ConvertFiles पर conversion आपके browser के अंदर होता है, इसलिए document कभी upload नहीं होता — यह तब काम का है जब file personal पत्र या सरकारी आवेदन हो।"
+    ],
+    "uses": [
+      "LibreOffice में लिखा assignment या आवेदन PDF बनाकर जमा करना।",
+      "ऐसा पत्र या notice भेजना जो पाने वाले की screen पर बिल्कुल वैसा ही दिखना चाहिए।",
+      "ऐसे portal पर document upload करना जो PDF लेता है, ODT नहीं।",
+      "Document को design किए हुए layout में बंद करके print करना।"
+    ],
+    "watch": "एक बार PDF बन गया, तो आसान editing ख़त्म — यही मक़सद है, लेकिन अपना ODT editable master के तौर पर रखिए। अनोखे font conversion के समय उपलब्ध न हों तो बदल सकते हैं, जिससे line टूटने की जगह बदल सकती है। जमा करने से पहले PDF को एक बार पढ़कर देख लीजिए, ख़ासकर table और page break।",
+    "faqs": [
+      [
+        "क्या PDF बिल्कुल मेरे ODT जैसा दिखेगा?",
+        "Heading, paragraph, list और table आम तौर पर ईमानदारी से आ जाते हैं। दुर्लभ font या बहुत पेचीदा layout थोड़ा हिल सकता है, इसलिए भेजने से पहले नतीजा जाँचिए।"
+      ],
+      [
+        "क्या पाने वाला PDF edit कर सकता है?",
+        "आसानी से नहीं, जो आपके final version की हिफ़ाज़त करता है। उसे edit करना हो, तो ODT भेजिए या उसे DOCX में convert कीजिए।"
+      ],
+      [
+        "क्या conversion में मेरा document upload होता है?",
+        "नहीं। ConvertFiles browser में convert करता है, इसलिए file पूरे समय आपके device पर रहती है।"
+      ],
+      [
+        "PDF upload करने के लिए बहुत बड़ा हो तो?",
+        "बाद में उसे Compress PDF tool से गुज़ारिए; बहुत-सी image वाले document बिना दिखने वाले नुक़सान के बहुत सिकुड़ जाते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "odt-to-docx",
+        "ODT to DOCX"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  },
+  "odt-to-docx": {
+    "intro": [
+      "ODT और DOCX दोनों edit होने वाले document format हैं, लेकिन वे अलग-अलग दुनिया के हैं: ODT वह open standard है जो LibreOffice इस्तेमाल करता है, जबकि DOCX वह है जिसकी उम्मीद ज़्यादातर office, college और client करते हैं। जब कोई कहे 'Word format में भेजो', तो ODT attachment अक्सर बिना खुले वापस आ जाता है। ODT को DOCX में convert करना आपके document को उस format में बदल देता है जिसे बाकी दुनिया edit कर सकती है।",
+      "यह तब होता है जब आप घर पर मुफ़्त software में लिखें लेकिन जमा ऐसे office या teacher को करना हो जो DOCX में काम करता है, या उन लोगों के साथ काम हो जो DOCX workflow में बदलाव track करेंगे। Conversion आपके browser में होता है ConvertFiles पर — कुछ upload नहीं होता, इसलिए private document private रहते हैं।"
+    ],
+    "uses": [
+      "LibreOffice document ऐसे office या client को भेजना जो DOCX की उम्मीद करता है।",
+      "ऐसी जगह coursework जमा करना जहाँ संस्थान सिर्फ़ DOCX file लेता है।",
+      "उन सहकर्मियों के साथ काम करना जो DOCX में edit और comment करते हैं।",
+      "पुराने ODT archive को उस format में लाना जो आपके मौजूदा tool इस्तेमाल करते हैं।"
+    ],
+    "watch": "दोनों format document को थोड़ा अलग ढंग से बताते हैं, इसलिए शानदार layout — तैरते frame, पेचीदा table, अनोखे font — अनुवाद में थोड़ा हिल सकते हैं। Heading, list और सादे table वाले रोज़मर्रा के document साफ़ convert होते हैं। भेजने से पहले DOCX खोलकर एक नज़र देखिए, और ODT असली backup रखिए।",
+    "faqs": [
+      [
+        "क्या formatting ODT से DOCX conversion में बचेगी?",
+        "आम formatting — heading, bold, list, table, image — अच्छे से आ जाती है। अनोखा layout थोड़ा हिल सकता है, क्योंकि दोनों format page को अलग ढंग से समझते हैं।"
+      ],
+      [
+        "क्या बाद में DOCX को वापस ODT बना सकता हूँ?",
+        "हाँ, conversion दोनों तरफ़ काम करता है, हालाँकि बार-बार आने-जाने से formatting धीरे-धीरे हिल सकती है। एक master copy एक ही format में रखिए।"
+      ],
+      [
+        "क्या tracked change और comment बचते हैं?",
+        "बुनियादी content भरोसे से convert होता है; comment और revision history किसी भी format अनुवाद के नाज़ुक हिस्से हैं। वे मायने रखते हों तो पहले उन्हें accept या resolve कर लीजिए।"
+      ],
+      [
+        "क्या document server पर upload होता है?",
+        "नहीं। Conversion आपके browser में ही होता है ConvertFiles पर, इसलिए file आपके device से बाहर नहीं जाती।"
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-odt",
+        "DOCX to ODT"
+      ],
+      [
+        "odt-to-pdf",
+        "ODT to PDF"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "odt-to-txt",
+        "ODT to TXT"
+      ]
+    ]
+  },
+  "rtf-to-pdf": {
+    "intro": [
+      "RTF — Rich Text Format — एक पुराना, सादा document format है जिसे लगभग हर word processor खोल सकता है, यही वजह है कि वह email, download और legacy system में अब भी मिल जाता है। उसकी कमज़ोरी यह है कि वह हर program में थोड़ा अलग दिखता है। PDF वह अनिश्चितता ख़त्म कर देता है: page तय रहता है, हर जगह एक जैसा print होता है, और portal व office असल में वही माँगते हैं।",
+      "RTF को PDF में convert करना तब समझदारी है जब RTF document पूरा हो चुका हो और उसे layout के झटके के बिना जमा, archive या print करना हो। ConvertFiles पर file आपके browser के अंदर convert होती है और कभी upload नहीं होती, इसलिए personal या सरकारी RTF भी आपके अपने device पर रहता है।"
+    ],
+    "uses": [
+      "पूरे हुए RTF document को ऐसे portal पर जमा करना जो सिर्फ़ PDF लेता है।",
+      "पुराने RTF पत्र या report को तय, print होने वाले रूप में archive करना।",
+      "ऐसा document भेजना जो हर screen और printer पर एक जैसा दिखना चाहिए।",
+      "RTF file को इस चिंता के बिना print करना कि कौन-सा program उसे render करेगा।"
+    ],
+    "watch": "RTF में layout की जानकारी सीमित होती है, इसलिए पेचीदा table या तैरते हिस्से ठीक वहाँ न बैठें जहाँ असली लेखक ने देखे थे। Conversion के समय उपलब्ध न होने वाले font बदल जाते हैं, जिससे line टूटने की जगह बदल सकती है। PDF को एक बार पढ़कर देखिए — ख़ासकर page break और table — कहीं जमा करने से पहले।",
+    "faqs": [
+      [
+        "क्या PDF RTF से बिल्कुल मेल खाएगा?",
+        "Text, बुनियादी formatting और सादे table ईमानदारी से convert होते हैं। अनोखे font या पेचीदा layout थोड़ा हिल सकते हैं, क्योंकि RTF ख़ुद page को ढीले ढंग से बताता है।"
+      ],
+      [
+        "क्या PDF में बदलने के बाद document edit कर सकता हूँ?",
+        "सुविधा से नहीं — PDF final देने के लिए है। बदलाव करने हों तो RTF रखिए, या उसे DOCX में convert कीजिए।"
+      ],
+      [
+        "RTF file ही क्यों न भेज दूँ?",
+        "क्योंकि वह पाने वाले के device पर अलग ढंग से — या बिल्कुल ही न — खुल सकती है, और ज़्यादातर सरकारी portal उसे ठुकरा देते हैं। PDF लगभग हर जगह स्वीकार होता है।"
+      ],
+      [
+        "क्या conversion में मेरी file upload होती है?",
+        "नहीं। ConvertFiles conversion आपके browser में करता है, इसलिए कुछ भी आपके device से बाहर नहीं जाता।"
+      ]
+    ],
+    "tools": [
+      [
+        "rtf-to-docx",
+        "RTF to DOCX"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "rtf-to-txt",
+        "RTF to TXT"
+      ]
+    ]
+  },
+  "rtf-to-docx": {
+    "intro": [
+      "RTF file पुराने software, email attachment और उन system से आती हैं जो feature से ज़्यादा compatibility को महत्व देते हैं। वे लगभग हर जगह खुल जाती हैं, लेकिन असल में काम करने के लिए ख़राब format हैं: सीमित styling, अटपटे table और आधुनिक document feature बिल्कुल नहीं। DOCX वह format है जिसमें आज के office और college edit करते हैं, comment करते हैं और बदलाव track करते हैं। RTF को DOCX में convert करना पुराने document को आपके मौजूदा workflow में ले आता है।",
+      "यह तब आम है जब client, teacher या सरकारी office ऐसा RTF भेजे जिसे आपको edit करके लौटाना हो, या जब आप पुराने computer से document बचा रहे हों। Conversion आपके browser में होता है ConvertFiles पर, इसलिए document किसी server पर upload नहीं होता।"
+    ],
+    "uses": [
+      "RTF attachment को आधुनिक word processor में edit करके DOCX बनाकर लौटाना।",
+      "पुराने software के document को मौजूदा DOCX-आधारित workflow में लाना।",
+      "Proper heading, style और table जोड़ना, जिन्हें RTF ख़राब ढंग से संभालता है।",
+      "Document उन सहकर्मियों के साथ साझा करना जो DOCX में साथ काम करते हैं।"
+    ],
+    "watch": "RTF का सादा ढाँचा मतलब है कि कुछ formatting — सटीक spacing, पेचीदा table, embedded object — exact की जगह अंदाज़न अनुवाद हो सकती है। उस पर आगे काम करने से पहले DOCX में heading, list और table जाँचिए। बहुत पुरानी RTF file में कभी-कभी अजीब character encoding भी होती है; नाम और ख़ास निशानों में गड़बड़ी देखिए।",
+    "faqs": [
+      [
+        "क्या bold, italic और list conversion में बचेंगे?",
+        "हाँ, रोज़मर्रा की formatting साफ़ convert होती है। अनोखे layout वाले हिस्से, जिन्हें RTF ख़ुद ढीले ढंग से रखता है, थोड़ा हिल सकते हैं।"
+      ],
+      [
+        "ज़रूरत पड़े तो क्या DOCX को वापस RTF बना सकता हूँ?",
+        "हाँ, हालाँकि आधुनिक DOCX feature जैसे advanced style वापसी में simple हो जाएँगे, क्योंकि RTF उन्हें बता ही नहीं सकता।"
+      ],
+      [
+        "RTF के अंदर की image का क्या होगा?",
+        "Embedded तस्वीरें आम तौर पर DOCX में आ जाती हैं। बहुत पुरानी RTF कभी-कभी image को पुराने ढंग से रखती है, इसलिए वे दिख रही हैं या नहीं, जाँचिए।"
+      ],
+      [
+        "क्या मेरा document कहीं upload होता है?",
+        "नहीं। Conversion आपके browser में ही होता है ConvertFiles पर।"
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-rtf",
+        "DOCX to RTF"
+      ],
+      [
+        "rtf-to-pdf",
+        "RTF to PDF"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "rtf-to-txt",
+        "RTF to TXT"
+      ]
+    ]
+  },
+  "txt-to-pdf": {
+    "intro": [
+      "TXT file सबसे सादा document है: सादे अक्षर, न font, न layout, न page। यह सादगी note और data के लिए बढ़िया है, लेकिन कहीं जमा करने पर अधूरी लगती है, और हर device उसे अलग ढंग से दिखाता है। TXT को PDF में convert करना text को proper page पर बिठा देता है जो हर जगह एक जैसे print और display होते हैं — कच्चे note और पेश करने लायक document के बीच का फ़र्क़।",
+      "लोग यह note, log, export हुए message, code listing और plain-text report के साथ करते हैं जिन्हें document बनाकर जमा, print या archive करना हो। ConvertFiles पर PDF आपके browser में बनता है, इसलिए text file कभी upload नहीं होती — यह तब काम का है जब अंदर की बात private हो।"
+    ],
+    "uses": [
+      "Plain-text note या report को proper PDF document बनाकर जमा करना।",
+      "Text file को साफ़, तय page layout के साथ print करना।",
+      "Export हुए message या log को तय, पढ़ने लायक रूप में archive करना।",
+      "Text content किसी को कच्ची file की जगह document बनाकर भेजना।"
+    ],
+    "watch": "Plain text में कोई formatting नहीं होती, इसलिए PDF standard font और layout इस्तेमाल करता है — heading, bold और table शून्य से नहीं बनाए जा सकते। लंबी line लिपट सकती हैं, और space से मिलाए column proportional font में असमान लग सकते हैं। Exact spacing मायने रखती हो, तो भेजने से पहले नतीजा जाँचिए।",
+    "faqs": [
+      [
+        "क्या मेरी line break PDF में बनी रहेंगी?",
+        "हाँ, आपकी line और paragraph की बनावट बनी रहती है, page पर बिछी हुई। बहुत लंबी line page की चौड़ाई में समाने के लिए लिपट जाती हैं।"
+      ],
+      [
+        "क्या मैं font चुन सकता हूँ या heading जोड़ सकता हूँ?",
+        "TXT file से नहीं, क्योंकि उसमें formatting की कोई जानकारी नहीं होती। पहले document को style करना हो, तो DOCX में convert कीजिए।"
+      ],
+      [
+        "क्या PDF में text चुनने लायक होगा?",
+        "हाँ — scan हुई image से अलग, शब्द असली text होते हैं जिन्हें चुना, खोजा और copy किया जा सकता है।"
+      ],
+      [
+        "क्या conversion में मेरी text file upload होती है?",
+        "नहीं। PDF आपके browser के अंदर बनता है ConvertFiles पर, इसलिए कुछ भी आपके device से बाहर नहीं जाता।"
+      ]
+    ],
+    "tools": [
+      [
+        "txt-to-docx",
+        "TXT to DOCX"
+      ],
+      [
+        "pdf-to-txt",
+        "PDF to TXT"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ]
+    ]
+  },
+  "txt-to-docx": {
+    "intro": [
+      "Plain text वहाँ है जहाँ बहुत-सी लिखाई शुरू होती है — note, draft, export हुई chat, data के ढेर — लेकिन वह पेश करने या ठीक से format करने का format नहीं है। DOCX आपको heading, style, page number, table और असली document के सारे औज़ार देता है। TXT को DOCX में convert करना वह पुल है: आपके शब्द edit होने वाले document में आ जाते हैं, कुछ पूरा बनने के लिए तैयार।",
+      "यह वह कदम है जब कच्चे note को report बनना हो, जब app से export हुए text को edit और साझा करना हो, या जब text editor में लिखा assignment draft DOCX बनाकर जमा करना हो। Conversion आपके browser में होता है ConvertFiles पर, इसलिए file कहीं upload नहीं होती।"
+    ],
+    "uses": [
+      "कच्चे plain-text note को formatted, पेश करने लायक document बनाना।",
+      "App से export हुए text को proper word processor में edit करना।",
+      "Text editor में लिखे draft को DOCX जमा करने के लिए तैयार करना।",
+      "Text content उन सहकर्मियों के साथ साझा करना जो DOCX में काम करते हैं।"
+    ],
+    "watch": "TXT file में कोई formatting नहीं होती, इसलिए DOCX सादा शुरू होता है — heading, bold और list आपको जोड़ने हैं। Space से column में मिलाया text अपने-आप असली table नहीं बनेगा, और वाक्य के बीच टूटी line टूटी ही रहेंगी। Conversion के बाद एक छोटी-सी सफ़ाई document को सोच-समझकर बनाया हुआ दिखाती है।",
+    "faqs": [
+      [
+        "क्या paragraph और line break बने रहेंगे?",
+        "हाँ, आपकी line और paragraph की बनावट DOCX में आ जाती है। फिर आप उस नींव पर heading और style लगाते हैं।"
+      ],
+      [
+        "क्या converter heading अपने-आप पहचान सकता है?",
+        "नहीं — plain text कोई संकेत नहीं देता कि heading क्या है। Conversion आपको साफ़ edit होने वाला text देता है; उसे style करना editor में एक मिनट का काम है।"
+      ],
+      [
+        "Hindi या दूसरी गैर-अंग्रेज़ी text का क्या होगा?",
+        "Unicode text ठीक convert होता है, इसलिए Hindi और दूसरी लिपियाँ edit होने वाले text बनकर आती हैं। Legacy encoding वाली बहुत पुरानी file में अक्षर गड़बड़ दिख सकते हैं।"
+      ],
+      [
+        "क्या conversion में मेरी file upload होती है?",
+        "नहीं। ConvertFiles आपके browser में ही convert करता है, इसलिए text आपके device पर रहता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-txt",
+        "DOCX to TXT"
+      ],
+      [
+        "txt-to-pdf",
+        "TXT to PDF"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "txt-to-rtf",
+        "TXT to RTF"
+      ]
+    ]
+  },
+  "epub-to-docx": {
+    "intro": [
+      "EPUB ebook का format है — phone और e-reader पर बहने के लिए बना, chapter, विषय-सूची और screen के आकार के हिसाब से ढलने वाले text के साथ। यह पढ़ने के लिए शानदार है और edit करने, उद्धृत करने या print करने के लिए अटपटा। DOCX वह जगह है जहाँ document edit, annotate और नए आकार में ढाले जाते हैं। EPUB को DOCX में convert करना किताब के text को ऐसे document में खींच लाता है जिस पर आप सच में काम कर सकें।",
+      "छात्र और शोधकर्ता यह सामग्री उद्धृत और annotate करने के लिए करते हैं, teacher पढ़ने की सामग्री को handout में ढालने के लिए, और लेखक अपनी ही पांडुलिपि ebook file से वापस पाने के लिए। ConvertFiles पर conversion आपके browser में होता है, इसलिए किताब की file किसी server पर upload नहीं होती।"
+    ],
+    "uses": [
+      "Ebook सामग्री को edit होने वाले document में उद्धृत और annotate करना।",
+      "पढ़ने की सामग्री को print होने वाले handout या worksheet में बदलना।",
+      "पांडुलिपि खो जाने पर अपनी ही लिखाई EPUB से वापस पाना।",
+      "Chapter निकालकर DOCX में edit, अनुवाद या संक्षेप करना।"
+    ],
+    "watch": "EPUB के तय page नहीं होते, इसलिए page number और exact layout नहीं आते — DOCX एक बहते document की तरह चलता है। पेचीदा ebook styling, interactive हिस्से और कुछ image simple हो सकते हैं या गिर सकते हैं। Copyright का सम्मान भी कीजिए: अपनी किताब को personal पढ़ाई के लिए convert करना एक बात है, उसे बाँटना दूसरी।",
+    "faqs": [
+      [
+        "क्या chapter और heading बने रहेंगे?",
+        "Chapter की बनावट और heading आम तौर पर document heading बनकर आ जाते हैं, इसलिए DOCX में घूमना आसान रहता है। Exact ebook styling simple हो जाती है।"
+      ],
+      [
+        "क्या EPUB की image आती हैं?",
+        "Embedded image आम तौर पर document में आ जाती हैं। सजावटी या interactive ebook हिस्से शायद न आएँ, क्योंकि DOCX उन्हें बता नहीं सकता।"
+      ],
+      [
+        "क्या DRM से बंद ebook convert कर सकता हूँ?",
+        "नहीं। EPUB DRM से बंद हो, तो वह conversion के लिए खुल ही नहीं सकता। सिर्फ़ बिना सुरक्षा वाली EPUB file काम करती हैं।"
+      ],
+      [
+        "क्या conversion में ebook upload होती है?",
+        "नहीं। Conversion आपके browser के अंदर होता है ConvertFiles पर, इसलिए file आपके device पर रहती है।"
+      ]
+    ],
+    "tools": [
+      [
+        "epub-to-pdf",
+        "EPUB to PDF"
+      ],
+      [
+        "epub-to-txt",
+        "EPUB to TXT"
+      ],
+      [
+        "docx-to-epub",
+        "DOCX to EPUB"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ]
+    ]
+  },
+  "docx-to-html": {
+    "intro": [
+      "DOCX computer पर edit करने के लिए बना है; HTML वह भाषा है जिसमें web page लिखे जाते हैं। जब document में लिखा content website, blog या help centre पर रहना हो, तो उसे HTML बनना पड़ता है — heading heading tag के रूप में, list list markup के रूप में, link anchor के रूप में। DOCX को HTML में convert करना वही अनुवाद कर देता है, बजाय इसके कि आप content को web editor में दोबारा type करें।",
+      "लेखक और team यह तब करते हैं जब document web page, newsletter या online documentation बनता है। नतीजा साफ़ markup होता है जिसे आप अपनी site में चिपका सकते हैं। ConvertFiles पर conversion आपके browser में होता है, इसलिए document कभी upload नहीं होता — अप्रकाशित या अंदरूनी content के लिए यह ज़रूरी है।"
+    ],
+    "uses": [
+      "Document के content को web page या blog post बनाकर प्रकाशित करना।",
+      "Help article या documentation को DOCX से website पर ले जाना।",
+      "Newsletter या HTML लेने वाले CMS के लिए content तैयार करना।",
+      "Developer को document की जगह web के लिए तैयार markup देना।"
+    ],
+    "watch": "Word processor और web page layout को अलग ढंग से समझते हैं, इसलिए pixel-perfect design नहीं आता — मक़सद साफ़ बनावट है, बिल्कुल वैसा ही दिखना नहीं। पेचीदा table, तैरते text box और सटीक spacing simple हो सकते हैं। HTML को browser में जाँचिए और दिखावट आपकी site की अपनी styling को संभालने दीजिए।",
+    "faqs": [
+      [
+        "क्या heading और list proper HTML tag बनेंगे?",
+        "हाँ, document की heading, paragraph, list और link अपने HTML रूप में बदल जाते हैं, यही output को website पर काम का बनाता है।"
+      ],
+      [
+        "DOCX की image का क्या होता है?",
+        "Image document-से-web conversion का नाज़ुक हिस्सा हैं और उन्हें आपके CMS में अलग से लगाना पड़ सकता है। प्रकाशित करने से पहले output जाँचिए।"
+      ],
+      [
+        "क्या HTML बिल्कुल मेरे document जैसा दिखेगा?",
+        "नहीं, और उसे कोशिश भी नहीं करनी चाहिए। HTML बनावट ले जाता है; आपकी website की CSS font और spacing तय करती है। यहाँ जीत साफ़ बनावट है।"
+      ],
+      [
+        "क्या conversion में मेरा document upload होता है?",
+        "नहीं। ConvertFiles आपके browser में convert करता है, इसलिए अप्रकाशित content आपके device पर रहता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "html-to-docx",
+        "HTML to DOCX"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "html-to-pdf",
+        "HTML to PDF"
+      ],
+      [
+        "docx-to-md",
+        "DOCX to Markdown"
+      ]
+    ]
+  },
+  "html-to-txt": {
+    "intro": [
+      "HTML file markup से भरी होती है — tag, script, styling के निर्देश — असली शब्दों के चारों ओर लिपटी हुई। जब आपको सिर्फ़ शब्द चाहिए, तो वह markup शोर है। HTML को TXT में convert करना हर tag उतारकर साफ़ plain text छोड़ देता है: पढ़ने लायक content, और कुछ नहीं। Save किए web page या HTML email से text बचाने का यह सबसे तेज़ तरीका है।",
+      "यह content का विश्लेषण करने, text को दूसरे tool में डालने, save किए page को बिना भटकाव पढ़ने, या भेजी गई HTML file से शब्द निकालने में आता है। Conversion आपके browser में होता है ConvertFiles पर, इसलिए file कहीं upload नहीं होती।"
+    ],
+    "uses": [
+      "Save किए web page या HTML email से पढ़ने लायक text निकालना।",
+      "साफ़ text को विश्लेषण, अनुवाद या संक्षेप वाले tool में डालना।",
+      "Web content को layout, विज्ञापन या markup के भटकाव के बिना पढ़ना।",
+      "Page के शब्दों को सबसे सादे format में archive करना।"
+    ],
+    "watch": "जो text नहीं है, वह सब ग़ायब हो जाता है: image, link के पते, table की बनावट और सारी formatting। Table की सामग्री साफ़ column की जगह अलग-अलग value की line बनकर आ सकती है। बनावट बची रहनी चाहिए, तो DOCX या Markdown में convert कीजिए; TXT सिर्फ़ शब्दों के लिए है। यह word count, readability जाँच या content को spreadsheet में डालने से पहले का अच्छा पहला कदम भी है, क्योंकि हर आगे वाला tool markup से ज़्यादा साफ़ text के साथ बेहतर काम करता है।",
+    "faqs": [
+      [
+        "क्या link text output में बने रहते हैं?",
+        "Link का text रहता है, लेकिन उसके पीछे का web पता markup है, इसलिए वह उतर जाता है। URL बने रहने चाहिए, तो Markdown में convert कीजिए।"
+      ],
+      [
+        "HTML की table का क्या होता है?",
+        "उनके cell की सामग्री plain text की line बनकर आती है। Row और column की बनावट खो जाती है, क्योंकि plain text के पास उसे बताने का कोई तरीका नहीं है।"
+      ],
+      [
+        "क्या script और style output को गंदा करेंगे?",
+        "नहीं — conversion का मक़सद ही markup, script और styling हटाना है, सिर्फ़ इंसान के पढ़ने लायक शब्द छोड़कर।"
+      ],
+      [
+        "क्या conversion में मेरी HTML file upload होती है?",
+        "नहीं। ConvertFiles उतारने का काम आपके browser में ही करता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "html-to-docx",
+        "HTML to DOCX"
+      ],
+      [
+        "html-to-md",
+        "HTML to Markdown"
+      ],
+      [
+        "txt-to-html",
+        "TXT to HTML"
+      ],
+      [
+        "pdf-to-txt",
+        "PDF to TXT"
+      ]
+    ]
+  },
+  "md-to-html": {
+    "intro": [
+      "Markdown वह है जिसमें developer और लेखक content का draft बनाते हैं — heading, list और link के लिए simple निशानों वाला plain text। लेकिन browser Markdown नहीं दिखाते; वे HTML दिखाते हैं। MD को HTML में convert करना आपके Markdown को उस markup में render कर देता है जो website, blog या documentation page असल में देता है, heading, code block और link ठीक से बने हुए।",
+      "यह Markdown में लिखे note, README file और documentation को प्रकाशित करने के पीछे का रोज़ का कदम है। Browser में यह करना झटपट preview या एक बार के page के लिए काम का है, बिना build tool खड़े किए। ConvertFiles पर conversion यहीं होता है, इसलिए आपका draft कभी upload नहीं होता।"
+    ],
+    "uses": [
+      "Markdown note या documentation को web page बनाकर प्रकाशित करना।",
+      "Commit करने से पहले देखना कि README या article कैसा render होगा।",
+      "Markdown draft से blog या CMS के लिए HTML तैयार करना।",
+      "Formatted content ऐसे किसी के साथ साझा करना जिसके पास Markdown viewer नहीं है।"
+    ],
+    "watch": "Markdown की किस्में थोड़ी अलग होती हैं — table, footnote और task list ऐसे extension हैं जिन्हें हर renderer एक जैसा support नहीं करता। Output आपके content का HTML टुकड़ा है, पूरा design किया web page नहीं; font और layout उस site से आते हैं जिसमें आप उसे चिपकाते हैं। Convert करने के बाद code block और table जाँचिए। यही वजह है कि यह झटपट एक-page की घोषणा और अंदरूनी doc के लिए भी काम का है, जहाँ पूरा site generator खड़ा करना ज़रूरत से ज़्यादा होगा।",
+    "faqs": [
+      [
+        "क्या table और code block ठीक convert होंगे?",
+        "Standard Markdown table और fenced code block proper HTML table और code markup में बदल जाते हैं। अनोखे extension plain text बनकर render हो सकते हैं।"
+      ],
+      [
+        "क्या output पूरा web page है?",
+        "वह आपके content का HTML है। प्रकाशित करने के लिए उसे अपनी site के page template के अंदर रखिए, जो design और navigation देता है।"
+      ],
+      [
+        "क्या link और image साथ आते हैं?",
+        "हाँ, Markdown link और image reference उन्हीं पतों की ओर इशारा करते HTML anchor और image tag बन जाते हैं।"
+      ],
+      [
+        "क्या मेरी Markdown file upload होती है?",
+        "नहीं। Rendering आपके browser में होती है ConvertFiles पर, इसलिए draft private रहते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "html-to-md",
+        "HTML to Markdown"
+      ],
+      [
+        "md-to-pdf",
+        "Markdown to PDF"
+      ],
+      [
+        "md-to-docx",
+        "Markdown to DOCX"
+      ],
+      [
+        "html-to-txt",
+        "HTML to TXT"
+      ]
+    ]
+  },
+  "md-to-docx": {
+    "intro": [
+      "Markdown लिखने का शानदार format है — तेज़, सादा, version के अनुकूल — ठीक उस पल तक जब कोई document 'Word format में' माँग ले। Teacher, office और client DOCX में रहते हैं, और कच्ची .md file अपने hash और तारांकन के साथ उन्हें टूटी हुई लगती है। MD को DOCX में convert करना आपके Markdown को proper document में render कर देता है: असली heading, formatted list, काम करते link और साफ़ table।",
+      "लेखक और developer यह तब करते हैं जब Markdown में लिखे note, documentation या draft को जमा करना, review कराना या गैर-तकनीकी पाठकों के साथ साझा करना हो। ConvertFiles पर conversion आपके browser में होता है, इसलिए draft किसी server पर upload नहीं होता। क्योंकि output एक आम document है, reviewer अपने जाने-पहचाने tool में comment और tracked change जोड़ सकते हैं, और आप उनकी राय बाद में अपने Markdown source में वापस समेट सकते हैं। यह आपके लिए एक लिखने का workflow और बाकी सबके लिए जाना-पहचाना review workflow रखता है, बिना किसी के एक शब्द दोबारा type किए।"
+    ],
+    "uses": [
+      "Markdown draft ऐसे teacher या office को जमा करना जो DOCX की उम्मीद करता है।",
+      "तकनीकी note उन सहकर्मियों के साथ साझा करना जो Markdown इस्तेमाल नहीं करते।",
+      "Documentation को review और comment के लिए document में बदलना।",
+      "Markdown में लिखी report को औपचारिक प्रसार के लिए तैयार करना।"
+    ],
+    "watch": "Markdown जानबूझकर minimal है, इसलिए DOCX को design किए layout की जगह साफ़ default styling मिलती है — पेशकश मायने रखती हो तो अपनी style लगाइए। Footnote या task list जैसे extension simple हो सकते हैं। Web पते से जुड़ी image शायद embed न हों, इसलिए भेजने से पहले वे दिख रही हैं या नहीं, जाँचिए।",
+    "faqs": [
+      [
+        "क्या heading, list और table ठीक convert होंगे?",
+        "हाँ, standard Markdown बनावट असली document heading, list और table बन जाती है जिन्हें आप अपने editor में दोबारा style कर सकते हैं।"
+      ],
+      [
+        "Code block का क्या होता है?",
+        "वे preformatted text बनकर आते हैं, code को document में पढ़ने लायक और monospaced रखते हुए।"
+      ],
+      [
+        "क्या link DOCX में clickable रहते हैं?",
+        "हाँ, Markdown link document में clickable hyperlink बन जाते हैं।"
+      ],
+      [
+        "क्या conversion में मेरी Markdown file upload होती है?",
+        "नहीं। ConvertFiles आपके browser में ही convert करता है, इसलिए draft आपके device पर रहते हैं।"
+      ]
+    ],
+    "tools": [
+      [
+        "docx-to-md",
+        "DOCX to Markdown"
+      ],
+      [
+        "md-to-pdf",
+        "Markdown to PDF"
+      ],
+      [
+        "md-to-html",
+        "Markdown to HTML"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ]
+    ]
+  },
+  "json-to-xlsx": {
+    "intro": [
+      "JSON वह है जिसमें app और API data का आदान-प्रदान करते हैं — अंदर-अंदर घुसा, बना-बनाया, machine के अनुकूल। उसे भारी मात्रा में पढ़ना तकलीफ़ है और आँख से sort, filter या जोड़ना नामुमकिन। XLSX spreadsheet वह जगह है जहाँ इंसान असल में data पर काम करते हैं: row, column, filter और formula। JSON को XLSX में convert करना आपके data को ऐसी spreadsheet में समतल कर देता है जिसे आप जाँच सकें, साफ़ कर सकें और उन लोगों के साथ साझा कर सकें जो JSON file कभी नहीं खोलेंगे।",
+      "यह API export, app के data dump, product list और उन report के साथ आता है जो JSON बनकर आती हैं लेकिन जिन्हें विश्लेषण या पेशकश चाहिए। Conversion आपके browser में होता है ConvertFiles पर, इसलिए data कभी upload नहीं होता — यह तब ज़रूरी है जब उसमें customer या business के record हों।"
+    ],
+    "uses": [
+      "API या app से export हुए JSON data का spreadsheet में विश्लेषण करना।",
+      "Data उन सहकर्मियों के साथ साझा करना जो Excel जैसी sheet में काम करते हैं, code में नहीं।",
+      "JSON बनकर आए record को sort, filter और जोड़ना।",
+      "Product, order या user list को report के लिए तैयार करना।"
+    ],
+    "watch": "Spreadsheet समतल होती है और JSON अंदर-अंदर घुसा, इसलिए गहरे nested object और array को समतल करना या cell में समेटना पड़ता है — आपकी ख़ास बनावट कैसे बैठती है, जाँचिए। बहुत बड़ी JSON file भारी spreadsheet भी बनाती है। और JSON में text बनकर रखी संख्या text ही रहती है, इसलिए formula को सफ़ाई की ज़रूरत पड़ सकती है।",
+    "faqs": [
+      [
+        "किस आकार का JSON XLSX में सबसे अच्छा convert होता है?",
+        "एक जैसे record की list — एक ही field वाले object का array — row और column में perfect बैठती है। गहरी nested बनावट उतनी साफ़ समतल नहीं होती।"
+      ],
+      [
+        "क्या संख्या spreadsheet में संख्या ही रहेगी?",
+        "JSON में संख्या होने वाली value संख्या बनकर आती हैं जिन्हें आप जोड़ और sort कर सकते हैं। उद्धरण में रखी संख्या text रहती है, जब तक आप उसे बदल न दें।"
+      ],
+      [
+        "क्या spreadsheet को वापस JSON बना सकता हूँ?",
+        "हाँ, XLSX to JSON tool से, हालाँकि आते समय समतल हुई nested बनावट जाते समय जादू से फिर nested नहीं होगी।"
+      ],
+      [
+        "क्या conversion में मेरा data upload होता है?",
+        "नहीं। Spreadsheet आपके browser में बनती है ConvertFiles पर, इसलिए record आपके device से बाहर नहीं जाते।"
+      ]
+    ],
+    "tools": [
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ],
+      [
+        "xlsx-to-json",
+        "XLSX to JSON"
+      ],
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ],
+      [
+        "json-to-xml",
+        "JSON to XML"
+      ]
+    ]
+  },
+  "json-to-xml": {
+    "intro": [
+      "JSON और XML data-आदान-प्रदान के दो बड़े format हैं, और बहुत-से system सिर्फ़ एक ही बोलते हैं। आधुनिक API JSON पसंद करते हैं; पुराने enterprise, banking, सरकारी और configuration system अक्सर XML माँगते हैं, उसकी tag वाली, ख़ुद को बताने वाली बनावट के साथ। जब data को JSON बोलने वाले system से XML बोलने वाले system में जाना हो, तो JSON को XML में convert करना अनुवाद का कदम है।",
+      "Developer और integrator यह तब झेलते हैं जब data legacy software में डालना हो, XML configuration या feed file बनानी हो, या partner की कड़ी format शर्त पूरी करनी हो। Conversion आपके browser में होता है ConvertFiles पर, इसलिए data किसी server पर upload नहीं होता।"
+    ],
+    "uses": [
+      "JSON data को XML माँगने वाले legacy या enterprise system में डालना।",
+      "JSON source से XML configuration या feed file बनाना।",
+      "Partner या सरकारी system की XML format शर्त पूरी करना।",
+      "Integration बनाते समय देखना कि data XML में कैसा दिखता है।"
+    ],
+    "watch": "JSON और XML data को अलग ढंग से समझते हैं: JSON में array और सादी value होती हैं, XML में element और attribute। Array दोहराए element बन जाते हैं, और कुछ बनावट के फ़ैसले अंदाज़े के होते हैं, इसलिए output को पाने वाले system की उम्मीद से मिलाकर जाँचिए। ख़ास अक्षर ठीक से escape होते हैं, लेकिन production इस्तेमाल से पहले असली data से हमेशा test कीजिए। पाने वाले team के साथ आगे-पीछे से बचने के लिए test करते समय अपेक्षित XML का नमूना अपने output के बगल में रखना बहुत समय बचाता है।",
+    "faqs": [
+      [
+        "JSON array XML में कैसे दिखते हैं?",
+        "एक ही tag वाले दोहराए element के रूप में, हर item के लिए एक — list को बताने का XML का standard तरीका। पाने वाला system आम तौर पर ठीक यही उम्मीद करता है।"
+      ],
+      [
+        "क्या संख्या और boolean अपने type रखेंगे?",
+        "XML text-आधारित है, इसलिए value tag के अंदर text बन जाती हैं। पाने वाला system उन्हें समझता है; अक्षर ख़ुद ईमानदारी से बने रहते हैं।"
+      ],
+      [
+        "क्या XML को वापस JSON बना सकता हूँ?",
+        "हाँ, XML to JSON tool से। आने-जाने से बनावट थोड़ी हिल सकती है, क्योंकि दोनों format data को अलग ढंग से समझते हैं।"
+      ],
+      [
+        "क्या conversion में मेरा data upload होता है?",
+        "नहीं। ConvertFiles आपके browser में convert करता है, इसलिए data आपके device पर रहता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "xml-to-json",
+        "XML to JSON"
+      ],
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ],
+      [
+        "xml-to-csv",
+        "XML to CSV"
+      ],
+      [
+        "csv-to-xml",
+        "CSV to XML"
+      ]
+    ]
+  },
+  "xml-to-json": {
+    "intro": [
+      "XML ने enterprise system, feed और configuration file की एक पीढ़ी चलाई, लेकिन आधुनिक app, API और JavaScript tooling स्वाभाविक रूप से JSON बोलते हैं। आधुनिक codebase में XML के साथ काम करने का मतलब है लंबी parsing और अटपटी बनावट। XML को JSON में convert करना आपको वही data उस format में देता है जिसकी आज के tool उम्मीद करते हैं — साफ़ object और array जिन्हें आप तुरंत इस्तेमाल कर सकें।",
+      "यह पुराने banking, सरकारी या partner system से जुड़ने, XML feed पढ़ने, या configuration को आधुनिक stack में ले जाने में आता है। ConvertFiles पर conversion आपके browser में होता है, इसलिए data कभी upload नहीं होता — यह तब क़ीमती है जब XML में business record हों।"
+    ],
+    "uses": [
+      "Legacy XML system के data को आधुनिक app या API में इस्तेमाल करना।",
+      "XML feed या export को JSON-आधारित tooling से पढ़ना।",
+      "XML configuration file को आधुनिक format में ले जाना।",
+      "XML data को साफ़, ज़्यादा पढ़ने लायक बनावट में जाँचना।"
+    ],
+    "watch": "XML में attribute और मिला-जुला content होता है जिसे JSON एक-से-एक नहीं बता सकता, इसलिए attribute आम तौर पर ख़ास नाम वाले field बन जाते हैं और दोहराए element array — उस पर code लिखने से पहले आकार जाँचिए। सारी value text बनकर आती हैं, क्योंकि XML में संख्या या boolean type नहीं होते; जहाँ ज़रूरत हो, अपने code में उन्हें बदलिए। एक बार JSON में आ जाने पर data बिना अतिरिक्त parsing library के सीधे JavaScript, Python और ज़्यादातर API tooling में बैठ जाता है।",
+    "faqs": [
+      [
+        "XML attribute का JSON में क्या होता है?",
+        "वे field बनकर बने रहते हैं, आम तौर पर child element से अलग पहचाने जाने के लिए ख़ास निशान के साथ, ताकि कुछ खोए नहीं। इस्तेमाल हुए नाम जानने के लिए output एक बार जाँचिए।"
+      ],
+      [
+        "क्या दोहराए XML element array बनेंगे?",
+        "हाँ, एक ही parent के नीचे दोहराने वाले element JSON array बन जाते हैं, जो उन्हें बताने का स्वाभाविक तरीका है।"
+      ],
+      [
+        "क्या संख्या JSON संख्या में बदलती है?",
+        "XML value text होती हैं, इसलिए वे आम तौर पर JSON में string ही रहती हैं। हिसाब चाहिए तो अपने code में उन्हें बदलिए।"
+      ],
+      [
+        "क्या conversion में मेरा XML upload होता है?",
+        "नहीं। Conversion आपके browser में होता है ConvertFiles पर, इसलिए data आपके device पर रहता है।"
+      ]
+    ],
+    "tools": [
+      [
+        "json-to-xml",
+        "JSON to XML"
+      ],
+      [
+        "xml-to-csv",
+        "XML to CSV"
+      ],
+      [
+        "csv-to-json",
+        "CSV to JSON"
+      ],
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ]
+    ]
+  },
+  "xml-to-csv": {
+    "intro": [
+      "Bank, सरकारी system, e-commerce platform और पुराने software की XML file में अक्सर ठीक वही record होते हैं जो आपको चाहिए — ऐसी tag वाली बनावट में बंद जिसे कोई spreadsheet सीधे खोल नहीं सकती। CSV universal tabular format है: हर spreadsheet, database और विश्लेषण tool उसे पढ़ता है। XML को CSV में convert करना दोहराने वाले record को XML से निकालकर उन row और column में बिछा देता है जिन पर आप सच में काम कर सकें।",
+      "लोग यह transaction export, product feed, order data और उन report के साथ करते हैं जो XML बनकर आती हैं लेकिन जिन्हें sort, filter या कहीं और import करना हो। Conversion आपके browser में होता है ConvertFiles पर, इसलिए data कभी upload नहीं होता — financial या customer record के लिए यह ज़रूरी है।"
+    ],
+    "uses": [
+      "XML transaction या order export को spreadsheet में खोलना।",
+      "XML product या inventory feed को CSV बनाकर दूसरे system में import करना।",
+      "सरकारी या banking XML file के record का विश्लेषण करना।",
+      "Tabular data उन लोगों के साथ साझा करना जो XML नहीं पढ़ सकते।"
+    ],
+    "watch": "CSV समतल है, इसलिए nested XML को समतल करना पड़ता है: गहरे nested या बेतरतीब record बहुत-से column या समेटी हुई value बना सकते हैं। अलग-अलग record के field अलग हों, तो जहाँ data ग़ायब है वहाँ ख़ाली cell की उम्मीद रखिए। पहली row ध्यान से जाँचिए, ख़ासकर तारीख़ और लंबी संख्या जिन्हें spreadsheet बिगाड़ना पसंद करती है।",
+    "faqs": [
+      [
+        "किस आकार का XML CSV में सबसे अच्छा convert होता है?",
+        "दोहराने वाले record element वाला XML — एक ही field वाले बहुत-से order, product या transaction — row और column में साफ़ बैठता है।"
+      ],
+      [
+        "Nested element और attribute का क्या होता है?",
+        "उन्हें column में समतल कर दिया जाता है ताकि data खोए नहीं। बहुत गहरी nesting चौड़ी, ख़ाली-ख़ाली table बनाती है, इसलिए नतीजा जाँचिए।"
+      ],
+      [
+        "क्या मेरी संख्या और तारीख़ बचेंगी?",
+        "Value CSV में ईमानदारी से लिखी जाती हैं। Spreadsheet खोलते समय तारीख़ या लंबी ID संख्या को फिर से समझ सकती है — वह काटे तो उन column को text बनाकर import कीजिए।"
+      ],
+      [
+        "क्या conversion में मेरा data upload होता है?",
+        "नहीं। ConvertFiles आपके browser में convert करता है, इसलिए record आपके device से बाहर नहीं जाते।"
+      ]
+    ],
+    "tools": [
+      [
+        "xml-to-json",
+        "XML to JSON"
+      ],
+      [
+        "csv-to-xml",
+        "CSV to XML"
+      ],
+      [
+        "xml-to-xlsx",
+        "XML to XLSX"
+      ],
+      [
+        "json-to-csv",
+        "JSON to CSV"
+      ]
+    ]
+  }
+}

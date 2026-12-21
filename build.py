@@ -1012,7 +1012,8 @@ SEO_PAIRS = SEO.seo_pairs(GRAPH)
 # (Yogesh, 21 Dec 2026: top-search pages get the full story of the pair).
 # Keys are pair slugs; build merges the two part files if present.
 PAIR_CONTENT = {}
-for _part in ('content/pair-content-part1.json', 'content/pair-content-part2.json'):
+for _part in ('content/pair-content-part1.json', 'content/pair-content-part2.json',
+              'content/pair-content-part3.json', 'content/pair-content-part4.json'):
     if os.path.exists(_part):
         PAIR_CONTENT.update(json.load(open(_part)))
 # Hindi twins of the same top-50 pages (Yogesh, 21 Dec 2026: content in the
@@ -1020,7 +1021,8 @@ for _part in ('content/pair-content-part1.json', 'content/pair-content-part2.jso
 # Each pair with Hindi content also gets a /hi/<slug>/ page, mirroring the
 # /hi/ exam and guide routes, with hreflang both ways.
 PAIR_CONTENT_HI = {}
-for _part in ('content/pair-content-hi-part1.json', 'content/pair-content-hi-part2.json'):
+for _part in ('content/pair-content-hi-part1.json', 'content/pair-content-hi-part2.json',
+              'content/pair-content-hi-part3.json', 'content/pair-content-hi-part4.json'):
     if os.path.exists(_part):
         PAIR_CONTENT_HI.update(json.load(open(_part)))
 

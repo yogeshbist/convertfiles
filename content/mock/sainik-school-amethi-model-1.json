@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "General Knowledge",
+  "topic": "Sainik Schools",
+  "q": "Sainik Schools in India function under the administrative control of which ministry?",
+  "options": [
+   "Ministry of Home Affairs",
+   "Ministry of Education",
+   "Ministry of Youth Affairs and Sports",
+   "Ministry of Defence"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 2,
+  "subject": "General Knowledge",
+  "topic": "Sainik Schools",
+  "q": "The first Sainik School was established in 1961 at which place in Maharashtra?",
+  "options": [
+   "Pune",
+   "Nashik",
+   "Nagpur",
+   "Satara"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "General Knowledge",
+  "topic": "Defence Institutions",
+  "q": "The National Defence Academy (NDA) is located at Khadakwasla near which city?",
+  "options": [
+   "Dehradun",
+   "Chennai",
+   "Hyderabad",
+   "Pune"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "General Knowledge",
+  "topic": "Indian Army",
+  "q": "Which phrase is the motto of the Indian Army?",
+  "options": [
+   "Service Before Self",
+   "Victory Through Courage",
+   "Duty, Honour, Country",
+   "Strength in Unity"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 5,
+  "subject": "General Knowledge",
+  "topic": "Science Basics",
+  "q": "In a periodic table displayed in a chemistry laboratory, the symbol Au stands for which metal?",
+  "options": [
+   "Silver",
+   "Gold",
+   "Aluminium",
+   "Argon"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 6,
+  "subject": "General Knowledge",
+  "topic": "Science Basics",
+  "q": "A physics teacher measures force in the SI system using which unit?",
+  "options": [
+   "Joule",
+   "Watt",
+   "Newton",
+   "Pascal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "General Knowledge",
+  "topic": "Science Basics",
+  "q": "In a school astronomy chart of our solar system, which planet is shown as the largest?",
+  "options": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Earth"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "General Knowledge",
+  "topic": "Health Basics",
+  "q": "Deficiency of vitamin D in children is most commonly associated with which condition?",
+  "options": [
+   "Scurvy",
+   "Night blindness",
+   "Rickets",
+   "Goitre"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "General Knowledge",
+  "topic": "Indian Geography",
+  "q": "Itanagar is the capital of which north-eastern state of India?",
+  "options": [
+   "Assam",
+   "Nagaland",
+   "Mizoram",
+   "Arunachal Pradesh"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 10,
+  "subject": "General Knowledge",
+  "topic": "Indian Geography",
+  "q": "The Tropic of Cancer passes through which of the following states?",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Gujarat",
+   "Karnataka"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "General Knowledge",
+  "topic": "Books and Authors",
+  "q": "Who wrote the book 'The Discovery of India' during imprisonment at Ahmednagar Fort?",
+  "options": [
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru",
+   "Sardar Vallabhbhai Patel",
+   "B. R. Ambedkar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 12,
+  "subject": "General Knowledge",
+  "topic": "National Symbols",
+  "q": "Which animal has been declared the National Aquatic Animal of India?",
+  "options": [
+   "Indian crocodile",
+   "Olive ridley turtle",
+   "Gangetic shark",
+   "Ganges river dolphin"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "General Knowledge",
+  "topic": "Awards",
+  "q": "In a school assembly quiz on national honours, which award is named as India's highest civilian award?",
+  "options": [
+   "Padma Vibhushan",
+   "Padma Bhushan",
+   "Padma Shri",
+   "Bharat Ratna"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "General Knowledge",
+  "topic": "Defence Basics",
+  "q": "Who was appointed as the first Chief of Defence Staff of India in 2020?",
+  "options": [
+   "General Bipin Rawat",
+   "General Dalbir Singh Suhag",
+   "General Manoj Pande",
+   "General Bikram Singh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 15,
+  "subject": "General Knowledge",
+  "topic": "Science Basics",
+  "q": "Astronomers use the light-year as a unit to measure which quantity?",
+  "options": [
+   "Distance",
+   "Time",
+   "Speed of light",
+   "Brightness of stars"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 16,
+  "subject": "General English",
+  "topic": "Synonym",
+  "q": "Choose the word closest in meaning to 'abundant' as used for a plentiful harvest.",
+  "options": [
+   "Scarce",
+   "Meagre",
+   "Plentiful",
+   "Insufficient"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 17,
+  "subject": "General English",
+  "topic": "Antonym",
+  "q": "Choose the word opposite in meaning to 'ancient' in the phrase 'an ancient fort'.",
+  "options": [
+   "Old",
+   "Modern",
+   "Antique",
+   "Primitive"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 18,
+  "subject": "General English",
+  "topic": "Subject-Verb Agreement",
+  "q": "Fill in the blank with the correct verb form: Ritu ___ to school by bus every morning.",
+  "options": [
+   "go",
+   "goes",
+   "going",
+   "gone"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "General English",
+  "topic": "Tense",
+  "q": "Fill in the blank: By the time we reached the hall, the programme ___ already started.",
+  "options": [
+   "has",
+   "had",
+   "have",
+   "will"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 20,
+  "subject": "General English",
+  "topic": "Preposition",
+  "q": "Fill in the blank: Meera is very good ___ mathematics and solves sums quickly.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "for"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "General English",
+  "topic": "Idiom",
+  "q": "What does the idiom 'to break the ice' mean at the start of a meeting?",
+  "options": [
+   "To break a frozen lake",
+   "To end a friendship suddenly",
+   "To speak very angrily",
+   "To ease initial awkwardness and start conversation"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Choose the grammatically incorrect sentence.",
+  "options": [
+   "Each of the boys was present in the class.",
+   "One of the boys was absent yesterday.",
+   "Both of the boys were present in the class.",
+   "Neither of the boys were present in the class."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "General English",
+  "topic": "Passive Voice",
+  "q": "Choose the correct passive form of: 'Ram wrote a letter yesterday.'",
+  "options": [
+   "A letter is written by Ram yesterday.",
+   "A letter has written by Ram yesterday.",
+   "A letter wrote by Ram yesterday.",
+   "A letter was written by Ram yesterday."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 24,
+  "subject": "General English",
+  "topic": "Article",
+  "q": "Fill in the blank: He is ___ honest officer and is respected by all.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "General English",
+  "topic": "Comparative Degree",
+  "q": "Fill in the blank: This book is ___ than the one I read last week.",
+  "options": [
+   "more interesting",
+   "most interesting",
+   "interestingest",
+   "more interestinger"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "A place where bees are kept for producing honey is called an:",
+  "options": [
+   "Apiary",
+   "Aviary",
+   "Aquarium",
+   "Archive"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "A notice board uses a word meaning 'an incident or event'. Choose its correctly spelt form.",
+  "options": [
+   "Occurence",
+   "Occurrence",
+   "Ocurrence",
+   "Occurrance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "General English",
+  "topic": "Synonym",
+  "q": "Choose the word closest in meaning to 'ancient' in the phrase 'an ancient temple'.",
+  "options": [
+   "Modern",
+   "Very old",
+   "Tall",
+   "Famous"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 29,
+  "subject": "General English",
+  "topic": "Reported Speech",
+  "q": "Change into indirect speech: The clerk said, 'I am busy today.'",
+  "options": [
+   "He said that I am busy today.",
+   "He said that he is busy today.",
+   "He told that he busy that day.",
+   "He said that he was busy that day."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "General English",
+  "topic": "Plural Form",
+  "q": "What is the correct plural form of the word 'phenomenon'?",
+  "options": [
+   "Phenomenons",
+   "Phenomena",
+   "Phenomenas",
+   "Phenomenes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 31,
+  "subject": "Basic Maths",
+  "topic": "Percentage",
+  "q": "A school library has 400 books, of which 15% are story books. How many story books are there?",
+  "options": [
+   "45",
+   "55",
+   "60",
+   "75"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "Basic Maths",
+  "topic": "Average",
+  "q": "The marks of four students in a test are 14, 18, 22 and 26. What is their average mark?",
+  "options": [
+   "19",
+   "21",
+   "18",
+   "20"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 33,
+  "subject": "Basic Maths",
+  "topic": "Simple Interest",
+  "q": "A farmer borrows Rs. 7,500 at 6% simple interest per annum. How much interest will he pay in 3 years?",
+  "options": [
+   "Rs. 900",
+   "Rs. 1,200",
+   "Rs. 1,350",
+   "Rs. 1,500"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 34,
+  "subject": "Basic Maths",
+  "topic": "Speed Conversion",
+  "q": "A train running at 72 km/h covers distance at what speed in metres per second?",
+  "options": [
+   "20 m/s",
+   "18 m/s",
+   "25 m/s",
+   "15 m/s"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "Basic Maths",
+  "topic": "Linear Equation",
+  "q": "A number x satisfies the equation 3x - 5 = 16. Find the value of x.",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "Basic Maths",
+  "topic": "Area",
+  "q": "A rectangular playground is 12 m long and 7 m wide. What is its area?",
+  "options": [
+   "38 sq m",
+   "72 sq m",
+   "96 sq m",
+   "84 sq m"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "Basic Maths",
+  "topic": "Ratio",
+  "q": "Rs. 240 is divided between two friends in the ratio 3 : 5. What is the larger share?",
+  "options": [
+   "Rs. 90",
+   "Rs. 120",
+   "Rs. 150",
+   "Rs. 160"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 38,
+  "subject": "Basic Maths",
+  "topic": "Square Root",
+  "q": "A square garden has an area of 625 sq m. What is the length of each side?",
+  "options": [
+   "15 m",
+   "25 m",
+   "35 m",
+   "20 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "Basic Maths",
+  "topic": "Profit Percentage",
+  "q": "A shopkeeper buys a bag for Rs. 800 and sells it for Rs. 920. What is his profit percentage?",
+  "options": [
+   "15%",
+   "12%",
+   "20%",
+   "10%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 40,
+  "subject": "Basic Maths",
+  "topic": "Triangles",
+  "q": "Two angles of a triangle measure 50 degrees and 60 degrees. What is the measure of the third angle?",
+  "options": [
+   "60 degrees",
+   "80 degrees",
+   "70 degrees",
+   "90 degrees"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Indus Valley",
+  "q": "Archaeologists excavated a famous dockyard at which Indus Valley site in present-day Gujarat?",
+  "options": [
+   "Lothal",
+   "Kalibangan",
+   "Banawali",
+   "Ropar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Vedic Age",
+  "q": "In a Class 6 history lesson on the Vedic Age, which text is introduced as the oldest of the four Vedas?",
+  "options": [
+   "Samaveda",
+   "Yajurveda",
+   "Atharvaveda",
+   "Rigveda"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 43,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Buddhism",
+  "q": "At which place did Gautama Buddha deliver his first sermon after enlightenment?",
+  "options": [
+   "Bodh Gaya",
+   "Sarnath",
+   "Kushinagar",
+   "Lumbini"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Mauryan Empire",
+  "q": "The Kalinga War, after which Ashoka embraced Buddhism, was fought in present-day:",
+  "options": [
+   "Bihar",
+   "Odisha",
+   "Bengal",
+   "Assam"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 45,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Gupta Age",
+  "q": "The Allahabad Pillar inscription praising Samudragupta was composed by his court poet:",
+  "options": [
+   "Harisena",
+   "Kalidasa",
+   "Banabhatta",
+   "Vishakhadatta"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Delhi Sultanate",
+  "q": "Which daughter of Iltutmish became the first and only woman ruler of the Delhi Sultanate?",
+  "options": [
+   "Nur Jahan",
+   "Chand Bibi",
+   "Rani Durgavati",
+   "Razia Sultan"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Mughal Empire",
+  "q": "The religious doctrine called Din-i Ilahi was propounded by which Mughal emperor?",
+  "options": [
+   "Babur",
+   "Aurangzeb",
+   "Shah Jahan",
+   "Akbar"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 48,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Maratha Empire",
+  "q": "The Treaty of Purandar in 1665 was signed between Shivaji and which Mughal general?",
+  "options": [
+   "Shaista Khan",
+   "Afzal Khan",
+   "Mirza Raja Jai Singh",
+   "Aurangzeb"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 49,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – British Expansion",
+  "q": "In the Battle of Plassey (1757), the British defeated the Nawab of Bengal named:",
+  "options": [
+   "Mir Qasim",
+   "Shuja-ud-Daulah",
+   "Siraj-ud-Daulah",
+   "Tipu Sultan"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 50,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – Revolt of 1857",
+  "q": "Sepoy Mangal Pandey fired the first shot of the 1857 revolt at which cantonment?",
+  "options": [
+   "Barrackpore",
+   "Meerut",
+   "Kanpur",
+   "Jhansi"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – National Movement",
+  "q": "Who presided over the first session of the Indian National Congress in 1885?",
+  "options": [
+   "Dadabhai Naoroji",
+   "Surendranath Banerjee",
+   "W. C. Bonnerjee",
+   "A. O. Hume"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – National Movement",
+  "q": "The Rowlatt Act of 1919 empowered the British government in India to:",
+  "options": [
+   "Imprison political suspects without trial",
+   "Grant dominion status to India",
+   "Abolish the salt tax",
+   "Introduce separate electorates"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 53,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – National Movement",
+  "q": "Gandhiji withdrew the Non-Cooperation Movement in 1922 after the violent incident at:",
+  "options": [
+   "Bardoli",
+   "Chauri Chaura",
+   "Champaran",
+   "Kheda"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – National Movement",
+  "q": "Gandhiji undertook the Dandi March in 1930 to protest against the British tax on:",
+  "options": [
+   "Land revenue",
+   "Indigo",
+   "Textiles",
+   "Salt"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Subject Test (Social Science)",
+  "topic": "History – National Movement",
+  "q": "The Quit India Movement was launched by the Congress in August of which year?",
+  "options": [
+   "1930",
+   "1935",
+   "1942",
+   "1947"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – India",
+  "q": "On a political map of India, which state occupies the largest area?",
+  "options": [
+   "Madhya Pradesh",
+   "Rajasthan",
+   "Maharashtra",
+   "Uttar Pradesh"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 57,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Rivers",
+  "q": "The Bhagirathi, a headstream of the Ganga, originates from which glacier?",
+  "options": [
+   "Gangotri Glacier",
+   "Siachen Glacier",
+   "Zemu Glacier",
+   "Pindari Glacier"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – India",
+  "q": "India's standard meridian, 82 degrees 30 minutes East, passes near which town in Uttar Pradesh?",
+  "options": [
+   "Lucknow",
+   "Kanpur",
+   "Mirzapur",
+   "Varanasi"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Mountains",
+  "q": "Which is the highest mountain peak located within the territory of India?",
+  "options": [
+   "Mount Everest",
+   "Kangchenjunga",
+   "Nanda Devi",
+   "Kamet"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 60,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Rivers",
+  "q": "The Sundarbans delta is formed at the mouth of which river system?",
+  "options": [
+   "Godavari–Krishna",
+   "Mahanadi",
+   "Ganga–Brahmaputra",
+   "Narmada–Tapi"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 61,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Soils",
+  "q": "Black soil, found widely in the Deccan region, is most suitable for growing which crop?",
+  "options": [
+   "Tea",
+   "Jute",
+   "Rubber",
+   "Cotton"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Rivers",
+  "q": "The Narmada river flows westwards and drains into which water body?",
+  "options": [
+   "Arabian Sea",
+   "Bay of Bengal",
+   "Indian Ocean near Kanyakumari",
+   "Rann of Kutch lake"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Latitude and Longitude",
+  "q": "The latitude of the Equator is:",
+  "options": [
+   "0 degrees",
+   "23.5 degrees North",
+   "66.5 degrees South",
+   "90 degrees"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Latitude and Longitude",
+  "q": "The Prime Meridian (0 degrees longitude) passes through which place in England?",
+  "options": [
+   "Greenwich",
+   "Oxford",
+   "Cambridge",
+   "Liverpool"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 65,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Soils",
+  "q": "The fertile soil deposited by rivers in the northern plains of India is called:",
+  "options": [
+   "Laterite soil",
+   "Red soil",
+   "Alluvial soil",
+   "Arid soil"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 66,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Climate",
+  "q": "Most of India's rainfall is brought by which seasonal winds?",
+  "options": [
+   "South-west monsoon",
+   "North-east trade winds only",
+   "Westerly jet stream",
+   "Local loo winds"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 67,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Minerals",
+  "q": "Bailadila in Chhattisgarh is well known for deposits of which mineral?",
+  "options": [
+   "Bauxite",
+   "Mica",
+   "Iron ore",
+   "Gold"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Ports",
+  "q": "Paradip, an important major port on India's east coast, is located in which state?",
+  "options": [
+   "Odisha",
+   "West Bengal",
+   "Andhra Pradesh",
+   "Tamil Nadu"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Earth Movements",
+  "q": "The alternation of day and night on Earth is caused by the Earth's:",
+  "options": [
+   "Rotation on its axis",
+   "Revolution around the Sun",
+   "Tilt alone",
+   "Movement of the Moon"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Geography – Landforms",
+  "q": "The Western Ghats run roughly parallel to which coast of India?",
+  "options": [
+   "Eastern (Coromandel) coast",
+   "Western (Malabar) coast",
+   "Northern coast",
+   "Gujarat coast only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Constitution",
+  "q": "The Preamble describes India as a sovereign, socialist, secular and democratic:",
+  "options": [
+   "Monarchy",
+   "Federation of kings",
+   "Republic",
+   "Theocracy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Fundamental Rights",
+  "q": "Fundamental Rights are given in which Articles of the Indian Constitution?",
+  "options": [
+   "Articles 5 to 11",
+   "Articles 12 to 35",
+   "Articles 36 to 51",
+   "Articles 52 to 78"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Fundamental Rights",
+  "q": "The Right to Equality is covered under which group of Articles?",
+  "options": [
+   "Articles 19 to 22",
+   "Articles 23 to 24",
+   "Articles 29 to 30",
+   "Articles 14 to 18"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 74,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Constitution",
+  "q": "Under Article 32 of the Constitution, a citizen whose Fundamental Rights are violated can directly move which court for their enforcement?",
+  "options": [
+   "District Court",
+   "Sessions Court",
+   "Revenue Court",
+   "Supreme Court"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 75,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Executive",
+  "q": "The President of India is elected by an Electoral College consisting of elected members of Parliament and of:",
+  "options": [
+   "State Legislative Councils only",
+   "State Legislative Assemblies",
+   "Municipal Corporations",
+   "Gram Panchayats"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 76,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Parliament",
+  "q": "What is the maximum strength of the Rajya Sabha as provided in the Constitution?",
+  "options": [
+   "238 members",
+   "245 members",
+   "250 members",
+   "272 members"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Parliament",
+  "q": "The normal term of the Lok Sabha, unless dissolved earlier, is:",
+  "options": [
+   "Four years",
+   "Six years",
+   "Five years",
+   "Seven years"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 78,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Judiciary",
+  "q": "A High Court can issue writs for enforcement of Fundamental Rights under which Article?",
+  "options": [
+   "Article 32",
+   "Article 136",
+   "Article 143",
+   "Article 226"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Local Government",
+  "q": "Village panchayats received constitutional status through which amendment to the Indian Constitution?",
+  "options": [
+   "52nd Amendment",
+   "73rd Amendment",
+   "61st Amendment",
+   "86th Amendment"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Local Government",
+  "q": "Urban local bodies such as municipalities are dealt with by which constitutional amendment?",
+  "options": [
+   "73rd Amendment",
+   "42nd Amendment",
+   "91st Amendment",
+   "74th Amendment"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Constitutional Bodies",
+  "q": "The President constitutes the Finance Commission every five years under which Article of the Constitution?",
+  "options": [
+   "Article 263",
+   "Article 280",
+   "Article 312",
+   "Article 368"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Constitutional Bodies",
+  "q": "Elections to Parliament and State Legislatures are superintended by a Commission established under which Article?",
+  "options": [
+   "Article 315",
+   "Article 338",
+   "Article 324",
+   "Article 356"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 83,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Parliament",
+  "q": "During a Lok Sabha sitting, who presides over the House and maintains order?",
+  "options": [
+   "The Vice-President",
+   "The Prime Minister",
+   "The Chief Justice of India",
+   "The Speaker"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 84,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Citizenship",
+  "q": "Articles 5 to 11, dealing with citizenship at the commencement of the Constitution, fall in which Part?",
+  "options": [
+   "Part I",
+   "Part III",
+   "Part II",
+   "Part IV"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Civics – Emergency Provisions",
+  "q": "A National Emergency on grounds of war or external aggression is proclaimed under which Article?",
+  "options": [
+   "Article 352",
+   "Article 356",
+   "Article 360",
+   "Article 370"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – National Income",
+  "q": "In Class 10 Economics, GDP is defined as the total value of:",
+  "options": [
+   "All final goods and services produced within a country in a year",
+   "All goods exported by a country in a year",
+   "Income earned only by government employees",
+   "Money held by all banks in a country"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Sectors",
+  "q": "Farming, fishing and mining belong to which sector of the economy?",
+  "options": [
+   "Secondary sector",
+   "Tertiary sector",
+   "Primary sector",
+   "Quaternary sector"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Demand",
+  "q": "Other things remaining the same, when the price of a commodity rises, the quantity demanded generally:",
+  "options": [
+   "Rises",
+   "Falls",
+   "Remains exactly the same always",
+   "Becomes zero immediately"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 89,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Inflation",
+  "q": "Inflation in an economy means a sustained general rise in:",
+  "options": [
+   "Prices of goods and services",
+   "Production of factories",
+   "Population of cities",
+   "Value of currency notes"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Banking",
+  "q": "Which institution is the central bank of India and frames monetary policy?",
+  "options": [
+   "State Bank of India",
+   "NABARD",
+   "SEBI",
+   "Reserve Bank of India"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Government",
+  "q": "Fiscal policy of a government mainly deals with its:",
+  "options": [
+   "Taxation and public expenditure",
+   "Printing of currency notes only",
+   "Control of private banks",
+   "Fixing of crop prices only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Employment",
+  "q": "Disguised unemployment is most commonly found in which activity in India?",
+  "options": [
+   "Information technology",
+   "Banking",
+   "Agriculture",
+   "Railways"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Development",
+  "q": "The Human Development Index (HDI) is published by which organisation?",
+  "options": [
+   "World Trade Organization",
+   "United Nations Development Programme (UNDP)",
+   "International Monetary Fund",
+   "World Bank only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Development",
+  "q": "Sustainable development means meeting present needs without compromising the ability of:",
+  "options": [
+   "Future generations to meet their needs",
+   "Governments to collect taxes",
+   "Industries to earn any profit",
+   "Farmers to grow crops"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 95,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Consumer Awareness",
+  "q": "Consumer rights in India are protected under the Consumer Protection Act of which year (the present Act)?",
+  "options": [
+   "1986",
+   "2005",
+   "2015",
+   "2019"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 96,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Sectors",
+  "q": "In the public sector, ownership and control of enterprises rest mainly with:",
+  "options": [
+   "Private individuals",
+   "The government",
+   "Foreign companies",
+   "Co-operative societies only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Globalisation",
+  "q": "Globalisation refers to the increasing integration of a country's economy with:",
+  "options": [
+   "Only neighbouring villages",
+   "Its own states alone",
+   "Ancient trade routes",
+   "The world economy"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 98,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Credit",
+  "q": "Self-Help Groups (SHGs) in rural areas mainly help members by providing:",
+  "options": [
+   "Free houses to all members",
+   "Small loans at reasonable interest",
+   "Government jobs",
+   "Export licences"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Poverty",
+  "q": "A person is considered below the poverty line when their income is insufficient to meet:",
+  "options": [
+   "Luxury expenses of a family",
+   "Cost of foreign travel",
+   "Basic minimum needs such as food, clothing and shelter",
+   "Fees of private coaching only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Subject Test (Social Science)",
+  "topic": "Economics – Sectors",
+  "q": "Banking, transport and communication services belong to which sector?",
+  "options": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Mining sector"
+  ],
+  "correct": 3
+ }
+]

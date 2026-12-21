@@ -9327,5 +9327,100 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Constable Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notice No. PRPB-B (Constable Cadre)-18/2026, dated 10 December 2026, §3.1 aur Parishisht-1: kul 150 objective questions, 300 marks — har sawal 2 marks, 120 minutes, 4 vishay — General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence and Reasoning) ke hisaab se khud banaye hain. Notice me vishay-wise sawal bantwara <b>diya hi nahi gaya</b> hai — is test ka 38/37/38/37 bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notice me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain — board ki antim suchna hi final hogi. Written exam me category-wise minimum marks (UR 30%, EWS/OBC 25%, SC/ST 20%) chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
   "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UP Police Constable Direct Recruitment 2026 ke <b>official written-exam pattern</b> (Notice No. PRPB-B (Constable Cadre)-18/2026, dated 10 December 2026, §3.1 aur Parishisht-1: kul 150 objective questions, 300 marks — har sawal 2 marks, 120 minutes, 4 vishay — General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence and Reasoning) ke hisaab se khud banaye hain. Notice me vishay-wise sawal bantwara <b>diya hi nahi gaya</b> hai — is test ka 38/37/38/37 bantwara <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Negative marking:</b> notice me galat jawab par kisi negative marking ka ullekh nahi hai, isliye is test me galat jawab par 0 marks katte hain — board ki antim suchna hi final hogi. Written exam me category-wise minimum marks (UR 30%, EWS/OBC 25%, SC/ST 20%) chahiye; exam multiple shifts me hua to <b>normalisation</b> hoga. Ye paper sirf written exam ki practice ke liye hai — DV, PST, PET aur medical alag stages hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ambajogai-kaij-kotwal-model-1",
+  "exam_slug": "ambajogai-kaij-kotwal-revenue-servant-2026",
+  "kind": "model",
+  "title_en": "Ambajogai–Kaij Kotwal (Revenue Servant) — Model Paper 1 (Sample Test)",
+  "title_hi": "अंबाजोगाई–केज कोतवाल (महसूल सेवक) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Ambajogai–Kaij Kotwal",
+  "paper_en": "Model paper (sample test) on the official pattern · Marathi 12 · Arithmetic 12 · General Knowledge & Current Affairs 14 · Beed District 12 · 50 questions · 100 marks · 60 minutes practice",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Marathi 12 · Arithmetic 12 · General Knowledge & Current Affairs 14 · Beed District 12 · 50 सवाल · 100 अंक · 60 मिनट practice",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/ambajogai-kaij-kotwal-model-1.json",
+  "sections": [
+   [
+    "Marathi",
+    12
+   ],
+   [
+    "Arithmetic",
+    12
+   ],
+   [
+    "General Knowledge & Current Affairs",
+    14
+   ],
+   [
+    "Beed District",
+    12
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (SDO Ambajogai Advertisement No. 02/2026 dated 21 December 2026: objective written examination on 17 January 2027, 50 questions of 2 marks each = 100 marks, up to 4th-standard level, covering Marathi, General Knowledge, Arithmetic, district geography and current affairs; selection on written marks, then document verification). These are <b>NOT</b> the board's actual (previous-year) questions. The advertisement does <b>not state the exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject-wise split (12/12/14/12) is our <b>model division</b>; the notice fixes only the combined 50. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (SDO Ambajogai Advertisement No. 02/2026, 21 December 2026: 17 January 2027 ko objective written exam, 50 sawal × 2 ank = 100 ank, 4th-standard level tak, Marathi, General Knowledge, Arithmetic, jile ki geography aur current affairs; selection written marks par, phir document verification). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Advertisement me <b>exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. Subject-wise bantwara (12/12/14/12) hamara <b>model division</b> hai; notice sirf kul 50 sawal pakka karta hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega."
+ },
+ {
+  "slug": "kalamnuri-kotwal-model-1",
+  "exam_slug": "kalamnuri-kotwal-revenue-sevak-2026",
+  "kind": "model",
+  "title_en": "Kalamnuri Kotwal (Revenue Sevak) — Model Paper 1 (Sample Test)",
+  "title_hi": "कळमनुरी कोतवाल (महसूल सेवक) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Kalamnuri Kotwal",
+  "paper_en": "Model paper (sample test) on the official pattern · General Knowledge 20 · Arithmetic 15 · Marathi 15 · 50 questions · 100 marks · 60 minutes practice",
+  "paper_hi": "Official pattern par bana model paper (sample test) · General Knowledge 20 · Arithmetic 15 · Marathi 15 · 50 सवाल · 100 अंक · 60 मिनट practice",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/kalamnuri-kotwal-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "Arithmetic",
+    15
+   ],
+   [
+    "Marathi",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (Tahsil Office Kalamnuri advertisement dated 16 December 2026, clause 9.1 under the Revenue and Forest Department GR dated 17 May 2023: objective multiple-choice written examination of 100 marks on 17 January 2027, covering General Knowledge, Arithmetic and Marathi; merit on written marks out of 100, then document verification). These are <b>NOT</b> the board's actual (previous-year) questions. The Maharashtra Kotwal pattern under this GR is <b>50 questions of 2 marks each</b>; the notice itself does <b>not state the question count, exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject-wise split (20/15/15) is our <b>model division</b>. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question. The post is a temporary honorarium post, not a regular government cadre.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Tahsil Office Kalamnuri advertisement 16 December 2026, clause 9.1, Revenue and Forest Department GR 17 May 2023 ke tahat: 17 January 2027 ko 100 ank ka objective multiple-choice written exam, General Knowledge, Arithmetic aur Marathi; merit written ke 100 ankon par, phir document verification). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Is GR ke tahat Maharashtra Kotwal pattern <b>50 sawal × 2 ank</b> ka hai; notice me <b>sawal-ginati, exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. Subject-wise bantwara (20/15/15) hamara <b>model division</b> hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega. Ye asthayi honorarium post hai, regular sarkari cadre nahi."
+ },
+ {
+  "slug": "sainik-school-amethi-model-1",
+  "exam_slug": "sainik-school-amethi-tgt-pem-2026",
+  "kind": "model",
+  "title_en": "Sainik School Amethi TGT — Model Paper 1 (Sample Test)",
+  "title_hi": "सैनिक स्कूल अमेठी TGT — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Sainik School Amethi TGT",
+  "paper_en": "Model paper (sample test) on the official pattern · General Knowledge 15 · General English 15 · Basic Maths 10 · Subject Test (Social Science) 60 · 100 questions · 100 marks · 60 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · General Knowledge 15 · General English 15 · Basic Maths 10 · Subject Test (Social Science) 60 · 100 सवाल · 100 अंक · 60 मिनट",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/sainik-school-amethi-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    15
+   ],
+   [
+    "General English",
+    15
+   ],
+   [
+    "Basic Maths",
+    10
+   ],
+   [
+    "Subject Test (Social Science)",
+    60
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (Sainik School Amethi recruitment notice dated 19 December 2026: written test of about one hour carrying 100 marks — General Knowledge 15, General English 15, Basic Maths 10 and Subject test 60 — followed by classroom demonstration/skill test and interview). These are <b>NOT</b> the school's actual (previous-year) questions. <b>Caveats:</b> the Subject section here is for <b>TGT (Social Science)</b> — TGT (Hindi) and PEM/PTI-cum-Matron candidates have a different subject test; the first 40 questions are common. The notice gives section <b>marks</b> but does <b>not state the number of questions or any negative marking</b>, so this practice test uses 100 questions of 1 mark each with no negative marking. Questions are in English. All three posts are contractual.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Sainik School Amethi recruitment notice 19 December 2026: lagbhag ek ghante ka written test, 100 ank — General Knowledge 15, General English 15, Basic Maths 10 aur Subject test 60 — phir classroom demonstration/skill test aur interview). Ye school ke asal (previous-year) questions <b>NAHI</b> hain. <b>Caveats:</b> Subject section yahan <b>TGT (Social Science)</b> ke liye hai — TGT (Hindi) aur PEM/PTI-cum-Matron candidates ka subject test alag hoga; pehle 40 sawal common hain. Notice me section ke <b>ank</b> diye hain lekin <b>sawal-ginati ya negative marking nahi diya gaya</b>, isliye is practice test me 100 sawal × 1 ank hai aur negative marking nahi hai. Sawal English me hain. Teeno posts contractual hain."
  }
 ]

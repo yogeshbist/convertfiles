@@ -91255,7 +91255,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "sainik-school-amethi-model-1"
  },
  {
   "slug": "ambajogai-kaij-kotwal-revenue-servant-2026",
@@ -91452,7 +91453,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ambajogai-kaij-kotwal-model-1"
  },
  {
   "slug": "udupi-gram-panchayat-recruitment-2026",
@@ -91854,6 +91856,7 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "kalamnuri-kotwal-model-1"
  }
 ]

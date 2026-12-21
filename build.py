@@ -1733,7 +1733,7 @@ def _search_text(e):
     return esc(_dedupe_words(' '.join(parts).lower()))
 
 
-def share_btns(text, url, lang, small=False):
+def share_btns(text, url, lang, small=False, kind='exam', slug=''):
     """WhatsApp + Telegram share buttons (Yogesh, 21 Dec 2026): user jis
     exam/mock test ko share kare, wahi page seedha khule — site ka naam
     alag se batane ki zaroorat na pade. text me URL mat jodo; WhatsApp
@@ -1743,23 +1743,27 @@ def share_btns(text, url, lang, small=False):
     wa = 'https://wa.me/?text=' + _urlquote(text + '\n' + url)
     tg = ('https://t.me/share/url?url=' + _urlquote(url) +
           '&text=' + _urlquote(text))
+    # data-share-* sirf GA4 share_click ginati ke liye hai (21 Dec 2026):
+    # ginati SIRF owner ko GA4 me dikhegi, public page par count kabhi nahi.
+    da = ' data-share-kind="%s" data-share-slug="%s"' % (esc(kind), esc(slug))
     if small:
         return ('<a class="%s wa-share share-ico" href="%s" target="_blank" '
-                'rel="noopener" aria-label="%s" title="%s">💬</a>'
+                'rel="noopener"%s data-share-channel="whatsapp" aria-label="%s" title="%s">💬</a>'
                 '<a class="%s tg-share share-ico" href="%s" target="_blank" '
-                'rel="noopener" aria-label="%s" title="%s">📢</a>' % (
-                    cls, wa,
+                'rel="noopener"%s data-share-channel="telegram" aria-label="%s" title="%s">📢</a>' % (
+                    cls, wa, da,
                     'WhatsApp par share karo' if hi else 'Share on WhatsApp',
                     'WhatsApp par share karo' if hi else 'Share on WhatsApp',
-                    cls, tg,
+                    cls, tg, da,
                     'Telegram par share karo' if hi else 'Share on Telegram',
                     'Telegram par share karo' if hi else 'Share on Telegram'))
-    return ('<a class="%s wa-share" href="%s" target="_blank" rel="noopener">'
-            '💬 %s</a> <a class="%s tg-share" href="%s" target="_blank" '
-            'rel="noopener">📢 %s</a>' % (
-                cls, wa,
+    return ('<a class="%s wa-share" href="%s" target="_blank" rel="noopener"%s '
+            'data-share-channel="whatsapp">💬 %s</a> '
+            '<a class="%s tg-share" href="%s" target="_blank" '
+            'rel="noopener"%s data-share-channel="telegram">📢 %s</a>' % (
+                cls, wa, da,
                 'WhatsApp par share karo' if hi else 'Share on WhatsApp',
-                cls, tg,
+                cls, tg, da,
                 'Telegram par share karo' if hi else 'Share on Telegram'))
 
 
@@ -1809,7 +1813,8 @@ def exam_card(e, lang, mini=False):
         _bit = (('Last date: %s' % dstr(e['dates']['apply_end'], lang))
                 if exam_stage(e) == 'open' else status)
         sbtn = share_btns(exam_share_text(e, lang, _bit),
-                          '%s/%s' % (DOMAIN, path), lang, small=True)
+                          '%s/%s' % (DOMAIN, path), lang, small=True,
+                          kind='exam', slug=e['slug'])
     return ('<article class="ecard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
             '<span class="status-chip %s">%s</span></div>'
             '<span class="cat">%s</span><h3><a href="/%s">%s</a></h3>%s'
@@ -2440,7 +2445,7 @@ def exam_detail(e, lang):
     # WhatsApp + Telegram share (21 Dec 2026); result-out page par share
     # nahi (Yogesh: result par share button nahi chahiye).
     _share_btns = ('' if _stage == 'result-out' else
-                   share_btns(_share_text, '%s/%s' % (DOMAIN, path), lang) + ' ')
+                   share_btns(_share_text, '%s/%s' % (DOMAIN, path), lang, kind='exam', slug=e['slug']) + ' ')
     body.append('<p class="share-row">%s'
                 '<a class="btn" href="/%s" hreflang="%s" lang="%s">%s</a></p>' % (
                     _share_btns,
@@ -3356,7 +3361,8 @@ def _mock_test_card(m, lang):
         'फीस' if hi else 'Fee', 'Free',
         m['slug'], 'Mock Test शुरू करो' if hi else 'Start Mock Test',
         share_btns('Main ye free mock test de raha hoon — %s. Tum kitne score laoge? Challenge accept karo!' % m['title_' + lang],
-                   '%s/mock-tests/%s/' % (DOMAIN, m['slug']), lang, small=True)))
+                   '%s/mock-tests/%s/' % (DOMAIN, m['slug']), lang, small=True,
+                   kind='mock', slug=m['slug'])))
 
 
 def _mock_exam_card(e, lang):
@@ -3408,7 +3414,9 @@ def _mock_exam_card(e, lang):
         '' if stage == 'result-out' else share_btns(
             ('Main ye free mock test de raha hoon — %s. Tum kitne score laoge? Challenge accept karo!' % c['name'])
             if ready else exam_share_text(e, lang, when),
-            DOMAIN + link, lang, small=True)))
+            DOMAIN + link, lang, small=True,
+            kind='mock' if ready else 'exam',
+            slug=(e['mock'] if _pyq_ready else e['model']) if ready else e['slug'])))
 
 
 _MOCK_FAQS = {
@@ -3585,10 +3593,10 @@ for _m in MOCKTESTS:
               else 'PYQ Test (asal Previous-Year Paper) →')) if _m['slug'] in _SIBLING else '') +
         ('<div class="mt-share"><span class="mt-small"><b>Ye test doston ke saath share karo:</b></span>'
          '<button class="btn sm" id="mt-share-web" hidden>Share karo</button>'
-         '<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=%s">WhatsApp</a>'
-         '<a class="btn sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=%s&text=%s">Telegram</a></div>'
-         % (_urlquote('Main ye free mock test de raha hoon — %s. Timer, instant result aur topic-wise feedback ke saath. Tum kitne score laoge? Challenge accept karo: %s/mock-tests/%s/' % (_m['title_en'], DOMAIN, _m['slug'])),
-            _urlquote('%s/mock-tests/%s/' % (DOMAIN, _m['slug'])),
+         '<a class="btn sm" target="_blank" rel="noopener" data-share-kind="mock" data-share-slug="%s" data-share-channel="whatsapp" href="https://wa.me/?text=%s">WhatsApp</a>'
+         '<a class="btn sm" target="_blank" rel="noopener" data-share-kind="mock" data-share-slug="%s" data-share-channel="telegram" href="https://t.me/share/url?url=%s&text=%s">Telegram</a></div>'
+         % (_m['slug'], _urlquote('Main ye free mock test de raha hoon — %s. Timer, instant result aur topic-wise feedback ke saath. Tum kitne score laoge? Challenge accept karo: %s/mock-tests/%s/' % (_m['title_en'], DOMAIN, _m['slug'])),
+            _m['slug'], _urlquote('%s/mock-tests/%s/' % (DOMAIN, _m['slug'])),
             _urlquote('Main ye free mock test de raha hoon — %s. Tum kitne score laoge? Challenge accept karo!' % _m['title_en']))) +
         '</div></section>')
     _tb.append(

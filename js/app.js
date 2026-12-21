@@ -1742,6 +1742,30 @@
   apply();
 })();
 
+/* ---------------- share ginati: GA4 share_click ----------------
+   Yogesh (21 Dec 2026): share ki ginati SIRF owner ko dikhni chahiye,
+   website par aane wale users ko NAHI. Isliye public page par koi
+   count nahi hai — har share click par sirf GA4 event jata hai
+   (share_click: share_kind exam/mock, share_slug, share_channel),
+   ginati GA4/daily report me milegi. Koi private data nahi jata. */
+(function () {
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('[data-share-channel]') : null;
+    if (!a) return;
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'share_click', {
+          share_kind: a.getAttribute('data-share-kind') || '',
+          share_slug: a.getAttribute('data-share-slug') || '',
+          share_channel: a.getAttribute('data-share-channel') || '',
+          page_path: window.location.pathname,
+          transport_type: 'beacon'
+        });
+      }
+    } catch (e) {}
+  });
+})();
+
 /* ---------------- mock tests: timed PYQ test engine ----------------
    Only /mock-tests/<slug>/ pages carry #mt-data; this block no-ops
    everywhere else. The whole test runs in the browser: countdown timer,
@@ -1785,6 +1809,8 @@
     if (navigator.share) {
       btn.hidden = false;
       btn.onclick = function () {
+        track('share_click', { share_kind: 'mock', share_slug: DATA.slug,
+          share_channel: 'web', transport_type: 'beacon' });
         navigator.share({ title: DATA.title, text: text, url: pageUrl() }).catch(function () {});
       };
     }
@@ -1792,8 +1818,8 @@
   function shareRowHtml(label, text) {
     return '<div class="mt-share"><span class="mt-small"><b>' + label + '</b></span>' +
       '<button class="btn sm" id="mt-share-res" hidden>Share karo</button>' +
-      '<a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(text + ' ' + pageUrl()) + '">WhatsApp</a>' +
-      '<a class="btn sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=' + encodeURIComponent(pageUrl()) + '&text=' + encodeURIComponent(text) + '">Telegram</a></div>';
+      '<a class="btn sm" target="_blank" rel="noopener" data-share-kind="mock" data-share-slug="' + DATA.slug + '" data-share-channel="whatsapp" href="https://wa.me/?text=' + encodeURIComponent(text + ' ' + pageUrl()) + '">WhatsApp</a>' +
+      '<a class="btn sm" target="_blank" rel="noopener" data-share-kind="mock" data-share-slug="' + DATA.slug + '" data-share-channel="telegram" href="https://t.me/share/url?url=' + encodeURIComponent(pageUrl()) + '&text=' + encodeURIComponent(text) + '">Telegram</a></div>';
   }
   /* Drop-off ginati fix (21 Dec 2026): pehle visibilitychange-hidden
      (tab badla / phone lock) bhi test_drop_off bhejta tha, isliye

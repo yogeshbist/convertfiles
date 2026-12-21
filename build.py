@@ -26,6 +26,7 @@ import formats as SEO          # noqa: E402
 import pages as PAGES          # noqa: E402
 import keywords as KW          # noqa: E402
 import toolpages as TOOLPAGES  # noqa: E402
+import lastmod as LASTMOD        # noqa: E402
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
@@ -290,7 +291,14 @@ def lazy_content(page):
     executes — only when such a hash is present; every other visit skips
     the download and the parse entirely. Guide detail pages keep the plain
     tag: pagePreset() opens their guide from Content on every load (the
-    cf-guide meta). Home and tool pages are untouched."""
+    cf-guide meta). The home page keeps it too (renderHome paints the
+    editorial sections from Content). Converter pair pages, tool pages and
+    the tools/formats hubs joined the lazy set on 21 Dec 2026 (speed
+    audit: 356 KB parsed on ~600 pages that never read it — renderHome
+    returns at once without #kpis, which only the home page carries, the
+    nav tabs are real links to /guides/ etc., and goSupport() redirects
+    home when #support is absent; the #guide: hash is the only Content
+    route left and the guard below covers it)."""
     tag = '<script defer src="/js/content.js?v=%s"></script>' % VER
     stub = ('<script>if(/^#guide:/.test(location.hash))document.write('
             "'<script src=\"/js/content.js?v=%s\"><\\/script>')</script>") % VER
@@ -499,6 +507,71 @@ OPEN_EXAMS = [e for e in EXAMS if exam_stage(e) == 'open']
 RESULT_EXAMS = sorted((e for e in EXAMS if exam_stage(e) != 'open'),
                       key=exam_closed_date, reverse=True)
 EXAMS_SORTED = sorted(OPEN_EXAMS, key=lambda e: e['dates']['apply_end'])
+
+# ------------------------------------------------- related exams (auto)
+# Internal-linking fix (crawling audit, 21 Dec 2026): the only peer links
+# an exam page had were the 3 nearest-deadline mini cards, so 12 open exams
+# (EN) / 15 (HI) were linked from the hub alone and 48/56 from just two
+# places — the newest exams, the ones that most need crawling, were the
+# weakest linked (see_also is hand-written and empty for all but 5 exams).
+# Every exam page now also carries a compact related list, generated here:
+# same board first, then shared qualification, then deadline proximity —
+# plus a "ring" guarantee: in deadline order every exam links to the next
+# 3 exams cyclically, so every exam is guaranteed inbound links from 3
+# peer pages (plus the hub, its language twin and any guide/mock/homepage
+# link), however obscure its board is. Closed exams ring among themselves
+# and score against every exam, so a result page still points at the same
+# board's next cycle. Deterministic: same data -> same links, every build.
+_QUAL_KEYS = ('10th', '12th', '10+2', 'matric', 'graduate', 'bachelor',
+              'diploma', 'iti', 'b.tech', 'm.tech', 'master', 'phd',
+              'nursing', 'mbbs', 'llb', 'b.ed', 'd.el.ed')
+
+
+def _qual_keys(e):
+    q = (e['en'].get('qual') or '').lower()
+    return {k for k in _QUAL_KEYS if k in q}
+
+
+def _nearest_open(e):
+    """The 3 open exams with the closest last dates (the mini cards)."""
+    others = [x for x in OPEN_EXAMS if x['slug'] != e['slug']]
+    my_end = datetime.date.fromisoformat(e['dates']['apply_end'])
+    others.sort(key=lambda x: (abs((datetime.date.fromisoformat(
+        x['dates']['apply_end']) - my_end).days), x['slug']))
+    return sorted(others[:3], key=lambda x: x['dates']['apply_end'])
+
+
+NEAREST_OPEN = {e['slug']: _nearest_open(e) for e in EXAMS}
+RELATED_EXAMS = {}
+for _e in EXAMS:
+    _stage_list = EXAMS_SORTED if exam_stage(_e) == 'open' else RESULT_EXAMS
+    _i = next(i for i, x in enumerate(_stage_list) if x['slug'] == _e['slug'])
+    _ring = [_stage_list[(_i + k) % len(_stage_list)] for k in (1, 2, 3)
+             if len(_stage_list) > k]
+    _exclude = {_e['slug']} | {x['slug'] for x in NEAREST_OPEN[_e['slug']]}
+    _my_end = datetime.date.fromisoformat(_e['dates']['apply_end'])
+    _my_qual = _qual_keys(_e)
+
+    def _score(x, _e=_e, _my_end=_my_end, _my_qual=_my_qual):
+        s = 0
+        if x['board_en'] == _e['board_en']:
+            s += 40
+        s += 10 * min(2, len(_my_qual & _qual_keys(x)))
+        if exam_stage(x) == 'open':
+            s += 5
+        gap = abs((datetime.date.fromisoformat(x['dates']['apply_end'])
+                   - _my_end).days)
+        s += max(0, 10 - gap // 15)
+        return s
+
+    _pool = [x for x in EXAMS if x['slug'] not in _exclude]
+    _pool.sort(key=lambda x: (-_score(x), x['dates']['apply_end'], x['slug']))
+    _picked, _seen = [], set()
+    for x in _pool[:5] + _ring:
+        if x['slug'] not in _exclude and x['slug'] not in _seen:
+            _seen.add(x['slug'])
+            _picked.append(x)
+    RELATED_EXAMS[_e['slug']] = _picked[:8]
 
 # ------------------------------------------------------- Web Stories (AMP)
 # One story per exam listed in content/stories.json, generated data-first:
@@ -1170,8 +1243,15 @@ for f, t in SEO_PAIRS:
     if rel:
         body.append('<h2>Related conversions</h2><div class="rel">' + ''.join(
             '<a href="/%s-to-%s/">%s to %s</a>' % (a, b, a.upper(), b.upper()) for a, b in rel) + '</div>')
+    # Hindi twin as a real <a> link (crawling audit 21 Dec 2026: all 100
+    # /hi/<pair>/ pages had ZERO inbound <a> links — only the hreflang
+    # <link> tag pointed at them, so they were unreachable by crawling
+    # internal links from the homepage).
+    _pair_slug = '%s-to-%s' % (f, t)
+    _hi_link = (' &middot; <a href="/hi/%s/" hreflang="hi" lang="hi">हिंदी में देखें</a>'
+                % _pair_slug) if _pair_slug in PAIR_CONTENT_HI else ''
     body.append('<p class="seo-more"><a href="/formats/">See all %s conversions</a> &middot; '
-                '<a href="/guides/">Read the guides</a></p>' % len(SEO_PAIRS))
+                '<a href="/guides/">Read the guides</a>%s</p>' % (len(SEO_PAIRS), _hi_link))
     body.append('</section>')
 
     howto_ld = {'@context': 'https://schema.org', '@type': 'HowTo',
@@ -1200,7 +1280,7 @@ for f, t in SEO_PAIRS:
     page = page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s</h1>' % esc(h1))
     page = page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                         '<p>Convert %s to %s free, in your browser, in seconds &mdash; nothing uploaded anywhere.</p>' % (esc(fname), esc(tname)))
-    write(path + 'index.html', strip_home(page))
+    write(path + 'index.html', lazy_content(strip_home(page)))
 
     # ---- Hindi twin (/hi/<slug>/): same converter, Hindi content.
     if rich_hi:
@@ -1237,10 +1317,17 @@ for f, t in SEO_PAIRS:
             body_hi.append('<h2>इसके साथ काम आने वाले tools</h2><div class="rel">' + ''.join(
                 '<a href="/%s/">%s</a>' % (tslug, esc(label)) for tslug, label in rich_hi['tools']) + '</div>')
         if rel:
+            # Related conversions stay in Hindi where a Hindi page exists,
+            # so Hindi pages link to each other instead of every path
+            # leading back to English (same audit as the twin link above).
             body_hi.append('<h2>जुड़े हुए conversions</h2><div class="rel">' + ''.join(
-                '<a href="/%s-to-%s/">%s to %s</a>' % (a, b, a.upper(), b.upper()) for a, b in rel) + '</div>')
+                '<a href="/%s%s-to-%s/">%s to %s</a>' % (
+                    'hi/' if '%s-to-%s' % (a, b) in PAIR_CONTENT_HI else '',
+                    a, b, a.upper(), b.upper()) for a, b in rel) + '</div>')
         body_hi.append('<p class="seo-more"><a href="/formats/">सभी %s conversions देखें</a> &middot; '
-                       '<a href="/hi/guides/">हिन्दी में गाइड पढ़ें</a></p>' % len(SEO_PAIRS))
+                       '<a href="/hi/guides/">हिन्दी में गाइड पढ़ें</a> &middot; '
+                       '<a href="/%s/" hreflang="en" lang="en">Read in English</a></p>'
+                       % (len(SEO_PAIRS), slug))
         body_hi.append('</section>')
         howto_hi_ld = {'@context': 'https://schema.org', '@type': 'HowTo', 'inLanguage': 'hi',
                        'name': '%s को %s में कैसे बदलें' % (F, T),
@@ -1267,7 +1354,7 @@ for f, t in SEO_PAIRS:
                                                                        esc(ST + (' (%s)' % T if ST != T else ''))))
         page_hi = page_hi.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
                                   '<p>%s को %s में मुफ़्त बदलें, अपने browser में, कुछ seconds में — कुछ भी कहीं upload नहीं होता।</p>' % (esc(fname), esc(tname)))
-        write('hi/' + path + 'index.html', strip_home(page_hi))
+        write('hi/' + path + 'index.html', lazy_content(strip_home(page_hi)))
 
 
 # ------------------------------------------------------------- hub page
@@ -1288,6 +1375,18 @@ for group_title, fam, members in SEO.GROUPS:
         hub.append('<div class="hub-row"><b>From .%s</b><div class="rel">%s</div></div>' % (
             src, ''.join('<a href="/%s-to-%s/">%s to %s</a>' % (src, tt, src.upper(), tt.upper())
                          for tt in sorted(by_source[src]))))
+# Hindi converter pages, linked from the hub as well as from their English
+# twins and each other (crawling audit 21 Dec 2026: they had no inbound
+# <a> links at all). Sorted by slug so the row is stable between builds.
+if PAIR_CONTENT_HI:
+    hub.append('<h2 id="hindi" lang="hi">हिंदी में conversions</h2>')
+    hub.append('<p lang="hi">सबसे ज़्यादा इस्तेमाल होने वाले %d conversions अब हिंदी में भी — '
+               'पूरी जानकारी, सवाल-जवाब और वही मुफ़्त converter, कुछ upload नहीं होता।</p>'
+               % len(PAIR_CONTENT_HI))
+    hub.append('<div class="hub-row"><b lang="hi">हिंदी pages</b><div class="rel">%s</div></div>' % ''.join(
+        '<a href="/hi/%s/" hreflang="hi" lang="hi">%s to %s हिंदी में</a>' % (
+            s, s.split('-to-')[0].upper(), s.split('-to-')[1].upper())
+        for s in sorted(PAIR_CONTENT_HI)))
 # Upload-error fix pages (SEO blueprint Batch C, 6 Dec 2026): the two
 # dedicated fix pages plus the exact-size pages people land on from the
 # same errors, linked from the foot of the formats hub.
@@ -1389,6 +1488,30 @@ for gd in CONTENT['GUIDES']:
         else:
             article.append('<div class="try"><span class="t">Every date, the fees, the form kit and the official apply link for this exam — see the Exam Form Centre: %s (%s)</span><a class="btn primary" href="/%s">Exam Form Centre</a></div>'
                            % (esc(_xname), esc(_xe['advt']), exam_path(_xe, 'en')))
+    # Related guides + language twin as real links (crawling audit
+    # 21 Dec 2026: 12 guides were linked from their hub alone). Same
+    # category first, then ring neighbours in the same-language list, so
+    # every guide is guaranteed peer inbound links as the list grows.
+    _same_lang = [g for g in CONTENT['GUIDES']
+                  if (g.get('lang') == 'hi') == hindi]
+    _gi = next(i for i, g in enumerate(_same_lang) if g['slug'] == gd['slug'])
+    _rel_guides, _seen_g = [], {gd['slug']}
+    for _cand in ([g for g in _same_lang if g.get('cat') == gd.get('cat')]
+                  + [_same_lang[(_gi + k) % len(_same_lang)] for k in (1, 2, 3)]):
+        if _cand['slug'] not in _seen_g and len(_rel_guides) < 4:
+            _seen_g.add(_cand['slug'])
+            _rel_guides.append(_cand)
+    if _rel_guides:
+        article.append('<h2>%s</h2><div class="rel">%s</div>' % (
+            'और गाइड पढ़ें' if hindi else 'More guides',
+            ''.join('<a href="/%s">%s</a>' % (guide_path(g), esc(g['title']))
+                    for g in _rel_guides)))
+    _twin = GUIDE_PAIR.get(gd['slug'])
+    if _twin:
+        article.append('<p class="seo-more"><a href="/%s" hreflang="%s" lang="%s">%s</a></p>' % (
+            guide_path(_twin), 'en' if hindi else 'hi',
+            'en' if hindi else 'hi',
+            'Read in English' if hindi else 'हिंदी में पढ़ें'))
     guides_crumb = ('हिन्दी गाइड', '/hi/guides/') if hindi else ('Guides', '/guides/')
     _, gcrumb_ld = crumbs([('Home', '/'), guides_crumb, (gd['title'], None)])
     jsonld = [gcrumb_ld, {'@context': 'https://schema.org', '@type': 'Article', 'headline': gd['title'], 'description': gd['teaser'],
@@ -1580,6 +1703,20 @@ def _corr_value(e, lang):
     return ('%s \u0924\u0915' % dstr(d['correction_end'], 'hi')) if lang == 'hi' else ('till %s' % dstr(d['correction_end']))
 
 
+def _dedupe_words(text):
+    """Drop repeated words, first occurrence wins. The hub filter checks
+    each query word as a substring (js/app.js), so a word kept once matches
+    exactly as before — but data-search was 31-38% of the exam/mock hub
+    HTML (157 KB / 267 KB, speed audit 21 Dec 2026), much of it the same
+    name/board words repeated across name + slug + tagline."""
+    seen, out = set(), []
+    for w in text.split():
+        if w not in seen:
+            seen.add(w)
+            out.append(w)
+    return ' '.join(out)
+
+
 def _search_text(e):
     """Lowercase searchable text for the hub live filter (js/app.js reads it
     from each card's data-search): both names, advt, board, slug words, both
@@ -1587,7 +1724,7 @@ def _search_text(e):
     name or an advt number all find the right card."""
     parts = [e['en']['name'], e['hi']['name'], e['advt'], e['board_en'], e['board_hi'],
              e['slug'].replace('-', ' '), e['en']['tagline'], e['hi']['tagline'], e['portal']]
-    return esc(' '.join(parts).lower())
+    return esc(_dedupe_words(' '.join(parts).lower()))
 
 
 def exam_card(e, lang, mini=False):
@@ -2241,11 +2378,19 @@ def exam_detail(e, lang):
     _share_text = '%s%s — %s\n%s/%s' % (
         c['name'], (' (%s posts)' % _posts_txt) if _posts_txt else '',
         _share_bit, DOMAIN, path)
+    # Language twin as a real <a> link, not only the hreflang <link> tag
+    # (crawling audit 21 Dec 2026: Hindi exam pages sat at crawl depth 4-5
+    # because nothing linked to them except the Hindi hub, itself reached
+    # only through the JS language picker).
     body.append('<p class="share-row"><a class="btn wa-share" href="https://wa.me/?text=%s" '
-                'target="_blank" rel="noopener">💬 %s</a></p>' % (
+                'target="_blank" rel="noopener">💬 %s</a> '
+                '<a class="btn" href="/%s" hreflang="%s" lang="%s">%s</a></p>' % (
                     _urlquote(_share_text),
                     'WhatsApp par share karo — doston ko bhejo' if hi else
-                    'Share on WhatsApp — send it to your friends'))
+                    'Share on WhatsApp — send it to your friends',
+                    exam_path(e, 'en' if hi else 'hi'),
+                    'en' if hi else 'hi', 'en' if hi else 'hi',
+                    'Read in English' if hi else 'हिंदी में पढ़ो'))
     if e.get('admit_page') and _admit:
         # Admit-card pages lead with the download block (blueprint 7.1):
         # status badge + official CTA, the exam-hall utility strip and,
@@ -2506,13 +2651,34 @@ def exam_detail(e, lang):
         body.append('<div class="exam-note">%s <a href="/%s"><b>%s</b></a></div>' % (
             'फोटो और हस्ताक्षर के नियम पूरी detail में चाहिए? हमारी गाइड पढ़ो:' if hi else
             'Want the photo and signature rules in full detail? Read the guide:', gpath, esc(GUIDE_BY_SLUG[gsl]['title'])))
-    _others = [x for x in OPEN_EXAMS if x['slug'] != e['slug']]
-    _my_end = datetime.date.fromisoformat(d['apply_end'])
-    _others.sort(key=lambda x: abs((datetime.date.fromisoformat(x['dates']['apply_end']) - _my_end).days))
-    _rel = sorted(_others[:3], key=lambda x: x['dates']['apply_end'])
+    _rel = NEAREST_OPEN[e['slug']]
     body.append('<h2>%s</h2><div class="exam-grid">%s</div>' % (
         'बाकी Exams भी देखो' if hi else 'More exams — also open now',
         ''.join(exam_card(x, lang, mini=True) for x in _rel)))
+    # Compact related list (same board / qualification / deadline, ring-
+    # guaranteed — see RELATED_EXAMS): the crawl path that keeps every
+    # exam, however small, linked from several peer pages, not the hub
+    # alone. Link text carries posts + last date so it reads as a real
+    # recommendation, not a link farm.
+    _related = RELATED_EXAMS.get(e['slug'], [])
+    if _related:
+        def _rel_label(x):
+            bits = [re.sub(r'\s*[\u2014-]\s*[\d,]+ [Pp]osts$', '', x[lang]['name'])]
+            if x.get('posts'):
+                bits.append(('%s पद' if hi else '%s posts')
+                            % '{:,}'.format(x['posts']))
+            if exam_stage(x) == 'open':
+                bits.append(('अंतिम तिथि %s' if hi else 'last date %s')
+                            % dstr(x['dates']['apply_end'], lang))
+            else:
+                bits.append('Result')
+            return ' · '.join(bits)
+        body.append('<h2>%s</h2><div class="rel">%s</div>' % (
+            'इसी board और मिलती-जुलती परीक्षाएँ' if hi
+            else 'Same board & similar exams',
+            ''.join('<a href="/%s">%s</a>' % (exam_path(x, lang),
+                                              esc(_rel_label(x)))
+                    for x in _related)))
     faqs = exam_faqs(e, lang)
     body.append('<h2>%s</h2><dl class="faq-list">%s</dl>' % ('आम सवाल' if hi else 'Questions',
                 ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in faqs)))
@@ -2676,8 +2842,13 @@ for _lang in ('en', 'hi'):
            '<p class="exam-disc">%s</p>' % (
                'सभी जानकारी आधिकारिक अधिसूचनाओं से ली गई है। फॉर्म अंत में सिर्फ आधिकारिक portal पर ही submit होते हैं — Convert Files एक फ्री मदद platform है, कोई सरकारी website नहीं।' if _hi else
                'All information is taken from the official notifications. Forms are finally submitted only on the official portals — Convert Files is a free help platform, not a government website.'),
-           '<p class="seo-more"><a href="/%s">%s</a> \u00b7 <a href="/tools/">%s</a></p>' % (
-               'hi/guides/' if _hi else 'guides/', 'फोटो-हस्ताक्षर गाइड' if _hi else 'Photo & signature guides', 'सभी टूल' if _hi else 'All tools'),
+           '<p class="seo-more"><a href="/%s">%s</a> \u00b7 <a href="/tools/">%s</a> \u00b7 '
+           '<a href="/stories/">Web Stories</a> \u00b7 '
+           '<a href="/%sexam-forms/" hreflang="%s" lang="%s">%s</a></p>' % (
+               'hi/guides/' if _hi else 'guides/', 'फोटो-हस्ताक्षर गाइड' if _hi else 'Photo & signature guides',
+               'सभी टूल' if _hi else 'All tools',
+               '' if _hi else 'hi/', 'en' if _hi else 'hi', 'en' if _hi else 'hi',
+               'Exam forms in English' if _hi else 'हिंदी में परीक्षा फॉर्म'),
            '</section>']
     _hl = ('<link rel="alternate" hreflang="en" href="%s/exam-forms/">'
            '<link rel="alternate" hreflang="hi" href="%s/hi/exam-forms/">'
@@ -2765,10 +2936,14 @@ for _kind in ('result', 'admit'):
                '<p class="exam-disc">%s</p>' % (
                    'सभी link आधिकारिक board website के हैं। Convert Files एक फ्री मदद platform है, कोई सरकारी website नहीं — result और admit card हमेशा आधिकारिक page पर ही खुलते हैं।' if _hi else
                    'Every link points to the official board website. Convert Files is a free help platform, not a government website — results and admit cards always open on the official page itself.'),
-               '<p class="seo-more"><a href="/%sexam-forms/">%s</a> \u00b7 <a href="/%s">%s</a></p>' % (
+               '<p class="seo-more"><a href="/%sexam-forms/">%s</a> \u00b7 <a href="/%s">%s</a> \u00b7 '
+               '<a href="/%s%s" hreflang="%s" lang="%s">%s</a></p>' % (
                    _base, 'सभी परीक्षा फॉर्म' if _hi else 'All exam forms',
                    _base + ('admit-cards/' if _is_res else 'exam-results/'),
-                   'Admit Card' if _is_res else 'Exam Results'),
+                   'Admit Card' if _is_res else 'Exam Results',
+                   '' if _hi else 'hi/', 'exam-results/' if _is_res else 'admit-cards/',
+                   'en' if _hi else 'hi', 'en' if _hi else 'hi',
+                   'In English' if _hi else 'हिंदी में देखें'),
                '</section>']
         _ll = ('<link rel="alternate" hreflang="en" href="%s/%s">'
                '<link rel="alternate" hreflang="hi" href="%s/hi/%s">'
@@ -2871,7 +3046,7 @@ for t in TOOLPAGES.all_pages():
     page = page.replace(HERO_P, '<p>%s</p>' % esc(tool_hero_answer(t)))
     page = page.replace('<div class="section">', '<div class="section" hidden>', 1)          # the format chooser is the converter's, not ours
     page = page.replace('</body>', TOOL_JS + '\n</body>')
-    write(path + 'index.html', strip_home(page))
+    write(path + 'index.html', lazy_content(strip_home(page)))
 
 # ---- /tools/ hub
 th = ['<section class="seo hub tools-hub">']
@@ -2902,7 +3077,7 @@ th_page = replace_block(BASE, 'page:meta', page_meta(
 th_page = replace_block(th_page, 'page:body', '\n'.join(th))
 th_page = th_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Free online tools</h1>')
 th_page = th_page.replace(HERO_P, '<p>%d tools that work on your device. Pick one below.</p>' % len(TOOLPAGES.TOOLS))
-write('tools/index.html', hide_converter(strip_home(th_page)))
+write('tools/index.html', lazy_content(hide_converter(strip_home(th_page))))
 
 # ---- /embed/: the converter alone, for other sites to put in an iframe
 emb = BASE
@@ -2950,7 +3125,7 @@ wd_page = replace_block(BASE, 'page:meta', page_meta('Free File Converter Widget
 wd_page = replace_block(wd_page, 'page:body', '\n'.join(wd))
 wd_page = wd_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Put a free file converter on your website</h1>')
 wd_page = wd_page.replace(HERO_P, '<p>One line of HTML. Free. Your visitors’ files stay in their browser.</p>')
-write('widget/index.html', hide_converter(strip_home(wd_page)))
+write('widget/index.html', lazy_content(hide_converter(strip_home(wd_page))))
 
 # ---- /age-calculator-for-govt-exams/: standalone Age & Eligibility
 # Calculator (Master Fix Plan 9.2 item 5). Per-exam age limits live only
@@ -3072,7 +3247,7 @@ ac_page = replace_block(ac_page, 'page:body', '\n'.join(ac))
 ac_page = ac_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Age &amp; eligibility calculator for govt exams</h1>')
 ac_page = ac_page.replace(HERO_P, '<p>Your date of birth, the exam\u2019s age limit, your category \u2014 one instant answer, with relaxation counted.</p>')
 ac_page = ac_page.replace('</body>', AGECALC_JS + '\n</body>')
-write('age-calculator-for-govt-exams/index.html', hide_converter(strip_home(ac_page)))
+write('age-calculator-for-govt-exams/index.html', lazy_content(hide_converter(strip_home(ac_page))))
 
 # ---- PWA: manifest and service worker (the shell is precached with this build's version)
 manifest = {
@@ -3107,8 +3282,8 @@ open('sw.js', 'w').write(sw.replace('{{VER}}', VER).replace('{{SHELL}}', json.du
 def _mock_test_card(m, lang):
     hi = lang == 'hi'
     nq = len(load_json(m['data'][:-5]))
-    _srch = esc((m['title_en'] + ' ' + m['title_hi'] + ' ' + m['crumb_en'] + ' ' +
-                 m['slug'].replace('-', ' ')).lower())
+    _srch = esc(_dedupe_words((m['title_en'] + ' ' + m['title_hi'] + ' ' + m['crumb_en'] + ' ' +
+                               m['slug'].replace('-', ' ')).lower()))
     return ('<article class="ecard mt-testcard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
             '<span class="status-chip open">%s</span></div>'
             '<h3><a href="/mock-tests/%s/">%s</a></h3><p>%s</p>'
@@ -3250,8 +3425,11 @@ for _lang in ('en', 'hi'):
     _hb.append('<p class="exam-disc">%s</p>' % (
         'Note: PYQ tests में पिछले exams के असल papers हैं; जिन tests पर Model Paper लिखा है, उनमें official pattern पर हमारे बनाए हुए original questions हैं। सब सिर्फ़ practice के लिए हैं। हम यह दावा नहीं करते कि यही questions आने वाले exam में आएँगे। पिछले papers पर हक़ exam board का है।' if _hi else
         'Note: PYQ tests use real previous-year exam papers; tests marked Model Paper carry original questions made by us on the official pattern. All are here for practice only. We do not claim the same questions will appear in any coming exam. The previous-year papers belong to their exam boards.'))
-    _hb.append('<p class="seo-more"><a href="/%sexam-forms/">%s</a></p>' % (
-        _base, 'Exam Form Centre — सारे खुले हुए फॉर्म' if _hi else 'Exam Form Centre — every open form'))
+    _hb.append('<p class="seo-more"><a href="/%sexam-forms/">%s</a> \u00b7 '
+               '<a href="/%smock-tests/" hreflang="%s" lang="%s">%s</a></p>' % (
+        _base, 'Exam Form Centre — सारे खुले हुए फॉर्म' if _hi else 'Exam Form Centre — every open form',
+        '' if _hi else 'hi/', 'en' if _hi else 'hi', 'en' if _hi else 'hi',
+        'Mock Tests in English' if _hi else 'हिंदी में Mock Tests'))
     _hb.append('</section>')
     _faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
                'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _faq_items]}
@@ -3477,7 +3655,8 @@ if STORY_MAP:
         _scards.append('<article class="ecard"><div class="ecard-head"><span class="advt-chip">%s</span>'
                        '<span class="status-chip open">WEB STORY</span></div>'
                        '<a href="/stories/%s/"><img src="/assets/stories/%s/p1.jpg" alt="%s" '
-                       'style="width:100%%;border-radius:12px" loading="lazy"></a>'
+                       'width="1080" height="1920" decoding="async" '
+                       'style="width:100%%;height:auto;border-radius:12px" loading="lazy"></a>'
                        '<h3><a href="/stories/%s/">%s</a></h3>'
                        '<div class="ecard-grid"><div class="ecell"><span>Total posts</span><b>%s</b></div>'
                        '<div class="ecell"><span>Last date</span><b>%s</b></div></div>'
@@ -3539,40 +3718,73 @@ open('admin/index.html', 'w').write(adm)
 # --------------------------------------------------- sitemap, robots, ads, CNAME
 today = datetime.date.today().isoformat()
 
-
-def _src_lastmod(path):
-    """Sitemap lastmod from the mtime of the source file(s) behind a
-    generated page, so a rebuild does not claim every URL changed today.
-    Falls back to the build date only when no source file maps."""
-    if path == 'index.html':
-        cands = ['index.html']
-    elif '/' not in path and path.endswith('.html'):
-        cands = ['pages/' + path, 'pages/_shell.html']
-    elif path.startswith(('exam-forms/', 'hi/exam-forms/', 'exam-results/', 'hi/exam-results/',
-                           'admit-cards/', 'hi/admit-cards/')):
-        cands = ['content/exams.json', 'content/notices.json']
-    elif path.startswith(('guides/', 'hi/guides/')):
-        cands = ['content/guides.json']
-    elif path.startswith(('mock-tests/', 'hi/mock-tests/')):
-        cands = ['content/mocktests.json']
-    elif path.startswith('stories/'):
-        cands = ['content/stories.json', 'content/exams.json']
-    elif path.startswith('formats/'):
-        cands = ['content/pairs.json']
-    else:
-        cands = ['content/pairs.json', 'seo/toolpages.py']
-    mts = [os.path.getmtime(c) for c in cands if os.path.exists(c)]
-    return datetime.date.fromtimestamp(max(mts)).isoformat() if mts else today
+# lastmod is per page and content-based (seo/lastmod.py): a page keeps its
+# old date until its meaningful content actually changes, so the daily
+# exams.json edit no longer claims ~880 URLs changed today and a genuinely
+# new/changed page stands out for recrawl. The manifest is committed with
+# the build. Hindi/English twins also get xhtml:link hreflang alternates
+# in the sitemap itself (mirrored /hi/ paths), a second discovery path
+# for the Hindi pages besides the in-page hreflang tags.
+_pages = []
+for _p in GENERATED:
+    if _p.endswith('.html') and _p != '404.html' and _p not in _pages:
+        _pages.append(_p)
+_dupes = [p for p in set(GENERATED) if GENERATED.count(p) > 1]
+if _dupes:
+    print('WARNING: pages generated more than once (sitemap deduped): %s'
+          % ', '.join(sorted(_dupes)))
+_page_set = set(_pages)
+_manifest = LASTMOD.load_manifest()
+_new_manifest = {}
 
 
-sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for p in GENERATED:
-    if p == '404.html':
-        continue
-    u = DOMAIN + '/' if p == 'index.html' else DOMAIN + '/' + p.replace('index.html', '')
-    sitemap.append('  <url><loc>%s</loc><lastmod>%s</lastmod></url>' % (esc(u), _src_lastmod(p)))
+def _url_of(p):
+    return DOMAIN + '/' if p == 'index.html' else DOMAIN + '/' + p.replace('index.html', '')
+
+
+sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+for p in _pages:
+    _h = LASTMOD.page_hash(open(p).read())
+    _old = _manifest.get(p)
+    _date = _old[1] if _old and _old[0] == _h else today
+    _new_manifest[p] = [_h, _date]
+    _alts = ''
+    _en = p[3:] if p.startswith('hi/') else p
+    if _en != 'index.html' and _en in _page_set and ('hi/' + _en) in _page_set:
+        _alts = ''.join(
+            '<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (hl, esc(_url_of(q)))
+            for hl, q in (('en', _en), ('hi', 'hi/' + _en), ('x-default', _en)))
+    sitemap.append('  <url><loc>%s</loc><lastmod>%s</lastmod>%s</url>'
+                   % (esc(_url_of(p)), _date, _alts))
 sitemap.append('</urlset>')
 write('sitemap.xml', '\n'.join(sitemap) + '\n')
+LASTMOD.save_manifest(_new_manifest)
+
+# Stale-file guard: build.py writes in place and never deletes, so a page
+# removed from the data would keep being deployed (out of the sitemap but
+# still crawlable). Warn loudly instead of silently shipping it; deleting
+# is a human decision. Known non-generated pages are allowlisted: admin,
+# embed, the pages/ sources, and noindex redirect stubs.
+_stale = []
+for _dp, _dn, _fn in os.walk('.'):
+    _dn[:] = [d for d in _dn if d not in ('.git', 'node_modules', '__pycache__')]
+    for _f in _fn:
+        if not _f.endswith('.html'):
+            continue
+        _rel = os.path.join(_dp, _f)[2:]
+        if (_rel in _page_set or _rel == '404.html'
+                or _rel.startswith(('admin/', 'embed/', 'pages/'))):
+            continue
+        with open(_rel, errors='ignore') as _fh:
+            if 'noindex' in _fh.read(4096):
+                continue
+        _stale.append(_rel)
+if _stale:
+    print('WARNING: %d html files on disk are not generated by this build '
+          '(stale pages still deployed?): %s'
+          % (len(_stale), ', '.join(sorted(_stale)[:10])))
 # Everything is open, and the assistants are named explicitly rather than left
 # to the wildcard: being quotable in an AI answer is how a tool site gets found
 # now, and a crawler that cannot read the page cannot cite it. /admin/ and

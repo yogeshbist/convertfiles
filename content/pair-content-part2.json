@@ -1,0 +1,1211 @@
+{
+ "json-to-csv": {
+  "intro": [
+   "JSON stores data as nested keys and values, which makes it ideal for apps, APIs and configuration files, but awkward to read when you simply want to scan rows and compare numbers. CSV takes the opposite approach: plain rows and columns that open neatly in a spreadsheet, sort in seconds and import cleanly into reporting tools. Converting JSON to CSV turns a developer-friendly structure into something a manager, accountant or analyst can actually work with.",
+   "This matters most when data arrives from a system rather than a person. An API export, a form submission dump or a product catalogue feed often lands as JSON, yet the next step is usually filtering, totalling or sharing it with someone who lives in spreadsheets. Flattening it into CSV removes the brackets and quotes and leaves a tidy table you can email, chart or upload elsewhere."
+  ],
+  "uses": [
+   "Turn an API response or app export into a spreadsheet you can sort, filter and total.",
+   "Share product, order or user records with a colleague who does not read raw JSON.",
+   "Prepare rows for import into accounting, CRM or reporting tools that expect CSV.",
+   "Quickly check thousands of records for missing fields, duplicates or odd values."
+  ],
+  "watch": "CSV is flat, so deeply nested JSON cannot keep its full structure. Nested objects are usually flattened into extra columns and arrays may be joined into a single cell, which means some detail can look cramped or ambiguous. Very large files can also produce hundreds of columns if records have inconsistent keys. After converting, scan the header row and a few sample rows to confirm nothing important was merged or dropped.",
+  "faqs": [
+   [
+    "What happens to nested objects and arrays in my JSON?",
+    "Nested objects are typically flattened, so address.city becomes its own column. Arrays are often combined into one cell or spread across columns. CSV has no way to preserve deep hierarchy, so check the output carefully."
+   ],
+   [
+    "Why do some columns appear mostly empty?",
+    "That usually happens when records do not all share the same keys. The converter creates a column for every key it finds, so a field present in only a few records leaves blanks elsewhere. Those blanks are honest gaps in the source data, not lost values."
+   ],
+   [
+    "Will numbers and dates stay usable in a spreadsheet?",
+    "Numbers normally remain numbers and can be summed or charted straight away. Dates stay as text in the JSON's format, so reformat that column before sorting by date. Treat ID columns as text so leading zeros survive."
+   ],
+   [
+    "Can I convert the CSV back to JSON later?",
+    "Yes, but the round trip is not perfect. Flattened columns and joined arrays will not automatically rebuild the original nesting. Keep the original JSON file if you may need its exact structure again."
+   ]
+  ],
+  "tools": [
+   [
+    "csv-to-json",
+    "CSV to JSON"
+   ],
+   [
+    "json-to-xlsx",
+    "JSON to XLSX"
+   ],
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ]
+  ]
+ },
+ "csv-to-json": {
+  "intro": [
+   "CSV is the format people edit: simple rows and columns that anyone can open, correct and save from a spreadsheet. JSON is the format software consumes: structured key-value pairs that websites, mobile apps and APIs can parse without guessing where one field ends and the next begins. Converting CSV to JSON bridges that gap, turning a human-maintained table into data a program can use directly.",
+   "This conversion is a routine step whenever information is collected offline and published online. A price list maintained in a spreadsheet, a directory of branches, or survey results cleaned up by hand all need to become JSON before a website or app can display them. Doing it by hand invites missing commas and broken quotes, while a converter produces consistent, valid structure from every row."
+  ],
+  "uses": [
+   "Feed a spreadsheet-maintained price list or catalogue into a website or app.",
+   "Turn survey or form exports into structured data for analysis scripts.",
+   "Prepare test data or seed records for a development project.",
+   "Share tabular data with a developer in the format their code expects."
+  ],
+  "watch": "CSV carries no type information, so the converter must guess whether a cell is a number, a boolean or plain text. Values like 00123, phone numbers and long ID codes can lose leading zeros or be treated as numbers if you are not careful. Column headings become JSON keys exactly as written, so spaces, duplicates or stray characters in the header row will follow you into the output. Clean the header row first.",
+  "faqs": [
+   [
+    "What do the column headings become in the JSON?",
+    "Each heading becomes a key, and every row becomes one object using those keys. Clear, short headings without spaces make the resulting JSON far easier to use in code. Duplicate headings are a problem because later values can overwrite earlier ones."
+   ],
+   [
+    "Why did my phone numbers or codes change format?",
+    "Cells that look like numbers may be converted into JSON numbers, which strips leading zeros and plus signs. If a column holds codes, phone numbers or PINs, keep the original CSV safe and check those fields in the output before using it."
+   ],
+   [
+    "How are empty cells handled?",
+    "An empty cell usually becomes an empty string or a null value, depending on the conversion. That distinction matters if your code checks for missing data. Scan a record with blanks to see which form was produced."
+   ],
+   [
+    "What if my CSV uses semicolons instead of commas?",
+    "Many spreadsheet exports in some regions use semicolons as the separator, especially when commas appear inside numbers. If the output collapses into one wide field, the separator was misread and the file needs to be re-exported with commas or converted with the correct delimiter."
+   ]
+  ],
+  "tools": [
+   [
+    "json-to-csv",
+    "JSON to CSV"
+   ],
+   [
+    "xlsx-to-json",
+    "XLSX to JSON"
+   ],
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ]
+  ]
+ },
+ "md-to-pdf": {
+  "intro": [
+   "Markdown is a lightweight way to write structured documents in plain text: a hash for a heading, asterisks for emphasis, hyphens for lists. It is loved by developers and writers because the source stays readable and version-friendly, but it looks unfinished when sent to someone expecting a polished document. PDF is the opposite: a fixed, print-ready layout that looks the same on every device.",
+   "Converting Markdown to PDF is how notes, documentation and drafts become shareable. A README, a study note, a project report or a set of meeting minutes written in Markdown can be turned into a clean PDF for a teacher, client or manager who will never open a .md file. You keep writing in the simple format you like, and the reader gets a document that simply opens."
+  ],
+  "uses": [
+   "Send project documentation or a README as a tidy PDF to a client or reviewer.",
+   "Turn study notes and revision sheets into printable PDFs for offline reading.",
+   "Share meeting minutes or a proposal written in Markdown with non-technical readers.",
+   "Archive a finished draft in a fixed layout that will not shift between devices."
+  ],
+  "watch": "Markdown deliberately says little about exact layout, so the PDF renderer decides fonts, margins and page breaks. Long tables can overflow the page width, code blocks may wrap awkwardly, and images referenced by relative paths may not appear if they are not embedded. Check the PDF page by page, especially tables and code, before sending it as a final document.",
+  "faqs": [
+   [
+    "Will my headings, lists and links survive the conversion?",
+    "Headings, bold and italic text, lists, blockquotes and links are standard Markdown and carry over reliably. Links usually remain clickable in the PDF. More exotic extensions, such as footnotes or custom callouts, depend on the renderer and may appear as plain text."
+   ],
+   [
+    "What happens to code blocks and tables?",
+    "Code blocks are kept in a monospaced font, which preserves indentation for short snippets. Wide tables are the weak point: many columns can squeeze text or run past the margin. Splitting a very wide table into two narrower ones gives a much cleaner PDF."
+   ],
+   [
+    "Can I control fonts, margins or page size?",
+    "Plain Markdown has no place to specify those, so they come from the converter's defaults. If you need a specific look, such as a letterhead or exact margins, convert first and then check whether the default layout suits the purpose, or restyle the document in a word processor."
+   ],
+   [
+    "Why did an image disappear from the PDF?",
+    "Markdown usually references images by file path or web address rather than embedding them. If that path is not reachable during conversion, the image cannot be placed. Using a full web address for the image, or checking the PDF before sharing, avoids silent gaps."
+   ]
+  ],
+  "tools": [
+   [
+    "md-to-docx",
+    "Markdown to DOCX"
+   ],
+   [
+    "md-to-html",
+    "Markdown to HTML"
+   ],
+   [
+    "compress-pdf",
+    "Compress PDF"
+   ],
+   [
+    "merge-pdf",
+    "Merge PDF"
+   ]
+  ]
+ },
+ "html-to-pdf": {
+  "intro": [
+   "HTML is built for screens: it reflows to fit a phone, a tablet or a wide monitor, and it can include menus, buttons and scripts that only make sense in a browser. PDF is built for certainty: every page is fixed, printable and identical for every reader. Converting HTML to PDF freezes a web page or a generated report into a document you can file, print or send as an attachment.",
+   "People reach for this conversion when the content already exists as a web page but the audience needs a document. Invoices generated by a billing system, certificates, saved articles, order confirmations and internal dashboards all start life as HTML. A PDF version can be archived for records, attached to an email, or printed without the browser adding its own headers and cut-off edges."
+  ],
+  "uses": [
+   "Save an online invoice, receipt or booking confirmation as a printable PDF record.",
+   "Turn a generated report or certificate page into a document you can email.",
+   "Archive a web article or help page for offline reading without browser clutter.",
+   "Print a dashboard or form summary with fixed pages instead of a scrolling screen."
+  ],
+  "watch": "Web pages are designed to scroll, not to paginate, so long pages can break across PDF pages in awkward places, splitting tables or images in half. Background colours and images may be dropped to save ink, and content loaded by scripts or hidden behind a login will not appear at all. Always review the page breaks and check that totals, signatures and footers landed where they should.",
+  "faqs": [
+   [
+    "Will links in the page still work in the PDF?",
+    "Ordinary links usually remain clickable in the converted PDF, which is handy for references and source pages. Buttons that rely on scripts, such as expandable sections, do not function; only their visible text is captured."
+   ],
+   [
+    "Why does the PDF look different from the page on screen?",
+    "Print layouts often use different styles from screen layouts, hiding navigation and sidebars and switching to narrower, ink-friendly formatting. That is normally an improvement for a document, but colours, fonts and spacing may not match what you saw in the browser."
+   ],
+   [
+    "What happens to a very long page or wide table?",
+    "Long content flows onto additional PDF pages, sometimes splitting a table row or image across the break. Wide tables may shrink to fit or overflow the margin. Checking those pages before sharing prevents an unreadable attachment."
+   ],
+   [
+    "Can I convert a page that needs a login?",
+    "Only content that is present in the HTML you provide can be converted. Pages behind a login, or sections loaded after clicking, will be missing unless the saved HTML already contains them. Saving the fully loaded page first gives the most complete result."
+   ]
+  ],
+  "tools": [
+   [
+    "html-to-docx",
+    "HTML to DOCX"
+   ],
+   [
+    "compress-pdf",
+    "Compress PDF"
+   ],
+   [
+    "merge-pdf",
+    "Merge PDF"
+   ],
+   [
+    "pdf-to-html",
+    "PDF to HTML"
+   ]
+  ]
+ },
+ "epub-to-pdf": {
+  "intro": [
+   "EPUB is the format of ebooks: text that reflows to fit the screen, font size and reading app, which is wonderful on an e-reader and frustrating anywhere else. PDF fixes every page in place, so it opens identically on a phone, a laptop or a printer, and it is accepted almost everywhere documents are shared. Converting an EPUB to PDF trades flexible reading for universal compatibility.",
+   "The need usually appears when a book has to leave the e-reader. A student may need to print chapters for annotation, a teacher may share a reading with a class that has no ebook app, or an office may archive a manual in the same format as every other document. A PDF version can be attached, printed, highlighted and stored without asking the reader to install anything."
+  ],
+  "uses": [
+   "Print selected chapters of an ebook for annotation, revision or classroom use.",
+   "Share a book or manual with readers who have no ebook app installed.",
+   "Archive an EPUB publication alongside other PDF documents for records.",
+   "Read on a device or app that supports PDF but not EPUB."
+  ],
+  "watch": "Reflowable text has to be laid out into fixed pages, so page numbers in the PDF will not match any printed edition, and the table of contents may point to different places. Images, tables and footnotes can shift or break across pages, and a long book can produce a surprisingly large PDF. If the EPUB is protected by DRM, it cannot be converted at all; only DRM-free files you own will work.",
+  "faqs": [
+   [
+    "Will the chapters and table of contents be preserved?",
+    "Chapter headings and the reading order are normally preserved, and many converters rebuild a contents list from the EPUB structure. Exact page references will differ because the PDF pagination is newly created. Internal links may or may not remain clickable."
+   ],
+   [
+    "Why is the PDF much larger than the EPUB?",
+    "An EPUB stores text and images compactly and lays them out on the fly. A PDF stores every finished page, often with embedded fonts, so the file grows. Compressing the PDF afterwards can reduce the size if you need to email it."
+   ],
+   [
+    "Can I convert a purchased ebook with DRM?",
+    "No. DRM-protected ebooks are encrypted for specific apps and accounts, and conversion tools cannot and should not remove that protection. This converter is for DRM-free EPUB files, such as your own publications or openly licensed books."
+   ],
+   [
+    "Will the text stay selectable and searchable?",
+    "Yes, when the EPUB contains real text, the PDF keeps that text rather than pictures of pages, so searching and copying still work. Scanned-image ebooks are the exception; their pages remain images unless OCR is applied."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-epub",
+    "PDF to EPUB"
+   ],
+   [
+    "compress-pdf",
+    "Compress PDF"
+   ],
+   [
+    "split-pdf",
+    "Split PDF"
+   ],
+   [
+    "epub-to-txt",
+    "EPUB to TXT"
+   ]
+  ]
+ },
+ "pdf-to-txt": {
+  "intro": [
+   "A PDF preserves exactly how a document looks: fonts, columns, headers and page breaks all stay put. That precision is a nuisance when you only want the words. Plain text strips everything back to characters, which makes it tiny, searchable and easy to paste into any other program. Converting PDF to TXT extracts the reading matter and leaves the layout behind.",
+   "This is the right move when content matters more than appearance. Researchers pull text from papers to quote or analyse, students extract notes to revise or feed into flashcards, and offices move wording from an old PDF into a new system without retyping it. A text file also works with screen readers, translation tools and scripts that cannot make sense of a formatted page."
+  ],
+  "uses": [
+   "Extract wording from a report or paper to quote, summarise or analyse.",
+   "Move text from an old PDF into a new document without retyping it.",
+   "Prepare content for translation, text-to-speech or flashcard apps.",
+   "Search or process a long document with scripts and text tools."
+  ],
+  "watch": "Layout does not survive: columns may interleave, tables collapse into lines of values, and headers, footers and page numbers can appear in the middle of sentences. Scanned PDFs contain pictures of pages rather than text, so extraction returns little or nothing until OCR is run. Expect to tidy line breaks and hyphenated words before reusing the text anywhere formal.",
+  "faqs": [
+   [
+    "Why is the extracted text empty or garbled?",
+    "The PDF is probably a scan, meaning each page is an image with no embedded text to extract. Garbled characters can also come from unusual embedded fonts. Running the PDF through OCR first creates a text layer that extraction can then read."
+   ],
+   [
+    "What happens to tables and multi-column pages?",
+    "Tables lose their grid and become rows of separated values, which can be hard to interpret without the original beside you. Multi-column layouts may read across the page instead of down each column. For data-heavy pages, a spreadsheet conversion preserves structure better."
+   ],
+   [
+    "Will headings and bullet points be recognisable?",
+    "The words remain, but styling does not: a heading becomes a plain line and bullets become simple characters or disappear. You can still follow the structure from wording and spacing, but expect to reapply formatting if you rebuild a document from the text."
+   ],
+   [
+    "Does the text file keep Hindi or other non-English scripts?",
+    "Yes, provided the PDF contains a proper text layer in that script; the output is saved as Unicode text. Scanned pages in any language still need OCR with the right language selected before extraction will produce readable results."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-ocr",
+    "PDF OCR"
+   ],
+   [
+    "pdf-to-docx",
+    "PDF to DOCX"
+   ],
+   [
+    "image-to-text",
+    "Image to Text"
+   ],
+   [
+    "docx-to-txt",
+    "DOCX to TXT"
+   ]
+  ]
+ },
+ "docx-to-txt": {
+  "intro": [
+   "A DOCX document carries fonts, styles, images, tables and tracked formatting, all of which help it look professional and all of which get in the way when only the words matter. Plain text keeps nothing but the characters themselves. Converting DOCX to TXT gives you the pure content: small, universal and ready to paste anywhere without dragging styles along.",
+   "Writers and offices do this more often than they admit. Text pulled from a formatted document pastes cleanly into a website form, an email or a content system that would otherwise inherit strange fonts and spacing. It is also the safest way to hand content to a translator, a developer or an AI tool, and to archive the wording of a document in a form that will open on any device for decades."
+  ],
+  "uses": [
+   "Paste document text into a web form or CMS without stray fonts and spacing.",
+   "Hand clean copy to a translator, developer or content team.",
+   "Feed the wording into analysis, summarising or text-to-speech tools.",
+   "Archive the content of an old document in a format anything can open."
+  ],
+  "watch": "Everything visual is discarded: bold, headings, tables, images, footnotes and page layout all flatten into lines of text. Tables become rows of separated values that may need labels to make sense, and text inside text boxes or headers can appear out of order or not at all. If the document's meaning depends on its formatting, keep the DOCX as the master copy.",
+  "faqs": [
+   [
+    "What happens to tables, images and footnotes?",
+    "Images are removed entirely and tables flatten into lines of values, usually separated by tabs or spaces. Footnotes may be dropped or gathered at the end depending on the document structure. Check any section where a table carried important meaning."
+   ],
+   [
+    "Will Hindi or other scripts survive in plain text?",
+    "Yes. The text file is saved in Unicode, so Devanagari and other scripts are preserved as characters. You just need an editor that displays the script, which nearly all modern ones do."
+   ],
+   [
+    "Why do line breaks look different from the original?",
+    "Word processors wrap text to fit the page, while plain text breaks lines only at paragraph ends. The result can look like very long lines in some editors until word wrap is switched on. The wording itself is unchanged."
+   ],
+   [
+    "Is TXT better than PDF for sharing a finished document?",
+    "No. TXT is for reusing content, not presenting it, because it carries no layout at all. For a finished document that must look the same everywhere, PDF is the right choice; for clean copy you intend to paste elsewhere, TXT wins."
+   ]
+  ],
+  "tools": [
+   [
+    "docx-to-pdf",
+    "DOCX to PDF"
+   ],
+   [
+    "pdf-to-txt",
+    "PDF to TXT"
+   ],
+   [
+    "txt-to-pdf",
+    "TXT to PDF"
+   ],
+   [
+    "image-to-text",
+    "Image to Text"
+   ]
+  ]
+ },
+ "svg-to-png": {
+  "intro": [
+   "SVG is a vector format: the image is stored as shapes and paths, so it stays perfectly sharp at any size and weighs very little. That makes it ideal for logos and icons on websites, but many everyday places still refuse it. Social platforms, presentation tools, document editors and older apps often expect a raster image instead. PNG is that universal raster format, with crisp edges and support for transparent backgrounds.",
+   "Converting SVG to PNG is how a scalable logo becomes a usable picture. You might need a profile image, a slide graphic, a sticker for a chat app, or an icon for a document, all at a specific pixel size. Rasterising at the right dimensions keeps the design exactly as drawn while producing a file that opens everywhere without argument."
+  ],
+  "uses": [
+   "Turn a website logo into a PNG for presentations, documents or social profiles.",
+   "Export an icon at an exact pixel size for an app, form or listing.",
+   "Share a vector illustration with someone whose tools cannot open SVG.",
+   "Create a transparent-background graphic for overlays and thumbnails."
+  ],
+  "watch": "Once rasterised, the image has fixed pixels and will blur if stretched beyond the size you exported, so choose dimensions at least as large as the biggest place it will appear. Fonts used inside the SVG may be substituted if they are not embedded, subtly changing lettering. Very fine lines can also look faint at small sizes, so preview the PNG at its real display size.",
+  "faqs": [
+   [
+    "What size should I export the PNG at?",
+    "Export at the largest size you will actually use, or two to three times that for sharpness on high-density screens. A logo shown at 400 pixels wide looks crisp exported at 800 or 1200 pixels. Exporting far larger than needed only inflates the file."
+   ],
+   [
+    "Will the transparent background be kept?",
+    "Yes, PNG supports transparency and the SVG's empty areas stay transparent, which is exactly what you want for logos and overlays. If you need a solid background for a form or profile picture, place the PNG on a coloured background afterwards."
+   ],
+   [
+    "Why does the text in my SVG look different in the PNG?",
+    "The SVG may reference a font that is not available during conversion, so a substitute font is used. Converting text to outlines in your design tool before exporting locks the lettering in place and prevents this surprise."
+   ],
+   [
+    "Can I convert the PNG back to SVG later?",
+    "Not cleanly. Tracing a PNG back into vectors is approximate and loses the original paths and precision. Always keep the source SVG; it is the master file you can re-export at any size."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-jpg",
+    "SVG to JPG"
+   ],
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ],
+   [
+    "resize-image",
+    "Resize Image"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ]
+  ]
+ },
+ "png-to-ico": {
+  "intro": [
+   "PNG is the everyday image format for logos and graphics, but browsers and operating systems ask for something specific when they need an icon: ICO. An ICO file is a container that can hold the same icon at several sizes, so a browser tab, a bookmark bar and a desktop shortcut each pick the version that looks sharpest. Converting a PNG logo to ICO is the standard way to create a favicon.",
+   "The moment this matters is when a website or app needs its little identifying mark. A missing or blurry favicon makes a site look unfinished in tabs and search results, and Windows shortcuts without a proper icon fall back to a generic symbol. Starting from a clean, square PNG and converting it to ICO gives every surface a crisp version of your logo."
+  ],
+  "uses": [
+   "Create a favicon so your website shows its logo in browser tabs and bookmarks.",
+   "Make a desktop or folder icon for a Windows shortcut or application.",
+   "Package a logo at multiple sizes so it stays sharp from tab to taskbar.",
+   "Replace a generic placeholder icon with your own branding."
+  ],
+  "watch": "Icons are judged at tiny sizes, so a detailed logo with thin lines or small text turns to mush at 16 by 16 pixels. Start from a square PNG, ideally 256 by 256 or larger, with bold shapes and generous padding. Transparency is supported and usually desirable, but check the icon against both light and dark backgrounds so it does not vanish on one of them.",
+  "faqs": [
+   [
+    "What size PNG should I start with?",
+    "A square image of at least 256 by 256 pixels gives the converter enough detail to build every icon size cleanly. Smaller sources are scaled up and look soft. Simple, bold artwork survives the shrink to tab size far better than detailed illustration."
+   ],
+   [
+    "Which sizes does an ICO file contain?",
+    "A good ICO bundles several sizes, commonly 16, 32, 48 and 256 pixels, and the system picks the closest match for each place the icon appears. That bundling is the whole point of the format and why a single PNG cannot fully replace it."
+   ],
+   [
+    "Why does my favicon look blurry in the browser tab?",
+    "The source was probably too small or too detailed for a 16-pixel display, or the browser is still showing a cached older icon. Use a simpler mark, export from a large square PNG, and hard-refresh or rename the file to clear the cache."
+   ],
+   [
+    "Do I still need PNG icons for phones and social sharing?",
+    "Yes. ICO covers browsers and Windows, but phone home screens and social previews ask for PNG images at their own sizes. Keeping the original PNG lets you produce each of those from the same master artwork."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "resize-image",
+    "Resize Image"
+   ],
+   [
+    "crop-image",
+    "Crop Image"
+   ]
+  ]
+ },
+ "tiff-to-jpg": {
+  "intro": [
+   "TIFF is the heavyweight of image formats: it stores every pixel with little or no loss, which is why scanners, photographers and print workflows rely on it, and why a single file can run to tens of megabytes. JPG takes the opposite bargain, discarding detail the eye barely notices in exchange for a file a fraction of the size. Converting TIFF to JPG turns an archival master into something you can actually send.",
+   "The clash appears whenever a scanned document or a camera file meets an upload limit. Email attachments bounce, forms reject the file, and messaging apps refuse it outright. A JPG version keeps the image looking essentially the same on screen while shrinking it enough to attach, upload or share without drama, leaving the TIFF safely stored as the original."
+  ],
+  "uses": [
+   "Shrink a scanned document so it fits an email attachment or upload limit.",
+   "Share a high-resolution photo with family or clients in a format phones open easily.",
+   "Upload images to forms and portals that accept JPG but not TIFF.",
+   "Reduce storage and bandwidth for a large batch of scanned pages."
+  ],
+  "watch": "JPG compression is lossy, so fine text, line art and subtle gradients can develop fuzzy edges and banding, especially if you compress hard to hit a small size. Transparency and multiple pages, both possible in TIFF, are lost: only the first page or a flattened image survives. Keep the TIFF original for print or legal records and treat the JPG as the sharing copy.",
+  "faqs": [
+   [
+    "How much smaller will the JPG be?",
+    "Usually dramatically smaller, often a tenth of the TIFF size or less, depending on the image and quality setting. Photographs compress especially well. Scanned text pages shrink less because sharp edges need more data to stay clean."
+   ],
+   [
+    "What happens to a multi-page TIFF scan?",
+    "A JPG holds a single image, so a multi-page TIFF cannot be preserved as one file. Convert page by page, or turn the scan into a PDF if the pages must stay together as one document."
+   ],
+   [
+    "Will the JPG still be good enough to print?",
+    "At high quality settings, a JPG prints well at ordinary sizes, which is why photo labs accept them. For large-format printing or archival work, the TIFF remains the safer master because it has not discarded any detail."
+   ],
+   [
+    "Why does the converted image look washed out?",
+    "TIFF files sometimes use colour profiles or bit depths that JPG handles differently, which can shift tones. If colour accuracy matters, compare the result with the original and keep the TIFF for any colour-critical use."
+   ]
+  ],
+  "tools": [
+   [
+    "jpg-to-tiff",
+    "JPG to TIFF"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ],
+   [
+    "images-to-pdf",
+    "Images to PDF"
+   ],
+   [
+    "resize-image",
+    "Resize Image"
+   ]
+  ]
+ },
+ "webm-to-mp3": {
+  "intro": [
+   "WebM is a modern video format built for the web, common in screen recordings, browser captures and downloaded clips. It plays happily in browsers but stumbles elsewhere: many music players, car stereos and editing tools simply do not recognise it. MP3 is the universal audio format that everything plays. Converting WebM to MP3 extracts the sound and leaves the video behind.",
+   "Often the picture was never the point. A recorded lecture, an interview, a podcast captured as video, or a song clip saved from the web is really audio wearing a video container, taking up far more space than it needs. As an MP3 it fits on any phone, plays in the background, and can be trimmed, transcribed or shared like any other audio file."
+  ],
+  "uses": [
+   "Extract the audio from a recorded lecture or webinar for listening on the go.",
+   "Turn a screen-recorded interview into an MP3 for transcription or notes.",
+   "Save music or a podcast episode captured as WebM in a player-friendly format.",
+   "Shrink a bulky video file when only the sound matters."
+  ],
+  "watch": "The video track is discarded permanently, so keep the WebM if you might need the picture later. MP3 encoding is lossy; converting an already compressed source at a low bitrate can make voices sound watery, so a moderate bitrate is worth the slightly larger file. If the WebM contains no audio track at all, there is nothing to extract and the result will be silent or fail.",
+  "faqs": [
+   [
+    "Will the MP3 sound as good as the original?",
+    "It will sound very close for speech and everyday listening, because MP3 at a sensible bitrate preserves what ears notice most. It cannot add quality the WebM did not have, and repeated conversions between lossy formats gradually degrade the sound."
+   ],
+   [
+    "What if my WebM is a silent screen recording?",
+    "Then there is no audio to extract, and conversion cannot invent it. Check the file plays with sound first; if it is silent, you may need to record a voiceover separately and merge it with the video instead."
+   ],
+   [
+    "Can I trim the MP3 after converting?",
+    "Yes, and trimming after conversion is usually easier because MP3 editors and cutters are everywhere. Convert the full file first, then cut the exact section you want for a ringtone, clip or quote."
+   ],
+   [
+    "Why is the MP3 so much smaller than the WebM?",
+    "Video data dominates file size, often by a factor of ten or more over audio. Removing the picture track and encoding only sound is what makes the MP3 tiny by comparison, even at good quality."
+   ]
+  ],
+  "tools": [
+   [
+    "mp3-cutter",
+    "MP3 Cutter"
+   ],
+   [
+    "webm-to-mp4",
+    "WebM to MP4"
+   ],
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "ringtone-maker",
+    "Ringtone Maker"
+   ]
+  ]
+ },
+ "png-to-pdf": {
+  "intro": [
+   "PNG is perfect for screenshots, diagrams and graphics with sharp edges or transparent backgrounds, but a loose image is an awkward thing to submit, print or file. PDF wraps an image into a proper document page with fixed size and margins, accepted by offices, portals and printers everywhere. Converting PNG to PDF turns a picture into paperwork.",
+   "This comes up whenever evidence or artwork has to travel as a document. A screenshot of a payment, a scanned signature, a chart for a report, or a design proof all become easier to handle as PDF: it prints predictably, attaches neatly to email, and can be merged with other pages into one file. The image itself stays exactly as sharp as it was."
+  ],
+  "uses": [
+   "Submit a screenshot or scanned image to a portal that only accepts PDF.",
+   "Send a chart, diagram or design proof as a printable document page.",
+   "Combine several PNG images into one PDF file for records or sharing.",
+   "Print an image at a controlled page size instead of whatever the printer guesses."
+  ],
+  "watch": "A PNG has pixels, not a physical size, so the PDF page dimensions depend on the resolution assumed during conversion; a small image stretched to a full page will look soft in print. Transparency is flattened onto a background, usually white. Large PNGs also make large PDFs, so compressing the image first helps if the PDF must fit an upload limit.",
+  "faqs": [
+   [
+    "Can I put several PNGs into one PDF?",
+    "Yes, each image can become its own page in a single PDF, which is ideal for scanned pages or a set of screenshots. Keep the images in the right order before converting, or rearrange pages afterwards with an organise tool."
+   ],
+   [
+    "Why does my image look small on the PDF page?",
+    "The converter maps pixels to page size using a resolution assumption, so a low-resolution PNG may occupy only part of the page. A larger source image, or scaling to fit the page, fills the sheet properly without inventing detail."
+   ],
+   [
+    "Will text in a screenshot stay sharp?",
+    "Yes, PNG stores text edges crisply and the PDF preserves those pixels, so screenshots remain readable when zoomed. The text is still part of an image, though, so it cannot be selected or searched unless OCR is applied."
+   ],
+   [
+    "What happens to the transparent background?",
+    "PDF pages are opaque, so transparency is flattened, normally onto white. Logos and stickers will appear on a white page rather than floating over whatever is behind them, which is usually what documents need."
+   ]
+  ],
+  "tools": [
+   [
+    "images-to-pdf",
+    "Images to PDF"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "compress-pdf",
+    "Compress PDF"
+   ],
+   [
+    "merge-pdf",
+    "Merge PDF"
+   ]
+  ]
+ },
+ "pdf-to-png": {
+  "intro": [
+   "PDF is a document format: pages meant to be read, printed and filed, but not easily dropped into a slide, a chat message or a web page. PNG is an image format that fits all of those places, with sharp edges and clean rendering of text and diagrams. Converting PDF to PNG turns each page into a picture you can use anywhere images are welcome.",
+   "The need is usually about presentation and sharing. A single page of a report becomes a slide visual, a certificate becomes an image for a profile or portfolio, and a chart page can be sent in a messaging app where recipients will actually look at it. It also helps when a form or website asks for an image upload and refuses documents."
+  ],
+  "uses": [
+   "Turn a report page or chart into an image for slides or a presentation.",
+   "Share a certificate or notice as a picture in chat or on social media.",
+   "Upload a document page to a form that accepts images but not PDF.",
+   "Create a preview thumbnail of a document for a website or listing."
+  ],
+  "watch": "The page becomes pixels, so text is no longer selectable or searchable and links stop working. Resolution decides everything: too low and small print turns fuzzy, too high and the file balloons. Multi-page PDFs produce one image per page, which can be a lot of files to manage. Keep the PDF as the master and treat PNGs as presentation copies.",
+  "faqs": [
+   [
+    "What resolution should I choose?",
+    "For screen use and slides, a moderate resolution that renders the page around 1500 to 2000 pixels wide looks sharp without a huge file. For print, go higher. If small text matters, err on the larger side and compress afterwards if needed."
+   ],
+   [
+    "What happens with a multi-page PDF?",
+    "Each page becomes a separate PNG, usually numbered in order. If you only need one page, splitting or extracting that page first saves you from sorting through dozens of images."
+   ],
+   [
+    "Will the PNG background be transparent?",
+    "PDF pages are normally rendered onto white, so the PNG will have a white background rather than transparency. That matches how the document looks when printed and suits most slides and uploads."
+   ],
+   [
+    "Can I extract just the images inside a PDF instead?",
+    "Converting renders the whole page, text and all, as one picture. If you need a photo or logo embedded in the PDF at its original quality, extracting images is a different job; a page render may include it at page resolution only."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "split-pdf",
+    "Split PDF"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ],
+   [
+    "crop-image",
+    "Crop Image"
+   ]
+  ]
+ },
+ "heic-to-png": {
+  "intro": [
+   "HEIC is the photo format modern iPhones save by default. It squeezes excellent quality into small files, but the rest of the world has not caught up: many Windows PCs, Android phones, websites and office tools still cannot open it. PNG is the safe opposite, a lossless image format that virtually everything displays. Converting HEIC to PNG makes an iPhone photo universally readable.",
+   "The problem usually surfaces at the worst moment: a photo will not attach to a form, a colleague sees a blank file, or a website rejects the upload. Converting to PNG solves compatibility while preserving every pixel, which suits screenshots, documents and graphics where sharpness matters. The trade-off is size, since PNG files are much larger than the HEIC originals."
+  ],
+  "uses": [
+   "Open an iPhone photo on a Windows PC or Android phone that rejects HEIC.",
+   "Upload a photo to a website or form that accepts PNG but not HEIC.",
+   "Edit an iPhone picture in software without HEIC support, losslessly.",
+   "Share a screenshot or document photo with maximum sharpness intact."
+  ],
+  "watch": "PNG is lossless and therefore heavy: a single photo can grow several times larger, which matters for email limits and storage. For ordinary photographs, JPG is usually the more practical conversion, keeping quality high at a fraction of the size. Also note that location and camera metadata may carry over into the PNG, so remove EXIF data before sharing sensitive photos publicly.",
+  "faqs": [
+   [
+    "Should I choose PNG or JPG for my iPhone photos?",
+    "Choose JPG for everyday photographs you want to share or store, because the files are far smaller at similar visual quality. Choose PNG when the image is a screenshot, diagram or document where crisp edges matter, or when you will edit it further and want no compression loss."
+   ],
+   [
+    "Will the converted photo look identical?",
+    "Yes, PNG is lossless, so the pixels are preserved exactly as decoded from the HEIC. Colours should match closely, though very subtle differences can appear on wide-gamut displays. The visible change is file size, not quality."
+   ],
+   [
+    "Does conversion remove location data from the photo?",
+    "Not automatically. Metadata such as GPS coordinates can be copied into the new file. If you are sharing publicly, run the image through an EXIF remover first so your home or workplace location is not embedded in the picture."
+   ],
+   [
+    "Why are my iPhone photos HEIC in the first place?",
+    "The phone's camera settings favour a high-efficiency format to save storage while keeping quality. You can switch the camera to a more compatible mode in settings, but existing photos still need converting when other devices cannot open them."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-pdf",
+    "HEIC to PDF"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ],
+   [
+    "remove-exif",
+    "Remove EXIF"
+   ]
+  ]
+ },
+ "heic-to-pdf": {
+  "intro": [
+   "HEIC photos from an iPhone are small and sharp, but they are also the files most likely to be rejected by a form, a portal or an office computer. PDF is the format those same systems trust most. Converting HEIC to PDF puts your photo into a document page that uploads, prints and opens without anyone needing to know what HEIC is.",
+   "This is a document workflow rather than a photo one. A photographed ID proof, a signed form snapped on the phone, a receipt, or a page of handwritten notes often has to be submitted as PDF, and the phone only offers HEIC. Conversion bridges that gap in one step, and several photos can become consecutive pages of a single submission-ready file."
+  ],
+  "uses": [
+   "Submit a photographed ID, certificate or signed form as a PDF upload.",
+   "Combine several phone photos of documents into one multi-page PDF.",
+   "Send a receipt or bill photo as a printable document for reimbursement.",
+   "Archive photographed records in the same format as your other documents."
+  ],
+  "watch": "The photo is placed on a document page, so orientation matters: a sideways capture stays sideways unless rotated, and a distant shot leaves the document small on the page with wasted margins. Cropping tightly to the document before converting makes the PDF far more readable. Remember the PDF can still carry photo metadata, so strip EXIF data if location privacy matters.",
+  "faqs": [
+   [
+    "Can I combine multiple HEIC photos into one PDF?",
+    "Yes, each photo becomes a page in order, which is exactly what multi-page document submissions need. Arrange the photos in reading order first, and check every page is upright before submitting."
+   ],
+   [
+    "Why does my document look small or tilted in the PDF?",
+    "The converter places the whole photo on the page, including table edges and background. Cropping to the document's borders and straightening the shot before converting produces a page that looks like a proper scan."
+   ],
+   [
+    "Is a photo PDF accepted where a scan is asked for?",
+    "Usually yes, if the image is sharp, complete and readable, because the receiving system just sees a PDF. Glare, shadows and cut-off corners are the common reasons for rejection, so retake any page that is not clearly legible."
+   ],
+   [
+    "Should I convert to PDF or JPG for sharing photos with people?",
+    "For people, JPG is friendlier: it displays inline in chats and galleries. PDF is for systems and paperwork: uploads, printing and filing. Pick based on who or what receives the file."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "images-to-pdf",
+    "Images to PDF"
+   ],
+   [
+    "scan-document",
+    "Scan Document"
+   ],
+   [
+    "compress-pdf",
+    "Compress PDF"
+   ]
+  ]
+ },
+ "bmp-to-jpg": {
+  "intro": [
+   "BMP is one of the oldest image formats, storing pixels with almost no compression. That simplicity made it a default in early Windows software and some scanners and instruments, but it produces enormous files for very ordinary pictures. JPG compresses photographs intelligently, keeping visual quality high while cutting size dramatically. Converting BMP to JPG is mostly about making an image practical to move.",
+   "You usually meet a BMP when older software, a screenshot tool or a specialised device saves one without asking. The file then refuses to attach to email, crawls through uploads, and may not preview on a phone. A JPG version opens everywhere, uploads in seconds, and looks the same on screen, which is why this conversion is a quiet staple of office and lab work."
+  ],
+  "uses": [
+   "Shrink a huge BMP screenshot or scan so it can be emailed or uploaded.",
+   "Share an image from older software with people on phones and modern apps.",
+   "Free up storage by converting archives of uncompressed BMP files.",
+   "Prepare images for websites and forms that accept JPG but not BMP."
+  ],
+  "watch": "JPG is lossy, so crisp line art, diagrams and text screenshots can pick up fuzzy halos around edges, especially at aggressive compression. For such graphics PNG is often the better target. Photographs, on the other hand, convert beautifully. If the BMP is a master copy for measurement or print, keep it and share the JPG as the working copy.",
+  "faqs": [
+   [
+    "How much smaller will the JPG be?",
+    "Often ten to twenty times smaller for photographs, because BMP stores nearly every pixel raw while JPG discards detail the eye ignores. Simple graphics with flat colours compress even more dramatically, though PNG may suit those better."
+   ],
+   [
+    "Why does text in my converted screenshot look fuzzy?",
+    "JPG compression struggles with sharp, high-contrast edges like black text on white, creating faint artefacts around letters. A higher quality setting reduces this, and for text-heavy screenshots PNG keeps every edge perfectly crisp."
+   ],
+   [
+    "Will colours change during conversion?",
+    "They should stay essentially identical for normal viewing. Very subtle shifts can occur in smooth gradients at low quality settings, visible as banding in skies or shadows. A moderate-to-high quality setting avoids this in practice."
+   ],
+   [
+    "Can I convert back to BMP later if needed?",
+    "You can, but the detail JPG discarded does not return; the new BMP will simply be a large file containing the JPG's version of the image. Keep original BMPs only where their exact pixels genuinely matter."
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ],
+   [
+    "resize-image",
+    "Resize Image"
+   ],
+   [
+    "jpg-to-bmp",
+    "JPG to BMP"
+   ]
+  ]
+ },
+ "gif-to-jpg": {
+  "intro": [
+   "GIF is famous for short looping animations, but it is also an old still-image format limited to 256 colours. JPG was designed for photographs, with millions of colours and efficient compression, and it is accepted by every upload form and gallery. Converting GIF to JPG extracts a still image in the format the rest of the world expects.",
+   "The need arises when a GIF has to behave like a photograph. A product image, a saved graphic or the best frame of an animation may need to go into a document, a listing or a form that rejects GIF outright. A JPG version is smaller for photo-like content, displays consistently, and avoids the grainy dithering GIF uses to fake colours it cannot store."
+  ],
+  "uses": [
+   "Use a GIF graphic in a document, listing or form that only accepts JPG.",
+   "Save a still frame from an animated GIF as a shareable photo.",
+   "Reduce the size of a photo-like GIF for faster uploads and pages.",
+   "Print an image that was stored as GIF with smoother, richer colour."
+  ],
+  "watch": "Animation does not survive: a JPG holds one frame, usually the first, which may not be the frame you wanted. Transparency is also lost and flattens onto a background. And because GIF already limited the colours, converting cannot restore shades that were never stored; a banded or dithered original stays that way, just in a new container.",
+  "faqs": [
+   [
+    "Which frame of an animated GIF becomes the JPG?",
+    "Typically the first frame, which is sometimes blank or a fade-in. If the frame you want is later in the animation, you will need to extract that specific frame first, then convert it to JPG."
+   ],
+   [
+    "What happens to the transparent background?",
+    "JPG has no transparency, so transparent areas are filled, normally with white. For logos and stickers that must float over other content, PNG is the correct target instead."
+   ],
+   [
+    "Will the JPG look better than the GIF?",
+    "It will look about the same, because the GIF's 256-colour limit already decided the quality. The gains are compatibility and often file size for photographic content, not extra detail."
+   ],
+   [
+    "When should I keep the GIF as it is?",
+    "Keep it when the animation itself is the point, such as a reaction clip or a looping demonstration. Convert only when a still image in a universally accepted format is what you actually need."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ],
+   [
+    "crop-image",
+    "Crop Image"
+   ],
+   [
+    "mp4-to-gif",
+    "MP4 to GIF"
+   ]
+  ]
+ },
+ "svg-to-jpg": {
+  "intro": [
+   "SVG stores artwork as scalable shapes, perfect for logos and illustrations on the web, but many everyday destinations still want a plain photograph-style image. JPG is the most widely accepted of those: every form, gallery, document and social platform takes it. Converting SVG to JPG renders your vector artwork into a fixed image that goes anywhere.",
+   "This is the practical choice when the destination insists on JPG specifically, as many upload forms, marketplaces and older systems do. A logo for a listing, an illustration for a document, or a diagram for a presentation becomes a simple image file with predictable size. The artwork renders exactly as drawn, at the resolution you choose. That predictability is exactly what fixed layouts, listings and document templates need from an image."
+  ],
+  "uses": [
+   "Upload a logo or illustration to a form or marketplace that demands JPG.",
+   "Place vector artwork into documents and slides as a standard image.",
+   "Share a design with clients whose tools cannot open SVG files.",
+   "Create a fixed-size preview image of artwork for listings or portfolios."
+  ],
+  "watch": "JPG has no transparency, so the artwork is flattened onto a background, usually white; a logo meant for dark backgrounds will arrive with a white box around it. Compression can also soften sharp edges and flat colour boundaries, which vector art is full of. If transparency or perfectly crisp edges matter, PNG is the better export; choose JPG when compatibility or a specific requirement demands it.",
+  "faqs": [
+   [
+    "Why does my logo have a white box around it?",
+    "Because JPG cannot store transparency, the empty area around the artwork was filled with white. If the logo must sit over colours or photos, export to PNG instead, which preserves the transparent background."
+   ],
+   [
+    "What size should I render the JPG at?",
+    "Render at least as large as the biggest place it will be displayed, ideally double for sharp screens. Unlike the SVG, the JPG cannot scale up later without blurring, so a generous size now saves a re-export."
+   ],
+   [
+    "Why do flat colours look slightly dirty near edges?",
+    "JPG compression is tuned for photographs and can introduce faint artefacts where flat colours meet. A higher quality setting minimises this. For logos and diagrams, PNG avoids the issue entirely while staying reasonably small."
+   ],
+   [
+    "Can the JPG be turned back into an editable vector?",
+    "Not faithfully. Tracing tools can approximate shapes, but the original paths, layers and text are gone. Keep the SVG as your master and treat every JPG as a disposable export."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ],
+   [
+    "resize-image",
+    "Resize Image"
+   ],
+   [
+    "png-to-jpg",
+    "PNG to JPG"
+   ]
+  ]
+ },
+ "xls-to-xlsx": {
+  "intro": [
+   "XLS is the legacy spreadsheet format from older versions of spreadsheet software, still found in archives, government downloads and long-lived office files. XLSX is its modern successor: smaller files, far larger row and column limits, and better support for newer features. Converting XLS to XLSX brings an old workbook into the format current tools expect.",
+   "Old files cause modern friction. A bank statement, a price list from a supplier, or a decade-old record may open with warnings, lose newer functions, or be rejected by upload systems that only accept XLSX. Converting once, properly, keeps the data and formulas while removing the compatibility warnings, and usually shrinks the file at the same time. It is a one-time tidy-up that saves repeated warnings every time the file is opened."
+  ],
+  "uses": [
+   "Modernise an archived workbook so current spreadsheet apps open it cleanly.",
+   "Upload a spreadsheet to a portal or system that only accepts XLSX.",
+   "Escape the old row limit when a growing dataset no longer fits in XLS.",
+   "Share data with colleagues who see errors or warnings from legacy files."
+  ],
+  "watch": "Very old workbooks can contain macros, custom formats or features that do not translate perfectly, and external links to other files may break if paths have changed. Formulas generally carry over, but check a few calculated cells against the original after conversion. Keep the XLS untouched until you have verified totals, dates and any charts in the new file.",
+  "faqs": [
+   [
+    "Will my formulas and formatting survive?",
+    "Standard formulas, number formats, colours and merged cells convert reliably. Macros are the exception: XLSX does not store them, so a macro-driven workbook needs a macro-enabled format instead. Charts usually carry over but deserve a visual check."
+   ],
+   [
+    "Why is the XLSX file smaller?",
+    "XLSX compresses its contents, while the old binary format stored data less efficiently. The same workbook commonly shrinks noticeably, which helps with email limits and storage."
+   ],
+   [
+    "What limits does XLS impose that XLSX removes?",
+    "The old format caps a sheet at about 65,536 rows and 256 columns, which modern datasets outgrow quickly. XLSX raises those limits to over a million rows and more than sixteen thousand columns."
+   ],
+   [
+    "Can newer spreadsheet features appear after conversion?",
+    "Yes. Once the file is XLSX, current functions, conditional formatting options and larger tables become available. The conversion itself does not add features; it removes the ceiling that prevented them."
+   ]
+  ],
+  "tools": [
+   [
+    "xlsx-to-xls",
+    "XLSX to XLS"
+   ],
+   [
+    "xls-to-csv",
+    "XLS to CSV"
+   ],
+   [
+    "xlsx-to-csv",
+    "XLSX to CSV"
+   ],
+   [
+    "xlsx-to-pdf",
+    "XLSX to PDF"
+   ]
+  ]
+ },
+ "xlsx-to-xls": {
+  "intro": [
+   "XLSX is the current spreadsheet standard, but not every system has moved on. Older accounting packages, legacy office software and some institutional upload portals still insist on the older XLS format. Converting XLSX to XLS produces a workbook those systems can read, at the cost of the newer format's larger limits and features.",
+   "This backward conversion is a compatibility fix, not an upgrade. You do it when a recipient's software rejects your file, when an old machine must open the data, or when a portal's validation only accepts the legacy extension. Done carefully, the numbers, formulas and basic formatting arrive intact and the other side can finally open your spreadsheet. The goal is simply a file the other side can open without a phone call."
+  ],
+  "uses": [
+   "Send a workbook to older accounting or office software that rejects XLSX.",
+   "Upload to a legacy portal that validates only the XLS extension.",
+   "Share data with an office still running very old spreadsheet versions.",
+   "Feed a legacy system that imports XLS but not modern formats."
+  ],
+  "watch": "The old format has hard ceilings: roughly 65,536 rows and 256 columns per sheet, so larger data will be truncated or refused. Newer functions, some conditional formatting and modern chart types may be dropped or converted to static values. Always keep your XLSX master, and verify row counts and totals in the XLS before sending it anywhere important.",
+  "faqs": [
+   [
+    "What happens if my sheet has more rows than XLS allows?",
+    "Rows beyond the old limit cannot be stored and will be lost or cause the conversion to fail. Split very large data across sheets or files, or check whether the receiving system can accept CSV instead, which has no such ceiling."
+   ],
+   [
+    "Will newer formulas still calculate?",
+    "Functions introduced after the old format may be converted to their last calculated values or produce errors in older software. If the recipient only needs the numbers, values are fine; if they must edit formulas, keep to classic functions."
+   ],
+   [
+    "Why would anyone still require XLS?",
+    "Long-lived institutional systems, older accounting packages and fixed upload validations change slowly. The requirement is usually about the receiving system's age, not about the format being better."
+   ],
+   [
+    "Does converting back and forth lose quality each time?",
+    "Features dropped in the move to XLS do not return when converting back to XLSX. That is why the XLS should be treated as a delivery copy, with your XLSX remaining the master you edit."
+   ]
+  ],
+  "tools": [
+   [
+    "xls-to-xlsx",
+    "XLS to XLSX"
+   ],
+   [
+    "xlsx-to-csv",
+    "XLSX to CSV"
+   ],
+   [
+    "xlsx-to-pdf",
+    "XLSX to PDF"
+   ],
+   [
+    "csv-to-xls",
+    "CSV to XLS"
+   ]
+  ]
+ },
+ "pdf-to-epub": {
+  "intro": [
+   "PDF fixes a document into pages designed for a particular size, which is great for print and awkward on a phone: tiny text, constant pinching and zooming, lines that run off the screen. EPUB is built for reading, reflowing text to fit the screen and the font size you choose. Converting PDF to EPUB turns a rigid document into a comfortable ebook.",
+   "Long documents are where this pays off. A novel, a textbook chapter, a long report or a set of study notes becomes readable on an e-reader or phone app, with adjustable text, bookmarks and night mode. Instead of fighting a page designed for A4 paper, you get flowing text that adapts to wherever and however you read. For commutes and bedtime reading, that difference decides whether the document gets read at all."
+  ],
+  "uses": [
+   "Read a long PDF book or report comfortably on a phone or e-reader.",
+   "Turn study material into an ebook with adjustable font size and bookmarks.",
+   "Make a document accessible to readers who need larger text.",
+   "Carry a library of documents in a reading app instead of loose PDFs."
+  ],
+  "watch": "Reflowing is interpretation, not magic. Multi-column layouts, tables, footnotes and page headers can end up jumbled or interleaved with the main text, and scanned PDFs need OCR before any text exists to reflow. Documents where exact layout matters, such as forms, slides or illustrated manuals, are usually better left as PDF. Check a few chapters before relying on the EPUB.",
+  "faqs": [
+   [
+    "Why is the text order jumbled in places?",
+    "The converter must guess the reading order from positions on the page, and columns, sidebars, headers and footers can confuse that guess. Simple single-column documents convert cleanly; complex magazine-style layouts are where errors creep in."
+   ],
+   [
+    "What happens to images and tables?",
+    "Images are carried into the EPUB and placed near their original position, though sizing may change. Tables are the weak point and can break into hard-to-read lines, especially wide ones. For table-heavy documents, keeping the PDF alongside is wise."
+   ],
+   [
+    "Can I convert a scanned PDF book?",
+    "Only after OCR creates a text layer; a scan is pictures of pages, and an EPUB needs real text to reflow. OCR quality decides the result, so expect some errors in older or poor-quality scans."
+   ],
+   [
+    "Will page numbers match the original PDF?",
+    "No. EPUB text reflows, so there are no fixed pages to match. References like 'see page 42' will not align, which matters for citations; note chapter or section references instead."
+   ]
+  ],
+  "tools": [
+   [
+    "epub-to-pdf",
+    "EPUB to PDF"
+   ],
+   [
+    "pdf-ocr",
+    "PDF OCR"
+   ],
+   [
+    "pdf-to-txt",
+    "PDF to TXT"
+   ],
+   [
+    "compress-pdf",
+    "Compress PDF"
+   ]
+  ]
+ },
+ "mov-to-mp3": {
+  "intro": [
+   "MOV is the video format phones and cameras commonly record, carrying picture and sound together in a file that can grow quickly. MP3 keeps only the sound, in the format every player, phone and car stereo understands. Converting MOV to MP3 is how a recorded moment becomes a listenable audio file.",
+   "Often the audio is the keepsake: a child's recitation filmed on a phone, a lecture recorded from the back row, an interview, or a song performed live. As video it is heavy to store and awkward to replay; as MP3 it plays in the background, fits in a playlist, and can be transcribed, trimmed or shared in seconds. The conversion simply separates the sound you want from the picture you do not need."
+  ],
+  "uses": [
+   "Extract audio from a phone-recorded lecture, interview or performance.",
+   "Turn a filmed recitation or speech into an MP3 for easy replay and sharing.",
+   "Prepare recorded audio for transcription or note-taking tools.",
+   "Save storage when the video track is no longer needed."
+  ],
+  "watch": "The picture is discarded, so keep the MOV if the video might matter later. Phone recordings often have uneven volume and background noise; conversion preserves that faithfully rather than cleaning it, and a low bitrate will make it worse. Choose a decent bitrate for music, and check the recording actually contains audio before converting a long file.",
+  "faqs": [
+   [
+    "Will the MP3 sound like the video did?",
+    "Yes, for everyday purposes. The audio track is re-encoded as MP3, which at a sensible bitrate is indistinguishable for speech and very close for music. It cannot improve a noisy or distant recording."
+   ],
+   [
+    "Can I extract audio from just part of the video?",
+    "Convert the whole file first, then trim the MP3 to the section you want; audio cutters make this precise and easy. Trimming after conversion also lets you hear exactly where to cut."
+   ],
+   [
+    "Why is the MP3 a fraction of the MOV size?",
+    "Video frames consume the overwhelming majority of a MOV file. Keeping only the sound removes that bulk, so even a long recording becomes a small audio file."
+   ],
+   [
+    "What if the MOV has no sound or the wrong audio track?",
+    "A silent recording produces a silent or failed MP3, because there is nothing to extract. Some camera files carry multiple audio tracks; if the result sounds wrong, the source track selection is the first thing to check."
+   ]
+  ],
+  "tools": [
+   [
+    "mp3-cutter",
+    "MP3 Cutter"
+   ],
+   [
+    "mov-to-mp4",
+    "MOV to MP4"
+   ],
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "ringtone-maker",
+    "Ringtone Maker"
+   ]
+  ]
+ },
+ "mp4-to-jpg": {
+  "intro": [
+   "An MP4 is a moving sequence of frames, but sometimes one frame is all you need: the exact moment of a goal, a clear shot of a whiteboard, a product angle that flashed by. JPG is the still image format every gallery, document and upload form accepts. Converting MP4 to JPG captures frames from the video as usable photographs.",
+   "This is a rescue and reuse tool. A video of a family event yields a printable still, a recorded lesson gives up its diagram slide, a security clip produces a shareable image, and a content creator pulls a thumbnail from their own footage. Instead of awkward screenshots with player controls in the way, you get clean frames at the video's own resolution."
+  ],
+  "uses": [
+   "Grab a thumbnail or cover image from your own video footage.",
+   "Save a whiteboard, slide or diagram frame from a recorded lesson.",
+   "Extract a still from a family or event video for printing or sharing.",
+   "Capture a frame from a clip to attach to a report or message."
+  ],
+  "watch": "A video frame is only as sharp as the video: a 720p clip yields a modest image that will look soft printed large, and motion blur is baked into frames where things moved fast. Compression artefacts from the video also carry into the still. Pick a moment where the subject is still and well lit, and expect a good screen image rather than a camera-quality photograph.",
+  "faqs": [
+   [
+    "How do I get the exact frame I want?",
+    "Note the timestamp of the moment in the video and extract frames around it, then choose the sharpest. Frames a fraction of a second apart can differ a lot when there is movement, so capturing several and picking the best is the reliable approach."
+   ],
+   [
+    "What resolution will the JPG be?",
+    "The same as the video frame: a 1080p video gives a 1920 by 1080 image, a 720p video gives 1280 by 720. That is plenty for screens, thumbnails and small prints, but not for large posters."
+   ],
+   [
+    "Why does the still look blurrier than the video seemed?",
+    "Motion hides a lot; paused, you see the blur and compression that movement concealed. Choosing a still moment, good light and the highest-resolution source video gives the cleanest result."
+   ],
+   [
+    "Can I extract many frames at once?",
+    "Yes, frames can be extracted at intervals to review or select from, which suits finding a moment in long footage. Be ready for many image files, and delete the near-duplicates once you have your pick."
+   ]
+  ],
+  "tools": [
+   [
+    "mp4-to-png",
+    "MP4 to PNG"
+   ],
+   [
+    "trim-video",
+    "Trim Video"
+   ],
+   [
+    "crop-image",
+    "Crop Image"
+   ],
+   [
+    "compress-image",
+    "Compress Image"
+   ]
+  ]
+ },
+ "aac-to-mp3": {
+  "intro": [
+   "AAC is a modern audio format used by phones, voice recorders and many streaming and video services. It sounds good at small sizes, but support is uneven: older players, car stereos, editing tools and some upload systems still expect MP3. Converting AAC to MP3 trades a little efficiency for the guarantee that the file plays absolutely everywhere.",
+   "The friction usually appears when audio leaves the phone. A voice note, a recorded interview or a downloaded track in AAC may refuse to load into an editor, a presentation or a relative's music player. As MP3 it becomes the common currency of audio, accepted by virtually every device and program made in the last twenty-five years. One conversion removes the guesswork about where the recording will play."
+  ],
+  "uses": [
+   "Play phone-recorded audio on older players, stereos or car systems.",
+   "Load a voice recording into editing or transcription tools that want MP3.",
+   "Share audio with people whose devices do not recognise AAC files.",
+   "Add tracks to a music library or playlist built around MP3."
+  ],
+  "watch": "Both formats are lossy, so converting re-compresses audio that was already compressed; at low bitrates this double squeeze can dull detail, particularly in music. Use a bitrate at least as high as the source to minimise further loss. Tags and cover art may not all carry across, so check titles after converting a music collection.",
+  "faqs": [
+   [
+    "Will converting to MP3 reduce the sound quality?",
+    "Slightly, in theory, because the audio is decoded and re-encoded with a different lossy scheme. At a generous bitrate the difference is inaudible for speech and negligible for most music. Avoid converting back and forth repeatedly."
+   ],
+   [
+    "Why is the MP3 sometimes larger than the AAC?",
+    "AAC compresses more efficiently, so matching its quality with MP3 can need a higher bitrate and a bigger file. That is the price of universal compatibility, and storage is rarely the constraint it once was."
+   ],
+   [
+    "Do song titles and cover art survive?",
+    "Basic tags such as title and artist usually carry over, but embedded artwork and less common fields can be dropped. Check a converted track in your player before batch-converting a whole library."
+   ],
+   [
+    "When is it better to keep the AAC file?",
+    "Keep AAC when everything you use already plays it and storage or quality-per-size matters, such as on a phone. Convert when compatibility is the problem you are actually solving."
+   ]
+  ],
+  "tools": [
+   [
+    "mp3-cutter",
+    "MP3 Cutter"
+   ],
+   [
+    "aac-to-wav",
+    "AAC to WAV"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "ringtone-maker",
+    "Ringtone Maker"
+   ]
+  ]
+ },
+ "ttf-to-woff": {
+  "intro": [
+   "TTF is the classic desktop font format, installed on a computer and used by documents and design software. WOFF is its web counterpart: the same letterforms compressed and packaged for browsers to download quickly as part of a website. Converting TTF to WOFF is how a font you own becomes a font your website can serve.",
+   "Websites cannot rely on visitors having your chosen font installed, so the font travels with the page. Serving a raw TTF works but wastes bandwidth on every visit; WOFF compresses the font substantially, so pages load faster and text appears sooner. For anyone building a site with a distinctive typeface, this conversion is a standard step between choosing a font and publishing it. Done once, it benefits every visitor on every page that uses the typeface."
+  ],
+  "uses": [
+   "Serve a custom font on a website with much smaller download size.",
+   "Speed up page loading compared with serving a raw TTF file.",
+   "Package a brand typeface for use across web pages and web apps.",
+   "Prepare font files for a theme, template or design system."
+  ],
+  "watch": "Check the font licence first: many desktop licences do not permit web embedding, and converting does not change what you are allowed to do. WOFF is supported by all modern browsers, though very old ones may need fallback formats. Subsetting, keeping only the characters you use, shrinks files further but must include every script and symbol your pages need, including Hindi if you publish it.",
+  "faqs": [
+   [
+    "How much smaller is WOFF than TTF?",
+    "Typically forty percent or more smaller thanks to compression, sometimes much more for large fonts. Across many page views that saving is real bandwidth and noticeably faster first text rendering."
+   ],
+   [
+    "Do I need WOFF2 as well?",
+    "WOFF2 compresses even better and is supported by all current browsers, so many sites serve WOFF2 first with WOFF as fallback. Providing both covers older browsers while giving modern ones the smallest file."
+   ],
+   [
+    "Will the converted font look identical on the web?",
+    "Yes, the letterforms are the same; WOFF is a compressed wrapper, not a redraw. Rendering differences between browsers and operating systems exist regardless of format and are usually subtle."
+   ],
+   [
+    "Can I convert any TTF I have?",
+    "Technically yes, but legally it depends on the licence. Open-licensed fonts generally allow web use, while many commercial desktop licences require a separate web licence. Confirm permission before publishing the font on a site."
+   ]
+  ],
+  "tools": [
+   [
+    "woff-to-ttf",
+    "WOFF to TTF"
+   ],
+   [
+    "otf-to-woff",
+    "OTF to WOFF"
+   ]
+  ]
+ }
+}

@@ -1008,6 +1008,13 @@ BASE = index
 # ---------------------------------------------------------- landing pages
 GRAPH = json.load(open('content/pairs.json'))['graph']
 SEO_PAIRS = SEO.seo_pairs(GRAPH)
+# Hand-written unique content for the top-searched converter pages
+# (Yogesh, 21 Dec 2026: top-search pages get the full story of the pair).
+# Keys are pair slugs; build merges the two part files if present.
+PAIR_CONTENT = {}
+for _part in ('content/pair-content-part1.json', 'content/pair-content-part2.json'):
+    if os.path.exists(_part):
+        PAIR_CONTENT.update(json.load(open(_part)))
 
 # shared by the tool pages, the guides and the hubs
 TOOL_BY_SLUG = {t['slug']: t for t in TOOLPAGES.all_pages()}
@@ -1088,6 +1095,9 @@ for f, t in SEO_PAIRS:
     why = PAGES.reason(f, t, EXT)
     what = PAGES.expect(f, t, EXT)
     qa = PAGES.faqs(f, t, EXT)
+    rich = PAIR_CONTENT.get('%s-to-%s' % (f, t))
+    if rich:
+        qa = qa + [tuple(x) for x in rich.get('faqs', [])]
     group_title, group_fam = PAGES.group_of(f)
 
     SF, ST = KW.search_name(f), KW.search_name(t)               # "Word", not "DOCX"
@@ -1115,8 +1125,16 @@ for f, t in SEO_PAIRS:
     ]
 
     body = ['<section class="seo">', crumb_html,
-            '<h2>Why convert %s to %s?</h2><p>%s</p>' % (F, T, esc(why)),
-            '<h2>How to convert %s to %s</h2><ol class="howto">' % (F, T)]
+            '<h2>Why convert %s to %s?</h2><p>%s</p>' % (F, T, esc(why))]
+    if rich:
+        for para in rich.get('intro', []):
+            body.append('<p>%s</p>' % esc(para))
+        if rich.get('uses'):
+            body.append('<h2>When people convert %s to %s</h2><ul>' % (F, T)
+                        + ''.join('<li>%s</li>' % esc(u) for u in rich['uses']) + '</ul>')
+        if rich.get('watch'):
+            body.append('<h2>Things to watch</h2><p>%s</p>' % esc(rich['watch']))
+    body.append('<h2>How to convert %s to %s</h2><ol class="howto">' % (F, T))
     for st, sd in steps:
         body.append('<li><strong>%s.</strong> %s</li>' % (esc(st), esc(sd)))
     body.append('</ol>')
@@ -1133,6 +1151,10 @@ for f, t in SEO_PAIRS:
     for q, a in qa:
         body.append('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)))
     body.append('</dl>')
+
+    if rich and rich.get('tools'):
+        body.append('<h2>Tools that go with this</h2><div class="rel">' + ''.join(
+            '<a href="/%s/">%s</a>' % (slug, esc(label)) for slug, label in rich['tools']) + '</div>')
 
     rel = PAGES.related(f, t, SEO_PAIRS)
     if rel:

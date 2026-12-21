@@ -1,0 +1,1227 @@
+{
+  "pdf-to-docx": {
+    "intro": [
+      "A PDF is built to look identical everywhere, which is exactly why it is awkward to edit. The text sits in fixed positions on the page rather than flowing in paragraphs you can rework. A DOCX file, by contrast, is a living document: headings, lists, tables and sentences can be rewritten, moved or deleted in any word processor. Converting PDF to DOCX turns a locked, print-ready page back into something you can actually work on.",
+      "This comes up when the original editable file is lost, when a form or agreement arrives only as a PDF, or when you need to reuse content from an old report. Instead of retyping pages by hand, you convert once and start editing. On ConvertFiles the conversion runs entirely in your browser, so the document never leaves your device — nothing is uploaded, ever."
+    ],
+    "uses": [
+      "Editing a contract or agreement that was shared only as a PDF, without retyping every clause.",
+      "Updating an old resume or biodata saved as PDF when the original document file is missing.",
+      "Copying tables and paragraphs from a report into a new document you are drafting.",
+      "Filling in a form that was issued as a PDF but expects typed answers in a document."
+    ],
+    "watch": "A PDF does not store paragraphs the way a document does, so complex layouts — multi-column pages, floating text boxes, tightly packed tables — may shift slightly after conversion. Scanned PDFs are just pictures of pages and contain no real text to extract; run those through OCR first. Always proofread the result before sending it on, especially numbers, dates and names.",
+    "faqs": [
+      [
+        "Will the formatting stay exactly the same after converting PDF to DOCX?",
+        "Simple documents with headings, paragraphs and basic tables usually convert very cleanly. Heavily designed pages with columns or overlapping elements can move around a little, because the PDF never recorded the original editing structure."
+      ],
+      [
+        "Can I convert a scanned PDF into an editable DOCX?",
+        "Not directly in a useful way, because a scan is an image, not text. First run the file through the PDF OCR tool to recognise the words, then convert. Handwriting and poor-quality scans will still need manual correction."
+      ],
+      [
+        "Why does some text come out in the wrong order?",
+        "PDFs position each line by coordinates, and conversion has to guess the reading order. On multi-column or magazine-style pages that guess can interleave lines. Reordering the affected paragraphs in your editor usually fixes it in a minute."
+      ],
+      [
+        "Are my fonts preserved in the DOCX?",
+        "Common fonts are matched closely, but if the PDF used a font your device does not have, a similar substitute is used instead. The text itself remains fully editable either way."
+      ]
+    ],
+    "tools": [
+      [
+        "pdf-ocr",
+        "PDF OCR"
+      ],
+      [
+        "docx-to-pdf",
+        "DOCX to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  },
+  "docx-to-pdf": {
+    "intro": [
+      "A DOCX document is made for editing, but that flexibility is a liability when you share it: fonts can substitute, page breaks can wander, and the reader can accidentally change your words. A PDF freezes the layout exactly as you designed it, so what you see is what every recipient sees, on any phone, computer or printer. Converting DOCX to PDF is how a draft becomes a finished, sendable document.",
+      "Offices, colleges and government portals ask for PDF precisely because it is predictable and hard to alter casually. Converting before you send a resume, assignment, invoice or application avoids the classic problem of a document looking perfect on your screen and broken on someone else's. The conversion happens in your browser, so your file is never uploaded anywhere."
+    ],
+    "uses": [
+      "Sending a resume or application so the layout and fonts cannot shift on the recruiter's device.",
+      "Submitting assignments and project reports in the PDF format most portals demand.",
+      "Sharing invoices, quotations and letters that should not be casually edited by the receiver.",
+      "Printing a document exactly as designed, with page breaks locked in place."
+    ],
+    "watch": "Check the PDF page by page before sending: a table that sat neatly in your editor can still split across pages if margins differ. Very large embedded images make the PDF heavy, so compress images first if the file must stay under a portal's size limit. Hyperlinks usually survive, but test any link that matters.",
+    "faqs": [
+      [
+        "Will my DOCX look identical as a PDF?",
+        "Yes, that is the point of the format — fonts, spacing and page breaks are fixed in the PDF. Minor differences can appear only if the original used unusual fonts or effects that do not render the same way."
+      ],
+      [
+        "Can someone edit the PDF I send?",
+        "Not as easily as a DOCX. A PDF can still be converted back or annotated, so it is not a security lock, but casual editing and accidental changes are prevented. For true protection, use password protection separately."
+      ],
+      [
+        "Why is my PDF much larger than the DOCX?",
+        "High-resolution images embedded in the document carry over at full size. Compressing the images, or running the finished PDF through Compress PDF, usually brings the size down sharply."
+      ],
+      [
+        "Does the conversion work for documents with tables and images?",
+        "Yes. Tables, images, headers and footers are carried into the PDF. Very wide tables may shrink to fit the page, so glance at those pages before submitting."
+      ]
+    ],
+    "tools": [
+      [
+        "pdf-to-docx",
+        "PDF to DOCX"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ],
+      [
+        "sign-pdf",
+        "Sign PDF"
+      ]
+    ]
+  },
+  "jpg-to-pdf": {
+    "intro": [
+      "A JPG is a photograph format: great for pictures, awkward for paperwork. A PDF is the opposite — a paged document that offices, portals and printers handle predictably. Converting JPG to PDF wraps your photo or scan into a proper document page, so a picture of your marksheet, ID or signed form can be submitted wherever a PDF is required.",
+      "Phone cameras produce JPGs, but application portals, email attachments for official work and print shops almost always ask for PDF. Converting also lets several photos travel as one tidy file instead of a loose bundle of images. Everything happens in your browser here, so personal documents like ID cards are never uploaded to a server. It also keeps the original photo untouched, so you can reconvert at a different size or quality whenever a portal asks for something else."
+    ],
+    "uses": [
+      "Turning a phone photo of a marksheet, certificate or ID card into a submittable PDF.",
+      "Combining photos of several document pages into one file for an application form.",
+      "Sending a signed page or handwritten note as a formal document attachment.",
+      "Preparing images for printing at a shop that only accepts PDF files."
+    ],
+    "watch": "The PDF can only be as clear as the photo inside it. Blurry, tilted or shadowed photos stay blurry in PDF form, so shoot in good light, straight-on, filling the frame. A very high-resolution photo also makes a heavy PDF; if a portal caps file size, compress the image first, then convert.",
+    "faqs": [
+      [
+        "Can I put multiple JPGs into one PDF?",
+        "Yes, add several images and they become pages of a single PDF in the order you arrange them. This is ideal for multi-page documents photographed page by page."
+      ],
+      [
+        "Will the image quality drop when I convert JPG to PDF?",
+        "The photo is placed into the PDF without aggressive recompression, so quality stays close to the original. Any softness you see usually comes from the photo itself, not the conversion."
+      ],
+      [
+        "My PDF is too large for the upload limit. What can I do?",
+        "Compress the JPG first with Compress Image, then convert again. Photos from modern phones are often several megabytes, and a light compression barely changes visible quality."
+      ],
+      [
+        "Can I convert a screenshot to PDF the same way?",
+        "Yes, screenshots are usually PNG or JPG and convert identically. Just check the text stays readable at the size the PDF page will be viewed."
+      ]
+    ],
+    "tools": [
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "scan-document",
+        "Scan Document"
+      ]
+    ]
+  },
+  "pdf-to-jpg": {
+    "intro": [
+      "A PDF keeps pages locked in a document, but sometimes you need a page as a plain picture. JPG is the universal image format — every phone, chat app and website displays it without fuss. Converting PDF to JPG renders each page as an image you can share, post or insert anywhere a document file would be refused or ignored.",
+      "This is the route when a form asks for an image upload but your document is a PDF, when you want to share one page in a chat, or when a thumbnail preview is needed for a listing or presentation. Conversion runs locally in your browser, so even sensitive pages are never uploaded. Images also load instantly in previews where a PDF would need a viewer, which makes them handy for quick approvals and reference sharing."
+    ],
+    "uses": [
+      "Uploading a document page to a form that accepts only image files, not PDFs.",
+      "Sharing a single page — a notice, certificate or timetable — in a chat or social post.",
+      "Inserting a PDF page into a presentation or document as a picture.",
+      "Creating a preview image for a file you are listing or archiving."
+    ],
+    "watch": "A JPG is a snapshot: text in it can no longer be selected, searched or copied, and zooming in beyond the rendered resolution turns letters fuzzy. Choose a higher resolution if the page has small print. Remember that each page becomes its own image, so a long PDF produces many files to manage.",
+    "faqs": [
+      [
+        "Does every page of the PDF become a separate JPG?",
+        "Yes, each page is rendered as its own image, which keeps pages clear and easy to share individually. You can download only the pages you need."
+      ],
+      [
+        "Why does the text look blurry when I zoom in?",
+        "The page was rendered at a fixed resolution, and a JPG cannot invent detail beyond it. Re-convert at a higher resolution if you need to read small print up close."
+      ],
+      [
+        "Can I extract the photos inside a PDF this way?",
+        "This renders whole pages, including any photos on them, rather than pulling out the original embedded image files. For most sharing purposes the page image is exactly what people want."
+      ],
+      [
+        "Is JPG or PNG better for a PDF page?",
+        "JPG gives smaller files and suits photos and sharing. PNG keeps sharp text edges cleaner but produces larger files, so choose PNG for text-heavy pages you will zoom into."
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "pdf-ocr",
+        "PDF OCR"
+      ]
+    ]
+  },
+  "heic-to-jpg": {
+    "intro": [
+      "HEIC is the photo format iPhones use by default. It squeezes excellent quality into surprisingly small files, but the rest of the world has not caught up: many Windows PCs, Android phones, websites and government portals simply refuse to open it. JPG is the older, universal format that everything understands. Converting HEIC to JPG trades a little efficiency for total compatibility.",
+      "The problem usually strikes at upload time — a form rejects your photo, a relative cannot view the pictures you sent, or an editing app will not import them. Converting first solves all of it in seconds. Your photos are converted inside your browser, so private pictures are never uploaded to anyone's server. Once converted, the photo behaves like any other JPG: it edits, prints, uploads and archives without special handling."
+    ],
+    "uses": [
+      "Uploading iPhone photos to application forms and portals that accept only JPG or PNG.",
+      "Sharing photos with family or colleagues whose devices cannot open HEIC files.",
+      "Opening iPhone pictures in older editing software that predates HEIC support.",
+      "Attaching photos to emails where the receiver's system may block HEIC."
+    ],
+    "watch": "JPG files are typically larger than the HEIC originals at similar quality, so a batch of photos will grow in size. Conversion is also one-way in practice: keep your HEIC originals if you may want the smaller, higher-quality masters later. Location and camera details stored in the photo may carry over — strip them with Remove EXIF before public sharing if that matters.",
+    "faqs": [
+      [
+        "Why will my HEIC photo not upload to a form?",
+        "Most portals whitelist JPG and PNG only, and HEIC is not on the list. Converting to JPG makes the same photo acceptable without changing how it looks."
+      ],
+      [
+        "Will converting HEIC to JPG reduce quality?",
+        "There is a tiny recompression step, but at high quality settings the difference is invisible in normal viewing and printing. Keep the HEIC as your archive copy if you are particular."
+      ],
+      [
+        "Can I stop my iPhone from creating HEIC files?",
+        "Yes, the camera settings offer a Most Compatible option that shoots JPG directly, at the cost of larger files. Converting existing photos is still needed for pictures already taken."
+      ],
+      [
+        "Does the converted JPG keep the photo's date and location?",
+        "Usually yes, because that information is copied across. If you are posting publicly and want it gone, run the JPG through Remove EXIF afterwards."
+      ]
+    ],
+    "tools": [
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "remove-exif",
+        "Remove EXIF"
+      ],
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ],
+      [
+        "passport-photo",
+        "Passport Photo"
+      ]
+    ]
+  },
+  "png-to-jpg": {
+    "intro": [
+      "PNG is a lossless image format prized for sharp edges and transparency, but that precision makes files heavy — a single screenshot or graphic can run to several megabytes. JPG uses smart compression designed for photographs, producing far smaller files that upload and load quickly. Converting PNG to JPG is the standard move when file size matters more than pixel-perfect edges.",
+      "Forms with strict size limits, email attachments and websites that reject PNG all push you toward JPG. A photo saved as PNG gains nothing from the format and everything from converting. The conversion runs in your browser, so your images stay on your device throughout. For photographs especially, the visible difference is negligible while the saving in size and upload time is immediate."
+    ],
+    "uses": [
+      "Shrinking a heavy PNG screenshot or photo so it fits a form's upload size limit.",
+      "Preparing images for a website or listing where fast loading matters.",
+      "Attaching pictures to email without hitting attachment size caps.",
+      "Converting graphics for platforms that accept JPG but not PNG."
+    ],
+    "watch": "JPG has no transparency: see-through areas of a PNG become a solid background, usually white. Fine text and line art can also develop faint smudges around edges because JPG compression is designed for photos, not diagrams. If your PNG is a logo or chart with transparency, think twice before converting.",
+    "faqs": [
+      [
+        "What happens to the transparent background of my PNG?",
+        "It is flattened onto a solid colour, typically white, because JPG cannot store transparency. If the transparency matters, keep the PNG or place it on your chosen background first."
+      ],
+      [
+        "How much smaller will the JPG be?",
+        "For photographs and screenshots, often five to ten times smaller. Simple graphics with flat colours shrink less, because PNG already compresses those efficiently."
+      ],
+      [
+        "Will text in my screenshot stay readable?",
+        "At high quality settings, yes for normal viewing. Very small text may soften slightly; if crispness is critical, resize less and keep quality high."
+      ],
+      [
+        "Should I convert a logo from PNG to JPG?",
+        "Usually not. Logos need sharp edges and often transparency, both of which JPG handles poorly. JPG suits photos; PNG suits logos and diagrams."
+      ]
+    ],
+    "tools": [
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "jpg-to-pdf",
+        "JPG to PDF"
+      ]
+    ]
+  },
+  "jpg-to-png": {
+    "intro": [
+      "JPG is the photo format of the internet, but its compression leaves faint artifacts around edges and it cannot do transparency. PNG stores every pixel exactly and supports see-through backgrounds, which makes it the right format for graphics, screenshots, diagrams and images you plan to edit further. Converting JPG to PNG moves a picture into that lossless, edit-friendly world.",
+      "People convert when a portal demands PNG, when an image will be edited repeatedly and should not degrade further, or when a graphic needs a transparent background added. One honest note: converting cannot restore detail the JPG already threw away. The process runs in your browser, with no upload involved. Designers also prefer PNG when compositing, because its exact pixels blend cleanly with other layers and effects."
+    ],
+    "uses": [
+      "Meeting a form or portal requirement that accepts PNG uploads only.",
+      "Preparing an image for repeated editing without further quality loss each save.",
+      "Turning a graphic into PNG so its background can be made transparent.",
+      "Preserving a screenshot or diagram with crisp text edges for documentation."
+    ],
+    "watch": "Expect a much larger file: PNG stores photographs inefficiently, so a 300 KB JPG can become several megabytes. Conversion also cannot undo JPG artifacts — blurry edges stay blurry, just stored losslessly now. If size limits apply, this is usually the wrong direction; compress instead. Keep that in mind before converting a whole folder of photos at once.",
+    "faqs": [
+      [
+        "Does converting JPG to PNG improve quality?",
+        "No. The PNG faithfully preserves exactly what the JPG contains, artifacts included. What it prevents is further loss when you edit and re-save the image later."
+      ],
+      [
+        "Why did my file get so much bigger?",
+        "PNG compresses without discarding anything, which is inefficient for photographs full of subtle colour changes. JPG discards detail the eye barely notices, hence its small size."
+      ],
+      [
+        "Will my JPG get a transparent background as PNG?",
+        "Not automatically — the background becomes part of the image as before. PNG merely makes transparency possible; removing the background is a separate editing step."
+      ],
+      [
+        "When is PNG genuinely the better choice?",
+        "For screenshots, diagrams, logos, and any image with text, sharp edges or transparency. For ordinary photos, JPG remains smaller and perfectly adequate."
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ],
+      [
+        "images-to-pdf",
+        "Images to PDF"
+      ]
+    ]
+  },
+  "webp-to-jpg": {
+    "intro": [
+      "WebP is a modern image format built for the web: it delivers photo quality at noticeably smaller sizes than JPG, which is why so many websites now serve pictures in it. The catch appears when you save one of those images — older software, many upload forms and some phones still cannot open WebP. JPG remains the format everything on earth accepts.",
+      "Converting WebP to JPG rescues a downloaded image for use in documents, forms, presentations or sharing with people on older devices. It is a compatibility fix, not a quality upgrade. As always here, conversion happens in your browser and the image is never uploaded. Once it is a JPG, the picture drops into documents, chats and forms without anyone needing to know where it came from."
+    ],
+    "uses": [
+      "Using a downloaded WebP image in a document or presentation that rejects the format.",
+      "Uploading a picture to a form or portal that accepts only JPG and PNG.",
+      "Sharing an image with someone whose phone or computer cannot display WebP.",
+      "Opening a WebP file in older photo editing software."
+    ],
+    "watch": "The JPG will generally be larger than the WebP at similar quality, because WebP compression is more efficient. If the WebP was animated, a JPG keeps only a single still frame. Transparency in the WebP is also flattened, since JPG cannot store it. Keep the WebP original if storage allows, in case you need the smaller file again.",
+    "faqs": [
+      [
+        "Why do websites use WebP if it causes problems?",
+        "Because it makes pages load faster with smaller files, and modern browsers display it perfectly. The trouble only starts when you download the image and try to use it elsewhere."
+      ],
+      [
+        "Will the JPG look as good as the WebP?",
+        "At high quality settings, visually yes. The file will be somewhat bigger, and pixel-peepers might spot tiny differences, but normal viewing is unaffected."
+      ],
+      [
+        "What happens if my WebP is animated?",
+        "JPG is a still-image format, so you get one frame. If the animation matters, keep the WebP or convert to GIF instead."
+      ],
+      [
+        "Can I convert the JPG back to WebP later?",
+        "Yes, with the JPG to WebP converter. Just know each lossy conversion trims a little quality, so keep an original where possible."
+      ]
+    ],
+    "tools": [
+      [
+        "jpg-to-webp",
+        "JPG to WebP"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "jpg-to-png",
+        "JPG to PNG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "webp-to-png": {
+    "intro": [
+      "WebP serves images efficiently on websites, but it is still unwelcome in plenty of places: design tools, document editors, older operating systems and strict upload forms. PNG is the safe, lossless alternative that preserves sharp edges and transparency. Converting WebP to PNG is the choice when the image is a graphic, logo, screenshot or anything with a see-through background.",
+      "Where JPG would smudge fine lines and flatten transparency onto white, PNG keeps the image exactly as it was. That makes this the right conversion for graphics you intend to edit, overlay or print. Conversion runs locally in your browser; nothing is uploaded. It is also the safer archival choice for graphics, since PNG has been supported everywhere for decades and will remain readable."
+    ],
+    "uses": [
+      "Recovering a logo or graphic downloaded as WebP for use in design work.",
+      "Keeping a transparent background intact while moving an image out of WebP.",
+      "Editing a screenshot or diagram without JPG artifacts around the text.",
+      "Supplying an image to software or a portal that accepts PNG but not WebP."
+    ],
+    "watch": "PNG files are considerably larger than WebP, especially for photographs — a small web image can balloon to several megabytes. For plain photos with no transparency, JPG is usually the smarter target. Animated WebP files also lose their motion; PNG holds a single frame. Convert photographs to JPG instead unless you specifically need lossless pixels.",
+    "faqs": [
+      [
+        "Should I convert WebP to PNG or JPG?",
+        "Choose PNG for graphics, text, logos and transparency; choose JPG for photographs where small size matters. The image content, not habit, should decide."
+      ],
+      [
+        "Does PNG conversion preserve transparency?",
+        "Yes, unlike JPG. A transparent WebP becomes a transparent PNG, ready to place over any background."
+      ],
+      [
+        "Why is the PNG so much larger than the WebP?",
+        "PNG is lossless and stores every pixel exactly, while WebP discards detail cleverly. For photos that difference is dramatic; for simple graphics it is modest."
+      ],
+      [
+        "Will quality improve when I convert to PNG?",
+        "No, PNG preserves the WebP's pixels exactly, including any compression softness already present. It prevents further loss during editing, nothing more."
+      ]
+    ],
+    "tools": [
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ],
+      [
+        "webp-to-jpg",
+        "WebP to JPG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "crop-image",
+        "Crop Image"
+      ]
+    ]
+  },
+  "png-to-webp": {
+    "intro": [
+      "PNG images are crisp and lossless, but they are heavy — and heavy images slow down web pages, fill storage and bounce off upload limits. WebP was designed to fix exactly this, delivering similar visual quality at a fraction of the size, with transparency support that JPG lacks. Converting PNG to WebP is how you slim an image without giving up its see-through background.",
+      "Website owners, sellers and anyone sharing images online convert to WebP for faster loading and smaller attachments. Modern browsers and phones display it happily. The conversion happens in your browser, so your images never leave your device. For online shops and portfolios, that lightness translates directly into pages that feel faster and visitors who stay longer."
+    ],
+    "uses": [
+      "Speeding up a website or blog by replacing heavy PNGs with light WebP images.",
+      "Shrinking product or portfolio images while keeping transparent backgrounds.",
+      "Fitting images under upload limits that the original PNG exceeds.",
+      "Saving storage space on large image collections without visible quality loss."
+    ],
+    "watch": "Compatibility is the trade-off: some older software, portals and printers still refuse WebP, so keep the PNG if the image must go to an official form. At aggressive compression settings, fine text can soften — use high quality for screenshots and diagrams. Keep originals of anything irreplaceable. When in doubt, send JPG to officials and WebP to websites.",
+    "faqs": [
+      [
+        "How much smaller is WebP than PNG?",
+        "Commonly 50 to 80 percent smaller for graphics, and even more for photographic PNGs, at quality most viewers cannot distinguish from the original."
+      ],
+      [
+        "Does WebP keep my transparent background?",
+        "Yes. Unlike JPG, WebP supports transparency, which is one of its biggest advantages for logos and product cut-outs."
+      ],
+      [
+        "Will everyone be able to open the WebP?",
+        "All modern browsers and recent phones handle it. Older desktop software and some government portals may not, which is when JPG or PNG is safer."
+      ],
+      [
+        "Is the conversion lossless?",
+        "WebP can be near-lossless at high quality settings. A tiny amount of detail may be trimmed for size, invisible in normal use but worth knowing for archival masters."
+      ]
+    ],
+    "tools": [
+      [
+        "webp-to-png",
+        "WebP to PNG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "png-to-jpg",
+        "PNG to JPG"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ]
+    ]
+  },
+  "jpg-to-webp": {
+    "intro": [
+      "JPG has carried photographs on the internet for decades, but it is no longer the most efficient option. WebP compresses photos significantly smaller at the same visual quality, which means faster-loading pages, quicker uploads and less storage used. Converting JPG to WebP is a straightforward upgrade for images destined for the web.",
+      "Bloggers, shop owners and anyone maintaining a website convert photo libraries to WebP to keep pages snappy, especially for visitors on slow mobile connections. The same photo can shrink by a quarter or more with no visible change. Conversion runs in your browser, so nothing is uploaded in the process. Search engines also reward faster pages, so lighter images help visibility as well as visitor experience."
+    ],
+    "uses": [
+      "Speeding up website and blog pages by serving lighter WebP photos.",
+      "Reducing product image sizes for an online store without visible quality loss.",
+      "Fitting photos under strict upload or attachment size limits.",
+      "Saving storage across a large photo collection meant for online sharing."
+    ],
+    "watch": "WebP is not universally accepted yet: some portals, older editing programs and print shops still want JPG. Converting an already-compressed JPG also re-compresses it, so use high quality settings and keep the original JPG as your master. For official form uploads, JPG remains the safer bet. A quick test upload settles any doubt about a particular destination.",
+    "faqs": [
+      [
+        "How much smaller will my photo get as WebP?",
+        "Typically 25 to 35 percent smaller than an equivalent JPG, sometimes more. The saving is most valuable across many images on a web page."
+      ],
+      [
+        "Will visitors see any quality difference?",
+        "At sensible quality settings, no. WebP's compression is simply more efficient, so the same visual quality fits in fewer bytes."
+      ],
+      [
+        "Can I use WebP photos everywhere JPG works?",
+        "Almost — modern browsers and phones are fine with it. Older software and some official portals are the exceptions, so keep JPGs for those destinations."
+      ],
+      [
+        "Should I convert my whole photo archive to WebP?",
+        "For web use, yes; as your only archive copy, no. Keep original JPGs as masters and treat WebP as the lightweight publishing format."
+      ]
+    ],
+    "tools": [
+      [
+        "webp-to-jpg",
+        "WebP to JPG"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ],
+      [
+        "resize-image",
+        "Resize Image"
+      ],
+      [
+        "png-to-webp",
+        "PNG to WebP"
+      ]
+    ]
+  },
+  "mov-to-mp4": {
+    "intro": [
+      "MOV is the video format Apple devices record and edit in, and it works beautifully inside that ecosystem. Outside it, trouble starts: many Android phones, Windows players, websites and upload forms either refuse MOV or play it without sound. MP4 is the universal video format that plays virtually everywhere. Converting MOV to MP4 makes an iPhone or Mac video welcome on any device.",
+      "The conversion matters when you share a family video with Android users, upload to a portal that lists MP4 only, or edit in software that handles MOV poorly. Because both formats usually carry similar video inside, conversion is quick and quality stays high. It runs in your browser, so personal videos are never uploaded. The MP4 copy is also smaller to store and easier to back up alongside videos from other devices."
+    ],
+    "uses": [
+      "Sharing iPhone-recorded videos with Android and Windows users who cannot play MOV.",
+      "Uploading a video to a portal, course platform or form that accepts MP4 only.",
+      "Editing Apple footage in software that works better with MP4 files.",
+      "Archiving videos in one standard format that future devices will still play."
+    ],
+    "watch": "Most MOV files convert cleanly, but unusual professional codecs inside a MOV may need full re-encoding, which takes longer and can trim quality slightly. Very long or 4K videos are heavy work for a browser tab — keep the tab open and let it finish. Check that audio survived by playing the result before deleting the original.",
+    "faqs": [
+      [
+        "Why does my MOV video have no sound on Windows?",
+        "The audio inside the MOV may use a codec the player lacks. Converting to MP4 re-packages the sound in a widely supported form, which usually restores it."
+      ],
+      [
+        "Will converting MOV to MP4 reduce quality?",
+        "Barely, if at all. The video is typically re-encoded at high quality or repackaged, so the MP4 looks essentially identical in normal viewing."
+      ],
+      [
+        "Is the MP4 smaller than the MOV?",
+        "Often yes, because MP4 encoding is tuned for efficient sharing. The difference depends on the original recording settings."
+      ],
+      [
+        "Can I convert a long MOV recording in the browser?",
+        "Yes, but large files take time and memory. For very long videos, trim the parts you need first, then convert the shorter clip."
+      ]
+    ],
+    "tools": [
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "mp4-to-gif",
+        "MP4 to GIF"
+      ],
+      [
+        "mp4-to-webm",
+        "MP4 to WebM"
+      ]
+    ]
+  },
+  "mp4-to-mp3": {
+    "intro": [
+      "An MP4 carries picture and sound together, but often only the sound matters: a lecture, a song, a podcast recording, a voice note trapped inside a video. MP3 is the universal audio format — small, and playable on every phone, car stereo and music app. Converting MP4 to MP3 strips away the video and keeps a light audio file you can listen to anywhere.",
+      "Audio files are also far smaller than video, so they are easier to store, share and play with the screen off. Students convert recorded classes, and music lovers extract songs from videos they own. The extraction happens in your browser, so the video never leaves your device. Listening also works with the screen off, which saves battery during long lectures, sermons or audiobooks."
+    ],
+    "uses": [
+      "Turning a recorded lecture or class video into audio for revision on the move.",
+      "Extracting a song or speech from a video file you own for your music library.",
+      "Saving storage by keeping only the audio of talk-heavy videos.",
+      "Making a ringtone or voice clip from a favourite video moment."
+    ],
+    "watch": "The MP3 can only sound as good as the audio inside the MP4; a muffled recording stays muffled. Choose a decent bitrate — 192 kbps or higher for music — since very low settings make voices sound watery. Remember that extracting audio does not change who owns the content; keep conversions to material you have rights to use.",
+    "faqs": [
+      [
+        "How much smaller is the MP3 than the MP4?",
+        "Dramatically — often ten to twenty times smaller, because the video track is gone. An hour of speech becomes a modest audio file."
+      ],
+      [
+        "What bitrate should I choose?",
+        "For speech, 96 to 128 kbps is clear and compact. For music, 192 to 320 kbps preserves detail. Higher bitrate means larger files but better sound."
+      ],
+      [
+        "Can I extract audio from just part of the video?",
+        "Trim the video first to the section you want, then convert. That keeps the MP3 focused and avoids editing audio afterwards."
+      ],
+      [
+        "Will the MP3 play on my phone and car stereo?",
+        "Yes. MP3 is the most widely supported audio format in existence, which is precisely why it is the extraction target."
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ]
+    ]
+  },
+  "mp4-to-gif": {
+    "intro": [
+      "An MP4 is a proper video: it needs a player, a play button and usually sound. A GIF is a looping silent animation that plays itself inside chats, web pages, documents and social posts. Converting a short MP4 clip to GIF turns a moment — a reaction, a product demo, a funny few seconds — into something that animates anywhere an image can go.",
+      "GIFs shine where video cannot: email, chat stickers, help articles showing a quick step, and memes. The trade-off is size and colour, so GIF works best for short clips. Conversion happens in your browser, keeping your video private. Because a GIF needs no player controls, the moment lands instantly, exactly as intended, wherever it is pasted."
+    ],
+    "uses": [
+      "Making a looping reaction or meme clip to share in chats and social posts.",
+      "Showing a quick product feature or app step inside a help article or email.",
+      "Creating an animated preview for a video or listing thumbnail.",
+      "Sharing a silent, auto-playing moment where video uploads are not allowed."
+    ],
+    "watch": "GIF is an old format with only 256 colours per frame, so rich video can look grainy or banded, and files grow fast: a few seconds at full size can outweigh the original MP4 many times over. Keep clips short, reduce dimensions, and lower the frame rate to keep the GIF shareable.",
+    "faqs": [
+      [
+        "How long should my clip be for a good GIF?",
+        "Two to six seconds is the sweet spot. Longer clips make enormous files and lose the punchy loop that makes GIFs work."
+      ],
+      [
+        "Why is my GIF bigger than the MP4?",
+        "MP4 compresses video brilliantly; GIF barely compresses at all. Shortening the clip, shrinking dimensions and cutting frame rate are the levers that control size."
+      ],
+      [
+        "Why do colours look washed out in the GIF?",
+        "GIF supports only 256 colours per frame, so gradients and rich scenes get approximated. Simple, bold visuals survive best."
+      ],
+      [
+        "Will the GIF have sound?",
+        "No, GIFs are silent by design. If the audio matters, share the MP4 instead, or pair the GIF with a caption."
+      ]
+    ],
+    "tools": [
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "mov-to-mp4",
+        "MOV to MP4"
+      ],
+      [
+        "compress-image",
+        "Compress Image"
+      ]
+    ]
+  },
+  "webm-to-mp4": {
+    "intro": [
+      "WebM is an open video format built for the web, and browsers love it: small files, good quality, no licensing fuss. Away from the browser, support thins out — many phones, TVs, editing apps and upload forms cannot handle WebM at all. MP4 is the format the rest of the world speaks. Converting WebM to MP4 takes a web video and makes it playable and editable everywhere.",
+      "Screen recordings and downloaded web clips frequently arrive as WebM, then refuse to open in the editor or refuse to upload. Conversion fixes that in one step. It runs locally in your browser, so recordings of your screen are never uploaded anywhere. It also future-proofs the clip: MP4 support is so universal that the file will remain playable for years."
+    ],
+    "uses": [
+      "Opening a WebM screen recording in video editing software that rejects the format.",
+      "Sharing a web clip with people whose phones or TVs cannot play WebM.",
+      "Uploading a video to platforms and portals that accept MP4 only.",
+      "Archiving recordings in the most widely supported video format."
+    ],
+    "watch": "Conversion re-encodes the video, so very large files take a while in a browser tab — keep it open until finished. If the WebM has transparency, MP4 cannot keep it and the background becomes solid. Quality stays close to the original at sensible settings, but repeated conversions between formats gradually soften the picture.",
+    "faqs": [
+      [
+        "Why will my WebM not open in my editor?",
+        "Many editors, especially older ones, never added WebM support. MP4 is their native tongue, so converting first removes the obstacle."
+      ],
+      [
+        "Will the MP4 be larger than the WebM?",
+        "Often somewhat larger, because WebM's compression is very efficient. The gain is compatibility, and the size difference is usually acceptable."
+      ],
+      [
+        "Does conversion keep the audio in sync?",
+        "Yes, audio and video are converted together and remain aligned. Play the result once to confirm before deleting the original."
+      ],
+      [
+        "Can I convert WebM with a transparent background?",
+        "You can, but MP4 has no transparency, so the see-through areas become a solid colour. Keep the WebM if the transparency is essential."
+      ]
+    ],
+    "tools": [
+      [
+        "mp4-to-webm",
+        "MP4 to WebM"
+      ],
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ],
+      [
+        "mov-to-mp4",
+        "MOV to MP4"
+      ]
+    ]
+  },
+  "mp4-to-webm": {
+    "intro": [
+      "MP4 plays everywhere, but it is not the leanest format for the web. WebM was created specifically for online video, squeezing comparable quality into smaller files that stream faster and cost less bandwidth. Converting MP4 to WebM is how website owners and creators make pages with video load quickly, especially for visitors on mobile data.",
+      "Smaller files also mean cheaper hosting and smoother playback on slow connections. Modern browsers all play WebM natively, so for web publishing it is an easy win. Conversion runs in your browser, with nothing uploaded to a server. For creators publishing tutorials or product clips, that efficiency means more viewers finish loading and actually watch. It is a publishing optimisation, not a replacement for your master file."
+    ],
+    "uses": [
+      "Embedding video on a website or landing page without slowing it down.",
+      "Reducing bandwidth costs for frequently viewed product or demo videos.",
+      "Sharing clips online where smaller files upload and stream faster.",
+      "Preparing looping background videos for web pages."
+    ],
+    "watch": "WebM's weakness is life outside the browser: some phones, TVs, editors and portals still cannot open it, so keep the MP4 as your master copy. Encoding WebM is also computationally heavier, meaning large videos take longer to convert. For sharing with family or uploading to official portals, MP4 remains safer.",
+    "faqs": [
+      [
+        "How much smaller is WebM than MP4?",
+        "Often 20 to 40 percent smaller at similar quality, which adds up quickly on a busy web page or a large video library."
+      ],
+      [
+        "Will all my website visitors be able to play WebM?",
+        "Modern browsers on phones and computers all support it. Very old devices are the rare exception, and many sites offer MP4 as a fallback."
+      ],
+      [
+        "Does WebM support transparency?",
+        "Yes, unlike MP4. That makes it popular for animated graphics and overlays on web pages."
+      ],
+      [
+        "Should I delete the MP4 after converting?",
+        "No. Keep MP4 as the universal master and treat WebM as the web-optimised publishing copy."
+      ]
+    ],
+    "tools": [
+      [
+        "webm-to-mp4",
+        "WebM to MP4"
+      ],
+      [
+        "trim-video",
+        "Trim Video"
+      ],
+      [
+        "mp4-to-gif",
+        "MP4 to GIF"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ]
+    ]
+  },
+  "wav-to-mp3": {
+    "intro": [
+      "WAV is uncompressed audio: every detail of the recording stored exactly, which is why studios and recorders love it — and why the files are enormous. A few minutes of WAV can outweigh an entire album in MP3. MP3 compresses audio cleverly, discarding detail most ears never notice, producing files a tenth the size that play on absolutely everything.",
+      "Converting WAV to MP3 is the step between recording and sharing: voice notes, interviews, lectures and music demos all become emailable, uploadable and phone-friendly. The conversion happens in your browser, so recordings stay private on your device. Podcasters and teachers rely on exactly this step before publishing episodes and lessons for listeners on phones. Small files also upload faster to hosting platforms and messaging apps alike."
+    ],
+    "uses": [
+      "Shrinking a voice recording or interview so it can be emailed or messaged.",
+      "Making recorder or studio audio playable on phones and car stereos.",
+      "Uploading audio to platforms with file-size limits that WAV exceeds.",
+      "Saving storage across a library of recordings while keeping them listenable."
+    ],
+    "watch": "MP3 conversion is lossy: detail discarded cannot be recovered, so keep the WAV master of anything precious, like original music or important interviews. Choose at least 192 kbps for music to avoid watery cymbals and smeared stereo; speech is fine lower. Converting an MP3 back to WAV later will not restore quality.",
+    "faqs": [
+      [
+        "How much smaller will the MP3 be?",
+        "Roughly ten times smaller at good quality settings. A 50 MB WAV recording typically becomes a 5 MB MP3 that sounds nearly identical."
+      ],
+      [
+        "What bitrate should I pick?",
+        "192 to 320 kbps for music, 96 to 128 kbps for speech and lectures. Higher bitrate means better sound and a larger file."
+      ],
+      [
+        "Will I hear a difference from the WAV?",
+        "At 192 kbps and above, most listeners cannot tell on ordinary speakers and earphones. Studio monitors and trained ears are the exception."
+      ],
+      [
+        "Should I keep the WAV file?",
+        "Yes, if the recording matters or may be edited later. Treat WAV as the master and MP3 as the sharing copy."
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-to-wav",
+        "MP3 to WAV"
+      ],
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "flac-to-mp3",
+        "FLAC to MP3"
+      ]
+    ]
+  },
+  "m4a-to-mp3": {
+    "intro": [
+      "M4A is the audio format Apple devices record and store music in. It sounds great and compresses efficiently, but step outside that ecosystem and compatibility gets patchy: older car stereos, some Android players, TVs and upload forms may refuse it. MP3 is the older universal standard that nothing refuses. Converting M4A to MP3 is a pure compatibility fix.",
+      "Voice memos recorded on an iPhone, songs from an Apple library and lecture recordings all hit this wall when shared. One conversion makes them playable for everyone. It runs in your browser, so personal recordings are never uploaded. Students sharing recorded lectures and professionals circulating meeting audio hit the same wall, and the same fix applies. After conversion, the file simply plays, wherever it lands."
+    ],
+    "uses": [
+      "Sharing an iPhone voice memo with someone whose device cannot play M4A.",
+      "Playing Apple-recorded audio on a car stereo, TV or older music player.",
+      "Uploading audio to a portal or platform that accepts MP3 only.",
+      "Consolidating a mixed music library into one universally playable format."
+    ],
+    "watch": "Both formats are lossy, so converting re-compresses already-compressed audio; use a high bitrate, 192 kbps or more, to keep the second squeeze inaudible. Song details like title and artist may not all carry across, so check the MP3's tags if your library depends on them. Keep originals of anything important.",
+    "faqs": [
+      [
+        "Why will my M4A not play on some devices?",
+        "M4A support is strong on Apple and modern Android devices but missing from plenty of older players, stereos and TVs. MP3 support is effectively universal."
+      ],
+      [
+        "Will quality drop when converting M4A to MP3?",
+        "Slightly in theory, because the audio is compressed twice. At 192 kbps or higher the difference is not audible in normal listening."
+      ],
+      [
+        "Are M4A and MP4 the same thing?",
+        "They are cousins: M4A is audio-only, while MP4 usually carries video too. Converting M4A to MP3 changes the audio format, not just the name."
+      ],
+      [
+        "Can I convert a long voice memo this way?",
+        "Yes. Long recordings convert fine; just keep the browser tab open until the file is ready to download."
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "mp4-to-mp3",
+        "MP4 to MP3"
+      ]
+    ]
+  },
+  "mp3-to-wav": {
+    "intro": [
+      "MP3 is built for listening: tiny files, universal playback. WAV is built for working: uncompressed audio that editing software, studios and some hardware handle without any decoding step. Converting MP3 to WAV does not add quality — nothing can restore what MP3 discarded — but it puts the audio into the raw format that certain tools and workflows demand.",
+      "Editors who need sample-accurate cuts, older equipment that only accepts WAV, and software that glitches on MP3 imports all call for this conversion. The resulting file is large but maximally compatible with professional tools. Conversion runs in your browser; your audio is never uploaded. Broadcast and presentation systems also often standardise on WAV, so conversion prevents last-minute playback surprises."
+    ],
+    "uses": [
+      "Importing audio into editing software that works best with uncompressed WAV.",
+      "Feeding audio to older hardware, samplers or players that accept WAV only.",
+      "Preparing a clip for precise editing, looping or sound design work.",
+      "Meeting a submission requirement that specifies WAV format."
+    ],
+    "watch": "Be clear-eyed about size and quality: the WAV will be roughly ten times larger than the MP3, and it will sound exactly like the MP3, artifacts included. If you are converting for quality, stop — find the original recording instead. Convert for compatibility and editing, and the format earns its bulk.",
+    "faqs": [
+      [
+        "Does converting MP3 to WAV improve sound quality?",
+        "No. The WAV faithfully stores the MP3's sound, including its compression artifacts. Quality lost when the MP3 was made cannot come back."
+      ],
+      [
+        "Why is the WAV file so much bigger?",
+        "WAV stores every audio sample uncompressed, while MP3 discards most of the data. The size jump is normal and expected."
+      ],
+      [
+        "Why would an editor ask for WAV?",
+        "Uncompressed audio edits cleanly, loops precisely and avoids repeated compression losses when saving. Editors prefer to compress only once, at the very end."
+      ],
+      [
+        "Can I convert the WAV back to MP3 afterwards?",
+        "Yes, but each MP3 compression trims quality again. Keep the best original you have and convert from that each time."
+      ]
+    ],
+    "tools": [
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ],
+      [
+        "flac-to-mp3",
+        "FLAC to MP3"
+      ]
+    ]
+  },
+  "ogg-to-mp3": {
+    "intro": [
+      "OGG is an open audio format loved by games, open-source software and some messaging apps, where it delivers good quality at small sizes. Its weakness is the wider world: many phones, car stereos, TVs and upload forms have never heard of it. MP3, by contrast, plays on everything ever made. Converting OGG to MP3 rescues audio trapped in a format your other devices reject.",
+      "Voice notes saved as OGG, game soundtracks and recordings from certain apps all become shareable and playable after conversion. The process runs entirely in your browser, so your audio files stay on your device. Archivists consolidating recordings from different apps also standardise on MP3 for one consistent, playable library. It removes format guesswork from every future share."
+    ],
+    "uses": [
+      "Playing OGG voice notes or recordings on a phone or player that rejects them.",
+      "Sharing audio from games or apps with people on standard devices.",
+      "Uploading audio to platforms and forms that accept MP3 only.",
+      "Adding OGG-sourced songs to a music library built around MP3."
+    ],
+    "watch": "Like M4A conversion, this re-compresses already-compressed audio, so pick a generous bitrate — 192 kbps or higher for music — to keep losses inaudible. If your OGG contains multiple channels or unusual sample rates, check the MP3 plays correctly before deleting the original. Keep masters of anything irreplaceable. A short test listen after conversion catches any surprise early.",
+    "faqs": [
+      [
+        "Why does my device not recognise OGG files?",
+        "OGG support is common in browsers and open-source apps but rare in hardware players and some phone software. MP3 support is universal, hence the conversion."
+      ],
+      [
+        "Will the MP3 sound worse than the OGG?",
+        "At high bitrates, not perceptibly. Both are lossy formats, so a generous bitrate ensures the second compression stays inaudible."
+      ],
+      [
+        "Are voice notes from messaging apps really OGG?",
+        "Often yes, saved with an .ogg or .opus extension. Converting to MP3 makes them playable and shareable anywhere."
+      ],
+      [
+        "Can I convert OGG back from MP3 later?",
+        "You can, but quality trims a little each way. Keep the original OGG if you might need it again."
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "m4a-to-mp3",
+        "M4A to MP3"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ]
+    ]
+  },
+  "flac-to-mp3": {
+    "intro": [
+      "FLAC is the audiophile's format: lossless compression that preserves every detail of the original recording in about half the space of raw audio. The price is size and compatibility — FLAC files are large, and many phones, car stereos and apps still cannot play them. MP3 trades inaudible detail for tiny files that play everywhere. Converting FLAC to MP3 makes a pristine collection portable.",
+      "This is the classic library move: keep FLAC masters at home, carry MP3 copies on the phone. Sharing a track, fitting music on a small device, or uploading to a size-limited platform all call for MP3. Conversion runs in your browser, so your music is never uploaded. Commutes, workouts and travel are where MP3 copies shine, while the FLAC originals stay safe at home."
+    ],
+    "uses": [
+      "Carrying a lossless music collection on a phone with limited storage.",
+      "Playing FLAC-sourced music on car stereos and players without FLAC support.",
+      "Sharing a track with friends in a size that messaging apps accept.",
+      "Uploading audio to platforms that cap file size or accept MP3 only."
+    ],
+    "watch": "MP3 is lossy, so the converted copy is a listening copy, not an archive — never delete FLAC masters after converting. Use 256 to 320 kbps to honour the source quality; low bitrates waste the whole point of starting from FLAC. Album art and tags generally carry over, but spot-check them in your player.",
+    "faqs": [
+      [
+        "How much smaller is MP3 than FLAC?",
+        "At high quality, roughly a quarter to a fifth of the FLAC size. A 30 MB track becomes about 7 MB, with differences most listeners cannot hear."
+      ],
+      [
+        "What bitrate respects a FLAC source?",
+        "256 or 320 kbps. Starting from a lossless master and encoding generously gives the best MP3 that track can produce."
+      ],
+      [
+        "Will I hear the difference?",
+        "On everyday earphones and speakers, almost certainly not. High-end systems and focused listening are where FLAC earns its keep."
+      ],
+      [
+        "Should I convert my whole FLAC library?",
+        "Convert copies for portable use, yes — but keep the FLAC library intact as your master archive."
+      ]
+    ],
+    "tools": [
+      [
+        "mp3-cutter",
+        "MP3 Cutter"
+      ],
+      [
+        "wav-to-mp3",
+        "WAV to MP3"
+      ],
+      [
+        "mp3-to-wav",
+        "MP3 to WAV"
+      ],
+      [
+        "ringtone-maker",
+        "Ringtone Maker"
+      ]
+    ]
+  },
+  "csv-to-xlsx": {
+    "intro": [
+      "A CSV file is data at its plainest: rows of values separated by commas, with no formatting, no formulas and no multiple sheets. That simplicity makes it perfect for exchanging data between systems, but awkward for humans to work with. XLSX is the spreadsheet format people actually edit in, with formatted cells, frozen headers, filters and formulas. Converting CSV to XLSX turns raw exported data into a workable spreadsheet.",
+      "Bank statements, sales exports, form responses and database dumps all arrive as CSV, and the first thing anyone wants is to sort, filter, format and calculate. Converting first makes all of that comfortable and preserves things like leading zeros that spreadsheets otherwise mangle. Conversion happens in your browser, so financial or personal data is never uploaded."
+    ],
+    "uses": [
+      "Turning a bank or payment export into a formatted spreadsheet for accounts work.",
+      "Opening survey or form responses with filters, frozen headers and tidy columns.",
+      "Preparing raw data for calculations, charts and pivot-style summaries.",
+      "Sharing data with colleagues who expect a proper spreadsheet, not a text file."
+    ],
+    "watch": "CSV carries no type information, so long numbers like account IDs or phone numbers can be misread as quantities, and dates may flip format depending on locale. After converting, scan ID columns and dates before trusting calculations. Very large CSVs also convert more slowly in a browser tab — give it a moment.",
+    "faqs": [
+      [
+        "Why do my ID numbers lose their leading zeros?",
+        "Spreadsheets treat 00123 as the number 123 unless the cell is marked as text. Converting carefully preserves such values; always check ID and PIN-code columns after conversion."
+      ],
+      [
+        "Can a CSV have multiple sheets in the XLSX?",
+        "A CSV is a single table, so it becomes one sheet. You can add more sheets afterwards in your spreadsheet app."
+      ],
+      [
+        "What if my CSV uses semicolons instead of commas?",
+        "Many European exports do. A good converter detects the separator automatically; if columns collapse into one, the separator was misread."
+      ],
+      [
+        "Will formulas appear in the converted file?",
+        "No, CSV stores values only. The XLSX gives you a clean table ready for you to add formulas, formatting and charts."
+      ]
+    ],
+    "tools": [
+      [
+        "xlsx-to-csv",
+        "XLSX to CSV"
+      ],
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ],
+      [
+        "csv-to-pdf",
+        "CSV to PDF"
+      ],
+      [
+        "unzip",
+        "Unzip"
+      ]
+    ]
+  },
+  "xlsx-to-csv": {
+    "intro": [
+      "XLSX is where spreadsheets live: formatted, formula-driven, often several sheets deep. CSV is where data travels: one plain table of comma-separated values that every system, database and script can read. Converting XLSX to CSV strips a spreadsheet down to its raw values so another system can import it without choking on formatting.",
+      "Uploading product lists, student records, contacts or inventory into software almost always demands CSV. It is also the format programmers and data tools prefer. Conversion runs in your browser, so lists containing personal details are never uploaded to a server. It is also the safest way to hand data to a developer or analyst, because nothing hidden rides along with the values. What you see in the table is exactly what the other system receives."
+    ],
+    "uses": [
+      "Preparing a product, price or inventory list for import into shop or billing software.",
+      "Exporting student, employee or contact records for another system to ingest.",
+      "Feeding spreadsheet data into scripts, databases or analysis tools.",
+      "Sharing a plain data table that opens identically in every program."
+    ],
+    "watch": "CSV holds one sheet and values only: extra sheets, formulas, colours and formatting are left behind, and formula cells export their calculated results. Dates and long numbers deserve a check, since systems differ on date order and may trim leading zeros. If your workbook has several sheets, convert each one you need.",
+    "faqs": [
+      [
+        "What happens to my formulas in the CSV?",
+        "They are replaced by their calculated values. CSV cannot store formulas, which is fine for import purposes but means the CSV is not an editable master."
+      ],
+      [
+        "Which sheet gets converted if I have several?",
+        "CSV supports a single table, so one sheet is exported at a time. Convert each required sheet separately and name the files clearly."
+      ],
+      [
+        "Why do special characters look broken after import?",
+        "That is an encoding mismatch, usually with names in Hindi or other scripts. UTF-8 encoding preserves them; check the importing system's setting if characters garble."
+      ],
+      [
+        "Will commas inside my text break the columns?",
+        "No, values containing commas are wrapped in quotes automatically, which is the standard CSV way of keeping columns intact."
+      ]
+    ],
+    "tools": [
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ],
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ],
+      [
+        "csv-to-pdf",
+        "CSV to PDF"
+      ],
+      [
+        "qr-code-generator",
+        "QR Code Generator"
+      ]
+    ]
+  },
+  "xlsx-to-pdf": {
+    "intro": [
+      "A spreadsheet is a working tool, endlessly editable — which is exactly what you do not want when sending figures to a client, auditor or manager. PDF freezes the sheet into fixed pages that look identical everywhere and cannot be casually altered. Converting XLSX to PDF turns live numbers into a presentable, trustworthy document.",
+      "Reports, price lists, mark sheets, invoices and statements all travel better as PDF: no shifted columns, no missing fonts, no accidental edits to a total. Conversion runs in your browser, so sensitive financial sheets are never uploaded. It also prints predictably, which matters for notices, records and anything that ends up pinned or filed on paper. Recipients need no special software to open it."
+    ],
+    "uses": [
+      "Sending a sales report, price list or statement that must not be edited.",
+      "Submitting marks, attendance or records in a fixed, printable format.",
+      "Sharing figures with people who do not have spreadsheet software.",
+      "Archiving a month-end sheet exactly as it stood on that date."
+    ],
+    "watch": "Wide sheets are the classic trap: columns can shrink to illegibility or spill onto extra pages. Check the PDF's page count and readability, and consider landscape orientation for broad tables. Also confirm totals show calculated values, and hide any helper columns you do not want recipients to see before converting.",
+    "faqs": [
+      [
+        "Will all my sheets appear in the PDF?",
+        "Yes, each sheet becomes its own set of pages in order. Remove or hide sheets meant only for your own working before converting."
+      ],
+      [
+        "Why does my table look tiny in the PDF?",
+        "A very wide sheet was squeezed onto one page width. Splitting across pages or using landscape keeps text readable; check the result before sending."
+      ],
+      [
+        "Can recipients extract the numbers from the PDF?",
+        "They can copy text with some effort, but not edit cells or formulas. For figures that must stay fixed, that is the point."
+      ],
+      [
+        "Do charts and colours survive conversion?",
+        "Yes, charts, fills and borders render into the PDF as they appear in the sheet. Give charts a quick visual check for clipped labels."
+      ]
+    ],
+    "tools": [
+      [
+        "csv-to-pdf",
+        "CSV to PDF"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ],
+      [
+        "xlsx-to-csv",
+        "XLSX to CSV"
+      ]
+    ]
+  },
+  "csv-to-pdf": {
+    "intro": [
+      "A CSV is raw data — commas and values with no presentation at all. Opening one shows a wall of text that impresses nobody and prints worse. PDF is the presentation format: fixed pages, clean tables, identical on every device. Converting CSV to PDF dresses plain exported data up as a document you can send, print or file.",
+      "Transaction lists, attendance exports, inventory dumps and form responses often need to reach people who will never open a spreadsheet. A PDF table they can read and print solves that instantly. Conversion happens in your browser, so the data never leaves your device. Managers and clients who live in email and printouts get something they can actually read, without learning a spreadsheet. The underlying data stays untouched for whoever needs it next."
+    ],
+    "uses": [
+      "Turning a transaction or payment export into a readable statement for sharing.",
+      "Printing attendance, inventory or marks data as a clean table.",
+      "Sending form responses or records to people without spreadsheet software.",
+      "Filing a dated snapshot of data that cannot be accidentally edited."
+    ],
+    "watch": "CSV has no formatting to inherit, so column widths and page breaks are decided for you — very wide data may split across pages or shrink. Long text values can wrap awkwardly, and leading zeros or date formats deserve a quick scan. For polished reports, formatting in a spreadsheet first gives more control.",
+    "faqs": [
+      [
+        "Will the PDF show a proper table with headings?",
+        "Yes, the first row is treated as the header and the data is laid out as a table across pages. Clear column names in your CSV make the PDF far more readable."
+      ],
+      [
+        "What if my CSV has too many columns for one page?",
+        "The table flows onto additional pages or scales down. Extremely wide exports read better after removing unneeded columns first."
+      ],
+      [
+        "Can I edit the data in the PDF afterwards?",
+        "Not as data — PDF is for reading and printing. Keep the CSV as your editable master and regenerate the PDF when figures change."
+      ],
+      [
+        "Why do some numbers look different in the PDF?",
+        "Values are shown as stored in the CSV. If dates or IDs were mangled in the source export, the PDF faithfully shows the same; fix the source and reconvert."
+      ]
+    ],
+    "tools": [
+      [
+        "xlsx-to-pdf",
+        "XLSX to PDF"
+      ],
+      [
+        "csv-to-xlsx",
+        "CSV to XLSX"
+      ],
+      [
+        "compress-pdf",
+        "Compress PDF"
+      ],
+      [
+        "merge-pdf",
+        "Merge PDF"
+      ]
+    ]
+  }
+}

@@ -3719,6 +3719,73 @@ adm = re.sub(r'\?v=[0-9a-f]+', '?v=' + VER, adm)
 adm = replace_block(adm, 'site:head', site_head())
 open('admin/index.html', 'w').write(adm)
 
+# --------------------------------------------------- redirect stubs (404 fix)
+# Guessed/AI-invented URLs that real visitors (mostly AI assistants citing
+# plausible-looking slugs) land on: GA4 showed ~71 views on the 404 page in
+# Dec 2026, almost all /exam-forms/<guessed-slug>/ for exams we do not carry
+# under that name. Each stub is a noindex meta-refresh page (same pattern as
+# the retired guide stubs), written directly instead of via write() so it
+# stays OUT of GENERATED and therefore out of the sitemap; the stale-file
+# guard below allowlists noindex files. Target is the nearest real page for
+# the same exam where one exists, else the hub — never a different exam
+# dressed up as the one asked for. Add new guessed slugs here as they show
+# up in GA4's 404 traffic.
+_HUB = '/exam-forms/'
+REDIRECT_STUBS = {
+    # guessed exam slugs with a nearest real page
+    'exam-forms/ap-police-constable-2026': '/exam-forms/ap-police-slprb-recruitment-2026/',
+    'exam-forms/odisha-police-constable-2026': '/exam-forms/odisha-police-constable/',
+    'exam-forms/rpsc-ras-2026': '/exam-forms/rpsc-ras-prelims-2026/',
+    'exam-forms/ibps-po-2026': '/exam-forms/ibps-po-interview-2026/',
+    'exam-forms/ssc-cgl-2026': '/exam-forms/ssc-cgl-2026-tier1-result/',
+    'exam-forms/india-post-gds-2026': '/exam-forms/india-post-gds-schedule-2-result/',
+    # guessed exam slugs we do not carry -> hub (all live exams listed there)
+    'exam-forms/jkssb-junior-assistant-2026': _HUB,
+    'exam-forms/mp-police-constable-2026': _HUB,
+    'exam-forms/assam-police-constable-2026': _HUB,
+    'exam-forms/jharkhand-police-constable-2026': _HUB,
+    'exam-forms/karnataka-police-constable-2026': _HUB,
+    'exam-forms/punjab-police-constable-2026': _HUB,
+    'exam-forms/rajasthan-police-constable-2026': _HUB,
+    'exam-forms/maharashtra-police-bharti-2026': _HUB,
+    'exam-forms/army-agniveer-2026': _HUB,
+    'exam-forms/ssc-gd-constable-2026': _HUB,
+    'exam-forms/tnpsc-group-4-2026': _HUB,
+    'exam-forms/upsssc-pet-2026': _HUB,
+    'exam-forms/jsshs-junior-resident-2026': _HUB,
+    'exam-forms/nhm-assam-staff-nurse-2026': _HUB,
+    'exam-forms/npsc-nagaland-cee-2026': _HUB,
+    'exam-forms/nabard-grade-a-2026': _HUB,
+    'exam-forms/hpsc-hcs-2026': _HUB,
+    'exam-forms/cgpsc-state-service-2026': _HUB,
+    'exam-forms/dsssb-tgt-2026': _HUB,
+    'exam-forms/bsf-constable-tradesman-2026': _HUB,
+    # other guessed paths
+    'convert/txt-to-html': '/txt-to-html/',
+    'pptx-to-pdf': '/',
+    'rrb-technician-result': '/exam-forms/rrb-technician-result/',
+    'exam-results/ssc-cgl-result-2026': '/exam-forms/ssc-cgl-2026-tier1-result/',
+    'exam-results/up-police-result-2026': '/exam-results/',
+}
+for _src, _dst in sorted(REDIRECT_STUBS.items()):
+    _path = _src + '/index.html'
+    if _path in GENERATED:
+        print('WARNING: redirect stub %s shadows a generated page, skipped' % _path)
+        continue
+    _target_file = 'index.html' if _dst == '/' else _dst.strip('/') + '/index.html'
+    if not os.path.exists(_target_file):
+        print('WARNING: redirect stub %s -> %s but target file missing' % (_path, _dst))
+    os.makedirs(os.path.dirname(_path), exist_ok=True)
+    open(_path, 'w').write(
+        '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+        '<title>Page moved — Convert Files</title>\n'
+        '<meta name="robots" content="noindex">\n'
+        '<link rel="canonical" href="%s%s">\n'
+        '<meta http-equiv="refresh" content="0; url=%s">\n'
+        '<script>location.replace("%s");</script>\n</head>\n<body>\n'
+        '<p>This page has moved. <a href="%s">Continue to ConvertFiles</a>.</p>\n'
+        '</body>\n</html>\n' % (DOMAIN, _dst, _dst, _dst, _dst))
+
 # --------------------------------------------------- sitemap, robots, ads, CNAME
 today = datetime.date.today().isoformat()
 

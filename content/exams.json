@@ -31187,7 +31187,8 @@
   "portal": "psc.ap.gov.in",
   "posts": 8,
   "slug": "appsc-assistant-director-forensic-2026",
-  "model": "appsc-forensic-ad-model-1"
+  "model": "appsc-forensic-ad-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "File No. DRDA-N/3-294/2026-27/221",
@@ -55053,7 +55054,8 @@
     }
    ]
   },
-  "model": "sbi-sco-rajbhasha-model-1"
+  "model": "sbi-sco-rajbhasha-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "csir-igib-technician-2026",
@@ -55275,7 +55277,8 @@
     }
    ]
   },
-  "model": "csir-igib-technician-model-1"
+  "model": "csir-igib-technician-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "iiit-lucknow-faculty-2026",
@@ -61485,15 +61488,16 @@
   "board_hi": "रेलवे भर्ती बोर्ड (RRB)",
   "portal": "rrb.indianrailways.gov.in",
   "posts": 5810,
-  "stage": "result-awaited",
+  "stage": "result-out",
   "dates": {
    "apply_start": "2025-10-21",
    "apply_end": "2025-11-27",
    "fee_end": "2025-11-27",
    "correction_start": null,
    "correction_end": null,
-   "exam": "CBT-2 result: 27 August 2026 · CBTST: 24 September 2026 · CBAT: 30 September 2026",
-   "exam_hi": "CBT-2 result: 27 August 2026 · CBTST: 24 September 2026 · CBAT: 30 September 2026"
+   "exam": "CBT-2 result: 27 August 2026 · CBTST: 24 September 2026 · CBAT: 30 September 2026 · DV/Medical shortlist result: 18 December 2026 (OUT, RRB-wise) · Scorecard: 22 December 2026, 7 PM (15 days)",
+   "exam_hi": "CBT-2 result: 27 August 2026 · CBTST: 24 September 2026 · CBAT: 30 September 2026 · DV/Medical shortlist result: 18 December 2026 (AA GAYA, RRB-wise) · Scorecard: 22 December 2026, 7 PM (15 din)",
+   "result": "2026-12-18"
   },
   "guide": {
    "en": null,
@@ -61504,15 +61508,11 @@
    "apply": "https://rrb.indianrailways.gov.in/",
    "notice": null,
    "site": "https://rrb.indianrailways.gov.in/",
-   "result": "https://rrb.indianrailways.gov.in/"
-  },
-  "result_expected": {
-   "en": "Awaited — no official date announced (document verification tentatively in December 2026)",
-   "hi": "Intezaar hai — koi official date ghoshit nahi hai (document verification tentatively December 2026 me)"
+   "result": "https://rrb.indianrailways.gov.in/-/image/1797601045207publish_DV.pdf/examsDocuments"
   },
   "en": {
    "name": "RRB NTPC Graduate CBAT / CBTST 2025",
-   "tagline": "RRB NTPC Graduate (CEN 06/2025) CBAT and CBTST result is awaited — the typing test was held on 24 September 2026 and the aptitude test on 30 September 2026, after the CBT-2 result of 27 August. See the status, the official RRB link, and search your roll number here when the region PDF is out. Note: this is the 2025 cycle — the new CEN 06/2026 cycle's CBT-1 has not been held yet.",
+   "tagline": "RRB NTPC Graduate (CEN 06/2025) result is OUT since 18 December 2026 — RRB-wise DV + Medical shortlist PDFs with cut-offs (Chennai 186, Siliguri 21, Jammu-Srinagar 32 shortlisted so far; other RRBs publish their own lists). Search your roll number in the official PDF box on this page, and see your CBAT/CBTST scorecard from 22 December 2026, 7 PM. Note: this is the 2025 cycle — the new CEN 06/2026 cycle's CBT-1 starts 23 December 2026.",
    "qual": "Graduate degree (post-wise conditions in the CEN)",
    "eligibility": [
     "Posts: 5,810 Graduate-level NTPC posts under CEN 06/2025 — Goods Train Manager 3,416, Junior Accounts Assistant cum Typist 921, Senior Clerk cum Typist 638, Station Master 615, Chief Commercial cum Ticket Supervisor 161 and Traffic Assistant 59.",
@@ -61584,7 +61584,7 @@
   },
   "hi": {
    "name": "RRB NTPC Graduate CBAT / CBTST 2025",
-   "tagline": "RRB NTPC Graduate (CEN 06/2025) ke CBAT aur CBTST result ka intezaar hai — typing test 24 September 2026 ko aur aptitude test 30 September 2026 ko hua tha, 27 August ke CBT-2 result ke baad. Sthiti, RRB ka official link dekho, aur region ki PDF aate hi apna roll number yahin khoj lo. Dhyaan do: ye 2025 wala cycle hai — naye CEN 06/2026 cycle ka CBT-1 abhi hua hi nahi hai.",
+   "tagline": "RRB NTPC Graduate (CEN 06/2025) ka result 18 December 2026 se AA GAYA hai — RRB-wise DV + Medical shortlist PDF cut-off ke saath (abhi tak Chennai 186, Siliguri 21, Jammu-Srinagar 32 shortlist; baaki RRB apni list khud nikalenge). Is page ke official PDF box me apna roll number khojo, aur CBAT/CBTST scorecard 22 December 2026 shaam 7 baje se dekho. Dhyaan do: ye 2025 wala cycle hai — naye CEN 06/2026 cycle ka CBT-1 23 December 2026 se shuru hai.",
    "qual": "Graduate degree (CEN me post-wise shartein)",
    "eligibility": [
     "Posts: 5,810 Graduate-level NTPC posts, CEN 06/2025 ke tahat — Goods Train Manager 3,416, Junior Accounts Assistant cum Typist 921, Senior Clerk cum Typist 638, Station Master 615, Chief Commercial cum Ticket Supervisor 161 aur Traffic Assistant 59।",
@@ -61657,7 +61657,11 @@
   "photo_kind": "upload",
   "see_also": [
    "rrb-ntpc-graduate"
-  ]
+  ],
+  "result_url": "https://rrb.indianrailways.gov.in/-/image/1797601045207publish_DV.pdf/examsDocuments",
+  "result_pdf": "https://rrb.indianrailways.gov.in/-/image/1797601045207publish_DV.pdf/examsDocuments",
+  "result_note_en": "Result OUT 18 December 2026, RRB-wise: boards have started publishing DV + Medical Examination shortlist PDFs with cut-offs (RRB Chennai 186 shortlisted, RRB Siliguri 21, RRB Jammu-Srinagar 32 — other RRBs publish their own lists on their websites). The PDF search box and result button on this page open the official RRB Chennai shortlist as a sample — if you applied through another RRB, check that RRB's own CEN 06/2025 list. CBAT/CBTST scorecards go live 22 December 2026 at 7 PM for 15 days (registration number + date of birth). DV date/venue comes by e-call letter (email/SMS/website); medical is the next day, so plan for 3–4 days.",
+  "result_note_hi": "Result 18 December 2026 ko AA GAYA, RRB-wise: boards ne DV + Medical Examination shortlist PDF cut-off ke saath nikalna shuru kar diya hai (RRB Chennai 186 shortlist, RRB Siliguri 21, RRB Jammu-Srinagar 32 — baaki RRB apni list apni website par nikalenge). Is page ka PDF search box aur result button official RRB Chennai shortlist kholta hai namune ke taur par — agar tumne kisi aur RRB se apply kiya tha to usi RRB ki CEN 06/2025 list dekho. CBAT/CBTST scorecard 22 December 2026 shaam 7 baje se 15 din ke liye live hoga (registration number + date of birth). DV ki date/jagah e-call letter (email/SMS/website) se aayegi; medical agle din hota hai, isliye 3–4 din ka plan rakho."
  },
  {
   "slug": "rrb-ntpc-undergraduate-2025-result",
@@ -62924,7 +62928,11 @@
    ]
   },
   "model": "uppsc-pcs-gs1-model-1",
-  "admit_page": true
+  "admit_page": true,
+  "result_expected": {
+   "en": "On hold — Allahabad High Court (Lucknow Bench) stayed declaration of the Prelims result on 14 December 2026; no new date until the court matter is decided. Official answer key is out (12 December), objections closed 19 December 2026, 5 PM.",
+   "hi": "Ruka hua hai — Allahabad High Court (Lucknow Bench) ne 14 December 2026 ko Prelims result ghoshit karne par rok laga di hai; court ke faisle tak koi nayi date nahi. Official answer key aa gayi hai (12 December), aapatti 19 December 2026, 5 PM ko band ho gayi."
+  }
  },
  {
   "slug": "ibps-po-interview-2026",
@@ -65041,7 +65049,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "svnirtar-cdeic-contractual-2026",
@@ -72684,7 +72693,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "dhs-tiruvannamalai-nhm-2026",

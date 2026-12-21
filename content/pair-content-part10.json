@@ -1,0 +1,1227 @@
+{
+ "flac-to-m4a": {
+  "intro": [
+   "FLAC, created by Josh Coalson in 2001, compresses audio losslessly: files shrink to roughly half the size of WAV, yet every sample of the original recording is preserved exactly, which is why collectors and hi-res download stores trust it. M4A is AAC in an MP4 container, lossy but small, and native to Apple's entire ecosystem.",
+   "Convert FLAC to M4A when your lossless library needs to fit on a phone, play in a car, or reach an iPhone user who cannot open FLAC at all. The conversion runs in your browser, so your music collection is never uploaded anywhere."
+  ],
+  "uses": [
+   "Fit a large FLAC album collection onto a phone with limited storage for daily listening.",
+   "Play lossless rips in a car stereo or on a TV that supports M4A but not FLAC.",
+   "Share an album with an iPhone-using friend in a format their Music app accepts.",
+   "Upload a track to a platform with strict file-size limits while keeping decent quality."
+  ],
+  "watch": "This step is one-way: AAC discards audio detail permanently, so the M4A can never be turned back into the original FLAC. Keep your FLAC files as the archive and treat M4A as a portable copy. High-resolution 24-bit FLAC is also reduced to standard AAC, so the hi-res advantage does not carry over.",
+  "faqs": [
+   [
+    "Will I hear the difference from FLAC?",
+    "On phone earbuds or a car stereo, at a good bitrate such as 256 kbps, most people cannot reliably tell. On revealing home equipment with quiet, detailed recordings, trained listeners sometimes can, which is why the FLAC archive matters."
+   ],
+   [
+    "What bitrate should I choose for music?",
+    "Around 256 kbps stereo AAC is transparent for most listeners and still far smaller than FLAC. For casual listening or speech-heavy content, 128 to 160 kbps saves more space with only a modest quality cost."
+   ],
+   [
+    "Is there a lossless M4A option?",
+    "Yes, ALAC stores lossless audio inside the same M4A container and suits Apple devices. It stays much larger than AAC though, so choose it only when lossless quality on Apple hardware is the actual goal."
+   ],
+   [
+    "Do tags and cover art survive?",
+    "Title, artist, album and track numbers normally carry across, and embedded artwork usually does too. It is still worth spot-checking a converted album, because unusual custom tags may not have an AAC equivalent."
+   ]
+  ],
+  "tools": [
+   [
+    "flac-to-mp3",
+    "FLAC to MP3"
+   ],
+   [
+    "flac-to-wav",
+    "FLAC to WAV"
+   ],
+   [
+    "flac-to-aac",
+    "FLAC to AAC"
+   ],
+   [
+    "flac-to-ogg",
+    "FLAC to OGG"
+   ]
+  ]
+ },
+ "csv-to-xls": {
+  "intro": [
+   "CSV is plain text: values separated by commas, an idea older than personal computers, still the universal language of bank statements, exports and data exchange. XLS is the binary workbook format of Excel 97 to 2003, carrying formatting, column widths and multiple sheets inside a single structured file that older software was built around.",
+   "Convert CSV to XLS when a legacy accounting package, an old government template or a colleague's ageing Excel installation insists on the classic .xls extension. Your data is processed in your browser and never uploaded, which matters when the file holds accounts or customer records."
+  ],
+  "uses": [
+   "Prepare bank or sales data for older accounting software that only imports .xls files.",
+   "Fill a government or institutional template still issued in the Excel 97-2003 format.",
+   "Send a data export to a colleague whose old Excel version opens XLS more reliably.",
+   "Turn a raw system export into a workbook that opens with proper columns, ready to format."
+  ],
+  "watch": "XLS has hard limits from its era: a maximum of 65,536 rows and 256 columns per sheet, so larger CSV data will be cut off. Long numbers such as account or Aadhaar numbers can lose precision, leading zeros in codes and phone numbers may vanish, and date-like text may be reinterpreted. Check those columns after converting.",
+  "faqs": [
+   [
+    "What happens if my CSV has more than 65,536 rows?",
+    "The extra rows cannot fit in an XLS sheet and would be lost, so split the data or use XLSX instead, which allows over a million rows. Always verify the last rows of the converted file before relying on it."
+   ],
+   [
+    "Why did leading zeros disappear from my codes?",
+    "Excel treats a value like 00123 as the number 123 unless the cell is formatted as text. This affects PIN codes, employee IDs and phone numbers, so inspect those columns and reformat them as text if needed."
+   ],
+   [
+    "Should I use XLS or XLSX for sharing?",
+    "XLSX is the modern default and better in almost every way: more rows, smaller files, wider support. Choose XLS only when a specific old program, template or portal explicitly demands the legacy format."
+   ],
+   [
+    "Can a CSV contain formulas or formatting?",
+    "No, CSV stores only values and commas, with no formulas, colours or column widths. Anything that looks like a formula in the text may be interpreted by Excel on opening, so review such cells carefully."
+   ]
+  ],
+  "tools": [
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ],
+   [
+    "csv-to-json",
+    "CSV to JSON"
+   ],
+   [
+    "xls-to-csv",
+    "XLS to CSV"
+   ],
+   [
+    "csv-to-pdf",
+    "CSV to PDF"
+   ]
+  ]
+ },
+ "json-to-sql": {
+  "intro": [
+   "JSON grew out of JavaScript in the early 2000s and became the default language of web APIs, app backends and configuration because it mirrors how programmers already think about data. SQL databases speak a different dialect: tables, rows and columns, filled by INSERT statements that have powered business systems since the 1970s.",
+   "Convert JSON to SQL when data from an API, a Firebase export or an app backup needs to land in MySQL, PostgreSQL or SQLite as proper rows. The conversion runs in your browser, so customer records and business data are never uploaded to a server."
+  ],
+  "uses": [
+   "Seed a development database with realistic records exported from an API or staging app.",
+   "Migrate product, user or order data from a JSON-based service into a relational database.",
+   "Load a supplier's JSON catalogue into your inventory system as queryable table rows.",
+   "Keep a restorable backup of app records as plain INSERT statements anyone can run."
+  ],
+  "watch": "JSON is nested and SQL tables are flat, so objects inside objects and arrays need flattening or storing as text, and you should decide that consciously. Column names come from JSON keys, types are inferred from values, and text containing quotes must be escaped correctly. Review the generated statements before running them on a live database.",
+  "faqs": [
+   [
+    "Which SQL databases can I use the output with?",
+    "Standard INSERT statements run on MySQL, PostgreSQL, SQLite and most other relational databases with little or no change. Minor dialect differences, such as quoting style, may need a quick find-and-replace for your specific system."
+   ],
+   [
+    "What happens to nested objects and arrays?",
+    "A flat table cannot hold them directly, so they are typically flattened into extra columns or stored as JSON text in one column. Decide which you need for querying before importing, rather than discovering it afterwards."
+   ],
+   [
+    "Do I need to create the table first?",
+    "Yes, create a table whose columns match the JSON keys and suitable types, then run the INSERT statements. Checking the inferred types first prevents surprises like prices stored as text or dates rejected."
+   ],
+   [
+    "How are quotes and special characters handled?",
+    "Apostrophes in names like O'Brien must be escaped, usually by doubling them, or the statement breaks. Always test the import on a copy of the database first, especially with user-generated text."
+   ]
+  ],
+  "tools": [
+   [
+    "json-to-csv",
+    "JSON to CSV"
+   ],
+   [
+    "json-to-xlsx",
+    "JSON to XLSX"
+   ],
+   [
+    "csv-to-sql",
+    "CSV to SQL"
+   ],
+   [
+    "json-to-xml",
+    "JSON to XML"
+   ]
+  ]
+ },
+ "xlsx-to-html": {
+  "intro": [
+   "XLSX, introduced with Excel 2007, is really a zip archive of XML files describing cells, styles and formulas, now the standard spreadsheet format almost everywhere. HTML is the language of web pages, and its table element is how browsers display rows and columns to anyone with a link, no office software required.",
+   "Convert XLSX to HTML when a price list, fee structure or timetable needs to live on a website or blog as real, readable text instead of a screenshot or a download. The spreadsheet is processed in your browser, so unpublished figures are never uploaded."
+  ],
+  "uses": [
+   "Publish a fee structure, price list or timetable on a website as a proper web table.",
+   "Embed comparison data in a blog post where readers can copy values instead of squinting at an image.",
+   "Share results or schedules that open instantly in any browser, with no Excel installed.",
+   "Give a web developer clean table markup instead of asking them to retype your spreadsheet."
+  ],
+  "watch": "HTML shows values, not live formulas, so totals are frozen at whatever they calculated when converted; update the page when the sheet changes. Charts, images, filters and complex merged-cell layouts may simplify or disappear, colours are approximated, and a very large sheet makes a heavy, slow web page.",
+  "faqs": [
+   [
+    "Will my formulas keep working in HTML?",
+    "No, the HTML contains the calculated values as static text. That is fine for publishing results, but if readers need to change inputs and see totals update, they need the spreadsheet itself or an interactive web tool."
+   ],
+   [
+    "Does formatting like colours and bold survive?",
+    "Basic styling such as bold, alignment, borders and cell background colours usually carries over reasonably. Conditional formatting, data bars and elaborate themes may not, so compare the result against the original before publishing."
+   ],
+   [
+    "What about a workbook with several sheets?",
+    "Each sheet becomes its own table, so decide which sheets are meant for the public. Internal workings, hidden sheets and draft calculations should be removed from the file before converting it for a website."
+   ],
+   [
+    "Can visitors copy the data from the table?",
+    "Yes, and that is often the point: text in an HTML table can be selected, copied and indexed by search engines, unlike a screenshot. Do not publish anything you would not want copied."
+   ]
+  ],
+  "tools": [
+   [
+    "xlsx-to-csv",
+    "XLSX to CSV"
+   ],
+   [
+    "xlsx-to-md",
+    "XLSX to MD"
+   ],
+   [
+    "xls-to-html",
+    "XLS to HTML"
+   ],
+   [
+    "csv-to-html",
+    "CSV to HTML"
+   ]
+  ]
+ },
+ "xlsx-to-md": {
+  "intro": [
+   "XLSX is the modern Excel workbook, a zip of XML parts holding values, formulas and styling, built for calculation rather than publishing. Markdown is the lightweight plain-text formatting John Gruber introduced in 2004; its pipe tables render neatly on GitHub, in documentation, note apps and chat tools while staying readable as raw text.",
+   "Convert XLSX to Markdown when spreadsheet data belongs in a README, project documentation, study notes or an issue tracker. You get a clean pipe table to paste anywhere, and the conversion happens in your browser, so the workbook is never uploaded."
+  ],
+  "uses": [
+   "Put a data table into a GitHub README where an Excel attachment would never be opened.",
+   "Move project plans, price lists or test results into documentation written in Markdown.",
+   "Bring spreadsheet figures into note apps like Obsidian or Notion as editable tables.",
+   "Paste structured data into a chat, forum post or issue so others can read it instantly."
+  ],
+  "watch": "Markdown tables hold values only: formulas become their last calculated results, and colours, merged cells, comments and number formats are lost. A pipe character inside your text can break the table layout, very wide sheets become unreadable, and since Markdown has no sheets, convert each needed sheet separately.",
+  "faqs": [
+   [
+    "Will the table render correctly on GitHub?",
+    "Yes, GitHub supports pipe tables with a header row and separator line, which is exactly what this conversion produces. Alignment markers can left, centre or right-align columns, matching how numbers usually read best."
+   ],
+   [
+    "What happens to my formulas and formatting?",
+    "Formulas are replaced by their calculated values, and visual formatting such as colours and merged cells disappears. Markdown is about clean structure, so keep the XLSX as the master if calculations or presentation matter."
+   ],
+   [
+    "Can I convert a large spreadsheet this way?",
+    "Technically yes, but readability suffers beyond roughly six to eight columns, especially on mobile. For big datasets, publish a summary table in Markdown and link to the full spreadsheet for the complete data."
+   ],
+   [
+    "How do I edit the table afterwards?",
+    "Just edit the plain text: each row is one line and columns are separated by pipes. Keep the separator row under the header intact, and escape any pipe characters that belong inside cell text."
+   ]
+  ],
+  "tools": [
+   [
+    "xlsx-to-html",
+    "XLSX to HTML"
+   ],
+   [
+    "xlsx-to-csv",
+    "XLSX to CSV"
+   ],
+   [
+    "md-to-html",
+    "MD to HTML"
+   ],
+   [
+    "csv-to-md",
+    "CSV to MD"
+   ]
+  ]
+ },
+ "xls-to-ods": {
+  "intro": [
+   "XLS is the older binary spreadsheet format from the Excel 97-2003 era, still found in school records, shop accounts and government attachments. ODS is the open spreadsheet format used by LibreOffice and other free office suites, built on documented standards rather than one company's legacy file layout.",
+   "Convert XLS to ODS when you want to move old workbooks into an open-source office setup without retyping sheets. This converter runs in your browser, so the workbook is not uploaded to a server; choose the file, convert it, and download the ODS copy."
+  ],
+  "uses": [
+   "Opening an old fee register in LibreOffice Calc after shifting a school computer to free software.",
+   "Archiving supplier price lists in an open format that future office programs can still read.",
+   "Sharing a marks sheet with a colleague who does not have a paid Excel licence.",
+   "Preparing a legacy stock workbook for editing on a Linux machine at a small shop."
+  ],
+  "watch": "XLS itself is limited to 65,536 rows and 256 columns per sheet, and very old macros, custom add-in functions or unusual charts may not behave identically in ODS. Check totals, dates and print settings after conversion, especially where formulas depend on locale-specific function names or external workbook links.",
+  "faqs": [
+   [
+    "Will my formulas still calculate in ODS?",
+    "Most ordinary formulas, such as sums, averages, lookups and date calculations, carry across and recalculate in ODS-compatible software. Functions invented by add-ins, old macros and links to other workbooks are the risky parts, so compare a few important totals before replacing your original XLS file."
+   ],
+   [
+    "Does converting change my row limit?",
+    "The ODS format can hold far more rows than XLS, but conversion cannot invent data that the XLS file never contained. Your existing sheets keep their current size; afterwards you can add more rows in an ODS editor, although very large sheets may become slower to open."
+   ],
+   [
+    "Will formatting and merged cells survive?",
+    "Common formatting such as bold headings, borders, column widths, number formats and merged title cells usually transfers well. Exact fonts, conditional formatting rules and chart styling can shift slightly, so open the ODS file once and inspect headings, wrapped text and page setup before sharing it."
+   ],
+   [
+    "Is my spreadsheet uploaded anywhere?",
+    "No. The conversion happens locally in your browser, which is useful for salary sheets, student marks and customer balances. Keep the tab open until the download finishes, and remember that anyone using the same computer can still see files saved in its downloads folder."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-xls",
+    "ODS to XLS"
+   ],
+   [
+    "xls-to-xlsx",
+    "XLS to XLSX"
+   ],
+   [
+    "xlsx-to-ods",
+    "XLSX to ODS"
+   ],
+   [
+    "csv-to-ods",
+    "CSV to ODS"
+   ]
+  ]
+ },
+ "ods-to-xls": {
+  "intro": [
+   "ODS is the open spreadsheet format behind LibreOffice Calc, designed so files remain readable without depending on one vendor. XLS is the much older Excel binary format; it is dated, but plenty of billing software, school portals and office computers still ask for it by name.",
+   "Convert ODS to XLS when a recipient's older system refuses modern spreadsheet files. The conversion runs in your browser with no upload, making it a quick way to produce a compatibility copy while keeping your ODS original for everyday editing."
+  ],
+  "uses": [
+   "Sending a timetable to an office whose old attendance software only imports XLS files.",
+   "Uploading marks to a portal that lists XLS among its accepted spreadsheet formats.",
+   "Giving a CA an expense sheet for a legacy accounting package that rejects ODS.",
+   "Sharing a price list with a distributor using an ageing Windows computer."
+  ],
+  "watch": "XLS stops at 65,536 rows and 256 columns per sheet, so a large ODS workbook can lose data beyond those limits. Newer functions, some chart types, macros and rich conditional formatting may also be simplified. Keep the ODS master file and treat the XLS result as a delivery copy.",
+  "faqs": [
+   [
+    "What happens if my sheet has over 65,536 rows?",
+    "Rows beyond the XLS limit cannot be stored in the converted file, so split a very large sheet into smaller sheets or remove old records before converting. Check the last rows of the result carefully; keeping your ODS original means nothing is permanently lost if you need to redo it."
+   ],
+   [
+    "Will ODS formulas work after conversion?",
+    "Standard arithmetic, text, date and lookup formulas generally convert into their XLS equivalents. Functions that exist only in newer spreadsheet programs, or formulas using whole-column tricks beyond XLS limits, may return errors, so test key totals in the program that will receive the file."
+   ],
+   [
+    "Why choose XLS instead of XLSX?",
+    "Choose XLS only when a specific old program, portal or recipient demands it. XLSX is newer, supports far larger sheets and preserves modern features better. For a one-off compatibility request, though, XLS is exactly what many legacy import screens were built to accept."
+   ],
+   [
+    "Are multiple sheets preserved?",
+    "Yes, a workbook with several sheets converts as a workbook rather than a single flat table, subject to the XLS size limits. Very long sheet names may be shortened because XLS allows fewer characters, so check tab names if formulas or instructions refer to them directly."
+   ]
+  ],
+  "tools": [
+   [
+    "xls-to-ods",
+    "XLS to ODS"
+   ],
+   [
+    "ods-to-xlsx",
+    "ODS to XLSX"
+   ],
+   [
+    "xlsx-to-xls",
+    "XLSX to XLS"
+   ],
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ]
+  ]
+ },
+ "ods-to-html": {
+  "intro": [
+   "An ODS spreadsheet is made for editing: cells, formulas and multiple sheets inside an open document package. HTML is the language of web pages, where a table can be read in any browser, linked from a notice page and viewed on a phone without office software.",
+   "Convert ODS to HTML when a timetable, result list or price table needs to go on a website or intranet. Conversion happens in your browser and nothing is uploaded, so you can publish the table while the editable ODS stays private."
+  ],
+  "uses": [
+   "Publishing a coaching institute's batch timetable as a readable web page for students.",
+   "Putting a housing society maintenance chart on a notice page residents can open on phones.",
+   "Sharing a product rate list with dealers who should view, not edit, the figures.",
+   "Embedding a workshop schedule in a blog post without forcing readers to download a file."
+  ],
+  "watch": "HTML shows values, not a living spreadsheet: formulas become their calculated results, and editing a cell on the page will not recalculate totals. Exact print layout, frozen panes, filters and some colours or merged-cell styling may also differ from Calc, so review wide tables on a mobile screen.",
+  "faqs": [
+   [
+    "Will formulas remain editable in HTML?",
+    "No. The web page displays the results your formulas produced, which is safer for publishing because visitors cannot accidentally change totals. If people need to experiment with numbers, share the ODS file instead, or publish the HTML table alongside a downloadable spreadsheet for those who need it."
+   ],
+   [
+    "Can I put the HTML table on my website?",
+    "Yes, that is the main purpose of this conversion. Open the downloaded page, or place its table markup into your site, then check headings and column widths on both desktop and phone. Very wide sheets may need horizontal scrolling, smaller text or splitting into separate tables."
+   ],
+   [
+    "What happens to multiple sheets?",
+    "Each sheet's table needs to appear in the web output in a readable order, so check that sheet headings make clear which table is which. If one sheet contains private working notes, remove it from a copy of the workbook before converting rather than publishing everything by accident."
+   ],
+   [
+    "Will colours and merged headings survive?",
+    "Basic fills, bold text, borders and merged title cells are usually represented, but a browser is not a spreadsheet editor and exact spacing can change. Treat the HTML as a presentation copy: verify important highlighted rows, such as toppers or overdue payments, before sharing the link."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-pdf",
+    "ODS to PDF"
+   ],
+   [
+    "xls-to-html",
+    "XLS to HTML"
+   ],
+   [
+    "xlsx-to-html",
+    "XLSX to HTML"
+   ],
+   [
+    "csv-to-html",
+    "CSV to HTML"
+   ]
+  ]
+ },
+ "tsv-to-pdf": {
+  "intro": [
+   "TSV stores table data as plain text, with a tab character between columns and one row per line. It is a favourite export from databases, analytics tools and older Unix systems because fields containing commas need no special quoting. PDF, by contrast, fixes a table into pages anyone can print.",
+   "Convert TSV to PDF when raw exported rows must become a report for a manager, auditor or customer. The file is processed in your browser without uploading, so internal sales or student data stays on your device while you create a shareable document."
+  ],
+  "uses": [
+   "Turning a database export of daily orders into a printable report for the shop owner.",
+   "Sending attendance rows from a biometric system to HR as a fixed PDF record.",
+   "Preparing a stock-count sheet that warehouse staff can print and tick off by hand.",
+   "Sharing survey responses with a client who should not edit the underlying data."
+  ],
+  "watch": "A PDF page has fixed width, so a TSV with many columns may shrink to tiny text, wrap awkwardly or split across pages. Long values and wide tables need checking page by page; if readability matters more than one-page width, split the data or remove columns before converting.",
+  "faqs": [
+   [
+    "Why does my table look squeezed in PDF?",
+    "TSV has no page size, margins or column widths, while PDF must fit everything onto fixed pages. Many columns therefore get compressed. Remove columns the reader does not need, shorten long headings, or split the export into two reports so the printed text remains comfortably readable."
+   ],
+   [
+    "Are tabs inside my data a problem?",
+    "In TSV, a tab always means 'next column', so a tab typed inside a note will shift the rest of that row sideways. If some rows look misaligned, inspect the source for stray tabs or line breaks inside fields and clean them before converting again."
+   ],
+   [
+    "Will numbers remain numbers in the PDF?",
+    "They will look like numbers, but PDF is a presentation format rather than a spreadsheet, so readers cannot sort or total them reliably. Keep the TSV as your working data and use the PDF for reading, printing and records where figures should not change."
+   ],
+   [
+    "Can I print the PDF directly?",
+    "Yes. Check the first and last pages in print preview, confirm headings repeat or remain understandable after page breaks, and make sure no column is cut off at the edge. For wide reports, landscape printing usually gives columns more breathing room than portrait."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-xlsx",
+    "TSV to XLSX"
+   ],
+   [
+    "csv-to-pdf",
+    "CSV to PDF"
+   ],
+   [
+    "tsv-to-html",
+    "TSV to HTML"
+   ],
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ]
+  ]
+ },
+ "xml-to-pdf": {
+  "intro": [
+   "XML describes data with nested tags, which makes it excellent for invoices, feeds, configuration and data exchange between systems, but hard for a non-technical reader to scan. PDF turns that structured information into fixed pages that can be emailed, printed and filed like any other document.",
+   "Convert XML to PDF when a bank statement feed, e-invoice data or system export must be read by a person rather than imported by software. Conversion runs in your browser with no upload, useful when the XML contains account or customer details."
+  ],
+  "uses": [
+   "Making a readable copy of an e-invoice XML for the accounts file and auditor.",
+   "Sharing product feed data with a manager who will not open raw tags.",
+   "Printing a system configuration export before a server migration meeting.",
+   "Archiving an XML report from a billing tool as a stable, human-readable record."
+  ],
+  "watch": "XML carries structure, not page design, so deeply nested tags, repeated elements and long text values must be laid out by the converter. Wide records can paginate awkwardly and attributes may be less prominent than element text. Always check that totals, dates and identifiers appear where you expect.",
+  "faqs": [
+   [
+    "Will the PDF keep the XML structure visible?",
+    "The PDF presents the data in a readable layout rather than as raw tags, which suits managers and auditors. If you need to prove the exact tag hierarchy later, archive the original XML alongside the PDF, because the PDF is a reading copy, not a replacement data file."
+   ],
+   [
+    "What if my XML is deeply nested?",
+    "Nested elements are flattened into a readable sequence, but very deep structures can produce long documents where parent-child relationships are harder to follow. Check a sample record against the source, especially repeated items such as invoice lines, to confirm nothing is grouped under the wrong heading."
+   ],
+   [
+    "Can the PDF be imported back into software?",
+    "Not reliably. Systems that consume XML expect tags and exact field names, which a PDF does not preserve in machine-readable form. Send the PDF to people and the original XML to software; mixing those roles causes import failures and manual re-entry work."
+   ],
+   [
+    "Is sensitive XML uploaded during conversion?",
+    "No, the conversion takes place in your browser, so invoice values and customer details are not sent to a server for processing. Still handle the downloaded PDF carefully, because it contains the same sensitive information in a form that is easier to forward accidentally."
+   ]
+  ],
+  "tools": [
+   [
+    "xml-to-xlsx",
+    "XML to XLSX"
+   ],
+   [
+    "xml-to-csv",
+    "XML to CSV"
+   ],
+   [
+    "json-to-pdf",
+    "JSON to PDF"
+   ],
+   [
+    "yaml-to-pdf",
+    "YAML to PDF"
+   ]
+  ]
+ },
+ "yaml-to-xlsx": {
+  "intro": [
+   "YAML is a human-friendly data format built on indentation, widely used for app configuration, deployment files and structured lists that developers edit by hand. XLSX is the modern Excel workbook format, where rows and columns make the same information easy to sort, filter and share with non-developers.",
+   "Convert YAML to XLSX when a product catalogue, test-case list or configuration inventory needs review in a spreadsheet. It runs in your browser without uploading, so internal settings and unreleased feature lists stay on your machine during conversion."
+  ],
+  "uses": [
+   "Reviewing a YAML product list with a sales team that works only in Excel.",
+   "Turning test scenarios stored as YAML into a sheet a QA lead can filter.",
+   "Auditing environment settings across services in rows a manager can scan.",
+   "Sharing course modules defined in YAML with teachers for timetable planning."
+  ],
+  "watch": "YAML allows deeply nested maps and lists, while a spreadsheet is fundamentally flat rows and columns. Nested structures must be flattened, repeated or joined into single cells, which can make relationships less obvious. Inspect records with lists inside lists before treating the XLSX as a faithful copy.",
+  "faqs": [
+   [
+    "How are nested YAML values handled?",
+    "Nested keys are typically flattened into columns or combined values so each record fits a spreadsheet row. Simple, uniform records convert cleanly; irregular nesting, such as some items having extra sub-lists, can leave blank cells or crowded text, so check the most complex record first."
+   ],
+   [
+    "Will numbers and dates stay usable?",
+    "Plain numbers usually arrive as spreadsheet numbers you can total and sort, while quoted values may remain text. Dates depend on their written format, so verify a few date cells sort chronologically rather than alphabetically before building reports or pivot tables on the converted sheet."
+   ],
+   [
+    "Can I convert the XLSX back to YAML later?",
+    "You can, but the round trip may not restore the original nesting, comments or key order exactly, because spreadsheets do not store YAML comments or indentation meaning. Keep the original YAML as the source of truth and use XLSX for review, filtering and sharing."
+   ],
+   [
+    "What if my YAML has comments?",
+    "Comments explain the file to humans but are not data, so they do not become spreadsheet cells. If a comment contains an important warning, such as 'do not change this rate', copy it into a notes column or document before sharing the XLSX with others."
+   ]
+  ],
+  "tools": [
+   [
+    "yaml-to-csv",
+    "YAML to CSV"
+   ],
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "json-to-xlsx",
+    "JSON to XLSX"
+   ],
+   [
+    "toml-to-xlsx",
+    "TOML to XLSX"
+   ]
+  ]
+ },
+ "toml-to-yaml": {
+  "intro": [
+   "TOML is a configuration format designed to be obvious to read, with key-value pairs and bracketed tables; it powers many Rust and Python project files. YAML expresses similar data through indentation and is the default language of Docker Compose, Kubernetes and countless CI pipelines.",
+   "Convert TOML to YAML when a project's settings must move into a YAML-based tool or be compared with existing YAML files. The conversion happens in your browser with nothing uploaded, which matters when configuration files mention internal hosts or service names."
+  ],
+  "uses": [
+   "Moving app settings from a TOML file into a Docker Compose style YAML layout.",
+   "Comparing a library's TOML defaults with your team's YAML configuration standards.",
+   "Preparing configuration examples for documentation that uses YAML throughout.",
+   "Migrating a small service's settings before adopting a YAML-based deployment tool."
+  ],
+  "watch": "Both formats describe similar data, but TOML's explicit types, dates and table ordering do not always map one-to-one into YAML, and comments are not preserved as data. Values that look like numbers or booleans need care in YAML, so diff the result against the original before deploying.",
+  "faqs": [
+   [
+    "Will comments from my TOML survive?",
+    "Generally no, because conversion works on the parsed data rather than the text layout, and comments are not part of that data. If comments explain why a timeout or feature flag was chosen, copy those notes into the YAML manually so the reasoning is not lost."
+   ],
+   [
+    "Are TOML tables converted correctly?",
+    "Bracketed TOML tables become nested YAML mappings, and arrays of tables become YAML lists, which is the natural equivalent structure. Deeply nested tables can look quite different once indented, so spot-check the deepest section and any list of servers, users or routes after conversion."
+   ],
+   [
+    "What happens to dates and numbers?",
+    "Numbers remain numbers, and TOML date-time values are written in a YAML-readable form, but the exact text representation may change. Check values such as version strings that must stay text; in YAML an unquoted 1.10 can be read as the number 1.1 by some parsers."
+   ],
+   [
+    "Should I keep the TOML original?",
+    "Yes, until the YAML version has been tested in the tool that will consume it. Configuration errors often surface only at startup, so run the application or pipeline once with the new file, then archive the TOML rather than deleting it immediately."
+   ]
+  ],
+  "tools": [
+   [
+    "yaml-to-toml",
+    "YAML to TOML"
+   ],
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ],
+   [
+    "json-to-yaml",
+    "JSON to YAML"
+   ],
+   [
+    "xml-to-yaml",
+    "XML to YAML"
+   ]
+  ]
+ },
+ "epub-to-png": {
+  "intro": [
+   "EPUB is the reflowable ebook format: text adapts to screen size, readers change fonts, and chapters are really small web pages inside a package. PNG is a lossless image format, ideal when a page must look exactly the same everywhere, with crisp text and no compression smudging.",
+   "Convert EPUB to PNG when you need page images for a presentation, social post, print proof or reading sample. Each page is rendered as a picture in your browser at the scale you choose, and the book itself is not uploaded."
+  ],
+  "uses": [
+   "Creating a sharp sample page image for a book launch post or store listing.",
+   "Checking how a chapter opening and its illustration render before publishing.",
+   "Adding a quoted page to slides where selectable text is not required.",
+   "Saving a cover and title page as images for a catalogue or reading list."
+  ],
+  "watch": "A PNG is a picture of a rendered page, not the book: text cannot be searched, copied or reflowed, and the layout depends on the rendering size you choose. Long books produce many images, and PNG files are larger than JPG, so convert only the pages you need where possible.",
+  "faqs": [
+   [
+    "Why choose PNG over JPG for book pages?",
+    "PNG keeps small text, line art and sharp edges clean because its compression is lossless, which suits pages, diagrams and covers with lettering. The trade-off is bigger files. For photo-heavy pages where size matters more than crisp type, JPG is usually the more practical choice."
+   ],
+   [
+    "Can I copy text from the PNG?",
+    "No, the words become pixels in an image, so copying and searching stop working unless you run OCR separately. Keep the EPUB for reading and quoting, and use PNG pages only where appearance matters, such as previews, slides, posters or social media posts."
+   ],
+   [
+    "What scale should I render at?",
+    "Choose a higher scale when the image will be printed, zoomed or cropped, because enlarging a small PNG makes text blurry. For a quick chat preview or thumbnail, a smaller scale keeps files light and uploads fast without any visible loss at that size."
+   ],
+   [
+    "Will illustrations and cover art appear?",
+    "Images embedded in the EPUB render as part of their pages, including the cover where it is included as a page. Check pages with full-bleed artwork or unusual fonts, since an ebook's flexible layout can paginate differently from the reading app you normally use."
+   ]
+  ],
+  "tools": [
+   [
+    "epub-to-jpg",
+    "EPUB to JPG"
+   ],
+   [
+    "epub-to-pdf",
+    "EPUB to PDF"
+   ],
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "png-to-jpg",
+    "PNG to JPG"
+   ]
+  ]
+ },
+ "epub-to-jpg": {
+  "intro": [
+   "EPUB ebooks reflow their text to fit phones, tablets and e-readers, which is comfortable for reading but awkward when you need a fixed visual. JPG is the everyday photo format: compact, universally supported and easy to attach, post or embed almost anywhere.",
+   "Convert EPUB to JPG when page or cover images must travel light, for example in WhatsApp messages, marketplace listings or blog posts. Pages are rendered as pictures in your browser at your chosen scale, and the ebook is never uploaded."
+  ],
+  "uses": [
+   "Sending a book's cover and sample pages to a buyer or reading group on chat.",
+   "Adding lightweight page previews to a blog review without slowing the page.",
+   "Preparing images of illustrated pages for a school project presentation.",
+   "Sharing a recipe page from a cookbook ebook with family members quickly."
+  ],
+  "watch": "JPG compression discards detail, so small text, thin lines and sharp diagrams can develop fuzzy edges, especially at low quality or small render scale. The result is also just a picture: no searchable text, no reflow, and pagination follows the render size rather than your reading app.",
+  "faqs": [
+   [
+    "Will JPG text stay readable?",
+    "At a sensible render scale and quality, body text remains clear for screen viewing and chat sharing. Very small footnotes, tables and scanned-looking pages suffer first from JPG compression; for those pages, render larger or use PNG when crispness matters more than file size."
+   ],
+   [
+    "How many images will a long book make?",
+    "Each rendered page becomes its own JPG, so a full novel can produce hundreds of files. That is useful for page-by-page previews but heavy for sharing; for most purposes the cover, contents and a few sample pages communicate the book far better."
+   ],
+   [
+    "Can I print the JPG pages?",
+    "You can, but print quality depends on the render scale you chose; a small image stretched across A4 will look soft. Render at a higher scale for printing, and remember a PDF usually handles multi-page printing, margins and page order more gracefully."
+   ],
+   [
+    "Does conversion remove ebook protection?",
+    "No. This tool renders pages from an EPUB you can already open; it is not a way around DRM or publisher restrictions. Use it for your own books, previews and fair-use samples, and keep the original EPUB for actual reading."
+   ]
+  ],
+  "tools": [
+   [
+    "epub-to-png",
+    "EPUB to PNG"
+   ],
+   [
+    "epub-to-pdf",
+    "EPUB to PDF"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "jpg-to-png",
+    "JPG to PNG"
+   ]
+  ]
+ },
+ "html-to-rtf": {
+  "intro": [
+   "HTML is built for browsers, where CSS controls layout, colours, spacing and responsive behaviour across screen sizes. RTF is a much older document format that word processors understand, carrying formatted text, headings, lists and tables in a single portable file without needing a browser.",
+   "Convert HTML to RTF when a web article, help page or email template must be edited or archived as a document. Conversion runs in your browser with no upload, so internal wiki pages and draft notices stay on your device."
+  ],
+  "uses": [
+   "Turning a help-centre article into a document a support team can annotate offline.",
+   "Saving a web notice as RTF for office records and later editing in Word.",
+   "Preparing a blog draft from an HTML editor for a reviewer who prefers documents.",
+   "Converting an HTML invoice or receipt template into an editable office file."
+  ],
+  "watch": "RTF cannot reproduce modern CSS: flexbox layouts, animations, hover effects, web fonts and responsive design are lost or simplified into flowing text. Complex tables and floated images may shift position, so check headings, lists and tables in your word processor before circulating the document.",
+  "faqs": [
+   [
+    "Will my page design look identical in RTF?",
+    "Expect the content and basic formatting, not the exact web design. Headings, bold text, lists, links and simple tables carry across, while CSS positioning, backgrounds and interactive elements do not. If appearance must match the browser precisely, PDF is the better format for that job."
+   ],
+   [
+    "Can I edit the RTF afterwards?",
+    "Yes, that is the main reason to choose RTF. It opens in common word processors, where you can revise text, restyle headings and save in another document format. Apply your office template after conversion if the document needs consistent fonts, margins and numbering."
+   ],
+   [
+    "What happens to images and links?",
+    "Links generally remain as clickable text with their addresses, while images depend on whether they are embedded or referenced from the web. Check any logo, chart or screenshot after conversion, and replace missing pictures manually rather than discovering gaps after sending the file."
+   ],
+   [
+    "Is RTF safe for sharing?",
+    "RTF is a plain document format that avoids many macro risks associated with older Word files, which is why offices still accept it. Even so, open documents from unknown sources cautiously, and remember the converted file contains the same text and links as your HTML page."
+   ]
+  ],
+  "tools": [
+   [
+    "html-to-docx",
+    "HTML to DOCX"
+   ],
+   [
+    "docx-to-rtf",
+    "DOCX to RTF"
+   ],
+   [
+    "rtf-to-html",
+    "RTF to HTML"
+   ],
+   [
+    "html-to-pdf",
+    "HTML to PDF"
+   ]
+  ]
+ },
+ "md-to-png": {
+  "intro": [
+   "Markdown is plain text where hashes, asterisks and brackets quietly stand in for headings, emphasis and links, so a README or note stays readable in any editor and ages well. PNG makes the opposite bargain: a fixed grid of pixels that looks identical everywhere, with lossless compression keeping small text crisp.",
+   "Convert when the reader should see the finished page, not the markup — a clean image for chat, slides or a post. The rendering happens in your browser, so nothing is uploaded and private notes, drafts or internal docs stay on your own device."
+  ],
+  "uses": [
+   "Share a formatted README excerpt in a chat group where raw Markdown would show as stray symbols.",
+   "Turn release notes into a single image for a social post or announcement.",
+   "Freeze a code snippet together with its heading and bullet list for a tutorial slide.",
+   "Send a checklist as a picture to someone who has no Markdown viewer installed."
+  ],
+  "watch": "Once rendered, the words are pixels: text cannot be selected, searched or edited, and links stop being clickable. A long document becomes several page images rather than one endless strip, and very wide tables or code lines may wrap awkwardly, so check the first image before sharing it.",
+  "faqs": [
+   [
+    "Will headings and lists survive?",
+    "Yes. Standard Markdown headings, bold text, lists, quotes and code blocks are rendered first, then captured as the image. Unusual extensions or raw HTML tricks may look different, so preview the result if your note depends on them."
+   ],
+   [
+    "Why did one file become several images?",
+    "Long notes are split into page-sized images so the text stays readable instead of shrinking into one giant strip. Short notes usually produce a single PNG. Keep the pages in order when you share them."
+   ],
+   [
+    "Can I edit the text afterwards?",
+    "No. A PNG holds pixels, not characters, so corrections mean editing the original Markdown and converting again. Keep the .md file as your editable master and treat the image purely as the shareable copy."
+   ],
+   [
+    "Is PNG better than JPG for text?",
+    "Usually yes. PNG is lossless, so letter edges stay sharp and backgrounds stay clean, whereas JPG compression can blur small type. The trade-off is a larger file, which rarely matters for a page of text."
+   ]
+  ],
+  "tools": [
+   [
+    "md-to-pdf",
+    "MD to PDF"
+   ],
+   [
+    "md-to-jpg",
+    "MD to JPG"
+   ],
+   [
+    "md-to-html",
+    "MD to HTML"
+   ],
+   [
+    "docx-to-png",
+    "DOCX to PNG"
+   ]
+  ]
+ },
+ "odt-to-png": {
+  "intro": [
+   "ODT is the OpenDocument text format born in the open-source office world: a zip of XML that LibreOffice and similar suites edit happily, free of any one company's control. PNG, by contrast, is a finished picture — every letter fixed in place, opening identically on any phone or computer.",
+   "Convert when someone only needs to look at the page, not open an office suite or risk the layout shifting on their machine. The conversion runs in your browser, so the document is never uploaded; letters, certificates and drafts stay private on your device."
+  ],
+  "uses": [
+   "Send a signed letter as an image that a recipient can view without office software.",
+   "Share one page of a report in a chat where attachments get previewed as pictures.",
+   "Capture a certificate or notice exactly as laid out, for records or a notice board post.",
+   "Show a form's filled page to a colleague before printing the final copy."
+  ],
+  "watch": "The image freezes the page: text can no longer be selected, searched or corrected, and a long document becomes a set of page images. If the ODT uses a font your browser lacks, a substitute may shift line breaks, so glance through every page before sending.",
+  "faqs": [
+   [
+    "Will my tables and images stay put?",
+    "Mostly yes, because the page is rendered as a picture rather than rebuilt. Complex tables, floating frames or unusual fonts can still shift slightly, so compare the PNG against the original before using it officially."
+   ],
+   [
+    "What happens to a ten-page document?",
+    "You get page images rather than one enormous picture, which keeps the text legible on a phone. Share them in sequence, or convert to PDF instead if the reader needs one continuous, printable file."
+   ],
+   [
+    "Can the reader copy text from the PNG?",
+    "No. The words become part of the picture, so copying, searching and screen-reader access are lost. If the recipient must reuse the text, send the ODT itself or a PDF alongside the image."
+   ],
+   [
+    "Why does the font look different?",
+    "ODT files name fonts but do not always carry them. When the named font is unavailable during rendering, a close substitute is used and spacing can change. Installing that font, or choosing a common one, avoids surprises."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-pdf",
+    "ODT to PDF"
+   ],
+   [
+    "odt-to-jpg",
+    "ODT to JPG"
+   ],
+   [
+    "odt-to-docx",
+    "ODT to DOCX"
+   ],
+   [
+    "docx-to-png",
+    "DOCX to PNG"
+   ]
+  ]
+ },
+ "rtf-to-epub": {
+  "intro": [
+   "RTF, Rich Text Format, dates from 1987 and survives because almost every word processor on earth can open it — bold, fonts and images described in plain, portable code. EPUB is the e-book standard: reflowable chapters in a zip package that reading apps resize to fit any screen.",
+   "Convert when a manuscript, story or manual trapped in an old RTF should live on an e-reader or phone reading app. The reshaping happens in your browser, so nothing is uploaded and an unpublished draft never leaves your device."
+  ],
+  "uses": [
+   "Turn a novel draft saved as RTF into an e-book you can proofread on your phone.",
+   "Make a training manual readable on a tablet, with text that resizes for tired eyes.",
+   "Share a family memoir as an EPUB relatives can open in any reading app.",
+   "Carry a long report as a lightweight e-book instead of a fixed-layout document."
+  ],
+  "watch": "EPUB reflows, so page numbers, headers, footers and exact line breaks disappear; tables and floating images may move or simplify. Chapter breaks depend on headings in the RTF, so a document with no heading styles may arrive as one long chapter — check the contents list.",
+  "faqs": [
+   [
+    "Will my chapters be detected?",
+    "Chapters usually follow heading styles or clear heading lines in the RTF. If everything was typed as ordinary bold text, the book may open as a single chapter; adding real headings before converting fixes that."
+   ],
+   [
+    "Do images and tables survive?",
+    "Inline images generally carry over and scale to the screen. Wide tables are the weak point: they can overflow or compress on small displays, so inspect those pages in your reading app after converting."
+   ],
+   [
+    "Why did the page count change?",
+    "EPUB has no fixed pages. The reader's font size and screen decide how much text fits, so a 200-page RTF might show as 150 or 300 screens. That flexibility is the format's whole point."
+   ],
+   [
+    "Can I edit the EPUB later?",
+    "Only awkwardly, with e-book editors. Keep the RTF as your editable original and treat the EPUB as the reading copy; for corrections, fix the RTF and convert again rather than patching the e-book."
+   ]
+  ],
+  "tools": [
+   [
+    "rtf-to-pdf",
+    "RTF to PDF"
+   ],
+   [
+    "rtf-to-docx",
+    "RTF to DOCX"
+   ],
+   [
+    "docx-to-epub",
+    "DOCX to EPUB"
+   ],
+   [
+    "rtf-to-md",
+    "RTF to MD"
+   ]
+  ]
+ },
+ "txt-to-png": {
+  "intro": [
+   "A TXT file is the humblest document there is: characters and line breaks, no fonts, no colours, readable by machines from decades ago and still the safest way to store words. PNG sits at the other end — a lossless picture that every device displays exactly as made.",
+   "Convert when plain text needs to travel as something people can simply look at: a quote, a notice, a log excerpt. It happens in your browser with no upload, so private notes, codes or personal lists never leave your device."
+  ],
+  "uses": [
+   "Turn a typed notice or quote into an image ready for a status or story post.",
+   "Share an error log excerpt as a picture when a chat app mangles plain text.",
+   "Make a price list or timetable image from a simple text file you maintain.",
+   "Send instructions as a screenshot-like image to someone who struggles with attachments."
+  ],
+  "watch": "The picture cannot be searched, selected or edited, and links or numbers inside it stop being tappable. Very long files become multiple page images, and long unbroken lines may wrap or shrink, so check readability at phone size before you post it.",
+  "faqs": [
+   [
+    "What formatting will the PNG have?",
+    "TXT carries no fonts or styling, so the text is rendered in a clean, readable typeface with your line breaks preserved. If you need headings, bold or colours, start from Markdown or a document instead."
+   ],
+   [
+    "Why did my long file split into pages?",
+    "A single endless image would be unreadable and some apps refuse very tall pictures. Page-sized images keep each screen legible; share them in order, or trim the text if only part of it matters."
+   ],
+   [
+    "Can someone copy text back out?",
+    "Not directly — they would need OCR, which can misread characters. If the exact text matters, such as a code or account detail, send the TXT file itself alongside or instead of the image."
+   ],
+   [
+    "Will Hindi or other scripts render?",
+    "Yes, as long as the TXT is saved in UTF-8, which modern editors use by default. If characters appear as boxes, re-save the file as UTF-8 and convert again; the original encoding is usually the culprit."
+   ]
+  ],
+  "tools": [
+   [
+    "txt-to-pdf",
+    "TXT to PDF"
+   ],
+   [
+    "txt-to-jpg",
+    "TXT to JPG"
+   ],
+   [
+    "txt-to-epub",
+    "TXT to EPUB"
+   ],
+   [
+    "md-to-png",
+    "MD to PNG"
+   ]
+  ]
+ },
+ "glb-to-obj": {
+  "intro": [
+   "GLB is the binary form of glTF: one compact file carrying a 3D scene's geometry, materials, textures and even animation, built for the web and AR viewers. OBJ is the veteran from the 1990s — plain-text vertices and faces that practically every modelling, printing and engineering program still understands.",
+   "Convert when a model from a web viewer, game asset pack or AR scan must enter older software that never learned glTF. The unpacking runs in your browser, so the model is not uploaded — useful for client work or unreleased product designs."
+  ],
+  "uses": [
+   "Bring an AR product model into a desktop modeller that only imports OBJ.",
+   "Extract the raw mesh from a GLB to measure, repair or re-topologise it.",
+   "Feed a web asset into a slicer or CNC tool that expects classic geometry.",
+   "Archive the geometry in a text format that will still open decades from now."
+  ],
+  "watch": "OBJ is geometry first: animation, rigging and scene structure are lost, and materials live in a separate MTL file with textures as separate images, so keep those companions together or the model arrives grey. Units can also shift, so verify the model's size after importing.",
+  "faqs": [
+   [
+    "Where did my textures go?",
+    "OBJ stores material definitions in a companion MTL file and points to texture images separately; they are not embedded like in GLB. Keep the OBJ, MTL and image files in one folder, or surfaces will render plain."
+   ],
+   [
+    "Does animation survive the conversion?",
+    "No. OBJ describes a static mesh only, so skeletal animation, morph targets and scene cameras from the GLB are dropped. If motion matters, keep the GLB as the master and use OBJ only for the shape."
+   ],
+   [
+    "Why is the model suddenly huge or tiny?",
+    "glTF measures in metres, while OBJ carries no unit information at all, so importing software guesses. Check a known dimension after import and rescale once; the geometry itself is unchanged, only its interpretation."
+   ],
+   [
+    "Is OBJ good for 3D printing?",
+    "It can be, since slicers accept OBJ, but STL or 3MF are more common for printing. OBJ's strength here is compatibility with modelling tools; for a print-ready file, convert the GLB to STL instead."
+   ]
+  ],
+  "tools": [
+   [
+    "glb-to-gltf",
+    "GLB to GLTF"
+   ],
+   [
+    "glb-to-stl",
+    "GLB to STL"
+   ],
+   [
+    "gltf-to-obj",
+    "GLTF to OBJ"
+   ],
+   [
+    "obj-to-glb",
+    "OBJ to GLB"
+   ]
+  ]
+ },
+ "obj-to-glb": {
+  "intro": [
+   "OBJ is the old, dependable text format for 3D meshes: lists of vertices and faces any program can read, with materials parked in a separate MTL file and textures as loose images. GLB, the binary glTF, packs geometry, materials and textures into one tidy file that browsers and AR apps load directly.",
+   "Convert when a model must be shared as a single file, embedded in a web page, or viewed in AR without a folder of companions. It runs in your browser with no upload, so client models and unreleased designs stay on your machine."
+  ],
+  "uses": [
+   "Publish a product model on a web page where visitors can rotate it in 3D.",
+   "Send one GLB file to a client instead of a zip of OBJ, MTL and textures.",
+   "Prepare a model for phone AR preview before manufacturing or printing it.",
+   "Move an old archive mesh into a modern game or visualisation pipeline."
+  ],
+  "watch": "GLB can only pack what it is given: if the MTL file or texture images are missing, the result is a plain grey shape. OBJ also has no animation to carry over, and because OBJ stores no units, confirm the model's real-world size after converting.",
+  "faqs": [
+   [
+    "Why is my GLB grey and untextured?",
+    "Almost always the MTL file or its texture images were not provided alongside the OBJ, so there were no materials to pack. Convert again with all companion files together and the colours should appear."
+   ],
+   [
+    "Will the GLB work in AR on phones?",
+    "Generally yes — GLB is the standard format for web and Android AR viewers, and iOS can preview it through conversion in many apps. Keep the file reasonably small so it loads quickly on mobile data."
+   ],
+   [
+    "What size will the model be?",
+    "OBJ numbers carry no units, while glTF assumes metres. A model built in centimetres can arrive a hundred times too large, so check a known measurement in the viewer and rescale if needed."
+   ],
+   [
+    "Does anything get lost from the OBJ?",
+    "Geometry and basic materials transfer well. Exotic material settings, vertex colours in some dialects, and multiple separate objects may be merged or simplified, so compare the GLB against the original before deleting anything."
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-gltf",
+    "OBJ to GLTF"
+   ],
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ]
+  ]
+ },
+ "stl-to-glb": {
+  "intro": [
+   "STL is the language of 3D printing: a mesh of triangles describing a surface, with no colour, no texture and no scene — just shape, usually in millimetres. GLB is its modern web cousin, a single binary glTF file that browsers and AR viewers open with materials, lighting and scale intact.",
+   "Convert when a printable part needs to be shown, not printed: a product page, a client preview, an AR check on a phone. The conversion happens in your browser, so the design file is never uploaded to anyone's server."
+  ],
+  "uses": [
+   "Show a printable bracket or enclosure as a rotatable model on a web page.",
+   "Send a client an AR preview of a part before committing to a print run.",
+   "Check how a scanned or modelled object sits in a real room via phone AR.",
+   "Share a design with someone who has no slicer or CAD software installed."
+  ],
+  "watch": "STL brings no colour or texture, so the GLB starts as a plain single-material model you may want to style later. Dense print meshes can make heavy GLB files, and STL's assumed millimetres may need rescaling, since glTF thinks in metres — verify the size.",
+  "faqs": [
+   [
+    "Why is the GLB one plain colour?",
+    "Because STL never stored colour or texture in the first place — only triangles. The GLB faithfully carries that bare surface; adding materials afterwards in a 3D editor is the way to dress it up."
+   ],
+   [
+    "Why is the file so large?",
+    "Print-ready STL files often contain hundreds of thousands of triangles. GLB compresses better, but it cannot invent a lighter mesh; decimating the model first gives a much smaller file for web viewing."
+   ],
+   [
+    "Will the size be correct in AR?",
+    "STL units are assumed, usually millimetres, while GLB uses metres. If the preview looks a thousand times too big or small, the unit assumption is wrong; rescale and convert again for a true-to-life preview."
+   ],
+   [
+    "Can I print from the GLB later?",
+    "Slicers prefer STL or 3MF, so keep the original STL for printing. Treat the GLB as the presentation copy — the one for browsers, clients and AR — not as a replacement master file."
+   ]
+  ],
+  "tools": [
+   [
+    "stl-to-obj",
+    "STL to OBJ"
+   ],
+   [
+    "stl-to-gltf",
+    "STL to GLTF"
+   ],
+   [
+    "glb-to-stl",
+    "GLB to STL"
+   ],
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ]
+  ]
+ },
+ "tar-to-gz": {
+  "intro": [
+   "TAR, short for tape archive, comes from the era of backup tapes: it bundles many files and folders into one stream, preserving names and permissions, but compresses nothing at all. GZ is gzip, the compression the web and Unix world run on, squeezing a single stream down hard.",
+   "Putting them together gives the classic .tar.gz: TAR gathers, gzip shrinks. Convert when a backup, source bundle or log collection must travel smaller, especially to a Linux server. It happens in your browser, so archives with private files are never uploaded."
+  ],
+  "uses": [
+   "Shrink a website backup before moving it to another server or storage.",
+   "Compress a folder of logs so months of records take a fraction of the space.",
+   "Package source code the way Linux users expect to receive it.",
+   "Reduce a TAR of documents before attaching it to an email or ticket."
+  ],
+  "watch": "The result is a gzipped tar, so opening it is a two-step job: decompress first, then untar — most tools do both in one click, but a plain .gz opener alone will show one big file. Already-compressed photos or videos inside will barely shrink further.",
+  "faqs": [
+   [
+    "Is the output .gz or .tar.gz?",
+    "Effectively .tar.gz: gzip wraps the whole TAR bundle as one compressed stream. Tools that understand tarballs open it directly; anything that only un-gzips will hand you back the inner .tar file."
+   ],
+   [
+    "Will folder structure and permissions survive?",
+    "Yes. Those details live in the TAR layer, which gzip does not touch. File names, directory layout and Unix permissions come back exactly when the archive is extracted on a suitable system."
+   ],
+   [
+    "How much smaller will it get?",
+    "Text, code and logs often shrink dramatically; JPEGs, videos and existing zip files hardly move, because they are already compressed. The gain depends entirely on what is inside your TAR."
+   ],
+   [
+    "Can I open it on Windows?",
+    "Yes, with common archive tools that handle tar.gz in one step. Without one, you would decompress the .gz first and then open the resulting .tar, which is why the double extension exists."
+   ]
+  ],
+  "tools": [
+   [
+    "tar-to-zip",
+    "TAR to ZIP"
+   ],
+   [
+    "tar-to-tgz",
+    "TAR to TGZ"
+   ],
+   [
+    "gz-to-tar",
+    "GZ to TAR"
+   ],
+   [
+    "zip-to-gz",
+    "ZIP to GZ"
+   ]
+  ]
+ },
+ "zip-to-gz": {
+  "intro": [
+   "ZIP is the universal suitcase: many files, each compressed individually, with a directory at the end so any system can list and extract them. GZ, gzip, is a different philosophy — one stream compressed as a whole, the workhorse of Linux servers, logs and web transfer.",
+   "Convert when a server, script or pipeline expects gzip rather than ZIP, or when squeezing a bundle of text-like files harder matters. The repacking runs in your browser, so the archive's contents are never uploaded anywhere."
+  ],
+  "uses": [
+   "Prepare files for a Linux server or deployment script that expects gzip.",
+   "Compress a bundle of logs or data exports more tightly than ZIP managed.",
+   "Feed an archive into a tool that reads .gz but has never heard of ZIP.",
+   "Standardise backups on the format your hosting environment prefers."
+  ],
+  "watch": "Plain gzip holds exactly one file, so a multi-file ZIP cannot keep its separate entries inside a bare .gz — contents are typically repacked as a tar.gz bundle instead. Check how your receiving tool expects it, and test-extract once before deleting the original ZIP.",
+  "faqs": [
+   [
+    "Can a .gz contain many files like ZIP?",
+    "Not by itself. Gzip compresses a single stream, so several files must first be bundled, traditionally with TAR, giving a .tar.gz. Anyone expecting to unzip individual entries from a bare .gz will be confused."
+   ],
+   [
+    "Will the file get smaller than the ZIP?",
+    "Often a little, especially with many small text files, because gzip compresses them together and shared patterns help. For photos or videos that are already compressed, expect almost no change either way."
+   ],
+   [
+    "How do I open the result?",
+    "On Linux or macOS, tar tools handle tar.gz directly. On Windows, common archive utilities open it in one step; a tool that only un-gzips will reveal the inner TAR, which then needs untarring."
+   ],
+   [
+    "Are filenames and folders preserved?",
+    "Yes, when the contents are repacked through TAR, names and directory structure ride along. What is lost is ZIP-specific extras like per-file comments or passwords, which gzip has no concept of."
+   ]
+  ],
+  "tools": [
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ],
+   [
+    "zip-to-tgz",
+    "ZIP to TGZ"
+   ],
+   [
+    "tar-to-gz",
+    "TAR to GZ"
+   ],
+   [
+    "gz-to-zip",
+    "GZ to ZIP"
+   ]
+  ]
+ },
+ "woff-to-otf": {
+  "intro": [
+   "WOFF, Web Open Font Format, wraps a font in compression and metadata made purely for browsers, so websites can load brand typefaces quickly. Desktop systems ignore it. OTF, OpenType, is the installable original: the format design tools, office suites and operating systems expect in their font menus.",
+   "Convert when a typeface you legitimately have as a web font is needed in a document, poster or design file. Unwrapping happens in your browser with no upload, so the font file never travels to a server."
+  ],
+  "uses": [
+   "Install a brand typeface for matching documents and presentations offline.",
+   "Use a web font in a design tool that only accepts desktop font files.",
+   "Recover a usable copy when the original desktop font file has been lost.",
+   "Test how a web typeface looks in print layouts before committing to it."
+  ],
+  "watch": "Conversion unwraps the font; it does not grant rights. The licence still governs desktop installation, embedding and redistribution, and a web-only licence may forbid exactly this use — check it first. Some WOFF files also carry subset glyphs only, so missing characters stay missing.",
+  "faqs": [
+   [
+    "Is converting a WOFF font legal?",
+    "That depends entirely on the font's licence, not the technology. Many licences allow format conversion for your own use; web-only licences may not permit desktop installation. Read the licence that came with the font before using the OTF."
+   ],
+   [
+    "Will all characters be present?",
+    "Only those inside the WOFF. Websites often subset fonts to the characters a page needs, dropping others to save space. If letters or symbols are missing in the OTF, they were never in the source file."
+   ],
+   [
+    "Why won't my system install the OTF?",
+    "Occasionally the unwrapped font lacks proper naming or table data that strict systems demand. Trying another machine, or checking whether the source WOFF was a valid complete font, usually reveals where the problem sits."
+   ],
+   [
+    "OTF or TTF — which should I choose?",
+    "Either installs on modern systems. OTF suits fonts with OpenType features like ligatures and alternate glyphs; if a tool insists on TTF, convert the same WOFF to TTF instead — the letterforms themselves are identical."
+   ]
+  ],
+  "tools": [
+   [
+    "woff-to-ttf",
+    "WOFF to TTF"
+   ],
+   [
+    "otf-to-woff",
+    "OTF to WOFF"
+   ],
+   [
+    "ttf-to-woff",
+    "TTF to WOFF"
+   ],
+   [
+    "html-to-png",
+    "HTML to PNG"
+   ]
+  ]
+ }
+}

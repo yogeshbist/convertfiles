@@ -1088,7 +1088,8 @@ PAIR_CONTENT = {}
 for _part in ('content/pair-content-part1.json', 'content/pair-content-part2.json',
               'content/pair-content-part3.json', 'content/pair-content-part4.json',
               'content/pair-content-part5.json', 'content/pair-content-part6.json',
-              'content/pair-content-part7.json', 'content/pair-content-part8.json'):
+              'content/pair-content-part7.json', 'content/pair-content-part8.json',
+              'content/pair-content-part9.json', 'content/pair-content-part10.json'):
     if os.path.exists(_part):
         PAIR_CONTENT.update(json.load(open(_part)))
 # Hindi twins of the same top-50 pages (Yogesh, 21 Dec 2026: content in the
@@ -1099,7 +1100,8 @@ PAIR_CONTENT_HI = {}
 for _part in ('content/pair-content-hi-part1.json', 'content/pair-content-hi-part2.json',
               'content/pair-content-hi-part3.json', 'content/pair-content-hi-part4.json',
               'content/pair-content-hi-part5.json', 'content/pair-content-hi-part6.json',
-              'content/pair-content-hi-part7.json', 'content/pair-content-hi-part8.json'):
+              'content/pair-content-hi-part7.json', 'content/pair-content-hi-part8.json',
+              'content/pair-content-hi-part9.json', 'content/pair-content-hi-part10.json'):
     if os.path.exists(_part):
         PAIR_CONTENT_HI.update(json.load(open(_part)))
 

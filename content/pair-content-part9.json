@@ -1,0 +1,1227 @@
+{
+ "avif-to-pdf": {
+  "intro": [
+   "AVIF is the still-image child of the AV1 video codec, finalised in 2019, and it squeezes photographs far harder than JPG at the same visual quality. It also carries things JPG never could: an alpha channel, 10-bit and 12-bit colour, and HDR brightness data.",
+   "PDF is the opposite kind of format: not really a picture at all, but a fixed page that every computer, phone and print shop can open identically. Converting AVIF to PDF is therefore about acceptance, not quality. The image is placed on a document page so it can be emailed, printed or uploaded where only PDF is allowed. The conversion runs in your browser, so the file is never uploaded anywhere."
+  ],
+  "uses": [
+   "Submitting a scanned certificate or photo saved as AVIF to a portal that accepts only PDF uploads.",
+   "Sending a product photograph to a print shop that wants a page-shaped file, not a web image.",
+   "Attaching an AVIF screenshot to an email thread where the recipient's older software cannot open AVIF.",
+   "Filing web-downloaded images into a document archive where everything else is stored as PDF."
+  ],
+  "watch": "A PDF page is not a photograph container with AVIF's tricks. HDR brightness is tone-mapped down to ordinary screen range, so highlights can look flatter than the original. Transparency is flattened onto the page background, usually white, and an animated AVIF sequence does not play inside the PDF — expect a still frame.",
+  "faqs": [
+   [
+    "Will the PDF look as sharp as the original AVIF?",
+    "Yes, at normal viewing and print sizes the page carries the same pixels your AVIF had, so sharpness is preserved. Only if you print the page much larger than the image's pixel dimensions will softness appear, exactly as with any raster picture."
+   ],
+   [
+    "What happens to a transparent AVIF background in PDF?",
+    "The see-through area is flattened onto the page, typically as white. If you need the transparency itself for design work, keep the AVIF or convert to PNG instead, which preserves the alpha channel properly."
+   ],
+   [
+    "Does the PDF contain searchable text from my image?",
+    "No. The AVIF is placed on the page as a picture, so any words inside it remain pixels, not selectable text. If you need the text itself, run the image through OCR separately and keep that text alongside the document."
+   ],
+   [
+    "Why is the PDF bigger than my small AVIF file?",
+    "AVIF's whole purpose is extreme compression, while a PDF page stores the image in a far less efficient way. A tiny 80 KB AVIF can honestly become a PDF several times larger."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "png-to-pdf",
+    "PNG to PDF"
+   ]
+  ]
+ },
+ "jpg-to-avif": {
+  "intro": [
+   "JPG dates to 1992 and remains the world's default photograph format, but its compression is showing its age: blocky artefacts in skies, smeared text edges, and no transparency at all. AVIF, built on the AV1 video codec and standardised in 2019, typically produces files a third to a half smaller than JPG at the same perceived quality, with smoother gradients and support for alpha and HDR.",
+   "Converting JPG to AVIF is mainly a web-performance move. Smaller images load faster, cost less bandwidth and score better on page-speed tests, which matters for shops, blogs and portfolios. The conversion happens locally in your browser, so your photographs are never uploaded to a server while they are being re-encoded."
+  ],
+  "uses": [
+   "Shrinking product photos for an online store so category pages load quickly on mobile data.",
+   "Cutting a blog's image weight before publishing, without visibly softening the photographs.",
+   "Preparing a portfolio or gallery where dozens of large JPGs would otherwise slow every visit.",
+   "Saving storage and bandwidth on a site that serves the same images thousands of times a day."
+  ],
+  "watch": "AVIF cannot restore what JPG already threw away. Existing blockiness and colour bleeding stay, and re-encoding a heavily compressed JPG can even emphasise them. Keep your original JPGs as masters, because AVIF encoding is lossy too and converting back will not return the lost detail.",
+  "faqs": [
+   [
+    "How much smaller will my JPG become as AVIF?",
+    "For typical photographs, expect roughly 30 to 50 percent savings at similar visual quality, sometimes more for smooth, low-detail scenes. Already tiny, heavily compressed JPGs shrink less, because there is little redundant information left for AVIF's smarter prediction to exploit."
+   ],
+   [
+    "Will converting JPG to AVIF improve the quality?",
+    "No, conversion can only preserve or slightly reduce quality, never invent detail the JPG discarded years ago. What AVIF improves is efficiency: the same-looking picture in fewer kilobytes. If the source JPG has visible artefacts, they will still be there, just packaged more compactly for faster delivery."
+   ],
+   [
+    "Do all browsers and phones open AVIF now?",
+    "All current major browsers support AVIF, and recent Android and Apple devices display it natively. Trouble appears on old operating systems, ageing office software and some messaging or design apps."
+   ],
+   [
+    "Should I keep the JPG after converting to AVIF?",
+    "Yes, treat the JPG as your master copy, especially for family photos or client work. AVIF is an excellent delivery format, but every lossy re-encode trims a little more information."
+   ]
+  ],
+  "tools": [
+   [
+    "jpg-to-webp",
+    "JPG to WEBP"
+   ],
+   [
+    "png-to-avif",
+    "PNG to AVIF"
+   ],
+   [
+    "webp-to-avif",
+    "WEBP to AVIF"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ]
+  ]
+ },
+ "png-to-avif": {
+  "intro": [
+   "PNG, created in the mid-1990s as a patent-free alternative to GIF, stores every pixel losslessly and supports full transparency. That honesty makes it perfect for logos, screenshots and diagrams, but photographs saved as PNG balloon to several megabytes. AVIF attacks exactly that weakness: photographic compression far stronger than JPG, while still keeping an alpha channel and smooth colour gradients.",
+   "People convert PNG to AVIF when a transparent image is simply too heavy for the web — a hero graphic, a product cut-out, a game sprite sheet. Everything runs in your browser, so design files and screenshots never leave your device during conversion."
+  ],
+  "uses": [
+   "Lightening a transparent product cut-out for a store page without losing its clean edges.",
+   "Shrinking text-heavy app screenshots that JPG would blur and PNG makes too heavy.",
+   "Speeding up a landing page whose hero illustration arrived from the designer as a huge PNG.",
+   "Reducing game or icon assets that need transparency but are downloaded by every visitor."
+  ],
+  "watch": "AVIF encoding is usually lossy, so the pixel-perfect guarantee of PNG is gone. Flat colours and sharp text edges can pick up faint ringing if quality is set low, and tiny pixel-art can soften. Transparency survives, but semi-transparent edge pixels may shift slightly against new backgrounds.",
+  "faqs": [
+   [
+    "Does AVIF keep PNG transparency intact?",
+    "Yes, AVIF has a proper alpha channel, unlike JPG, so transparent and semi-transparent areas carry over. Edge pixels are compressed like the rest of the image, so at aggressive quality settings a faint halo can appear on contrasting backgrounds."
+   ],
+   [
+    "How much size will I save from PNG to AVIF?",
+    "Photographic PNGs often shrink by 70 to 90 percent, turning multi-megabyte files into a few hundred kilobytes. Simple flat graphics save less because PNG already compresses them well. Screenshots with mixed text and photos usually land in between, still with a saving large enough to matter for page speed."
+   ],
+   [
+    "Is AVIF safe for logos and sharp diagrams?",
+    "Usually yes at good quality settings, but inspect the result zoomed in before publishing. Thin lines, small text and exact brand colours are where lossy encoding shows first. If a logo must remain mathematically exact for print or trademark use, keep delivering the PNG or, better, the original vector file."
+   ],
+   [
+    "Can I convert the AVIF back to PNG later?",
+    "You can, and the PNG will open everywhere, but it will contain only the detail AVIF kept, not the original lossless pixels. That is why the source PNG should stay in your project folder as the master, with AVIF used for delivery."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-webp",
+    "PNG to WEBP"
+   ],
+   [
+    "jpg-to-avif",
+    "JPG to AVIF"
+   ],
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "webp-to-avif",
+    "WEBP to AVIF"
+   ]
+  ]
+ },
+ "webp-to-avif": {
+  "intro": [
+   "WebP arrived from Google in 2010 and did a lot right: smaller than JPG, transparency like PNG, and even animation. For a decade it was the web's efficiency upgrade. AVIF, standardised in 2019 on top of the AV1 codec, pushes the same idea further, typically beating WebP by another 20 to 30 percent on photographs while adding 10-bit colour and HDR support WebP lacks.",
+   "Converting WebP to AVIF is a second-generation optimisation: your site already escaped JPG, and now you want the last big saving without redesigning anything. The re-encode runs in your browser, so nothing is uploaded while files are converted."
+  ],
+  "uses": [
+   "Squeezing an existing WebP photo library further before a site speed audit or relaunch.",
+   "Cutting bandwidth costs on a gallery or classifieds site serving images at large scale.",
+   "Preparing HDR-capable hero images that WebP's 8-bit colour cannot represent properly.",
+   "Standardising a mixed asset folder on one modern format for future maintenance."
+  ],
+  "watch": "This is lossy-to-lossy conversion: WebP already discarded some detail, and AVIF encoding discards a little more, so never convert the same file back and forth repeatedly. Animated WebP is a special case — a still-image conversion keeps only one frame and the motion is lost.",
+  "faqs": [
+   [
+    "Is AVIF really smaller than WebP for the same image?",
+    "For most photographs, yes — commonly 20 to 30 percent smaller at matched visual quality, thanks to AV1's more advanced prediction. Simple graphics and screenshots sometimes tie or even favour WebP."
+   ],
+   [
+    "What happens to an animated WebP in this conversion?",
+    "Animation does not survive a still-image conversion; you get a single frame as a static AVIF. If the motion matters, keep the animated WebP, or rebuild the animation from its source frames in a tool meant for animated output."
+   ],
+   [
+    "Will transparency and sharp edges survive?",
+    "Transparency carries over because both formats support alpha. Sharp edges and text are the fragile part: two rounds of lossy compression can soften them slightly. Photographs tolerate this easily, while interface screenshots deserve a zoomed-in check, and the highest quality setting is worth it for text-heavy images."
+   ],
+   [
+    "Should I replace WebP with AVIF everywhere?",
+    "For modern audiences, AVIF-first with a WebP or JPG fallback is the strongest setup. If your visitors include old devices or your images are embedded in third-party apps, WebP's wider support may still matter."
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-jpg",
+    "WEBP to JPG"
+   ],
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "jpg-to-avif",
+    "JPG to AVIF"
+   ],
+   [
+    "avif-to-webp",
+    "AVIF to WEBP"
+   ]
+  ]
+ },
+ "heic-to-gif": {
+  "intro": [
+   "HEIC is the container Apple adopted in 2017 for iPhone photos, using HEVC compression to store high-resolution, wide-colour images in roughly half the space of JPG. GIF is far older — 1987 — limited to 256 colours per frame, but universally understood and famous for one trick: simple frame-by-frame animation that plays everywhere without a video player.",
+   "Converting HEIC to GIF is rarely about quality; it is about making an iPhone photo shareable in places that reject HEIC and reward GIF, such as older forums, chat stickers or simple web pages. The conversion runs in your browser, so personal photos are not uploaded to a server just to change their format."
+  ],
+  "uses": [
+   "Sharing an iPhone photo on a forum or old website that refuses HEIC uploads entirely.",
+   "Making a simple reaction image or sticker from a phone photo for chat apps.",
+   "Dropping a picture into a presentation or document tool that only accepts classic formats.",
+   "Creating a lightweight HEIC preview for email, where size matters more than fidelity."
+  ],
+  "watch": "GIF's 256-colour limit is brutal on photographs: smooth skies and skin tones break into visible bands and speckled dithering, and the file can paradoxically end up larger than a JPG of the same photo. A single HEIC still also gains no real animation — the GIF is just one frame unless the source was a burst or Live Photo sequence, which this conversion does not assemble.",
+  "faqs": [
+   [
+    "Why does my HEIC photo look grainy as a GIF?",
+    "GIF can show only 256 colours at once, while your HEIC photo contains millions. The converter must dither — scatter dots of available colours to fake the missing shades — which reads as grain, especially in gradients."
+   ],
+   [
+    "Will the GIF be animated like a Live Photo?",
+    "No. A HEIC still converts to a single-frame GIF that does not move. Live Photo motion lives in a separate video component, not inside the still image, so it cannot be recovered from the HEIC alone."
+   ],
+   [
+    "Is GIF smaller than HEIC for the same photo?",
+    "Usually the opposite. HEIC is a modern, efficient codec, while GIF compresses photographs poorly and wastes space on its colour palette. Expect the GIF to be larger, sometimes much larger, despite looking worse."
+   ],
+   [
+    "When is HEIC to GIF actually the right choice?",
+    "When the destination insists on GIF: certain forums, sticker makers, older content systems or email tools. For general sharing, JPG opens everywhere with better quality, and PNG suits graphics. GIF earns its place for graphics and animation, not as a photograph format."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "jpg-to-gif",
+    "JPG to GIF"
+   ],
+   [
+    "heic-to-webp",
+    "HEIC to WEBP"
+   ]
+  ]
+ },
+ "svg-to-gif": {
+  "intro": [
+   "SVG is not a picture of pixels at all; it is a set of drawing instructions — paths, shapes and text — that a browser renders crisply at any size. That is why logos and icons live as SVG. GIF sits at the opposite pole: a 1987 raster format of fixed pixels, at most 256 colours, famous for looping animation and for opening absolutely everywhere, including ancient email clients.",
+   "Converting SVG to GIF means freezing the vector at one chosen size so it can go where SVG cannot: email newsletters, older content systems, chat stickers or documents that reject vector uploads. The rendering happens in your browser, so your artwork is not uploaded anywhere while it is converted."
+  ],
+  "uses": [
+   "Putting a logo into an email newsletter, where most mail clients block or ignore SVG.",
+   "Uploading an icon or badge to an older forum, marketplace or CMS that accepts only raster images.",
+   "Making a simple sticker or reaction graphic from vector artwork for chat apps.",
+   "Freezing an animated logo's key frame as a GIF for a presentation slide."
+  ],
+  "watch": "Once rasterised, the GIF has one fixed size: enlarge it and edges turn blocky, the exact problem SVG existed to solve. Gradients and soft shadows suffer under GIF's 256-colour palette and may band or dither. SVG animation and interactivity do not transfer — a still conversion captures one moment, not the motion. Transparency survives only as hard on-off pixels, so curved edges can show a pale fringe on dark backgrounds.",
+  "faqs": [
+   [
+    "What size should I render the SVG at for GIF?",
+    "Render at the largest size the GIF will actually be displayed, remembering file size grows with pixels. A GIF rendered small and stretched later will look blurry and pixelated, because unlike SVG it cannot redraw itself at the new size."
+   ],
+   [
+    "Will my animated SVG become an animated GIF?",
+    "Not through a still conversion: you receive one frame, typically the starting state. SVG animation is driven by code and timing that a simple rasteriser does not replay frame by frame."
+   ],
+   [
+    "Why do gradients look banded in the GIF?",
+    "GIF holds at most 256 colours per frame, while an SVG gradient may blend through thousands. The converter approximates the blend with the nearest available colours, producing visible steps or speckled dithering."
+   ],
+   [
+    "Does the transparent background survive?",
+    "Yes, but only as fully transparent or fully opaque pixels — GIF has no partial transparency. Anti-aliased curves that looked smooth over any background in SVG may show a light halo on dark surfaces."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "svg-to-jpg",
+    "SVG to JPG"
+   ],
+   [
+    "png-to-gif",
+    "PNG to GIF"
+   ],
+   [
+    "gif-to-svg",
+    "GIF to SVG"
+   ]
+  ]
+ },
+ "gif-to-bmp": {
+  "intro": [
+   "GIF, born in 1987 for slow dial-up connections, stores images with a palette of at most 256 colours and became the web's animation workhorse. BMP is Microsoft's plain, mostly uncompressed bitmap from the Windows 3.0 era: every pixel written out in full, no clever compression, understood by virtually every program ever written for a PC.",
+   "Converting GIF to BMP is a compatibility and editing move. Some older industrial, medical or embedded software, and a few legacy Windows tools, accept BMP and little else. A BMP also gives you raw pixels to inspect or process without palette tricks. The conversion runs in your browser, so nothing is uploaded."
+  ],
+  "uses": [
+   "Feeding a GIF graphic into older Windows or industrial software that only opens BMP files.",
+   "Extracting a single frame from an animated GIF as a full, uncompressed bitmap for editing.",
+   "Preparing images for embedded displays or legacy hardware that expects raw BMP data.",
+   "Getting exact pixel values for analysis, free of GIF's palette and dithering artefacts."
+  ],
+  "watch": "An animated GIF becomes a single still BMP — one frame, no motion, no looping. The file also grows dramatically because BMP stores pixels almost raw; a modest GIF can become several megabytes. Quality does not improve: GIF's 256-colour limit and any dithering are baked into the pixels you receive.",
+  "faqs": [
+   [
+    "Which frame of an animated GIF becomes the BMP?",
+    "A still conversion captures a single frame, typically the first, and discards the rest of the animation. If you need a specific later frame, split the GIF into frames first and convert the one you want."
+   ],
+   [
+    "Why is the BMP so much bigger than the GIF?",
+    "GIF compresses using a colour palette and pattern repetition, while BMP writes nearly every pixel out in full. A 500 KB GIF becoming a multi-megabyte BMP is normal. The extra bytes buy compatibility and raw access, not extra detail — the picture information is identical to the source frame."
+   ],
+   [
+    "Does converting to BMP improve the image quality?",
+    "No. BMP faithfully stores whatever the GIF contained, including its 256-colour banding and dither speckle. Nothing is restored, because the discarded colours were lost when the GIF was created. If you need better quality, return to the original source image rather than converting the GIF onward."
+   ],
+   [
+    "What happens to GIF transparency in BMP?",
+    "It is flattened onto a solid background, usually white or black, because classic BMP does not carry dependable transparency. Curved edges that relied on see-through pixels will show that background colour."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ],
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "png-to-bmp",
+    "PNG to BMP"
+   ]
+  ]
+ },
+ "bmp-to-avif": {
+  "intro": [
+   "BMP is the bitmap format Microsoft shipped with Windows 3.0 in 1990: pixels stored almost raw, minimal compression, enormous files, but readable by nearly everything. AVIF is its philosophical opposite — a 2019 format built on the AV1 video codec that predicts and compresses photographic content so aggressively that files often shrink by ninety percent or more compared with BMP.",
+   "Converting BMP to AVIF rescues images trapped in legacy software: screenshots from old systems, scanner output, industrial captures. What was a 10 MB attachment becomes a web-ready file a few hundred kilobytes across. The conversion happens in your browser, so even sensitive workplace captures are never uploaded to a server."
+  ],
+  "uses": [
+   "Shrinking BMP screenshots from legacy software before attaching them to email or tickets.",
+   "Publishing scanner or machine captures on a website where BMP would crawl and AVIF flies.",
+   "Archiving a folder of old BMP images at a fraction of the storage cost.",
+   "Sending product or inspection photos from BMP-only equipment to customers as modern files."
+  ],
+  "watch": "AVIF encoding is lossy, so the conversion is not bit-exact: pixel values shift slightly, which matters if the BMP is scientific, medical or measurement data rather than a picture for viewing. Extremely sharp synthetic graphics, tiny text and pixel art can soften at low quality settings.",
+  "faqs": [
+   [
+    "How much smaller is AVIF than BMP, really?",
+    "Dramatically. Because BMP stores pixels almost uncompressed, a photographic BMP of several megabytes commonly becomes an AVIF of a few hundred kilobytes — often a 90 percent-plus reduction. Even flat graphics shrink heavily."
+   ],
+   [
+    "Is any quality lost going from BMP to AVIF?",
+    "A small amount, technically: AVIF is lossy, so exact pixel values change even when the picture looks identical. For viewing, sharing and web use that trade is invisible. For data that will be measured or processed further, keep the BMP master and convert only the copy people look at."
+   ],
+   [
+    "Will the AVIF open in the software that made the BMP?",
+    "Probably not, if that software is old enough to insist on BMP. AVIF support lives in modern browsers, phones and current image tools. Convert for the audience that receives the file — web visitors, customers, colleagues on current systems — and retain BMP where the legacy workflow still operates."
+   ],
+   [
+    "Should I choose AVIF or JPG for BMP photos?",
+    "AVIF gives smaller files and cleaner gradients, and every current browser displays it. JPG remains the safer choice when the recipient's software is unknown or old, such as some office and print workflows."
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-webp",
+    "BMP to WEBP"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "jpg-to-avif",
+    "JPG to AVIF"
+   ],
+   [
+    "avif-to-bmp",
+    "AVIF to BMP"
+   ]
+  ]
+ },
+ "pdf-to-bmp": {
+  "intro": [
+   "A PDF page is a set of instructions — text, vector shapes and embedded images positioned precisely — designed to look identical everywhere. BMP is the simplest possible picture: a grid of pixels stored almost raw, the format Windows has understood since 1990. Converting PDF to BMP therefore means rendering the page, flattening all that structure into one uncompressed bitmap.",
+   "People do this when the receiving system is old or specialised: legacy document software, industrial controllers, embedded displays or analysis tools that want raw pixels with no compression in the way. The rendering runs in your browser, so the document itself is never uploaded anywhere."
+  ],
+  "uses": [
+   "Feeding a PDF page into older Windows or industrial software that accepts only BMP images.",
+   "Extracting a page as raw pixels for measurement, inspection or image-processing analysis.",
+   "Preparing a document page for an embedded display or kiosk with a simple bitmap loader.",
+   "Archiving a rendered page exactly as it looked, independent of fonts and PDF readers."
+  ],
+  "watch": "Everything structural is lost: text becomes pixels and cannot be selected, searched or edited, links die, and vector sharpness is frozen at whatever resolution you render. Render too small and text turns mushy when enlarged; render large and BMP's lack of compression makes files enormous. A multi-page PDF needs each page rendered separately — a BMP holds one image, never a document. Password-protected or DRM-restricted PDFs may refuse to render at all.",
+  "faqs": [
+   [
+    "What resolution should I render the PDF page at?",
+    "Match the destination: screen viewing needs roughly the display size, printing wants 200 to 300 DPI at final size, and analysis may need more. Because BMP files grow fast, rendering far beyond need wastes megabytes."
+   ],
+   [
+    "Can I extract the text along with the BMP?",
+    "No, a BMP contains only pixels; the words are painted into the image, not stored as characters. If you need both, extract text from the PDF separately or run OCR on the rendered page."
+   ],
+   [
+    "What happens with a multi-page PDF?",
+    "Each page becomes its own BMP image, because the format holds a single bitmap. Pages and bookmarks cannot live inside BMP. If the document structure matters, keep the PDF as the master and treat BMPs as page snapshots for the system that requires them."
+   ],
+   [
+    "Why choose BMP over PNG for a PDF page?",
+    "Only compatibility or raw-pixel access justifies it: software that reads BMP and nothing newer, or processing that wants uncompressed data. PNG renders the identical page losslessly at a fraction of the size and opens everywhere modern."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "bmp-to-pdf",
+    "BMP to PDF"
+   ],
+   [
+    "pdf-to-webp",
+    "PDF to WEBP"
+   ]
+  ]
+ },
+ "ico-to-webp": {
+  "intro": [
+   "ICO is the Windows icon container, around since the early 1990s, and it is really a bundle: the same icon stored at several sizes, from 16-pixel taskbar marks to large 256-pixel tiles, sometimes with an old BMP-based encoding inside. WebP, released by Google in 2010, is a single modern image with strong compression and proper transparency, built for fast web pages.",
+   "Converting ICO to WebP extracts the icon artwork into a format websites, documentation and design tools actually welcome. It is handy when a favicon or app icon must be shown in a web page, a README or a presentation. It all happens locally in your browser; no file leaves your device."
+  ],
+  "uses": [
+   "Showing an app or site icon inside a web page, portfolio or documentation at modern quality.",
+   "Reusing a favicon artwork in social previews or listings that reject ICO uploads.",
+   "Pulling a clean transparent icon out of a legacy Windows program for a redesign reference.",
+   "Preparing lightweight icon images for a website where every kilobyte of page weight counts."
+  ],
+  "watch": "An ICO bundles multiple sizes, but a WebP holds one image, so you receive a single rendition — typically the largest available — and the other sizes are left behind. If the source icon's biggest size is only 32 pixels, the WebP cannot invent detail and will look soft when displayed large.",
+  "faqs": [
+   [
+    "Which size from the ICO ends up in the WebP?",
+    "One rendition only, normally the largest the ICO contains, since WebP stores a single image. If you specifically need the small 16 or 32 pixel version, extract that size with an icon tool first."
+   ],
+   [
+    "Does WebP preserve the icon's transparency?",
+    "Yes, WebP supports full alpha transparency, including the soft semi-transparent edge pixels modern icons use. The converted icon will sit cleanly over any background colour, unlike a JPG version which would gain a solid box."
+   ],
+   [
+    "Why does the converted icon look blurry when enlarged?",
+    "Because the ICO's largest stored size sets the ceiling. Many older icons top out at 48 or 64 pixels, so stretching them to several hundred pixels just spreads the same information thinner."
+   ],
+   [
+    "Can I use the WebP as a website favicon?",
+    "Modern browsers accept PNG and SVG favicons most reliably; WebP favicon support exists but is less universal, and ICO remains the fallback older browsers expect. Use the WebP for displaying the icon within pages, and keep a proper ICO or PNG set for the browser tab itself."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "png-to-webp",
+    "PNG to WEBP"
+   ],
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ]
+  ]
+ },
+ "m4v-to-mp3": {
+  "faqs": [
+   [
+    "Will subtitles or chapters survive in the MP3?",
+    "No. MP3 holds one audio stream plus basic tags like title and artist, so subtitles, chapters and alternate language tracks are dropped. If chapters matter, keep an M4A version instead, since that container can store chapter information."
+   ],
+   [
+    "Which track is used if the M4V has two languages?",
+    "The converter takes the main or first audio track it finds, usually the default language. It cannot mix tracks or preview each one, so listen to the result; if the wrong language came out, the source track order caused it."
+   ],
+   [
+    "Why is the MP3 so much smaller than the video?",
+    "Because the picture track, normally the largest part of an M4V, is discarded and only compressed audio remains. An hour-long lecture can shrink from several hundred megabytes to a few tens, while a short song becomes only a few megabytes."
+   ],
+   [
+    "Can I turn the MP3 back into video later?",
+    "Not in any real sense. Converting back only wraps sound in a video container with a blank or static image. Keep the original M4V if you might ever want the visuals, subtitles or chapters again."
+   ]
+  ],
+  "intro": [
+   "M4V is Apple's variant of the MP4 container, made for iTunes and Apple TV downloads, usually holding H.264 video with AAC audio, chapter markers and sometimes alternate language tracks. MP3 is far older — a 1990s audio-only format that nearly every phone, car stereo and pocket player still plays without extra software.",
+   "People convert M4V to MP3 when the picture stops mattering: a lecture, interview or music video they only want to hear while walking or driving. The conversion runs inside your browser, so the video is not uploaded to a server and never leaves your own device."
+  ],
+  "tools": [
+   [
+    "m4v-to-m4a",
+    "M4V to M4A"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ],
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ]
+  ],
+  "uses": [
+   "Save audio from a recorded class or webinar to revise while travelling, without keeping the large video file.",
+   "Turn a music video into a track for an older MP3 player or car stereo that cannot play M4V.",
+   "Extract dialogue from a film scene for language practice, transcription or quoting in study notes.",
+   "Shrink a spoken-word video into a small audio file that shares easily on slow connections."
+  ],
+  "watch": "An M4V bought from the iTunes Store may carry FairPlay DRM, and protected files cannot be converted — the tool will fail rather than strip that protection. MP3 is also lossy, so audio taken from an already compressed AAC track cannot sound better than the source, only close to it."
+ },
+ "webm-to-aac": {
+  "faqs": [
+   [
+    "Is AAC better than the Opus already inside my WebM?",
+    "Not necessarily. Opus is a newer codec and often beats AAC at low bitrates, especially for speech. AAC's advantage is compatibility: phones, editors and car systems accept it almost everywhere, whereas Opus support outside browsers is still patchy."
+   ],
+   [
+    "Will the AAC file open on an iPhone?",
+    "Yes, AAC is Apple's preferred audio codec, so iPhones, iPads and Macs play it natively. The file may arrive with an .aac extension rather than .m4a; if an app refuses it, renaming or converting to M4A usually solves the problem."
+   ],
+   [
+    "Does converting keep stereo sound?",
+    "Yes, if the WebM audio is stereo, the AAC output keeps both channels. A mono microphone recording stays mono, though — conversion cannot invent a second channel or recreate stereo width that the original recording never captured in the first place."
+   ],
+   [
+    "Why choose AAC over MP3 for this?",
+    "At the same file size AAC generally sounds slightly clearer, particularly on cymbals, applause and other complex sounds. MP3 wins only on very old hardware. For modern phones and editors, AAC is usually the safer, better-sounding choice."
+   ]
+  ],
+  "intro": [
+   "WebM was created by Google for the open web, pairing VP8 or VP9 video with Vorbis or Opus audio in a royalty-free container browsers can play natively. AAC is the audio codec behind iTunes, YouTube and most streaming services, designed to sound cleaner than MP3 at the same bitrate.",
+   "Converting WebM to AAC makes sense when a browser recording, screen capture or downloaded clip needs to play on Apple devices, in editing software or on a system that has never heard of Opus. The extraction happens in your browser, so nothing is uploaded."
+  ],
+  "tools": [
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "webm-to-m4a",
+    "WEBM to M4A"
+   ],
+   [
+    "mp4-to-aac",
+    "MP4 to AAC"
+   ],
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ]
+  ],
+  "uses": [
+   "Pull the soundtrack from a screen recording so it can be edited in software that rejects WebM audio.",
+   "Make a voice note recorded in a browser playable on an iPhone or older media player.",
+   "Extract audio from a WebM lecture for a podcast feed that expects AAC or MP3 files.",
+   "Reuse the sound of a web animation or game capture in a presentation built elsewhere."
+  ],
+  "watch": "AAC is lossy, and the WebM's Opus or Vorbis audio was already compressed once, so re-encoding cannot restore detail that was never stored. Expect a faithful copy, not an upgrade. Very quiet recordings also stay quiet — conversion does not normalise volume or remove background noise."
+ },
+ "m4v-to-jpg": {
+  "faqs": [
+   [
+    "How sharp will the JPG be compared with a photo?",
+    "It can never exceed the video's resolution, and video frames are compressed harder than photos. A 1080p frame gives a usable 1920×1080 image, fine for screens and small prints, but it will not match a camera photo of the same scene."
+   ],
+   [
+    "Can I choose the exact second for the frame?",
+    "That depends on the frame the tool captures, so pause-worthy moments work best when the subject is still. Fast action often lands between clean frames. For a precise instant, trim the clip first so the desired moment sits near the start."
+   ],
+   [
+    "Why does the image look blocky in dark areas?",
+    "H.264 video throws away shadow detail to save space, and JPG compression adds its own losses on top. Dark, smoky or underwater scenes suffer most. A brighter frame from the same video usually produces a noticeably cleaner still image."
+   ],
+   [
+    "Is JPG or PNG better for a video frame?",
+    "JPG gives a far smaller file and suits photographs and thumbnails. PNG keeps every pixel exactly as decoded, which helps with text or diagrams, but the file can be several times larger for no visible gain on natural scenes."
+   ]
+  ],
+  "intro": [
+   "M4V is Apple's MP4-style container for iTunes and Apple TV video, typically H.264 picture with AAC sound. JPG is the photograph format from the early 1990s that every browser, phone and printer understands, using lossy compression tuned for real-world scenes rather than sharp graphics or text.",
+   "Converting M4V to JPG means grabbing a still frame — a thumbnail, a poster image or proof of a moment — instead of sharing the whole video. It runs in your browser, so the video file itself is never uploaded anywhere."
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "mp4-to-jpg",
+    "MP4 to JPG"
+   ],
+   [
+    "mov-to-jpg",
+    "MOV to JPG"
+   ],
+   [
+    "webm-to-jpg",
+    "WEBM to JPG"
+   ]
+  ],
+  "uses": [
+   "Grab a thumbnail or poster frame from a home video to use on a blog or channel page.",
+   "Capture a single moment from a recorded lesson to paste into notes or a presentation slide.",
+   "Save a frame as evidence of a product, parcel or screen state shown briefly in a clip.",
+   "Pull a still from a family video to print or frame when no separate photo exists."
+  ],
+  "watch": "You get one frame, not a photo album: a single instant frozen from moving video, so motion blur and compression artefacts from the source remain visible. DRM-protected iTunes M4V files cannot be opened at all. JPG also softens fine text, so screenshots with small writing may look fuzzy."
+ },
+ "m4v-to-png": {
+  "faqs": [
+   [
+    "Why is my PNG several megabytes for one frame?",
+    "Because PNG stores every pixel without discarding detail, and photographic frames are full of fine variation it cannot compress well. The same frame as JPG might be ten times smaller. Use PNG when quality matters, JPG when size does."
+   ],
+   [
+    "Does the PNG have a transparent background?",
+    "No. A video frame is a complete rectangle of picture with no transparency information, so the PNG is fully opaque. Transparency only appears when the source image itself has an alpha channel, which ordinary M4V video does not carry."
+   ],
+   [
+    "Will text from a tutorial stay readable?",
+    "Better than with JPG, since PNG adds no new smearing around letters. But if the video itself was low resolution or heavily compressed, small text may already be blurred in the source, and no conversion can sharpen it back."
+   ],
+   [
+    "Can I extract many frames at once?",
+    "This conversion produces a single still image from the video. For a sequence of frames you would repeat the process on trimmed clips. Keeping the original M4V remains important, because the PNG alone cannot recreate the motion."
+   ]
+  ],
+  "intro": [
+   "M4V is Apple's version of the MP4 container, used for iTunes and Apple TV downloads with H.264 video inside. PNG arrived in the mid-1990s as a patent-free replacement for GIF, storing images losslessly — every pixel exactly as decoded, with support for transparency that photographs rarely need.",
+   "People convert M4V to PNG when they want a frame without extra compression: a diagram, title card or UI screen from a tutorial where JPG smearing would hurt. The extraction runs in your browser, so the video is not uploaded to any server."
+  ],
+  "tools": [
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "mp4-to-png",
+    "MP4 to PNG"
+   ],
+   [
+    "mov-to-png",
+    "MOV to PNG"
+   ],
+   [
+    "webm-to-png",
+    "WEBM to PNG"
+   ]
+  ],
+  "uses": [
+   "Capture a diagram, chart or code screen from a tutorial video with text kept crisp and readable.",
+   "Save a title card or logo frame to reuse in documents without JPG artefacts around edges.",
+   "Grab a frame for editing or annotation, where lossless quality survives further work better.",
+   "Extract a still for a report or assignment that will be zoomed in on during review."
+  ],
+  "watch": "PNG is lossless about the frame it receives, but that frame was already compressed by H.264, so blockiness in the source stays. Files are large — a single 1080p frame can run to several megabytes. DRM-protected iTunes M4V files cannot be converted at all, and you still get only one frame."
+ },
+ "m4v-to-webm": {
+  "faqs": [
+   [
+    "Will the WebM be smaller than the M4V?",
+    "Usually yes at similar visual quality, because VP9 compresses more efficiently than the H.264 typically found in M4V. The saving varies with content; fast motion and film grain compress poorly in any codec, so some clips barely shrink."
+   ],
+   [
+    "Does WebM play on iPhones?",
+    "Modern Safari versions support WebM in many cases, but support arrived later and less completely than on desktop browsers. If your audience is mostly iPhone users, keeping an MP4 or M4V version alongside is still the safer publishing choice."
+   ],
+   [
+    "What happens to subtitles and chapters?",
+    "They are normally lost. WebM can technically carry subtitle tracks, but most simple converters move only the main video and audio. If chapters or multiple languages matter, keep the original M4V as your master copy."
+   ],
+   [
+    "Why does conversion take a while?",
+    "VP9 encoding is computationally heavy, and here it runs on your own device inside the browser rather than on a server farm. Short clips finish quickly; a long film can take many minutes and drain a laptop battery."
+   ]
+  ],
+  "intro": [
+   "M4V is Apple's MP4-family container for iTunes and Apple TV, usually H.264 video with AAC audio and sometimes chapter markers. WebM is Google's open, royalty-free format for the web, pairing VP9 or VP8 video with Opus or Vorbis audio so browsers can play it without licensed codecs.",
+   "Converting M4V to WebM suits putting a clip on a website, in a browser-based tool or anywhere open formats are preferred and smaller files help pages load faster. The conversion runs in your browser, so the original video is not uploaded."
+  ],
+  "tools": [
+   [
+    "m4v-to-mp4",
+    "M4V to MP4"
+   ],
+   [
+    "mp4-to-webm",
+    "MP4 to WEBM"
+   ],
+   [
+    "mov-to-webm",
+    "MOV to WEBM"
+   ],
+   [
+    "webm-to-mp4",
+    "WEBM to MP4"
+   ]
+  ],
+  "uses": [
+   "Prepare a product or tutorial clip for a website where WebM loads faster than M4V.",
+   "Make an Apple-downloaded clip playable in browsers and tools that lack H.264 support.",
+   "Shrink a looping background video for a landing page without obvious quality loss.",
+   "Share a clip with collaborators on Linux systems where M4V playback is unreliable."
+  ],
+  "watch": "DRM-protected iTunes M4V files cannot be converted — protection is not removed. Re-encoding to VP9 is lossy and can be slow for long videos in a browser tab, and chapter markers, alternate audio tracks and subtitle streams from the M4V generally do not survive into WebM."
+ },
+ "mov-to-m4a": {
+  "faqs": [
+   [
+    "Is M4A the same as AAC?",
+    "Almost. AAC is the codec that compresses the sound; M4A is the container file that holds it, like MP4 without picture. That is why M4A files play natively on Apple devices and can also store title, artist and chapter information."
+   ],
+   [
+    "Will my iPhone play the M4A directly?",
+    "Yes, M4A is a native Apple format, so it opens in the Files app, Music and most podcast or voice apps. It is often the most painless choice for audio extracted from iPhone MOV recordings specifically."
+   ],
+   [
+    "What if the MOV has no sound?",
+    "Then there is nothing to extract and the conversion will fail or produce silence. Some screen recordings and slow-motion clips are muted at capture. Check the original plays with audible sound before converting it."
+   ],
+   [
+    "M4A or MP3 from a MOV — which should I pick?",
+    "M4A usually sounds a little cleaner at the same size and suits Apple devices. MP3 suits older car stereos and players. For sharing with mixed audiences, MP3 remains the most universally accepted, even if slightly less efficient."
+   ]
+  ],
+  "intro": [
+   "MOV is Apple's QuickTime container from 1991, still the default recording format on iPhones and many cameras, able to hold high-quality video, multiple audio tracks and timecode. M4A is its audio-only cousin from the MPEG-4 family, typically AAC sound in a small file that Apple devices love.",
+   "Converting MOV to M4A is for when an iPhone video's sound is the point — a voice memo filmed by accident, an interview, a rehearsal — and the picture is just weight. It happens in your browser, so the recording is not uploaded."
+  ],
+  "tools": [
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mov-to-wav",
+    "MOV to WAV"
+   ],
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ]
+  ],
+  "uses": [
+   "Turn an iPhone interview video into a light audio file for transcription or sharing with a team.",
+   "Save the sound of a music rehearsal filmed on a phone, for practice listening later.",
+   "Extract a lecture or meeting recording so it fits email or messaging size limits.",
+   "Keep a child's recitation or family voice clip as audio when the video is shaky."
+  ],
+  "watch": "M4A here means AAC, which is lossy: fine for speech and casual music, but it discards detail an editor or archivist might want, so keep the MOV as master. If the MOV carries several audio tracks, only the main one is taken. Audio quality cannot exceed what the microphone captured."
+ },
+ "mov-to-wav": {
+  "faqs": [
+   [
+    "Does WAV from MOV sound better than M4A?",
+    "Only in the sense that nothing further is discarded. If the MOV audio was uncompressed, WAV preserves it fully while M4A would compress it. If the MOV audio was already AAC, both start from the same reduced quality."
+   ],
+   [
+    "Why is the WAV file so large?",
+    "Because PCM audio stores every sample explicitly — about 1.4 megabits per second for CD-quality stereo. That rawness is exactly why editors like it, but it makes WAV poor for messaging apps or email attachments."
+   ],
+   [
+    "Will editing software accept this WAV?",
+    "Yes, WAV is accepted by virtually every audio and video editor, transcription tool and DAW. It is the safest hand-off format when the next step is professional work rather than casual listening on a phone."
+   ],
+   [
+    "Can I convert the WAV back to MOV later?",
+    "You could wrap it with a still image, but the original picture, timecode and camera metadata would not return. Treat the MOV as the master and the WAV as a working copy extracted from it."
+   ]
+  ],
+  "intro": [
+   "MOV, Apple's QuickTime container since 1991, is what iPhones and many cameras record, often with surprisingly good uncompressed or lightly compressed audio inside. WAV is the 1990s Microsoft-IBM audio standard — usually raw PCM, no compression at all, and the lingua franca of editing and transcription software.",
+   "Converting MOV to WAV is an editor's move: pulling clean, uncompressed audio out of a video for mixing, mastering, transcription or archival work. The extraction runs in your browser, so the footage itself is never uploaded to a server."
+  ],
+  "tools": [
+   [
+    "mov-to-m4a",
+    "MOV to M4A"
+   ],
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mp4-to-wav",
+    "MP4 to WAV"
+   ],
+   [
+    "wav-to-mp3",
+    "WAV to MP3"
+   ]
+  ],
+  "uses": [
+   "Extract uncompressed audio from an interview MOV for editing, mixing or noise reduction work.",
+   "Feed a WAV into transcription software that works best with raw, uncompressed speech recordings.",
+   "Archive the sound of an important family or documentary clip without further quality loss.",
+   "Pull production audio from camera footage to sync and mix with separately recorded tracks."
+  ],
+  "watch": "WAV files are big — roughly ten megabytes per minute of stereo audio — so a long MOV becomes a very large download. WAV also cannot improve the source: if the MOV audio was compressed AAC, the WAV faithfully stores that already-reduced sound, just in a larger wrapper."
+ },
+ "mp4-to-aac": {
+  "faqs": [
+   [
+    "Is AAC extracted from MP4 a copy or a re-encode?",
+    "MP4 audio is usually already AAC, so quality can stay very close to the original. Even so, treat the result as a listening copy and keep the MP4 if you might need the picture, subtitles or other tracks later."
+   ],
+   [
+    "AAC or M4A — what is the difference?",
+    "AAC is the codec; M4A is a container that wraps AAC with room for tags and chapters. Some apps prefer the .m4a extension. If a player rejects an .aac file, converting to M4A instead usually fixes it."
+   ],
+   [
+    "Will the file play in my car?",
+    "Most modern car systems and phones play AAC happily, since it underpins streaming services. Very old stereos that only know MP3 may refuse it. For unknown hardware, MP3 is still the most universal fallback choice."
+   ],
+   [
+    "How much smaller will the audio be?",
+    "Dramatically, because video dominates MP4 size. An hour of speech might fall from hundreds of megabytes to a few tens. Music at higher bitrates stays larger, but still a fraction of the original video file."
+   ]
+  ],
+  "intro": [
+   "MP4 is the world's default video container, standardised in the early 2000s, holding H.264 or H.265 picture with AAC sound on everything from phones to security cameras. AAC itself was designed as MP3's successor, giving cleaner audio at the same bitrate and powering most modern streaming.",
+   "Converting MP4 to AAC strips the picture away and keeps just the soundtrack in its native codec family — handy when a downloaded lecture, podcast video or music clip is really only for listening. It runs in your browser, with no upload."
+  ],
+  "tools": [
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "webm-to-aac",
+    "WEBM to AAC"
+   ],
+   [
+    "aac-to-m4a",
+    "AAC to M4A"
+   ]
+  ],
+  "uses": [
+   "Extract the soundtrack of a downloaded lecture or talk for listening during a commute.",
+   "Save audio from a music video in a format phones and streaming apps handle natively.",
+   "Pull dialogue from a training video to make a revision playlist for a team.",
+   "Reduce a large MP4 to a small audio file that fits strict upload or email limits."
+  ],
+  "watch": "The audio cannot come out better than it went in: an MP4 recorded with a poor microphone or low audio bitrate stays that way, just without pictures. Subtitles, chapters and alternate language tracks are dropped, and a silent MP4 produces nothing useful at all."
+ },
+ "webm-to-m4a": {
+  "faqs": [
+   [
+    "Why M4A instead of plain AAC here?",
+    "M4A wraps AAC in a container that stores title, artist and chapter tags and that Apple devices recognise instantly. Raw .aac files occasionally confuse players. For everyday listening and sharing, M4A is usually the friendlier of the two."
+   ],
+   [
+    "Will the M4A work in podcast apps?",
+    "Yes, podcast players handle M4A routinely, since much of the podcast world already publishes in AAC. Keep the bitrate reasonable for speech; very high bitrates waste listeners' data without making voices sound noticeably better."
+   ],
+   [
+    "Does stereo survive the conversion?",
+    "Yes, stereo WebM audio becomes stereo M4A, and mono stays mono. If a microphone recording sounds thin afterwards, that character came from the original capture, not from the conversion between formats."
+   ],
+   [
+    "Is Opus to AAC a downgrade?",
+    "Slightly, in theory: Opus is the newer, more efficient codec, especially for speech at low bitrates. In practice the difference is hard to hear, and M4A's compatibility advantage usually outweighs it for sharing."
+   ]
+  ],
+  "intro": [
+   "WebM is Google's open web video format, pairing VP8 or VP9 picture with Vorbis or Opus audio, common in browser recordings and screen captures. M4A is the MPEG-4 audio container, normally AAC inside, and the format Apple devices and podcast apps treat as completely native.",
+   "Converting WebM to M4A bridges two worlds: sound recorded in a browser becomes a file an iPhone, podcast app or editor accepts without complaint. The work happens in your browser, so the recording itself is not uploaded anywhere."
+  ],
+  "tools": [
+   [
+    "webm-to-aac",
+    "WEBM to AAC"
+   ],
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ]
+  ],
+  "uses": [
+   "Make a browser-recorded voice note playable on an iPhone or in a podcast application.",
+   "Extract lecture audio from a WebM capture for a feed or player that expects M4A.",
+   "Turn a screen recording's narration into a small file for sharing with a team.",
+   "Save the soundtrack of a web animation for reuse in an Apple-based editing workflow."
+  ],
+  "watch": "This is a transcode between two lossy codecs — Opus or Vorbis in, AAC out — so a small amount of detail is lost in translation and quality can never exceed the WebM source. Chapters and multiple audio tracks, rare in WebM, do not carry across either."
+ },
+ "mp3-to-opus": {
+  "faqs": [
+   [
+    "How much smaller does Opus get than MP3?",
+    "For speech, Opus at around 24–32 kbps can sound as clear as MP3 at roughly double that rate. For music the saving is smaller but still real. Exact results depend on content, so compare a sample before converting a whole library."
+   ],
+   [
+    "Will Opus play on my phone?",
+    "Android and modern browsers handle Opus well, and messaging apps use it internally. Apple support has historically been patchier in some apps. Test one file in your usual player before committing a large collection to the format."
+   ],
+   [
+    "Is Opus good for music or only voice?",
+    "Both. Opus was explicitly designed to cover speech and music in one codec, unlike older voice-only formats. At higher bitrates it handles music convincingly, though purists archiving music may prefer lossless formats instead."
+   ],
+   [
+    "Do tags like title and artist carry over?",
+    "Basic metadata generally can be preserved, since Opus files support Vorbis-style comments for title, artist and album. Album art handling varies by player, so check a converted file in your library app before batch converting everything."
+   ]
+  ],
+  "intro": [
+   "MP3 defined digital music in the late 1990s and still plays everywhere, but its compression is showing its age. Opus, standardised in 2012 and built from technology by Skype and the Xiph foundation, was designed for both speech and music and beats MP3 clearly at low bitrates.",
+   "Converting MP3 to Opus is about size and modern apps: voice notes, podcasts and audio libraries shrink noticeably, and messaging and streaming tools increasingly speak Opus natively. The conversion runs in your browser, so your files are not uploaded."
+  ],
+  "tools": [
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ],
+   [
+    "mp3-to-aac",
+    "MP3 to AAC"
+   ],
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "flac-to-opus",
+    "FLAC to OPUS"
+   ]
+  ],
+  "uses": [
+   "Shrink a podcast or audiobook library so more hours fit on a phone with limited storage.",
+   "Prepare voice recordings for messaging or web tools that prefer Opus audio.",
+   "Reduce bandwidth for audio streamed from a small website or community server.",
+   "Archive spoken-word recordings compactly where speech clarity matters more than stereo width."
+  ],
+  "watch": "This is lossy-to-lossy conversion: detail MP3 already discarded cannot come back, and re-encoding can add faint artefacts of its own, so keep MP3 originals of music you care about. Opus also fails on older car stereos and players that only understand MP3."
+ },
+ "wav-to-aac": {
+  "intro": [
+   "WAV, introduced by Microsoft and IBM in 1991 as part of the RIFF family, stores audio as raw uncompressed PCM samples. That makes it ideal for recording and editing, but a single song can occupy 40 MB or more. AAC arrived in 1997 as MP3's MPEG successor, designed to sound better than MP3 at the same bitrate by modelling how human hearing actually perceives detail.",
+   "Convert WAV to AAC when a finished recording needs to travel: a podcast episode, a voice-over for a client, or sound effects inside an app. The file shrinks dramatically while staying clean at sensible bitrates, and this converter runs entirely in your browser, so your master recording is never uploaded to any server."
+  ],
+  "uses": [
+   "Shrink a studio voice-over master so it fits comfortably in an email or a WhatsApp message to a client.",
+   "Prepare a podcast or audiobook episode for upload platforms that reject huge uncompressed files.",
+   "Reduce game or app sound assets without the swishy artefacts MP3 can add at low bitrates.",
+   "Keep a compact listening copy of an interview or lecture while the WAV master stays safely archived."
+  ],
+  "watch": "AAC is lossy, so conversion permanently discards audio detail that no later conversion can restore. Always keep your WAV master if you might edit, remix or re-export the recording. Very low bitrates also smear cymbals, reverb tails and stereo width, and re-encoding an AAC file again degrades it further each time.",
+  "faqs": [
+   [
+    "How much smaller will my file become?",
+    "Typically ten times smaller or more. A three-minute stereo WAV at CD quality is around 30 MB, while the same audio as AAC at 128 kbps is roughly 3 MB, and mono speech shrinks even further."
+   ],
+   [
+    "Is AAC better than MP3 at the same bitrate?",
+    "Generally yes. AAC uses more efficient coding tools, so at 96 to 128 kbps it usually sounds cleaner than MP3, especially on applause, strings or layered vocals. Above 256 kbps, most listeners struggle to hear any difference."
+   ],
+   [
+    "Will AAC play on my phone and computer?",
+    "Almost certainly. AAC is native to iPhones and plays on Android, Windows, macOS and in modern browsers. It is also the audio inside most MP4 videos and streaming services, so compatibility problems are rare in practice."
+   ],
+   [
+    "Should I delete the WAV after converting?",
+    "No, not if the recording matters. AAC is a delivery format, not an archive. Keep the WAV master backed up so you can edit or re-export later without quality loss, and treat the AAC as the copy you share."
+   ]
+  ],
+  "tools": [
+   [
+    "wav-to-mp3",
+    "WAV to MP3"
+   ],
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ],
+   [
+    "aac-to-wav",
+    "AAC to WAV"
+   ],
+   [
+    "wav-to-ogg",
+    "WAV to OGG"
+   ]
+  ]
+ },
+ "m4a-to-ogg": {
+  "intro": [
+   "An M4A file is usually AAC audio wrapped in an MP4 container, the format Apple's iTunes and iPhone Voice Memos made mainstream. OGG comes from the Xiph.Org Foundation and most often carries Vorbis audio: an open, royalty-free codec built so nobody needs a licence to create or play it, which is why games and Linux software love it.",
+   "Convert M4A to OGG when the software on the other side expects an .ogg file, such as a game engine, a Linux media library or an open-source editing workflow. The conversion happens locally in your browser, so private voice memos and unreleased recordings are never uploaded anywhere."
+  ],
+  "uses": [
+   "Turn iPhone voice memos into OGG files that game engines and open-source editors accept directly.",
+   "Move an Apple-ecosystem music library into a Linux or Android collection built around open formats.",
+   "Supply web audio in a royalty-free format that Firefox and Chrome play without extra plugins.",
+   "Archive interviews and lectures in an open format that no single company controls or can discontinue."
+  ],
+  "watch": "Most M4A files hold lossy AAC and OGG Vorbis is lossy too, so converting means a second round of compression and a small, permanent quality loss. If your M4A is actually lossless ALAC, that lossless quality is given up entirely. Some tags, such as lyrics or chapter markers, may not survive the move either.",
+  "faqs": [
+   [
+    "Is OGG better quality than M4A?",
+    "At the same bitrate they are close, with AAC slightly ahead on some material and Vorbis on other. The real difference is openness: OGG Vorbis is patent-free, while AAC licensing is managed by a patent pool."
+   ],
+   [
+    "Will OGG files play on Android?",
+    "Yes, Android has supported OGG Vorbis since its earliest versions, and most Android players handle it natively. iPhones are the exception: Apple's Music app does not play OGG, so keep M4A copies for Apple devices."
+   ],
+   [
+    "Will the file size change much?",
+    "Usually not much if the bitrate stays similar, because both formats compress to comparable sizes. Size only drops noticeably if you choose a lower bitrate, which also lowers quality, so there is no free saving here."
+   ],
+   [
+    "How do I know if my M4A is lossless ALAC?",
+    "Check the file size and properties: an ALAC song is typically 20 to 30 MB, while AAC is only a few megabytes. Media players and file inspectors also name the codec explicitly as ALAC or AAC."
+   ]
+  ],
+  "tools": [
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "m4a-to-wav",
+    "M4A to WAV"
+   ],
+   [
+    "ogg-to-m4a",
+    "OGG to M4A"
+   ],
+   [
+    "m4a-to-opus",
+    "M4A to OPUS"
+   ]
+  ]
+ },
+ "aac-to-wav": {
+  "intro": [
+   "AAC is a compressed delivery format from the MPEG family, built to make music and speech small enough for streaming, phones and video soundtracks. WAV is the opposite philosophy: uncompressed PCM audio in a RIFF container dating back to 1991, still the working format of recording studios, broadcasters and audio editors everywhere.",
+   "Convert AAC to WAV when you need to edit, cut precisely, or feed the audio into software that only accepts uncompressed files, such as older transcription tools or playout systems. Everything runs in your browser, so the recording itself never leaves your device during conversion."
+  ],
+  "uses": [
+   "Bring a phone recording into an audio editor that works best with uncompressed WAV tracks.",
+   "Feed speech into older transcription, IVR or announcement systems that reject compressed formats.",
+   "Extract a loop or sample from an AAC file for a sampler, ringtone or sound-design project.",
+   "Prepare audio for broadcast or public-address playout equipment that expects plain WAV files."
+  ],
+  "watch": "WAV cannot restore what AAC already threw away. The detail discarded during the original AAC compression is gone permanently, so the WAV simply stores the decoded sound faithfully at roughly ten times the size. Converting that WAV back to AAC later adds yet another layer of loss, so keep the original AAC untouched.",
+  "faqs": [
+   [
+    "Will converting to WAV improve the quality?",
+    "No. WAV preserves exactly what the AAC decodes to, nothing more. It prevents further loss during editing, which is valuable, but the detail removed when the AAC was created cannot be recovered by any conversion."
+   ],
+   [
+    "Why does the WAV file become so large?",
+    "Because WAV stores every sample in full. CD-quality stereo needs about 10 MB per minute, whereas AAC at 128 kbps needs under 1 MB per minute, so a tenfold increase is completely normal."
+   ],
+   [
+    "Is WAV better for editing than AAC?",
+    "Yes. Editors can cut WAV sample-accurately, apply effects and export repeatedly without stacking compression artefacts. Editing a compressed file and re-saving it in a lossy format each time audibly degrades the result."
+   ],
+   [
+    "Does the sample rate stay the same?",
+    "The decoded audio keeps the sample rate of the AAC source, commonly 44.1 or 48 kHz. WAV can hold higher rates, but upsampling a converted file adds size without adding any real audio information."
+   ]
+  ],
+  "tools": [
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "aac-to-m4a",
+    "AAC to M4A"
+   ],
+   [
+    "wav-to-aac",
+    "WAV to AAC"
+   ],
+   [
+    "aac-to-ogg",
+    "AAC to OGG"
+   ]
+  ]
+ },
+ "ogg-to-opus": {
+  "intro": [
+   "OGG files usually contain Vorbis audio, the open codec Xiph released in 2000 to rival MP3 without patents. Opus is its younger relative, standardised by the IETF in 2012, combining Skype's SILK speech technology with the CELT music codec so one format handles whisper-quiet voice calls and full stereo music equally well.",
+   "Convert OGG to Opus when you want the same perceived quality in a noticeably smaller file, especially for speech, podcasts and voice recordings, or when a streaming or messaging system prefers Opus. The conversion runs in your browser, so nothing is uploaded to a server."
+  ],
+  "uses": [
+   "Shrink a podcast or lecture archive while keeping voices clear and natural at low bitrates.",
+   "Prepare voice recordings for web playback and messaging tools that standardise on Opus.",
+   "Reduce the size of game voice lines and ambient loops without obvious quality loss.",
+   "Stream or share audio over slow connections where every kilobyte of bitrate matters."
+  ],
+  "watch": "Both Vorbis and Opus are lossy, so this conversion re-compresses already-compressed audio and costs a little quality permanently; keep the original OGG if it is your only copy. Opus support is also weaker in older car stereos, TVs and some Apple software, so check the destination device before converting a whole library.",
+  "faqs": [
+   [
+    "Is Opus really better than Vorbis?",
+    "In listening tests, Opus generally matches or beats Vorbis at the same bitrate, and the gap is largest for speech at low bitrates. That efficiency is why WebRTC calls and major messaging apps adopted it."
+   ],
+   [
+    "Where will Opus files play?",
+    "Chrome, Firefox, Android, VLC and most modern players handle Opus natively. Older hardware players and some Apple apps may refuse it, in which case M4A or MP3 is the safer delivery format."
+   ],
+   [
+    "What bitrate suits voice recordings?",
+    "Opus keeps speech very intelligible around 24 to 32 kbps in mono, far below what older codecs needed. For music, 96 to 128 kbps stereo is a sensible balance of size and quality for most listeners."
+   ],
+   [
+    "How much space will I save?",
+    "It depends on the source bitrate. Re-encoding a 160 kbps Vorbis file to 96 kbps Opus saves about 40 percent, often with little audible change, but pushing bitrates too low eventually thins the sound."
+   ]
+  ],
+  "tools": [
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ],
+   [
+    "ogg-to-m4a",
+    "OGG to M4A"
+   ],
+   [
+    "opus-to-m4a",
+    "OPUS to M4A"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ]
+  ]
+ },
+ "opus-to-m4a": {
+  "intro": [
+   "Opus is the modern open codec behind WebRTC calls and many messaging voice notes, prized for clear speech at tiny bitrates. M4A is AAC audio in an MP4 container, the format Apple's ecosystem built its music library around, and one that virtually every phone, car stereo and editor understands without question.",
+   "Convert Opus to M4A when a voice note or recording must play on an iPhone, join an Apple Music library, or drop into a video editor that dislikes Opus. Conversion happens entirely in your browser, so personal voice messages are never uploaded to a server."
+  ],
+  "uses": [
+   "Make a WhatsApp or Telegram voice note playable on an iPhone or in Apple Music.",
+   "Bring a recorded interview into a video editor that accepts M4A but not Opus.",
+   "Share a lecture or meeting recording with Apple users who cannot open Opus files.",
+   "Copy voice recordings to a car stereo or USB player that only lists M4A and MP3."
+  ],
+  "watch": "Opus and AAC are both lossy, so converting re-compresses the audio and permanently loses a small amount of quality; the original Opus file remains the best copy. Metadata can also shift in transit, so check titles and dates afterwards if the recording is part of an organised archive.",
+  "faqs": [
+   [
+    "Why won't my iPhone play Opus files?",
+    "Apple's built-in Music and Files apps have historically not supported the Opus codec, even though it is an open standard. Converting to M4A sidesteps the problem because AAC is Apple's own preferred audio format."
+   ],
+   [
+    "Will I hear a quality drop after converting?",
+    "At a sensible bitrate, usually not noticeably for speech, which is what most Opus files contain. Music is less forgiving, so avoid very low bitrates and keep the original Opus as your master copy."
+   ],
+   [
+    "Will the M4A be bigger than the Opus?",
+    "Often slightly, because AAC needs a higher bitrate than Opus for the same speech clarity. A voice note growing from 200 KB to 300 KB is normal and rarely a practical problem."
+   ],
+   [
+    "Should I choose M4A or MP3 for sharing?",
+    "M4A sounds a little better at the same bitrate and suits Apple devices perfectly. MP3 remains the most universally playable format of all, so pick it when the recipient's device is unknown or very old."
+   ]
+  ],
+  "tools": [
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "opus-to-ogg",
+    "OPUS to OGG"
+   ],
+   [
+    "opus-to-wav",
+    "OPUS to WAV"
+   ],
+   [
+    "m4a-to-opus",
+    "M4A to OPUS"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1227 @@
+{
+ "avif-to-pdf": {
+  "intro": [
+   "AVIF, AV1 video codec से निकला still-image format है, जो 2019 में तय हुआ और JPG की तुलना में उसी quality पर photo को कहीं ज़्यादा दबा देता है। इसमें alpha channel, 10-bit और 12-bit colour तथा HDR brightness जैसी चीज़ें भी हैं, जो JPG में कभी थीं ही नहीं।",
+   "PDF इससे बिल्कुल उल्टा format है: यह असल में तस्वीर नहीं, एक तय page है, जो हर computer, phone और print shop में एक जैसा खुलता है। इसलिए AVIF को PDF बनाना स्वीकार्यता के लिए है — ताकि image email, print या PDF-only upload में जा सके। Conversion आपके browser में होता है, file कहीं upload नहीं होती।"
+  ],
+  "uses": [
+   "AVIF में रखा certificate या photo उस portal पर जमा करना जहाँ सिर्फ़ PDF upload होता है।",
+   "Product की photo print shop को भेजना, जिसे web image नहीं, page जैसी file चाहिए।",
+   "AVIF screenshot उस email thread में लगाना जहाँ पाने वाले का पुराना software AVIF खोल ही नहीं पाता।",
+   "Web से उतरी images को उस document archive में रखना जहाँ बाकी सब PDF में जमा है।"
+  ],
+  "watch": "PDF page, AVIF की खूबियों वाला photo container नहीं है। HDR brightness साधारण screen range तक उतर आती है, इसलिए चमकदार हिस्से मूल से कुछ फीके लग सकते हैं। Transparency page की पृष्ठभूमि, आमतौर पर सफ़ेद, पर समतल हो जाती है, और animated AVIF sequence PDF के अंदर चलती नहीं — एक still frame ही मिलेगा।",
+  "faqs": [
+   [
+    "क्या PDF मूल AVIF जितना ही साफ़ दिखेगा?",
+    "हाँ, सामान्य देखने और print के आकार पर page में वही pixels रहते हैं जो आपके AVIF में थे, इसलिए सफ़ाई बनी रहती है। बदलता सिर्फ़ container है, resolution नहीं।"
+   ],
+   [
+    "Transparent AVIF background का PDF में क्या होता है?",
+    "पारदर्शी हिस्सा page पर समतल हो जाता है, आमतौर पर सफ़ेद रंग में, क्योंकि PDF page एक ठोस sheet है, हवा में तैरता cut-out नहीं। अगर design के काम के लिए transparency ही चाहिए, तो AVIF रखें या PNG बनाएं, जो alpha channel ठीक से संभालता है।"
+   ],
+   [
+    "क्या PDF में मेरी image का searchable text होगा?",
+    "नहीं। AVIF page पर तस्वीर की तरह रखा जाता है, इसलिए उसके अंदर के शब्द pixels ही रहते हैं, चुनने योग्य text नहीं बनते। Search engine और PDF reader उन्हें पढ़ नहीं सकते।"
+   ],
+   [
+    "मेरी छोटी AVIF file से PDF बड़ा क्यों बन गया?",
+    "AVIF का काम ही ज़बरदस्त compression है, जबकि PDF page image को कहीं कम कुशल तरीके से रखता है। 80 KB का छोटा AVIF ईमानदारी से उससे कई गुना बड़ा PDF बन सकता है।"
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "png-to-pdf",
+    "PNG to PDF"
+   ]
+  ]
+ },
+ "jpg-to-avif": {
+  "intro": [
+   "JPG 1992 का format है और आज भी दुनिया की default photo है, पर उसकी compression अब उम्र दिखा रही है: आसमान में blocky धब्बे, text के किनारों का फैलना, और transparency बिल्कुल नहीं। AVIF, जो AV1 video codec पर बना और 2019 में standard हुआ, उसी दिखने वाली quality पर आमतौर पर JPG से एक-तिहाई से आधी छोटी file देता है, gradients भी चिकने रखता है और alpha व HDR भी संभालता है।",
+   "JPG को AVIF बनाना मुख्यतः web performance का कदम है। Conversion आपके browser में ही होता है, इसलिए re-encode होते समय आपकी photos किसी server पर upload नहीं होतीं।"
+  ],
+  "uses": [
+   "Online store की product photos छोटी करना, ताकि category pages mobile data पर तेज़ खुलें।",
+   "Blog publish करने से पहले उसकी images का वज़न घटाना, बिना photos को दिखने में नरम किए।",
+   "ऐसा portfolio या gallery तैयार करना जहाँ दर्जनों बड़े JPG हर visit को धीमा कर देते।",
+   "उस site की storage और bandwidth बचाना जो वही images दिन में हज़ारों बार परोसती है।"
+  ],
+  "watch": "AVIF वह वापस नहीं ला सकता जो JPG पहले ही फेंक चुका है। पुरानी blockiness और रंगों का फैलाव बना रहता है, और बहुत दबे हुए JPG को दोबारा encode करना उसे और उभार भी सकता है। अपने मूल JPG master के रूप में रखें, क्योंकि AVIF encoding भी lossy है और वापस बदलने से खोई detail नहीं लौटेगी।",
+  "faqs": [
+   [
+    "मेरा JPG, AVIF बनकर कितना छोटा होगा?",
+    "सामान्य photos में उसी दिखने वाली quality पर करीब 30 से 50 प्रतिशत की बचत मानकर चलें, चिकने और कम detail वाले दृश्यों में इससे भी ज़्यादा। पहले से बहुत छोटे, खूब दबे JPG कम सिकुड़ते हैं, क्योंकि AVIF की समझदार prediction के लिए बची-खुची जानकारी ही कम रह जाती है।"
+   ],
+   [
+    "क्या JPG को AVIF बनाने से quality सुधरेगी?",
+    "नहीं, conversion quality को बनाए रख सकता है या थोड़ा घटा सकता है, वह detail नहीं गढ़ सकता जो JPG ने सालों पहले छोड़ दी थी। AVIF जो सुधारता है वह कुशलता है: वही दिखने वाली तस्वीर कम kilobytes में।"
+   ],
+   [
+    "क्या अब सभी browsers और phones AVIF खोलते हैं?",
+    "सभी मौजूदा बड़े browsers AVIF support करते हैं, और हाल के Android व Apple devices उसे सीधे दिखाते हैं। दिक्कत पुराने operating systems, बूढ़े office software और कुछ messaging या design apps में आती है।"
+   ],
+   [
+    "AVIF बनाने के बाद JPG रखना चाहिए क्या?",
+    "हाँ, JPG को अपनी master copy मानें, ख़ासकर पारिवारिक photos या client के काम के लिए। AVIF delivery का बेहतरीन format है, पर हर lossy re-encode थोड़ी और जानकारी काटता है।"
+   ]
+  ],
+  "tools": [
+   [
+    "jpg-to-webp",
+    "JPG to WEBP"
+   ],
+   [
+    "png-to-avif",
+    "PNG to AVIF"
+   ],
+   [
+    "webp-to-avif",
+    "WEBP to AVIF"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ]
+  ]
+ },
+ "png-to-avif": {
+  "intro": [
+   "PNG नब्बे के दशक के मध्य में GIF के patent-मुक्त विकल्प के रूप में बना था; यह हर pixel बिना नुकसान रखता है और पूरी transparency देता है। यही ईमानदारी उसे logos, screenshots और diagrams के लिए बढ़िया बनाती है, पर PNG में रखी photos कई megabytes तक फूल जाती हैं। AVIF ठीक इसी कमज़ोरी पर चोट करता है: JPG से कहीं मज़बूत photographic compression, फिर भी alpha channel और चिकने colour gradients के साथ।",
+   "लोग PNG को AVIF तब बनाते हैं जब transparent image web के लिए बस बहुत भारी हो — कोई hero graphic, product cut-out या game sprite sheet। सब कुछ आपके browser में चलता है, इसलिए design files और screenshots conversion के दौरान आपके device से बाहर नहीं जाते।"
+  ],
+  "uses": [
+   "Store page के लिए transparent product cut-out हल्का करना, उसके साफ़ किनारे खोए बिना।",
+   "Text वाले app screenshots सिकोड़ना, जहाँ JPG अक्षरों को धुंधला कर देता और PNG बहुत भारी पड़ता।",
+   "उस landing page को तेज़ करना जिसकी hero illustration designer से विशाल PNG में आई थी।",
+   "वे game या icon assets घटाना जिन्हें transparency चाहिए, पर हर visitor उन्हें download करता है।"
+  ],
+  "watch": "AVIF encoding आमतौर पर lossy होती है, इसलिए PNG की pixel-दर-pixel गारंटी खत्म हो जाती है। Quality कम रखी तो समतल रंगों और तीखे text किनारों पर हल्की ringing आ सकती है, और छोटी pixel-art नरम पड़ सकती है। Transparency बचती है, पर आधी-पारदर्शी किनारी pixels नई पृष्ठभूमि पर थोड़ी बदल सकती हैं।",
+  "faqs": [
+   [
+    "क्या AVIF, PNG की transparency ठीक रखता है?",
+    "हाँ, JPG के उलट AVIF में proper alpha channel है, इसलिए पारदर्शी और आधी-पारदर्शी जगहें साथ आती हैं। किनारी pixels बाकी image की तरह ही compress होती हैं, इसलिए बहुत आक्रामक quality पर उलटी पृष्ठभूमि पर हल्का halo दिख सकता है।"
+   ],
+   [
+    "PNG से AVIF में कितना आकार बचेगा?",
+    "Photographic PNG अक्सर 70 से 90 प्रतिशत तक सिकुड़ जाते हैं, कई megabytes की file कुछ सौ kilobytes रह जाती है। साधारण समतल graphics कम बचते हैं, क्योंकि PNG उन्हें पहले ही अच्छी तरह दबा लेता है।"
+   ],
+   [
+    "क्या AVIF logos और तीखे diagrams के लिए सुरक्षित है?",
+    "अच्छी quality settings पर आमतौर पर हाँ, पर publish करने से पहले नतीजे को zoom करके देख लें। पतली रेखाएँ, छोटा text और सटीक brand रंग वही जगहें हैं जहाँ lossy encoding सबसे पहले दिखती है।"
+   ],
+   [
+    "क्या बाद में AVIF को वापस PNG बना सकता हूँ?",
+    "बना सकते हैं, और PNG हर जगह खुलेगा, पर उसमें सिर्फ़ वही detail होगी जो AVIF ने रखी, मूल lossless pixels नहीं। इसीलिए source PNG आपके project folder में master बनकर रहना चाहिए, और AVIF delivery के काम आए।"
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-webp",
+    "PNG to WEBP"
+   ],
+   [
+    "jpg-to-avif",
+    "JPG to AVIF"
+   ],
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "webp-to-avif",
+    "WEBP to AVIF"
+   ]
+  ]
+ },
+ "webp-to-avif": {
+  "intro": [
+   "WebP 2010 में Google की ओर से आया और उसने बहुत कुछ ठीक किया: JPG से छोटा, PNG जैसी transparency, यहाँ तक कि animation भी। एक दशक तक वही web की कुशलता का उन्नयन रहा। AVIF, 2019 में AV1 पर बना, photos पर WebP से भी करीब 20 से 30 प्रतिशत छोटा है और HDR भी देता है।",
+   "WebP को AVIF बनाना दूसरी पीढ़ी का optimisation है: आपकी site JPG से पहले ही निकल चुकी है, और अब बिना कुछ redesign किए आखिरी बड़ी बचत चाहिए। Re-encode आपके browser में होता है, इसलिए files बदलते समय कुछ भी upload नहीं होता।"
+  ],
+  "uses": [
+   "Site speed audit या relaunch से पहले मौजूदा WebP photo library को और सिकोड़ना।",
+   "बड़े पैमाने पर images परोसने वाली gallery या classifieds site की bandwidth लागत घटाना।",
+   "HDR-योग्य hero images तैयार करना, जिन्हें WebP का 8-bit colour ठीक से दिखा नहीं पाता।",
+   "मिली-जुली asset folder को आगे की देखभाल के लिए एक आधुनिक format पर एकरूप करना।"
+  ],
+  "watch": "यह lossy से lossy conversion है: WebP पहले ही कुछ detail छोड़ चुका है, और AVIF encoding थोड़ी और छोड़ती है, इसलिए एक ही file को बार-बार आगे-पीछे न बदलें। Animated WebP विशेष मामला है — still-image conversion में सिर्फ़ एक frame रहता है और गति खो जाती है।",
+  "faqs": [
+   [
+    "क्या AVIF सचमुच उसी image के लिए WebP से छोटा है?",
+    "ज़्यादातर photos के लिए हाँ — समान दिखने वाली quality पर आमतौर पर 20 से 30 प्रतिशत छोटा, AV1 की अधिक उन्नत prediction की बदौलत। साधारण graphics और screenshots कभी बराबरी पर रहते हैं, कभी WebP के पक्ष में भी जाते हैं।"
+   ],
+   [
+    "इस conversion में animated WebP का क्या होता है?",
+    "Animation still-image conversion में नहीं बचती; आपको एक frame static AVIF के रूप में मिलता है। अगर गति मायने रखती है, तो animated WebP रखें, या उसके source frames से animated output के लिए बने tool में animation फिर बनाएँ।"
+   ],
+   [
+    "क्या transparency और तीखे किनारे बचेंगे?",
+    "Transparency साथ आती है, क्योंकि दोनों formats alpha support करते हैं। तीखे किनारे और text नाज़ुक हिस्सा हैं: lossy compression के दो दौर उन्हें थोड़ा नरम कर सकते हैं। Photos यह आसानी से झेल लेती हैं, जबकि interface screenshots zoom करके जाँचने लायक हैं, और text-भरी images के लिए सबसे ऊँची quality setting सार्थक है।"
+   ],
+   [
+    "क्या मुझे हर जगह WebP की जगह AVIF रख देना चाहिए?",
+    "आधुनिक दर्शकों के लिए AVIF-पहले और WebP या JPG fallback वाला setup सबसे मज़बूत है। अगर आपके visitors में पुराने devices हैं या images तीसरे पक्ष के apps में embedded हैं, तो WebP का चौड़ा support अब भी मायने रख सकता है।"
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-jpg",
+    "WEBP to JPG"
+   ],
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "jpg-to-avif",
+    "JPG to AVIF"
+   ],
+   [
+    "avif-to-webp",
+    "AVIF to WEBP"
+   ]
+  ]
+ },
+ "heic-to-gif": {
+  "intro": [
+   "HEIC वह container है जिसे Apple ने 2017 में iPhone photos के लिए अपनाया; HEVC compression से यह high-resolution, चौड़े रंगों वाली images JPG के करीब आधे स्थान में रखता है। GIF 1987 का है, हर frame में सिर्फ़ 256 रंगों तक सीमित, पर हर जगह चलता है और frame-दर-frame animation के लिए मशहूर है।",
+   "HEIC को GIF बनाना quality के लिए नहीं, iPhone photo को उन जगहों पर साझा करने के लिए है जो HEIC ठुकराती हैं, जैसे पुराने forums या chat stickers। Conversion आपके browser में होता है, इसलिए निजी photos सिर्फ़ format बदलने के लिए server पर upload नहीं होतीं।"
+  ],
+  "uses": [
+   "iPhone photo उस forum या पुरानी website पर साझा करना जो HEIC uploads पूरी तरह ठुकराती है।",
+   "Chat apps के लिए phone photo से साधारण reaction image या sticker बनाना।",
+   "तस्वीर उस presentation या document tool में डालना जो सिर्फ़ पुराने formats स्वीकार करता है।",
+   "Email के लिए HEIC photo का हल्का preview बनाना, जहाँ आकार वफ़ादारी से ज़्यादा मायने रखता है।"
+  ],
+  "watch": "GIF की 256-रंग सीमा photos पर क्रूर है: चिकने आसमान और त्वचा के रंग दिखने वाली पट्टियों और बिखरी dithering में टूट जाते हैं, और file उलटे उसी photo के JPG से बड़ी भी हो सकती है। एक अकेली HEIC still को असली animation भी नहीं मिलती — GIF बस एक frame है, जब तक source burst या Live Photo sequence न हो, जिसे यह conversion जोड़ता नहीं।",
+  "faqs": [
+   [
+    "मेरी HEIC photo GIF में दानेदार क्यों दिखती है?",
+    "GIF एक साथ सिर्फ़ 256 रंग दिखा सकता है, जबकि आपकी HEIC photo में लाखों रंग हैं। Converter को dither करना पड़ता है — उपलब्ध रंगों के बिंदु बिखेरकर गायब छायाओं का भ्रम बनाना — जो दाने जैसा दिखता है, ख़ासकर gradients में।"
+   ],
+   [
+    "क्या GIF, Live Photo की तरह animated होगा?",
+    "नहीं। HEIC still एक frame के GIF में बदलती है, जो हिलता नहीं। Live Photo की गति अलग video हिस्से में रहती है, still image के अंदर नहीं, इसलिए वह अकेली HEIC से वापस नहीं मिल सकती।"
+   ],
+   [
+    "क्या उसी photo के लिए GIF, HEIC से छोटा है?",
+    "आमतौर पर उल्टा। HEIC आधुनिक, कुशल codec है, जबकि GIF photos को बुरी तरह दबाता है और अपनी colour palette पर स्थान बर्बाद करता है। GIF के बड़े होने की अपेक्षा रखें, कभी-कभी बहुत बड़े।"
+   ],
+   [
+    "HEIC से GIF असल में कब सही चुनाव है?",
+    "जब गंतव्य GIF पर ही अड़ा हो: कुछ forums, sticker makers, पुराने content systems या email tools। सामान्य साझा करने के लिए JPG हर जगह बेहतर quality के साथ खुलता है, और PNG graphics के लिए ठीक है।"
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "jpg-to-gif",
+    "JPG to GIF"
+   ],
+   [
+    "heic-to-webp",
+    "HEIC to WEBP"
+   ]
+  ]
+ },
+ "svg-to-gif": {
+  "intro": [
+   "SVG pixels की तस्वीर है ही नहीं; यह drawing निर्देशों का समूह है — paths, shapes और text — जिन्हें browser किसी भी आकार पर साफ़-सुथरा बनाता है। इसीलिए logos और icons SVG में रहते हैं। GIF ठीक उल्टे ध्रुव पर है: 1987 का raster format, तय pixels, ज़्यादा से ज़्यादा 256 रंग, looping animation के लिए मशहूर और हर जगह खुलने वाला, प्राचीन email clients में भी।",
+   "SVG को GIF बनाना मतलब vector को एक चुने आकार पर जमा देना, ताकि वह email newsletters, पुराने systems या chat stickers में जा सके, जहाँ SVG नहीं चलता। Rendering आपके browser में होती है, इसलिए आपकी artwork बदलते समय कहीं upload नहीं होती।"
+  ],
+  "uses": [
+   "Logo email newsletter में रखना, जहाँ mail clients SVG रोक देते हैं।",
+   "Icon या badge उस forum या marketplace पर upload करना जो सिर्फ़ raster images लेता है।",
+   "Chat apps के लिए vector artwork से साधारण sticker या reaction graphic बनाना।",
+   "Presentation slide के लिए animated logo के मुख्य frame को GIF के रूप में जमा देना।"
+  ],
+  "watch": "एक बार raster बन जाने पर GIF का एक तय आकार होता है: उसे बड़ा करें तो किनारे blocky हो जाते हैं, ठीक वही समस्या जिसे खत्म करने SVG आया था। Gradients और नरम shadows GIF की 256-रंग palette के नीचे दबते हैं और पट्टियाँ या dithering दिखा सकते हैं। SVG की animation और interactivity साथ नहीं आती — still conversion एक क्षण पकड़ता है, गति नहीं।",
+  "faqs": [
+   [
+    "GIF के लिए SVG को किस आकार पर render करूँ?",
+    "उस सबसे बड़े आकार पर render करें जिस पर GIF असल में दिखेगा; pixels के साथ file size बढ़ता है। छोटा render किया GIF बाद में खींचने पर धुंधला लगेगा, क्योंकि वह खुद को नए आकार पर फिर नहीं बना सकता।"
+   ],
+   [
+    "क्या मेरा animated SVG animated GIF बनेगा?",
+    "Still conversion से नहीं: आपको एक frame मिलता है, आमतौर पर शुरुआती स्थिति। SVG animation code और timing से चलती है, जिसे साधारण rasteriser frame-दर-frame दोहराता नहीं। अगर गति ज़रूरी है, तो अपने design tool से frames export करके उन्हीं से असली animated GIF जोड़ें।"
+   ],
+   [
+    "Gradients GIF में पट्टियों जैसे क्यों दिखते हैं?",
+    "GIF हर frame में ज़्यादा से ज़्यादा 256 रंग रखता है, जबकि SVG gradient हज़ारों रंगों से होकर घुल सकता है। Converter उस घुलन को सबसे करीब उपलब्ध रंगों से अंदाज़ता है, जिससे दिखने वाले कदम या बिखरी dithering बनती है।"
+   ],
+   [
+    "क्या transparent पृष्ठभूमि बचती है?",
+    "हाँ, पर सिर्फ़ पूरी पारदर्शी या पूरी अपारदर्शी pixels के रूप में — GIF में आधी transparency नहीं होती। जो anti-aliased घुमाव SVG में किसी भी पृष्ठभूमि पर चिकने लगते थे, वे गहरी सतहों पर हल्का halo दिखा सकते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "svg-to-jpg",
+    "SVG to JPG"
+   ],
+   [
+    "png-to-gif",
+    "PNG to GIF"
+   ],
+   [
+    "gif-to-svg",
+    "GIF to SVG"
+   ]
+  ]
+ },
+ "gif-to-bmp": {
+  "intro": [
+   "GIF 1987 में धीमी dial-up connections के लिए बना था; यह ज़्यादा से ज़्यादा 256 रंगों की palette से images रखता है और web का animation कारीगर बन गया। BMP Microsoft का सादा, ज़्यादातर uncompressed bitmap है, Windows 3.0 के दौर का: हर pixel पूरा लिखा हुआ, कोई चतुर compression नहीं, और PC के लिए बने लगभग हर program द्वारा समझा जाने वाला।",
+   "GIF को BMP बनाना compatibility और editing का कदम है। कुछ पुराना industrial, medical या embedded software, और कुछ legacy Windows tools, BMP लेते हैं और लगभग कुछ नहीं। BMP आपको palette की तरकीबों के बिना कच्चे pixels भी देता है, जिन्हें आप जाँच या process कर सकें। Conversion आपके browser में होता है, इसलिए कुछ भी upload नहीं होता।"
+  ],
+  "uses": [
+   "GIF graphic उस पुराने Windows या industrial software में डालना जो सिर्फ़ BMP files खोलता है।",
+   "Animated GIF से एक frame को editing के लिए पूरे, uncompressed bitmap के रूप में निकालना।",
+   "उन embedded displays या legacy hardware के लिए images तैयार करना जो कच्चा BMP data माँगते हैं।",
+   "Analysis के लिए सटीक pixel values पाना, GIF की palette और dithering की गड़बड़ी से मुक्त।"
+  ],
+  "watch": "Animated GIF एक अकेला still BMP बन जाता है — एक frame, न गति, न looping। File भी नाटकीय रूप से बढ़ती है, क्योंकि BMP pixels लगभग कच्चे रखता है; मामूली GIF कई megabytes बन सकता है। Quality सुधरती नहीं: GIF की 256-रंग सीमा और कोई भी dithering उन pixels में पकी रहती है जो आपको मिलते हैं।",
+  "faqs": [
+   [
+    "Animated GIF का कौन-सा frame BMP बनता है?",
+    "Still conversion एक ही frame पकड़ता है, आमतौर पर पहला, और बाकी animation छोड़ देता है। अगर आपको कोई ख़ास बाद वाला frame चाहिए, तो पहले GIF को frames में बाँटकर मनचाहा frame बदलें।"
+   ],
+   [
+    "BMP, GIF से इतना बड़ा क्यों है?",
+    "GIF colour palette और pattern दोहराव से compress करता है, जबकि BMP लगभग हर pixel पूरा लिखता है। 500 KB के GIF का कई megabytes का BMP बनना सामान्य है।"
+   ],
+   [
+    "क्या BMP बनाने से image quality सुधरती है?",
+    "नहीं। BMP वफ़ादारी से वही रखता है जो GIF में था, उसकी 256-रंग पट्टियों और dither बिखराव समेत। कुछ भी वापस नहीं आता, क्योंकि छूटे रंग GIF बनते समय ही खो गए थे।"
+   ],
+   [
+    "BMP में GIF transparency का क्या होता है?",
+    "वह ठोस पृष्ठभूमि पर समतल हो जाती है, आमतौर पर सफ़ेद या काली, क्योंकि classic BMP भरोसेमंद transparency नहीं रखता। जो घुमावदार किनारे पारदर्शी pixels पर निर्भर थे, वे वह पृष्ठभूमि रंग दिखाएंगे।"
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ],
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "png-to-bmp",
+    "PNG to BMP"
+   ]
+  ]
+ },
+ "bmp-to-avif": {
+  "intro": [
+   "BMP वह bitmap format है जो Microsoft ने 1990 में Windows 3.0 के साथ दिया था: pixels लगभग कच्चे रखे हुए, न्यूनतम compression, विशाल files, पर लगभग हर चीज़ द्वारा पढ़ा जाने वाला। AVIF उसका दार्शनिक उल्टा है — 2019 का format, AV1 video codec पर बना, जो photographic सामग्री का अनुमान लगाकर इतनी आक्रामकता से दबाता है कि files BMP की तुलना में अक्सर नब्बे प्रतिशत या उससे भी ज़्यादा सिकुड़ जाती हैं।",
+   "BMP को AVIF बनाना उन images को बचाता है जो legacy software में फँसी हैं: पुराने systems के screenshots, scanner output, industrial captures। जो 10 MB का attachment था, वह कुछ सौ kilobytes की web-योग्य file बन जाता है। Conversion आपके browser में होता है, इसलिए संवेदनशील workplace captures भी किसी server पर upload नहीं होते।"
+  ],
+  "uses": [
+   "Legacy software के BMP screenshots email या tickets में लगाने से पहले सिकोड़ना।",
+   "Scanner या machine captures website पर प्रकाशित करना, जहाँ BMP रेंगता और AVIF उड़ता है।",
+   "पुरानी BMP images के folder को storage लागत के छोटे से हिस्से में archive करना।",
+   "BMP-only उपकरणों से product या inspection photos ग्राहकों को आधुनिक files में भेजना।"
+  ],
+  "watch": "AVIF encoding lossy है, इसलिए conversion bit-exact नहीं है: pixel values थोड़ी बदल जाती हैं, जो तब मायने रखता है जब BMP देखने की तस्वीर नहीं, scientific, medical या measurement data हो। अत्यंत तीखे synthetic graphics, छोटा text और pixel art कम quality settings पर नरम पड़ सकते हैं।",
+  "faqs": [
+   [
+    "AVIF, BMP से सचमुच कितना छोटा है?",
+    "नाटकीय रूप से। क्योंकि BMP pixels लगभग uncompressed रखता है, कई megabytes का photographic BMP आमतौर पर कुछ सौ kilobytes का AVIF बन जाता है — अक्सर 90 प्रतिशत से ज़्यादा की कमी। समतल graphics भी भारी सिकुड़ते हैं।"
+   ],
+   [
+    "BMP से AVIF में कोई quality खोती है क्या?",
+    "तकनीकी रूप से थोड़ी: AVIF lossy है, इसलिए सटीक pixel values बदल जाती हैं, भले तस्वीर एक जैसी दिखे। देखने, साझा करने और web उपयोग के लिए यह सौदा अदृश्य है।"
+   ],
+   [
+    "क्या AVIF उस software में खुलेगा जिसने BMP बनाया?",
+    "शायद नहीं, अगर वह software इतना पुराना है कि BMP पर ही अड़ा है। AVIF support आधुनिक browsers, phones और मौजूदा image tools में रहता है। File आधुनिक दर्शकों के लिए बदलें, और जहाँ legacy workflow अब भी चलता है, वहाँ BMP बनाए रखें।"
+   ],
+   [
+    "BMP photos के लिए AVIF चुनूँ या JPG?",
+    "AVIF छोटी files और साफ़ gradients देता है, और हर मौजूदा browser उसे दिखाता है। JPG तब सुरक्षित चुनाव रहता है जब पाने वाले का software अनजान या पुराना हो, जैसे कुछ office और print workflows।"
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-webp",
+    "BMP to WEBP"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "jpg-to-avif",
+    "JPG to AVIF"
+   ],
+   [
+    "avif-to-bmp",
+    "AVIF to BMP"
+   ]
+  ]
+ },
+ "pdf-to-bmp": {
+  "intro": [
+   "PDF page निर्देशों का समूह है — text, vector shapes और embedded images ठीक-ठाक रखे हुए — जो हर जगह एक जैसा दिखने के लिए बना है। BMP सबसे साधारण संभव तस्वीर है: pixels की जाली, लगभग कच्ची रखी हुई, वह format जिसे Windows 1990 से समझता है। इसलिए PDF को BMP बनाना मतलब page को render करना, उस सारी संरचना को एक uncompressed bitmap में समतल कर देना।",
+   "लोग यह तब करते हैं जब पाने वाला system पुराना या विशेष हो: legacy software, industrial controllers या वे tools जो कच्चे pixels चाहते हैं। Rendering आपके browser में चलती है, इसलिए document खुद कहीं upload नहीं होता।"
+  ],
+  "uses": [
+   "PDF page उस पुराने Windows या industrial software में डालना जो सिर्फ़ BMP images लेता है।",
+   "Page को inspection या analysis के लिए कच्चे pixels में निकालना।",
+   "Document page उस embedded display या kiosk के लिए तैयार करना जिसका bitmap loader साधारण है।",
+   "Rendered page को ठीक वैसा archive करना जैसा वह दिखा, fonts और PDF readers से स्वतंत्र।"
+  ],
+  "watch": "संरचनात्मक सब कुछ खो जाता है: text pixels बन जाता है, links मर जाते हैं, और vector की सफ़ाई render resolution पर जम जाती है। छोटा render बड़ा करने पर गीला-सा लगता है; बड़ा render BMP files को विशाल बना देता है। कई pages वाले PDF का हर page अलग render करना पड़ता है — BMP एक image रखता है, document कभी नहीं। Password-संरक्षित या DRM-सीमित PDF render होने से इनकार भी कर सकते हैं।",
+  "faqs": [
+   [
+    "PDF page को किस resolution पर render करूँ?",
+    "गंतव्य से मिलान करें: screen के लिए करीब display आकार, print के लिए अंतिम आकार पर 200 से 300 DPI, analysis के लिए उससे ज़्यादा। ज़रूरत से आगे render करना megabytes बर्बाद करता है, क्योंकि BMP files तेज़ी से बढ़ती हैं।"
+   ],
+   [
+    "क्या BMP के साथ text भी निकाल सकता हूँ?",
+    "नहीं, BMP में सिर्फ़ pixels होते हैं; शब्द image में रंगे होते हैं, अक्षरों के रूप में रखे नहीं होते। अगर दोनों चाहिए, तो PDF से text अलग निकालें या rendered page पर OCR चलाएं।"
+   ],
+   [
+    "कई pages वाले PDF के साथ क्या होता है?",
+    "हर page अपनी अलग BMP image बनता है, क्योंकि format एक ही bitmap रखता है। Pages, bookmarks या विषय-सूची BMP में नहीं रह सकती। संरचना मायने रखती हो तो PDF master रखें, BMPs सिर्फ़ snapshots मानें।"
+   ],
+   [
+    "PDF page के लिए PNG के ऊपर BMP क्यों चुनें?",
+    "सिर्फ़ compatibility या कच्चे pixels की पहुँच ही इसे उचित ठहराती है: वह software जो BMP पढ़ता है और नया कुछ नहीं, या वह processing जो uncompressed data चाहती है। बाकी सबके लिए PNG बेहतर है।"
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "bmp-to-pdf",
+    "BMP to PDF"
+   ],
+   [
+    "pdf-to-webp",
+    "PDF to WEBP"
+   ]
+  ]
+ },
+ "ico-to-webp": {
+  "intro": [
+   "ICO Windows का icon container है, नब्बे के दशक की शुरुआत से चला आ रहा, और यह असल में एक गट्ठर है: वही icon कई आकारों में रखा हुआ, 16-pixel taskbar निशानों से लेकर बड़ी 256-pixel tiles तक। WebP, जो Google ने 2010 में जारी किया, मज़बूत compression और proper transparency वाली एक आधुनिक image है, तेज़ web pages के लिए बनी।",
+   "ICO को WebP बनाना icon artwork को उस format में निकालता है जिसका websites, documentation और design tools असल में स्वागत करते हैं। यह तब काम आता है जब favicon या app icon web page, README या presentation में दिखाना हो। यह सब आपके browser में ही होता है; कोई file device से बाहर नहीं जाती।"
+  ],
+  "uses": [
+   "App या site icon को web page, portfolio या documentation के अंदर आधुनिक quality पर दिखाना।",
+   "Favicon artwork को social previews या उन listings में फिर उपयोग करना जो ICO uploads ठुकराती हैं।",
+   "Legacy Windows program से साफ़ transparent icon निकालकर redesign के संदर्भ के लिए रखना।",
+   "Website के लिए हल्की icon images तैयार करना, जहाँ page weight का हर kilobyte मायने रखता है।"
+  ],
+  "watch": "ICO कई आकार गट्ठर में रखता है, पर WebP एक image रखता है, इसलिए आपको एक ही rendition मिलता है — आमतौर पर उपलब्ध सबसे बड़ा — और बाकी आकार पीछे छूट जाते हैं। अगर source icon का सबसे बड़ा आकार सिर्फ़ 32 pixels है, तो WebP detail गढ़ नहीं सकता और बड़ा दिखाने पर नरम लगेगा।",
+  "faqs": [
+   [
+    "ICO का कौन-सा आकार WebP में आता है?",
+    "सिर्फ़ एक rendition, आमतौर पर ICO में मौजूद सबसे बड़ा, क्योंकि WebP एक ही image रखता है। अगर आपको ख़ास तौर पर छोटा 16 या 32 pixel वाला रूप चाहिए, तो पहले icon tool से वह आकार निकालें।"
+   ],
+   [
+    "क्या WebP icon की transparency संभालता है?",
+    "हाँ, WebP पूरी alpha transparency support करता है, आधुनिक icons के नरम आधी-पारदर्शी किनारी pixels समेत। बदला हुआ icon किसी भी पृष्ठभूमि रंग पर साफ़ बैठेगा, JPG रूप के उलट, जिसमें ठोस डिब्बा जुड़ जाता।"
+   ],
+   [
+    "बड़ा करने पर बदला icon धुंधला क्यों लगता है?",
+    "क्योंकि ICO का सबसे बड़ा रखा आकार ही छत तय करता है। कई पुराने icons 48 या 64 pixels पर रुक जाते हैं, इसलिए उन्हें कई सौ pixels तक खींचना उसी जानकारी को पतला फैलाना भर है।"
+   ],
+   [
+    "क्या WebP को website favicon बना सकता हूँ?",
+    "आधुनिक browsers PNG और SVG favicons सबसे भरोसे से लेते हैं; WebP favicon support मौजूद है पर उतना सार्वभौमिक नहीं। WebP का उपयोग pages के अंदर icon दिखाने के लिए करें, और browser tab के लिए proper ICO या PNG set रखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "png-to-webp",
+    "PNG to WEBP"
+   ],
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ]
+  ]
+ },
+ "m4v-to-mp3": {
+  "faqs": [
+   [
+    "क्या subtitles या chapters MP3 में बचेंगे?",
+    "नहीं। MP3 में एक audio stream और title, artist जैसे basic tags ही रहते हैं, इसलिए subtitles, chapters और दूसरी भाषा के tracks छूट जाते हैं। Chapters चाहिए हों तो M4A version रखें, क्योंकि उस container में chapter जानकारी रह सकती है।"
+   ],
+   [
+    "M4V में दो भाषाएँ हों तो कौन-सा track आएगा?",
+    "Converter मुख्य या पहला audio track लेता है, जो आमतौर पर default भाषा होती है। यह tracks को मिला या पहले सुनाकर नहीं दिखा सकता, इसलिए result सुनकर देखें; ग़लत भाषा आई हो तो वजह source file के track क्रम में है।"
+   ],
+   [
+    "MP3 video से इतना छोटा क्यों होता है?",
+    "क्योंकि तस्वीर वाला track, जो M4V का सबसे बड़ा हिस्सा होता है, हट जाता है और सिर्फ़ compressed audio बचता है। एक घंटे का lecture सैकड़ों megabyte से घटकर कुछ दसियों megabyte रह सकता है, और छोटा गाना बस कुछ megabyte का बनता है।"
+   ],
+   [
+    "क्या बाद में MP3 को फिर video बना सकते हैं?",
+    "असल अर्थ में नहीं। वापस बदलने पर आवाज़ के साथ खाली या स्थिर तस्वीर वाला video container ही बनेगा। अगर आगे visuals, subtitles या chapters चाहिए हो सकते हैं, तो मूल M4V ज़रूर संभालकर रखें।"
+   ]
+  ],
+  "intro": [
+   "M4V Apple का MP4 जैसा container है, जो iTunes और Apple TV downloads के लिए बना था। इसमें आमतौर पर H.264 video, AAC audio, chapter markers और कभी-कभी दूसरी भाषा के tracks होते हैं। MP3 उससे कहीं पुराना, 1990 के दशक का audio-only format है, जो आज भी लगभग हर phone, car stereo और pocket player में बिना extra software के चल जाता है।",
+   "लोग M4V को MP3 में तब बदलते हैं जब तस्वीर की ज़रूरत नहीं रहती — कोई lecture, interview या music video जिसे सिर्फ़ चलते-फिरते या गाड़ी में सुनना हो। यह conversion आपके browser में होता है, इसलिए video किसी server पर upload नहीं होता और आपके device पर ही रहता है।"
+  ],
+  "tools": [
+   [
+    "m4v-to-m4a",
+    "M4V to M4A"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ],
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ]
+  ],
+  "uses": [
+   "Recorded class या webinar का audio निकालकर सफ़र में दोहराएँ, बड़ी video file रखे बिना।",
+   "Music video को ऐसे पुराने MP3 player या car stereo के लिए track बनाएँ जो M4V नहीं चलाता।",
+   "Film के scene से dialogue निकालकर भाषा अभ्यास, transcription या notes में इस्तेमाल करें।",
+   "बोले गए शब्दों वाले video को छोटी audio file बनाकर धीमे connection पर आसानी से भेजें।"
+  ],
+  "watch": "iTunes Store से खरीदी M4V file में FairPlay DRM हो सकता है, और protected file convert नहीं होगी — tool protection हटाने के बजाय fail हो जाएगा। MP3 भी lossy है, इसलिए पहले से compressed AAC track से निकला audio source से बेहतर नहीं सुनाई दे सकता, बस उसके करीब रह सकता है।"
+ },
+ "webm-to-aac": {
+  "faqs": [
+   [
+    "क्या AAC मेरे WebM के Opus से बेहतर है?",
+    "ज़रूरी नहीं। Opus नया codec है और कम bitrate पर, ख़ासकर बोलने की आवाज़ में, अक्सर AAC से आगे रहता है। AAC का फ़ायदा compatibility है: phone, editor और car system उसे लगभग हर जगह ले लेते हैं, जबकि browser के बाहर Opus support अभी भी अधूरा है।"
+   ],
+   [
+    "क्या AAC file iPhone पर खुलेगी?",
+    "हाँ, AAC Apple का पसंदीदा audio codec है, इसलिए iPhone, iPad और Mac उसे सीधे चलाते हैं। File .m4a के बजाय .aac extension के साथ आ सकती है; कोई app उसे न ले तो नाम बदलना या M4A में बदलना आमतौर पर समस्या सुलझा देता है।"
+   ],
+   [
+    "क्या stereo आवाज़ बनी रहेगी?",
+    "हाँ, WebM audio stereo है तो AAC output में दोनों channel रहेंगे। लेकिन mono microphone recording mono ही रहेगी — conversion दूसरा channel नहीं बना सकता, न वह stereo चौड़ाई लौटा सकता है जो मूल recording में कभी थी ही नहीं।"
+   ],
+   [
+    "इसके लिए MP3 के बजाय AAC क्यों चुनें?",
+    "उसी file size पर AAC आमतौर पर थोड़ा साफ़ सुनाई देता है, ख़ासकर झाँझ, तालियों और ऐसी जटिल आवाज़ों पर। MP3 सिर्फ़ बहुत पुराने hardware पर जीतता है। आधुनिक phone और editor के लिए AAC आमतौर पर सुरक्षित और बेहतर विकल्प है।"
+   ]
+  ],
+  "intro": [
+   "WebM Google ने open web के लिए बनाया था — VP8 या VP9 video के साथ Vorbis या Opus audio, एक royalty-free container में जिसे browser सीधे चला लेते हैं। AAC वह audio codec है जो iTunes, YouTube और ज़्यादातर streaming services के पीछे है, और उसी bitrate पर MP3 से साफ़ आवाज़ देने के लिए बना था।",
+   "WebM को AAC में बदलना तब काम आता है जब browser recording, screen capture या download किया clip Apple device, editing software या ऐसे system पर चलाना हो जो Opus को जानता ही नहीं। यह काम आपके browser में होता है, इसलिए कुछ भी upload नहीं होता।"
+  ],
+  "tools": [
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "webm-to-m4a",
+    "WEBM to M4A"
+   ],
+   [
+    "mp4-to-aac",
+    "MP4 to AAC"
+   ],
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ]
+  ],
+  "uses": [
+   "Screen recording का soundtrack निकालें ताकि वह उस software में edit हो जो WebM audio नहीं लेता।",
+   "Browser में record किया voice note iPhone या पुराने media player पर चलने लायक बनाएँ।",
+   "WebM lecture का audio podcast feed के लिए निकालें, जहाँ AAC या MP3 file अपेक्षित होती है।",
+   "Web animation या game capture की आवाज़ कहीं और बनी presentation में दोबारा इस्तेमाल करें।"
+  ],
+  "watch": "AAC lossy है, और WebM का Opus या Vorbis audio पहले ही एक बार compress हो चुका है, इसलिए दोबारा encode करने से वह detail वापस नहीं आएगी जो कभी store ही नहीं हुई। वफ़ादार copy की उम्मीद रखें, upgrade की नहीं। बहुत धीमी recording धीमी ही रहेगी — conversion volume बराबर नहीं करता, background शोर भी नहीं हटाता।"
+ },
+ "m4v-to-jpg": {
+  "faqs": [
+   [
+    "JPG photo के मुक़ाबले कितना साफ़ होगा?",
+    "यह video के resolution से आगे नहीं जा सकता, और video frame photo से ज़्यादा compress होते हैं। 1080p frame से 1920×1080 की कामचलाऊ image मिलती है, screen और छोटे print के लिए ठीक, लेकिन उसी दृश्य की camera photo जैसी नहीं होगी।"
+   ],
+   [
+    "क्या frame का ठीक-ठीक second चुन सकते हैं?",
+    "यह इस पर निर्भर है कि tool कौन-सा frame पकड़ता है, इसलिए ठहरे हुए विषय वाले पल सबसे अच्छे रहते हैं। तेज़ action अक्सर साफ़ frame के बीच में पड़ता है। ठीक पल चाहिए तो clip पहले trim करें ताकि वह क्षण शुरुआत के पास आ जाए।"
+   ],
+   [
+    "अँधेरे हिस्सों में image blocky क्यों दिखती है?",
+    "H.264 video जगह बचाने के लिए परछाई की detail फेंक देता है, और JPG compression अपनी हानि ऊपर से जोड़ देता है। अँधेरे, धुएँ वाले या पानी के नीचे के दृश्य सबसे ज़्यादा भुगतते हैं। उसी video का कोई उजला frame आमतौर पर काफ़ी साफ़ still देता है।"
+   ],
+   [
+    "Video frame के लिए JPG या PNG, कौन बेहतर है?",
+    "JPG कहीं छोटी file देता है और photograph व thumbnail के लिए ठीक है। PNG हर pixel ठीक वैसा रखता है जैसा decode हुआ, जो text या diagram में मदद करता है, लेकिन प्राकृतिक दृश्यों पर बिना दिखने वाले फ़ायदे के file कई गुना बड़ी हो सकती है।"
+   ]
+  ],
+  "intro": [
+   "M4V Apple का MP4 जैसा container है, जो iTunes और Apple TV video के लिए इस्तेमाल होता है, आमतौर पर H.264 तस्वीर और AAC आवाज़ के साथ। JPG 1990 के दशक की शुरुआत का photograph format है जिसे हर browser, phone और printer समझता है; इसकी lossy compression असली दृश्यों के लिए बनी है, तेज़ graphics या text के लिए नहीं।",
+   "M4V को JPG में बदलने का मतलब है एक still frame निकालना — thumbnail, poster image या किसी पल का सबूत — पूरी video भेजने के बजाय। यह आपके browser में होता है, इसलिए video file कहीं upload नहीं होती।"
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "mp4-to-jpg",
+    "MP4 to JPG"
+   ],
+   [
+    "mov-to-jpg",
+    "MOV to JPG"
+   ],
+   [
+    "webm-to-jpg",
+    "WEBM to JPG"
+   ]
+  ],
+  "uses": [
+   "Home video से thumbnail या poster frame निकालकर blog या channel page पर लगाएँ।",
+   "Recorded lesson के किसी पल को पकड़कर notes या presentation slide में चिपकाएँ।",
+   "Clip में थोड़ी देर दिखे product, parcel या screen की स्थिति का frame सबूत के तौर पर रखें।",
+   "परिवार के video से still निकालकर print या frame करें, जब अलग से कोई photo न हो।"
+  ],
+  "watch": "आपको एक frame मिलता है, photo album नहीं: चलते video से जमा हुआ एक पल, इसलिए motion blur और source की compression खामियाँ दिखती रहेंगी। DRM-protected iTunes M4V file खुलेगी ही नहीं। JPG बारीक text को भी नरम कर देता है, इसलिए छोटे अक्षरों वाले screenshot धुँधले लग सकते हैं।"
+ },
+ "m4v-to-png": {
+  "faqs": [
+   [
+    "एक frame की PNG कई megabyte की क्यों है?",
+    "क्योंकि PNG हर pixel बिना detail फेंके रखता है, और photograph जैसे frame बारीक बदलावों से भरे होते हैं जिन्हें वह अच्छी तरह compress नहीं कर पाता। वही frame JPG में दस गुना छोटा हो सकता है। Quality मायने रखे तो PNG, size मायने रखे तो JPG चुनें।"
+   ],
+   [
+    "क्या PNG का background transparent होगा?",
+    "नहीं। Video frame तस्वीर का पूरा आयत होता है, जिसमें transparency की जानकारी नहीं होती, इसलिए PNG पूरी तरह opaque बनती है। Transparency तभी आती है जब source image में alpha channel हो, जो साधारण M4V video में नहीं होता।"
+   ],
+   [
+    "क्या tutorial का text पढ़ने लायक रहेगा?",
+    "JPG से बेहतर, क्योंकि PNG अक्षरों के आसपास नई धुँधलाहट नहीं जोड़ता। लेकिन video खुद कम resolution का या भारी compress किया हुआ था, तो छोटा text source में ही धुँधला हो सकता है, और कोई conversion उसे फिर तेज़ नहीं कर सकता।"
+   ],
+   [
+    "क्या एक साथ कई frame निकाल सकते हैं?",
+    "यह conversion video से एक ही still image बनाता है। Frame की श्रृंखला चाहिए तो trim किए clips पर प्रक्रिया दोहरानी होगी। मूल M4V रखना ज़रूरी रहता है, क्योंकि अकेली PNG से गति वापस नहीं बन सकती।"
+   ]
+  ],
+  "intro": [
+   "M4V Apple का MP4 container वाला रूप है, जो iTunes और Apple TV downloads में H.264 video के साथ इस्तेमाल होता है। PNG 1990 के दशक के मध्य में GIF के patent-free विकल्प के रूप में आया, जो image को losslessly रखता है — हर pixel ठीक वैसा जैसा decode हुआ, transparency support के साथ जिसकी photograph को शायद ही ज़रूरत पड़ती है।",
+   "लोग M4V को PNG में तब बदलते हैं जब frame बिना extra compression के चाहिए — tutorial का diagram, title card या UI screen, जहाँ JPG की धुँधलाहट नुक़सान करेगी। यह extraction आपके browser में होता है, इसलिए video किसी server पर upload नहीं होता।"
+  ],
+  "tools": [
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "mp4-to-png",
+    "MP4 to PNG"
+   ],
+   [
+    "mov-to-png",
+    "MOV to PNG"
+   ],
+   [
+    "webm-to-png",
+    "WEBM to PNG"
+   ]
+  ],
+  "uses": [
+   "Tutorial video से diagram, chart या code screen पकड़ें, text साफ़ और पढ़ने लायक रहे।",
+   "Title card या logo frame रखें ताकि document में किनारों पर JPG की खामियों के बिना दोबारा इस्तेमाल हो।",
+   "Editing या annotation के लिए frame निकालें, जहाँ lossless quality आगे के काम में बेहतर टिकती है।",
+   "Report या assignment के लिए still निकालें जिसे review के समय zoom करके देखा जाएगा।"
+  ],
+  "watch": "PNG मिले हुए frame के बारे में lossless है, लेकिन वह frame H.264 से पहले ही compress हो चुका था, इसलिए source की blockiness बनी रहेगी। File बड़ी होती है — एक 1080p frame कई megabyte का हो सकता है। DRM-protected iTunes M4V file convert ही नहीं होगी, और मिलता फिर भी एक ही frame है।"
+ },
+ "m4v-to-webm": {
+  "faqs": [
+   [
+    "क्या WebM M4V से छोटा होगा?",
+    "आमतौर पर हाँ, उसी जैसी दिखने वाली quality पर, क्योंकि VP9 M4V में आमतौर पर मिलने वाले H.264 से ज़्यादा कुशलता से compress करता है। बचत content पर निर्भर है; तेज़ गति और film grain किसी भी codec में मुश्किल से compress होते हैं, इसलिए कुछ clip मुश्किल से छोटे होते हैं।"
+   ],
+   [
+    "क्या WebM iPhone पर चलता है?",
+    "आधुनिक Safari कई मामलों में WebM support करता है, लेकिन यह support desktop browser के मुक़ाबले देर से और कम पूर्णता के साथ आया। आपके दर्शक ज़्यादातर iPhone वाले हैं तो साथ में MP4 या M4V version रखना अब भी सुरक्षित प्रकाशन विकल्प है।"
+   ],
+   [
+    "Subtitles और chapters का क्या होता है?",
+    "वे आमतौर पर खो जाते हैं। WebM तकनीकी रूप से subtitle track रख सकता है, लेकिन ज़्यादातर साधारण converter सिर्फ़ मुख्य video और audio ले जाते हैं। Chapters या कई भाषाएँ मायने रखती हों तो मूल M4V को master copy के रूप में रखें।"
+   ],
+   [
+    "Conversion में समय क्यों लगता है?",
+    "VP9 encoding भारी गणना माँगती है, और यहाँ वह किसी server farm के बजाय आपके अपने device पर browser के अंदर चलती है। छोटे clip जल्दी हो जाते हैं; लंबी film में कई minute लग सकते हैं और laptop की battery भी ख़र्च होगी।"
+   ]
+  ],
+  "intro": [
+   "M4V Apple का MP4 परिवार वाला container है, iTunes और Apple TV के लिए, आमतौर पर H.264 video और AAC audio के साथ, कभी-कभी chapter markers समेत। WebM Google का open, royalty-free web format है, जिसमें VP9 या VP8 video के साथ Opus या Vorbis audio होता है, ताकि browser बिना licensed codec के उसे चला सकें।",
+   "M4V को WebM में बदलना clip को website पर, browser-based tool में या वहाँ रखने के लिए ठीक है जहाँ open format पसंद किए जाते हैं और छोटी file से page तेज़ खुलता है। Conversion आपके browser में होता है, इसलिए मूल video upload नहीं होता।"
+  ],
+  "tools": [
+   [
+    "m4v-to-mp4",
+    "M4V to MP4"
+   ],
+   [
+    "mp4-to-webm",
+    "MP4 to WEBM"
+   ],
+   [
+    "mov-to-webm",
+    "MOV to WEBM"
+   ],
+   [
+    "webm-to-mp4",
+    "WEBM to MP4"
+   ]
+  ],
+  "uses": [
+   "Product या tutorial clip website के लिए तैयार करें, जहाँ WebM M4V से तेज़ load होता है।",
+   "Apple से download किया clip उन browser और tool में चलने लायक बनाएँ जिनमें H.264 support नहीं है।",
+   "Landing page के looping background video को बिना साफ़ quality हानि के छोटा करें।",
+   "Clip उन साथियों के साथ साझा करें जो Linux पर हैं, जहाँ M4V playback भरोसेमंद नहीं है।"
+  ],
+  "watch": "DRM-protected iTunes M4V file convert नहीं होगी — protection हटाई नहीं जाती। VP9 में दोबारा encode करना lossy है और लंबे video के लिए browser tab में धीमा पड़ सकता है, और M4V के chapter markers, दूसरी भाषा के audio track और subtitle stream आमतौर पर WebM में नहीं बचते।"
+ },
+ "mov-to-m4a": {
+  "faqs": [
+   [
+    "क्या M4A और AAC एक ही हैं?",
+    "लगभग। AAC वह codec है जो आवाज़ compress करता है; M4A वह container file है जो उसे रखती है, तस्वीर के बिना MP4 जैसी। इसीलिए M4A file Apple device पर सीधे चलती है और title, artist व chapter जानकारी भी रख सकती है।"
+   ],
+   [
+    "क्या मेरा iPhone M4A सीधे चलाएगा?",
+    "हाँ, M4A Apple का native format है, इसलिए वह Files app, Music और ज़्यादातर podcast या voice app में खुलता है। iPhone MOV recording से निकले audio के लिए यह अक्सर सबसे झंझट-मुक्त विकल्प होता है।"
+   ],
+   [
+    "MOV में आवाज़ ही न हो तो?",
+    "तब निकालने को कुछ नहीं है और conversion fail होगा या खामोशी बनेगी। कुछ screen recording और slow-motion clip capture के समय ही muted होते हैं। बदलने से पहले जाँच लें कि मूल file में सुनाई देने वाली आवाज़ है।"
+   ],
+   [
+    "MOV से M4A या MP3 — कौन चुनूँ?",
+    "M4A उसी size पर आमतौर पर थोड़ा साफ़ सुनाई देता है और Apple device के लिए ठीक है। MP3 पुराने car stereo और player के लिए ठीक है। मिले-जुले दर्शकों के साथ साझा करने में MP3 अब भी सबसे सार्वभौमिक रूप से स्वीकार्य है, भले थोड़ा कम कुशल हो।"
+   ]
+  ],
+  "intro": [
+   "MOV Apple का QuickTime container है, 1991 से चला आ रहा, जो आज भी iPhone और कई camera का default recording format है और ऊँची quality का video, कई audio track और timecode रख सकता है। M4A उसका audio-only रिश्तेदार है, MPEG-4 परिवार से, आमतौर पर छोटी file में AAC आवाज़, जिसे Apple device बहुत पसंद करते हैं।",
+   "MOV को M4A में बदलना तब के लिए है जब iPhone video की आवाज़ ही असली चीज़ हो — ग़लती से film हो गया voice memo, interview, rehearsal — और तस्वीर बस बोझ हो। यह आपके browser में होता है, इसलिए recording upload नहीं होती।"
+  ],
+  "tools": [
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mov-to-wav",
+    "MOV to WAV"
+   ],
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ]
+  ],
+  "uses": [
+   "iPhone interview video को हल्की audio file बनाएँ, transcription या team के साथ साझा करने के लिए।",
+   "Phone पर film की गई music rehearsal की आवाज़ रखें, बाद में अभ्यास के लिए सुनने को।",
+   "Lecture या meeting recording निकालें ताकि वह email या messaging की size सीमा में आ जाए।",
+   "बच्चे की कविता या परिवार की आवाज़ audio में रखें, जब video हिला हुआ हो।"
+  ],
+  "watch": "यहाँ M4A का मतलब AAC है, जो lossy है: बोलने और साधारण music के लिए ठीक, लेकिन वह detail फेंक देता है जो editor या संग्रहकर्ता को चाहिए हो सकती है, इसलिए MOV master के रूप में रखें। MOV में कई audio track हों तो सिर्फ़ मुख्य वाला लिया जाता है। Audio quality microphone ने जो पकड़ा, उससे बेहतर नहीं हो सकती।"
+ },
+ "mov-to-wav": {
+  "faqs": [
+   [
+    "क्या MOV से बना WAV M4A से बेहतर सुनाई देता है?",
+    "सिर्फ़ इस अर्थ में कि आगे कुछ नहीं फेंका जाता। MOV audio uncompressed था तो WAV उसे पूरा बचाता है, जबकि M4A उसे compress करेगा। MOV audio पहले से AAC था तो दोनों उसी घटी quality से शुरू होते हैं।"
+   ],
+   [
+    "WAV file इतनी बड़ी क्यों है?",
+    "क्योंकि PCM audio हर sample को स्पष्ट रूप से रखता है — CD quality stereo के लिए लगभग 1.4 megabit प्रति second। यही कच्चापन editor को पसंद है, लेकिन यही WAV को messaging app या email attachment के लिए ख़राब बनाता है।"
+   ],
+   [
+    "क्या editing software यह WAV लेगा?",
+    "हाँ, WAV लगभग हर audio और video editor, transcription tool और DAW में स्वीकार होता है। जब अगला कदम phone पर साधारण सुनना नहीं, पेशेवर काम हो, तो यह सबसे सुरक्षित hand-off format है।"
+   ],
+   [
+    "क्या WAV को बाद में फिर MOV बना सकते हैं?",
+    "उसे स्थिर तस्वीर के साथ लपेटा जा सकता है, लेकिन मूल तस्वीर, timecode और camera metadata वापस नहीं आएँगे। MOV को master और WAV को उससे निकली working copy समझें।"
+   ]
+  ],
+  "intro": [
+   "MOV, 1991 से Apple का QuickTime container, वही है जो iPhone और कई camera record करते हैं, अक्सर अंदर आश्चर्यजनक रूप से अच्छा uncompressed या हल्का compress किया audio लिए हुए। WAV 1990 के दशक का Microsoft-IBM audio standard है — आमतौर पर raw PCM, बिल्कुल compression नहीं, और editing व transcription software की साझा भाषा।",
+   "MOV को WAV में बदलना editor वाला कदम है: video से साफ़, uncompressed audio निकालना, mixing, mastering, transcription या संग्रह के काम के लिए। Extraction आपके browser में होता है, इसलिए footage खुद किसी server पर upload नहीं होता।"
+  ],
+  "tools": [
+   [
+    "mov-to-m4a",
+    "MOV to M4A"
+   ],
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mp4-to-wav",
+    "MP4 to WAV"
+   ],
+   [
+    "wav-to-mp3",
+    "WAV to MP3"
+   ]
+  ],
+  "uses": [
+   "Interview MOV से uncompressed audio निकालें, editing, mixing या शोर घटाने के काम के लिए।",
+   "WAV उस transcription software को दें जो raw, uncompressed बोलचाल recording पर सबसे अच्छा काम करता है।",
+   "महत्त्वपूर्ण परिवारिक या documentary clip की आवाज़ बिना और quality खोए संग्रह में रखें।",
+   "Camera footage से production audio निकालकर अलग से record किए tracks के साथ sync और mix करें।"
+  ],
+  "watch": "WAV file बड़ी होती है — stereo audio के प्रति minute लगभग दस megabyte — इसलिए लंबा MOV बहुत बड़ा download बन जाता है। WAV source को बेहतर भी नहीं बना सकता: MOV audio compressed AAC था, तो WAV उसी पहले से घटी आवाज़ को वफ़ादारी से रखेगा, बस बड़े wrapper में।"
+ },
+ "mp4-to-aac": {
+  "faqs": [
+   [
+    "MP4 से निकला AAC copy है या दोबारा encode?",
+    "MP4 audio आमतौर पर पहले से AAC होता है, इसलिए quality मूल के बहुत करीब रह सकती है। फिर भी result को सुनने वाली copy समझें और MP4 रखें, अगर बाद में तस्वीर, subtitles या दूसरे tracks चाहिए हो सकते हैं।"
+   ],
+   [
+    "AAC या M4A — अंतर क्या है?",
+    "AAC codec है; M4A वह container है जो AAC को tags और chapters की जगह के साथ लपेटता है। कुछ app .m4a extension पसंद करते हैं। कोई player .aac file न ले तो M4A में बदलना आमतौर पर ठीक कर देता है।"
+   ],
+   [
+    "क्या file मेरी car में चलेगी?",
+    "ज़्यादातर आधुनिक car system और phone AAC खुशी से चलाते हैं, क्योंकि streaming services उसी पर टिकी हैं। बहुत पुराने stereo जो सिर्फ़ MP3 जानते हैं, उसे मना कर सकते हैं। अनजान hardware के लिए MP3 अब भी सबसे सार्वभौमिक विकल्प है।"
+   ],
+   [
+    "Audio कितना छोटा हो जाएगा?",
+    "नाटकीय रूप से, क्योंकि MP4 के size पर video हावी रहता है। एक घंटे की बोलचाल सैकड़ों megabyte से घटकर कुछ दसियों रह सकती है। ऊँचे bitrate वाला music बड़ा रहता है, फिर भी मूल video file का अंश मात्र।"
+   ]
+  ],
+  "intro": [
+   "MP4 दुनिया का default video container है, 2000 के दशक की शुरुआत में standard बना, जिसमें H.264 या H.265 तस्वीर और AAC आवाज़ phone से लेकर security camera तक हर जगह रहती है। AAC खुद MP3 के उत्तराधिकारी के रूप में बना था, उसी bitrate पर साफ़ audio देता है और ज़्यादातर आधुनिक streaming को चलाता है।",
+   "MP4 को AAC में बदलना तस्वीर हटाकर सिर्फ़ soundtrack उसके native codec परिवार में रखना है — जब download किया lecture, podcast video या music clip असल में सिर्फ़ सुनने के लिए हो। यह आपके browser में होता है, बिना upload के।"
+  ],
+  "tools": [
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "webm-to-aac",
+    "WEBM to AAC"
+   ],
+   [
+    "aac-to-m4a",
+    "AAC to M4A"
+   ]
+  ],
+  "uses": [
+   "Download किए lecture या talk का soundtrack निकालें, आते-जाते सुनने के लिए।",
+   "Music video का audio ऐसे format में रखें जिसे phone और streaming app सीधे संभालते हैं।",
+   "Training video से dialogue निकालकर team के लिए दोहराने की playlist बनाएँ।",
+   "बड़े MP4 को छोटी audio file बनाएँ जो सख़्त upload या email सीमा में आ जाए।"
+  ],
+  "watch": "Audio अंदर गए से बेहतर बाहर नहीं आ सकता: ख़राब microphone या कम audio bitrate से record MP4 वैसा ही रहेगा, बस तस्वीरों के बिना। Subtitles, chapters और दूसरी भाषा के tracks छूट जाते हैं, और खामोश MP4 से कुछ उपयोगी बनता ही नहीं।"
+ },
+ "webm-to-m4a": {
+  "faqs": [
+   [
+    "यहाँ plain AAC के बजाय M4A क्यों?",
+    "M4A AAC को ऐसे container में लपेटता है जो title, artist और chapter tags रखता है और जिसे Apple device तुरंत पहचानते हैं। Raw .aac file कभी-कभी player को भ्रमित करती है। रोज़ सुनने और साझा करने के लिए M4A आमतौर पर दोनों में ज़्यादा दोस्ताना है।"
+   ],
+   [
+    "क्या M4A podcast app में चलेगा?",
+    "हाँ, podcast player M4A नियमित रूप से संभालते हैं, क्योंकि podcast दुनिया का बड़ा हिस्सा पहले से AAC में प्रकाशित करता है। बोलचाल के लिए bitrate उचित रखें; बहुत ऊँचा bitrate आवाज़ को साफ़ किए बिना सुनने वालों का data बर्बाद करता है।"
+   ],
+   [
+    "क्या stereo conversion में बचता है?",
+    "हाँ, stereo WebM audio stereo M4A बनता है, और mono mono रहता है। Microphone recording बाद में पतली लगे, तो वह स्वभाव मूल capture से आया है, format बदलने से नहीं।"
+   ],
+   [
+    "क्या Opus से AAC एक गिरावट है?",
+    "सिद्धांत में थोड़ी: Opus नया, ज़्यादा कुशल codec है, ख़ासकर कम bitrate पर बोलचाल के लिए। व्यवहार में अंतर सुनना मुश्किल है, और साझा करने में M4A की compatibility का फ़ायदा आमतौर पर उससे भारी पड़ता है।"
+   ]
+  ],
+  "intro": [
+   "WebM Google का open web video format है, जिसमें VP8 या VP9 तस्वीर के साथ Vorbis या Opus audio होता है, browser recording और screen capture में आम। M4A MPEG-4 audio container है, आमतौर पर अंदर AAC, और वह format जिसे Apple device और podcast app पूरी तरह native मानते हैं।",
+   "WebM को M4A में बदलना दो दुनियाओं को जोड़ता है: browser में record आवाज़ ऐसी file बन जाती है जिसे iPhone, podcast app या editor बिना शिकायत ले लेता है। काम आपके browser में होता है, इसलिए recording खुद कहीं upload नहीं होती।"
+  ],
+  "tools": [
+   [
+    "webm-to-aac",
+    "WEBM to AAC"
+   ],
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ]
+  ],
+  "uses": [
+   "Browser में record voice note iPhone या podcast application में चलने लायक बनाएँ।",
+   "WebM capture से lecture audio उस feed या player के लिए निकालें जो M4A अपेक्षित करता है।",
+   "Screen recording के narration को छोटी file बनाकर team के साथ साझा करें।",
+   "Web animation का soundtrack Apple-आधारित editing workflow में दोबारा इस्तेमाल के लिए रखें।"
+  ],
+  "watch": "यह दो lossy codec के बीच का transcode है — अंदर Opus या Vorbis, बाहर AAC — इसलिए अनुवाद में थोड़ी detail खोती है और quality WebM source से आगे नहीं जा सकती। Chapters और कई audio track, जो WebM में दुर्लभ हैं, वे भी आगे नहीं बढ़ते।"
+ },
+ "mp3-to-opus": {
+  "faqs": [
+   [
+    "Opus MP3 से कितना छोटा होता है?",
+    "बोलचाल के लिए लगभग 24–32 kbps का Opus उतना ही साफ़ सुनाई दे सकता है जितना उससे लगभग दोगुने rate का MP3। Music के लिए बचत छोटी है, फिर भी असली है। ठीक result content पर निर्भर है, इसलिए पूरी library बदलने से पहले नमूना तुलना करें।"
+   ],
+   [
+    "क्या Opus मेरे phone पर चलेगा?",
+    "Android और आधुनिक browser Opus अच्छी तरह संभालते हैं, और messaging app उसे अंदरूनी तौर पर इस्तेमाल करते हैं। Apple support कुछ app में ऐतिहासिक रूप से अधूरा रहा है। बड़ा संग्रह format को सौंपने से पहले एक file अपने रोज़ के player में परख लें।"
+   ],
+   [
+    "क्या Opus music के लिए अच्छा है या सिर्फ़ आवाज़ के लिए?",
+    "दोनों के लिए। Opus स्पष्ट रूप से बोलचाल और music को एक codec में समेटने के लिए बना था, पुराने सिर्फ़-आवाज़ format से अलग। ऊँचे bitrate पर वह music को विश्वसनीय ढंग से संभालता है, हालाँकि music संग्रह करने वाले शुद्धतावादी lossless format पसंद कर सकते हैं।"
+   ],
+   [
+    "क्या title और artist जैसे tags आगे बढ़ते हैं?",
+    "Basic metadata आमतौर पर बच सकता है, क्योंकि Opus file title, artist और album के लिए Vorbis शैली के comments support करती है। Album art का व्यवहार player के हिसाब से बदलता है, इसलिए सब कुछ batch में बदलने से पहले एक बदली file अपनी library app में जाँच लें।"
+   ]
+  ],
+  "intro": [
+   "MP3 ने 1990 के दशक के अंत में digital music को परिभाषित किया और आज भी हर जगह चलता है, लेकिन उसकी compression उम्र दिखाने लगी है। Opus, 2012 में standard बना, बोलचाल और music दोनों के लिए तैयार था और कम bitrate पर MP3 को साफ़ पीछे छोड़ता है।",
+   "MP3 को Opus में बदलना size और आधुनिक app की बात है: voice note, podcast और audio library साफ़ तौर पर सिकुड़ते हैं, और messaging व streaming tool बढ़ते क्रम में Opus सीधे बोलते हैं। Conversion आपके browser में होता है, इसलिए आपकी file upload नहीं होती।"
+  ],
+  "tools": [
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ],
+   [
+    "mp3-to-aac",
+    "MP3 to AAC"
+   ],
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "flac-to-opus",
+    "FLAC to OPUS"
+   ]
+  ],
+  "uses": [
+   "Podcast या audiobook library सिकोड़ें ताकि सीमित storage वाले phone में ज़्यादा घंटे आ जाएँ।",
+   "Voice recording उन messaging या web tool के लिए तैयार करें जो Opus audio पसंद करते हैं।",
+   "छोटी website या community server से stream होने वाले audio का bandwidth घटाएँ।",
+   "बोले गए शब्दों की recording compact रूप में संग्रह करें, जहाँ आवाज़ की स्पष्टता stereo चौड़ाई से ज़्यादा मायने रखती है।"
+  ],
+  "watch": "यह lossy से lossy conversion है: MP3 जो detail फेंक चुका है वह वापस नहीं आ सकती, और दोबारा encode करने से हल्की खामियाँ जुड़ सकती हैं, इसलिए पसंदीदा music के MP3 मूल रखें। Opus उन पुराने car stereo और player पर भी नहीं चलता जो सिर्फ़ MP3 समझते हैं।"
+ },
+ "wav-to-aac": {
+  "intro": [
+   "WAV प्रारूप 1991 में Microsoft और IBM ने पेश किया था। इसमें ध्वनि बिना संपीड़न के कच्चे PCM नमूनों में रहती है, इसलिए रिकॉर्डिंग और संपादन के लिए यह आदर्श है, पर एक गाना 40 MB से अधिक का हो सकता है। AAC 1997 में MP3 के MPEG उत्तराधिकारी के रूप में आया, जो समान बिटरेट पर बेहतर ध्वनि के लिए बना था।",
+   "जब तैयार रिकॉर्डिंग कहीं भेजनी हो, तब WAV को AAC में बदलें: पॉडकास्ट एपिसोड, ग्राहक के लिए वॉइस-ओवर या ऐप के ध्वनि प्रभाव। फ़ाइल बहुत छोटी हो जाती है और उचित बिटरेट पर ध्वनि साफ़ रहती है। रूपांतरण आपके ब्राउज़र में होता है, इसलिए मूल रिकॉर्डिंग किसी सर्वर पर अपलोड नहीं होती।"
+  ],
+  "uses": [
+   "स्टूडियो वॉइस-ओवर की बड़ी फ़ाइल छोटी करें ताकि वह ईमेल या WhatsApp संदेश में आसानी से चली जाए।",
+   "पॉडकास्ट या ऑडियोबुक एपिसोड उन प्लेटफ़ॉर्म के लिए तैयार करें जो भारी असंपीड़ित फ़ाइलें स्वीकार नहीं करते।",
+   "गेम या ऐप की ध्वनि फ़ाइलों का आकार घटाएँ, बिना उन खराबियों के जो कम बिटरेट पर MP3 में आ जाती हैं।",
+   "साक्षात्कार या व्याख्यान की छोटी सुनने योग्य प्रति रखें, जबकि WAV मूल फ़ाइल सुरक्षित संग्रहीत रहे।"
+  ],
+  "watch": "AAC हानिकारक संपीड़न वाला प्रारूप है, इसलिए रूपांतरण में ध्वनि की कुछ बारीकी हमेशा के लिए मिट जाती है, जिसे बाद का कोई रूपांतरण वापस नहीं ला सकता। आगे संपादन की संभावना हो तो WAV मूल फ़ाइल अवश्य रखें। बहुत कम बिटरेट पर झांझ और गूँज भी धुंधली पड़ जाती है, और AAC को बार-बार बदलने से गुणवत्ता हर बार घटती है।",
+  "faqs": [
+   [
+    "मेरी फ़ाइल कितनी छोटी हो जाएगी?",
+    "आमतौर पर दस गुना या उससे भी छोटी। CD गुणवत्ता वाली तीन मिनट की स्टीरियो WAV फ़ाइल लगभग 30 MB की होती है, जबकि वही ध्वनि 128 kbps AAC में करीब 3 MB रह जाती है।"
+   ],
+   [
+    "क्या समान बिटरेट पर AAC, MP3 से बेहतर है?",
+    "आमतौर पर हाँ। AAC की कोडिंग अधिक कुशल है, इसलिए 96 से 128 kbps पर यह MP3 से साफ़ सुनाई देता है, खासकर तालियों या परतदार गायन में। 256 kbps से ऊपर अधिकांश श्रोताओं को अंतर नहीं सुनता।"
+   ],
+   [
+    "क्या AAC मेरे फ़ोन और कंप्यूटर पर चलेगा?",
+    "लगभग निश्चित रूप से। AAC iPhone का मूल प्रारूप है और Android, Windows, macOS तथा आधुनिक ब्राउज़रों में चलता है। अधिकांश MP4 वीडियो और स्ट्रीमिंग सेवाओं की ध्वनि भी यही होती है, इसलिए संगतता की समस्या दुर्लभ है।"
+   ],
+   [
+    "क्या रूपांतरण के बाद WAV हटा दूँ?",
+    "नहीं, यदि रिकॉर्डिंग महत्वपूर्ण है। AAC भेजने का प्रारूप है, संग्रह का नहीं। WAV मूल फ़ाइल का बैकअप रखें ताकि बाद में बिना गुणवत्ता खोए संपादन या दोबारा निर्यात कर सकें, और AAC को साझा करने वाली प्रति मानें।"
+   ]
+  ],
+  "tools": [
+   [
+    "wav-to-mp3",
+    "WAV to MP3"
+   ],
+   [
+    "wav-to-m4a",
+    "WAV to M4A"
+   ],
+   [
+    "aac-to-wav",
+    "AAC to WAV"
+   ],
+   [
+    "wav-to-ogg",
+    "WAV to OGG"
+   ]
+  ]
+ },
+ "m4a-to-ogg": {
+  "intro": [
+   "M4A फ़ाइल आमतौर पर MP4 कंटेनर में रखी AAC ध्वनि होती है, वही प्रारूप जिसे Apple के iTunes और iPhone Voice Memos ने आम बनाया। OGG, Xiph.Org Foundation से आया है और इसमें प्रायः Vorbis ध्वनि होती है: एक खुला, रॉयल्टी-मुक्त कोडेक, जिसके लिए किसी लाइसेंस की ज़रूरत नहीं पड़ती, इसलिए गेम और Linux सॉफ़्टवेयर इसे पसंद करते हैं।",
+   "जब दूसरी ओर का सॉफ़्टवेयर .ogg फ़ाइल माँगता हो, जैसे गेम इंजन, Linux मीडिया संग्रह या खुला संपादन कार्यप्रवाह, तब M4A को OGG में बदलें। रूपांतरण आपके ब्राउज़र में ही होता है, इसलिए निजी वॉइस मेमो और अप्रकाशित रिकॉर्डिंग कहीं अपलोड नहीं होतीं।"
+  ],
+  "uses": [
+   "iPhone वॉइस मेमो को OGG फ़ाइलों में बदलें जिन्हें गेम इंजन और खुले संपादक सीधे स्वीकार करते हैं।",
+   "Apple परिवेश का संगीत संग्रह खुले प्रारूपों पर आधारित Linux या Android संग्रह में ले जाएँ।",
+   "वेब ध्वनि रॉयल्टी-मुक्त प्रारूप में दें, जिसे Firefox और Chrome बिना अतिरिक्त प्लगइन चलाते हैं।",
+   "साक्षात्कार और व्याख्यान ऐसे खुले प्रारूप में संग्रहीत करें जिस पर किसी एक कंपनी का नियंत्रण न हो।"
+  ],
+  "watch": "अधिकांश M4A फ़ाइलों में हानिकारक AAC होता है और OGG Vorbis भी हानिकारक है, इसलिए रूपांतरण का अर्थ है संपीड़न का दूसरा दौर और गुणवत्ता की छोटी स्थायी हानि। यदि आपकी M4A वास्तव में हानिरहित ALAC है, तो वह हानिरहित गुणवत्ता पूरी तरह छूट जाएगी। गीत के बोल या अध्याय चिह्न जैसे कुछ टैग भी साथ न जा पाएँ, यह संभव है।",
+  "faqs": [
+   [
+    "क्या OGG की गुणवत्ता M4A से बेहतर है?",
+    "समान बिटरेट पर दोनों करीब हैं; कुछ ध्वनियों में AAC आगे रहता है, कुछ में Vorbis। असली अंतर खुलेपन का है: OGG Vorbis पेटेंट-मुक्त है, जबकि AAC का लाइसेंस एक पेटेंट समूह संभालता है।"
+   ],
+   [
+    "क्या OGG फ़ाइलें Android पर चलेंगी?",
+    "हाँ, Android अपने शुरुआती संस्करणों से OGG Vorbis का समर्थन करता है और अधिकांश Android प्लेयर इसे सीधे चलाते हैं। iPhone अपवाद है: Apple का Music ऐप OGG नहीं चलाता, इसलिए Apple उपकरणों के लिए M4A प्रति रखें।"
+   ],
+   [
+    "क्या फ़ाइल का आकार बहुत बदलेगा?",
+    "आमतौर पर नहीं, यदि बिटरेट समान रहे, क्योंकि दोनों प्रारूप तुलनीय आकार में संपीड़ित होते हैं। आकार तभी स्पष्ट घटता है जब आप कम बिटरेट चुनें, जिससे गुणवत्ता भी घटती है, इसलिए यहाँ कोई मुफ़्त बचत नहीं है।"
+   ],
+   [
+    "कैसे जानूँ कि मेरी M4A हानिरहित ALAC है?",
+    "फ़ाइल का आकार और गुण देखें: ALAC गाना आमतौर पर 20 से 30 MB का होता है, जबकि AAC केवल कुछ मेगाबाइट का। मीडिया प्लेयर और फ़ाइल निरीक्षक कोडेक का नाम ALAC या AAC स्पष्ट लिखते भी हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "m4a-to-wav",
+    "M4A to WAV"
+   ],
+   [
+    "ogg-to-m4a",
+    "OGG to M4A"
+   ],
+   [
+    "m4a-to-opus",
+    "M4A to OPUS"
+   ]
+  ]
+ },
+ "aac-to-wav": {
+  "intro": [
+   "AAC, MPEG परिवार का संपीड़ित वितरण प्रारूप है, जो संगीत और भाषण को इतना छोटा बनाने के लिए बना कि स्ट्रीमिंग, फ़ोन और वीडियो साउंडट्रैक में आसानी से चले। WAV इसकी उलटी सोच है: 1991 से चला आ रहा RIFF कंटेनर में असंपीड़ित PCM ध्वनि, जो आज भी रिकॉर्डिंग स्टूडियो, प्रसारकों और ध्वनि संपादकों का कार्य प्रारूप है।",
+   "जब संपादन करना हो, सटीक कट लगाना हो, या ध्वनि ऐसे सॉफ़्टवेयर में देनी हो जो केवल असंपीड़ित फ़ाइल लेता है, जैसे पुराने ट्रांसक्रिप्शन उपकरण या प्लेआउट प्रणाली, तब AAC को WAV में बदलें। सब कुछ आपके ब्राउज़र में होता है, इसलिए रिकॉर्डिंग रूपांतरण के दौरान आपके उपकरण से बाहर नहीं जाती।"
+  ],
+  "uses": [
+   "फ़ोन रिकॉर्डिंग को ऐसे ध्वनि संपादक में लाएँ जो असंपीड़ित WAV ट्रैक के साथ सबसे अच्छा काम करता है।",
+   "भाषण पुरानी ट्रांसक्रिप्शन, IVR या घोषणा प्रणालियों में दें जो संपीड़ित प्रारूप स्वीकार नहीं करतीं।",
+   "AAC फ़ाइल से सैंपलर, रिंगटोन या ध्वनि-डिज़ाइन परियोजना के लिए लूप या नमूना निकालें।",
+   "प्रसारण या सार्वजनिक उद्घोषणा उपकरणों के लिए ध्वनि तैयार करें जो सादी WAV फ़ाइलें माँगते हैं।"
+  ],
+  "watch": "WAV वह वापस नहीं ला सकता जो AAC पहले ही फेंक चुका है। मूल AAC संपीड़न में मिटी बारीकी हमेशा के लिए जा चुकी है, इसलिए WAV केवल डिकोड हुई ध्वनि को लगभग दस गुना आकार में ईमानदारी से रखता है। उस WAV को बाद में फिर AAC बनाने से हानि की एक और परत जुड़ती है, इसलिए मूल AAC को अछूता रखें।",
+  "faqs": [
+   [
+    "क्या WAV में बदलने से गुणवत्ता सुधरेगी?",
+    "नहीं। WAV ठीक वही रखता है जो AAC डिकोड होकर देता है, उससे अधिक कुछ नहीं। यह संपादन के दौरान आगे की हानि रोकता है, जो मूल्यवान है, पर AAC बनते समय मिटी बारीकी किसी रूपांतरण से वापस नहीं आती।"
+   ],
+   [
+    "WAV फ़ाइल इतनी बड़ी क्यों हो जाती है?",
+    "क्योंकि WAV हर नमूने को पूरा रखता है। CD गुणवत्ता वाले स्टीरियो को प्रति मिनट लगभग 10 MB चाहिए, जबकि 128 kbps AAC को प्रति मिनट 1 MB से भी कम, इसलिए दस गुना वृद्धि बिल्कुल सामान्य है।"
+   ],
+   [
+    "क्या संपादन के लिए WAV, AAC से बेहतर है?",
+    "हाँ। संपादक WAV को नमूना-दर-नमूना सटीक काट सकते हैं, प्रभाव लगा सकते हैं और बार-बार निर्यात कर सकते हैं, बिना संपीड़न की खराबियाँ जमा किए। संपीड़ित फ़ाइल को संपादित कर हर बार हानिकारक प्रारूप में सहेजने से परिणाम सुनाई देने योग्य रूप से बिगड़ता है।"
+   ],
+   [
+    "क्या नमूना दर वही रहती है?",
+    "डिकोड हुई ध्वनि AAC स्रोत की नमूना दर बनाए रखती है, आमतौर पर 44.1 या 48 kHz। WAV ऊँची दरें रख सकता है, पर बदली हुई फ़ाइल को अपसैंपल करने से आकार बढ़ता है, असली ध्वनि जानकारी नहीं।"
+   ]
+  ],
+  "tools": [
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "aac-to-m4a",
+    "AAC to M4A"
+   ],
+   [
+    "wav-to-aac",
+    "WAV to AAC"
+   ],
+   [
+    "aac-to-ogg",
+    "AAC to OGG"
+   ]
+  ]
+ },
+ "ogg-to-opus": {
+  "intro": [
+   "OGG फ़ाइलों में आमतौर पर Vorbis ध्वनि होती है, वह खुला कोडेक जो Xiph ने 2000 में बिना पेटेंट के MP3 की टक्कर में उतारा था। Opus उसका छोटा संबंधी है, जिसे IETF ने 2012 में मानकीकृत किया; इसमें Skype की SILK भाषण तकनीक और CELT संगीत कोडेक मिले हैं, इसलिए एक ही प्रारूप धीमी आवाज़ वाली कॉल और पूरा स्टीरियो संगीत दोनों संभालता है।",
+   "जब समान अनुभव वाली गुणवत्ता स्पष्ट रूप से छोटी फ़ाइल में चाहिए, खासकर भाषण, पॉडकास्ट और वॉइस रिकॉर्डिंग के लिए, या जब कोई स्ट्रीमिंग अथवा संदेश प्रणाली Opus पसंद करती हो, तब OGG को Opus में बदलें। रूपांतरण आपके ब्राउज़र में चलता है, इसलिए कुछ भी सर्वर पर अपलोड नहीं होता।"
+  ],
+  "uses": [
+   "पॉडकास्ट या व्याख्यान संग्रह छोटा करें, जबकि कम बिटरेट पर भी आवाज़ें साफ़ और स्वाभाविक रहें।",
+   "वेब प्लेबैक और संदेश उपकरणों के लिए वॉइस रिकॉर्डिंग तैयार करें जो Opus को मानक मानते हैं।",
+   "गेम की आवाज़ वाली पंक्तियों और परिवेश लूप का आकार बिना स्पष्ट गुणवत्ता हानि के घटाएँ।",
+   "धीमे कनेक्शन पर ध्वनि स्ट्रीम या साझा करें, जहाँ बिटरेट का हर किलोबाइट मायने रखता है।"
+  ],
+  "watch": "Vorbis और Opus दोनों हानिकारक हैं, इसलिए यह रूपांतरण पहले से संपीड़ित ध्वनि को दोबारा संपीड़ित करता है और गुणवत्ता की थोड़ी स्थायी कीमत लेता है; यदि मूल OGG ही आपकी एकमात्र प्रति है तो उसे रखें। पुराने कार स्टीरियो, टीवी और कुछ Apple सॉफ़्टवेयर में Opus समर्थन भी कमज़ोर है, इसलिए पूरा संग्रह बदलने से पहले गंतव्य उपकरण जाँच लें।",
+  "faqs": [
+   [
+    "क्या Opus सचमुच Vorbis से बेहतर है?",
+    "श्रवण परीक्षणों में Opus समान बिटरेट पर आमतौर पर Vorbis के बराबर या उससे आगे रहता है, और अंतर कम बिटरेट वाले भाषण में सबसे बड़ा है। यही कुशलता है जिसके कारण WebRTC कॉल और बड़े संदेश ऐप ने इसे अपनाया।"
+   ],
+   [
+    "Opus फ़ाइलें कहाँ चलेंगी?",
+    "Chrome, Firefox, Android, VLC और अधिकांश आधुनिक प्लेयर Opus को सीधे चलाते हैं। पुराने हार्डवेयर प्लेयर और कुछ Apple ऐप इसे अस्वीकार कर सकते हैं; वहाँ M4A या MP3 अधिक सुरक्षित वितरण प्रारूप है।"
+   ],
+   [
+    "वॉइस रिकॉर्डिंग के लिए कौन-सा बिटरेट ठीक है?",
+    "Opus मोनो में लगभग 24 से 32 kbps पर भाषण बहुत स्पष्ट रखता है, पुराने कोडेकों की आवश्यकता से कहीं कम। संगीत के लिए 96 से 128 kbps स्टीरियो अधिकांश श्रोताओं हेतु आकार और गुणवत्ता का समझदार संतुलन है।"
+   ],
+   [
+    "कितनी जगह बचेगी?",
+    "यह स्रोत बिटरेट पर निर्भर है। 160 kbps Vorbis फ़ाइल को 96 kbps Opus में बदलने से लगभग 40 प्रतिशत बचत होती है, प्रायः बिना सुनाई देने वाले बदलाव के, पर बिटरेट बहुत घटाने से अंततः ध्वनि पतली पड़ जाती है।"
+   ]
+  ],
+  "tools": [
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ],
+   [
+    "ogg-to-m4a",
+    "OGG to M4A"
+   ],
+   [
+    "opus-to-m4a",
+    "OPUS to M4A"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ]
+  ]
+ },
+ "opus-to-m4a": {
+  "intro": [
+   "Opus वह आधुनिक खुला कोडेक है जो WebRTC कॉल और कई संदेश वॉइस नोट के पीछे है, छोटे बिटरेट पर साफ़ भाषण के लिए प्रसिद्ध। M4A, MP4 कंटेनर में AAC ध्वनि है, वह प्रारूप जिसके इर्द-गिर्द Apple के परिवेश ने अपना संगीत संग्रह बनाया, और जिसे लगभग हर फ़ोन, कार स्टीरियो और संपादक बिना प्रश्न समझता है।",
+   "जब वॉइस नोट या रिकॉर्डिंग iPhone पर चलनी हो, Apple Music संग्रह में जुड़नी हो, या ऐसे वीडियो संपादक में जानी हो जिसे Opus पसंद नहीं, तब Opus को M4A में बदलें। रूपांतरण पूरी तरह आपके ब्राउज़र में होता है, इसलिए निजी वॉइस संदेश किसी सर्वर पर अपलोड नहीं होते।"
+  ],
+  "uses": [
+   "WhatsApp या Telegram वॉइस नोट को iPhone या Apple Music में चलने योग्य बनाएँ।",
+   "रिकॉर्ड किया साक्षात्कार ऐसे वीडियो संपादक में लाएँ जो M4A लेता है पर Opus नहीं।",
+   "व्याख्यान या बैठक रिकॉर्डिंग उन Apple उपयोगकर्ताओं से साझा करें जो Opus फ़ाइल नहीं खोल सकते।",
+   "वॉइस रिकॉर्डिंग कार स्टीरियो या USB प्लेयर में डालें जो केवल M4A और MP3 सूचीबद्ध करता है।"
+  ],
+  "watch": "Opus और AAC दोनों हानिकारक हैं, इसलिए रूपांतरण ध्वनि को दोबारा संपीड़ित करता है और गुणवत्ता की छोटी मात्रा स्थायी रूप से खो देता है; मूल Opus फ़ाइल ही सर्वोत्तम प्रति रहती है। मेटाडेटा भी रास्ते में बदल सकता है, इसलिए यदि रिकॉर्डिंग व्यवस्थित संग्रह का हिस्सा है तो बाद में शीर्षक और तिथियाँ जाँच लें।",
+  "faqs": [
+   [
+    "मेरा iPhone Opus फ़ाइलें क्यों नहीं चलाता?",
+    "Apple के अंतर्निहित Music और Files ऐप ऐतिहासिक रूप से Opus कोडेक का समर्थन नहीं करते, हालाँकि यह खुला मानक है। M4A में बदलने से समस्या टल जाती है क्योंकि AAC स्वयं Apple का पसंदीदा ध्वनि प्रारूप है।"
+   ],
+   [
+    "क्या बदलने के बाद गुणवत्ता में गिरावट सुनाई देगी?",
+    "उचित बिटरेट पर भाषण में आमतौर पर नहीं, और अधिकांश Opus फ़ाइलों में भाषण ही होता है। संगीत कम क्षमाशील है, इसलिए बहुत कम बिटरेट से बचें और मूल Opus को मास्टर प्रति के रूप में रखें।"
+   ],
+   [
+    "क्या M4A, Opus से बड़ा होगा?",
+    "प्रायः थोड़ा, क्योंकि समान भाषण स्पष्टता के लिए AAC को Opus से ऊँचा बिटरेट चाहिए। वॉइस नोट का 200 KB से 300 KB हो जाना सामान्य है और व्यावहारिक समस्या शायद ही बनता है।"
+   ],
+   [
+    "साझा करने के लिए M4A चुनूँ या MP3?",
+    "M4A समान बिटरेट पर थोड़ा बेहतर सुनाई देता है और Apple उपकरणों के लिए एकदम उपयुक्त है। MP3 अब भी सर्वाधिक सार्वभौमिक प्रारूप है, इसलिए प्राप्तकर्ता का उपकरण अज्ञात या बहुत पुराना हो तो उसे चुनें।"
+   ]
+  ],
+  "tools": [
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "opus-to-ogg",
+    "OPUS to OGG"
+   ],
+   [
+    "opus-to-wav",
+    "OPUS to WAV"
+   ],
+   [
+    "m4a-to-opus",
+    "M4A to OPUS"
+   ]
+  ]
+ }
+}

@@ -405,8 +405,21 @@ def jobposting_ld(e, lang):
     no employmentType / baseSalary / region, because exams.json holds
     those only as free text, never as structured fields. jobLocation is
     country-only (IN) for the same reason. Called only for open exams;
-    closed pages must NEVER carry a JobPosting (expired posting)."""
+    closed pages must NEVER carry a JobPosting (expired posting).
+
+    validThrough must NEVER be in the past (audit 22 Dec 2026, P0-1):
+    while applying is open it is apply_end; once apply_end has passed
+    but a correction window is still to run / running, it is
+    correction_end; once both have passed there is no JobPosting at
+    all (returns None) — an expired validThrough is worse than none."""
     c, d = e[lang], e['dates']
+    today = datetime.date.today().isoformat()
+    if today <= d['apply_end']:
+        valid_through = d['apply_end']
+    elif d.get('correction_end') and today <= d['correction_end']:
+        valid_through = d['correction_end']
+    else:
+        return None
     jp = {
         '@context': 'https://schema.org',
         '@type': 'JobPosting',
@@ -418,7 +431,7 @@ def jobposting_ld(e, lang):
             'value': e['advt'],
         },
         'datePosted': d['apply_start'],
-        'validThrough': d['apply_end'],
+        'validThrough': valid_through,
         'hiringOrganization': {
             '@type': 'Organization',
             'name': e['board_en'],
@@ -2805,8 +2818,12 @@ def exam_detail(e, lang):
                                ' Official download link, exam date and exam-day checklist — free.')
     _jsonld = [crumb_ld, faq_ld]
     if _stage == 'open':
-        # JobPosting only while the form runs — never on closed pages.
-        _jsonld.append(jobposting_ld(e, lang))
+        # JobPosting only while the form runs — never on closed pages,
+        # and never with an expired validThrough (jobposting_ld returns
+        # None once apply + correction are both over).
+        _jp = jobposting_ld(e, lang)
+        if _jp:
+            _jsonld.append(_jp)
     page = replace_block(BASE, 'page:meta', page_meta(title, desc, path, extra_meta=exam_hreflang(e), jsonld=_jsonld))
     if hi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)

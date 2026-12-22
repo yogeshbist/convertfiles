@@ -92070,7 +92070,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "barc-oces-model-1"
  },
  {
   "slug": "jalgaon-police-patil-2026",
@@ -92273,7 +92274,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "jalgaon-police-patil-model-1"
  },
  {
   "slug": "dhfws-howrah-nhm-2026",
@@ -93276,7 +93278,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "icg-assistant-commandant-model-1"
  },
  {
   "slug": "ssc-delhi-police-constable-2025-final-result",

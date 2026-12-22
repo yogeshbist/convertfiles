@@ -9542,5 +9542,136 @@
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi.",
   "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi."
+ },
+ {
+  "slug": "barc-oces-model-1",
+  "exam_slug": "barc-oces-dgfs-2027",
+  "kind": "model",
+  "title_en": "BARC OCES/DGFS-2027 (Mechanical) — Model Paper 1 (Sample Test)",
+  "title_hi": "BARC OCES/DGFS-2027 (Mechanical) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "BARC OCES/DGFS-2027",
+  "paper_en": "Model paper (sample test) on the official pattern · Mechanical Engineering discipline · 100 questions · +3/−1 marking · 120 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Mechanical Engineering discipline · 100 सवाल · +3/−1 marking · 120 मिनट",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/barc-oces-model-1.json",
+  "sections": [
+   [
+    "Thermodynamics",
+    15
+   ],
+   [
+    "Fluid Mechanics",
+    15
+   ],
+   [
+    "Strength of Materials",
+    15
+   ],
+   [
+    "Heat Transfer",
+    12
+   ],
+   [
+    "Theory of Machines",
+    12
+   ],
+   [
+    "Manufacturing",
+    11
+   ],
+   [
+    "Machine Design",
+    10
+   ],
+   [
+    "Engineering Mechanics",
+    4
+   ],
+   [
+    "Materials Science",
+    3
+   ],
+   [
+    "Industrial Engineering",
+    3
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (BARC OCES/DGFS-2027 Information Brochure, Section-7: online CBT of 100 objective questions, <b>+3 marks</b> for a correct answer, <b>−1</b> for a wrong answer, no marks for unattempted, designed to be completed in <b>120 minutes</b>, English medium, on-screen calculator; General English, GK and Aptitude are <b>not</b> assessed). These are <b>NOT</b> BARC's actual (previous-year) questions. <b>This paper is for the Mechanical Engineering discipline</b> — the BARC CBT is discipline-wise, so candidates of other disciplines (Chemical, Electrical, Electronics, Physics and so on) will get different questions. The subject-wise split is our <b>model division</b>; the brochure fixes only the combined 100. Screening is also possible through a valid <b>GATE-2025/2026/2027 score</b> — this paper is practice for the CBT channel only, and final selection is through the interview. In this practice test each question carries 1 mark with −1/3 for a wrong answer — the same negative ratio as the actual +3/−1 scheme.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (BARC OCES/DGFS-2027 Information Brochure, Section-7: 100 objective sawalon ka online CBT, sahi jawab par <b>+3 ank</b>, galat par <b>−1</b>, bina attempt par koi ank nahi, <b>120 minute</b> me poora karne ke hisaab se design, English medium, on-screen calculator; General English, GK aur Aptitude <b>nahi</b> puchhe jate). Ye BARC ke asal (previous-year) questions <b>NAHI</b> hain. <b>Ye paper Mechanical Engineering discipline ke liye hai</b> — BARC CBT discipline-wise hota hai, isliye dusre disciplines (Chemical, Electrical, Electronics, Physics aadi) ke candidates ke sawal alag honge. Subject-wise bantwara hamara <b>model bantwara</b> hai; brochure sirf kul 100 sawal fix karta hai. Screening valid <b>GATE-2025/2026/2027 score</b> se bhi ho sakti hai — ye paper sirf CBT channel ki practice ke liye hai, aur final selection interview se hota hai. Is practice test me har sawal 1 ank ka hai aur galat par −1/3 katega — asal +3/−1 scheme ka wahi negative anupaat."
+ },
+ {
+  "slug": "icg-assistant-commandant-model-1",
+  "exam_slug": "icg-assistant-commandant-2028",
+  "kind": "model",
+  "title_en": "Indian Coast Guard Assistant Commandant (CGCAT) — Model Paper 1 (Sample Test)",
+  "title_hi": "Indian Coast Guard Assistant Commandant (CGCAT) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "ICG Assistant Commandant",
+  "paper_en": "Model paper (sample test) on the official Stage-I CGCAT pattern · English 25 · Reasoning & Numerical Ability 25 · General Science & Mathematical Aptitude 25 · General Knowledge 25 · 100 questions · 400 marks · 120 minutes",
+  "paper_hi": "Official Stage-I CGCAT pattern par bana model paper (sample test) · English 25 · Reasoning & Numerical Ability 25 · General Science & Mathematical Aptitude 25 · General Knowledge 25 · 100 सवाल · 400 अंक · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/icg-assistant-commandant-model-1.json",
+  "sections": [
+   [
+    "English",
+    25
+   ],
+   [
+    "Reasoning & Numerical Ability",
+    25
+   ],
+   [
+    "General Science & Mathematical Aptitude",
+    25
+   ],
+   [
+    "General Knowledge",
+    25
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (Indian Coast Guard Assistant Commandant 2028 advertisement, Para 6.1: Stage-I Coast Guard Common Admission Test (CGCAT), common for all branches, 100 MCQs — English 25, Reasoning & Numerical Ability 25, General Science & Mathematical Aptitude 25, General Knowledge 25 — <b>+4 marks</b> for a correct answer, <b>−1</b> for a wrong answer, 400 marks in total, <b>2 hours</b>, English medium). These are <b>NOT</b> the Coast Guard's actual (previous-year) questions. The advertisement does <b>not give a topic-wise syllabus</b>, so topics are kept at the usual CGCAT level. NCC bonus marks and shift normalisation apply in the actual exam, not in this practice score. In this practice test each question carries 1 mark with −0.25 for a wrong answer — the same negative ratio as the actual +4/−1 scheme.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Indian Coast Guard Assistant Commandant 2028 advertisement, Para 6.1: Stage-I Coast Guard Common Admission Test (CGCAT), sabhi branches ke liye common, 100 MCQ — English 25, Reasoning & Numerical Ability 25, General Science & Mathematical Aptitude 25, General Knowledge 25 — sahi jawab par <b>+4 ank</b>, galat par <b>−1</b>, kul 400 ank, <b>2 ghante</b>, English medium). Ye Coast Guard ke asal (previous-year) questions <b>NAHI</b> hain. Advertisement me <b>topic-wise syllabus nahi diya gaya</b>, isliye topics aam CGCAT star par rakhe hain. NCC bonus ank aur shift normalisation asal exam me lagu hote hain, is practice score me nahi. Is practice test me har sawal 1 ank ka hai aur galat par −0.25 katega — asal +4/−1 scheme ka wahi negative anupaat."
+ },
+ {
+  "slug": "jalgaon-police-patil-model-1",
+  "exam_slug": "jalgaon-police-patil-2026",
+  "kind": "model",
+  "title_en": "Jalgaon Police Patil — Model Paper 1 (Sample Test)",
+  "title_hi": "जळगाव पोलीस पाटील — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Jalgaon Police Patil",
+  "paper_en": "Model paper (sample test) on the official pattern · General Knowledge 20 · Mathematics 15 · Police Patil Powers & Duties 15 · Intelligence Test 15 · Local Area (Jalgaon) 10 · Current Affairs 5 · 80 questions · 80 marks · 90 minutes practice",
+  "paper_hi": "Official pattern par bana model paper (sample test) · सामान्य ज्ञान 20 · गणित 15 · पोलीस पाटील अधिकार व कर्तव्ये 15 · बुद्धिमत्ता चाचणी 15 · स्थानिक परिसर (जळगाव) 10 · चालू घडामोडी 5 · 80 सवाल · 80 अंक · 90 मिनट practice",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/jalgaon-police-patil-model-1.json",
+  "sections": [
+   [
+    "सामान्य ज्ञान",
+    20
+   ],
+   [
+    "गणित",
+    15
+   ],
+   [
+    "पोलीस पाटील अधिकार व कर्तव्ये",
+    15
+   ],
+   [
+    "बुद्धिमत्ता चाचणी",
+    15
+   ],
+   [
+    "स्थानिक परिसराची माहिती",
+    10
+   ],
+   [
+    "चालू घडामोडी",
+    5
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 80 questions were written by ConvertFiles on the <b>official pattern</b> (SDM Jalgaon Advertisement No. 01/2026 dated 18 December 2026: objective written test of <b>80 marks, 1 mark per question</b>, at SSC (10th standard) level, covering General Knowledge, Mathematics, Police Patil powers and duties, Intelligence Test, local area information and current affairs; oral test of 20 marks, for which at least <b>36/80 (45%)</b> in the written test is required). These are <b>NOT</b> the board's actual (previous-year) questions. The notice does <b>not state the exam duration or any negative marking</b>, so this practice test runs 90 minutes with no negative marking — check the district exam instructions. The subject-wise split (20/15/15/15/10/5) is our <b>model division</b>; the notice fixes only the combined 80. Questions here are in Marathi, as in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 80 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (SDM Jalgaon Jahirat Kramank 01/2026, 18 December 2026: <b>80 ank</b> ki objective lekhi pariksha, <b>har sawal 1 ank</b>, SSC (dahavi) star par, vishay — Samanya Dnyan, Ganit, Police Patil adhikar va kartavya, Buddhimatta Chachani, sthanik parisarachi mahiti aur chalu ghadamodi; 20 ank ki tondi pariksha, jiske liye lekhi me kam se kam <b>36/80 (45%)</b> zaroori hain). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Notice me <b>pariksha ka samay ya negative marking nahi di gayi</b>, isliye ye practice test 90 minute ka hai aur isme negative marking nahi hai — jile ke pariksha nirdesh zaroor dekhen. Subject-wise bantwara (20/15/15/15/10/5) hamara <b>model bantwara</b> hai; notice sirf kul 80 sawal fix karta hai. Sawal yahan Marathi me hain, jaise asal pariksha me hote hain."
  }
 ]

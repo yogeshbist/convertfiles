@@ -11352,7 +11352,8 @@
   "portal": "psc.ap.gov.in",
   "posts": 720,
   "slug": "appsc-group-2-services",
-  "model": "appsc-group-2-model-1"
+  "model": "appsc-group-2-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt PHQ(B-II)/RECT/CONSTABLES(GD)/WP(C)/2026",
@@ -25187,7 +25188,8 @@
   "photo_kind": "upload",
   "portal": "coconutboard.gov.in",
   "posts": 35,
-  "slug": "coconut-development-board-2026"
+  "slug": "coconut-development-board-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Recruitment Advertisement No. 04/2026",
@@ -40075,7 +40077,8 @@
   "portal": "portal-psc.ap.gov.in",
   "posts": 720,
   "slug": "appsc-group-ii-services-2026",
-  "model": "appsc-group-2-model-1"
+  "model": "appsc-group-2-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. 30/2026",
@@ -47564,7 +47567,8 @@
   "portal": "recruitment.csir.res.in",
   "posts": 29,
   "slug": "csir-various-posts-2026",
-  "model": "csir-mts-model-1"
+  "model": "csir-mts-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. ESTB-1/762/2025-HOME SECTION",
@@ -66206,7 +66210,8 @@
     }
    ]
   },
-  "model": "rcf-technician-electrical-model-1"
+  "model": "rcf-technician-electrical-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "ippb-cyber-security-expert-2026",
@@ -66896,7 +66901,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "pspcl-lineman-apprentice-2026",
@@ -73837,7 +73843,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "sbi-cdba-circle-advisor-capf-2026",
@@ -88829,7 +88836,8 @@
     }
    ]
   },
-  "model": "kea-sericulture-model-1"
+  "model": "kea-sericulture-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "cuk-resident-caretaker-matron-2026",
@@ -93266,6 +93274,198 @@
      "title": "Certificates ek PDF me jodo",
      "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
      "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ssc-delhi-police-constable-2025-final-result",
+  "advt": "Constable (Executive) Male and Female in Delhi Police Examination, 2025",
+  "board_en": "Staff Selection Commission (SSC)",
+  "board_hi": "कर्मचारी चयन आयोग (SSC)",
+  "portal": "ssc.gov.in",
+  "posts": 7201,
+  "stage": "result-out",
+  "dates": {
+   "apply_start": "2025-09-22",
+   "apply_end": "2025-10-31",
+   "fee_end": "2025-11-01",
+   "correction_start": "2025-11-07",
+   "correction_end": "2025-11-09",
+   "exam": "Computer Based Examination: 18 December 2025 – 6 January 2026 · Final result: 21 December 2026 (OUT — 6,907 provisionally selected against 7,201 vacancies) · Next: names forwarded to Delhi Police; character/antecedents and medical fitness verification by Delhi Police before appointment (no date in the result notice)",
+   "exam_hi": "Computer Based Examination: 18 December 2025 – 6 January 2026 · Final result: 21 December 2026 (AA GAYA — 7,201 vacancies ke against 6,907 provisionally selected) · Aage: naam Delhi Police ko bheje jayenge; appointment se pehle character/antecedents aur medical fitness ki jaanch Delhi Police karegi (result notice me koi date nahi hai)",
+   "result": "2026-12-21"
+  },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "papers": [],
+  "links": {
+   "apply": "https://ssc.gov.in/",
+   "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CEDP2025_writeup_21122026.pdf",
+   "site": "https://ssc.gov.in/",
+   "result": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/list1_selected_21122026.pdf"
+  },
+  "photo_kind": "live",
+  "model": null,
+  "result_url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/list1_selected_21122026.pdf",
+  "result_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/list1_selected_21122026.pdf",
+  "result_note_en": "Final result declared 21 December 2026: 6,907 provisionally selected (Male 4,189 + Male Ex-Servicemen Others 223 + Male Ex-Servicemen Commando 139 + Female 2,356) against 7,201 vacancies; 20 female vacancies kept unfilled due to temporarily unfit candidates. Last-selected marks — Male: UR 87.61788, OBC 79.60194, EWS 78.63303, SC 70.65167, ST 68.85587; Female: UR 71.41803, EWS 68.78350, OBC 68.45926, SC 63.24835, ST 60.11983. Result of 231 candidates withheld (List-2: https://ssc.gov.in/api/attachment/uploads/masterData/Results/list2_withheld_21122026.pdf) — representations with documents to SSC HQ within 15 days of declaration. Selected candidates: Delhi Police will verify character/antecedents and medical fitness before appointment; further communication will come from Delhi Police.",
+  "result_note_hi": "Final result 21 December 2026 ko ghoshit: 7,201 vacancies ke against 6,907 provisionally selected (Male 4,189 + Male Ex-Servicemen Others 223 + Male Ex-Servicemen Commando 139 + Female 2,356); temporarily unfit candidates ki wajah se 20 female vacancies khali rakhi gayi. Last-selected marks — Male: UR 87.61788, OBC 79.60194, EWS 78.63303, SC 70.65167, ST 68.85587; Female: UR 71.41803, EWS 68.78350, OBC 68.45926, SC 63.24835, ST 60.11983. 231 candidates ka result withheld hai (List-2: https://ssc.gov.in/api/attachment/uploads/masterData/Results/list2_withheld_21122026.pdf) — declaration ke 15 din ke andar documents ke saath SSC HQ ko representation bhejna hai. Selected candidates: appointment se pehle Delhi Police character/antecedents aur medical fitness ki jaanch karegi; aage ki jaankari Delhi Police se aayegi.",
+  "en": {
+   "name": "SSC Delhi Police Constable 2025 Final",
+   "tagline": "SSC Delhi Police Constable (Executive) 2025 final result is OUT — declared on 21 December 2026 on ssc.gov.in. A total of 6,907 candidates (4,551 male including ex-servicemen + 2,356 female) are provisionally selected against 7,201 vacancies. Search your roll number in the official List-1 merit PDF from the button on this page; 231 results are withheld in List-2. Delhi Police will verify character/antecedents and medical fitness before appointment.",
+   "qual": "Class 12 pass (male candidates also need a valid LMV driving licence, as per the notice)",
+   "eligibility": [
+    "Posts: 7,201 revised vacancies — Constable (Exe.)-Male 4,189, Male Ex-Servicemen (Others) 271, Male Ex-Servicemen (Commando) 365 and Female 2,376.",
+    "Final result declared 21 December 2026 after the Computer Based Examination (18 December 2025 – 6 January 2026), PE&MT and document verification.",
+    "6,907 candidates are provisionally selected; 20 female vacancies were kept unfilled due to temporarily unfit female candidates.",
+    "Selection is provisional — Delhi Police will verify character/antecedents and medical fitness before appointment."
+   ],
+   "fees": [
+    "Application fee was ₹100 (no fee for women, SC, ST and ex-servicemen candidates), as per the official notice. Checking the result is free."
+   ],
+   "fees_short": "₹100 · Women/SC/ST/ESM free",
+   "specs": [
+    "The final result is a roll-number PDF (List-1) on ssc.gov.in — search your full roll number in it, or use the search box on this page.",
+    "231 candidates are in the withheld List-2 — they must send representations with supporting documents to SSC HQ within 15 days of 21 December 2026.",
+    "Keep your admit card and original documents ready — Delhi Police will call selected candidates for medical fitness and character verification."
+   ],
+   "steps": [
+    "Open the official List-1 merit PDF from the Check Result button on this page.",
+    "Search your full roll number in the PDF (or use the PDF search box on this page).",
+    "If your roll number is not in List-1, also check List-2 (withheld candidates) linked in the result note.",
+    "Read the official result write-up PDF for cut-offs and the next steps.",
+    "Save the result PDF and wait for Delhi Police communication on medical/character verification."
+   ],
+   "kit": [
+    {
+     "title": "Roll number ready",
+     "text": "The merit list is in roll-number order — keep the roll number from your admit card ready before you search."
+    },
+    {
+     "title": "Result PDF save karo",
+     "text": "Download and save the official List-1 PDF and the result write-up the same day; links can move later."
+    }
+   ],
+   "checklist": [
+    "Roll number checked in official List-1 PDF",
+    "List-2 (withheld) also checked if not in List-1",
+    "Result write-up PDF read for cut-off and next steps",
+    "Original documents and admit card kept ready for Delhi Police verification"
+   ],
+   "documents": [
+    "Admit card (for the roll number)",
+    "Class 12 certificate and marksheet",
+    "Caste / EWS / ex-servicemen certificate, if claimed",
+    "Valid LMV driving licence (male candidates, as per the notice)",
+    "Photo ID proof"
+   ],
+   "dos": [
+    "Check the result only in the official SSC PDFs linked here.",
+    "Read the result write-up fully — withheld-candidate and next-step instructions are inside it.",
+    "Save the merit PDF and write-up the same day."
+   ],
+   "donts": [
+    "Do not trust result PDFs forwarded on social media — verify on ssc.gov.in.",
+    "Do not pay anyone for the result or for medical/character verification — checking is free.",
+    "Withheld candidates: do not miss the 15-day representation window to SSC HQ."
+   ],
+   "extra_faq": [
+    {
+     "q": "Is the SSC Delhi Police Constable 2025 final result out?",
+     "a": "Yes — SSC declared the final result on 21 December 2026. A total of 6,907 candidates are provisionally selected against 7,201 vacancies: 4,189 male, 223 male ex-servicemen (others), 139 male ex-servicemen (commando) and 2,356 female."
+    },
+    {
+     "q": "What is the final cut-off?",
+     "a": "Last-selected marks — Male: UR 87.61788, OBC 79.60194, EWS 78.63303, SC 70.65167, ST 68.85587. Female: UR 71.41803, EWS 68.78350, OBC 68.45926, SC 63.24835, ST 60.11983."
+    },
+    {
+     "q": "My result is withheld. What should I do?",
+     "a": "231 candidates are in List-2 (withheld) due to suspected malpractice, pending litigation or other reasons. Send a representation with supporting documents to SSC HQ within 15 days of 21 December 2026, or your candidature may be cancelled without further notice."
+    },
+    {
+     "q": "What happens after the final result?",
+     "a": "SSC will forward the selected candidates’ names to Delhi Police. Character/antecedents and medical fitness will be verified by Delhi Police before appointment; further communication will come from Delhi Police. The result notice gives no medical date."
+    }
+   ]
+  },
+  "hi": {
+   "name": "SSC Delhi Police Constable 2025 Final",
+   "tagline": "SSC Delhi Police Constable (Executive) 2025 ka final result AA GAYA hai — 21 December 2026 ko ssc.gov.in par ghoshit. Kul 6,907 candidates (4,551 male ex-servicemen samet + 2,356 female) 7,201 vacancies ke against provisionally selected hain. Is page ke button se official List-1 merit PDF me apna roll number khojo; 231 results List-2 me withheld hain. Appointment se pehle Delhi Police character/antecedents aur medical fitness ki jaanch karegi.",
+   "qual": "Class 12 pass (male candidates ke liye valid LMV driving licence bhi, notice ke hisaab se)",
+   "eligibility": [
+    "Posts: 7,201 revised vacancies — Constable (Exe.)-Male 4,189, Male Ex-Servicemen (Others) 271, Male Ex-Servicemen (Commando) 365 aur Female 2,376.",
+    "Final result 21 December 2026 ko aaya, Computer Based Examination (18 December 2025 – 6 January 2026), PE&MT aur document verification ke baad.",
+    "6,907 candidates provisionally selected hain; temporarily unfit female candidates ki wajah se 20 female vacancies khali rakhi gayi.",
+    "Selection provisional hai — appointment se pehle Delhi Police character/antecedents aur medical fitness ki jaanch karegi."
+   ],
+   "fees": [
+    "Application fee ₹100 thi (mahila, SC, ST aur ex-servicemen candidates ke liye koi fee nahi), official notice ke hisaab se. Result check karna muft hai."
+   ],
+   "fees_short": "₹100 · Women/SC/ST/ESM free",
+   "specs": [
+    "Final result ssc.gov.in par roll-number PDF (List-1) hai — usme apna poora roll number khojo, ya is page ke search box ka istemal karo.",
+    "231 candidates withheld List-2 me hain — unhe 21 December 2026 ke 15 din ke andar documents ke saath SSC HQ ko representation bhejna hai.",
+    "Apna admit card aur original documents taiyaar rakho — Delhi Police selected candidates ko medical fitness aur character verification ke liye bulayegi."
+   ],
+   "steps": [
+    "Is page ke Check Result button se official List-1 merit PDF kholo.",
+    "PDF me apna poora roll number khojo (ya is page ke PDF search box ka istemal karo).",
+    "Agar roll number List-1 me nahi hai to result note me di gayi List-2 (withheld candidates) bhi check karo.",
+    "Cut-off aur agle steps ke liye official result write-up PDF padho.",
+    "Result PDF save karo aur medical/character verification par Delhi Police ki jaankari ka intezaar karo."
+   ],
+   "kit": [
+    {
+     "title": "Roll number taiyaar rakho",
+     "text": "Merit list roll-number order me hai — khojne se pehle admit card wala roll number taiyaar rakho."
+    },
+    {
+     "title": "Result PDF save karo",
+     "text": "Official List-1 PDF aur result write-up usi din download karke save karo; links baad me badal sakte hain."
+    }
+   ],
+   "checklist": [
+    "Official List-1 PDF me roll number check kiya",
+    "List-1 me na ho to List-2 (withheld) bhi check ki",
+    "Cut-off aur agle steps ke liye result write-up PDF padha",
+    "Delhi Police verification ke liye original documents aur admit card taiyaar"
+   ],
+   "documents": [
+    "Admit card (roll number ke liye)",
+    "Class 12 certificate aur marksheet",
+    "Jaati / EWS / ex-servicemen certificate, agar claim kiya tha",
+    "Valid LMV driving licence (male candidates, notice ke hisaab se)",
+    "Photo ID proof"
+   ],
+   "dos": [
+    "Result sirf yahan diye official SSC PDFs me hi check karo.",
+    "Result write-up poora padho — withheld candidates aur agle steps ki hidayatein usi me hain.",
+    "Merit PDF aur write-up usi din save karo."
+   ],
+   "donts": [
+    "Social media par ghum rahe result PDFs par bharosa mat karo — ssc.gov.in par verify karo.",
+    "Result ya medical/character verification ke liye kisi ko paise mat do — check muft hai.",
+    "Withheld candidates: SSC HQ ko representation bhejne ki 15 din ki window mat chooko."
+   ],
+   "extra_faq": [
+    {
+     "q": "Kya SSC Delhi Police Constable 2025 ka final result aa gaya hai?",
+     "a": "Haan — SSC ne final result 21 December 2026 ko ghoshit kiya. Kul 6,907 candidates 7,201 vacancies ke against provisionally selected hain: 4,189 male, 223 male ex-servicemen (others), 139 male ex-servicemen (commando) aur 2,356 female."
+    },
+    {
+     "q": "Final cut-off kya hai?",
+     "a": "Last-selected marks — Male: UR 87.61788, OBC 79.60194, EWS 78.63303, SC 70.65167, ST 68.85587. Female: UR 71.41803, EWS 68.78350, OBC 68.45926, SC 63.24835, ST 60.11983."
+    },
+    {
+     "q": "Mera result withheld hai. Kya karun?",
+     "a": "231 candidates List-2 (withheld) me hain — suspected malpractice, pending litigation ya dusre karanon se. 21 December 2026 ke 15 din ke andar documents ke saath SSC HQ ko representation bhejo, warna candidature bina notice ke cancel ho sakti hai."
+    },
+    {
+     "q": "Final result ke baad kya hoga?",
+     "a": "SSC selected candidates ke naam Delhi Police ko bhejegi. Appointment se pehle character/antecedents aur medical fitness ki jaanch Delhi Police karegi; aage ki jaankari Delhi Police se aayegi. Result notice me medical ki koi date nahi hai."
     }
    ]
   }

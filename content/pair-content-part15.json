@@ -1,0 +1,1227 @@
+{
+ "png-to-tga": {
+  "intro": [
+   "PNG stores every pixel losslessly and supports a transparent background, which is why screenshots, logos, game sprites and UI artwork so often arrive as PNG. TGA is the game industry's old workhorse: uncompressed pixels with a clean alpha channel, readable by engines and editors that predate PNG support. Converting PNG to TGA is how you move between those two worlds without installing anything.",
+   "The classic case is a game or modding pipeline: sprites and textures drawn and saved as PNG, then an older engine, level editor or texture tool that only accepts TGA with its alpha channel. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the PNG original as your master; the TGA is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Feed PNG sprites or textures into a game engine or mod tool that demands TGA.",
+   "Give a 3D texturing pipeline the uncompressed TGA it expects, alpha intact.",
+   "Convert UI artwork for legacy software that cannot read PNG.",
+   "Prepare a texture where predictable, uncompressed pixels matter more than size."
+  ],
+  "watch": "The TGA here is 32-bit uncompressed true-colour, so expect roughly four bytes per pixel — a 2048×2048 texture lands near 16 MB where the PNG was perhaps a few hundred kilobytes. That growth is the format working as designed, not a fault; keep the PNG as your master and treat the TGA as a pipeline copy.",
+  "faqs": [
+   [
+    "Does the transparency survive PNG to TGA?",
+    "Yes. The output is 32-bit TGA with an 8-bit alpha channel, so transparent and semi-transparent pixels carry across. Check the result over a contrasting background in your engine, because some old tools ignore alpha or treat it as a mask."
+   ],
+   [
+    "Will converting PNG to TGA lose quality?",
+    "No new quality loss is added: PNG pixels are written into the TGA exactly, alpha included. What you lose is PNG's compression, not its picture."
+   ],
+   [
+    "How large will the TGA file be?",
+    "It depends on the destination format's nature rather than the PNG you started from: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Open the TGA in the target tool and confirm the alpha edge looks clean against the scene background, with no fringe from the PNG's transparent pixels."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-jpg",
+    "PNG to JPG"
+   ],
+   [
+    "png-to-pdf",
+    "PNG to PDF"
+   ],
+   [
+    "png-to-icns",
+    "PNG to ICNS"
+   ],
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ]
+  ]
+ },
+ "jpg-to-icns": {
+  "intro": [
+   "JPG is the photograph format everything opens: small, lossy, and without transparency, smudging a little around sharp edges. ICNS is Apple's icon bundle, holding one image at 16, 32, 64, 128, 256, 512 and 1024 pixels so the system never has to upscale a tiny picture. That mismatch is exactly what converting JPG to ICNS resolves.",
+   "It usually starts with a logo or product photo saved as JPG and a Mac app, installer or disk image that needs a proper icon; ICNS is the bundle macOS expects, and this builds it from the one picture you have. All of it happens locally in your browser — nothing is uploaded, which matters for unpublished artwork and personal photos alike. Keep the JPG as the master and treat the ICNS as the destination-shaped copy."
+  ],
+  "uses": [
+   "Turn a JPG logo into the macOS app icon for an application you are shipping.",
+   "Package a product photo as an ICNS for a Mac installer or disk image.",
+   "Replace a blurry Dock icon with a proper multi-size bundle from one JPG.",
+   "Make an icon for a Mac shortcut or folder from a photograph."
+  ],
+  "watch": "A JPG has no transparency and carries compression smudging, so the icon will be a full square photograph, artefacts included, judged at 16 pixels where detail turns to mush. Crop tightly to one bold subject first, start from the largest JPG you have, and remember macOS masks app icons into its rounded-square shape, which can clip corners you cared about.",
+  "faqs": [
+   [
+    "What sizes does the ICNS contain?",
+    "Sizes from 16 up to 1024 pixels, capped by your source: a 512-pixel JPG yields entries up to 512, a small one is padded and scaled to at least 128. For a crisp Finder preview, start from a JPG of 1024 pixels or more."
+   ],
+   [
+    "Will converting JPG to ICNS lose quality?",
+    "The JPG's existing artefacts are baked in and small sizes discard most detail; nothing here can recover sharpness or transparency the JPG never had."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "Expect this: an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall. That is the ICNS format being itself, not a sign anything went wrong with your JPG."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Look at the icon at actual Dock and menu size, not zoomed in, and confirm the subject is still recognisable at 16 and 32 pixels."
+   ]
+  ],
+  "tools": [
+   [
+    "jpg-to-png",
+    "JPG to PNG"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "jpg-to-ico",
+    "JPG to ICO"
+   ],
+   [
+    "jpg-to-tga",
+    "JPG to TGA"
+   ]
+  ]
+ },
+ "jpg-to-tga": {
+  "intro": [
+   "For photographs JPG remains universal, trading a little detail for files every device and program accepts. TGA (Targa) stores true-colour pixels with optional alpha and almost no cleverness, which is precisely why legacy engines and modding tools still ask for it. Converting JPG to TGA bridges the gap in one step, in your browser.",
+   "A photograph or scanned texture saved as JPG meets an older game engine, 3D tool or image pipeline that reads TGA and nothing newer; converting gives that tool the plain pixels it understands. Your browser does the work on your own device, so the image never leaves it. Retain the JPG original; the TGA exists to satisfy the destination, not to replace the master."
+  ],
+  "uses": [
+   "Use a JPG photograph as a texture in an engine or editor that only takes TGA.",
+   "Feed a scanned image into legacy 3D or game software in its expected format.",
+   "Convert a photo for a pipeline that wants uncompressed pixels with an alpha channel.",
+   "Prepare a backdrop or skybox face where the tool chain is TGA-based."
+  ],
+  "watch": "Two things surprise people: the TGA will be far larger than the JPG — 32-bit uncompressed, about four bytes per pixel — and every JPG artefact around edges and gradients is preserved faithfully, now at full size. The alpha channel is written fully opaque, because a JPG has no transparency to carry over.",
+  "faqs": [
+   [
+    "Can converting JPG to TGA improve the quality?",
+    "No. TGA stores the decoded JPG pixels exactly, artefacts included; it prevents further loss in later steps but cannot restore detail the JPG compression already discarded. Keep the best JPG you have as the source."
+   ],
+   [
+    "Will converting JPG to TGA lose quality?",
+    "No additional loss beyond what the JPG already suffered, but also no recovery: the TGA is an exact, much larger copy of the decoded photo."
+   ],
+   [
+    "How large will the TGA file be?",
+    "In practice, this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source. Compare it with what the destination accepts rather than with the JPG you started from."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Check the TGA in the destination tool for orientation and colour, since some old TGA readers flip the image vertically."
+   ]
+  ],
+  "tools": [
+   [
+    "jpg-to-png",
+    "JPG to PNG"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "jpg-to-icns",
+    "JPG to ICNS"
+   ],
+   [
+    "jpg-to-ico",
+    "JPG to ICO"
+   ]
+  ]
+ },
+ "webp-to-icns": {
+  "intro": [
+   "WebP is the web's efficient image format, usually much smaller than JPG at similar quality and able to carry transparency or animation, yet many desktop tools and older pipelines still refuse to open one. ICNS is macOS's icon container, the Apple counterpart to Windows ICO: one file bundling the same artwork at sizes from a 16-pixel menu glyph up to a 1024-pixel Finder preview. When the destination insists on ICNS, converting the WEBP you already have is the direct route.",
+   "WebP artwork is everywhere on the web, but a Mac app icon cannot be a WebP; when the only copy of a logo or illustration is a WebP download, converting it builds the ICNS bundle macOS actually loads. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the WEBP original as your master; the ICNS is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Build a macOS app icon from a logo you only have as WebP.",
+   "Package WebP artwork as an ICNS for an installer or disk image.",
+   "Turn a downloaded WebP illustration into a Dock-ready icon bundle.",
+   "Make a Mac folder or shortcut icon from a WebP image."
+  ],
+  "watch": "If the WebP is animated, only its first frame becomes the icon — an ICNS is a still bundle, not an animation. Transparency does survive, which suits logos, but a small WebP will be scaled up for the larger icon sizes and look soft in Finder previews, so start from the largest version you can get.",
+  "faqs": [
+   [
+    "Does WebP transparency carry into the ICNS?",
+    "Yes. The artwork is placed on a transparent square canvas and each size is stored as a PNG entry inside the ICNS, so a logo with a clear background stays clear in the Dock and Finder."
+   ],
+   [
+    "Will converting WEBP to ICNS lose quality?",
+    "Lossy WebP artefacts carry over and downscaling to 16 pixels discards fine detail; the conversion itself adds no further compression damage."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "It depends on the destination format's nature rather than the WEBP you started from: an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Preview the icon against both light and dark Dock backgrounds to be sure transparent edges have no pale fringe."
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "webp-to-jpg",
+    "WEBP to JPG"
+   ],
+   [
+    "webp-to-pdf",
+    "WEBP to PDF"
+   ],
+   [
+    "webp-to-ico",
+    "WEBP to ICO"
+   ]
+  ]
+ },
+ "webp-to-tga": {
+  "intro": [
+   "WebP squeezes web images far below JPG size and can carry transparency, yet desktop and legacy tools often cannot open it. TGA is the game industry's old workhorse: uncompressed pixels with a clean alpha channel, readable by engines and editors that predate PNG support. Converting WEBP to TGA repackages what you have into what the next tool, system or person expects.",
+   "Textures and sprites increasingly arrive as WebP from web downloads and asset stores, while game engines and modding tools of a certain age still ask for TGA; this bridges that gap with the alpha channel intact. All of it happens locally in your browser — nothing is uploaded, which matters for unpublished artwork and personal photos alike. Keep the WEBP as the master and treat the TGA as the destination-shaped copy."
+  ],
+  "uses": [
+   "Use a WebP texture in an engine or mod tool that only accepts TGA.",
+   "Convert WebP sprites for a legacy 2D game pipeline.",
+   "Give a 3D texturing tool uncompressed pixels from a WebP download.",
+   "Prepare artwork for software that predates WebP support entirely."
+  ],
+  "watch": "An animated WebP becomes a single still TGA — the first frame only — so check that frame is the one you want. And expect size shock: WebP's whole point is small files, while this TGA is 32-bit uncompressed, roughly four bytes per pixel, so the result can be twenty times larger.",
+  "faqs": [
+   [
+    "Is the alpha channel preserved from WebP?",
+    "Yes, when the WebP has one: the TGA is written as 32-bit true-colour with 8 alpha bits. A WebP without transparency simply produces a fully opaque TGA."
+   ],
+   [
+    "Will converting WEBP to TGA lose quality?",
+    "Whatever the lossy WebP discarded stays discarded; the TGA faithfully stores the decoded pixels and adds no new loss of its own."
+   ],
+   [
+    "How large will the TGA file be?",
+    "Expect this: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source. That is the TGA format being itself, not a sign anything went wrong with your WEBP."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Confirm in the target tool that the texture is not flipped and that transparent areas render as transparent, not black."
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "webp-to-jpg",
+    "WEBP to JPG"
+   ],
+   [
+    "webp-to-pdf",
+    "WEBP to PDF"
+   ],
+   [
+    "webp-to-icns",
+    "WEBP to ICNS"
+   ]
+  ]
+ },
+ "gif-to-icns": {
+  "intro": [
+   "The web's oldest animation format, GIF trades colour depth for universal playback in browsers, chats and documents. ICNS is Apple's icon bundle, holding one image at 16, 32, 64, 128, 256, 512 and 1024 pixels so the system never has to upscale a tiny picture. Converting GIF to ICNS is how you move between those two worlds without installing anything.",
+   "A favourite GIF — a mascot, a pixel-art character, a reaction image — makes a fun Mac icon, and since an ICNS is a still bundle, converting takes the frame that represents it best and packages every size macOS needs. Your browser does the work on your own device, so the image never leaves it. Retain the GIF original; the ICNS exists to satisfy the destination, not to replace the master."
+  ],
+  "uses": [
+   "Turn a GIF mascot or character into a macOS app or folder icon.",
+   "Package pixel art from a GIF as a multi-size ICNS bundle.",
+   "Make a Dock icon from a reaction GIF's most recognisable frame.",
+   "Use a GIF logo where macOS insists on an .icns file."
+  ],
+  "watch": "Only the first frame is used and the animation is gone for good in the icon, so if the character's best pose is later in the loop, extract that frame as a still first. GIF's 256-colour limit also means gradients may already be banded, and a small GIF scaled up to 512 or 1024 pixels will look blocky in Finder — charming for pixel art, rough for anything else.",
+  "faqs": [
+   [
+    "Will the icon be animated like the GIF?",
+    "No. ICNS holds still images at several sizes; macOS icons do not animate. The conversion uses the GIF's first frame, so choose a GIF whose opening frame already reads clearly."
+   ],
+   [
+    "Will converting GIF to ICNS lose quality?",
+    "Colour is capped by the GIF's 256-colour palette and small icon sizes discard detail; transparency, where the GIF has it, is preserved."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "In practice, an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall. Compare it with what the destination accepts rather than with the GIF you started from."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Check the 16-pixel rendering: if the character is unrecognisable there, crop tighter before converting again."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ],
+   [
+    "gif-to-pdf",
+    "GIF to PDF"
+   ],
+   [
+    "gif-to-ico",
+    "GIF to ICO"
+   ]
+  ]
+ },
+ "gif-to-tga": {
+  "intro": [
+   "GIF holds a short looping animation limited to 256 colours per frame; it plays inline almost everywhere, but that colour ceiling makes it a poor container for photographs and fine gradients. TGA (Targa) stores true-colour pixels with optional alpha and almost no cleverness, which is precisely why legacy engines and modding tools still ask for it. That mismatch is exactly what converting GIF to TGA resolves.",
+   "Old game engines and sprite tools often speak TGA, while the sprite sheet or character art you found is a GIF; converting hands the tool uncompressed pixels with the transparency it expects. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the GIF original as your master; the TGA is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Bring a GIF sprite into an engine or editor that only reads TGA.",
+   "Convert pixel art for a retro game pipeline built around TGA.",
+   "Give a texture tool a still TGA from a GIF's first frame.",
+   "Prepare artwork for software with no GIF decoder at all."
+  ],
+  "watch": "The animation does not survive: a TGA is one still image, so you get the first frame, and a sprite sheet stored as an animated GIF needs its frames separated some other way. Colours stay within the GIF's 256-colour palette — converting cannot invent the shades the GIF already threw away.",
+  "faqs": [
+   [
+    "Does GIF transparency become TGA alpha?",
+    "Yes. Transparent GIF pixels are written with zero alpha in the 32-bit TGA. Semi-transparency is the gap: GIF has only fully transparent or fully opaque, so soft edges stay hard."
+   ],
+   [
+    "Will converting GIF to TGA lose quality?",
+    "No new loss is added, but the GIF's palette limit and single-frame nature carry straight into the TGA."
+   ],
+   [
+    "How large will the TGA file be?",
+    "It depends on the destination format's nature rather than the GIF you started from: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Verify the sprite's transparent background shows as transparent in the engine, not as a black or magenta box."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ],
+   [
+    "gif-to-pdf",
+    "GIF to PDF"
+   ],
+   [
+    "gif-to-icns",
+    "GIF to ICNS"
+   ]
+  ]
+ },
+ "bmp-to-icns": {
+  "intro": [
+   "BMP is uncompressed pixels from the early Windows era, still emitted by legacy software and devices, huge for what it shows. ICNS is macOS's icon container, the Apple counterpart to Windows ICO: one file bundling the same artwork at sizes from a 16-pixel menu glyph up to a 1024-pixel Finder preview. Converting BMP to ICNS bridges the gap in one step, in your browser.",
+   "BMP artwork turns up from legacy Windows software, device exports and old design files; when that picture has to become a Mac icon, converting builds the multi-size ICNS bundle from the one bitmap you have. All of it happens locally in your browser — nothing is uploaded, which matters for unpublished artwork and personal photos alike. Keep the BMP as the master and treat the ICNS as the destination-shaped copy."
+  ],
+  "uses": [
+   "Make a macOS app icon from artwork that only exists as BMP.",
+   "Package a legacy BMP logo as an ICNS for an installer.",
+   "Turn an old Windows-era bitmap into a Dock-ready icon bundle.",
+   "Use a BMP picture where macOS demands an .icns file."
+  ],
+  "watch": "Most BMPs have no transparency, so the icon will be a full square unless the artwork itself has margins; and because BMPs are often small, the larger ICNS sizes are scaled up and will look soft. Start from the biggest BMP available and crop to a bold, simple subject that survives at 16 pixels.",
+  "faqs": [
+   [
+    "What sizes will the ICNS contain?",
+    "From 16 pixels up to 1024, capped by the BMP's dimensions — a 256-pixel BMP gives entries up to 256, with at least 128 always produced. A source of 1024 pixels or more gives the full, crisp set."
+   ],
+   [
+    "Will converting BMP to ICNS lose quality?",
+    "BMP pixels are uncompressed, so nothing is lost in decoding; the only losses are downscaling to icon sizes and any softness from scaling a small source up."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "Expect this: an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall. That is the ICNS format being itself, not a sign anything went wrong with your BMP."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "View the icon at menu and Dock size and confirm the subject reads clearly despite the square, opaque background."
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "bmp-to-pdf",
+    "BMP to PDF"
+   ],
+   [
+    "bmp-to-ico",
+    "BMP to ICO"
+   ]
+  ]
+ },
+ "bmp-to-tga": {
+  "intro": [
+   "A bitmap in the literal sense, BMP stores every pixel raw — simple, enormous, and common in old exports. TGA is the game industry's old workhorse: uncompressed pixels with a clean alpha channel, readable by engines and editors that predate PNG support. When the destination insists on TGA, converting the BMP you already have is the direct route.",
+   "Both formats are uncompressed veterans, but different tools speak each: BMP from Windows and legacy devices, TGA from game and 3D pipelines. Converting moves the same pixels into the container the destination expects, alpha channel included. Your browser does the work on your own device, so the image never leaves it. Retain the BMP original; the TGA exists to satisfy the destination, not to replace the master."
+  ],
+  "uses": [
+   "Use a BMP texture or sprite in an engine that only accepts TGA.",
+   "Move artwork from legacy Windows software into a game pipeline.",
+   "Give a 3D tool the TGA layout it expects from a BMP source.",
+   "Convert device-exported BMPs for TGA-based processing."
+  ],
+  "watch": "Expect no size saving at all: the TGA is 32-bit uncompressed, about four bytes per pixel, much like the BMP. If the BMP had no alpha — most do not — the TGA's alpha is fully opaque, so do not expect transparency to appear from nowhere in the engine.",
+  "faqs": [
+   [
+    "Is any quality lost between BMP and TGA?",
+    "No. Both store pixels directly, and the conversion writes the decoded BMP pixels into a 32-bit TGA unchanged. This is a container change, not a quality change."
+   ],
+   [
+    "Will converting BMP to TGA lose quality?",
+    "Lossless in both directions: identical pixels, similar file size, just a different header and channel order for the receiving tool."
+   ],
+   [
+    "How large will the TGA file be?",
+    "In practice, this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source. Compare it with what the destination accepts rather than with the BMP you started from."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Confirm the image is not flipped in the destination tool, as BMP and TGA readers disagree about row order more often than they should."
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "bmp-to-pdf",
+    "BMP to PDF"
+   ],
+   [
+    "bmp-to-icns",
+    "BMP to ICNS"
+   ]
+  ]
+ },
+ "svg-to-tga": {
+  "intro": [
+   "SVG artwork is mathematics, not pixels — sharp at any size, tiny as a file, and ideal wherever a logo or pattern must scale. In 3D and game pipelines TGA never quite died, because its layout is trivial to parse and its alpha channel behaves exactly as texture artists expect. Converting SVG to TGA repackages what you have into what the next tool, system or person expects.",
+   "Vector artwork is the perfect texture master — infinitely sharp, tiny file — until a game engine or older 3D tool asks for TGA pixels. Converting renders the SVG at a chosen resolution into the uncompressed TGA the pipeline wants. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the SVG original as your master; the TGA is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Render an SVG logo or pattern as a TGA texture for a game engine.",
+   "Turn vector artwork into TGA sprites for a legacy 2D pipeline.",
+   "Give a 3D tool uncompressed pixels from a scalable SVG master.",
+   "Prepare decals and signage textures where the tool chain is TGA-based."
+  ],
+  "watch": "The moment you convert, the artwork stops being infinitely sharp: it is rendered at a fixed pixel size (the SVG's own dimensions, or the width you set), and enlarging the TGA later will blur like any bitmap. Render larger than you think you need — TGA files are uncompressed and big, but a too-small texture cannot be sharpened afterwards. Keep the SVG as the master.",
+  "faqs": [
+   [
+    "At what resolution is the SVG rendered?",
+    "At the SVG's declared width and height, or its viewBox size, capped for memory; set a Width before converting if your engine wants a specific texture size such as 512 or 1024 pixels."
+   ],
+   [
+    "Will converting SVG to TGA lose quality?",
+    "Transparency and crisp edges survive the render into 32-bit TGA; what is lost is scalability, traded for the fixed pixels the destination requires."
+   ],
+   [
+    "How large will the TGA file be?",
+    "It depends on the destination format's nature rather than the SVG you started from: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Check curved and diagonal edges in the engine at final size — if they stair-step, re-render the SVG wider."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "svg-to-jpg",
+    "SVG to JPG"
+   ],
+   [
+    "svg-to-pdf",
+    "SVG to PDF"
+   ],
+   [
+    "svg-to-icns",
+    "SVG to ICNS"
+   ]
+  ]
+ },
+ "ico-to-tiff": {
+  "intro": [
+   "ICO is how Windows stores an icon: several small renditions of one image in a single file for shortcuts, folders and programs. Archives and print shops keep TIFF because nothing is thrown away; browsers, however, cannot display one at all. Converting ICO to TIFF is how you move between those two worlds without installing anything.",
+   "Sometimes the only surviving copy of a logo is a Windows .ico — from an old program, a website favicon, a shortcut — and a print or archive workflow wants TIFF. Converting extracts the icon image into the lossless format those workflows accept. All of it happens locally in your browser — nothing is uploaded, which matters for unpublished artwork and personal photos alike. Keep the ICO as the master and treat the TIFF as the destination-shaped copy."
+  ],
+  "uses": [
+   "Extract a logo from an ICO into TIFF for a print or archive workflow.",
+   "Use a favicon or app icon where a TIFF image is required.",
+   "Preserve icon artwork in a lossless, widely readable form.",
+   "Feed an old Windows icon into image software that cannot open ICO."
+  ],
+  "watch": "An icon is small by design — 256 pixels at most, often far less — so the TIFF will be a small image in a big-format wrapper, and printing it large will show every pixel. TIFF cannot invent the resolution the icon never had; treat this as rescue and preservation, not enlargement.",
+  "faqs": [
+   [
+    "Which size from the ICO becomes the TIFF?",
+    "The image your browser decodes from the ICO, typically the largest entry the file contains. If the icon only ever held 32-pixel artwork, that is the ceiling — no conversion can exceed it."
+   ],
+   [
+    "Will converting ICO to TIFF lose quality?",
+    "TIFF storage is lossless, so the extracted pixels are preserved exactly; the limitation is the icon's tiny resolution, not the conversion."
+   ],
+   [
+    "How large will the TIFF file be?",
+    "Expect this: TIFF stores pixels losslessly, so expect a file far larger than a compressed icon or photo. That is the TIFF format being itself, not a sign anything went wrong with your ICO."
+   ],
+   [
+    "What should I check after downloading the TIFF?",
+    "Check the TIFF's pixel dimensions before promising it to a print job — that number decides how large it can honestly go."
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-ico",
+    "TIFF to ICO"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ]
+  ]
+ },
+ "ico-to-icns": {
+  "intro": [
+   "A Windows .ico bundles the same artwork at graduated tiny sizes, topping out at 256 pixels, so the system picks the rendition it needs. ICNS is macOS's icon container, the Apple counterpart to Windows ICO: one file bundling the same artwork at sizes from a 16-pixel menu glyph up to a 1024-pixel Finder preview. That mismatch is exactly what converting ICO to ICNS resolves.",
+   "Porting a Windows program or its branding to the Mac means its icon has to change containers: ICO for Windows, ICNS for macOS. Converting repackages the same artwork into the multi-size bundle the Dock and Finder expect. Your browser does the work on your own device, so the image never leaves it. Retain the ICO original; the ICNS exists to satisfy the destination, not to replace the master."
+  ],
+  "uses": [
+   "Port a Windows application's icon to macOS as an ICNS bundle.",
+   "Reuse a favicon or shortcut icon as a Mac app or folder icon.",
+   "Package existing ICO artwork for a Mac installer or disk image.",
+   "Give a cross-platform project matching icons on both systems."
+  ],
+  "watch": "The ceiling is the ICO's largest image, at most 256 pixels, while macOS happily displays 512 and 1024 in Finder previews — those larger entries are scaled up from the icon you supplied and will look soft. For a shipping Mac app, redraw or re-export the artwork larger; this conversion is the quick, faithful repack when the ICO is all you have.",
+  "faqs": [
+   [
+    "Does the transparency survive ICO to ICNS?",
+    "Yes. The icon artwork is placed on a transparent square canvas and stored as PNG entries at each size, so a logo with a clear background stays clear on the Dock."
+   ],
+   [
+    "Will converting ICO to ICNS lose quality?",
+    "No new compression loss — sizes are PNG entries — but detail is bounded by the ICO's small source images, especially at 16 pixels."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "In practice, an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall. Compare it with what the destination accepts rather than with the ICO you started from."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Compare the icon at Dock size and in a Finder preview; softness in the preview tells you the source ICO was small."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ],
+   [
+    "ico-to-tga",
+    "ICO to TGA"
+   ]
+  ]
+ },
+ "ico-to-tga": {
+  "intro": [
+   "ICO is the Windows icon container, bundling one image at several small sizes (typically 16 to 256 pixels) so shortcuts, folders and applications can pick the size they need. TGA is the game industry's old workhorse: uncompressed pixels with a clean alpha channel, readable by engines and editors that predate PNG support. Converting ICO to TGA bridges the gap in one step, in your browser.",
+   "Game modding and older engines often want TGA textures, and sometimes the artwork you have is a Windows icon — a game logo, a mod's emblem. Converting extracts it into uncompressed TGA pixels with alpha, ready for that pipeline. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the ICO original as your master; the TGA is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Use an ICO logo as a TGA texture or decal in a game engine.",
+   "Bring Windows icon artwork into a modding pipeline that reads TGA.",
+   "Extract an emblem from an ICO for TGA-based image tools.",
+   "Prepare icon art for software that cannot open ICO files."
+  ],
+  "watch": "Icons top out at 256 pixels, so the TGA is a small texture; stretched across a large surface it will blur or pixelate, and no setting here can add the missing resolution. It suits decals, UI elements and small props — for a hero texture, find or redraw the artwork larger.",
+  "faqs": [
+   [
+    "Is the alpha channel kept from the ICO?",
+    "Yes. The TGA is written as 32-bit true-colour with 8 alpha bits, so the icon's transparent background stays transparent in the engine."
+   ],
+   [
+    "Will converting ICO to TGA lose quality?",
+    "Pixels are stored exactly, with no new loss; the only limit is the icon's small size carried into the texture."
+   ],
+   [
+    "How large will the TGA file be?",
+    "It depends on the destination format's nature rather than the ICO you started from: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Check the decal at its in-game size and distance — small textures pass there even when they look rough zoomed in."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ],
+   [
+    "ico-to-icns",
+    "ICO to ICNS"
+   ]
+  ]
+ },
+ "heic-to-icns": {
+  "intro": [
+   "HEIC is how iPhones store photos: half the size of JPG at the same quality, and unreadable to most non-Apple software without help. ICNS is Apple's icon bundle, holding one image at 16, 32, 64, 128, 256, 512 and 1024 pixels so the system never has to upscale a tiny picture. When the destination insists on ICNS, converting the HEIC you already have is the direct route.",
+   "The photo you want as a Mac icon — a pet, a product shot, a team picture — sits in an iPhone camera roll as HEIC, which macOS icon tooling does not accept as a source. Converting decodes it and builds the ICNS bundle directly. All of it happens locally in your browser — nothing is uploaded, which matters for unpublished artwork and personal photos alike. Keep the HEIC as the master and treat the ICNS as the destination-shaped copy."
+  ],
+  "uses": [
+   "Turn an iPhone photo into a macOS app, folder or shortcut icon.",
+   "Package a HEIC product shot as an ICNS for an installer.",
+   "Make a Dock icon from a picture that only exists on your iPhone.",
+   "Use a HEIC image where macOS insists on an .icns file."
+  ],
+  "watch": "A photograph makes a busy icon: at 16 pixels faces and detail dissolve, so crop to one bold subject with strong contrast before converting. HEIC photos are large, which helps the 512 and 1024 entries stay crisp — but macOS rounds app-icon corners, so keep the subject away from the edges.",
+  "faqs": [
+   [
+    "Do I need to convert HEIC to JPG first?",
+    "No. The HEIC is decoded in your browser and the ICNS is built from it in one step, so you skip the intermediate file and its extra JPEG compression entirely."
+   ],
+   [
+    "Will converting HEIC to ICNS lose quality?",
+    "The photo's detail is downscaled away at small icon sizes; the ICNS entries themselves are PNG, so no new compression artefacts are added."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "Expect this: an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall. That is the ICNS format being itself, not a sign anything went wrong with your HEIC."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Judge the icon at actual Dock size: if you cannot tell what it is at a glance, crop tighter and convert again."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-pdf",
+    "HEIC to PDF"
+   ],
+   [
+    "heic-to-ico",
+    "HEIC to ICO"
+   ]
+  ]
+ },
+ "heic-to-tga": {
+  "intro": [
+   "Apple's photo format HEIC is efficient and high-quality, and its poor support elsewhere is why conversions like this exist. TGA (Targa) stores true-colour pixels with optional alpha and almost no cleverness, which is precisely why legacy engines and modding tools still ask for it. Converting HEIC to TGA repackages what you have into what the next tool, system or person expects.",
+   "An iPhone photo needed as a texture — a scanned surface, a backdrop, a reference image — meets a game or 3D pipeline that speaks TGA. Converting decodes the HEIC and writes plain uncompressed pixels the pipeline understands. Your browser does the work on your own device, so the image never leaves it. Retain the HEIC original; the TGA exists to satisfy the destination, not to replace the master."
+  ],
+  "uses": [
+   "Use an iPhone photo as a TGA texture in a game or 3D tool.",
+   "Bring a HEIC reference image into a TGA-based pipeline.",
+   "Convert a photographed surface for texturing work in older software.",
+   "Prepare a backdrop from a phone photo where only TGA is accepted."
+  ],
+  "watch": "Size is the shock: a HEIC photo is efficiently compressed, while this TGA is 32-bit uncompressed at about four bytes per pixel, so a 12-megapixel photo becomes a file near 48 MB. Resize the photo to the texture size you actually need first, or accept the large file as the price of uncompressed pixels. The alpha channel is fully opaque — photos have no transparency.",
+  "faqs": [
+   [
+    "Will the TGA keep the photo's quality?",
+    "Yes, as decoded: TGA stores the pixels exactly with no further compression loss. What it cannot do is exceed the HEIC original, and its file will be many times larger."
+   ],
+   [
+    "Will converting HEIC to TGA lose quality?",
+    "No new loss beyond the HEIC's own compression; the trade is a very large uncompressed file for pipeline compatibility."
+   ],
+   [
+    "How large will the TGA file be?",
+    "In practice, this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source. Compare it with what the destination accepts rather than with the HEIC you started from."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Confirm the texture's orientation in the engine — phone photos carry rotation information that some pipelines ignore."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-pdf",
+    "HEIC to PDF"
+   ],
+   [
+    "heic-to-icns",
+    "HEIC to ICNS"
+   ]
+  ]
+ },
+ "tiff-to-icns": {
+  "intro": [
+   "TIFF is the lossless workhorse of scanners, print shops and archives, able to hold multiple pages and deep colour; files are large and browsers cannot display one, so it rarely travels well as-is. ICNS is macOS's icon container, the Apple counterpart to Windows ICO: one file bundling the same artwork at sizes from a 16-pixel menu glyph up to a 1024-pixel Finder preview. Converting TIFF to ICNS is how you move between those two worlds without installing anything.",
+   "Print and archive workflows keep master artwork as TIFF, and when that logo or illustration has to become a Mac icon, converting builds the ICNS bundle from the high-quality master instead of a compressed copy. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the TIFF original as your master; the ICNS is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Make a macOS app icon from a TIFF master logo or scan.",
+   "Package print artwork as an ICNS for an installer or disk image.",
+   "Turn a scanned emblem into a multi-size Dock icon bundle.",
+   "Use TIFF artwork where macOS demands an .icns file."
+  ],
+  "watch": "TIFF masters are detailed, and detail is what a 16-pixel icon destroys: thin lines, small text and subtle shading turn to grey mush. Simplify or crop to one bold shape first, and if the TIFF is multi-page, only the first page becomes the icon, so make sure the right artwork is on page one.",
+  "faqs": [
+   [
+    "What sizes does the ICNS get from a TIFF?",
+    "From 16 up to 1024 pixels, capped by the TIFF's dimensions. A large print master easily supplies the full set, including a crisp 1024-pixel Finder preview."
+   ],
+   [
+    "Will converting TIFF to ICNS lose quality?",
+    "TIFF is lossless and the ICNS entries are PNG, so the only loss is downscaling detail away at small icon sizes."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "It depends on the destination format's nature rather than the TIFF you started from: an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Inspect the smallest sizes at 100% zoom — if the mark is unreadable at 16 pixels, simplify the artwork and reconvert."
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ],
+   [
+    "tiff-to-pdf",
+    "TIFF to PDF"
+   ],
+   [
+    "tiff-to-ico",
+    "TIFF to ICO"
+   ]
+  ]
+ },
+ "tiff-to-tga": {
+  "intro": [
+   "TIFF is the scanner-and-print master format: lossless, deep-coloured, sometimes multi-page, and far too large for casual sharing. TGA is the game industry's old workhorse: uncompressed pixels with a clean alpha channel, readable by engines and editors that predate PNG support. That mismatch is exactly what converting TIFF to TGA resolves.",
+   "A scanned texture or print master in TIFF needs to enter a game or 3D pipeline that reads TGA; converting writes the same pixels uncompressed, with alpha, in the layout those tools have expected for decades. All of it happens locally in your browser — nothing is uploaded, which matters for unpublished artwork and personal photos alike. Keep the TIFF as the master and treat the TGA as the destination-shaped copy."
+  ],
+  "uses": [
+   "Use a TIFF scan as a TGA texture in a game or 3D tool.",
+   "Move print-master artwork into a TGA-based pipeline.",
+   "Convert a high-resolution TIFF for legacy texturing software.",
+   "Prepare uncompressed pixels where the tool chain demands TGA."
+  ],
+  "watch": "A multi-page TIFF contributes only its first page, so check which page holds the artwork. Colour depth is also flattened to 8 bits per channel in the 32-bit TGA: a 16-bit print master loses its extra tonal headroom, which matters for grading work but rarely for a game texture. File size stays large, as both formats are uncompressed.",
+  "faqs": [
+   [
+    "Is transparency preserved from TIFF to TGA?",
+    "If the TIFF has an alpha channel, it is carried into the TGA's 8 alpha bits. A TIFF without alpha produces a fully opaque TGA, as there is nothing to carry."
+   ],
+   [
+    "Will converting TIFF to TGA lose quality?",
+    "Pixels are stored exactly at 8 bits per channel; any 16-bit depth or extra pages in the TIFF do not survive, by format design."
+   ],
+   [
+    "How large will the TGA file be?",
+    "Expect this: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source. That is the TGA format being itself, not a sign anything went wrong with your TIFF."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Verify page one was the right page and that the texture is not flipped in the destination tool."
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ],
+   [
+    "tiff-to-pdf",
+    "TIFF to PDF"
+   ],
+   [
+    "tiff-to-icns",
+    "TIFF to ICNS"
+   ]
+  ]
+ },
+ "avif-to-icns": {
+  "intro": [
+   "The newest web image format, AVIF is tiny and capable — and unsupported by much of the software beyond the browser. ICNS is Apple's icon bundle, holding one image at 16, 32, 64, 128, 256, 512 and 1024 pixels so the system never has to upscale a tiny picture. Converting AVIF to ICNS bridges the gap in one step, in your browser.",
+   "Artwork downloaded from a modern website increasingly arrives as AVIF, but a Mac icon cannot be one; converting decodes the AVIF and packages it as the multi-size ICNS bundle macOS loads for apps, installers and folders. Your browser does the work on your own device, so the image never leaves it. Retain the AVIF original; the ICNS exists to satisfy the destination, not to replace the master."
+  ],
+  "uses": [
+   "Build a macOS app icon from a logo you only have as AVIF.",
+   "Package AVIF artwork as an ICNS for an installer or disk image.",
+   "Turn a downloaded AVIF illustration into a Dock-ready bundle.",
+   "Make a Mac folder icon from an AVIF image."
+  ],
+  "watch": "AVIF's strength is tiny files, which often means the source is small or heavily compressed; scaled up to 512 or 1024 pixels for Finder previews it may look soft, and its compression artefacts sit right where icon edges need to be clean. Start from the largest, highest-quality AVIF available and judge the 16-pixel size before shipping.",
+  "faqs": [
+   [
+    "Does AVIF transparency carry into the ICNS?",
+    "Yes. The artwork is centred on a transparent square canvas and each size is stored as a PNG entry, so a logo with a clear background stays clear in the Dock."
+   ],
+   [
+    "Will converting AVIF to ICNS lose quality?",
+    "Existing AVIF artefacts carry over and small sizes discard detail; the conversion adds no further compression damage of its own."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "In practice, an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall. Compare it with what the destination accepts rather than with the AVIF you started from."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Preview against light and dark backgrounds to catch pale fringes along transparent edges."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "avif-to-pdf",
+    "AVIF to PDF"
+   ],
+   [
+    "avif-to-ico",
+    "AVIF to ICO"
+   ]
+  ]
+ },
+ "avif-to-tga": {
+  "intro": [
+   "AVIF compresses still images with the AV1 video codec, often to half the size of an equivalent JPG, and browsers display it well; most desktop software, game engines and older pipelines still cannot. TGA (Targa) stores true-colour pixels with optional alpha and almost no cleverness, which is precisely why legacy engines and modding tools still ask for it. When the destination insists on TGA, converting the AVIF you already have is the direct route.",
+   "Textures and sprites from modern asset sources arrive as AVIF, while game engines and modding tools of a certain age still read TGA; converting decodes the AVIF into plain uncompressed pixels with alpha for that pipeline. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the AVIF original as your master; the TGA is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Use an AVIF texture in an engine or mod tool that only takes TGA.",
+   "Convert AVIF sprites for a legacy 2D game pipeline.",
+   "Give a 3D texturing tool uncompressed pixels from an AVIF download.",
+   "Prepare artwork for software that predates AVIF entirely."
+  ],
+  "watch": "Expect the file to grow enormously: AVIF exists to be small, this TGA is 32-bit uncompressed at roughly four bytes per pixel, so a 100 KB AVIF can become a 16 MB texture. That is the destination format's nature. Also check edges after conversion — AVIF artefacts around alpha boundaries become permanent pixels in the TGA.",
+  "faqs": [
+   [
+    "Is the alpha channel preserved from AVIF?",
+    "Yes, when present: the TGA is written as 32-bit true-colour with 8 alpha bits. An AVIF without transparency produces a fully opaque TGA."
+   ],
+   [
+    "Will converting AVIF to TGA lose quality?",
+    "Whatever the AVIF compression discarded stays discarded; the TGA stores the decoded pixels exactly and adds no new loss."
+   ],
+   [
+    "How large will the TGA file be?",
+    "It depends on the destination format's nature rather than the AVIF you started from: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Confirm transparent areas render transparent, not black, in the target engine before building on the texture."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "avif-to-pdf",
+    "AVIF to PDF"
+   ],
+   [
+    "avif-to-icns",
+    "AVIF to ICNS"
+   ]
+  ]
+ },
+ "ico-to-docx": {
+  "intro": [
+   "ICO is how Windows stores an icon: several small renditions of one image in a single file for shortcuts, folders and programs. DOCX is Microsoft Word's document format, describing paragraphs, headings, lists, tables and embedded pictures by structure so the document can still be edited, commented on and reflowed. Converting ICO to DOCX repackages what you have into what the next tool, system or person expects.",
+   "Sometimes an icon has to appear inside a document — a user manual showing the program's icon, a report about software, a letterhead built from an old logo — and the only copy is a Windows .ico. Converting embeds the icon picture in a fresh Word document you can then write around. All of it happens locally in your browser — nothing is uploaded, which matters for unpublished artwork and personal photos alike. Keep the ICO as the master and treat the DOCX as the destination-shaped copy."
+  ],
+  "uses": [
+   "Put a program's ICO icon into a Word manual or report.",
+   "Embed a favicon or logo from an ICO in a DOCX document.",
+   "Start a letterhead or cover page from icon artwork in Word.",
+   "Share icon artwork with someone who only opens Word documents."
+  ],
+  "watch": "The document is a container, not an enlargement: the embedded picture is the icon at its native small size, at most 256 pixels, so stretching it across a page will pixelate. Keep it near its natural size in the document, where it will look crisp, and remember the DOCX holds a picture of the icon — it is no longer an icon file Windows can assign.",
+  "faqs": [
+   [
+    "Can I edit the document afterwards?",
+    "Yes. The result is an ordinary DOCX with the icon picture embedded; open it in Word or LibreOffice, resize the picture, and write your text around it as usual."
+   ],
+   [
+    "Will converting ICO to DOCX lose quality?",
+    "The picture is embedded as PNG, so pixels are preserved exactly; the limit is the icon's small native resolution inside the page."
+   ],
+   [
+    "How large will the DOCX file be?",
+    "Expect this: a DOCX is a zip of document parts, so a small embedded picture makes a small document. That is the DOCX format being itself, not a sign anything went wrong with your ICO."
+   ],
+   [
+    "What should I check after downloading the DOCX?",
+    "Open the DOCX and set the picture to a size where it still looks sharp in print preview before sending it on."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ],
+   [
+    "ico-to-icns",
+    "ICO to ICNS"
+   ]
+  ]
+ },
+ "pdf-to-icns": {
+  "intro": [
+   "Finished documents live as PDF because the layout is fixed: what the sender saw is exactly what the receiver opens. On macOS an app icon is an ICNS file: the same artwork bundled at every size from menu-bar small to Finder-preview large. Converting PDF to ICNS is how you move between those two worlds without installing anything.",
+   "A logo or cover design often lives in a PDF — a brand sheet, a proof, a one-page flyer — and a Mac app or installer needs that artwork as an icon. Converting renders the PDF page and builds the multi-size ICNS bundle from it. Your browser does the work on your own device, so the image never leaves it. Retain the PDF original; the ICNS exists to satisfy the destination, not to replace the master."
+  ],
+  "uses": [
+   "Make a macOS app icon from a logo that lives in a PDF.",
+   "Package a PDF cover or brand mark as an ICNS for an installer.",
+   "Turn a one-page PDF design into a Dock-ready icon bundle.",
+   "Use PDF artwork where macOS insists on an .icns file."
+  ],
+  "watch": "The whole page becomes the icon, margins and all, so a logo floating in white space on an A4 sheet will shrink to a speck at Dock size. Crop the PDF page tightly around the artwork first, or expect a tiny mark in a white square. Text on the page will be unreadable at 16 pixels — icons are judged as shapes, not documents.",
+  "faqs": [
+   [
+    "Which page of the PDF becomes the icon?",
+    "The first page is rendered for the icon. If your artwork is on a later page, extract or reorder that page to the front before converting."
+   ],
+   [
+    "Will converting PDF to ICNS lose quality?",
+    "Rendering fixes the page at icon resolutions; vector sharpness beyond 1024 pixels is discarded, and small sizes lose fine detail by design."
+   ],
+   [
+    "How large will the ICNS file be?",
+    "In practice, an ICNS bundles several PNG sizes in one file, so it is larger than a single small image but modest overall. Compare it with what the destination accepts rather than with the PDF you started from."
+   ],
+   [
+    "What should I check after downloading the ICNS?",
+    "Check the Dock-size rendering: the mark should fill most of the square and read instantly."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "pdf-to-ico",
+    "PDF to ICO"
+   ],
+   [
+    "pdf-to-tga",
+    "PDF to TGA"
+   ]
+  ]
+ },
+ "pdf-to-tga": {
+  "intro": [
+   "PDF fixes a document to the page — every character and image at a recorded position — so it looks identical on any screen or printer, which is why finished documents, forms and proofs travel as PDF. In 3D and game pipelines TGA never quite died, because its layout is trivial to parse and its alpha channel behaves exactly as texture artists expect. That mismatch is exactly what converting PDF to TGA resolves.",
+   "A design, map or texture delivered as PDF sometimes has to enter a game, 3D or legacy image pipeline that reads TGA. Converting renders the PDF page into uncompressed TGA pixels that pipeline can consume directly. The conversion runs entirely in your browser, so the artwork is never uploaded anywhere — useful when the image is unpublished, personal or simply large. Keep the PDF original as your master; the TGA is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Use a PDF design as a TGA texture in a game or 3D tool.",
+   "Bring a PDF map or diagram into a TGA-based pipeline.",
+   "Convert a one-page PDF artwork for legacy image software.",
+   "Prepare uncompressed pixels from a PDF proof for texturing."
+  ],
+  "watch": "Rendering is a one-way door: text and vector shapes become fixed pixels at the chosen scale, so render at or above the size the pipeline needs — enlarging a TGA later only blurs. The file will also be large, 32-bit uncompressed at about four bytes per pixel, and a multi-page PDF contributes its pages as rendered images, so confirm you have the page you intended.",
+  "faqs": [
+   [
+    "Can I control the rendered size?",
+    "Yes — set the scale or width before converting to render the page at the pixel size your texture needs. Rendering larger and downscaling in the engine is safer than rendering small."
+   ],
+   [
+    "Will converting PDF to TGA lose quality?",
+    "Vector and text sharpness beyond the render size is lost; within that size, pixels are stored exactly with an alpha channel."
+   ],
+   [
+    "How large will the TGA file be?",
+    "It depends on the destination format's nature rather than the PDF you started from: this TGA is 32-bit uncompressed, about four bytes per pixel, so it will dwarf a compressed source Judge the result by whether the receiving tool accepts it, not by comparison with the original's size."
+   ],
+   [
+    "What should I check after downloading the TGA?",
+    "Inspect text and line work in the TGA at final size — softness there means the render scale was too low."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "pdf-to-icns",
+    "PDF to ICNS"
+   ],
+   [
+    "pdf-to-ico",
+    "PDF to ICO"
+   ]
+  ]
+ },
+ "ods-to-xml": {
+  "intro": [
+   "ODS is the open spreadsheet standard used by LibreOffice Calc: sheets, formulas and formatting in an ISO-standard file that Excel can also open, common where avoiding a single vendor matters. XML wraps data in named, nestable tags with attributes, verbose but self-describing and schema-checkable; enterprise systems, government feeds and config formats still run on it. Converting ODS to XML bridges the gap in one step, in your browser.",
+   "A LibreOffice spreadsheet has to feed a system that speaks XML — an enterprise import, a government feed, a partner's integration. Converting turns the first sheet's rows into structured XML elements that such a system can parse and validate. All of it happens locally in your browser — the records are never uploaded, which matters when the file holds anything sensitive. Keep the ODS as the source of truth and treat the XML as the handover."
+  ],
+  "uses": [
+   "Feed an ODS sheet into an XML-based import or integration.",
+   "Turn LibreOffice data into XML for a partner or government system.",
+   "Export rows as structured elements a schema can validate.",
+   "Bridge an open-format spreadsheet into an XML workflow."
+  ],
+  "watch": "Only the first sheet is exported, so move the data you need to the front or split the workbook first. Formulas arrive as their calculated values, formatting and merged-cell layout do not survive, and column headings become element names — headings with spaces or symbols are cleaned into valid XML names, so check the output tags against what the receiving system expects.",
+  "faqs": [
+   [
+    "What structure does the XML have?",
+    "A rows element containing one row element per spreadsheet row, with each column as a child element named from its heading. It is plain, predictable XML that most importers and XSLT transforms handle easily."
+   ],
+   [
+    "Will any data be lost converting ODS to XML?",
+    "Values survive; formulas, formatting, charts and additional sheets do not — XML here carries the table's data, not the workbook's presentation."
+   ],
+   [
+    "How large will the XML file be?",
+    "Expect this: XML repeats element names around every value, so it is several times the size of the raw table. That is the XML format being itself, not a sign anything went wrong with your ODS."
+   ],
+   [
+    "What should I check after downloading the XML?",
+    "Open the XML and confirm the element names and a few known row values match the sheet before handing it to the receiving system."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-pdf",
+    "ODS to PDF"
+   ],
+   [
+    "ods-to-json",
+    "ODS to JSON"
+   ],
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ],
+   [
+    "ods-to-sql",
+    "ODS to SQL"
+   ]
+  ]
+ },
+ "tsv-to-xml": {
+  "intro": [
+   "TSV is a table written as plain text with tabs between values instead of commas, which sidesteps values that contain commas; it is common in bioinformatics, log processing and Unix pipelines. XML wraps data in named, nestable tags with attributes, verbose but self-describing and schema-checkable; enterprise systems, government feeds and config formats still run on it. When the destination insists on XML, converting the TSV you already have is the direct route.",
+   "Tab-separated data pours out of databases, bioinformatics tools and log pipelines, while the system that must receive it expects XML. Converting wraps each TSV row in structured elements, using the header row as element names. Your browser does the work on your own device, so the data never leaves it. Retain the TSV original; the XML is shaped for the receiving system."
+  ],
+  "uses": [
+   "Feed TSV output into an XML-based import or integration.",
+   "Turn a tab-separated export into structured XML elements.",
+   "Give a partner system XML instead of a raw TSV dump.",
+   "Bridge a Unix data pipeline into an XML workflow."
+  ],
+  "watch": "The first row is treated as headings and becomes element names, so a TSV without a header row loses its first data row into tag names — add a header first if there is none. Values are text as written; numbers and dates are not typed, and a value containing a stray tab will shift that row's columns, so eyeball rows with empty fields in the output.",
+  "faqs": [
+   [
+    "Why choose TSV over CSV as the source?",
+    "Because values containing commas need no quoting in TSV, exports are often cleaner. Either way the XML result is the same shape: rows of named elements the receiving system can validate."
+   ],
+   [
+    "Will any data be lost converting TSV to XML?",
+    "Text values carry across exactly; there is no formatting or typing in TSV to lose, and none is invented in the XML."
+   ],
+   [
+    "How large will the XML file be?",
+    "In practice, XML repeats element names around every value, so it is several times the size of the raw table. Compare it with what the destination accepts rather than with the TSV you started from."
+   ],
+   [
+    "What should I check after downloading the XML?",
+    "Spot-check the first and last rows in the XML against the TSV, especially any row with blank values."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "tsv-to-json",
+    "TSV to JSON"
+   ],
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ],
+   [
+    "tsv-to-sql",
+    "TSV to SQL"
+   ]
+  ]
+ },
+ "yaml-to-sql": {
+  "intro": [
+   "YAML expresses nested data with indentation instead of brackets, making it the human-editable standard for configuration: CI pipelines, containers, deployment files and application settings. A SQL script is plain text holding the statements that recreate a table and fill it with rows; any database can run it, which makes it the most portable way to move tabular data into one. Converting YAML to SQL repackages what you have into what the next tool, system or person expects.",
+   "Configuration-shaped YAML sometimes turns out to hold real records — a list of products, users or settings that now belongs in a database. Converting flattens those records into a CREATE TABLE plus INSERT statements any database can run. The conversion runs entirely in your browser, so the data is never uploaded anywhere — worth having when the file holds records, settings or anything you would not paste into a stranger's server. Keep the YAML original; the SQL is the handover copy."
+  ],
+  "uses": [
+   "Load YAML records into a database table with ready-made SQL.",
+   "Turn a YAML list of items into INSERT statements for import.",
+   "Migrate configuration-held data into a proper table.",
+   "Generate a portable SQL script from structured YAML."
+  ],
+  "watch": "SQL tables are flat, YAML is nested: nested objects become dotted column names and lists are flattened or joined, which may not match the schema you actually want. Column types are inferred from the values, empty fields become NULL, and the table name comes from your file name — read the script once before running it against anything that matters.",
+  "faqs": [
+   [
+    "What if my YAML is a single mapping, not a list?",
+    "It becomes a one-row table, with each key as a column. If the records live under one key of a larger document, that list is found and used as the rows."
+   ],
+   [
+    "Will any data be lost converting YAML to SQL?",
+    "Scalar values survive with inferred types; YAML comments, anchors and ordering nuances do not, because SQL has nowhere to put them."
+   ],
+   [
+    "How large will the SQL file be?",
+    "Roughly proportional to the amount of data: each row becomes readable INSERT text, so the script grows with row count and column count A quick look at the first lines tells you more than the byte count does."
+   ],
+   [
+    "What should I check after downloading the SQL?",
+    "Run the script against a scratch database first and count the rows against your YAML records."
+   ]
+  ],
+  "tools": [
+   [
+    "yaml-to-pdf",
+    "YAML to PDF"
+   ],
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "yaml-to-csv",
+    "YAML to CSV"
+   ],
+   [
+    "yaml-to-xml",
+    "YAML to XML"
+   ]
+  ]
+ }
+}

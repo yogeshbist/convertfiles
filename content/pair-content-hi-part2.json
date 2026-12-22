@@ -41,6 +41,10 @@
       [
         "csv-to-xlsx",
         "CSV to XLSX"
+      ],
+      [
+        "json-to-xml",
+        "JSON to XML"
       ]
     ]
   },
@@ -86,6 +90,10 @@
       [
         "csv-to-xlsx",
         "CSV to XLSX"
+      ],
+      [
+        "csv-to-xml",
+        "CSV to XML"
       ]
     ]
   },
@@ -1205,6 +1213,14 @@
       [
         "otf-to-woff",
         "OTF to WOFF"
+      ],
+      [
+        "woff-to-otf",
+        "WOFF to OTF"
+      ],
+      [
+        "formats",
+        "All conversions"
       ]
     ]
   }

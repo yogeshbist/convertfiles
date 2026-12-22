@@ -1,0 +1,1178 @@
+{
+ "toml-to-sql": {
+  "intro": [
+   "TOML Cargo व Python packaging का अस्पष्टता-रहित config format है, मनुष्य व parser दोनों द्वारा पठनीय। SQL script सादा text है जिसमें तालिका फिर बनाने और पंक्तियों से भरने के कथन होते हैं; कोई भी database इसे चला सकता है, इसलिए tabular data को database में ले जाने का यह सबसे वहनीय तरीका है। TOML को SQL में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "संरचित प्रविष्टियों से भरी TOML फ़ाइल — package metadata, service परिभाषा, config के रूप में रखी सूची — कभी-कभी query-योग्य data बननी होती है। बदलना उसके record को किसी भी database के लिए CREATE TABLE और INSERT script में समतल करता है। यह सब स्थानीय रूप से आपके browser में होता है — record कभी upload नहीं होते, जो महत्वपूर्ण है जब फ़ाइल में कुछ संवेदनशील हो। TOML को सत्य का source रखें और SQL को सौंपना मानें।"
+  ],
+  "uses": [
+   "TOML record तैयार SQL से database तालिका में load करें।",
+   "TOML सूची को import के लिए INSERT कथन बनाएँ।",
+   "Config में रखी प्रविष्टियाँ उचित तालिका में query-योग्य बनाएँ।",
+   "संरचित TOML से वहनीय SQL script बनाएँ।"
+  ],
+  "watch": "TOML तालिकाएँ और array-of-table column में समतल होती हैं, घोंसलेदार section बिंदु वाले नाम बनते हैं; गहरी घोंसलेदार config चौड़ी, असुविधाजनक तालिका दे सकती है जिसके लिए हस्त-रचित schema बेहतर हो। प्रकार मानों से अनुमानित होते हैं, तिथियाँ लिखे अनुसार text या संख्या बनती हैं, और तालिका नाम फ़ाइल नाम से आता है — चलाने से पहले script देखें।",
+  "faqs": [
+   [
+    "किस आकार का TOML सबसे अच्छा बदलता है?",
+    "Array of tables — एक ही key वाले दोहराए [[items]] section — साफ़ पंक्तियाँ बनते हैं। एक तालिका प्रति key column सहित एक-पंक्ति तालिका बनती है।"
+   ],
+   [
+    "क्या TOML को SQL में बदलने से कोई data खोएगा?",
+    "मान अनुमानित प्रकारों सहित आते हैं; TOML comment और section क्रम नहीं, क्योंकि SQL उन्हें दर्शा नहीं सकता।"
+   ],
+   [
+    "SQL फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — हर पंक्ति पठनीय INSERT text बनती है, इसलिए script पंक्ति व column संख्या के साथ बढ़ती है। यह SQL format का स्वयं होना है, आपके TOML के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "SQL download करने के बाद क्या जाँचूँ?",
+    "Script अस्थायी database पर परखें और पंक्ति संख्या व कुछ मान TOML से जाँचें।"
+   ]
+  ],
+  "tools": [
+   [
+    "toml-to-pdf",
+    "TOML to PDF"
+   ],
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ],
+   [
+    "toml-to-csv",
+    "TOML to CSV"
+   ],
+   [
+    "toml-to-xml",
+    "TOML to XML"
+   ]
+  ]
+ },
+ "toml-to-pdf": {
+  "intro": [
+   "YAML के indentation जाल से बचने के लिए बना TOML config स्पष्ट रखता है — section, key, typed मान। PDF document को page पर स्थिर कर देता है — हर अक्षर और चित्र दर्ज स्थिति पर — इसलिए वह हर screen या printer पर एक जैसा दिखता है, और तैयार document, form व proof PDF में ही भेजे जाते हैं। वही बेमेल ठीक वह है जो TOML को PDF में बदलना सुलझाता है।",
+   "Config फ़ाइल कभी-कभी उन लोगों को पढ़नी होती है जो text editor कभी नहीं खोलेंगे — handover के साथ जुड़ी, समीक्षा के लिए छपी, record के रूप में संग्रहित। बदलना TOML को साफ़, page-बँधे PDF document के रूप में रखता है। आपका browser आपके अपने device पर काम करता है, इसलिए data उसे कभी नहीं छोड़ता। TOML मूल रखें; PDF प्राप्त करने वाले system के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "TOML config को पठनीय PDF के रूप में handover के साथ जोड़ें।",
+   "Text editor के बिना समीक्षा बैठक के लिए setting छापें।",
+   "Config snapshot को स्थिर PDF record के रूप में संग्रहित करें।",
+   "गैर-तकनीकी पाठकों से config document रूप में साझा करें।"
+  ],
+  "watch": "PDF पढ़ने के लिए है, चलाने के लिए नहीं — यह parse किया config formatted text के रूप में प्रस्तुत करता है, इसलिए मूल TOML के comment — अक्सर जहाँ तर्क रहता है — नहीं दिखते, और कोई PDF को program में वापस नहीं डाल सकता। .toml फ़ाइल स्वयं कार्य प्रति रखें और PDF को उसका चित्र मानें।",
+  "faqs": [
+   [
+    "क्या PDF TOML संरचना पठनीय रखता है?",
+    "हाँ। Config संरचित, indentation सहित text के रूप में pages पर render होता है, इसलिए section, key और मान छपाई व screen पर पठनीय रहते हैं।"
+   ],
+   [
+    "क्या TOML को PDF में बदलने से कोई data खोएगा?",
+    "Key और मान पठनीय text के रूप में बचते हैं; comment, सटीक formatting और machine-पठनीयता वह है जो PDF छोड़ता है।"
+   ],
+   [
+    "PDF फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, Text PDF अच्छे से दबता है, इसलिए लंबा config भी मामूली document रहता है। इसकी तुलना आरंभिक TOML से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "PDF download करने के बाद क्या जाँचूँ?",
+    "पाठकों को भेजने से पहले PDF में कोई मान देखें जो pages पर असुविधाजनक रूप से टूटा हो।"
+   ]
+  ],
+  "tools": [
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ],
+   [
+    "toml-to-csv",
+    "TOML to CSV"
+   ],
+   [
+    "toml-to-xml",
+    "TOML to XML"
+   ],
+   [
+    "toml-to-sql",
+    "TOML to SQL"
+   ]
+  ]
+ },
+ "m4a-to-opus": {
+  "intro": [
+   "M4A MP4 आवरण में AAC audio है, Apple download व iPhone voice memo का आकार। Opus अधिकांश आधुनिक voice और संगीत streaming के पीछे का खुला codec है, उन bitrate पर भी समझ आने वाला जहाँ पुराने codec टूट जाते हैं और छोटे आकार में संगीत के लिए उत्कृष्ट; हर वर्तमान browser इसे decode करता है। M4A को OPUS में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "Voice memo और Apple Music-काल की फ़ाइलें M4A में आती हैं, जबकि voice-chat tool, web player और खुले pipeline छोटे आकार में गुणवत्ता के लिए Opus पसंद करते हैं। बदलना audio को उस codec में फिर encode करता है जो वे tool स्वाभाविक रूप से बोलते हैं। निष्कर्षण और encoding पूरी तरह आपके browser में चलते हैं, इसलिए recording कहीं upload नहीं होती — साक्षात्कार, voice note और किसी निजी चीज़ के लिए आश्वस्त करने वाला। M4A मूल को सबसे अच्छी प्रति रखें; OPUS सुनने व साझा करने के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "M4A voice memo साझा करने या web playback के लिए Opus के रूप में सिकोड़ें।",
+   "Apple-format audio उन tool के लिए बदलें जो Opus अपेक्षा करते हैं।",
+   "M4A पुस्तकालय से कुशल श्रवण प्रतियाँ बनाएँ।",
+   "उस web player के लिए audio तैयार करें जो Opus स्वाभाविक रूप से stream करता है।"
+  ],
+  "watch": "दोनों format हानिकारक हैं, इसलिए यह compression की दूसरी पीढ़ी है — AAC encoding ने जो विवरण फेंका वह गया, और Opus अब थोड़ा और फेंकता है। उदार bitrate पर अंतर सुनना कठिन है, पर conversion बार-बार न जोड़ें, और M4A को बेहतर प्रति रखें। Tag और cover art सब इस स्थानांतरण में न बचें।",
+  "faqs": [
+   [
+    "Opus M4A से कितना छोटा है?",
+    "समान अनुभव गुणवत्ता पर Opus अक्सर स्पष्ट रूप से छोटा होता है, विशेषकर वाणी के लिए, जहाँ यह बहुत कम bitrate पर भी स्पष्ट रहता है। बचत आपके चुने bitrate पर निर्भर है।"
+   ],
+   [
+    "क्या M4A को OPUS में बदलने से audio गुणवत्ता खोएगी?",
+    "दूसरी हानिकारक पीढ़ी — अच्छे bitrate पर ठीक, पर M4A ही संग्रह योग्य उच्च-गुणवत्ता प्रति रहती है।"
+   ],
+   [
+    "OPUS फ़ाइल कितनी बड़ी होगी?",
+    "यह bitrate और अवधि का अनुसरण करती है — वाणी bitrate पर Opus प्रति घंटा कुछ megabyte होता है, संगीत कुछ अधिक वाणी समान setting पर संगीत से कहीं छोटी दबती है।"
+   ],
+   [
+    "OPUS download करने के बाद क्या जाँचूँ?",
+    "Opus प्रति में एक शांत और एक ऊँचा अंश सुनें; artefacts पहले दोनों चरमों में छिपते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "opus-to-m4a",
+    "OPUS to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "m4a-to-wav",
+    "M4A to WAV"
+   ],
+   [
+    "m4a-to-ogg",
+    "M4A to OGG"
+   ]
+  ]
+ },
+ "aac-to-opus": {
+  "intro": [
+   "AAC Apple device, YouTube और digital प्रसारण के पीछे का हानिकारक codec है, MP3 से अधिक कुशल; कच्ची .aac फ़ाइल बिना MP4 आवरण की धारा है, जो .m4a जोड़ता है। Opus वह खुला audio codec है जिसने उन bitrate पर स्पष्ट रहकर voice chat व web streaming जीती जहाँ पुराने codec लड़खड़ाते हैं। जब गंतव्य OPUS पर अड़े, तो आपके पास के AAC को बदलना सीधा रास्ता है।",
+   "कच्ची AAC धाराएँ प्रसारण, recorder और निकाले audio track से आती हैं, जबकि आधुनिक voice व web tool Opus पर मानकीकृत हैं। बदलना धारा को उस छोटे, खुले codec में फिर encode करता है जिसकी वे tool अपेक्षा करते हैं। यह सब स्थानीय रूप से आपके browser में होता है — recording कभी upload नहीं होती, जो साक्षात्कार व निजी voice note के लिए महत्वपूर्ण है। AAC को सबसे अच्छी प्रति रखें और OPUS को श्रवण प्रति मानें।"
+  ],
+  "uses": [
+   "कच्ची AAC recording Opus-आधारित voice या web tool के लिए बदलें।",
+   "प्रसारण AAC audio साझा करने के लिए Opus के रूप में सिकोड़ें।",
+   "निकाला AAC track खुले-format pipeline में ले जाएँ।",
+   "AAC व्याख्यान या साक्षात्कार की कुशल प्रतियाँ बनाएँ।"
+  ],
+  "watch": "यह हानिकारक-से-हानिकारक transcoding है, इसलिए गुणवत्ता केवल नीचे जाती है — source के योग्य कम-से-कम उदार bitrate चुनें, विशेषकर संगीत के लिए। कच्ची .aac में metadata भी कम होता है, इसलिए अपेक्षा रखें कि Opus फ़ाइल को शीर्षक व tag चलाने वाले को जोड़ने होंगे।",
+  "faqs": [
+   [
+    "क्या समान bitrate पर Opus AAC से बेहतर है?",
+    "सामान्यतः हाँ, विशेषकर वाणी और कम bitrate पर, इसीलिए voice tool ने इसे अपनाया। उच्च bitrate पर संगीत में दोनों ठीक सुनाई देते हैं; Opus बस वह बिंदु छोटे आकार में पाता है।"
+   ],
+   [
+    "क्या AAC को OPUS में बदलने से audio गुणवत्ता खोएगी?",
+    "वापसी रहित दूसरी हानिकारक पीढ़ी; यदि AAC source आपकी सबसे अच्छी प्रति है तो उसे रखें।"
+   ],
+   [
+    "OPUS फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — वाणी bitrate पर Opus प्रति घंटा कुछ megabyte होता है, संगीत कुछ अधिक। यह OPUS format का स्वयं होना है, आपके AAC के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "OPUS download करने के बाद क्या जाँचूँ?",
+    "Opus अवधि AAC से मिलाएँ — बेमेल का अर्थ है कच्ची धारा कटी या गलत पढ़ी गई।"
+   ]
+  ],
+  "tools": [
+   [
+    "opus-to-aac",
+    "OPUS to AAC"
+   ],
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "aac-to-wav",
+    "AAC to WAV"
+   ],
+   [
+    "aac-to-ogg",
+    "AAC to OGG"
+   ]
+  ]
+ },
+ "flac-to-opus": {
+  "intro": [
+   "FLAC audio को WAV आकार के लगभग आधे पर हानिरहित संग्रहित करता है — हर sample सुरक्षित, फ़ाइलें फिर भी बड़ी। वाणी व संगीत दोनों के लिए Opus प्रति kilobyte उन codec से अधिक स्पष्टता देता है जिनकी जगह इसने ली, और हर आधुनिक browser इसे चलाता है। FLAC को OPUS में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "FLAC अभिलेख सही master है और stream या साथ ले जाने के लिए गलत चीज़ — Opus में बदलना फ़ोन, web player और साझा करने के लिए छोटी, उच्च-गुणवत्ता श्रवण प्रतियाँ बनाता है, जबकि हानिरहित मूल सुरक्षित संग्रहित रहते हैं। आपका browser आपके अपने device पर काम करता है, इसलिए ध्वनि उसे कभी नहीं छोड़ती। FLAC मूल रखें; OPUS player, साझा करने व transcription के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "FLAC संगीत अभिलेख से फ़ोन-आकार Opus प्रतियाँ बनाएँ।",
+   "FLAC recording web streaming के लिए Opus के रूप में तैयार करें।",
+   "स्पष्टता छोड़े बिना साझा करने के लिए हानिरहित audio सिकोड़ें।",
+   "FLAC master संग्रहित करते हुए कुशल श्रवण प्रतियाँ बनाएँ।"
+  ],
+  "watch": "Opus हानिकारक है और यहाँ stereo तक सीमित है, इसलिए बहु-channel या बहुत उच्च sample-rate FLAC 48 kHz stereo श्रवण प्रति में सिमटता है — कानों के लिए उत्कृष्ट, master का विकल्प नहीं। बदलने के बाद FLAC कभी न मिटाएँ; बाद में Opus वापस FLAC में बदलना केवल फ़ाइल फुलाता है, एक भी sample बहाल किए बिना।",
+  "faqs": [
+   [
+    "संगीत के लिए कौन सा bitrate चुनूँ?",
+    "लगभग 128–160 kbps stereo Opus अधिकांश श्रोताओं व उपकरणों के लिए पारदर्शी है; वाणी कहीं कम पर स्पष्ट रहती है। अधिक मुख्यतः आलोचनात्मक श्रवण के लिए बीमा खरीदता है।"
+   ],
+   [
+    "क्या FLAC को OPUS में बदलने से audio गुणवत्ता खोएगी?",
+    "स्वभाव से हानिकारक — Opus श्रवण प्रति है, और FLAC ही एकमात्र अभिलेख master रहता है।"
+   ],
+   [
+    "OPUS फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, वाणी bitrate पर Opus प्रति घंटा कुछ megabyte होता है, संगीत कुछ अधिक। इसकी तुलना आरंभिक FLAC से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "OPUS download करने के बाद क्या जाँचूँ?",
+    "पूरी पुस्तकालय बदलने से पहले परिचित track का शांत आरंभ दोनों रूपों में मिलाएँ।"
+   ]
+  ],
+  "tools": [
+   [
+    "flac-to-mp3",
+    "FLAC to MP3"
+   ],
+   [
+    "flac-to-wav",
+    "FLAC to WAV"
+   ],
+   [
+    "flac-to-ogg",
+    "FLAC to OGG"
+   ],
+   [
+    "flac-to-aac",
+    "FLAC to AAC"
+   ]
+  ]
+ },
+ "webm-to-opus": {
+  "intro": [
+   "WebM खुला web video container है, आमतौर पर Opus audio के साथ VP9 video, समकक्ष MP4 से छोटा और हर आधुनिक browser में चलने वाला, पर लोगों को भेजने में असुविधाजनक। Opus, IETF द्वारा मानकीकृत व उपयोग-मुक्त, वह है जिसकी ओर browser, voice tool व streaming सेवा अब पहले बढ़ते हैं। WEBM को OPUS में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "WebM recording — screen capture, download किया clip, browser recording — अक्सर केवल अपनी ध्वनि के लिए महत्वपूर्ण होती है — वार्ता, साक्षात्कार, व्याख्यान। बदलना वह audio track Opus के रूप में निकालता है, छोटा और player व transcription tool के लिए तैयार। निष्कर्षण और encoding पूरी तरह आपके browser में चलते हैं, इसलिए recording कहीं upload नहीं होती — साक्षात्कार, voice note और किसी निजी चीज़ के लिए आश्वस्त करने वाला। WEBM मूल को सबसे अच्छी प्रति रखें; OPUS सुनने व साझा करने के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "WebM वार्ता या व्याख्यान का audio Opus के रूप में निकालें।",
+   "WebM screen recording को सुनने योग्य audio फ़ाइल बनाएँ।",
+   "WebM clip को साझा करने के लिए उसके soundtrack तक सिकोड़ें।",
+   "WebM audio transcription या podcast tool के लिए तैयार करें।"
+  ],
+  "watch": "तस्वीर पूरी तरह फेंकी जाती है — यह audio निष्कर्षण है, video conversion नहीं — और यदि WebM का audio पहले से कम-bitrate Opus था, तो फिर encode करना छोटी दूसरी हानि जोड़ता है। परिणाम का आरंभ व अंत जाँचें — browser recording में कभी-कभी मौन या कटा पहला शब्द होता है जिसे trimming ठीक करे।",
+  "faqs": [
+   [
+    "क्या video किसी रूप में बचता है?",
+    "नहीं। केवल audio track रखा जाता है, Ogg container में Opus के रूप में फिर encode होकर। यदि बाद में तस्वीर चाहिए हो सकती है तो WebM रखें।"
+   ],
+   [
+    "क्या WEBM को OPUS में बदलने से audio गुणवत्ता खोएगी?",
+    "Audio एक बार हानिकारक रूप से फिर encode होता है; video track और कोई दृश्य जानकारी स्वभाव से जाती है।"
+   ],
+   [
+    "OPUS फ़ाइल कितनी बड़ी होगी?",
+    "यह bitrate और अवधि का अनुसरण करती है — वाणी bitrate पर Opus प्रति घंटा कुछ megabyte होता है, संगीत कुछ अधिक वाणी समान setting पर संगीत से कहीं छोटी दबती है।"
+   ],
+   [
+    "OPUS download करने के बाद क्या जाँचूँ?",
+    "पहले और अंतिम दस second चलाएँ ताकि पुष्टि हो कि किसी सिरे पर कुछ कटा नहीं।"
+   ]
+  ],
+  "tools": [
+   [
+    "webm-to-png",
+    "WEBM to PNG"
+   ],
+   [
+    "webm-to-jpg",
+    "WEBM to JPG"
+   ],
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "webm-to-wav",
+    "WEBM to WAV"
+   ]
+  ]
+ },
+ "mov-to-opus": {
+  "intro": [
+   "MOV iPhone व Mac recording से Apple का QuickTime container है, MP4 के करीब पर अक्सर HEVC रखता जिसे अन्य अस्वीकार करें। Opus अधिकांश आधुनिक voice और संगीत streaming के पीछे का खुला codec है, उन bitrate पर भी समझ आने वाला जहाँ पुराने codec टूट जाते हैं और छोटे आकार में संगीत के लिए उत्कृष्ट; हर वर्तमान browser इसे decode करता है। वही बेमेल ठीक वह है जो MOV को OPUS में बदलना सुलझाता है।",
+   "iPhone और Mac recording MOV में आती हैं, पर अक्सर केवल ध्वनि महत्वपूर्ण होती है — गलती से फिल्माया voice note, साक्षात्कार, व्याख्यान। बदलना audio track Opus के रूप में निकालता है, वह छोटा खुला format जो voice व web tool पसंद करते हैं। यह सब स्थानीय रूप से आपके browser में होता है — recording कभी upload नहीं होती, जो साक्षात्कार व निजी voice note के लिए महत्वपूर्ण है। MOV को सबसे अच्छी प्रति रखें और OPUS को श्रवण प्रति मानें।"
+  ],
+  "uses": [
+   "iPhone MOV recording से audio Opus के रूप में निकालें।",
+   "MOV साक्षात्कार या व्याख्यान को छोटी audio फ़ाइल बनाएँ।",
+   "Mac screen recording को साझा करने के लिए उसके soundtrack तक सिकोड़ें।",
+   "MOV audio transcription या voice tool के लिए तैयार करें।"
+  ],
+  "watch": "Video फेंका जाता है और audio हानिकारक रूप से फिर encode होता है, इसलिए यह श्रवण या कार्य प्रति है, अभिलेख नहीं। यदि MOV सुरक्षित था या उसका audio codec वह है जो आपका browser decode नहीं कर सकता, तो conversion मौन देने के बजाय ईमानदारी से विफल होगा — किसी भी तरह मूल रखें।",
+  "faqs": [
+   [
+    "निकाले audio के लिए MP3 की जगह Opus क्यों?",
+    "Opus समान छोटे आकार में MP3 से स्पष्ट सुनाई देता है, विशेषकर वाणी के लिए, और हर आधुनिक browser व voice tool इसे चलाता है। MP3 केवल तब चुनें जब पुराना player माँगे।"
+   ],
+   [
+    "क्या MOV को OPUS में बदलने से audio गुणवत्ता खोएगी?",
+    "Soundtrack का एक हानिकारक पुनः-encode; तस्वीर, और चुने bitrate से ऊपर का विवरण, पीछे छूटता है।"
+   ],
+   [
+    "OPUS फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — वाणी bitrate पर Opus प्रति घंटा कुछ megabyte होता है, संगीत कुछ अधिक। यह OPUS format का स्वयं होना है, आपके MOV के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "OPUS download करने के बाद क्या जाँचूँ?",
+    "कटी वाणी के लिए आरंभिक second सुनें और पुष्टि करें कि अवधि MOV से मिलती है।"
+   ]
+  ],
+  "tools": [
+   [
+    "mov-to-png",
+    "MOV to PNG"
+   ],
+   [
+    "mov-to-jpg",
+    "MOV to JPG"
+   ],
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mov-to-wav",
+    "MOV to WAV"
+   ]
+  ]
+ },
+ "m4v-to-aac": {
+  "intro": [
+   "असुरक्षित M4V प्रभावी रूप से Apple पोशाक में MP4 है, जो tool को extension विदेशी मानने से नहीं रोकता। AAC Apple device व प्रसारण का कुशल हानिकारक codec है; कच्ची .aac के रूप में यह container रहित नंगी धारा है। M4V को AAC में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "iTunes-काल या camera का M4V अक्सर वह audio रखता है जो आप अलग चाहते हैं — concert, वार्ता, soundtrack — उस AAC रूप में जो Apple device और कई player सीधे स्वीकार करते हैं। बदलना वह track कच्ची AAC धारा के रूप में निकालता है। आपका browser आपके अपने device पर काम करता है, इसलिए ध्वनि उसे कभी नहीं छोड़ती। M4V मूल रखें; AAC player, साझा करने व transcription के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "M4V से soundtrack AAC audio फ़ाइल के रूप में निकालें।",
+   "M4V concert या वार्ता को सुनने योग्य AAC audio बनाएँ।",
+   "M4V audio उन device पर ले जाएँ जो AAC सीधे स्वीकार करते हैं।",
+   "M4V को साझा करने के लिए उसके audio track तक सिकोड़ें।"
+  ],
+  "watch": "तस्वीर फेंकी जाती है और audio फिर encode होता है, इसलिए गुणवत्ता एक पीढ़ी नीचे जाती है; संगीत के लिए उदार bitrate चुनें। कच्ची .aac में metadata भी न्यूनतम होता है — यदि tag और cover art चाहिए जो player अच्छे से दिखाएँ, तो M4A container आमतौर पर मित्रवत गंतव्य है।",
+  "faqs": [
+   [
+    "निकाले audio के लिए AAC या M4A?",
+    "Audio codec एक ही है; M4A उसे tag व artwork की जगह सहित MP4 container में लपेटता है, जबकि .aac कच्ची धारा है। AAC तब चुनें जब tool या device ठीक वही माँगे।"
+   ],
+   [
+    "क्या M4V को AAC में बदलने से audio गुणवत्ता खोएगी?",
+    "Soundtrack का एक हानिकारक पुनः-encode; video और समृद्ध metadata निष्कर्षण में नहीं बचते।"
+   ],
+   [
+    "AAC फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, AAC आकार bitrate गुणा अवधि है, बिना video track के भार के। इसकी तुलना आरंभिक M4V से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "AAC download करने के बाद क्या जाँचूँ?",
+    "पुष्टि करें कि AAC लक्ष्य player में आरंभ से अंत तक चले, क्योंकि कच्ची धाराएँ कमज़ोर player शीघ्र उजागर करती हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ]
+  ]
+ },
+ "m4v-to-ogg": {
+  "intro": [
+   "M4V Apple का MP4 रूप है, iTunes Store और कई camera व editor द्वारा उपयोग किया जाता है; असुरक्षित M4V प्रभावी रूप से MP4 ही है, पर केवल extension कुछ player और tool को अटका देता है। OGG खुला container है जो आमतौर पर Opus audio रखता है, patent से मुक्त, इसलिए game, Wikipedia और voice chat इसे उपयोग करते हैं — और कुछ उपभोक्ता hardware ने कभी समर्थन जोड़ा ही नहीं। जब गंतव्य OGG पर अड़े, तो आपके पास के M4V को बदलना सीधा रास्ता है।",
+   "खुले tool के लिए M4V से ध्वनि निकालना — game, web page, voice pipeline — OGG की ओर इशारा करता है, वह patent-मुक्त container जिस पर वे ecosystem मानकीकृत हुए। बदलना audio track निकालकर OGG के अंदर Opus के रूप में encode करता है। निष्कर्षण और encoding पूरी तरह आपके browser में चलते हैं, इसलिए recording कहीं upload नहीं होती — साक्षात्कार, voice note और किसी निजी चीज़ के लिए आश्वस्त करने वाला। M4V मूल को सबसे अच्छी प्रति रखें; OGG सुनने व साझा करने के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "Game या web project के लिए M4V audio OGG के रूप में निकालें।",
+   "M4V वार्ता या concert को खुले-format audio बनाएँ।",
+   "M4V को साझा करने के लिए OGG soundtrack तक सिकोड़ें।",
+   "M4V audio उन tool के लिए तैयार करें जो OGG Vorbis या Opus अपेक्षा करते हैं।"
+  ],
+  "watch": "Video फेंका जाता है और audio हानिकारक रूप से फिर encode होता है, इसलिए M4V को master रखें। कुछ पुराने hardware और car stereo ने OGG कभी नहीं सीखा; यदि गंतव्य software की जगह भौतिक player है, तो पूरा folder बदलने से पहले उसकी format सूची जाँचें।",
+  "faqs": [
+   [
+    "OGG के अंदर कौन सा codec है?",
+    "Opus, आधुनिक खुला codec, जो समान आकार में पुराने Vorbis से स्पष्ट सुनाई देता है और हर वर्तमान browser में चलता है। OGG स्वीकार करने वाले tool सामान्यतः उसके अंदर Opus भी स्वीकार करते हैं।"
+   ],
+   [
+    "क्या M4V को OGG में बदलने से audio गुणवत्ता खोएगी?",
+    "Soundtrack का एक हानिकारक पुनः-encode; तस्वीर और M4V metadata पीछे छूटते हैं।"
+   ],
+   [
+    "OGG फ़ाइल कितनी बड़ी होगी?",
+    "यह bitrate और अवधि का अनुसरण करती है — Opus रखती OGG bitrate गुणा अवधि है, उस video का अंश जिससे आई वाणी समान setting पर संगीत से कहीं छोटी दबती है।"
+   ],
+   [
+    "OGG download करने के बाद क्या जाँचूँ?",
+    "और फ़ाइलें उसी तरह बदलने से पहले OGG को असली गंतव्य tool में एक बार चलाएँ।"
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ]
+  ]
+ },
+ "m4v-to-opus": {
+  "intro": [
+   "M4V iTunes Store काल का Apple का MP4 रूप है, अब भी camera व editor द्वारा बनाया जाता और केवल extension पर कुछ player द्वारा अस्वीकार किया जाता। Opus, IETF द्वारा मानकीकृत व उपयोग-मुक्त, वह है जिसकी ओर browser, voice tool व streaming सेवा अब पहले बढ़ते हैं। M4V को OPUS में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "जब M4V की केवल ध्वनि महत्वपूर्ण हो — साक्षात्कार, व्याख्यान, video फ़ाइल में फँसी voice recording — तो साझा करने, streaming और transcription के लिए Opus सबसे छोटा स्पष्ट गंतव्य है। बदलना वह audio track निकालकर फिर encode करता है। यह सब स्थानीय रूप से आपके browser में होता है — recording कभी upload नहीं होती, जो साक्षात्कार व निजी voice note के लिए महत्वपूर्ण है। M4V को सबसे अच्छी प्रति रखें और OPUS को श्रवण प्रति मानें।"
+  ],
+  "uses": [
+   "साझा करने के लिए M4V audio छोटा, स्पष्ट Opus के रूप में निकालें।",
+   "M4V व्याख्यान या साक्षात्कार को voice फ़ाइल बनाएँ।",
+   "M4V ध्वनि transcription tool के लिए Opus के रूप में तैयार करें।",
+   "Web player के लिए M4V को उसके soundtrack तक सिकोड़ें।"
+  ],
+  "watch": "तस्वीर फेंकी, audio हानिकारक रूप से फिर encode — वाणी और श्रवण प्रतियों के लिए ठीक, अभिलेख नहीं। वाणी कम Opus bitrate पर समझ आती रहती है, पर संगीत उदार setting का हकदार है, और सुरक्षित M4V बिल्कुल नहीं बदला जा सकता — tool मौन देने के बजाय कहेगा।",
+  "faqs": [
+   [
+    "Opus फ़ाइल कितनी छोटी होगी?",
+    "मामूली bitrate पर वाणी प्रति घंटा कुछ megabyte होती है; संगीत को अधिक चाहिए। किसी भी तरह यह M4V का अंश है, क्योंकि video track गया।"
+   ],
+   [
+    "क्या M4V को OPUS में बदलने से audio गुणवत्ता खोएगी?",
+    "Audio का एक हानिकारक पुनः-encode; video और चुने bitrate से ऊपर का विवरण फेंका जाता है।"
+   ],
+   [
+    "OPUS फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — वाणी bitrate पर Opus प्रति घंटा कुछ megabyte होता है, संगीत कुछ अधिक। यह OPUS format का स्वयं होना है, आपके M4V के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "OPUS download करने के बाद क्या जाँचूँ?",
+    "कुछ मिटाने या संग्रहित करने से पहले पहले शब्द और कुल अवधि M4V से मिलाएँ।"
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ]
+  ]
+ },
+ "obj-to-ply": {
+  "intro": [
+   "Wavefront OBJ mesh format का सादा-text बुज़ुर्ग है — geometry खुले में, material साथी MTL फ़ाइल में, animation कहीं नहीं। PLY Stanford में scan किए 3D data के लिए बना था और point cloud व photogrammetry का आम format बना है, प्रति-vertex रंग और वे custom property रख सकता है जिन पर शोध tool निर्भर हैं। OBJ को PLY में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "शोध और scanning tool अक्सर वहाँ PLY चाहते हैं जहाँ modelling tool OBJ बनाते हैं; बदलना mesh geometry उस format में ले जाता है जो point-cloud व photogrammetry pipeline स्वाभाविक रूप से पढ़ती हैं। आपका browser आपके अपने device पर काम करता है, इसलिए geometry उसे कभी नहीं छोड़ती। OBJ मूल रखें; PLY प्राप्त करने वाले viewer, printer या pipeline के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "OBJ model को PLY-आधारित शोध या scanning tool में डालें।",
+   "Photogrammetry या point-cloud software के लिए mesh बदलें।",
+   "Geometry उस pipeline को दें जो PLY vertex व face अपेक्षा करती है।",
+   "Model की आकृति साधारण, निरीक्षण-योग्य PLY फ़ाइल में संग्रहित करें।"
+  ],
+  "watch": "यह केवल-geometry conversion है — यहाँ लिखी PLY x, y, z vertex और त्रिभुज face सहित ASCII है, इसलिए OBJ material, texture, UV coordinate और normal साथ नहीं जाते। यदि आपका OBJ दिखावट के लिए MTL फ़ाइल पर निर्भर था, तो PLY सादी दिखेगी — आकृति ईमानदार है, सतह सज्जा शामिल नहीं।",
+  "faqs": [
+   [
+    "PLY ASCII होगी या binary?",
+    "ASCII, जिसे हर PLY reader स्वीकार करता है और आप text editor में खोलकर देख सकते हैं। यह binary PLY से बड़ी है, पर अधिकतम संगत है।"
+   ],
+   [
+    "क्या OBJ को PLY में बदलने से model विवरण खोएगा?",
+    "Geometry बिल्कुल बचती है; material, texture, UV और normal छूटते हैं, और quad face त्रिभुज बनते हैं।"
+   ],
+   [
+    "PLY फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, ASCII PLY हर coordinate text के रूप में लिखती है, इसलिए यह binary mesh format से बड़ी है। इसकी तुलना आरंभिक OBJ से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "PLY download करने के बाद क्या जाँचूँ?",
+    "PLY गंतव्य tool में खोलें और पैमाना व दिशा पुष्टि करें, क्योंकि OBJ व PLY tool up-axis परंपरा पर असहमत होते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "obj-to-glb",
+    "OBJ to GLB"
+   ],
+   [
+    "obj-to-gltf",
+    "OBJ to GLTF"
+   ]
+  ]
+ },
+ "stl-to-gltf": {
+  "intro": [
+   "STL सतह को केवल त्रिभुजों से बताता है — न रंग, न texture, न इकाई — और यही सादगी 3D printing को चाहिए, इसलिए यह printer का मानक format बना है। glTF 3D दृश्य को JSON के रूप में बताता है — mesh, material, node व animation — और model के लिए web का मानक वितरण format बन गया है। वही बेमेल ठीक वह है जो STL को GLTF में बदलना सुलझाता है।",
+   "छपने योग्य STL model कभी-कभी छापने की जगह दिखाना होता है — web viewer, product page, AR preview में — और glTF वह format है जो वे viewer बोलते हैं। बदलना त्रिभुज mesh को glTF दृश्य के रूप में लपेटता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए model कहीं upload नहीं होता — अप्रकाशित design और client काम के लिए उपयोगी। STL मूल को master रखें; GLTF गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "STL model उस web या AR viewer में दिखाएँ जो glTF अपेक्षा करता है।",
+   "छपने योग्य भाग को product page preview के लिए glTF बनाएँ।",
+   "Model की आकृति web के मानक 3D format में साझा करें।",
+   "STL को glTF-आधारित दृश्य या pipeline में लाएँ।"
+  ],
+  "watch": "STL रंग, texture या इकाई नहीं रखता, इसलिए glTF सादा बिना-texture mesh है और उसका आकार वह है जो प्राप्त करने वाला viewer माने — millimetre में बना भाग पैमाना बदलने तक metre ऊँचा दिख सकता है। Normal त्रिभुजों से फिर गणना होते हैं, जिससे घुमावदार सतह मूल design की तुलना में पहलूदार दिख सकती है।",
+  "faqs": [
+   [
+    "Web viewer के लिए GLTF या GLB?",
+    "दोनों आधुनिक viewer में चलते हैं; GLB वही दृश्य एक binary फ़ाइल में बँधा है, आमतौर पर साझा करना आसान। glTF तब चुनें जब tool JSON रूप माँगे या आप निरीक्षण चाहें।"
+   ],
+   [
+    "क्या STL को GLTF में बदलने से model विवरण खोएगा?",
+    "त्रिभुज बिल्कुल बचते हैं; रंग, texture और इकाई STL में कभी थे ही नहीं, इसलिए glTF में कोई नहीं आता।"
+   ],
+   [
+    "GLTF फ़ाइल कितनी बड़ी होगी?",
+    "यह त्रिभुज संख्या का अनुसरण करती है — glTF vertex data JSON में encoded रखता है, binary GLB से बड़ा पर फिर भी संक्षिप्त यदि फ़ाइल सिकुड़नी ही हो तो mesh सरल करना ही असली उपाय है।"
+   ],
+   [
+    "GLTF download करने के बाद क्या जाँचूँ?",
+    "glTF लक्ष्य viewer में load करें और प्रकाशित करने से पहले model आकार ज्ञात आयाम से जाँचें।"
+   ]
+  ],
+  "tools": [
+   [
+    "gltf-to-stl",
+    "GLTF to STL"
+   ],
+   [
+    "stl-to-obj",
+    "STL to OBJ"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "stl-to-ply",
+    "STL to PLY"
+   ]
+  ]
+ },
+ "stl-to-ply": {
+  "intro": [
+   "STL त्रिभुज है और कुछ नहीं — वह सादा, इकाई-रहित mesh format जिस पर 3D printer व slicer मानकीकृत हुए। Point cloud व photogrammetry output इतनी बार PLY में आते हैं क्योंकि format ठीक उसी scan geometry के लिए बना था। STL को PLY में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "Scanning, शोध और mesh-processing tool अक्सर PLY में काम करते हैं, जबकि छपने योग्य model STL में आते हैं; बदलना त्रिभुज geometry PLY के vertex-व-face रूप में ले जाता है जिसे वे tool स्वाभाविक रूप से process करते हैं। यह सब स्थानीय रूप से आपके browser में होता है — model कभी upload नहीं होता, जो अप्रकाशित design व client geometry के लिए महत्वपूर्ण है। STL को master रखें और PLY को गंतव्य प्रति मानें।"
+  ],
+  "uses": [
+   "STL model को PLY-आधारित mesh-processing tool में डालें।",
+   "शोध या विश्लेषण software के लिए छपने योग्य भाग बदलें।",
+   "Geometry उस point-cloud pipeline को दें जो PLY अपेक्षा करती है।",
+   "Mesh आकृति निरीक्षण-योग्य ASCII PLY में संग्रहित करें।"
+  ],
+  "watch": "STL दोहराए vertex सहित त्रिभुज रखता है, इकाई, रंग या texture नहीं; यहाँ लिखी PLY ASCII x, y, z और face है, उतनी ही सादी। Binary STL से बड़ी text फ़ाइल अपेक्षित रखें, और प्राप्त करने वाले tool में पैमाना पुष्टि करें — कोई format दर्ज नहीं करता कि संख्याएँ millimetre हैं या metre।",
+  "faqs": [
+   [
+    "क्या PLY सटीक त्रिभुज रखती है?",
+    "हाँ। हर STL त्रिभुज उन्हीं coordinate सहित PLY face बनता है; conversion में कुछ सरल, चिकना या मरम्मत नहीं होता।"
+   ],
+   [
+    "क्या STL को PLY में बदलने से model विवरण खोएगा?",
+    "Geometry बिल्कुल सुरक्षित है; दिखावट data STL में अनुपस्थित था और अनुपस्थित रहता है।"
+   ],
+   [
+    "PLY फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — ASCII PLY हर coordinate text के रूप में लिखती है, इसलिए यह binary mesh format से बड़ी है। यह PLY format का स्वयं होना है, आपके STL के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "PLY download करने के बाद क्या जाँचूँ?",
+    "अपने tool में STL व PLY के बीच vertex व face संख्या, और एक ज्ञात आयाम, मिलाएँ।"
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "stl-to-obj",
+    "STL to OBJ"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "stl-to-gltf",
+    "STL to GLTF"
+   ]
+  ]
+ },
+ "glb-to-ply": {
+  "intro": [
+   "glTF का एक-फ़ाइल binary रूप GLB वह है जो Android AR, web viewer व game engine नाम से माँगते हैं। Mesh-processing व शोध pipeline में PLY साझा भाषा है, scan किए vertex व face custom property की जगह सहित रखता है। जब गंतव्य PLY पर अड़े, तो आपके पास के GLB को बदलना सीधा रास्ता है।",
+   "AR या web के लिए बना GLB model कभी-कभी उस शोध, scanning या mesh-processing pipeline में जाना होता है जो PLY में काम करती है; बदलना उसकी geometry PLY के सादे vertex-व-face रूप में निकालता है। आपका browser आपके अपने device पर काम करता है, इसलिए geometry उसे कभी नहीं छोड़ती। GLB मूल रखें; PLY प्राप्त करने वाले viewer, printer या pipeline के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "GLB model को PLY-आधारित शोध या विश्लेषण tool में डालें।",
+   "Mesh processing के लिए AR asset से geometry निकालें।",
+   "Point-cloud software के लिए web-3D model बदलें।",
+   "Model की आकृति निरीक्षण-योग्य ASCII PLY के रूप में संग्रहित करें।"
+  ],
+  "watch": "यह केवल geometry है — GLB material, texture, animation, node पदानुक्रम और vertex रंग यहाँ लिखी ASCII PLY में नहीं जाते, और अलग भाग transform लागू होकर एक mesh में मिलते हैं। दिखने वाली आकृति मुद्रा वाली, जुड़ी आकृति है — rig और सतह सज्जा पीछे रहती है।",
+  "faqs": [
+   [
+    "बहु-भाग GLB का क्या होता है?",
+    "सभी भाग प्रत्येक की स्थिति, घूर्णन व पैमाना लागू होकर एक PLY mesh में मिलते हैं, इसलिए जुड़ी आकृति सुरक्षित रहती है भले भाग संरचना न रहे।"
+   ],
+   [
+    "क्या GLB को PLY में बदलने से model विवरण खोएगा?",
+    "मुद्रा वाली geometry बचती है; material, texture, animation और पदानुक्रम स्वभाव से छूटते हैं।"
+   ],
+   [
+    "PLY फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, ASCII PLY हर coordinate text के रूप में लिखती है, इसलिए यह binary mesh format से बड़ी है। इसकी तुलना आरंभिक GLB से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "PLY download करने के बाद क्या जाँचूँ?",
+    "आगे process करने से पहले PLY खोलकर पुष्टि करें कि model पूरा और सही दिशा में है।"
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ],
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "glb-to-stl",
+    "GLB to STL"
+   ],
+   [
+    "glb-to-gltf",
+    "GLB to GLTF"
+   ]
+  ]
+ },
+ "gltf-to-obj": {
+  "intro": [
+   "glTF 3D दृश्य का JSON वर्णन है — mesh, material, node, animation — vertex data जुड़ा या साथ में; इसे अक्सर 3D का JPEG कहा जाता है, और GLB वही चीज़ binary में बँधी है। OBJ mesh को पठनीय text के रूप में लिखता है — vertex पंक्तियाँ, face पंक्तियाँ — इसीलिए पिछले तीन दशकों का हर 3D tool इसे खोल सकता है। GLTF को OBJ में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "OBJ 3D का सबसे निम्न सामान्य भाजक बना है — हर modelling, printing-तैयारी और पुराना tool इसे पढ़ता है — जबकि model बढ़ते क्रम में glTF में आते हैं। बदलना geometry सादे OBJ vertex व face में निकालता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए model कहीं upload नहीं होता — अप्रकाशित design और client काम के लिए उपयोगी। GLTF मूल को master रखें; OBJ गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "glTF model उस modelling software में लाएँ जो OBJ पसंद करता है।",
+   "संपादन या print तैयारी के लिए web-3D asset से geometry निकालें।",
+   "Model की आकृति सबसे व्यापक पठनीय mesh format में साझा करें।",
+   "glTF दृश्य पुरानी OBJ-आधारित pipeline में डालें।"
+  ],
+  "watch": "केवल geometry — glTF material, texture, animation और node पदानुक्रम नहीं जाते, भाग transform लागू होकर एक mesh में मिलते हैं, और यहाँ लिखी OBJ में UV या normal नहीं हैं, इसलिए texturing गंतव्य tool में फिर शुरू करनी होगी। यदि glTF बाहरी buffer या texture फ़ाइलों का संदर्भ देता है, तो एक-फ़ाइल GLB बदलें — साथियों रहित अकेली .gltf पूरी नहीं पढ़ी जा सकती।",
+  "faqs": [
+   [
+    "यदि मेरे glTF में बाहरी .bin या texture फ़ाइलें हों तो?",
+    "यह converter जुड़ा data पढ़ता है; अलग buffer फ़ाइलों की ओर इशारा करता glTF स्पष्टीकरण सहित अस्वीकार होगा। पहले उसे GLB में बाँधें, फिर वह बदलें।"
+   ],
+   [
+    "क्या GLTF को OBJ में बदलने से model विवरण खोएगा?",
+    "मुद्रा वाली, मिली geometry बिल्कुल बचती है; दिखावट, animation और संरचना पीछे छूटती है।"
+   ],
+   [
+    "OBJ फ़ाइल कितनी बड़ी होगी?",
+    "यह त्रिभुज संख्या का अनुसरण करती है — OBJ vertex व face पठनीय text पंक्तियों में लिखता है, इसलिए बड़े mesh बड़ी फ़ाइलें बनाते हैं यदि फ़ाइल सिकुड़नी ही हो तो mesh सरल करना ही असली उपाय है।"
+   ],
+   [
+    "OBJ download करने के बाद क्या जाँचूँ?",
+    "गंतव्य tool में OBJ का पैमाना व up-axis जाँचें — glTF Y-up है, कई OBJ tool Z-up मानते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-gltf",
+    "OBJ to GLTF"
+   ],
+   [
+    "gltf-to-stl",
+    "GLTF to STL"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ],
+   [
+    "gltf-to-ply",
+    "GLTF to PLY"
+   ]
+  ]
+ },
+ "gltf-to-stl": {
+  "intro": [
+   "glTF 3D दृश्य को JSON के रूप में बताता है — mesh, material, node व animation — और model के लिए web का मानक वितरण format बन गया है। छपाई के लिए model STL बनता है — त्रिभुजों का खोल, बिना रंग, texture या पैमाना जानकारी के। GLTF को STL में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "Screen के लिए बना glTF model कभी-कभी भौतिक वस्तु बनना होता है, और printer STL बोलते हैं। बदलना geometry सादे त्रिभुजों की binary STL के रूप में निकालता है, slicing software के लिए तैयार। यह सब स्थानीय रूप से आपके browser में होता है — model कभी upload नहीं होता, जो अप्रकाशित design व client geometry के लिए महत्वपूर्ण है। GLTF को master रखें और STL को गंतव्य प्रति मानें।"
+  ],
+  "uses": [
+   "glTF model को STL फ़ाइल के रूप में 3D printing के लिए तैयार करें।",
+   "Web-3D asset को छपने योग्य त्रिभुज mesh बनाएँ।",
+   "Model की आकृति उस print सेवा को भेजें जो STL स्वीकार करती है।",
+   "glTF geometry slicing या CNC तैयारी tool में डालें।"
+  ],
+  "watch": "STL में इकाई, रंग या texture नहीं है, और यह conversion केवल geometry है — material, animation और पदानुक्रम पीछे रहते हैं, भाग transform लागू होकर मिलते हैं। महत्वपूर्ण जाँच पैमाना है — glTF इकाई परंपरा से metre है, printer millimetre में सोचते हैं, इसलिए लघु या विशाल छापने से पहले slicer में model आकार जाँचें। Mesh मरम्मत भी नहीं होता; छेद और non-manifold किनारे जैसे हैं वैसे जाते हैं।",
+  "faqs": [
+   [
+    "क्या STL ऐसे ही छपने योग्य होगी?",
+    "इसमें model के त्रिभुज ईमानदारी से होंगे, पर छपने-योग्यता — watertight, manifold, उचित पैमाना — source model पर निर्भर है। सामान्य रूप से slicer में जाँचें व मरम्मत करें।"
+   ],
+   [
+    "क्या GLTF को STL में बदलने से model विवरण खोएगा?",
+    "त्रिभुज बिल्कुल बचते हैं; रंग, texture, animation और इकाई जानकारी STL में होती ही नहीं।"
+   ],
+   [
+    "STL फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — Binary STL प्रति त्रिभुज पचास byte खर्च करती है, अनुमानित और आमतौर पर संभालने योग्य। यह STL format का स्वयं होना है, आपके GLTF के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "STL download करने के बाद क्या जाँचूँ?",
+    "पुष्टि करें कि slicer में bounding-box आयाम आपके इच्छित भौतिक आकार से मिलें।"
+   ]
+  ],
+  "tools": [
+   [
+    "stl-to-gltf",
+    "STL to GLTF"
+   ],
+   [
+    "gltf-to-obj",
+    "GLTF to OBJ"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ],
+   [
+    "gltf-to-ply",
+    "GLTF to PLY"
+   ]
+  ]
+ },
+ "gltf-to-ply": {
+  "intro": [
+   "3D का JPEG कहा जाने वाला glTF browser व viewer में तेज़ load होने के लिए बना है, GLB उसका एक-फ़ाइल binary जुड़वाँ है। Point cloud व photogrammetry output इतनी बार PLY में आते हैं क्योंकि format ठीक उसी scan geometry के लिए बना था। वही बेमेल ठीक वह है जो GLTF को PLY में बदलना सुलझाता है।",
+   "शोध, scanning और mesh-विश्लेषण tool PLY में काम करते हैं, जबकि तैयार model glTF में घूमते हैं; बदलना geometry मापन, processing या संग्रह के लिए PLY के vertex-व-face रूप में निकालता है। आपका browser आपके अपने device पर काम करता है, इसलिए geometry उसे कभी नहीं छोड़ती। GLTF मूल रखें; PLY प्राप्त करने वाले viewer, printer या pipeline के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "glTF model को PLY-आधारित विश्लेषण या शोध tool में डालें।",
+   "Mesh processing के लिए web asset से geometry निकालें।",
+   "Point-cloud software के लिए glTF दृश्य बदलें।",
+   "Model की आकृति निरीक्षण-योग्य ASCII PLY के रूप में संग्रहित करें।"
+  ],
+  "watch": "फिर केवल geometry — material, texture, animation, vertex रंग और node पदानुक्रम ASCII PLY में नहीं जाते, और भाग transform लागू होकर मिलते हैं। बाहरी buffer फ़ाइलों का संदर्भ देता glTF अकेले नहीं पढ़ा जा सकता — उसकी GLB बाँध बदलें, जहाँ सब एक फ़ाइल में जाता है।",
+  "faqs": [
+   [
+    "PLY कितनी परिशुद्धता रखती है?",
+    "Vertex coordinate glTF data से पूरे decimal text के रूप में लिखे जाते हैं, इसलिए आकृति source की परिशुद्धता तक सुरक्षित रहती है; कुछ सरल या चिकना नहीं होता।"
+   ],
+   [
+    "क्या GLTF को PLY में बदलने से model विवरण खोएगा?",
+    "मुद्रा वाली, मिली geometry बचती है; दिखावट व animation data format स्वभाव से छूटता है।"
+   ],
+   [
+    "PLY फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, ASCII PLY हर coordinate text के रूप में लिखती है, इसलिए यह binary mesh format से बड़ी है। इसकी तुलना आरंभिक GLTF से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "PLY download करने के बाद क्या जाँचूँ?",
+    "कुछ मापने से पहले जाँचें कि PLY विश्लेषण tool में पूरी और अपेक्षित पैमाने पर खुले।"
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ],
+   [
+    "gltf-to-obj",
+    "GLTF to OBJ"
+   ],
+   [
+    "gltf-to-stl",
+    "GLTF to STL"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ]
+  ]
+ },
+ "ply-to-obj": {
+  "intro": [
+   "Point cloud व photogrammetry output इतनी बार PLY में आते हैं क्योंकि format ठीक उसी scan geometry के लिए बना था। OBJ mesh को पठनीय text के रूप में लिखता है — vertex पंक्तियाँ, face पंक्तियाँ — इसीलिए पिछले तीन दशकों का हर 3D tool इसे खोल सकता है। PLY को OBJ में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "Scan और शोध data PLY में रहता है, पर modelling व print-तैयारी tool OBJ से सबसे खुश होते हैं; बदलना mesh geometry उस सादा-text format में ले जाता है जिसे लगभग हर 3D application पढ़ता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए model कहीं upload नहीं होता — अप्रकाशित design और client काम के लिए उपयोगी। PLY मूल को master रखें; OBJ गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "PLY scan को modelling software में OBJ mesh के रूप में लाएँ।",
+   "संपादन या print तैयारी के लिए शोध geometry बदलें।",
+   "Scan किए model की आकृति सबसे पठनीय mesh format में साझा करें।",
+   "PLY data पुरानी OBJ-आधारित pipeline में डालें।"
+  ],
+  "watch": "यहाँ केवल ASCII PLY पढ़ी जाती है — binary PLY पहले ASCII के रूप में फिर export करनी होगी — और conversion केवल geometry है — प्रति-vertex रंग, custom property और normal जो PLY को शोध tool के लिए मूल्यवान बनाते थे, OBJ में नहीं जाते। Face रहित point cloud ऐसे vertex में बदलता है जिन्हें कुछ नहीं जोड़ता, जिसे कई tool धूल या कुछ नहीं दिखाते।",
+  "faqs": [
+   [
+    "यदि मेरी PLY binary हो तो?",
+    "बनाने वाले tool से उसे ASCII PLY के रूप में फिर export करें, फिर बदलें। Converter binary PLY को layout का अनुमान लगाने के बजाय स्पष्ट संदेश सहित अस्वीकार करता है।"
+   ],
+   [
+    "क्या PLY को OBJ में बदलने से model विवरण खोएगा?",
+    "Vertex व face बिल्कुल बचते हैं; रंग, normal और custom PLY property छूटती हैं।"
+   ],
+   [
+    "OBJ फ़ाइल कितनी बड़ी होगी?",
+    "यह त्रिभुज संख्या का अनुसरण करती है — OBJ vertex व face पठनीय text पंक्तियों में लिखता है, इसलिए बड़े mesh बड़ी फ़ाइलें बनाते हैं यदि फ़ाइल सिकुड़नी ही हो तो mesh सरल करना ही असली उपाय है।"
+   ],
+   [
+    "OBJ download करने के बाद क्या जाँचूँ?",
+    "पुष्टि करें कि OBJ गंतव्य tool में जुड़ी सतह दिखाए, बिखरे बिंदु नहीं।"
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-ply",
+    "OBJ to PLY"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ],
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ]
+  ]
+ },
+ "ply-to-stl": {
+  "intro": [
+   "Mesh-processing व शोध pipeline में PLY साझा भाषा है, scan किए vertex व face custom property की जगह सहित रखता है। छपाई के लिए model STL बनता है — त्रिभुजों का खोल, बिना रंग, texture या पैमाना जानकारी के। जब गंतव्य STL पर अड़े, तो आपके पास के PLY को बदलना सीधा रास्ता है।",
+   "PLY में scan किया या शोध mesh अक्सर भौतिक वस्तु बनना होता है, और printer STL स्वीकार करते हैं; बदलना geometry slicing software के लिए सादे त्रिभुजों की binary STL के रूप में लिखता है। यह सब स्थानीय रूप से आपके browser में होता है — model कभी upload नहीं होता, जो अप्रकाशित design व client geometry के लिए महत्वपूर्ण है। PLY को master रखें और STL को गंतव्य प्रति मानें।"
+  ],
+  "uses": [
+   "PLY scan को STL फ़ाइल के रूप में 3D printing के लिए तैयार करें।",
+   "शोध geometry को छपने योग्य त्रिभुज mesh बनाएँ।",
+   "Scan की आकृति उस print सेवा को भेजें जो STL स्वीकार करती है।",
+   "PLY data slicing या CNC तैयारी tool में डालें।"
+  ],
+  "watch": "केवल ASCII PLY पढ़ी जाती है, और STL केवल त्रिभुज रखती है — vertex रंग, normal और custom property छूटती हैं, और इकाई दर्ज नहीं होती, इसलिए slicer में भौतिक आकार जाँचें। Scan छेद और भटकी geometry भी लाते हैं; यह conversion mesh मरम्मत नहीं करता, इसलिए छापने से पहले देखें व ठीक करें।",
+  "faqs": [
+   [
+    "क्या point-cloud PLY बदलने के बाद छपती है?",
+    "नहीं। STL को त्रिभुज चाहिए; vertex वाली पर face रहित PLY खाली सतह देती है। Point cloud को छपने से पहले mesh बनाना — surface reconstruction — होगा।"
+   ],
+   [
+    "क्या PLY को STL में बदलने से model विवरण खोएगा?",
+    "त्रिभुज बिल्कुल बचते हैं; रंग, normal, property और इकाई STL output में होती ही नहीं।"
+   ],
+   [
+    "STL फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — Binary STL प्रति त्रिभुज पचास byte खर्च करती है, अनुमानित और आमतौर पर संभालने योग्य। यह STL format का स्वयं होना है, आपके PLY के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "STL download करने के बाद क्या जाँचूँ?",
+    "Filament या resin लगाने से पहले slicer में आयाम व watertightness जाँचें।"
+   ]
+  ],
+  "tools": [
+   [
+    "stl-to-ply",
+    "STL to PLY"
+   ],
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ],
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ]
+  ]
+ },
+ "ply-to-glb": {
+  "intro": [
+   "PLY Stanford में scan किए 3D data के लिए बना था और point cloud व photogrammetry का आम format बना है, प्रति-vertex रंग और वे custom property रख सकता है जिन पर शोध tool निर्भर हैं। GLB glTF का एक-फ़ाइल binary रूप है, वह format जिस पर AR और web-3D दुनिया मानकीकृत हुई — geometry, material और animation एक तेज़-लोड फ़ाइल में जिसे viewer सीधे लेते हैं। PLY को GLB में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "PLY में scan या शोध mesh कभी-कभी दिखाना होता है — AR viewer, web page, product preview में — और GLB वह एक-फ़ाइल format है जो वे viewer सीधे load करते हैं। बदलना geometry उस binary दृश्य में बाँधता है। आपका browser आपके अपने device पर काम करता है, इसलिए geometry उसे कभी नहीं छोड़ती। PLY मूल रखें; GLB प्राप्त करने वाले viewer, printer या pipeline के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "PLY scan उस AR या web viewer में दिखाएँ जो GLB अपेक्षा करता है।",
+   "शोध geometry को साझा-योग्य एक-फ़ाइल model बनाएँ।",
+   "Scan की वस्तु web page पर GLB preview के रूप में रखें।",
+   "PLY data glTF-आधारित दृश्य या pipeline में लाएँ।"
+  ],
+  "watch": "केवल ASCII PLY पढ़ी जाती है, और GLB केवल geometry है — PLY के vertex रंग, custom property और normal नहीं जाते, इसलिए model सादा बिना-texture mesh दिखता है जिसकी छाया viewer गणना करता है। पैमाना भी जाँचना होगा — PLY इकाई दर्ज नहीं करती, जबकि GLB viewer metre मानते हैं।",
+  "faqs": [
+   [
+    "GLB सादा धूसर क्यों दिखता है?",
+    "क्योंकि conversion material या vertex रंग बिना geometry ले जाता है, इसलिए viewer उसे अपने default material से छाया देते हैं। आकृति ईमानदार है; रंग चाहिए तो 3D tool में जोड़ना होगा।"
+   ],
+   [
+    "क्या PLY को GLB में बदलने से model विवरण खोएगा?",
+    "Geometry बिल्कुल बचती है; रंग, normal और custom property छूटती हैं, और इकाई मानी जाती है, दर्ज नहीं होती।"
+   ],
+   [
+    "GLB फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, GLB geometry binary बाँधता है, इसलिए त्रिभुज संख्या के हिसाब से संक्षिप्त रहता है। इसकी तुलना आरंभिक PLY से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "GLB download करने के बाद क्या जाँचूँ?",
+    "Link साझा करने से पहले GLB लक्ष्य viewer में load करके आकार व दिशा पुष्टि करें।"
+   ]
+  ],
+  "tools": [
+   [
+    "glb-to-ply",
+    "GLB to PLY"
+   ],
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ]
+  ]
+ },
+ "ply-to-gltf": {
+  "intro": [
+   "PLY 3D scanning का Stanford-जन्मा format है — vertex, face व वैकल्पिक प्रति-vertex data उस रूप में जो शोध tool बिना झंझट parse करते हैं। glTF 3D दृश्य को JSON के रूप में बताता है — mesh, material, node व animation — और model के लिए web का मानक वितरण format बन गया है। PLY को GLTF में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "PLY scan या शोध mesh को glTF बोलने वाले web व AR viewer में दिखाने के लिए, बदलना उसकी geometry glTF दृश्य के रूप में लपेटता है — उसी format का JSON रूप जिसे GLB binary बाँधता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए model कहीं upload नहीं होता — अप्रकाशित design और client काम के लिए उपयोगी। PLY मूल को master रखें; GLTF गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "PLY model उस web viewer में दिखाएँ जो glTF अपेक्षा करता है।",
+   "Scan geometry को product page के लिए glTF दृश्य बनाएँ।",
+   "शोध mesh web के मानक 3D format में साझा करें।",
+   "PLY data glTF-आधारित pipeline या editor में लाएँ।"
+  ],
+  "watch": "केवल ASCII PLY पढ़ी जाती है, और glTF केवल geometry रखता है — source के vertex रंग, material या normal नहीं — इसलिए सादा mesh अपेक्षित रखें जिसे viewer स्वयं छाया दे। glTF परंपरा से इकाई metre मानी जाती है जबकि PLY कोई दर्ज नहीं करती, इसलिए प्रकाशित करने से पहले viewer में पैमाना जाँच आवश्यक है।",
+  "faqs": [
+   [
+    "मेरी PLY से GLTF या GLB?",
+    "GLB वही दृश्य एक binary फ़ाइल में है और आमतौर पर साझा करना आसान है; glTF का JSON रूप उन tool के लिए ठीक है जो माँगें या जब आप दृश्य text देखना व संपादित करना चाहें।"
+   ],
+   [
+    "क्या PLY को GLTF में बदलने से model विवरण खोएगा?",
+    "Vertex व face बिल्कुल बचते हैं; दिखावट data व इकाई जानकारी नहीं जाती।"
+   ],
+   [
+    "GLTF फ़ाइल कितनी बड़ी होगी?",
+    "यह त्रिभुज संख्या का अनुसरण करती है — glTF vertex data JSON में encoded रखता है, binary GLB से बड़ा पर फिर भी संक्षिप्त यदि फ़ाइल सिकुड़नी ही हो तो mesh सरल करना ही असली उपाय है।"
+   ],
+   [
+    "GLTF download करने के बाद क्या जाँचूँ?",
+    "glTF गंतव्य viewer में खोलें और जाँचें कि model पूरा, सीधा और उचित आकार का हो।"
+   ]
+  ],
+  "tools": [
+   [
+    "gltf-to-ply",
+    "GLTF to PLY"
+   ],
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ]
+  ]
+ },
+ "gz-to-tgz": {
+  "intro": [
+   "Gzip एक फ़ाइल दबाता है और कुछ बाँधता नहीं, इसलिए यह लगभग हमेशा TAR archive को .tar.gz के रूप में लपेटे मिलता है; अकेली .gz एक दबा document, log या data फ़ाइल है। दूसरे नाम से tarball, TGZ source code व Linux software वितरण का मानक bundle है। वही बेमेल ठीक वह है जो GZ को TGZ में बदलना सुलझाता है।",
+   "कुछ tool और upload form .tgz package पर अड़ते हैं भले आपके पास एक .gz फ़ाइल हो; बदलना उस .gz को gzipped tar archive में बाँधता है, प्राप्त करने वाले system को माँगा container आकार देकर, जबकि अंदर की फ़ाइल अपरिवर्तित जाती है। यह सब स्थानीय रूप से आपके browser में होता है — सामग्री कभी upload नहीं होती, जो महत्वपूर्ण है जब bundle में निजी फ़ाइलें हों। GZ तब तक रखें जब तक TGZ सूचीबद्ध व जाँच न ली जाए।"
+  ],
+  "uses": [
+   "Tool के माँगे रूप के लिए .gz फ़ाइल को .tgz के रूप में बाँधें।",
+   "वह upload आवश्यकता पूरी करें जो TGZ स्वीकार करे पर सादी GZ नहीं।",
+   "Linux workflow के लिए दबाई फ़ाइल tarball में लपेटें।",
+   "सामग्री छुए बिना archive का बाहरी रूप मानकीकृत करें।"
+  ],
+  "watch": "स्पष्ट रहें कि यह क्या करता है — .gz फ़ाइल स्वयं नए tarball के अंदर एकमात्र प्रविष्टि बनती है, इसलिए .tgz निकालना आपकी मूल .gz लौटाता है, जिसे फिर अपना decompression चाहिए। यह सामग्री को ढीली फ़ाइलों की नई tar नहीं बनाता, और दोहरा compression आकार मुश्किल से बदलता है। यदि आपके पास वास्तव में .gz नाम वाली tarball है, तो उसे .tgz नाम देना ही पर्याप्त हो सकता था।",
+  "faqs": [
+   [
+    "TGZ के अंदर क्या मिलेगा?",
+    "आपकी मूल .gz फ़ाइल, byte-दर-byte, archive की एकमात्र प्रविष्टि के रूप में। Tarball खोलें, फिर .gz सामान्य रूप से decompress करें।"
+   ],
+   [
+    "क्या GZ को TGZ में बदलने से कुछ खोएगा?",
+    "सामग्री अतिरिक्त archive परत के अंदर बिल्कुल सुरक्षित है; आकार मुश्किल से बदलता है क्योंकि अंदर की फ़ाइल पहले से दबी थी।"
+   ],
+   [
+    "TGZ फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — सामग्री पहले से दबी थी, इसलिए आवरण लगभग कुछ नहीं जोड़ता। यह TGZ format का स्वयं होना है, आपके GZ के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "TGZ download करने के बाद क्या जाँचूँ?",
+    "TGZ सामग्री एक बार सूचीबद्ध करें और पुष्टि करें कि अंदर की .gz का नाम प्राप्त करने वाले tool की अपेक्षा जैसा है।"
+   ]
+  ],
+  "tools": [
+   [
+    "tgz-to-gz",
+    "TGZ to GZ"
+   ],
+   [
+    "gz-to-zip",
+    "GZ to ZIP"
+   ],
+   [
+    "gz-to-tar",
+    "GZ to TAR"
+   ],
+   [
+    "zip-to-tgz",
+    "ZIP to TGZ"
+   ]
+  ]
+ },
+ "tgz-to-tar": {
+  "intro": [
+   "दूसरे नाम से tarball, TGZ source code व Linux software वितरण का मानक bundle है। TAR कई फ़ाइलों और folder को एक धारा में बाँधता है, नाम, संरचना और Unix permission सुरक्षित रखकर, पर कुछ दबाता नहीं; यह हर .tar.gz का बाँधने वाला आधा हिस्सा है। TGZ को TAR में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "Gzipped tarball कभी-कभी सादी TAR बननी होती है — gzip समर्थन रहित tool के लिए, निरीक्षण या जोड़ने के लिए, या केवल TAR स्वीकार करने वाले system के लिए। बदलना gzip परत हटाकर archive बिल्कुल वैसी लौटाता है जैसी बँधी थी। आपका browser आपके अपने device पर फिर बाँधता है, इसलिए archive के अंदर कुछ उसे नहीं छोड़ता। TGZ मूल तब तक रखें जब तक TAR ठीक अपेक्षा अनुसार न खुले।"
+  ],
+  "uses": [
+   "Tool की आवश्यकता के लिए .tgz को सादी TAR में खोलें।",
+   "फिर दबाने से पहले archive देखें या उसमें जोड़ें।",
+   "Gzip रहित system को बिना-दबी archive दें।",
+   "सीधी processing के लिए tarball के अंदर की TAR निकालें।"
+  ],
+  "watch": "TAR .tgz से कहीं बड़ी होगी — यह compression हटना है, खराबी नहीं; text-भारी archive कई गुना फैलते हैं। और कुछ नहीं बदलता — archive के अंदर फ़ाइल नाम, folder संरचना और Unix permission बिल्कुल सुरक्षित रहते हैं, क्योंकि केवल बाहरी gzip परत उतरती है।",
+  "faqs": [
+   [
+    "क्या बाद में TAR में फ़ाइलें जोड़ सकता हूँ?",
+    "हाँ, खोलने का यह आम कारण है — TAR जोड़ना समर्थित करता है, जबकि gzipped archive पहले decompress करनी होती है — ठीक वही जो यह conversion करता है।"
+   ],
+   [
+    "क्या TGZ को TAR में बदलने से कुछ खोएगा?",
+    "हानिरहित खोलना — एक जैसी archive सामग्री, बड़ी फ़ाइल, compression परत हटी।"
+   ],
+   [
+    "TAR फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, gzip हटाना archive फैलाता है, text के लिए कभी-कभी कई गुना। इसकी तुलना आरंभिक TGZ से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "TAR download करने के बाद क्या जाँचूँ?",
+    "कुछ मिटाने से पहले TAR सामग्री सूचीबद्ध करके फ़ाइल संख्या मूल tarball से मिलाएँ।"
+   ]
+  ],
+  "tools": [
+   [
+    "tar-to-tgz",
+    "TAR to TGZ"
+   ],
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "tgz-to-gz",
+    "TGZ to GZ"
+   ],
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ]
+  ]
+ },
+ "tgz-to-gz": {
+  "intro": [
+   "TGZ वह TAR archive है जिसे फिर gzip किया गया हो — बाँधना और दबाना दो अलग tool से, जैसा Unix पसंद करता है — और यह source code व Linux software का मानक package है। Gzip एक फ़ाइल दबाता है और कुछ नहीं बाँधता, इसीलिए यह आमतौर पर TAR को .tar.gz के रूप में लपेटता है। जब गंतव्य GZ पर अड़े, तो आपके पास के TGZ को बदलना सीधा रास्ता है।",
+   "कुछ system और upload form सादी .gz स्वीकार करते हैं पर .tgz नहीं, भले दोनों निकट संबंधी हों; बदलना tarball को एक gzip फ़ाइल के रूप में लपेटता है, प्राप्त करने वाले पक्ष को माँगा extension व container देकर, जबकि अंदर की archive अपरिवर्तित जाती है। फिर बाँधना पूरी तरह आपके browser में चलता है, इसलिए archive की सामग्री कहीं upload नहीं होती — महत्वपूर्ण जब bundle में निजी फ़ाइलें हों। TGZ मूल तब तक रखें जब तक जाँच न लें कि GZ अपेक्षा अनुसार खुले।"
+  ],
+  "uses": [
+   "System की माँग के लिए .tgz को सादी .gz के रूप में बाँधें।",
+   "वह upload नियम पूरा करें जो GZ स्वीकार करे पर TGZ अस्वीकार करे।",
+   "परिवहन के लिए tarball एक gzip धारा में लपेटें।",
+   "सामग्री छुए बिना archive का बाहरी रूप मानकीकृत करें।"
+  ],
+  "watch": "परत समझें — परिणामी .gz decompress करना आपकी मूल .tgz लौटाता है, जिसे अब भी untar करना होगा; यह आवरण जोड़ता है, archive की अंदरूनी संरचना नहीं बदलता। आकार मुश्किल से बदलता है, क्योंकि tarball पहले से gzip-दबी थी। यदि प्राप्त करने वाला पक्ष केवल tarball का नाम बदलना चाहता था, तो ध्यान दें .tgz पहले से gzip data है; यह conversion तब के लिए है जब असली बाहरी .gz फ़ाइल आवश्यक हो।",
+  "faqs": [
+   [
+    "परिणामी GZ के अंदर क्या है?",
+    "आपकी मूल .tgz फ़ाइल, अपरिवर्तित, एकमात्र दबे payload के रूप में। Tarball पाने के लिए एक बार decompress करें, फिर सामान्य रूप से निकालें।"
+   ],
+   [
+    "क्या TGZ को GZ में बदलने से कुछ खोएगा?",
+    "सामग्री एक अतिरिक्त gzip परत के अंदर बिल्कुल सुरक्षित; पुनः-compression लाभ नहीं, क्योंकि payload पहले से दबा था।"
+   ],
+   [
+    "GZ फ़ाइल कितनी बड़ी होगी?",
+    "मूल के करीब — payload पहले से दबा था, इसलिए अतिरिक्त gzip परत लगभग कुछ नहीं जोड़ती Archive लपेटना आकार बदलता है, सार नहीं।"
+   ],
+   [
+    "GZ download करने के बाद क्या जाँचूँ?",
+    "एक प्रति एक बार decompress करके पुष्टि करें कि मिली .tgz अपेक्षित फ़ाइलें सूचीबद्ध करे, फिर आगे भेजें।"
+   ]
+  ],
+  "tools": [
+   [
+    "gz-to-tgz",
+    "GZ to TGZ"
+   ],
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "tgz-to-tar",
+    "TGZ to TAR"
+   ],
+   [
+    "zip-to-gz",
+    "ZIP to GZ"
+   ]
+  ]
+ }
+}

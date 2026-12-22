@@ -1104,7 +1104,8 @@ for _part in ('content/pair-content-part1.json', 'content/pair-content-part2.jso
               'content/pair-content-part7.json', 'content/pair-content-part8.json',
               'content/pair-content-part9.json', 'content/pair-content-part10.json',
               'content/pair-content-part11.json', 'content/pair-content-part12.json',
-              'content/pair-content-part13.json', 'content/pair-content-part14.json'):
+              'content/pair-content-part13.json', 'content/pair-content-part14.json',
+              'content/pair-content-part15.json', 'content/pair-content-part16.json'):
     if os.path.exists(_part):
         PAIR_CONTENT.update(json.load(open(_part)))
 # Hindi twins of the same top-50 pages (Yogesh, 21 Dec 2026: content in the
@@ -1118,7 +1119,8 @@ for _part in ('content/pair-content-hi-part1.json', 'content/pair-content-hi-par
               'content/pair-content-hi-part7.json', 'content/pair-content-hi-part8.json',
               'content/pair-content-hi-part9.json', 'content/pair-content-hi-part10.json',
               'content/pair-content-hi-part11.json', 'content/pair-content-hi-part12.json',
-              'content/pair-content-hi-part13.json', 'content/pair-content-hi-part14.json'):
+              'content/pair-content-hi-part13.json', 'content/pair-content-hi-part14.json',
+              'content/pair-content-hi-part15.json', 'content/pair-content-hi-part16.json'):
     if os.path.exists(_part):
         PAIR_CONTENT_HI.update(json.load(open(_part)))
 
@@ -1403,8 +1405,10 @@ for group_title, fam, members in SEO.GROUPS:
 # <a> links at all). Sorted by slug so the row is stable between builds.
 if PAIR_CONTENT_HI:
     hub.append('<h2 id="hindi" lang="hi">हिंदी में conversions</h2>')
-    hub.append('<p lang="hi">सबसे ज़्यादा इस्तेमाल होने वाले %d conversions अब हिंदी में भी — '
-               'पूरी जानकारी, सवाल-जवाब और वही मुफ़्त converter, कुछ upload नहीं होता।</p>'
+    _hi_intro = ('सारे %d conversions अब हिंदी में भी' if len(PAIR_CONTENT_HI) == len(SEO_PAIRS)
+                 else 'सबसे ज़्यादा इस्तेमाल होने वाले %d conversions अब हिंदी में भी')
+    hub.append(('<p lang="hi">' + _hi_intro + ' — '
+                'पूरी जानकारी, सवाल-जवाब और वही मुफ़्त converter, कुछ upload नहीं होता।</p>')
                % len(PAIR_CONTENT_HI))
     hub.append('<div class="hub-row"><b lang="hi">हिंदी pages</b><div class="rel">%s</div></div>' % ''.join(
         '<a href="/hi/%s/" hreflang="hi" lang="hi">%s to %s हिंदी में</a>' % (

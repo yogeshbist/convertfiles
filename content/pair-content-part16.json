@@ -1,0 +1,1178 @@
+{
+ "toml-to-sql": {
+  "intro": [
+   "TOML is the unambiguous config format of Cargo and Python packaging, readable by people and parsers alike. A SQL script is plain text holding the statements that recreate a table and fill it with rows; any database can run it, which makes it the most portable way to move tabular data into one. Converting TOML to SQL is how you move between those two worlds without installing anything.",
+   "A TOML file full of structured entries — package metadata, service definitions, a catalogue someone maintained as config — sometimes needs to become queryable data. Converting flattens its records into a CREATE TABLE and INSERT script for any database. All of it happens locally in your browser — the records are never uploaded, which matters when the file holds anything sensitive. Keep the TOML as the source of truth and treat the SQL as the handover."
+  ],
+  "uses": [
+   "Load TOML records into a database table with ready SQL.",
+   "Turn a TOML catalogue into INSERT statements for import.",
+   "Make config-held entries queryable in a proper table.",
+   "Generate a portable SQL script from structured TOML."
+  ],
+  "watch": "TOML tables and arrays-of-tables flatten into columns, nested sections becoming dotted names; a deeply nested config may produce a wide, awkward table that deserves a hand-designed schema instead. Types are inferred from values, dates become text or numbers as written, and the table name derives from the file name — inspect the script before running it.",
+  "faqs": [
+   [
+    "What shape of TOML converts best?",
+    "An array of tables — repeated [[items]] sections with the same keys — becomes clean rows. A single table becomes a one-row table with a column per key."
+   ],
+   [
+    "Will any data be lost converting TOML to SQL?",
+    "Values carry across with inferred types; TOML comments and section ordering do not, as SQL cannot represent them."
+   ],
+   [
+    "How large will the SQL file be?",
+    "Expect this: each row becomes readable INSERT text, so the script grows with row count and column count. That is the SQL format being itself, not a sign anything went wrong with your TOML."
+   ],
+   [
+    "What should I check after downloading the SQL?",
+    "Test the script on a scratch database and verify row count and a few values against the TOML."
+   ]
+  ],
+  "tools": [
+   [
+    "toml-to-pdf",
+    "TOML to PDF"
+   ],
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ],
+   [
+    "toml-to-csv",
+    "TOML to CSV"
+   ],
+   [
+    "toml-to-xml",
+    "TOML to XML"
+   ]
+  ]
+ },
+ "toml-to-pdf": {
+  "intro": [
+   "Designed to avoid YAML's indentation traps, TOML keeps configuration explicit: sections, keys, typed values. PDF fixes a document to the page — every character and image at a recorded position — so it looks identical on any screen or printer, which is why finished documents, forms and proofs travel as PDF. That mismatch is exactly what converting TOML to PDF resolves.",
+   "A configuration file sometimes has to be read by people who will never open a text editor — attached to a handover, printed for a review, archived as a record. Converting lays the TOML out as a clean, paginated PDF document. Your browser does the work on your own device, so the data never leaves it. Retain the TOML original; the PDF is shaped for the receiving system."
+  ],
+  "uses": [
+   "Attach a TOML configuration to a handover as a readable PDF.",
+   "Print settings for a review meeting without a text editor.",
+   "Archive a configuration snapshot as a fixed PDF record.",
+   "Share config with non-technical readers in document form."
+  ],
+  "watch": "The PDF is for reading, not for running: it presents the parsed configuration as formatted text, so comments in the original TOML — often where the reasoning lives — do not appear, and nobody can feed the PDF back into a program. Keep the .toml file itself as the working copy and treat the PDF as its portrait.",
+  "faqs": [
+   [
+    "Does the PDF keep the TOML structure readable?",
+    "Yes. The configuration is rendered as structured, indented text across pages, so sections, keys and values stay legible in print and on screen."
+   ],
+   [
+    "Will any data be lost converting TOML to PDF?",
+    "Keys and values survive as readable text; comments, exact formatting and machine-readability are what the PDF trades away."
+   ],
+   [
+    "How large will the PDF file be?",
+    "In practice, a text PDF compresses well, so even a long configuration stays a modest document. Compare it with what the destination accepts rather than with the TOML you started from."
+   ],
+   [
+    "What should I check after downloading the PDF?",
+    "Skim the PDF for any value that wrapped awkwardly across pages before sending it to readers."
+   ]
+  ],
+  "tools": [
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ],
+   [
+    "toml-to-csv",
+    "TOML to CSV"
+   ],
+   [
+    "toml-to-xml",
+    "TOML to XML"
+   ],
+   [
+    "toml-to-sql",
+    "TOML to SQL"
+   ]
+  ]
+ },
+ "m4a-to-opus": {
+  "intro": [
+   "M4A is AAC audio in an MP4 wrapper, the shape of Apple downloads and iPhone voice memos. Opus is the open codec behind most modern voice and music streaming, intelligible at bitrates where older codecs collapse and excellent for music at modest sizes; every current browser decodes it. Converting M4A to OPUS bridges the gap in one step, in your browser.",
+   "Voice memos and Apple Music-era files arrive as M4A, while voice-chat tools, web players and open pipelines prefer Opus for its quality at small sizes. Converting re-encodes the audio into the codec those tools speak natively. The extraction and encoding run entirely in your browser, so the recording is never uploaded anywhere — reassuring for interviews, voice notes and anything private. Keep the M4A original as your best copy; the OPUS is the one shaped for listening and sharing."
+  ],
+  "uses": [
+   "Shrink M4A voice memos for sharing or web playback as Opus.",
+   "Convert Apple-format audio for tools that expect Opus.",
+   "Make efficient listening copies from an M4A library.",
+   "Prepare audio for a web player that streams Opus natively."
+  ],
+  "watch": "Both formats are lossy, so this is a second generation of compression: detail the AAC encoding discarded is gone, and Opus now discards a little more. At a generous bitrate the difference is hard to hear, but do not chain conversions repeatedly, and keep the M4A as your better copy. Tags and cover art may not all survive the move.",
+  "faqs": [
+   [
+    "How much smaller is Opus than M4A?",
+    "At the same perceived quality, Opus is often noticeably smaller, especially for speech, where it stays clear at very low bitrates. The saving depends on the bitrate you choose."
+   ],
+   [
+    "Will converting M4A to OPUS lose audio quality?",
+    "A second lossy generation: fine at good bitrates, but the M4A remains the higher-quality copy to archive."
+   ],
+   [
+    "How large will the OPUS file be?",
+    "It follows the bitrate and duration: Opus at speech bitrates runs to a few megabytes per hour, music somewhat more Speech compresses far smaller than music at the same setting."
+   ],
+   [
+    "What should I check after downloading the OPUS?",
+    "Listen to a quiet passage and a loud one in the Opus copy; artefacts hide in both extremes first."
+   ]
+  ],
+  "tools": [
+   [
+    "opus-to-m4a",
+    "OPUS to M4A"
+   ],
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "m4a-to-wav",
+    "M4A to WAV"
+   ],
+   [
+    "m4a-to-ogg",
+    "M4A to OGG"
+   ]
+  ]
+ },
+ "aac-to-opus": {
+  "intro": [
+   "AAC is the lossy codec behind Apple devices, YouTube and digital broadcasting, more efficient than MP3; a raw .aac file is the bare stream, without the MP4 wrapper that .m4a adds. Opus is the open audio codec that won voice chat and web streaming by staying clear at bitrates that make older codecs warble. When the destination insists on OPUS, converting the AAC you already have is the direct route.",
+   "Raw AAC streams come from broadcasts, recorders and extracted audio tracks, while modern voice and web tools standardise on Opus. Converting re-encodes the stream into the smaller, open codec those tools expect. All of it happens locally in your browser — the recording is never uploaded, which matters for interviews and private voice notes. Keep the AAC as the best copy and treat the OPUS as the listening copy."
+  ],
+  "uses": [
+   "Convert a raw AAC recording for Opus-based voice or web tools.",
+   "Shrink broadcast AAC audio for sharing as Opus.",
+   "Move an extracted AAC track into an open-format pipeline.",
+   "Make efficient copies of AAC lectures or interviews."
+  ],
+  "watch": "This is lossy-to-lossy transcoding, so quality only ever steps down: choose a bitrate at least as generous as the source deserves, especially for music. A raw .aac also carries little metadata, so expect the Opus file to need its title and tags added by whatever plays it.",
+  "faqs": [
+   [
+    "Is Opus better than AAC at the same bitrate?",
+    "Generally yes, particularly for speech and at low bitrates, which is why voice tools adopted it. For music at high bitrates both sound fine; Opus simply reaches that point smaller."
+   ],
+   [
+    "Will converting AAC to OPUS lose audio quality?",
+    "A second lossy generation with no way back; keep the AAC source if it is your best copy."
+   ],
+   [
+    "How large will the OPUS file be?",
+    "Expect this: Opus at speech bitrates runs to a few megabytes per hour, music somewhat more. That is the OPUS format being itself, not a sign anything went wrong with your AAC."
+   ],
+   [
+    "What should I check after downloading the OPUS?",
+    "Check the Opus duration against the AAC — a mismatch means the raw stream was truncated or misread."
+   ]
+  ],
+  "tools": [
+   [
+    "opus-to-aac",
+    "OPUS to AAC"
+   ],
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "aac-to-wav",
+    "AAC to WAV"
+   ],
+   [
+    "aac-to-ogg",
+    "AAC to OGG"
+   ]
+  ]
+ },
+ "flac-to-opus": {
+  "intro": [
+   "FLAC archives audio losslessly at about half of WAV size — every sample preserved, files still large. For speech and music alike, Opus delivers more clarity per kilobyte than the codecs it replaced, and every modern browser plays it. Converting FLAC to OPUS repackages what you have into what the next tool, system or person expects.",
+   "A FLAC archive is the right master and the wrong thing to stream or carry: converting to Opus makes small, high-quality listening copies for phones, web players and sharing, while the lossless originals stay safely archived. Your browser does the work on your own device, so the sound never leaves it. Retain the FLAC original; the OPUS is shaped for players, sharing and transcription."
+  ],
+  "uses": [
+   "Make phone-sized Opus copies from a FLAC music archive.",
+   "Prepare FLAC recordings for web streaming as Opus.",
+   "Shrink lossless audio for sharing without giving up clarity.",
+   "Create efficient listening copies while archiving the FLAC masters."
+  ],
+  "watch": "Opus is lossy and capped at stereo here, so multichannel or very high sample-rate FLAC is folded down to a 48 kHz stereo listening copy — excellent for ears, not a replacement master. Never delete the FLAC after converting; converting Opus back to FLAC later only inflates the file without restoring a single sample.",
+  "faqs": [
+   [
+    "What bitrate should I choose for music?",
+    "Around 128–160 kbps stereo Opus is transparent for most listeners and equipment; speech stays clear far lower. Higher mainly buys insurance for critical listening."
+   ],
+   [
+    "Will converting FLAC to OPUS lose audio quality?",
+    "Lossy by design: the Opus is a listening copy, and the FLAC remains the only archival master."
+   ],
+   [
+    "How large will the OPUS file be?",
+    "In practice, Opus at speech bitrates runs to a few megabytes per hour, music somewhat more. Compare it with what the destination accepts rather than with the FLAC you started from."
+   ],
+   [
+    "What should I check after downloading the OPUS?",
+    "Compare a familiar track's quiet intro in both versions before converting a whole library."
+   ]
+  ],
+  "tools": [
+   [
+    "flac-to-mp3",
+    "FLAC to MP3"
+   ],
+   [
+    "flac-to-wav",
+    "FLAC to WAV"
+   ],
+   [
+    "flac-to-ogg",
+    "FLAC to OGG"
+   ],
+   [
+    "flac-to-aac",
+    "FLAC to AAC"
+   ]
+  ]
+ },
+ "webm-to-opus": {
+  "intro": [
+   "WebM is the open web video container, usually VP9 video with Opus audio, typically smaller than an equivalent MP4 and playable in every modern browser, but awkward to send to people. Opus, standardised by the IETF and free to use, is what browsers, voice tools and streaming services now reach for first. Converting WEBM to OPUS is how you move between those two worlds without installing anything.",
+   "A WebM recording — a screen capture, a downloaded clip, a browser recording — often matters only for its sound: a talk, an interview, a lecture. Converting extracts that audio track as Opus, small and ready for players and transcription tools. The extraction and encoding run entirely in your browser, so the recording is never uploaded anywhere — reassuring for interviews, voice notes and anything private. Keep the WEBM original as your best copy; the OPUS is the one shaped for listening and sharing."
+  ],
+  "uses": [
+   "Extract the audio from a WebM talk or lecture as Opus.",
+   "Turn a WebM screen recording into a listenable audio file.",
+   "Shrink a WebM clip to its soundtrack for sharing.",
+   "Prepare WebM audio for transcription or podcast tools."
+  ],
+  "watch": "The picture is discarded entirely — this is an audio extraction, not a video conversion — and if the WebM's audio was already low-bitrate Opus, re-encoding adds a small second loss. Check the start and end of the result: browser recordings sometimes carry silence or a clipped first word that trimming should fix.",
+  "faqs": [
+   [
+    "Does the video survive in any form?",
+    "No. Only the audio track is kept, re-encoded as Opus in an Ogg container. Keep the WebM if you might need the picture later."
+   ],
+   [
+    "Will converting WEBM to OPUS lose audio quality?",
+    "Audio is re-encoded lossily once; the video track and any visual information are gone by design."
+   ],
+   [
+    "How large will the OPUS file be?",
+    "It follows the bitrate and duration: Opus at speech bitrates runs to a few megabytes per hour, music somewhat more Speech compresses far smaller than music at the same setting."
+   ],
+   [
+    "What should I check after downloading the OPUS?",
+    "Play the first and last ten seconds to confirm nothing was clipped at either end."
+   ]
+  ],
+  "tools": [
+   [
+    "webm-to-png",
+    "WEBM to PNG"
+   ],
+   [
+    "webm-to-jpg",
+    "WEBM to JPG"
+   ],
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "webm-to-wav",
+    "WEBM to WAV"
+   ]
+  ]
+ },
+ "mov-to-opus": {
+  "intro": [
+   "MOV is Apple's QuickTime container from iPhones and Mac recordings, close to MP4 but often carrying HEVC others refuse. Opus is the open codec behind most modern voice and music streaming, intelligible at bitrates where older codecs collapse and excellent for music at modest sizes; every current browser decodes it. That mismatch is exactly what converting MOV to OPUS resolves.",
+   "iPhone and Mac recordings arrive as MOV, but often only the sound matters — a voice note filmed by accident, an interview, a lecture. Converting extracts the audio track as Opus, the small open format voice and web tools prefer. All of it happens locally in your browser — the recording is never uploaded, which matters for interviews and private voice notes. Keep the MOV as the best copy and treat the OPUS as the listening copy."
+  ],
+  "uses": [
+   "Extract audio from an iPhone MOV recording as Opus.",
+   "Turn a MOV interview or lecture into a small audio file.",
+   "Shrink a Mac screen recording to its soundtrack for sharing.",
+   "Prepare MOV audio for transcription or voice tools."
+  ],
+  "watch": "The video is discarded and the audio is re-encoded lossily, so this is a listening or working copy, not an archive. If the MOV was protected or its audio codec is one your browser cannot decode, conversion will fail honestly rather than produce silence — keep the original either way.",
+  "faqs": [
+   [
+    "Why Opus instead of MP3 for the extracted audio?",
+    "Opus sounds clearer than MP3 at the same small size, especially for speech, and every modern browser and voice tool plays it. Choose MP3 only when an older player demands it."
+   ],
+   [
+    "Will converting MOV to OPUS lose audio quality?",
+    "One lossy re-encode of the soundtrack; picture, and any detail above the chosen bitrate, are left behind."
+   ],
+   [
+    "How large will the OPUS file be?",
+    "Expect this: Opus at speech bitrates runs to a few megabytes per hour, music somewhat more. That is the OPUS format being itself, not a sign anything went wrong with your MOV."
+   ],
+   [
+    "What should I check after downloading the OPUS?",
+    "Listen to the opening seconds for clipped speech and confirm the duration matches the MOV."
+   ]
+  ],
+  "tools": [
+   [
+    "mov-to-png",
+    "MOV to PNG"
+   ],
+   [
+    "mov-to-jpg",
+    "MOV to JPG"
+   ],
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mov-to-wav",
+    "MOV to WAV"
+   ]
+  ]
+ },
+ "m4v-to-aac": {
+  "intro": [
+   "An unprotected M4V is effectively an MP4 in Apple clothing, which does not stop tools from treating the extension as foreign. AAC is the efficient lossy codec of Apple devices and broadcasting; as a raw .aac it is the bare stream without a container. Converting M4V to AAC bridges the gap in one step, in your browser.",
+   "An M4V from the iTunes era or a camera often holds audio you want on its own — a concert, a talk, a soundtrack — in the AAC form Apple devices and many players accept directly. Converting extracts that track as a raw AAC stream. Your browser does the work on your own device, so the sound never leaves it. Retain the M4V original; the AAC is shaped for players, sharing and transcription."
+  ],
+  "uses": [
+   "Extract the soundtrack from an M4V as an AAC audio file.",
+   "Turn an M4V concert or talk into listenable AAC audio.",
+   "Move M4V audio onto devices that accept AAC directly.",
+   "Shrink an M4V to its audio track for sharing."
+  ],
+  "watch": "The picture is discarded and the audio re-encoded, so quality steps down a generation; choose a generous bitrate for music. A raw .aac also carries minimal metadata — if you want tags and cover art that players display nicely, the M4A container is usually the friendlier destination.",
+  "faqs": [
+   [
+    "AAC or M4A for the extracted audio?",
+    "The audio codec is the same; M4A wraps it in an MP4 container with room for tags and artwork, while .aac is the bare stream. Pick AAC when a tool or device asks for exactly that."
+   ],
+   [
+    "Will converting M4V to AAC lose audio quality?",
+    "One lossy re-encode of the soundtrack; video and rich metadata do not survive the extraction."
+   ],
+   [
+    "How large will the AAC file be?",
+    "In practice, AAC size is bitrate times duration, with no video track adding weight. Compare it with what the destination accepts rather than with the M4V you started from."
+   ],
+   [
+    "What should I check after downloading the AAC?",
+    "Confirm the AAC plays start to finish in the target player, as raw streams expose weak players quickly."
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ]
+  ]
+ },
+ "m4v-to-ogg": {
+  "intro": [
+   "M4V is Apple's variant of MP4, used by the iTunes Store and by many cameras and editors; an unprotected M4V is effectively an MP4, but the extension alone makes some players and tools balk. OGG is an open container usually carrying Opus audio, free of patents, which is why games, Wikipedia and voice chat use it — and why some consumer hardware never added support. When the destination insists on OGG, converting the M4V you already have is the direct route.",
+   "Extracting the sound from an M4V for open tools — a game, a web page, a voice pipeline — points at OGG, the patent-free container those ecosystems standardised on. Converting pulls the audio track out and encodes it as Opus inside OGG. The extraction and encoding run entirely in your browser, so the recording is never uploaded anywhere — reassuring for interviews, voice notes and anything private. Keep the M4V original as your best copy; the OGG is the one shaped for listening and sharing."
+  ],
+  "uses": [
+   "Extract M4V audio as OGG for a game or web project.",
+   "Turn an M4V talk or concert into open-format audio.",
+   "Shrink an M4V to an OGG soundtrack for sharing.",
+   "Prepare M4V audio for tools that expect OGG Vorbis or Opus."
+  ],
+  "watch": "The video is discarded and the audio re-encoded lossily, so keep the M4V as your master. Some older hardware and car stereos never learned OGG; if the destination is a physical player rather than software, check its format list before converting a whole folder.",
+  "faqs": [
+   [
+    "What codec is inside the OGG?",
+    "Opus, the modern open codec, which sounds clearer than the older Vorbis at the same size and plays in every current browser. Tools that accept OGG generally accept Opus inside it."
+   ],
+   [
+    "Will converting M4V to OGG lose audio quality?",
+    "One lossy re-encode of the soundtrack; the picture and M4V metadata are left behind."
+   ],
+   [
+    "How large will the OGG file be?",
+    "It follows the bitrate and duration: OGG carrying Opus is bitrate times duration, a fraction of the video it came from Speech compresses far smaller than music at the same setting."
+   ],
+   [
+    "What should I check after downloading the OGG?",
+    "Play the OGG in the actual destination tool once before converting more files the same way."
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ]
+  ]
+ },
+ "m4v-to-opus": {
+  "intro": [
+   "M4V is Apple's MP4 variant from the iTunes Store era, still produced by cameras and editors and still refused by some players on extension alone. Opus, standardised by the IETF and free to use, is what browsers, voice tools and streaming services now reach for first. Converting M4V to OPUS repackages what you have into what the next tool, system or person expects.",
+   "When only the sound of an M4V matters — an interview, a lecture, a voice recording trapped in a video file — Opus is the smallest clear destination for sharing, streaming and transcription. Converting extracts and re-encodes that audio track. All of it happens locally in your browser — the recording is never uploaded, which matters for interviews and private voice notes. Keep the M4V as the best copy and treat the OPUS as the listening copy."
+  ],
+  "uses": [
+   "Extract M4V audio as small, clear Opus for sharing.",
+   "Turn an M4V lecture or interview into a voice file.",
+   "Prepare M4V sound for transcription tools as Opus.",
+   "Shrink an M4V to its soundtrack for a web player."
+  ],
+  "watch": "Picture discarded, audio re-encoded lossily: fine for speech and listening copies, not an archive. Speech stays intelligible at low Opus bitrates, but music deserves a generous setting, and a protected M4V cannot be converted at all — the tool will say so rather than emit silence.",
+  "faqs": [
+   [
+    "How small will the Opus file be?",
+    "Speech at modest bitrates runs to a few megabytes per hour; music needs more. Either way it is a fraction of the M4V, because the video track is gone."
+   ],
+   [
+    "Will converting M4V to OPUS lose audio quality?",
+    "One lossy re-encode of the audio; video and any detail above the chosen bitrate are discarded."
+   ],
+   [
+    "How large will the OPUS file be?",
+    "Expect this: Opus at speech bitrates runs to a few megabytes per hour, music somewhat more. That is the OPUS format being itself, not a sign anything went wrong with your M4V."
+   ],
+   [
+    "What should I check after downloading the OPUS?",
+    "Check the first words and total duration against the M4V before deleting or archiving anything."
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ]
+  ]
+ },
+ "obj-to-ply": {
+  "intro": [
+   "Wavefront OBJ is the plain-text elder of mesh formats: geometry in the open, materials in a sidecar MTL file, animation nowhere. PLY was designed at Stanford for scanned 3D data and remains the common format for point clouds and photogrammetry, able to carry per-vertex colour and custom properties research tools rely on. Converting OBJ to PLY is how you move between those two worlds without installing anything.",
+   "Research and scanning tools often want PLY where modelling tools produce OBJ; converting carries the mesh geometry into the format point-cloud and photogrammetry pipelines read natively. Your browser does the work on your own device, so the geometry never leaves it. Retain the OBJ original; the PLY is shaped for the viewer, printer or pipeline receiving it."
+  ],
+  "uses": [
+   "Feed an OBJ model into a PLY-based research or scanning tool.",
+   "Convert a mesh for photogrammetry or point-cloud software.",
+   "Hand geometry to a pipeline that expects PLY vertices and faces.",
+   "Archive a model's shape in a simple, inspectable PLY file."
+  ],
+  "watch": "This is a geometry-only conversion: the PLY written here is ASCII with x, y, z vertices and triangle faces, so OBJ materials, textures, UV coordinates and normals do not travel. If your OBJ relied on its MTL file for appearance, the PLY will look plain — the shape is faithful, the surface dressing is not included.",
+  "faqs": [
+   [
+    "Will the PLY be ASCII or binary?",
+    "ASCII, which every PLY reader accepts and you can open in a text editor to inspect. It is larger than binary PLY, but maximally compatible."
+   ],
+   [
+    "Will converting OBJ to PLY lose model detail?",
+    "Geometry survives exactly; materials, textures, UVs and normals are dropped, and quad faces are triangulated."
+   ],
+   [
+    "How large will the PLY file be?",
+    "In practice, ASCII PLY writes every coordinate as text, so it is larger than binary mesh formats. Compare it with what the destination accepts rather than with the OBJ you started from."
+   ],
+   [
+    "What should I check after downloading the PLY?",
+    "Open the PLY in the destination tool and confirm scale and orientation, since OBJ and PLY tools disagree about up-axis conventions."
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "obj-to-glb",
+    "OBJ to GLB"
+   ],
+   [
+    "obj-to-gltf",
+    "OBJ to GLTF"
+   ]
+  ]
+ },
+ "stl-to-gltf": {
+  "intro": [
+   "STL describes a surface as nothing but triangles — no colour, no texture, no units — and that bluntness is exactly what 3D printing needs, so it remains the printer's standard format. glTF describes a 3D scene as JSON — meshes, materials, nodes and animation — and has become the web's standard delivery format for models. That mismatch is exactly what converting STL to GLTF resolves.",
+   "A printable STL model sometimes needs to be shown rather than printed — in a web viewer, a product page, an AR preview — and glTF is the format those viewers speak. Converting wraps the triangle mesh as a glTF scene. The conversion runs entirely in your browser, so the model is never uploaded anywhere — useful for unreleased designs and client work. Keep the STL original as your master; the GLTF is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Show an STL model in a web or AR viewer that expects glTF.",
+   "Turn a printable part into a glTF for a product page preview.",
+   "Share a model's shape in the web's standard 3D format.",
+   "Bring an STL into a glTF-based scene or pipeline."
+  ],
+  "watch": "STL carries no colour, texture or units, so the glTF is a plain untextured mesh and its size is whatever the receiving viewer assumes — a part modelled in millimetres may appear metres tall until scaled. Normals are recomputed from the triangles, which can make curved surfaces look faceted compared with the original design.",
+  "faqs": [
+   [
+    "GLTF or GLB for a web viewer?",
+    "Both work in modern viewers; GLB is the same scene packed into one binary file, usually easier to share. Choose glTF when a tool asks for the JSON form or you want to inspect it."
+   ],
+   [
+    "Will converting STL to GLTF lose model detail?",
+    "Triangles survive exactly; colour, texture and units were never in the STL, so none appear in the glTF."
+   ],
+   [
+    "How large will the GLTF file be?",
+    "It follows the triangle count: glTF stores vertex data encoded in JSON, larger than binary GLB but still compact Simplifying the mesh is the only real lever if the file must shrink."
+   ],
+   [
+    "What should I check after downloading the GLTF?",
+    "Load the glTF in the target viewer and check the model's size against a known dimension before publishing."
+   ]
+  ],
+  "tools": [
+   [
+    "gltf-to-stl",
+    "GLTF to STL"
+   ],
+   [
+    "stl-to-obj",
+    "STL to OBJ"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "stl-to-ply",
+    "STL to PLY"
+   ]
+  ]
+ },
+ "stl-to-ply": {
+  "intro": [
+   "STL is triangles and nothing else — the blunt, unit-free mesh format 3D printers and slicers have standardised on. Point clouds and photogrammetry output so often arrive as PLY because the format was designed for exactly that scanned geometry. Converting STL to PLY bridges the gap in one step, in your browser.",
+   "Scanning, research and mesh-processing tools frequently work in PLY, while printable models arrive as STL; converting moves the triangle geometry into PLY's vertex-and-face form those tools process natively. All of it happens locally in your browser — the model is never uploaded, which matters for unreleased designs and client geometry. Keep the STL as the master and treat the PLY as the destination copy."
+  ],
+  "uses": [
+   "Feed an STL model into a PLY-based mesh-processing tool.",
+   "Convert a printable part for research or analysis software.",
+   "Hand geometry to a point-cloud pipeline that expects PLY.",
+   "Archive a mesh shape in an inspectable ASCII PLY."
+  ],
+  "watch": "STL stores triangles with duplicated vertices and no units, colour or texture; the PLY written here is ASCII x, y, z plus faces, equally plain. Expect a larger text file than the binary STL, and confirm scale in the receiving tool — neither format records whether the numbers are millimetres or metres.",
+  "faqs": [
+   [
+    "Does the PLY keep the exact triangles?",
+    "Yes. Every STL triangle becomes a PLY face with the same coordinates; nothing is simplified, smoothed or repaired in the conversion."
+   ],
+   [
+    "Will converting STL to PLY lose model detail?",
+    "Geometry is preserved exactly; appearance data was absent from the STL and remains absent."
+   ],
+   [
+    "How large will the PLY file be?",
+    "Expect this: ASCII PLY writes every coordinate as text, so it is larger than binary mesh formats. That is the PLY format being itself, not a sign anything went wrong with your STL."
+   ],
+   [
+    "What should I check after downloading the PLY?",
+    "Compare vertex and face counts, and one known dimension, between the STL and the PLY in your tool."
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "stl-to-obj",
+    "STL to OBJ"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ],
+   [
+    "stl-to-gltf",
+    "STL to GLTF"
+   ]
+  ]
+ },
+ "glb-to-ply": {
+  "intro": [
+   "The single-file binary form of glTF, GLB is what Android AR, web viewers and game engines ask for by name. In mesh-processing and research pipelines PLY is a lingua franca, carrying scanned vertices and faces with room for custom properties. When the destination insists on PLY, converting the GLB you already have is the direct route.",
+   "A GLB model built for AR or the web sometimes needs to enter a research, scanning or mesh-processing pipeline that works in PLY; converting extracts its geometry into PLY's plain vertex-and-face form. Your browser does the work on your own device, so the geometry never leaves it. Retain the GLB original; the PLY is shaped for the viewer, printer or pipeline receiving it."
+  ],
+  "uses": [
+   "Feed a GLB model into a PLY-based research or analysis tool.",
+   "Extract geometry from an AR asset for mesh processing.",
+   "Convert a web-3D model for point-cloud software.",
+   "Archive a model's shape as an inspectable ASCII PLY."
+  ],
+  "watch": "This is geometry only: GLB materials, textures, animation, node hierarchy and vertex colours do not travel into the ASCII PLY written here, and separate parts are merged into one mesh with their transforms applied. The shape you see is the posed, assembled shape — the rig and the surface dressing stay behind.",
+  "faqs": [
+   [
+    "What happens to a multi-part GLB?",
+    "All parts are merged into a single PLY mesh with each part's position, rotation and scale applied, so the assembled shape is preserved even though the part structure is not."
+   ],
+   [
+    "Will converting GLB to PLY lose model detail?",
+    "Posed geometry survives; materials, textures, animation and hierarchy are dropped by design."
+   ],
+   [
+    "How large will the PLY file be?",
+    "In practice, ASCII PLY writes every coordinate as text, so it is larger than binary mesh formats. Compare it with what the destination accepts rather than with the GLB you started from."
+   ],
+   [
+    "What should I check after downloading the PLY?",
+    "Open the PLY and confirm the model is whole and correctly oriented before processing it further."
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ],
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "glb-to-stl",
+    "GLB to STL"
+   ],
+   [
+    "glb-to-gltf",
+    "GLB to GLTF"
+   ]
+  ]
+ },
+ "gltf-to-obj": {
+  "intro": [
+   "glTF is a JSON description of a 3D scene — meshes, materials, nodes, animations — with vertex data embedded or alongside; it is often called the JPEG of 3D, and GLB is the same thing packed binary. OBJ writes a mesh as readable text — vertex lines, face lines — which is why every 3D tool of the last three decades can open one. Converting GLTF to OBJ repackages what you have into what the next tool, system or person expects.",
+   "OBJ remains the lowest common denominator of 3D — every modelling, printing-prep and legacy tool reads it — while models increasingly arrive as glTF. Converting extracts the geometry into plain OBJ vertices and faces. The conversion runs entirely in your browser, so the model is never uploaded anywhere — useful for unreleased designs and client work. Keep the GLTF original as your master; the OBJ is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Bring a glTF model into modelling software that prefers OBJ.",
+   "Extract geometry from a web-3D asset for editing or print prep.",
+   "Share a model's shape in the most widely readable mesh format.",
+   "Feed a glTF scene into a legacy OBJ-based pipeline."
+  ],
+  "watch": "Geometry only: glTF materials, textures, animation and node hierarchy do not travel, parts merge into one mesh with transforms applied, and the OBJ written here has no UVs or normals, so texturing must start again in the destination tool. If the glTF references external buffer or texture files, convert the single-file GLB instead — a lone .gltf without its companions cannot be read fully.",
+  "faqs": [
+   [
+    "What if my glTF has external .bin or texture files?",
+    "This converter reads embedded data; a glTF pointing at separate buffer files will be refused with an explanation. Pack it as GLB first, then convert that."
+   ],
+   [
+    "Will converting GLTF to OBJ lose model detail?",
+    "Posed, merged geometry survives exactly; appearance, animation and structure are left behind."
+   ],
+   [
+    "How large will the OBJ file be?",
+    "It follows the triangle count: OBJ writes vertices and faces as readable text lines, so big meshes make big files Simplifying the mesh is the only real lever if the file must shrink."
+   ],
+   [
+    "What should I check after downloading the OBJ?",
+    "Check the OBJ's scale and up-axis in the destination tool — glTF is Y-up, many OBJ tools assume Z-up."
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-gltf",
+    "OBJ to GLTF"
+   ],
+   [
+    "gltf-to-stl",
+    "GLTF to STL"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ],
+   [
+    "gltf-to-ply",
+    "GLTF to PLY"
+   ]
+  ]
+ },
+ "gltf-to-stl": {
+  "intro": [
+   "glTF describes a 3D scene as JSON — meshes, materials, nodes and animation — and has become the web's standard delivery format for models. For printing, a model becomes STL: a shell of triangles with no colour, texture or scale information attached. Converting GLTF to STL is how you move between those two worlds without installing anything.",
+   "A glTF model designed for screens sometimes needs to become a physical object, and printers speak STL. Converting extracts the geometry as a binary STL of plain triangles, ready for slicing software. All of it happens locally in your browser — the model is never uploaded, which matters for unreleased designs and client geometry. Keep the GLTF as the master and treat the STL as the destination copy."
+  ],
+  "uses": [
+   "Prepare a glTF model for 3D printing as an STL file.",
+   "Turn a web-3D asset into a printable triangle mesh.",
+   "Send a model's shape to a print service that accepts STL.",
+   "Feed glTF geometry into slicing or CNC preparation tools."
+  ],
+  "watch": "STL has no units, colour or texture, and this conversion is geometry only — materials, animation and hierarchy stay behind, parts merge with transforms applied. The critical check is scale: glTF units are metres by convention, printers think in millimetres, so verify the model's size in your slicer before printing a miniature or a monster. The mesh is also not repaired; holes and non-manifold edges pass through as they are.",
+  "faqs": [
+   [
+    "Will the STL be printable as-is?",
+    "It will contain the model's triangles faithfully, but printability — watertight, manifold, sensibly scaled — depends on the source model. Check and repair in your slicer as usual."
+   ],
+   [
+    "Will converting GLTF to STL lose model detail?",
+    "Triangles survive exactly; colour, texture, animation and unit information do not exist in STL."
+   ],
+   [
+    "How large will the STL file be?",
+    "Expect this: binary STL spends fifty bytes per triangle, predictable and usually manageable. That is the STL format being itself, not a sign anything went wrong with your GLTF."
+   ],
+   [
+    "What should I check after downloading the STL?",
+    "Confirm the bounding-box dimensions in the slicer match the physical size you intend to print."
+   ]
+  ],
+  "tools": [
+   [
+    "stl-to-gltf",
+    "STL to GLTF"
+   ],
+   [
+    "gltf-to-obj",
+    "GLTF to OBJ"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ],
+   [
+    "gltf-to-ply",
+    "GLTF to PLY"
+   ]
+  ]
+ },
+ "gltf-to-ply": {
+  "intro": [
+   "Called the JPEG of 3D, glTF is built for loading fast in browsers and viewers, with GLB as its single-file binary twin. Point clouds and photogrammetry output so often arrive as PLY because the format was designed for exactly that scanned geometry. That mismatch is exactly what converting GLTF to PLY resolves.",
+   "Research, scanning and mesh-analysis tools work in PLY, while finished models circulate as glTF; converting extracts the geometry into PLY's vertex-and-face form for measurement, processing or archiving. Your browser does the work on your own device, so the geometry never leaves it. Retain the GLTF original; the PLY is shaped for the viewer, printer or pipeline receiving it."
+  ],
+  "uses": [
+   "Feed a glTF model into a PLY-based analysis or research tool.",
+   "Extract geometry from a web asset for mesh processing.",
+   "Convert a glTF scene for point-cloud software.",
+   "Archive a model's shape as an inspectable ASCII PLY."
+  ],
+  "watch": "Geometry only, again: materials, textures, animation, vertex colours and node hierarchy do not travel into the ASCII PLY, and parts merge with transforms applied. A glTF referencing external buffer files cannot be read on its own — convert its GLB packing instead, where everything travels in one file.",
+  "faqs": [
+   [
+    "What precision does the PLY keep?",
+    "Vertex coordinates are written as full decimal text from the glTF data, so the shape is preserved to the precision the source held; nothing is simplified or smoothed."
+   ],
+   [
+    "Will converting GLTF to PLY lose model detail?",
+    "Posed, merged geometry survives; appearance and animation data are dropped by format design."
+   ],
+   [
+    "How large will the PLY file be?",
+    "In practice, ASCII PLY writes every coordinate as text, so it is larger than binary mesh formats. Compare it with what the destination accepts rather than with the GLTF you started from."
+   ],
+   [
+    "What should I check after downloading the PLY?",
+    "Verify the PLY opens whole and at the expected scale in the analysis tool before measuring anything."
+   ]
+  ],
+  "tools": [
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ],
+   [
+    "gltf-to-obj",
+    "GLTF to OBJ"
+   ],
+   [
+    "gltf-to-stl",
+    "GLTF to STL"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ]
+  ]
+ },
+ "ply-to-obj": {
+  "intro": [
+   "Point clouds and photogrammetry output so often arrive as PLY because the format was designed for exactly that scanned geometry. OBJ writes a mesh as readable text — vertex lines, face lines — which is why every 3D tool of the last three decades can open one. Converting PLY to OBJ bridges the gap in one step, in your browser.",
+   "Scan and research data lives in PLY, but modelling and print-prep tools are happiest with OBJ; converting carries the mesh geometry into the plain-text format virtually every 3D application reads. The conversion runs entirely in your browser, so the model is never uploaded anywhere — useful for unreleased designs and client work. Keep the PLY original as your master; the OBJ is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Bring a PLY scan into modelling software as an OBJ mesh.",
+   "Convert research geometry for editing or print preparation.",
+   "Share a scanned model's shape in the most readable mesh format.",
+   "Feed PLY data into a legacy OBJ-based pipeline."
+  ],
+  "watch": "Only ASCII PLY is read here — a binary PLY must be re-exported as ASCII first — and the conversion is geometry only: per-vertex colours, custom properties and normals that made the PLY valuable to research tools do not travel into the OBJ. A point cloud with no faces converts to vertices with nothing connecting them, which many tools display as dust or nothing at all.",
+  "faqs": [
+   [
+    "What if my PLY is binary?",
+    "Re-export it as ASCII PLY from the tool that made it, then convert. The converter refuses binary PLY with a clear message rather than guessing at its layout."
+   ],
+   [
+    "Will converting PLY to OBJ lose model detail?",
+    "Vertices and faces survive exactly; colours, normals and custom PLY properties are dropped."
+   ],
+   [
+    "How large will the OBJ file be?",
+    "It follows the triangle count: OBJ writes vertices and faces as readable text lines, so big meshes make big files Simplifying the mesh is the only real lever if the file must shrink."
+   ],
+   [
+    "What should I check after downloading the OBJ?",
+    "Confirm the OBJ shows a connected surface, not scattered points, in the destination tool."
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-ply",
+    "OBJ to PLY"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ],
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ]
+  ]
+ },
+ "ply-to-stl": {
+  "intro": [
+   "In mesh-processing and research pipelines PLY is a lingua franca, carrying scanned vertices and faces with room for custom properties. For printing, a model becomes STL: a shell of triangles with no colour, texture or scale information attached. When the destination insists on STL, converting the PLY you already have is the direct route.",
+   "A scanned or research mesh in PLY often needs to become a physical object, and printers accept STL; converting writes the geometry as a binary STL of plain triangles for slicing software. All of it happens locally in your browser — the model is never uploaded, which matters for unreleased designs and client geometry. Keep the PLY as the master and treat the STL as the destination copy."
+  ],
+  "uses": [
+   "Prepare a PLY scan for 3D printing as an STL file.",
+   "Turn research geometry into a printable triangle mesh.",
+   "Send a scanned shape to a print service that accepts STL.",
+   "Feed PLY data into slicing or CNC preparation tools."
+  ],
+  "watch": "Only ASCII PLY is read, and the STL keeps triangles alone: vertex colours, normals and custom properties are dropped, and units are not recorded, so verify physical size in the slicer. Scans also bring holes and stray geometry; this conversion does not repair the mesh, so inspect and fix it before printing.",
+  "faqs": [
+   [
+    "Does a point-cloud PLY print after converting?",
+    "No. STL needs triangles; a PLY with vertices but no faces produces an empty surface. The point cloud must be meshed — surface reconstruction — before it can print."
+   ],
+   [
+    "Will converting PLY to STL lose model detail?",
+    "Triangles survive exactly; colour, normals, properties and units do not exist in the STL output."
+   ],
+   [
+    "How large will the STL file be?",
+    "Expect this: binary STL spends fifty bytes per triangle, predictable and usually manageable. That is the STL format being itself, not a sign anything went wrong with your PLY."
+   ],
+   [
+    "What should I check after downloading the STL?",
+    "Check dimensions and watertightness in the slicer before committing filament or resin."
+   ]
+  ],
+  "tools": [
+   [
+    "stl-to-ply",
+    "STL to PLY"
+   ],
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ],
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ]
+  ]
+ },
+ "ply-to-glb": {
+  "intro": [
+   "PLY was designed at Stanford for scanned 3D data and remains the common format for point clouds and photogrammetry, able to carry per-vertex colour and custom properties research tools rely on. GLB is the single-file binary form of glTF, the format the AR and web-3D world standardised on: geometry, materials and animation in one fast-loading file that viewers take directly. Converting PLY to GLB repackages what you have into what the next tool, system or person expects.",
+   "A scan or research mesh in PLY sometimes needs to be shown — in an AR viewer, a web page, a product preview — and GLB is the single-file format those viewers load directly. Converting packs the geometry into that binary scene. Your browser does the work on your own device, so the geometry never leaves it. Retain the PLY original; the GLB is shaped for the viewer, printer or pipeline receiving it."
+  ],
+  "uses": [
+   "Show a PLY scan in an AR or web viewer that expects GLB.",
+   "Turn research geometry into a shareable single-file model.",
+   "Put a scanned object on a web page as a GLB preview.",
+   "Bring PLY data into a glTF-based scene or pipeline."
+  ],
+  "watch": "Only ASCII PLY is read, and the GLB is geometry only: vertex colours, custom properties and normals from the PLY do not travel, so the model appears as a plain untextured mesh whose shading the viewer computes. Scale also needs checking — PLY records no units, while GLB viewers assume metres.",
+  "faqs": [
+   [
+    "Why does the GLB look plain grey?",
+    "Because the conversion carries geometry without materials or vertex colours, so viewers shade it with their default material. The shape is faithful; colouring must be added in a 3D tool if wanted."
+   ],
+   [
+    "Will converting PLY to GLB lose model detail?",
+    "Geometry survives exactly; colours, normals and custom properties are dropped, and units are assumed, not recorded."
+   ],
+   [
+    "How large will the GLB file be?",
+    "In practice, GLB packs geometry binary, so it stays compact for its triangle count. Compare it with what the destination accepts rather than with the PLY you started from."
+   ],
+   [
+    "What should I check after downloading the GLB?",
+    "Load the GLB in the target viewer and confirm size and orientation before sharing the link."
+   ]
+  ],
+  "tools": [
+   [
+    "glb-to-ply",
+    "GLB to PLY"
+   ],
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "ply-to-gltf",
+    "PLY to GLTF"
+   ]
+  ]
+ },
+ "ply-to-gltf": {
+  "intro": [
+   "PLY is the Stanford-born format of 3D scanning: vertices, faces and optional per-vertex data in a form research tools parse without fuss. glTF describes a 3D scene as JSON — meshes, materials, nodes and animation — and has become the web's standard delivery format for models. Converting PLY to GLTF is how you move between those two worlds without installing anything.",
+   "To show a PLY scan or research mesh in web and AR viewers that speak glTF, converting wraps its geometry as a glTF scene — the JSON form of the same format GLB packs binary. The conversion runs entirely in your browser, so the model is never uploaded anywhere — useful for unreleased designs and client work. Keep the PLY original as your master; the GLTF is the copy shaped for its destination."
+  ],
+  "uses": [
+   "Show a PLY model in a web viewer that expects glTF.",
+   "Turn scan geometry into a glTF scene for a product page.",
+   "Share a research mesh in the web's standard 3D format.",
+   "Bring PLY data into a glTF-based pipeline or editor."
+  ],
+  "watch": "Only ASCII PLY is read, and the glTF carries geometry alone — no vertex colours, materials or normals from the source — so expect a plain mesh the viewer shades itself. Units are assumed metres by glTF convention while PLY records none, making a scale check in the viewer essential before publishing.",
+  "faqs": [
+   [
+    "GLTF or GLB from my PLY?",
+    "GLB is the same scene in one binary file and is usually easier to share; glTF's JSON form suits tools that ask for it or when you want to inspect and edit the scene text."
+   ],
+   [
+    "Will converting PLY to GLTF lose model detail?",
+    "Vertices and faces survive exactly; appearance data and unit information do not travel."
+   ],
+   [
+    "How large will the GLTF file be?",
+    "It follows the triangle count: glTF stores vertex data encoded in JSON, larger than binary GLB but still compact Simplifying the mesh is the only real lever if the file must shrink."
+   ],
+   [
+    "What should I check after downloading the GLTF?",
+    "Open the glTF in the destination viewer and verify the model is whole, upright and sensibly sized."
+   ]
+  ],
+  "tools": [
+   [
+    "gltf-to-ply",
+    "GLTF to PLY"
+   ],
+   [
+    "ply-to-obj",
+    "PLY to OBJ"
+   ],
+   [
+    "ply-to-stl",
+    "PLY to STL"
+   ],
+   [
+    "ply-to-glb",
+    "PLY to GLB"
+   ]
+  ]
+ },
+ "gz-to-tgz": {
+  "intro": [
+   "Gzip compresses a single file and bundles nothing, which is why it almost always appears wrapping a TAR archive as .tar.gz; a lone .gz is one squeezed document, log or data file. A tarball by another name, TGZ is the standard bundle for source code and Linux software distribution. That mismatch is exactly what converting GZ to TGZ resolves.",
+   "Some tools and upload forms insist on a .tgz package even when what you hold is a single .gz file; converting packs that .gz into a gzipped tar archive, giving the receiving system the container shape it demands while the inner file travels unchanged. All of it happens locally in your browser — the contents are never uploaded, which matters when the bundle holds private files. Keep the GZ until the TGZ has been listed and verified."
+  ],
+  "uses": [
+   "Package a .gz file as a .tgz for a tool that demands that form.",
+   "Meet an upload requirement that accepts TGZ but not plain GZ.",
+   "Wrap a compressed file in a tarball for a Linux workflow.",
+   "Standardise an archive's outer form without touching its contents."
+  ],
+  "watch": "Be clear about what this does: the .gz file itself becomes the single entry inside a new tarball, so extracting the .tgz hands back your original .gz, which then needs its own decompression. It does not turn the contents into a fresh tar of loose files, and the double compression barely changes the size. If what you really hold is a tarball misnamed .gz, renaming it .tgz may be all you needed.",
+  "faqs": [
+   [
+    "What will I find inside the TGZ?",
+    "Your original .gz file, byte for byte, as the archive's single entry. Unpack the tarball, then decompress the .gz as you normally would."
+   ],
+   [
+    "Will anything be lost converting GZ to TGZ?",
+    "Contents are preserved exactly inside an extra archive layer; size barely moves because the inner file was already compressed."
+   ],
+   [
+    "How large will the TGZ file be?",
+    "Expect this: the contents were already compressed, so the wrapper adds almost nothing. That is the TGZ format being itself, not a sign anything went wrong with your GZ."
+   ],
+   [
+    "What should I check after downloading the TGZ?",
+    "List the TGZ contents once and confirm the inner .gz name is what the receiving tool expects."
+   ]
+  ],
+  "tools": [
+   [
+    "tgz-to-gz",
+    "TGZ to GZ"
+   ],
+   [
+    "gz-to-zip",
+    "GZ to ZIP"
+   ],
+   [
+    "gz-to-tar",
+    "GZ to TAR"
+   ],
+   [
+    "zip-to-tgz",
+    "ZIP to TGZ"
+   ]
+  ]
+ },
+ "tgz-to-tar": {
+  "intro": [
+   "A tarball by another name, TGZ is the standard bundle for source code and Linux software distribution. TAR bundles many files and folders into one stream, preserving names, structure and Unix permissions, but compresses nothing at all; it is the packing half of every .tar.gz. Converting TGZ to TAR bridges the gap in one step, in your browser.",
+   "A gzipped tarball sometimes has to become a plain TAR — for a tool without gzip support, for inspection or appending, or for a system that accepts TAR alone. Converting removes the gzip layer and hands back the archive exactly as it was packed. Your browser does the repacking on your own device, so nothing inside the archive leaves it. Retain the TGZ original until the TAR opens exactly as expected."
+  ],
+  "uses": [
+   "Unwrap a .tgz into plain TAR for a tool that requires it.",
+   "Inspect or append to an archive before recompressing it.",
+   "Feed an uncompressed archive to a system without gzip.",
+   "Recover the TAR inside a tarball for direct processing."
+  ],
+  "watch": "The TAR will be much larger than the .tgz — that is the compression being removed, not corruption; text-heavy archives expand several times over. Nothing else changes: file names, folder structure and Unix permissions inside the archive are preserved exactly, because only the outer gzip layer is stripped.",
+  "faqs": [
+   [
+    "Can I add files to the TAR afterwards?",
+    "Yes, that is a common reason to unwrap it: TAR supports appending, while a gzipped archive must be decompressed first — which is exactly what this conversion does."
+   ],
+   [
+    "Will anything be lost converting TGZ to TAR?",
+    "Lossless unwrapping: identical archive contents, larger file, compression layer removed."
+   ],
+   [
+    "How large will the TAR file be?",
+    "In practice, removing gzip expands the archive, sometimes several times over for text. Compare it with what the destination accepts rather than with the TGZ you started from."
+   ],
+   [
+    "What should I check after downloading the TAR?",
+    "List the TAR contents and compare the file count with the original tarball before deleting anything."
+   ]
+  ],
+  "tools": [
+   [
+    "tar-to-tgz",
+    "TAR to TGZ"
+   ],
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "tgz-to-gz",
+    "TGZ to GZ"
+   ],
+   [
+    "zip-to-tar",
+    "ZIP to TAR"
+   ]
+  ]
+ },
+ "tgz-to-gz": {
+  "intro": [
+   "A TGZ is a TAR archive that has then been gzipped — bundling and compression done by two separate tools, as Unix prefers — and it is the standard package for source code and Linux software. Gzip squeezes one file and bundles nothing, which is why it usually wraps a TAR as .tar.gz. When the destination insists on GZ, converting the TGZ you already have is the direct route.",
+   "Some systems and upload forms accept a plain .gz but not a .tgz, even though the two are close cousins; converting wraps the tarball as a single gzip file, giving the receiving side the extension and container it demands while the archive inside travels unchanged. The repacking runs entirely in your browser, so the archive's contents are never uploaded anywhere — important when the bundle holds private files. Keep the TGZ original until you have verified the GZ opens as expected."
+  ],
+  "uses": [
+   "Package a .tgz as a plain .gz for a system that demands it.",
+   "Meet an upload rule that accepts GZ but rejects TGZ.",
+   "Wrap a tarball in a single gzip stream for transport.",
+   "Standardise an archive's outer form without touching its contents."
+  ],
+  "watch": "Understand the layering: decompressing the resulting .gz hands back your original .tgz, which still needs untarring — this adds a wrapper, it does not convert the archive's inner structure. Size barely changes, since the tarball was already gzip-compressed. If the receiving side simply wanted the tarball renamed, note that a .tgz already is gzip data; this conversion is for when a real outer .gz file is required.",
+  "faqs": [
+   [
+    "What is inside the resulting GZ?",
+    "Your original .tgz file, unchanged, as the single compressed payload. Decompress once to recover the tarball, then extract it as usual."
+   ],
+   [
+    "Will anything be lost converting TGZ to GZ?",
+    "Contents preserved exactly inside one extra gzip layer; no recompression gain, because the payload was already compressed."
+   ],
+   [
+    "How large will the GZ file be?",
+    "Close to the original: the payload was already compressed, so the extra gzip layer adds almost nothing Archive wrapping changes shape, not substance."
+   ],
+   [
+    "What should I check after downloading the GZ?",
+    "Decompress a copy once and confirm the recovered .tgz lists the expected files before sending it on."
+   ]
+  ],
+  "tools": [
+   [
+    "gz-to-tgz",
+    "GZ to TGZ"
+   ],
+   [
+    "tgz-to-zip",
+    "TGZ to ZIP"
+   ],
+   [
+    "tgz-to-tar",
+    "TGZ to TAR"
+   ],
+   [
+    "zip-to-gz",
+    "ZIP to GZ"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1227 @@
+{
+ "png-to-tga": {
+  "intro": [
+   "PNG हर pixel को बिना हानि के रखता है और पारदर्शी background देता है, इसलिए screenshot, logo, game sprite और UI artwork अक्सर PNG में आते हैं। TGA game उद्योग का पुराना मुख्य साधन है — साफ़ alpha channel सहित बिना-compression pixel, उन engine व editor द्वारा पठनीय जो PNG समर्थन से पहले के हैं। PNG को TGA में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "क्लासिक मामला game या modding pipeline का है — sprite और texture PNG में बनाए व सहेजे गए, फिर कोई पुराना engine, level editor या texture tool जो केवल alpha channel सहित TGA स्वीकार करता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। PNG मूल को master रखें; TGA गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "PNG sprite या texture उस game engine या mod tool में डालें जो TGA माँगता है।",
+   "3D texturing pipeline को अपेक्षित बिना-compression TGA दें, alpha सहित।",
+   "उस पुराने software के लिए UI artwork बदलें जो PNG नहीं पढ़ सकता।",
+   "वहाँ texture तैयार करें जहाँ आकार से अधिक अनुमानित, बिना-दबे pixel ज़रूरी हों।"
+  ],
+  "watch": "यहाँ TGA 32-bit बिना-compression true-colour है, इसलिए प्रति pixel लगभग चार byte अपेक्षित रखें — 2048×2048 texture लगभग 16 MB होगा जहाँ PNG शायद कुछ सौ kilobyte था। यह वृद्धि format का स्वभाव है, खराबी नहीं; PNG को master रखें और TGA को pipeline प्रति मानें।",
+  "faqs": [
+   [
+    "क्या पारदर्शिता PNG से TGA में बचती है?",
+    "हाँ। Output 8-bit alpha channel सहित 32-bit TGA है, इसलिए पारदर्शी और अर्ध-पारदर्शी pixel साथ आते हैं। परिणाम अपने engine में विपरीत background पर जाँचें, क्योंकि कुछ पुराने tool alpha अनदेखा करते हैं या उसे mask मानते हैं।"
+   ],
+   [
+    "क्या PNG को TGA में बदलने से गुणवत्ता खोएगी?",
+    "कोई नई गुणवत्ता-हानि नहीं जुड़ती — PNG pixel alpha सहित बिल्कुल वैसे TGA में लिखे जाते हैं। जो खोता है वह PNG का compression है, उसका चित्र नहीं।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक PNG की जगह गंतव्य format के स्वभाव पर निर्भर है — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "TGA लक्ष्य tool में खोलें और पुष्टि करें कि alpha किनारा दृश्य background के सामने साफ़ दिखे, PNG के पारदर्शी pixel की कोई झालर न हो।"
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-jpg",
+    "PNG to JPG"
+   ],
+   [
+    "png-to-pdf",
+    "PNG to PDF"
+   ],
+   [
+    "png-to-icns",
+    "PNG to ICNS"
+   ],
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ]
+  ]
+ },
+ "jpg-to-icns": {
+  "intro": [
+   "JPG वह photo format है जो सब खोलते हैं — छोटा, हानिकारक, पारदर्शिता रहित, तेज़ किनारों पर थोड़ा धुंधला। ICNS Apple का icon bundle है, एक चित्र 16, 32, 64, 128, 256, 512 व 1024 pixel पर रखता है ताकि system को छोटी तस्वीर कभी बढ़ानी न पड़े। वही बेमेल ठीक वह है जो JPG को ICNS में बदलना सुलझाता है।",
+   "यह आमतौर पर JPG में सहेजे logo या product photo और उस Mac app, installer या disk image से शुरू होता है जिसे उचित icon चाहिए; ICNS वह bundle है जो macOS अपेक्षा करता है, और यह आपके पास की एक तस्वीर से बनता है। यह सब स्थानीय रूप से आपके browser में होता है — कुछ upload नहीं होता, जो अप्रकाशित artwork व व्यक्तिगत photo दोनों के लिए महत्वपूर्ण है। JPG को master रखें और ICNS को गंतव्य-आकार प्रति मानें।"
+  ],
+  "uses": [
+   "JPG logo को उस application का macOS app icon बनाएँ जो आप भेज रहे हैं।",
+   "Product photo को Mac installer या disk image के लिए ICNS में बाँधें।",
+   "एक JPG से उचित बहु-आकार bundle बनाकर धुंधला Dock icon बदलें।",
+   "Photo से Mac shortcut या folder का icon बनाएँ।"
+  ],
+  "watch": "JPG में पारदर्शिता नहीं होती और compression का धुंधलापन होता है, इसलिए icon पूरा चौकोर photo होगा, artefacts सहित, 16 pixel पर परखा जाने वाला जहाँ विवरण गूदड़ बन जाता है। पहले एक साहसिक विषय पर कसकर crop करें, सबसे बड़े उपलब्ध JPG से शुरू करें, और याद रखें macOS app icon को अपने गोल-चौकोर आकार में काटता है, जो आपके महत्वपूर्ण कोने काट सकता है।",
+  "faqs": [
+   [
+    "ICNS में कौन से आकार होते हैं?",
+    "16 से 1024 pixel तक के आकार, आपके source से सीमित — 512-pixel JPG 512 तक की प्रविष्टियाँ देता है, छोटा कम-से-कम 128 तक बढ़ाया जाता है। तेज़ Finder preview के लिए 1024 pixel या अधिक के JPG से शुरू करें।"
+   ],
+   [
+    "क्या JPG को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "JPG के मौजूदा artefacts अंदर पक्के हैं और छोटे आकार अधिकांश विवरण फेंक देते हैं; यहाँ कुछ भी वह तेज़ी या पारदर्शिता नहीं लौटा सकता जो JPG में कभी थी ही नहीं।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है। यह ICNS format का स्वयं होना है, आपके JPG के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "Icon को असली Dock और menu आकार में देखें, zoom करके नहीं, और पुष्टि करें कि विषय 16 व 32 pixel पर भी पहचाना जाए।"
+   ]
+  ],
+  "tools": [
+   [
+    "jpg-to-png",
+    "JPG to PNG"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "jpg-to-ico",
+    "JPG to ICO"
+   ],
+   [
+    "jpg-to-tga",
+    "JPG to TGA"
+   ]
+  ]
+ },
+ "jpg-to-tga": {
+  "intro": [
+   "Photo के लिए JPG सार्वभौमिक बना है, थोड़ा विवरण उन फ़ाइलों के बदले देता है जो हर device व program स्वीकार करे। TGA (Targa) वैकल्पिक alpha सहित true-colour pixel रखता है, लगभग कोई चतुराई नहीं, ठीक इसीलिए पुराने engine व modding tool अब भी इसे माँगते हैं। JPG को TGA में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "JPG में सहेजा photo या scan किया texture किसी पुराने game engine, 3D tool या image pipeline से मिलता है जो TGA पढ़ता है और नया कुछ नहीं; बदलना उस tool को वे सादे pixel देता है जो वह समझता है। आपका browser आपके अपने device पर काम करता है, इसलिए चित्र उसे कभी नहीं छोड़ता। JPG मूल रखें; TGA गंतव्य को संतुष्ट करने के लिए है, master की जगह लेने के लिए नहीं।"
+  ],
+  "uses": [
+   "JPG photo को उस engine या editor में texture बनाएँ जो केवल TGA लेता है।",
+   "Scan किया चित्र पुराने 3D या game software में उसके अपेक्षित format में डालें।",
+   "उस pipeline के लिए photo बदलें जो alpha channel सहित बिना-दबे pixel चाहती है।",
+   "Backdrop या skybox face तैयार करें जहाँ tool chain TGA-आधारित हो।"
+  ],
+  "watch": "दो बातें लोगों को चौंकाती हैं — TGA JPG से कहीं बड़ा होगा, 32-bit बिना-compression, प्रति pixel लगभग चार byte — और किनारों व gradient के आसपास हर JPG artefact ईमानदारी से सुरक्षित रहेगा, अब पूरे आकार में। Alpha channel पूरी तरह अपारदर्शी लिखा जाता है, क्योंकि JPG के पास ले जाने को पारदर्शिता नहीं है।",
+  "faqs": [
+   [
+    "क्या JPG को TGA में बदलना गुणवत्ता सुधार सकता है?",
+    "नहीं। TGA decode किए JPG pixel बिल्कुल वैसे रखता है, artefacts सहित; यह बाद के चरणों में और हानि रोकता है पर वह विवरण नहीं लौटा सकता जो JPG compression पहले फेंक चुका। सबसे अच्छा उपलब्ध JPG ही source रखें।"
+   ],
+   [
+    "क्या JPG को TGA में बदलने से गुणवत्ता खोएगी?",
+    "JPG पहले जो हानि झेल चुका उससे आगे कोई हानि नहीं, पर वापसी भी नहीं — TGA decode किए photo की बिल्कुल सटीक, कहीं बड़ी प्रति है।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी। इसकी तुलना आरंभिक JPG से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "TGA गंतव्य tool में दिशा और रंग के लिए जाँचें, क्योंकि कुछ पुराने TGA reader चित्र को ऊर्ध्वाधर उलट देते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "jpg-to-png",
+    "JPG to PNG"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "jpg-to-icns",
+    "JPG to ICNS"
+   ],
+   [
+    "jpg-to-ico",
+    "JPG to ICO"
+   ]
+  ]
+ },
+ "webp-to-icns": {
+  "intro": [
+   "WebP web का कुशल image format है, समान गुणवत्ता पर JPG से काफ़ी छोटा और पारदर्शिता या animation के साथ, फिर भी कई desktop tool और पुराने pipeline इसे खोलने से इनकार करते हैं। ICNS macOS का icon container है, Windows ICO का Apple समकक्ष — एक फ़ाइल में वही artwork 16-pixel menu चिह्न से 1024-pixel Finder preview तक के आकारों में बँधा रहता है। जब गंतव्य ICNS पर अड़े, तो आपके पास के WEBP को बदलना सीधा रास्ता है।",
+   "WebP artwork web पर हर जगह है, पर Mac app icon WebP नहीं हो सकता; जब logo या illustration की एकमात्र प्रति WebP download हो, तो बदलना वह ICNS bundle बनाता है जो macOS वास्तव में load करता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। WEBP मूल को master रखें; ICNS गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "उस logo से macOS app icon बनाएँ जो आपके पास केवल WebP में है।",
+   "WebP artwork को installer या disk image के लिए ICNS में बाँधें।",
+   "Download किए WebP illustration को Dock-तैयार icon bundle बनाएँ।",
+   "WebP चित्र से Mac folder या shortcut icon बनाएँ।"
+  ],
+  "watch": "यदि WebP animated है, तो केवल उसका पहला frame icon बनेगा — ICNS स्थिर bundle है, animation नहीं। पारदर्शिता बचती है, जो logo के लिए ठीक है, पर छोटा WebP बड़े icon आकारों के लिए बढ़ाया जाएगा और Finder preview में नरम दिखेगा, इसलिए सबसे बड़े उपलब्ध रूप से शुरू करें।",
+  "faqs": [
+   [
+    "क्या WebP पारदर्शिता ICNS में आती है?",
+    "हाँ। Artwork पारदर्शी चौकोर canvas पर रखा जाता है और हर आकार ICNS के अंदर PNG प्रविष्टि के रूप में रहता है, इसलिए साफ़ background वाला logo Dock और Finder में साफ़ रहता है।"
+   ],
+   [
+    "क्या WEBP को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "हानिकारक WebP artefacts साथ आते हैं और 16 pixel तक घटना बारीक विवरण फेंकता है; conversion स्वयं और compression क्षति नहीं जोड़ता।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक WEBP की जगह गंतव्य format के स्वभाव पर निर्भर है — ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "Icon को हल्के और गहरे दोनों Dock background पर देखें ताकि पारदर्शी किनारों पर हल्की झालर न हो।"
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "webp-to-jpg",
+    "WEBP to JPG"
+   ],
+   [
+    "webp-to-pdf",
+    "WEBP to PDF"
+   ],
+   [
+    "webp-to-ico",
+    "WEBP to ICO"
+   ]
+  ]
+ },
+ "webp-to-tga": {
+  "intro": [
+   "WebP web चित्रों को JPG आकार से कहीं नीचे दबाता है और पारदर्शिता रख सकता है, फिर भी desktop व पुराने tool अक्सर इसे नहीं खोल पाते। TGA game उद्योग का पुराना मुख्य साधन है — साफ़ alpha channel सहित बिना-compression pixel, उन engine व editor द्वारा पठनीय जो PNG समर्थन से पहले के हैं। WEBP को TGA में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "Texture और sprite बढ़ते क्रम में web download व asset store से WebP में आते हैं, जबकि एक दौर के game engine और modding tool अब भी TGA माँगते हैं; यह alpha channel सहित वह खाई पाटता है। यह सब स्थानीय रूप से आपके browser में होता है — कुछ upload नहीं होता, जो अप्रकाशित artwork व व्यक्तिगत photo दोनों के लिए महत्वपूर्ण है। WEBP को master रखें और TGA को गंतव्य-आकार प्रति मानें।"
+  ],
+  "uses": [
+   "WebP texture उस engine या mod tool में उपयोग करें जो केवल TGA स्वीकार करता है।",
+   "पुरानी 2D game pipeline के लिए WebP sprite बदलें।",
+   "3D texturing tool को WebP download से बिना-दबे pixel दें।",
+   "उस software के लिए artwork तैयार करें जो WebP समर्थन से पहले का है।"
+  ],
+  "watch": "Animated WebP एक स्थिर TGA बनता है — केवल पहला frame — इसलिए जाँचें कि वही frame चाहिए। और आकार का झटका अपेक्षित रखें — WebP का पूरा उद्देश्य छोटी फ़ाइल है, जबकि यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए परिणाम बीस गुना बड़ा हो सकता है।",
+  "faqs": [
+   [
+    "क्या WebP से alpha channel सुरक्षित रहता है?",
+    "हाँ, जब WebP में हो — TGA 8 alpha bit सहित 32-bit true-colour लिखा जाता है। पारदर्शिता रहित WebP बस पूरी तरह अपारदर्शी TGA देता है।"
+   ],
+   [
+    "क्या WEBP को TGA में बदलने से गुणवत्ता खोएगी?",
+    "हानिकारक WebP ने जो फेंका वह फेंका ही रहता है; TGA decode किए pixel ईमानदारी से रखता है और अपनी कोई नई हानि नहीं जोड़ता।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी। यह TGA format का स्वयं होना है, आपके WEBP के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "लक्ष्य tool में पुष्टि करें कि texture उलटा न हो और पारदर्शी क्षेत्र काले नहीं, पारदर्शी दिखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "webp-to-jpg",
+    "WEBP to JPG"
+   ],
+   [
+    "webp-to-pdf",
+    "WEBP to PDF"
+   ],
+   [
+    "webp-to-icns",
+    "WEBP to ICNS"
+   ]
+  ]
+ },
+ "gif-to-icns": {
+  "intro": [
+   "Web का सबसे पुराना animation format GIF रंग गहराई का बदला browser, chat व document में सार्वभौमिक playback से करता है। ICNS Apple का icon bundle है, एक चित्र 16, 32, 64, 128, 256, 512 व 1024 pixel पर रखता है ताकि system को छोटी तस्वीर कभी बढ़ानी न पड़े। GIF को ICNS में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "पसंदीदा GIF — mascot, pixel-art पात्र, reaction चित्र — मज़ेदार Mac icon बनता है, और चूँकि ICNS स्थिर bundle है, बदलना वह frame लेता है जो उसे सबसे अच्छे से दर्शाए और macOS के हर ज़रूरी आकार को बाँधता है। आपका browser आपके अपने device पर काम करता है, इसलिए चित्र उसे कभी नहीं छोड़ता। GIF मूल रखें; ICNS गंतव्य को संतुष्ट करने के लिए है, master की जगह लेने के लिए नहीं।"
+  ],
+  "uses": [
+   "GIF mascot या पात्र को macOS app या folder icon बनाएँ।",
+   "GIF की pixel art को बहु-आकार ICNS bundle में बाँधें।",
+   "Reaction GIF के सबसे पहचानने योग्य frame से Dock icon बनाएँ।",
+   "GIF logo वहाँ उपयोग करें जहाँ macOS .icns फ़ाइल पर अड़ा हो।"
+  ],
+  "watch": "केवल पहला frame उपयोग होता है और icon में animation हमेशा के लिए जाता है, इसलिए यदि पात्र की सबसे अच्छी मुद्रा loop में बाद में है तो पहले वह frame स्थिर चित्र के रूप में निकालें। GIF की 256-रंग सीमा का अर्थ है gradient पहले से पट्टेदार हो सकते हैं, और छोटा GIF 512 या 1024 pixel तक बढ़ाया गया Finder में चौकोर दिखेगा — pixel art के लिए आकर्षक, बाकी सब के लिए खुरदरा।",
+  "faqs": [
+   [
+    "क्या icon GIF की तरह animated होगा?",
+    "नहीं। ICNS कई आकारों में स्थिर चित्र रखता है; macOS icon animate नहीं होते। Conversion GIF का पहला frame उपयोग करता है, इसलिए ऐसा GIF चुनें जिसका पहला frame पहले से स्पष्ट पढ़ा जाए।"
+   ],
+   [
+    "क्या GIF को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "रंग GIF के 256-रंग palette से सीमित है और छोटे icon आकार विवरण फेंकते हैं; पारदर्शिता, जहाँ GIF में हो, सुरक्षित रहती है।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है। इसकी तुलना आरंभिक GIF से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "16-pixel रूप जाँचें — यदि पात्र वहाँ पहचाना न जाए, तो फिर बदलने से पहले कसकर crop करें।"
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ],
+   [
+    "gif-to-pdf",
+    "GIF to PDF"
+   ],
+   [
+    "gif-to-ico",
+    "GIF to ICO"
+   ]
+  ]
+ },
+ "gif-to-tga": {
+  "intro": [
+   "GIF छोटा दोहराता animation रखता है, हर frame में अधिकतम 256 रंग; यह लगभग हर जगह चलता है, पर रंगों की यह सीमा इसे photo और बारीक gradient के लिए कमज़ोर बनाती है। TGA (Targa) वैकल्पिक alpha सहित true-colour pixel रखता है, लगभग कोई चतुराई नहीं, ठीक इसीलिए पुराने engine व modding tool अब भी इसे माँगते हैं। वही बेमेल ठीक वह है जो GIF को TGA में बदलना सुलझाता है।",
+   "पुराने game engine और sprite tool अक्सर TGA बोलते हैं, जबकि मिली sprite sheet या पात्र कला GIF है; बदलना tool को अपेक्षित पारदर्शिता सहित बिना-दबे pixel देता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। GIF मूल को master रखें; TGA गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "GIF sprite उस engine या editor में लाएँ जो केवल TGA पढ़ता है।",
+   "TGA के आसपास बनी retro game pipeline के लिए pixel art बदलें।",
+   "Texture tool को GIF के पहले frame से स्थिर TGA दें।",
+   "उस software के लिए artwork तैयार करें जिसमें GIF decoder है ही नहीं।"
+  ],
+  "watch": "Animation नहीं बचता — TGA एक स्थिर चित्र है, इसलिए पहला frame मिलता है, और animated GIF के रूप में रखी sprite sheet के frame किसी और तरीके से अलग करने होंगे। रंग GIF के 256-रंग palette के अंदर रहते हैं — बदलना वे छायाएँ नहीं गढ़ सकता जो GIF पहले फेंक चुका।",
+  "faqs": [
+   [
+    "क्या GIF पारदर्शिता TGA alpha बनती है?",
+    "हाँ। पारदर्शी GIF pixel 32-bit TGA में शून्य alpha के साथ लिखे जाते हैं। अर्ध-पारदर्शिता ही कमी है — GIF में केवल पूरी पारदर्शिता या पूरी अपारदर्शिता होती है, इसलिए नरम किनारे कठोर रहते हैं।"
+   ],
+   [
+    "क्या GIF को TGA में बदलने से गुणवत्ता खोएगी?",
+    "कोई नई हानि नहीं जुड़ती, पर GIF की palette सीमा और एक-frame स्वभाव सीधे TGA में आते हैं।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक GIF की जगह गंतव्य format के स्वभाव पर निर्भर है — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "जाँचें कि sprite का पारदर्शी background engine में पारदर्शी दिखे, काला या magenta डिब्बा नहीं।"
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ],
+   [
+    "gif-to-pdf",
+    "GIF to PDF"
+   ],
+   [
+    "gif-to-icns",
+    "GIF to ICNS"
+   ]
+  ]
+ },
+ "bmp-to-icns": {
+  "intro": [
+   "BMP शुरुआती Windows काल के बिना-compression pixel है, अब भी पुराने software व device द्वारा निकाला जाता, अपने चित्र के हिसाब से विशाल। ICNS macOS का icon container है, Windows ICO का Apple समकक्ष — एक फ़ाइल में वही artwork 16-pixel menu चिह्न से 1024-pixel Finder preview तक के आकारों में बँधा रहता है। BMP को ICNS में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "BMP artwork पुराने Windows software, device export और पुरानी design फ़ाइलों से मिलता है; जब उस चित्र को Mac icon बनना हो, तो बदलना आपके एक bitmap से बहु-आकार ICNS bundle बनाता है। यह सब स्थानीय रूप से आपके browser में होता है — कुछ upload नहीं होता, जो अप्रकाशित artwork व व्यक्तिगत photo दोनों के लिए महत्वपूर्ण है। BMP को master रखें और ICNS को गंतव्य-आकार प्रति मानें।"
+  ],
+  "uses": [
+   "उस artwork से macOS app icon बनाएँ जो केवल BMP में है।",
+   "पुराने BMP logo को installer के लिए ICNS में बाँधें।",
+   "Windows-काल के पुराने bitmap को Dock-तैयार icon bundle बनाएँ।",
+   "BMP चित्र वहाँ उपयोग करें जहाँ macOS .icns फ़ाइल माँगे।"
+  ],
+  "watch": "अधिकांश BMP में पारदर्शिता नहीं होती, इसलिए icon पूरा चौकोर होगा जब तक artwork में स्वयं हाशिया न हो; और चूँकि BMP अक्सर छोटे होते हैं, बड़े ICNS आकार बढ़ाए जाते हैं और नरम दिखेंगे। सबसे बड़े उपलब्ध BMP से शुरू करें और साहसिक, साधारण विषय पर crop करें जो 16 pixel पर टिके।",
+  "faqs": [
+   [
+    "ICNS में कौन से आकार होंगे?",
+    "16 pixel से 1024 तक, BMP के आयामों से सीमित — 256-pixel BMP 256 तक की प्रविष्टियाँ देता है, कम-से-कम 128 हमेशा बनता है। 1024 pixel या अधिक का source पूरा, तेज़ समूह देता है।"
+   ],
+   [
+    "क्या BMP को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "BMP pixel बिना-compression होते हैं, इसलिए decode में कुछ नहीं खोता; एकमात्र हानि icon आकारों तक घटना और छोटे source को बढ़ाने की नरमी है।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है। यह ICNS format का स्वयं होना है, आपके BMP के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "Icon को menu और Dock आकार में देखें और पुष्टि करें कि चौकोर, अपारदर्शी background के बावजूद विषय स्पष्ट पढ़ा जाए।"
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "bmp-to-pdf",
+    "BMP to PDF"
+   ],
+   [
+    "bmp-to-ico",
+    "BMP to ICO"
+   ]
+  ]
+ },
+ "bmp-to-tga": {
+  "intro": [
+   "शाब्दिक अर्थ में bitmap, BMP हर pixel कच्चा रखता है — साधारण, विशाल, और पुराने export में आम। TGA game उद्योग का पुराना मुख्य साधन है — साफ़ alpha channel सहित बिना-compression pixel, उन engine व editor द्वारा पठनीय जो PNG समर्थन से पहले के हैं। जब गंतव्य TGA पर अड़े, तो आपके पास के BMP को बदलना सीधा रास्ता है।",
+   "दोनों format बिना-compression के पुराने खिलाड़ी हैं, पर अलग tool अलग बोलते हैं — BMP Windows और पुराने device से, TGA game व 3D pipeline से। बदलना वही pixel उस container में ले जाता है जिसकी गंतव्य अपेक्षा करता है, alpha channel सहित। आपका browser आपके अपने device पर काम करता है, इसलिए चित्र उसे कभी नहीं छोड़ता। BMP मूल रखें; TGA गंतव्य को संतुष्ट करने के लिए है, master की जगह लेने के लिए नहीं।"
+  ],
+  "uses": [
+   "BMP texture या sprite उस engine में उपयोग करें जो केवल TGA स्वीकार करता है।",
+   "Artwork पुराने Windows software से game pipeline में ले जाएँ।",
+   "3D tool को BMP source से अपेक्षित TGA layout दें।",
+   "TGA-आधारित processing के लिए device से आए BMP बदलें।"
+  ],
+  "watch": "आकार बचत बिल्कुल अपेक्षित न रखें — TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, BMP जैसा ही। यदि BMP में alpha नहीं था — अधिकांश में नहीं होता — तो TGA का alpha पूरी तरह अपारदर्शी है, इसलिए engine में कहीं से पारदर्शिता प्रकट होने की अपेक्षा न करें।",
+  "faqs": [
+   [
+    "क्या BMP और TGA के बीच कोई गुणवत्ता खोती है?",
+    "नहीं। दोनों pixel सीधे रखते हैं, और conversion decode किए BMP pixel को 32-bit TGA में अपरिवर्तित लिखता है। यह container बदलाव है, गुणवत्ता बदलाव नहीं।"
+   ],
+   [
+    "क्या BMP को TGA में बदलने से गुणवत्ता खोएगी?",
+    "दोनों दिशाओं में हानिरहित — एक जैसे pixel, समान फ़ाइल आकार, बस प्राप्त करने वाले tool के लिए अलग header और channel क्रम।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी। इसकी तुलना आरंभिक BMP से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "पुष्टि करें कि चित्र गंतव्य tool में उलटा न हो, क्योंकि BMP और TGA reader पंक्ति क्रम पर आवश्यकता से अधिक असहमत होते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "bmp-to-pdf",
+    "BMP to PDF"
+   ],
+   [
+    "bmp-to-icns",
+    "BMP to ICNS"
+   ]
+  ]
+ },
+ "svg-to-tga": {
+  "intro": [
+   "SVG artwork गणित है, pixel नहीं — हर आकार पर तेज़, फ़ाइल के रूप में छोटा, और जहाँ logo या pattern बढ़ना हो वहाँ आदर्श। 3D व game pipeline में TGA कभी पूरी तरह मरा नहीं, क्योंकि इसका layout parse करना तुच्छ है और alpha channel ठीक वैसा व्यवहार करता है जैसा texture कलाकार अपेक्षा करते हैं। SVG को TGA में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "Vector artwork आदर्श texture master है — असीम तेज़, छोटी फ़ाइल — जब तक game engine या पुराना 3D tool TGA pixel न माँगे। बदलना SVG को चुने resolution पर उस बिना-compression TGA में render करता है जो pipeline चाहती है। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। SVG मूल को master रखें; TGA गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "SVG logo या pattern को game engine के लिए TGA texture के रूप में render करें।",
+   "Vector artwork को पुरानी 2D pipeline के लिए TGA sprite बनाएँ।",
+   "3D tool को scalable SVG master से बिना-दबे pixel दें।",
+   "Decal और signage texture तैयार करें जहाँ tool chain TGA-आधारित हो।"
+  ],
+  "watch": "जिस क्षण आप बदलते हैं, artwork असीम तेज़ होना बंद कर देता है — यह स्थिर pixel आकार पर render होता है (SVG के अपने आयाम, या आपकी तय चौड़ाई), और बाद में TGA बढ़ाना किसी bitmap की तरह धुंधला करेगा। आवश्यकता से बड़ा render करें — TGA फ़ाइलें बिना-compression और बड़ी होती हैं, पर बहुत छोटा texture बाद में तेज़ नहीं किया जा सकता। SVG को master रखें।",
+  "faqs": [
+   [
+    "SVG किस resolution पर render होता है?",
+    "SVG की घोषित चौड़ाई व ऊँचाई पर, या उसके viewBox आकार पर, memory के लिए सीमित; यदि engine को 512 या 1024 pixel जैसा निश्चित texture आकार चाहिए तो बदलने से पहले Width तय करें।"
+   ],
+   [
+    "क्या SVG को TGA में बदलने से गुणवत्ता खोएगी?",
+    "पारदर्शिता और तेज़ किनारे 32-bit TGA में render होकर बचते हैं; जो खोता है वह scalability है, गंतव्य के आवश्यक स्थिर pixel के बदले।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक SVG की जगह गंतव्य format के स्वभाव पर निर्भर है — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "अंतिम आकार पर engine में घुमावदार और तिरछे किनारे जाँचें — यदि सीढ़ीदार दिखें, तो SVG और चौड़ा render करें।"
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "svg-to-jpg",
+    "SVG to JPG"
+   ],
+   [
+    "svg-to-pdf",
+    "SVG to PDF"
+   ],
+   [
+    "svg-to-icns",
+    "SVG to ICNS"
+   ]
+  ]
+ },
+ "ico-to-tiff": {
+  "intro": [
+   "ICO वह तरीका है जिससे Windows icon रखता है — shortcut, folder व program के लिए एक फ़ाइल में एक चित्र के कई छोटे रूप। अभिलेख व print दुकान TIFF रखते हैं क्योंकि कुछ फेंका नहीं जाता; browser, हालाँकि, इसे बिल्कुल नहीं दिखा सकते। ICO को TIFF में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "कभी-कभी logo की एकमात्र बची प्रति Windows .ico होती है — पुराने program, website favicon, shortcut से — और print या अभिलेख workflow TIFF चाहता है। बदलना icon चित्र को उस हानिरहित format में निकालता है जो वे workflow स्वीकार करते हैं। यह सब स्थानीय रूप से आपके browser में होता है — कुछ upload नहीं होता, जो अप्रकाशित artwork व व्यक्तिगत photo दोनों के लिए महत्वपूर्ण है। ICO को master रखें और TIFF को गंतव्य-आकार प्रति मानें।"
+  ],
+  "uses": [
+   "ICO से logo निकालकर print या अभिलेख workflow के लिए TIFF बनाएँ।",
+   "Favicon या app icon वहाँ उपयोग करें जहाँ TIFF चित्र आवश्यक हो।",
+   "Icon artwork हानिरहित, व्यापक रूप से पठनीय रूप में सुरक्षित रखें।",
+   "पुराना Windows icon उस image software में डालें जो ICO नहीं खोल सकता।"
+  ],
+  "watch": "Icon स्वभाव से छोटा होता है — अधिकतम 256 pixel, अक्सर कहीं कम — इसलिए TIFF बड़े-format आवरण में छोटा चित्र होगा, और बड़ा छापने पर हर pixel दिखेगा। TIFF वह resolution नहीं गढ़ सकता जो icon में कभी था ही नहीं; इसे बचाव और संरक्षण मानें, विस्तार नहीं।",
+  "faqs": [
+   [
+    "ICO का कौन सा आकार TIFF बनता है?",
+    "वह चित्र जो आपका browser ICO से decode करता है, आमतौर पर फ़ाइल की सबसे बड़ी प्रविष्टि। यदि icon में केवल 32-pixel artwork था, वही सीमा है — कोई conversion उससे आगे नहीं जा सकता।"
+   ],
+   [
+    "क्या ICO को TIFF में बदलने से गुणवत्ता खोएगी?",
+    "TIFF भंडारण हानिरहित है, इसलिए निकाले pixel बिल्कुल सुरक्षित रहते हैं; सीमा icon का छोटा resolution है, conversion नहीं।"
+   ],
+   [
+    "TIFF फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — TIFF pixel हानिरहित रखता है, इसलिए दबे icon या photo से कहीं बड़ी फ़ाइल अपेक्षित रखें। यह TIFF format का स्वयं होना है, आपके ICO के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "TIFF download करने के बाद क्या जाँचूँ?",
+    "TIFF को print काम का वादा करने से पहले उसके pixel आयाम जाँचें — वही संख्या तय करती है कि वह ईमानदारी से कितना बड़ा जा सकता है।"
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-ico",
+    "TIFF to ICO"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ]
+  ]
+ },
+ "ico-to-icns": {
+  "intro": [
+   "Windows .ico वही artwork क्रमिक छोटे आकारों में बाँधता है, अधिकतम 256 pixel, ताकि system ज़रूरी रूप चुने। ICNS macOS का icon container है, Windows ICO का Apple समकक्ष — एक फ़ाइल में वही artwork 16-pixel menu चिह्न से 1024-pixel Finder preview तक के आकारों में बँधा रहता है। वही बेमेल ठीक वह है जो ICO को ICNS में बदलना सुलझाता है।",
+   "Windows program या उसकी branding को Mac पर ले जाने का अर्थ है icon को container बदलना होगा — Windows के लिए ICO, macOS के लिए ICNS। बदलना वही artwork उस बहु-आकार bundle में फिर बाँधता है जिसकी Dock और Finder अपेक्षा करते हैं। आपका browser आपके अपने device पर काम करता है, इसलिए चित्र उसे कभी नहीं छोड़ता। ICO मूल रखें; ICNS गंतव्य को संतुष्ट करने के लिए है, master की जगह लेने के लिए नहीं।"
+  ],
+  "uses": [
+   "Windows application का icon macOS के लिए ICNS bundle के रूप में ले जाएँ।",
+   "Favicon या shortcut icon को Mac app या folder icon के रूप में पुनः उपयोग करें।",
+   "मौजूदा ICO artwork को Mac installer या disk image के लिए बाँधें।",
+   "Cross-platform project को दोनों system पर मेल खाते icon दें।"
+  ],
+  "watch": "सीमा ICO का सबसे बड़ा चित्र है, अधिकतम 256 pixel, जबकि macOS Finder preview में 512 और 1024 खुशी से दिखाता है — वे बड़ी प्रविष्टियाँ आपके दिए icon से बढ़ाई जाती हैं और नरम दिखेंगी। भेजे जाने वाले Mac app के लिए artwork बड़ा फिर बनाएँ या export करें; यह conversion तेज़, ईमानदार पुनः-बाँध है जब ICO ही सब कुछ हो।",
+  "faqs": [
+   [
+    "क्या पारदर्शिता ICO से ICNS में बचती है?",
+    "हाँ। Icon artwork पारदर्शी चौकोर canvas पर रखा जाता है और हर आकार पर PNG प्रविष्टि के रूप में रहता है, इसलिए साफ़ background वाला logo Dock पर साफ़ रहता है।"
+   ],
+   [
+    "क्या ICO को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "कोई नई compression हानि नहीं — आकार PNG प्रविष्टियाँ हैं — पर विवरण ICO के छोटे source चित्रों से सीमित है, विशेषकर 16 pixel पर।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है। इसकी तुलना आरंभिक ICO से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "Icon की Dock आकार और Finder preview में तुलना करें; preview की नरमी बताती है कि source ICO छोटा था।"
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ],
+   [
+    "ico-to-tga",
+    "ICO to TGA"
+   ]
+  ]
+ },
+ "ico-to-tga": {
+  "intro": [
+   "ICO Windows का icon container है, एक ही चित्र को कई छोटे आकारों (आमतौर पर 16 से 256 pixel) में बाँधकर रखता है ताकि shortcut, folder और application ज़रूरी आकार चुन सकें। TGA game उद्योग का पुराना मुख्य साधन है — साफ़ alpha channel सहित बिना-compression pixel, उन engine व editor द्वारा पठनीय जो PNG समर्थन से पहले के हैं। ICO को TGA में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "Game modding और पुराने engine अक्सर TGA texture चाहते हैं, और कभी-कभी आपके पास का artwork Windows icon होता है — game logo, mod का प्रतीक। बदलना उसे alpha सहित बिना-compression TGA pixel में निकालता है, उस pipeline के लिए तैयार। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। ICO मूल को master रखें; TGA गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "ICO logo को game engine में TGA texture या decal बनाएँ।",
+   "Windows icon artwork उस modding pipeline में लाएँ जो TGA पढ़ती है।",
+   "TGA-आधारित image tool के लिए ICO से प्रतीक निकालें।",
+   "उस software के लिए icon कला तैयार करें जो ICO फ़ाइल नहीं खोल सकता।"
+  ],
+  "watch": "Icon अधिकतम 256 pixel होते हैं, इसलिए TGA छोटा texture है; बड़ी सतह पर फैलाया गया यह धुंधला या चौकोर होगा, और यहाँ कोई setting लुप्त resolution नहीं जोड़ सकती। यह decal, UI तत्व और छोटे prop के लिए ठीक है — मुख्य texture के लिए artwork बड़ा खोजें या फिर बनाएँ।",
+  "faqs": [
+   [
+    "क्या ICO से alpha channel रहता है?",
+    "हाँ। TGA 8 alpha bit सहित 32-bit true-colour लिखा जाता है, इसलिए icon का पारदर्शी background engine में पारदर्शी रहता है।"
+   ],
+   [
+    "क्या ICO को TGA में बदलने से गुणवत्ता खोएगी?",
+    "Pixel बिल्कुल वैसे रखे जाते हैं, कोई नई हानि नहीं; एकमात्र सीमा icon का छोटा आकार है जो texture में आता है।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक ICO की जगह गंतव्य format के स्वभाव पर निर्भर है — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "Decal को खेल-भीतर आकार और दूरी पर जाँचें — छोटे texture वहाँ पास होते हैं भले zoom में खुरदरे दिखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ],
+   [
+    "ico-to-icns",
+    "ICO to ICNS"
+   ]
+  ]
+ },
+ "heic-to-icns": {
+  "intro": [
+   "HEIC वह तरीका है जिससे iPhone photo रखते हैं — समान गुणवत्ता पर JPG का आधा आकार, और सहायता बिना अधिकांश गैर-Apple software के लिए अपठनीय। ICNS Apple का icon bundle है, एक चित्र 16, 32, 64, 128, 256, 512 व 1024 pixel पर रखता है ताकि system को छोटी तस्वीर कभी बढ़ानी न पड़े। जब गंतव्य ICNS पर अड़े, तो आपके पास के HEIC को बदलना सीधा रास्ता है।",
+   "जो photo आप Mac icon बनाना चाहते हैं — पालतू, product shot, team तस्वीर — iPhone camera roll में HEIC के रूप में है, जिसे macOS icon tooling source नहीं मानता। बदलना उसे decode करके सीधे ICNS bundle बनाता है। यह सब स्थानीय रूप से आपके browser में होता है — कुछ upload नहीं होता, जो अप्रकाशित artwork व व्यक्तिगत photo दोनों के लिए महत्वपूर्ण है। HEIC को master रखें और ICNS को गंतव्य-आकार प्रति मानें।"
+  ],
+  "uses": [
+   "iPhone photo को macOS app, folder या shortcut icon बनाएँ।",
+   "HEIC product shot को installer के लिए ICNS में बाँधें।",
+   "उस तस्वीर से Dock icon बनाएँ जो केवल आपके iPhone पर है।",
+   "HEIC चित्र वहाँ उपयोग करें जहाँ macOS .icns फ़ाइल पर अड़ा हो।"
+  ],
+  "watch": "Photo व्यस्त icon बनाता है — 16 pixel पर चेहरे और विवरण घुल जाते हैं, इसलिए बदलने से पहले मज़बूत contrast वाले एक साहसिक विषय पर crop करें। HEIC photo बड़े होते हैं, जिससे 512 व 1024 प्रविष्टियाँ तेज़ रहती हैं — पर macOS app-icon कोने गोल करता है, इसलिए विषय किनारों से दूर रखें।",
+  "faqs": [
+   [
+    "क्या पहले HEIC को JPG में बदलना ज़रूरी है?",
+    "नहीं। HEIC आपके browser में decode होता है और ICNS उसी से एक चरण में बनता है, इसलिए मध्यवर्ती फ़ाइल और उसका अतिरिक्त JPEG compression पूरी तरह छूट जाता है।"
+   ],
+   [
+    "क्या HEIC को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "Photo का विवरण छोटे icon आकारों पर घटकर जाता है; ICNS प्रविष्टियाँ स्वयं PNG हैं, इसलिए नए compression artefacts नहीं जुड़ते।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है। यह ICNS format का स्वयं होना है, आपके HEIC के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "Icon को असली Dock आकार पर परखें — यदि एक नज़र में पता न चले कि यह क्या है, तो कसकर crop करके फिर बदलें।"
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-pdf",
+    "HEIC to PDF"
+   ],
+   [
+    "heic-to-ico",
+    "HEIC to ICO"
+   ]
+  ]
+ },
+ "heic-to-tga": {
+  "intro": [
+   "Apple का photo format HEIC कुशल व उच्च-गुणवत्ता है, और अन्यत्र इसका कमज़ोर समर्थन ही कारण है कि ऐसे conversion मौजूद हैं। TGA (Targa) वैकल्पिक alpha सहित true-colour pixel रखता है, लगभग कोई चतुराई नहीं, ठीक इसीलिए पुराने engine व modding tool अब भी इसे माँगते हैं। HEIC को TGA में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "Texture के रूप में चाहिए iPhone photo — scan की सतह, backdrop, संदर्भ चित्र — उस game या 3D pipeline से मिलता है जो TGA बोलती है। बदलना HEIC decode करके सादे बिना-compression pixel लिखता है जो pipeline समझती है। आपका browser आपके अपने device पर काम करता है, इसलिए चित्र उसे कभी नहीं छोड़ता। HEIC मूल रखें; TGA गंतव्य को संतुष्ट करने के लिए है, master की जगह लेने के लिए नहीं।"
+  ],
+  "uses": [
+   "iPhone photo को game या 3D tool में TGA texture बनाएँ।",
+   "HEIC संदर्भ चित्र TGA-आधारित pipeline में लाएँ।",
+   "पुराने software में texturing काम के लिए photo ली सतह बदलें।",
+   "Phone photo से backdrop तैयार करें जहाँ केवल TGA स्वीकार हो।"
+  ],
+  "watch": "आकार ही झटका है — HEIC photo कुशलता से दबा होता है, जबकि यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए 12-megapixel photo लगभग 48 MB फ़ाइल बनता है। पहले photo को वास्तव में ज़रूरी texture आकार तक घटाएँ, या बड़ी फ़ाइल को बिना-दबे pixel की कीमत मानें। Alpha channel पूरी तरह अपारदर्शी है — photo में पारदर्शिता नहीं होती।",
+  "faqs": [
+   [
+    "क्या TGA photo की गुणवत्ता रखेगा?",
+    "हाँ, decode रूप में — TGA pixel बिल्कुल वैसे रखता है, आगे कोई compression हानि नहीं। जो यह नहीं कर सकता वह HEIC मूल से आगे जाना है, और इसकी फ़ाइल कई गुना बड़ी होगी।"
+   ],
+   [
+    "क्या HEIC को TGA में बदलने से गुणवत्ता खोएगी?",
+    "HEIC के अपने compression से आगे कोई नई हानि नहीं; बदला pipeline संगतता के लिए बहुत बड़ी बिना-compression फ़ाइल है।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी। इसकी तुलना आरंभिक HEIC से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "Engine में texture की दिशा पुष्टि करें — phone photo में rotation जानकारी होती है जिसे कुछ pipeline अनदेखा करते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-pdf",
+    "HEIC to PDF"
+   ],
+   [
+    "heic-to-icns",
+    "HEIC to ICNS"
+   ]
+  ]
+ },
+ "tiff-to-icns": {
+  "intro": [
+   "TIFF scanner, print दुकान और अभिलेखों का हानिरहित मुख्य format है, कई page और गहरे रंग रख सकता है; फ़ाइलें बड़ी होती हैं और browser इसे दिखा नहीं सकता, इसलिए यह ऐसे ही आसानी से नहीं भेजा जाता। ICNS macOS का icon container है, Windows ICO का Apple समकक्ष — एक फ़ाइल में वही artwork 16-pixel menu चिह्न से 1024-pixel Finder preview तक के आकारों में बँधा रहता है। TIFF को ICNS में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "Print और अभिलेख workflow master artwork TIFF में रखते हैं, और जब उस logo या illustration को Mac icon बनना हो, तो बदलना दबाई प्रति की जगह उच्च-गुणवत्ता master से ICNS bundle बनाता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। TIFF मूल को master रखें; ICNS गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "TIFF master logo या scan से macOS app icon बनाएँ।",
+   "Print artwork को installer या disk image के लिए ICNS में बाँधें।",
+   "Scan किए प्रतीक को बहु-आकार Dock icon bundle बनाएँ।",
+   "TIFF artwork वहाँ उपयोग करें जहाँ macOS .icns फ़ाइल माँगे।"
+  ],
+  "watch": "TIFF master विस्तृत होते हैं, और विवरण ही वह है जो 16-pixel icon नष्ट करता है — पतली रेखाएँ, छोटा text और सूक्ष्म छाया धूसर गूदड़ बनते हैं। पहले सरल करें या एक साहसिक आकृति पर crop करें, और यदि TIFF बहु-page है तो केवल पहला page icon बनेगा, इसलिए सुनिश्चित करें कि सही artwork पहले page पर हो।",
+  "faqs": [
+   [
+    "TIFF से ICNS को कौन से आकार मिलते हैं?",
+    "16 से 1024 pixel तक, TIFF के आयामों से सीमित। बड़ा print master पूरा समूह आसानी से देता है, तेज़ 1024-pixel Finder preview सहित।"
+   ],
+   [
+    "क्या TIFF को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "TIFF हानिरहित है और ICNS प्रविष्टियाँ PNG हैं, इसलिए एकमात्र हानि छोटे icon आकारों पर विवरण का घटना है।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक TIFF की जगह गंतव्य format के स्वभाव पर निर्भर है — ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "सबसे छोटे आकार 100% zoom पर देखें — यदि चिह्न 16 pixel पर अपठनीय है, तो artwork सरल करके फिर बदलें।"
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ],
+   [
+    "tiff-to-pdf",
+    "TIFF to PDF"
+   ],
+   [
+    "tiff-to-ico",
+    "TIFF to ICO"
+   ]
+  ]
+ },
+ "tiff-to-tga": {
+  "intro": [
+   "TIFF scanner-व-print master format है — हानिरहित, गहरे रंग, कभी-कभी बहु-page, और आकस्मिक साझा करने के लिए कहीं बहुत बड़ा। TGA game उद्योग का पुराना मुख्य साधन है — साफ़ alpha channel सहित बिना-compression pixel, उन engine व editor द्वारा पठनीय जो PNG समर्थन से पहले के हैं। वही बेमेल ठीक वह है जो TIFF को TGA में बदलना सुलझाता है।",
+   "TIFF में scan किया texture या print master उस game या 3D pipeline में जाना है जो TGA पढ़ती है; बदलना वही pixel बिना-compression, alpha सहित, उस layout में लिखता है जिसकी वे tool दशकों से अपेक्षा करते हैं। यह सब स्थानीय रूप से आपके browser में होता है — कुछ upload नहीं होता, जो अप्रकाशित artwork व व्यक्तिगत photo दोनों के लिए महत्वपूर्ण है। TIFF को master रखें और TGA को गंतव्य-आकार प्रति मानें।"
+  ],
+  "uses": [
+   "TIFF scan को game या 3D tool में TGA texture बनाएँ।",
+   "Print-master artwork TGA-आधारित pipeline में ले जाएँ।",
+   "पुराने texturing software के लिए उच्च-resolution TIFF बदलें।",
+   "वहाँ बिना-दबे pixel तैयार करें जहाँ tool chain TGA माँगे।"
+  ],
+  "watch": "बहु-page TIFF केवल अपना पहला page देता है, इसलिए जाँचें कि artwork किस page पर है। रंग गहराई भी 32-bit TGA में प्रति channel 8 bit तक समतल होती है — 16-bit print master अपनी अतिरिक्त tonal गुंजाइश खोता है, जो grading काम के लिए महत्वपूर्ण है पर game texture के लिए शायद ही। फ़ाइल आकार बड़ा रहता है, क्योंकि दोनों format बिना-compression हैं।",
+  "faqs": [
+   [
+    "क्या पारदर्शिता TIFF से TGA में सुरक्षित रहती है?",
+    "यदि TIFF में alpha channel है, तो वह TGA के 8 alpha bit में आता है। Alpha रहित TIFF पूरी तरह अपारदर्शी TGA देता है, क्योंकि ले जाने को कुछ नहीं है।"
+   ],
+   [
+    "क्या TIFF को TGA में बदलने से गुणवत्ता खोएगी?",
+    "Pixel प्रति channel 8 bit पर बिल्कुल वैसे रखे जाते हैं; TIFF की कोई 16-bit गहराई या अतिरिक्त page format स्वभाव से नहीं बचते।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी। यह TGA format का स्वयं होना है, आपके TIFF के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "जाँचें कि पहला page सही page था और texture गंतव्य tool में उलटा न हो।"
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ],
+   [
+    "tiff-to-pdf",
+    "TIFF to PDF"
+   ],
+   [
+    "tiff-to-icns",
+    "TIFF to ICNS"
+   ]
+  ]
+ },
+ "avif-to-icns": {
+  "intro": [
+   "सबसे नया web image format AVIF छोटा व सक्षम है — और browser से परे अधिकांश software द्वारा असमर्थित। ICNS Apple का icon bundle है, एक चित्र 16, 32, 64, 128, 256, 512 व 1024 pixel पर रखता है ताकि system को छोटी तस्वीर कभी बढ़ानी न पड़े। AVIF को ICNS में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "आधुनिक website से download किया artwork बढ़ते क्रम में AVIF में आता है, पर Mac icon वह नहीं हो सकता; बदलना AVIF decode करके उसे बहु-आकार ICNS bundle में बाँधता है जो macOS app, installer और folder के लिए load करता है। आपका browser आपके अपने device पर काम करता है, इसलिए चित्र उसे कभी नहीं छोड़ता। AVIF मूल रखें; ICNS गंतव्य को संतुष्ट करने के लिए है, master की जगह लेने के लिए नहीं।"
+  ],
+  "uses": [
+   "उस logo से macOS app icon बनाएँ जो आपके पास केवल AVIF में है।",
+   "AVIF artwork को installer या disk image के लिए ICNS में बाँधें।",
+   "Download किए AVIF illustration को Dock-तैयार bundle बनाएँ।",
+   "AVIF चित्र से Mac folder icon बनाएँ।"
+  ],
+  "watch": "AVIF की ताक़त छोटी फ़ाइल है, जिसका अर्थ अक्सर है source छोटा या भारी दबा है; Finder preview के लिए 512 या 1024 pixel तक बढ़ाया गया यह नरम दिख सकता है, और इसके compression artefacts ठीक वहाँ बैठते हैं जहाँ icon किनारे साफ़ चाहिए। सबसे बड़े, उच्चतम-गुणवत्ता AVIF से शुरू करें और भेजने से पहले 16-pixel आकार परखें।",
+  "faqs": [
+   [
+    "क्या AVIF पारदर्शिता ICNS में आती है?",
+    "हाँ। Artwork पारदर्शी चौकोर canvas पर केन्द्रित होता है और हर आकार PNG प्रविष्टि के रूप में रहता है, इसलिए साफ़ background वाला logo Dock में साफ़ रहता है।"
+   ],
+   [
+    "क्या AVIF को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "मौजूदा AVIF artefacts साथ आते हैं और छोटे आकार विवरण फेंकते हैं; conversion अपनी कोई और compression क्षति नहीं जोड़ता।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है। इसकी तुलना आरंभिक AVIF से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "पारदर्शी किनारों पर हल्की झालर पकड़ने के लिए हल्के व गहरे background पर preview देखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "avif-to-pdf",
+    "AVIF to PDF"
+   ],
+   [
+    "avif-to-ico",
+    "AVIF to ICO"
+   ]
+  ]
+ },
+ "avif-to-tga": {
+  "intro": [
+   "AVIF AV1 video codec से स्थिर चित्र दबाता है, अक्सर समकक्ष JPG के आधे आकार तक, और browser इसे अच्छे से दिखाते हैं; अधिकांश desktop software, game engine और पुराने pipeline अभी नहीं खोल पाते। TGA (Targa) वैकल्पिक alpha सहित true-colour pixel रखता है, लगभग कोई चतुराई नहीं, ठीक इसीलिए पुराने engine व modding tool अब भी इसे माँगते हैं। जब गंतव्य TGA पर अड़े, तो आपके पास के AVIF को बदलना सीधा रास्ता है।",
+   "आधुनिक asset source से texture और sprite AVIF में आते हैं, जबकि एक दौर के game engine और modding tool अब भी TGA पढ़ते हैं; बदलना AVIF को उस pipeline के लिए alpha सहित सादे बिना-compression pixel में decode करता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। AVIF मूल को master रखें; TGA गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "AVIF texture उस engine या mod tool में उपयोग करें जो केवल TGA लेता है।",
+   "पुरानी 2D game pipeline के लिए AVIF sprite बदलें।",
+   "3D texturing tool को AVIF download से बिना-दबे pixel दें।",
+   "उस software के लिए artwork तैयार करें जो AVIF से पहले का है।"
+  ],
+  "watch": "फ़ाइल के अत्यधिक बढ़ने की अपेक्षा रखें — AVIF छोटा होने के लिए है, यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए 100 KB AVIF 16 MB texture बन सकता है। यह गंतव्य format का स्वभाव है। बदलने के बाद किनारे भी जाँचें — alpha सीमा के आसपास AVIF artefacts TGA में स्थायी pixel बन जाते हैं।",
+  "faqs": [
+   [
+    "क्या AVIF से alpha channel सुरक्षित रहता है?",
+    "हाँ, जब मौजूद हो — TGA 8 alpha bit सहित 32-bit true-colour लिखा जाता है। पारदर्शिता रहित AVIF पूरी तरह अपारदर्शी TGA देता है।"
+   ],
+   [
+    "क्या AVIF को TGA में बदलने से गुणवत्ता खोएगी?",
+    "AVIF compression ने जो फेंका वह फेंका रहता है; TGA decode किए pixel बिल्कुल वैसे रखता है और नई हानि नहीं जोड़ता।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक AVIF की जगह गंतव्य format के स्वभाव पर निर्भर है — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "Texture पर आगे काम करने से पहले पुष्टि करें कि पारदर्शी क्षेत्र लक्ष्य engine में काले नहीं, पारदर्शी दिखें।"
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "avif-to-pdf",
+    "AVIF to PDF"
+   ],
+   [
+    "avif-to-icns",
+    "AVIF to ICNS"
+   ]
+  ]
+ },
+ "ico-to-docx": {
+  "intro": [
+   "ICO वह तरीका है जिससे Windows icon रखता है — shortcut, folder व program के लिए एक फ़ाइल में एक चित्र के कई छोटे रूप। DOCX Microsoft Word का document format है, जो paragraph, heading, सूची, तालिका और जुड़ी तस्वीरों को संरचना से बताता है ताकि document अब भी संपादित, टिप्पणी-योग्य और पुनः व्यवस्थित हो सके। ICO को DOCX में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "कभी-कभी icon को document के अंदर दिखना होता है — program का icon दिखाता user manual, software पर report, पुराने logo से बना letterhead — और एकमात्र प्रति Windows .ico है। बदलना icon तस्वीर को नए Word document में जोड़ता है जिसके आसपास आप फिर लिख सकते हैं। यह सब स्थानीय रूप से आपके browser में होता है — कुछ upload नहीं होता, जो अप्रकाशित artwork व व्यक्तिगत photo दोनों के लिए महत्वपूर्ण है। ICO को master रखें और DOCX को गंतव्य-आकार प्रति मानें।"
+  ],
+  "uses": [
+   "Program का ICO icon Word manual या report में डालें।",
+   "ICO से favicon या logo DOCX document में जोड़ें।",
+   "Word में icon artwork से letterhead या cover page शुरू करें।",
+   "Icon artwork उस व्यक्ति से साझा करें जो केवल Word document खोलता है।"
+  ],
+  "watch": "Document container है, विस्तार नहीं — जुड़ी तस्वीर icon अपने स्वाभाविक छोटे आकार पर है, अधिकतम 256 pixel, इसलिए page भर फैलाना उसे चौकोर करेगा। इसे document में स्वाभाविक आकार के पास रखें, जहाँ यह तेज़ दिखेगा, और याद रखें DOCX में icon की तस्वीर है — यह अब वह icon फ़ाइल नहीं जिसे Windows सौंप सके।",
+  "faqs": [
+   [
+    "क्या बाद में document संपादित कर सकता हूँ?",
+    "हाँ। परिणाम साधारण DOCX है जिसमें icon तस्वीर जुड़ी है; इसे Word या LibreOffice में खोलें, तस्वीर का आकार बदलें, और आसपास अपना text सामान्य रूप से लिखें।"
+   ],
+   [
+    "क्या ICO को DOCX में बदलने से गुणवत्ता खोएगी?",
+    "तस्वीर PNG के रूप में जुड़ती है, इसलिए pixel बिल्कुल सुरक्षित रहते हैं; सीमा page के अंदर icon का छोटा स्वाभाविक resolution है।"
+   ],
+   [
+    "DOCX फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — DOCX document भागों की zip है, इसलिए छोटी जुड़ी तस्वीर छोटा document बनाती है। यह DOCX format का स्वयं होना है, आपके ICO के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "DOCX download करने के बाद क्या जाँचूँ?",
+    "DOCX खोलें और तस्वीर वह आकार रखें जहाँ वह print preview में तेज़ दिखे, फिर आगे भेजें।"
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "ico-to-pdf",
+    "ICO to PDF"
+   ],
+   [
+    "ico-to-icns",
+    "ICO to ICNS"
+   ]
+  ]
+ },
+ "pdf-to-icns": {
+  "intro": [
+   "तैयार document PDF में रहते हैं क्योंकि layout स्थिर है — भेजने वाले ने जो देखा, प्राप्त करने वाला ठीक वही खोलता है। macOS पर app icon ICNS फ़ाइल है — वही artwork menu-bar छोटे से Finder-preview बड़े तक हर आकार में बँधा। PDF को ICNS में बदलना कुछ स्थापित किए बिना उन दो दुनियाओं के बीच जाने का तरीका है।",
+   "Logo या cover design अक्सर PDF में रहता है — brand sheet, proof, एक-page flyer — और Mac app या installer को वह artwork icon के रूप में चाहिए। बदलना PDF page render करके उससे बहु-आकार ICNS bundle बनाता है। आपका browser आपके अपने device पर काम करता है, इसलिए चित्र उसे कभी नहीं छोड़ता। PDF मूल रखें; ICNS गंतव्य को संतुष्ट करने के लिए है, master की जगह लेने के लिए नहीं।"
+  ],
+  "uses": [
+   "उस logo से macOS app icon बनाएँ जो PDF में रहता है।",
+   "PDF cover या brand चिह्न को installer के लिए ICNS में बाँधें।",
+   "एक-page PDF design को Dock-तैयार icon bundle बनाएँ।",
+   "PDF artwork वहाँ उपयोग करें जहाँ macOS .icns फ़ाइल पर अड़ा हो।"
+  ],
+  "watch": "पूरा page icon बनता है, हाशियों सहित, इसलिए A4 sheet पर सफ़ेद जगह में तैरता logo Dock आकार पर बिंदु बनकर सिकुड़ेगा। पहले PDF page को artwork के आसपास कसकर crop करें, या सफ़ेद चौकोर में छोटा चिह्न अपेक्षित रखें। Page का text 16 pixel पर अपठनीय होगा — icon आकृति के रूप में परखे जाते हैं, document के रूप में नहीं।",
+  "faqs": [
+   [
+    "PDF का कौन सा page icon बनता है?",
+    "पहला page icon के लिए render होता है। यदि artwork बाद के page पर है, तो बदलने से पहले वह page निकालकर या क्रम बदलकर आगे लाएँ।"
+   ],
+   [
+    "क्या PDF को ICNS में बदलने से गुणवत्ता खोएगी?",
+    "Render करना page को icon resolution पर स्थिर करता है; 1024 pixel से आगे की vector तेज़ी फेंकी जाती है, और छोटे आकार स्वभाव से बारीक विवरण खोते हैं।"
+   ],
+   [
+    "ICNS फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, ICNS कई PNG आकार एक फ़ाइल में बाँधता है, इसलिए यह एक छोटे चित्र से बड़ा पर कुल मिलाकर मामूली है। इसकी तुलना आरंभिक PDF से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "ICNS download करने के बाद क्या जाँचूँ?",
+    "Dock-आकार रूप जाँचें — चिह्न चौकोर का अधिकांश भरे और तुरंत पढ़ा जाए।"
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "pdf-to-ico",
+    "PDF to ICO"
+   ],
+   [
+    "pdf-to-tga",
+    "PDF to TGA"
+   ]
+  ]
+ },
+ "pdf-to-tga": {
+  "intro": [
+   "PDF document को page पर स्थिर कर देता है — हर अक्षर और चित्र दर्ज स्थिति पर — इसलिए वह हर screen या printer पर एक जैसा दिखता है, और तैयार document, form व proof PDF में ही भेजे जाते हैं। 3D व game pipeline में TGA कभी पूरी तरह मरा नहीं, क्योंकि इसका layout parse करना तुच्छ है और alpha channel ठीक वैसा व्यवहार करता है जैसा texture कलाकार अपेक्षा करते हैं। वही बेमेल ठीक वह है जो PDF को TGA में बदलना सुलझाता है।",
+   "PDF के रूप में मिला design, map या texture कभी-कभी उस game, 3D या पुरानी image pipeline में जाना होता है जो TGA पढ़ती है। बदलना PDF page को बिना-compression TGA pixel में render करता है जो pipeline सीधे ले सकती है। Conversion पूरी तरह आपके browser में चलता है, इसलिए artwork कहीं upload नहीं होता — उपयोगी जब चित्र अप्रकाशित, व्यक्तिगत या बस बड़ा हो। PDF मूल को master रखें; TGA गंतव्य के लिए आकार दी प्रति है।"
+  ],
+  "uses": [
+   "PDF design को game या 3D tool में TGA texture बनाएँ।",
+   "PDF map या diagram TGA-आधारित pipeline में लाएँ।",
+   "पुराने image software के लिए एक-page PDF artwork बदलें।",
+   "Texturing के लिए PDF proof से बिना-दबे pixel तैयार करें।"
+  ],
+  "watch": "Render करना एक-दिशा का द्वार है — text और vector आकृतियाँ चुने पैमाने पर स्थिर pixel बनती हैं, इसलिए pipeline की आवश्यकता के बराबर या अधिक आकार पर render करें; बाद में TGA बढ़ाना केवल धुंधला करता है। फ़ाइल भी बड़ी होगी, 32-bit बिना-compression, प्रति pixel लगभग चार byte, और बहु-page PDF अपने page render किए चित्रों के रूप में देता है, इसलिए पुष्टि करें कि इच्छित page मिला।",
+  "faqs": [
+   [
+    "क्या render आकार नियंत्रित कर सकता हूँ?",
+    "हाँ — बदलने से पहले scale या width तय करके page उस pixel आकार पर render करें जो texture को चाहिए। बड़ा render करके engine में घटाना छोटे render से सुरक्षित है।"
+   ],
+   [
+    "क्या PDF को TGA में बदलने से गुणवत्ता खोएगी?",
+    "Render आकार से आगे की vector व text तेज़ी खोती है; उस आकार के अंदर pixel alpha channel सहित बिल्कुल वैसे रखे जाते हैं।"
+   ],
+   [
+    "TGA फ़ाइल कितनी बड़ी होगी?",
+    "यह आपके आरंभिक PDF की जगह गंतव्य format के स्वभाव पर निर्भर है — यह TGA 32-bit बिना-compression है, प्रति pixel लगभग चार byte, इसलिए यह दबे source को बौना कर देगी परिणाम इस से परखें कि प्राप्त करने वाला tool उसे स्वीकार करे, मूल के आकार से तुलना से नहीं।"
+   ],
+   [
+    "TGA download करने के बाद क्या जाँचूँ?",
+    "अंतिम आकार पर TGA में text और रेखा काम देखें — वहाँ नरमी का अर्थ है render पैमाना बहुत कम था।"
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "pdf-to-icns",
+    "PDF to ICNS"
+   ],
+   [
+    "pdf-to-ico",
+    "PDF to ICO"
+   ]
+  ]
+ },
+ "ods-to-xml": {
+  "intro": [
+   "ODS LibreOffice Calc का खुला spreadsheet मानक है — sheet, formula और formatting एक ISO-मानक फ़ाइल में, जिसे Excel भी खोल सकता है; जहाँ एक ही vendor से बचना ज़रूरी हो वहाँ आम है। XML data को नाम वाले, अंदर-अंदर रखे जा सकने वाले tag और attribute में लपेटता है — लंबा पर स्वयं-वर्णनात्मक और schema से जाँच-योग्य; enterprise system, सरकारी feed और config format अब भी इस पर चलते हैं। ODS को XML में बदलना आपके browser में एक चरण में खाई पाटता है।",
+   "LibreOffice spreadsheet को उस system में जाना है जो XML बोलता है — enterprise import, सरकारी feed, साझेदार का integration। बदलना पहली sheet की पंक्तियों को संरचित XML तत्व बनाता है जिन्हें ऐसा system parse और validate कर सकता है। यह सब स्थानीय रूप से आपके browser में होता है — record कभी upload नहीं होते, जो महत्वपूर्ण है जब फ़ाइल में कुछ संवेदनशील हो। ODS को सत्य का source रखें और XML को सौंपना मानें।"
+  ],
+  "uses": [
+   "ODS sheet को XML-आधारित import या integration में डालें।",
+   "LibreOffice data को साझेदार या सरकारी system के लिए XML बनाएँ।",
+   "पंक्तियाँ संरचित तत्वों के रूप में export करें जिन्हें schema validate कर सके।",
+   "खुले-format spreadsheet को XML workflow में जोड़ें।"
+  ],
+  "watch": "केवल पहली sheet export होती है, इसलिए ज़रूरी data आगे लाएँ या पहले workbook बाँटें। Formula अपने गणना मानों के रूप में आते हैं, formatting और merged-cell layout नहीं बचते, और column heading तत्व नाम बनते हैं — space या चिह्न वाले heading वैध XML नामों में साफ़ होते हैं, इसलिए output tag प्राप्त करने वाले system की अपेक्षा से मिलाएँ।",
+  "faqs": [
+   [
+    "XML की संरचना क्या होती है?",
+    "Rows तत्व जिसमें प्रति spreadsheet पंक्ति एक row तत्व, और हर column उसके heading से नामित child तत्व के रूप में। यह सादा, अनुमानित XML है जिसे अधिकांश importer और XSLT transform आसानी से संभालते हैं।"
+   ],
+   [
+    "क्या ODS को XML में बदलने से कोई data खोएगा?",
+    "मान बचते हैं; formula, formatting, chart और अतिरिक्त sheet नहीं — यहाँ XML तालिका का data रखता है, workbook की प्रस्तुति नहीं।"
+   ],
+   [
+    "XML फ़ाइल कितनी बड़ी होगी?",
+    "यह अपेक्षित रखें — XML हर मान के आसपास तत्व नाम दोहराता है, इसलिए यह कच्ची तालिका के आकार से कई गुना है। यह XML format का स्वयं होना है, आपके ODS के साथ कुछ गलत होने का संकेत नहीं।"
+   ],
+   [
+    "XML download करने के बाद क्या जाँचूँ?",
+    "XML खोलें और प्राप्त करने वाले system को देने से पहले पुष्टि करें कि तत्व नाम और कुछ ज्ञात पंक्ति मान sheet से मिलते हैं।"
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-pdf",
+    "ODS to PDF"
+   ],
+   [
+    "ods-to-json",
+    "ODS to JSON"
+   ],
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ],
+   [
+    "ods-to-sql",
+    "ODS to SQL"
+   ]
+  ]
+ },
+ "tsv-to-xml": {
+  "intro": [
+   "TSV सादे text में लिखी तालिका है जिसमें मानों के बीच comma की जगह tab होता है, जिससे comma वाले मानों की समस्या टलती है; यह bioinformatics, log processing और Unix pipeline में आम है। XML data को नाम वाले, अंदर-अंदर रखे जा सकने वाले tag और attribute में लपेटता है — लंबा पर स्वयं-वर्णनात्मक और schema से जाँच-योग्य; enterprise system, सरकारी feed और config format अब भी इस पर चलते हैं। जब गंतव्य XML पर अड़े, तो आपके पास के TSV को बदलना सीधा रास्ता है।",
+   "Tab-separated data database, bioinformatics tool और log pipeline से निकलता है, जबकि प्राप्त करने वाला system XML अपेक्षा करता है। बदलना हर TSV पंक्ति को संरचित तत्वों में लपेटता है, header पंक्ति को तत्व नाम बनाकर। आपका browser आपके अपने device पर काम करता है, इसलिए data उसे कभी नहीं छोड़ता। TSV मूल रखें; XML प्राप्त करने वाले system के लिए आकार दिया है।"
+  ],
+  "uses": [
+   "TSV output को XML-आधारित import या integration में डालें।",
+   "Tab-separated export को संरचित XML तत्व बनाएँ।",
+   "साझेदार system को कच्चे TSV dump की जगह XML दें।",
+   "Unix data pipeline को XML workflow में जोड़ें।"
+  ],
+  "watch": "पहली पंक्ति heading मानी जाती है और तत्व नाम बनती है, इसलिए header रहित TSV अपनी पहली data पंक्ति tag नामों में खोता है — यदि header न हो तो पहले जोड़ें। मान लिखे अनुसार text हैं; संख्या और तिथि typed नहीं होते, और भटका tab रखने वाला मान उस पंक्ति के column खिसकाएगा, इसलिए output में खाली field वाली पंक्तियाँ देखें।",
+  "faqs": [
+   [
+    "Source के रूप में CSV पर TSV क्यों चुनें?",
+    "क्योंकि comma रखने वाले मानों को TSV में quoting नहीं चाहिए, export अक्सर साफ़ होते हैं। किसी भी तरह XML परिणाम एक ही आकार का है — नामित तत्वों की पंक्तियाँ जिन्हें प्राप्त करने वाला system validate कर सके।"
+   ],
+   [
+    "क्या TSV को XML में बदलने से कोई data खोएगा?",
+    "Text मान बिल्कुल वैसे आते हैं; TSV में खोने को formatting या typing नहीं है, और XML में कोई गढ़ी नहीं जाती।"
+   ],
+   [
+    "XML फ़ाइल कितनी बड़ी होगी?",
+    "व्यवहार में, XML हर मान के आसपास तत्व नाम दोहराता है, इसलिए यह कच्ची तालिका के आकार से कई गुना है। इसकी तुलना आरंभिक TSV से नहीं, गंतव्य जो स्वीकार करे उससे करें।"
+   ],
+   [
+    "XML download करने के बाद क्या जाँचूँ?",
+    "XML में पहली और अंतिम पंक्ति TSV से मिलाएँ, विशेषकर खाली मान वाली कोई पंक्ति।"
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "tsv-to-json",
+    "TSV to JSON"
+   ],
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ],
+   [
+    "tsv-to-sql",
+    "TSV to SQL"
+   ]
+  ]
+ },
+ "yaml-to-sql": {
+  "intro": [
+   "YAML घोंसलेदार data को bracket की जगह indentation से बताता है, इसलिए यह मनुष्य द्वारा संपादन-योग्य config मानक है — CI pipeline, container, deployment फ़ाइल और application setting। SQL script सादा text है जिसमें तालिका फिर बनाने और पंक्तियों से भरने के कथन होते हैं; कोई भी database इसे चला सकता है, इसलिए tabular data को database में ले जाने का यह सबसे वहनीय तरीका है। YAML को SQL में बदलना आपके पास की चीज़ को उस रूप में फिर बाँधता है जिसकी अगला tool, system या व्यक्ति अपेक्षा करता है।",
+   "Config-आकार YAML कभी-कभी असली record रखता निकलता है — product, user या setting की सूची जो अब database में होनी चाहिए। बदलना उन record को CREATE TABLE और INSERT कथनों में समतल करता है जिन्हें कोई भी database चला सकता है। Conversion पूरी तरह आपके browser में चलता है, इसलिए data कहीं upload नहीं होता — मूल्यवान जब फ़ाइल में record, setting या कुछ ऐसा हो जो आप अजनबी के server में नहीं डालेंगे। YAML मूल रखें; SQL सौंपने की प्रति है।"
+  ],
+  "uses": [
+   "YAML record तैयार SQL से database तालिका में load करें।",
+   "वस्तुओं की YAML सूची को import के लिए INSERT कथन बनाएँ।",
+   "Config में रखा data उचित तालिका में ले जाएँ।",
+   "संरचित YAML से वहनीय SQL script बनाएँ।"
+  ],
+  "watch": "SQL तालिकाएँ समतल होती हैं, YAML घोंसलेदार — घोंसलेदार object बिंदु वाले column नाम बनते हैं और सूचियाँ समतल या जुड़ती हैं, जो आपके वास्तव में चाहे schema से मेल न खाए। Column प्रकार मानों से अनुमानित होते हैं, खाली field NULL बनते हैं, और तालिका नाम आपकी फ़ाइल नाम से आता है — किसी महत्वपूर्ण चीज़ पर चलाने से पहले script एक बार पढ़ें।",
+  "faqs": [
+   [
+    "यदि मेरा YAML सूची नहीं, एक mapping हो तो?",
+    "यह एक-पंक्ति तालिका बनता है, हर key column के रूप में। यदि record बड़े document की एक key के नीचे हों, तो वह सूची खोजकर पंक्तियों के रूप में उपयोग होती है।"
+   ],
+   [
+    "क्या YAML को SQL में बदलने से कोई data खोएगा?",
+    "Scalar मान अनुमानित प्रकारों सहित बचते हैं; YAML comment, anchor और क्रम की बारीकियाँ नहीं, क्योंकि SQL के पास उन्हें रखने की जगह नहीं है।"
+   ],
+   [
+    "SQL फ़ाइल कितनी बड़ी होगी?",
+    "लगभग data की मात्रा के अनुपात में — हर पंक्ति पठनीय INSERT text बनती है, इसलिए script पंक्ति व column संख्या के साथ बढ़ती है पहली पंक्तियों पर एक नज़र byte संख्या से अधिक बताती है।"
+   ],
+   [
+    "SQL download करने के बाद क्या जाँचूँ?",
+    "Script पहले अस्थायी database पर चलाएँ और पंक्तियाँ अपने YAML record से गिनकर मिलाएँ।"
+   ]
+  ],
+  "tools": [
+   [
+    "yaml-to-pdf",
+    "YAML to PDF"
+   ],
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "yaml-to-csv",
+    "YAML to CSV"
+   ],
+   [
+    "yaml-to-xml",
+    "YAML to XML"
+   ]
+  ]
+ }
+}

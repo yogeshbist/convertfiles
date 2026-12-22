@@ -3764,6 +3764,128 @@ for _m in MOCKTESTS:
         '<div class="mt-btnrow"><button class="btn primary" id="mt-submit2" style="width:100%">Submit Test</button></div>'
         '</div></div></section>')
     _tb.append('<section id="mt-result" hidden></section>')
+    # Static content block (audit 22 Dec 2026, P1-6 / Top-5 Fix 4): the mock
+    # detail page was thin static HTML (~769 words, FAQ 0) — pattern spec,
+    # topics and the exam/Form Kit links lived only in JS (start chips +
+    # result screen), invisible to crawlers and to anyone who does not
+    # finish the test. This block sits BELOW the test UI (start flow
+    # untouched, result-screen tool strip in app.js unchanged) and states
+    # only what mocktests.json / the question file / exams.json already
+    # hold: counts, minutes, negative marking, section split, the topics
+    # actually asked (counted from the questions, never an invented
+    # syllabus), the question language (detected from the questions), the
+    # linked exam page and that exam's own Form Kit tools. Hindi mock
+    # DETAIL pages do not exist (only the /hi/mock-tests/ hub), so this
+    # lands on the EN detail pages; the copy keeps the page's Hinglish
+    # voice.
+    _is_model_pre = _m.get('kind') == 'model'
+    _exam = _EXAM_BY_SLUG.get(_m.get('exam_slug') or '')
+    _neg_s = str(_m['neg'])
+    _neg_zero = _neg_s in ('0', '0.0')
+    _neg_txt = 'koi negative marking nahi' if _neg_zero else 'har galat jawab par −%s mark' % _neg_s
+    _topic_counts = {}
+    for _q in _qs:
+        if _q.get('topic'):
+            _topic_counts[_q['topic']] = _topic_counts.get(_q['topic'], 0) + 1
+    _top_topics = sorted(_topic_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:12]
+    _dev_q = sum(1 for _q in _qs if re.search(r'[\u0900-\u097F]', _q.get('q') or ''))
+    if _dev_q == _nq:
+        _lang_txt = 'Is test ke saare sawal Hindi me hain.'
+    elif _dev_q:
+        _lang_txt = 'Is test me kuch sawal Hindi me aur kuch English me hain (%d sawal Hindi me).' % _dev_q
+    else:
+        _lang_txt = 'Is test ke saare sawal English me hain.'
+    _kind_txt = ('Ye ek model (sample) paper hai — official exam pattern par humare banaye hue original questions, board ke asal questions nahi.'
+                 if _is_model_pre else
+                 'Ye asal previous-year paper hai (%s), online test ke roop me.' % _m['paper_en'])
+    _sec_spec = ''.join('<tr><td><b>%s</b></td><td>%d</td><td>%d</td></tr>' % (esc(s), n, n)
+                        for s, n in _m['sections'])
+    _topic_rows = ''.join('<tr><td>%s</td><td>%d</td></tr>' % (esc(t), n) for t, n in _top_topics)
+    _sb = ['<section class="mt-card mt-static" aria-label="Test ki jaankari">']
+    _sb.append('<h2 class="mt-h">%s — Exam Pattern aur Test ki Jaankari</h2>' % esc(_m['crumb_en']))
+    _sb.append('<p>%s Is free online mock test me <b>%d questions</b> hain, <b>%d minute</b> ka timer hai aur '
+               'kul <b>%d marks</b> hain — har sahi jawab par +1 mark, %s, aur khali chhoda sawal 0. '
+               'Submit karte hi score, accuracy aur topic-wise feedback turant milta hai. Koi sign-up ya login nahi chahiye.</p>'
+               % (esc(_kind_txt), _nq, _m['minutes'], _nq, _neg_txt))
+    _sb.append('<h3 class="mt-h3">Pattern — section-wise questions aur marks</h3>'
+               '<div class="mt-tablewrap"><table class="mt-table">'
+               '<tr><th>Section</th><th>Questions</th><th>Marks</th></tr>' + _sec_spec +
+               '<tr><td><b>Kul (Total)</b></td><td><b>%d</b></td><td><b>%d</b></td></tr></table></div>'
+               '<p class="mt-small">Samay: %d minute · Sahi jawab: +1 · Galat jawab: %s · Khali chhoda: 0</p>'
+               % (_nq, _nq, _m['minutes'], '0 (koi katauti nahi)' if _neg_zero else '−' + _neg_s))
+    if _topic_rows:
+        _sb.append('<h3 class="mt-h3">Is test ke mukhya topics</h3>'
+                   '<p>Neeche wahi topics hain jo is test ke sawalon me asal me aaye hain, sawalon ki ginti ke saath — '
+                   'taiyaari me inhi par sabse zyada dhyaan do. Result ke baad topic-wise feedback batayega ki kaun sa topic kamzor hai.</p>'
+                   '<div class="mt-tablewrap"><table class="mt-table">'
+                   '<tr><th>Topic</th><th>Questions</th></tr>' + _topic_rows + '</table></div>')
+    _sb.append('<h3 class="mt-h3">Test kaise dein — step by step</h3><ol class="mt-inst">'
+               '<li>Upar <b>Start Test</b> dabao — %d minute ka timer turant shuru ho jayega, bilkul asal exam hall ki tarah.</li>' % _m['minutes'] +
+               '<li>Har sawal ke 4 options me se ek chuno. <b>Clear</b> se jawab hatege, <b>Mark for Review</b> se sawal baad ke liye chinhit hoga, aur question palette se kisi bhi sawal par seedha ja sakte ho.</li>'
+               '<li>%s — isliye jin sawalon me bilkul andaza nahi, unhe khali chhodna samajhdari hai.</li>' % (
+                   'Is test me negative marking nahi hai' if _neg_zero else
+                   'Har galat jawab par −%s mark katega' % _neg_s) +
+               '<li><b>Submit Test</b> dabate hi (ya samay khatm hote hi apne aap) result turant dikhega — score, accuracy, section-wise aur topic-wise feedback ke saath.</li>'
+               '<li>Result ke baad kamzor topics theek karke yehi test kuch din baad dobara do aur score compare karo. Jawab kahin save nahi hote, isliye test kitni bhi baar de sakte ho.</li></ol>')
+    if _exam:
+        _stage = exam_stage(_exam)
+        if _stage == 'open' and _exam['dates']['apply_end'] >= datetime.date.today().isoformat():
+            _exam_line = ('Form abhi khula hai — last date <b>%s</b>. Eligibility, fees, photo-signature size aur official apply link exam ke apne page par hai.'
+                          % dstr(_exam['dates']['apply_end']))
+        elif _stage == 'open':
+            _exam_line = ('Form ki last date <b>%s</b> thi — taaza sthiti (correction window, admit card, exam date) exam ke apne page par check karo.'
+                          % dstr(_exam['dates']['apply_end']))
+        elif _stage == 'result-out':
+            _exam_line = 'Is exam ka result aa chuka hai — result aur official links exam ke apne page par hain. Ye test agle cycle ki taiyaari ke liye hai.'
+        else:
+            _exam_line = 'Form band ho chuka hai — admit card, exam aur result updates exam ke apne page par milenge. Ye test taiyaari ke liye hai.'
+        _sb.append('<h3 class="mt-h3">%s — exam ki poori jaankari</h3><p>%s</p>'
+                   '<div class="mt-btnrow"><a class="btn primary" href="/exam-forms/%s/">%s — Exam Page Dekho</a>'
+                   '<a class="btn" href="/exam-forms/">Saare Khule Forms</a>'
+                   '<a class="btn" href="/mock-tests/">Saare Mock Tests</a></div>'
+                   % (esc(_m['crumb_en']), _exam_line, _exam['slug'], esc(_exam['en']['name'])))
+        _kit_cards = []
+        for _k in _exam['en'].get('kit') or []:
+            if isinstance(_k, dict) and _k.get('tool'):
+                _kslug = kit_tool_slug(_k['tool'], _k.get('title') or '', _k.get('text') or '')
+                _kit_cards.append('<div class="kitcard"><h3>%s</h3><p>%s</p>'
+                                  '<a class="btn primary" href="/%s/">%s</a></div>'
+                                  % (esc(_k.get('title') or ''), esc(_k.get('text') or ''),
+                                     _kslug, esc(tool_btn_label(_kslug))))
+        if not _kit_cards:
+            _kit_cards = ['<div class="kitcard"><h3>Photo resize karo</h3><p>Form ke liye photo ko sahi size aur KB me karo — browser me hi, kuch upload nahi hota.</p><a class="btn primary" href="/resize-image/">Resize Image</a></div>',
+                          '<div class="kitcard"><h3>Photo/signature compress karo</h3><p>Photo ya signature ki file ko form ki KB limit ke andar lao.</p><a class="btn primary" href="/compress-image/">Compress Image</a></div>',
+                          '<div class="kitcard"><h3>Document PDF chhota karo</h3><p>Certificate ya document PDF badi hai to use form ki limit ke andar compress karo.</p><a class="btn primary" href="/compress-pdf/">Compress PDF</a></div>']
+        _gsl = (_exam.get('guide') or {}).get('en')
+        _guide_line = ''
+        if _gsl and _gsl in GUIDE_BY_SLUG:
+            _guide_line = ('<p>Photo aur signature ke niyam poori detail me chahiye? <a href="/guides/%s/"><b>%s</b></a></p>'
+                           % (_gsl, esc(GUIDE_BY_SLUG[_gsl]['title'])))
+        _sb.append('<h3 class="mt-h3">Form Kit — photo, signature aur document yahin taiyaar karo (free)</h3>'
+                   '<div class="kit">%s</div>%s'
+                   '<p class="mt-small">Saare tools tumhare browser me hi chalte hain — koi file upload nahi hoti, koi sign-up nahi.</p>'
+                   % (''.join(_kit_cards), _guide_line))
+    _mt_faqs = [
+        ('Kya ye %s mock test free hai? Login ya sign-up chahiye?' % _m['crumb_en'],
+         'Haan, bilkul free hai. Koi login, sign-up, payment ya app install nahi chahiye — test seedha tumhare browser me chalta hai aur tumhare jawab kahin save nahi hote.'),
+        ('Kya ye board ka asal paper hai?' if _is_model_pre else 'Kya ye asal previous-year paper hai?',
+         ('Nahi — ye ek model (sample) paper hai: official exam pattern (%d questions, %d minute, %s) par humare banaye hue original questions. Board ke asal questions nahi hain, aur hum ye dawa nahi karte ki yehi sawal asal exam me aayenge.'
+          % (_nq, _m['minutes'], _neg_txt)) if _is_model_pre else
+         ('Haan — %s. Wahi paper yahan online test ke roop me diya gaya hai, timer aur negative marking ke saath. Ye sirf practice ke liye hai; hum ye dawa nahi karte ki yehi sawal aane wale exam me aayenge.'
+          % _m['paper_en'])),
+        ('Result kab milega? Kya turant score dikhega?',
+         'Haan, submit karte hi turant. Score (%d marks me se, negative marking ke baad), accuracy, section-wise aur topic-wise feedback — sab usi samay dikhta hai. Agar %d minute ka samay khatm ho jaye to test apne aap submit ho jata hai.'
+         % (_nq, _m['minutes'])),
+        ('Negative marking kitni hai?',
+         ('Is test me koi negative marking nahi hai — galat jawab par 0, sahi par +1. Isliye har sawal attempt karna faydemand hai.'
+          if _neg_zero else
+          'Har sahi jawab par +1 mark, har galat jawab par −%s mark, aur khali chhode sawal par 0. Jin sawalon me bilkul andaza nahi hai, unhe khali chhodna is paper me faydemand hai.' % _neg_s)),
+        ('Sawal Hindi me hain ya English me?', _lang_txt),
+    ]
+    _sb.append('<h3 class="mt-h3">Aksar puche jaane wale sawal (FAQ)</h3><div class="faq">'
+               + ''.join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in _mt_faqs)
+               + '</div></section>')
+    _tb.append(''.join(_sb))
     _tb.append(
         '<div class="mt-card"><h3 class="mt-h3" style="margin-top:0">Roz ke exam updates — channel join karo</h3>'
         '<div class="chan-join">'
@@ -3793,9 +3915,12 @@ for _m in MOCKTESTS:
                 'timeRequired': 'PT%dM' % _m['minutes'],
                 'about': {'@type': 'Thing', 'name': _m['crumb_en']},
                 'publisher': {'@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/'}}
+    _mt_faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
+                  'mainEntity': [{'@type': 'Question', 'name': q,
+                                  'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _mt_faqs]}
     _tpage = replace_block(BASE, 'page:meta', page_meta(
         _mt_title, _mt_desc,
-        'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld, _quiz_ld]))
+        'mock-tests/' + _m['slug'] + '/', jsonld=[_tc_ld, _quiz_ld, _mt_faq_ld]))
     _tpage = replace_block(_tpage, 'page:body', '\n'.join(_tb))
     _tpage = _tpage.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>%s — Mock Test</h1>' % esc(_m['crumb_en']))
     _tpage = _tpage.replace(HERO_P, ('<p>Official pattern par bana model (sample) paper, online test ke roop me — %d minute timer, instant result aur topic-wise feedback. Free, no sign-up.</p>' % _m['minutes']) if _is_model else

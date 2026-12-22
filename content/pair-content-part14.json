@@ -1,0 +1,1227 @@
+{
+ "xls-to-tsv": {
+  "intro": [
+   "XLS is the old binary Excel format, still produced by legacy systems, bank exports and government portals. TSV is a table as plain text — one row per line, values separated by tabs — that every database, script and Unix tool can read. Converting XLS to TSV strips the spreadsheet down to raw data for processing.",
+   "Data pipelines, bioinformatics tools and log processors prefer TSV because tabs rarely appear inside values, avoiding CSV's quoting tangles. If your old Excel file must feed such a system, TSV is the clean handover. Conversion runs in your browser, so financial data is never uploaded. Before loading the TSV anywhere, open it once in a text editor and check that headers, date formats and identifier codes look exactly as the receiving system expects, because plain text preserves whatever it is given."
+  ],
+  "uses": [
+   "Feed an old Excel export into a data pipeline that expects TSV.",
+   "Extract raw rows from XLS for scripts and database loading.",
+   "Avoid CSV quoting problems when values contain commas.",
+   "Move legacy spreadsheet data into Unix and bioinformatics tools."
+  ],
+  "watch": "TSV is one flat table: multiple sheets, formulas, formatting and cell types are lost — formulas become their calculated values, dates become text. Only the sheet being converted survives, so convert each needed sheet separately. Keep the XLS original if formatting or formulas matter later.",
+  "faqs": [
+   [
+    "Why TSV instead of CSV?",
+    "Tabs almost never occur inside data values, so TSV avoids the quoting and escaping mess CSV creates when values contain commas."
+   ],
+   [
+    "What happens to formulas?",
+    "They are replaced by their last calculated values. TSV stores data only — no formulas, formatting or multiple sheets."
+   ],
+   [
+    "Which sheet is converted?",
+    "The active or first sheet's data becomes the TSV. For multi-sheet workbooks, convert each sheet you need separately."
+   ],
+   [
+    "Will dates and numbers stay correct?",
+    "Values are written as text as displayed. Check date formats and leading zeros in the TSV before loading it into another system."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-xls",
+    "TSV to XLS"
+   ],
+   [
+    "xls-to-pdf",
+    "XLS to PDF"
+   ],
+   [
+    "xls-to-docx",
+    "XLS to DOCX"
+   ],
+   [
+    "xls-to-csv",
+    "XLS to CSV"
+   ]
+  ]
+ },
+ "ods-to-tsv": {
+  "intro": [
+   "ODS is LibreOffice Calc's open spreadsheet format — sheets, formulas and formatting in an ISO standard. TSV is a table reduced to plain text with tab separators, the lingua franca of data pipelines and Unix tools. Converting ODS to TSV extracts the raw rows for processing elsewhere.",
+   "When Calc data must enter a script, a database loader or a bioinformatics tool, TSV avoids CSV's comma-quoting problems because tabs rarely appear inside values. The extraction happens in your browser, so the spreadsheet is never uploaded to a server. A quick look at the first few rows in a text editor is worthwhile, since it reveals immediately whether headers, dates and codes survived in the exact form your pipeline or database expects to receive."
+  ],
+  "uses": [
+   "Feed LibreOffice Calc data into a pipeline expecting TSV.",
+   "Extract plain rows from ODS for scripts and database import.",
+   "Share table data without CSV quoting complications.",
+   "Move Calc data into Unix tools that read tab-separated text."
+  ],
+  "watch": "Only data survives: formulas become values, formatting vanishes, and a multi-sheet workbook yields one table at a time. Dates and numbers are written as displayed text, so verify formats before another system consumes them. Keep the ODS as the living spreadsheet; TSV is a data snapshot.",
+  "faqs": [
+   [
+    "Why choose TSV over CSV?",
+    "Tabs seldom occur in real data, so TSV needs almost no quoting. CSV breaks or complicates whenever values contain commas."
+   ],
+   [
+    "What happens to formulas and sheets?",
+    "Formulas become their calculated values, and one sheet converts at a time. Formatting and cell types do not travel."
+   ],
+   [
+    "Will another program read it correctly?",
+    "Yes — TSV is plain text with tabs, readable by databases, Python, R, awk and virtually every data tool."
+   ],
+   [
+    "Should I keep the ODS file?",
+    "Absolutely. The ODS remains your editable spreadsheet; the TSV is a flat export for processing or transfer."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-ods",
+    "TSV to ODS"
+   ],
+   [
+    "ods-to-pdf",
+    "ODS to PDF"
+   ],
+   [
+    "ods-to-docx",
+    "ODS to DOCX"
+   ],
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ]
+  ]
+ },
+ "tsv-to-xls": {
+  "intro": [
+   "TSV is a table as plain text — rows separated by lines, values by tabs — produced by databases, scripts and scientific tools. XLS is the old Excel format that legacy office systems, banks and government portals still demand. Converting TSV to XLS puts plain data into a spreadsheet those systems accept.",
+   "The situation is common in offices: data arrives from a technical system as TSV, but the desk, portal or old software wants an Excel file. This conversion bridges that gap in your browser, with the data never uploaded anywhere. Once the file is in Excel, freezing the header row and setting sensible column widths makes the data far easier for the receiving desk to read, sort and print without further help from you."
+  ],
+  "uses": [
+   "Turn database TSV exports into Excel files for an office desk.",
+   "Give tab-separated data to legacy systems that demand XLS.",
+   "Open scientific TSV output in old Excel-based workflows.",
+   "Package plain table data as a spreadsheet for sharing."
+  ],
+  "watch": "XLS is a dated format: it caps at 65,536 rows, so large TSV files will truncate, and modern Excel features are absent. Values that look like numbers or dates may be reinterpreted by Excel — check codes with leading zeros. If the recipient has modern Excel, XLSX is the better destination.",
+  "faqs": [
+   [
+    "Why XLS instead of XLSX?",
+    "Only because some legacy system demands it. XLSX is superior in every way — more rows, better features — and every modern Excel opens it."
+   ],
+   [
+    "What if my TSV has more than 65,536 rows?",
+    "XLS cannot hold them; rows beyond the limit are lost. Split the data or convert to XLSX instead."
+   ],
+   [
+    "Will leading zeros survive?",
+    "Excel may treat 00123 as the number 123. Check ID and code columns after converting, and format them as text if needed."
+   ],
+   [
+    "Does the TSV need a header row?",
+    "No, but a header row becomes the first spreadsheet row, which helps whoever opens the XLS understand the columns."
+   ]
+  ],
+  "tools": [
+   [
+    "xls-to-tsv",
+    "XLS to TSV"
+   ],
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "tsv-to-docx",
+    "TSV to DOCX"
+   ],
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ]
+  ]
+ },
+ "tsv-to-ods": {
+  "intro": [
+   "TSV is plain-text table data — tab-separated values from databases, scripts and scientific instruments. ODS is LibreOffice Calc's open spreadsheet format, where data gains formulas, formatting, filters and charts. Converting TSV to ODS turns raw rows into a working spreadsheet in the open-standard world.",
+   "Analysts and offices running LibreOffice receive TSV exports constantly; opening them as proper Calc workbooks makes sorting, pivoting and reporting possible. The conversion runs in your browser, so the data is never uploaded to a server. After converting, freezing the header row, adding filters and setting column widths in Calc turns the raw export into a workbook colleagues can sort, search and print without asking you for another version. Because tabs are unambiguous, even data full of commas, quotes and decimal points lands in the correct columns, which is precisely why technical systems export TSV in the first place."
+  ],
+  "uses": [
+   "Open database TSV exports as LibreOffice Calc workbooks.",
+   "Analyse tab-separated data with Calc formulas and filters.",
+   "Turn scientific TSV output into a formatted spreadsheet.",
+   "Share plain data as an open-standard ODS document."
+  ],
+  "watch": "Excel-style reinterpretation applies here too: values resembling dates or numbers may be converted, and leading zeros in codes can vanish. Check identifier columns after converting. The TSV itself has no formatting to lose, so what you gain is purely the spreadsheet environment around the data.",
+  "faqs": [
+   [
+    "Will columns split correctly?",
+    "Yes — tabs are unambiguous separators, which is TSV's great advantage over CSV. Each tab becomes a column boundary."
+   ],
+   [
+    "What about leading zeros and dates?",
+    "Calc may interpret 00123 as 123 and date-like text as dates. Inspect code and date columns, and set text format where identity matters."
+   ],
+   [
+    "Why ODS instead of XLSX?",
+    "ODS is the open ISO standard and Calc's native format. XLSX suits recipients who live in Microsoft Excel."
+   ],
+   [
+    "Can I add formulas afterwards?",
+    "Fully — the ODS is a normal Calc workbook. Add formulas, filters, charts and formatting as with any spreadsheet."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-tsv",
+    "ODS to TSV"
+   ],
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "tsv-to-docx",
+    "TSV to DOCX"
+   ],
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ]
+  ]
+ },
+ "xls-to-docx": {
+  "intro": [
+   "XLS is the legacy Excel spreadsheet; DOCX is Word's document format. They seem unrelated until an office asks for spreadsheet data inside a report: a table of marks, a price list, an attendance sheet that must appear in a Word document with headings and explanation around it. Converting XLS to DOCX makes that table part of a document.",
+   "Teachers, clerks and report writers do this constantly — data lives in an old Excel file, but the submission, circular or report must be a Word document. The table is placed into the DOCX in your browser, so records are never uploaded. Adding a title, a date and one line explaining where the numbers came from makes the document self-explanatory, which matters when it circulates beyond the people who saw the original spreadsheet."
+  ],
+  "uses": [
+   "Put an old Excel table into a Word report or circular.",
+   "Turn marks or attendance sheets into document tables.",
+   "Send spreadsheet data as a DOCX with explanation around it.",
+   "Embed a price list from XLS in a formal Word document."
+  ],
+  "watch": "A document table is a snapshot: formulas become values, and editing the DOCX does not update the spreadsheet. Very wide sheets may overflow the page and need landscape orientation or smaller fonts in Word. If the recipient needs to calculate, send the spreadsheet itself; DOCX is for presenting.",
+  "faqs": [
+   [
+    "Do formulas come into the DOCX?",
+    "No — cells arrive as their calculated values in a Word table. The document presents results; it does not compute."
+   ],
+   [
+    "What if the sheet is very wide?",
+    "The table may stretch beyond the page. Switch the document to landscape or reduce font size in Word after converting."
+   ],
+   [
+    "Which sheet is converted?",
+    "The data sheet becomes the document table. For multi-sheet workbooks, convert the sheet you need, or repeat for each."
+   ],
+   [
+    "Can I edit the table in Word?",
+    "Yes — it is a normal Word table. Restyle it, add headings and write around it like any document content."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "jpg-to-docx",
+    "JPG to DOCX"
+   ],
+   [
+    "xls-to-pdf",
+    "XLS to PDF"
+   ],
+   [
+    "pdf-to-docx",
+    "PDF to DOCX"
+   ]
+  ]
+ },
+ "xls-to-sql": {
+  "intro": [
+   "XLS spreadsheets from legacy systems often hold data that really belongs in a database — customer lists, inventories, old records. SQL is the language databases speak, and a .sql script of CREATE TABLE and INSERT statements can recreate a table anywhere. Converting XLS to SQL is the bridge from spreadsheet to database.",
+   "Developers migrating office data, and offices handing records to a software team, use this instead of typing rows by hand or fighting import wizards. The script is generated in your browser, so the underlying records are never uploaded to a server. Naming the table clearly and keeping a note of which spreadsheet and date it came from saves confusion later, especially when several similar registers are migrated into the same database over time."
+  ],
+  "uses": [
+   "Load legacy Excel records into MySQL, PostgreSQL or SQLite.",
+   "Hand spreadsheet data to a developer as ready SQL statements.",
+   "Migrate an old XLS register into a proper database table.",
+   "Create insert scripts from office spreadsheets without manual typing."
+  ],
+  "watch": "Column types are inferred from cell values, so check the generated schema — codes with leading zeros must stay text, and dates need the right type. Formulas become values, and only one sheet converts at a time. Review the script before running it on a production database, as with any generated SQL.",
+  "faqs": [
+   [
+    "Which databases can run the script?",
+    "Standard INSERT syntax works in MySQL, PostgreSQL, SQLite and SQL Server with minor dialect differences. Review quoting and types for your target."
+   ],
+   [
+    "How are column types chosen?",
+    "They are inferred from the data — numbers, dates and text. Inspect the CREATE TABLE statement and adjust types before importing."
+   ],
+   [
+    "What happens to formulas?",
+    "Cells contribute their calculated values. The database receives data, not spreadsheet logic."
+   ],
+   [
+    "Is it safe to run directly?",
+    "Review first. Check table name, types and a few rows, and test on a copy before touching production data."
+   ]
+  ],
+  "tools": [
+   [
+    "xls-to-pdf",
+    "XLS to PDF"
+   ],
+   [
+    "xls-to-docx",
+    "XLS to DOCX"
+   ],
+   [
+    "xls-to-csv",
+    "XLS to CSV"
+   ],
+   [
+    "csv-to-sql",
+    "CSV to SQL"
+   ]
+  ]
+ },
+ "xls-to-md": {
+  "intro": [
+   "XLS is the legacy Excel spreadsheet; Markdown is the plain-text format of documentation, READMEs and wikis, where a table is written with pipes and dashes. Converting XLS to Markdown turns spreadsheet rows into a Markdown table that renders beautifully on documentation sites and code-hosting pages.",
+   "Developers documenting configuration, teams publishing price or feature tables, and anyone moving office data into a wiki use this instead of retyping rows with pipe characters. The table is generated in your browser, so the spreadsheet data is never uploaded. Adding one sentence above the table explaining what the data shows helps readers far more than the table alone, particularly when the Markdown page is shared outside the team that produced it. The resulting text also diffs cleanly in version control, so changes to a table can be reviewed line by line in a way a binary spreadsheet never allows."
+  ],
+  "uses": [
+   "Publish an Excel table in documentation or a README as Markdown.",
+   "Move office spreadsheet data into a wiki table.",
+   "Turn a legacy XLS list into a readable Markdown table.",
+   "Share table data as plain text that renders formatted."
+  ],
+  "watch": "Markdown tables are for reading, not calculating: formulas become values, formatting disappears, and very wide or long tables become unwieldy walls of pipes. Cell text containing pipe characters needs escaping. For data people must compute with, share the spreadsheet or CSV instead.",
+  "faqs": [
+   [
+    "What does the Markdown table look like?",
+    "A header row, a dashed separator row, then one pipe-separated line per spreadsheet row — readable as text and rendered as a table by Markdown tools."
+   ],
+   [
+    "Do formulas survive?",
+    "No, cells contribute their calculated values. Markdown tables display data; they do not compute."
+   ],
+   [
+    "What about very large sheets?",
+    "Hundreds of rows make enormous Markdown that renders slowly and reads poorly. Trim to the rows readers actually need."
+   ],
+   [
+    "Can I paste it into a wiki or README?",
+    "Yes — that is the point. GitHub-style Markdown, documentation generators and most wikis render the table directly."
+   ]
+  ],
+  "tools": [
+   [
+    "xls-to-pdf",
+    "XLS to PDF"
+   ],
+   [
+    "pdf-to-md",
+    "PDF to MD"
+   ],
+   [
+    "xls-to-docx",
+    "XLS to DOCX"
+   ],
+   [
+    "docx-to-md",
+    "DOCX to MD"
+   ]
+  ]
+ },
+ "ods-to-docx": {
+  "intro": [
+   "ODS is LibreOffice Calc's open spreadsheet; DOCX is Microsoft Word's document. The two meet whenever spreadsheet data must appear inside a report — results, price lists, attendance or inventory tables surrounded by explanation, headings and signatures. Converting ODS to DOCX places the Calc table into a Word document.",
+   "Offices running LibreOffice but submitting to Word-expecting desks do this routinely, as do teachers and report writers. The document is built in your browser, so the underlying records are never uploaded to anyone's server. A clear title, the date, and a short note on where the figures came from make the resulting document understandable on its own, even after it has been forwarded several times around an office."
+  ],
+  "uses": [
+   "Put a Calc table into a Word report for a Word-expecting desk.",
+   "Turn results or attendance data into a document table.",
+   "Send spreadsheet figures as DOCX with explanation around them.",
+   "Embed an inventory or price table in a formal document."
+  ],
+  "watch": "The DOCX table is a snapshot — formulas become values and later Calc edits do not flow through. Wide sheets can overflow the page; landscape orientation or smaller fonts in Word fix that. If the recipient must recalculate, send the spreadsheet; DOCX is for presentation and record.",
+  "faqs": [
+   [
+    "Do Calc formulas come across?",
+    "No — cells arrive as calculated values in a Word table. The document presents the numbers; it does not compute them."
+   ],
+   [
+    "What if the table is too wide for the page?",
+    "Switch the Word document to landscape, reduce the table font, or split the table. Check the layout before sending."
+   ],
+   [
+    "Which sheet becomes the table?",
+    "The data sheet you convert. Multi-sheet workbooks should be converted sheet by sheet for the tables you need."
+   ],
+   [
+    "Can I style the table in Word?",
+    "Yes, it is an ordinary Word table — apply table styles, shading and headings as you would any document content."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "jpg-to-docx",
+    "JPG to DOCX"
+   ],
+   [
+    "ods-to-pdf",
+    "ODS to PDF"
+   ],
+   [
+    "pdf-to-docx",
+    "PDF to DOCX"
+   ]
+  ]
+ },
+ "ods-to-sql": {
+  "intro": [
+   "ODS spreadsheets in LibreOffice Calc often hold data that has outgrown the spreadsheet — registers, inventories, customer lists that belong in a database. SQL scripts recreate tables in any database. Converting ODS to SQL generates the CREATE TABLE and INSERT statements to move Calc data into MySQL, PostgreSQL or SQLite.",
+   "Small teams graduating from Calc to a real database, and developers receiving data from LibreOffice offices, use this instead of manual import wrestling. The script is generated in your browser, so the records are never uploaded anywhere. Recording which spreadsheet the table came from, and when, is a small habit that prevents real confusion later when several similar Calc registers end up migrated into the same database. If the spreadsheet is refreshed regularly, regenerating the script each time keeps the database honest, rather than letting manual edits drift away from the Calc source."
+  ],
+  "uses": [
+   "Migrate a Calc register into MySQL, PostgreSQL or SQLite.",
+   "Hand LibreOffice data to a developer as ready SQL.",
+   "Load spreadsheet records into a database without import wizards.",
+   "Create insert scripts from ODS data for an application."
+  ],
+  "watch": "Types are inferred from cell values — verify the schema, especially codes with leading zeros that must remain text and dates that need proper types. Formulas become values, and one sheet converts at a time. Read the generated script before running it anywhere that matters.",
+  "faqs": [
+   [
+    "Which databases accept the script?",
+    "Standard INSERT syntax runs in MySQL, PostgreSQL, SQLite and SQL Server with small dialect differences in quoting and types."
+   ],
+   [
+    "How are column types decided?",
+    "By inspecting the data — numbers, dates, text. Review the CREATE TABLE output and adjust before importing."
+   ],
+   [
+    "What happens to formulas?",
+    "Cells contribute calculated values. The database gets data, not Calc logic."
+   ],
+   [
+    "Should I test before production?",
+    "Always. Run the script on a copy or staging database first, and check row counts and sample values."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-pdf",
+    "ODS to PDF"
+   ],
+   [
+    "ods-to-docx",
+    "ODS to DOCX"
+   ],
+   [
+    "ods-to-csv",
+    "ODS to CSV"
+   ],
+   [
+    "csv-to-sql",
+    "CSV to SQL"
+   ]
+  ]
+ },
+ "ods-to-md": {
+  "intro": [
+   "ODS is LibreOffice Calc's spreadsheet; Markdown is the plain-text format of documentation and wikis, where tables are pipes and dashes. Converting ODS to Markdown turns Calc rows into a Markdown table that renders cleanly on documentation sites, READMEs and wiki pages without retyping a single row.",
+   "Teams documenting data, publishing schedules or price tables, and moving Calc content into a wiki all use this. The Markdown is generated in your browser, so the spreadsheet data never leaves your device. A sentence of context above the table — what the data shows, and when it was updated — helps readers enormously, especially when the page travels beyond the team that maintains the spreadsheet. Markdown also travels well through version control, so table updates can be reviewed as plain-text diffs instead of opaque spreadsheet changes nobody can inspect or review afterwards at all."
+  ],
+  "uses": [
+   "Publish a Calc table in documentation or a README.",
+   "Move spreadsheet data into a wiki as a Markdown table.",
+   "Share schedules or price lists as renderable plain text.",
+   "Turn ODS rows into a readable table for developers."
+  ],
+  "watch": "Markdown tables display; they do not calculate. Formulas become values, formatting vanishes, and huge sheets produce unwieldy pipe walls that render slowly. Escape pipe characters inside cell text. For data readers must compute with, share the ODS or CSV instead.",
+  "faqs": [
+   [
+    "What will the Markdown look like?",
+    "A header row, dashed separator, then pipe-separated lines — readable raw and rendered as a proper table by Markdown tools."
+   ],
+   [
+    "Do formulas survive?",
+    "No. Cells contribute calculated values only; Markdown has no calculation."
+   ],
+   [
+    "How large a table is sensible?",
+    "Tens of rows read well; hundreds become painful. Trim to what readers need, or link the full spreadsheet."
+   ],
+   [
+    "Where can I paste the result?",
+    "READMEs, documentation generators, wikis and issue trackers that support Markdown tables — most modern ones do."
+   ]
+  ],
+  "tools": [
+   [
+    "ods-to-pdf",
+    "ODS to PDF"
+   ],
+   [
+    "pdf-to-md",
+    "PDF to MD"
+   ],
+   [
+    "ods-to-docx",
+    "ODS to DOCX"
+   ],
+   [
+    "docx-to-md",
+    "DOCX to MD"
+   ]
+  ]
+ },
+ "tsv-to-docx": {
+  "intro": [
+   "TSV is raw table data as plain text — tab-separated rows from databases, instruments and scripts. DOCX is Word's document format, where tables sit inside reports with headings and explanation. Converting TSV to DOCX turns plain data rows into a presentable Word table without opening a spreadsheet at all.",
+   "Reports built from system exports are the classic case: the data arrives as TSV, the submission must be a Word document. This conversion places the rows into a DOCX table in your browser, so the data is never uploaded to a server. Giving the document a title and date, and naming the source system in one line, makes the table understandable months later when nobody remembers which export it came from."
+  ],
+  "uses": [
+   "Put database TSV exports into a Word report as a table.",
+   "Turn plain data rows into a presentable document table.",
+   "Send tab-separated records as DOCX with explanation around them.",
+   "Skip the spreadsheet step between export and report."
+  ],
+  "watch": "The Word table is a snapshot for presentation — no formulas, no recalculation, and very wide TSV data can overflow the page until you use landscape or smaller fonts. Identifier codes keep their leading zeros here since text stays text, but check the table layout before sending.",
+  "faqs": [
+   [
+    "Do I need a spreadsheet first?",
+    "No — TSV rows become a Word table directly. That is the point: export to document in one step."
+   ],
+   [
+    "Will leading zeros in codes survive?",
+    "Yes, values are placed as text, so codes like 00123 stay intact — unlike spreadsheet imports that reinterpret them as numbers."
+   ],
+   [
+    "What if the data is very wide?",
+    "Use landscape orientation or a smaller table font in Word, or split the table across pages."
+   ],
+   [
+    "Can I style the table?",
+    "Yes, it is a normal Word table. Apply styles, shading and heading rows in Word or LibreOffice."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "jpg-to-docx",
+    "JPG to DOCX"
+   ],
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "pdf-to-docx",
+    "PDF to DOCX"
+   ]
+  ]
+ },
+ "tsv-to-sql": {
+  "intro": [
+   "TSV files pour out of databases, instruments and scripts as tab-separated plain text. SQL scripts put data back into databases as CREATE TABLE and INSERT statements. Converting TSV to SQL closes the loop: plain exported rows become a script that recreates the table in MySQL, PostgreSQL or SQLite.",
+   "Developers moving data between systems, and analysts handing exports to a database team, use this rather than wrestling import tools. The script is generated in your browser, so the data rows are never uploaded anywhere. Keeping a note of the source file and export date alongside the script makes the resulting table traceable, which matters when the same data is refreshed again next month. For recurring exports, the same script pattern can be reused each cycle, turning a tedious manual import into a repeatable, reviewable step in your data routine."
+  ],
+  "uses": [
+   "Load TSV exports into MySQL, PostgreSQL or SQLite.",
+   "Turn instrument or script output into database insert statements.",
+   "Move data between systems via a portable SQL script.",
+   "Create a table from plain rows without import wizards."
+  ],
+  "watch": "Column types are inferred — check the schema, especially identifier codes that must stay text and dates that need proper types. A header row, if present, names the columns; without one, generic names are used. Review the script and test on a copy before running it on production data.",
+  "faqs": [
+   [
+    "Does the TSV need a header row?",
+    "It helps — headers become column names. Without headers, columns get generic names you can rename in the script."
+   ],
+   [
+    "Which databases run the script?",
+    "Standard INSERT syntax works across MySQL, PostgreSQL, SQLite and SQL Server, with minor quoting and type dialect differences."
+   ],
+   [
+    "How are types chosen?",
+    "Inferred from values. Verify codes with leading zeros remain text and dates get date types before importing."
+   ],
+   [
+    "Is the script safe to run as-is?",
+    "Review it first and test on a staging copy. Generated SQL deserves the same caution as any code touching a database."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "tsv-to-docx",
+    "TSV to DOCX"
+   ],
+   [
+    "tsv-to-csv",
+    "TSV to CSV"
+   ],
+   [
+    "csv-to-sql",
+    "CSV to SQL"
+   ]
+  ]
+ },
+ "tsv-to-html": {
+  "intro": [
+   "TSV is table data as tab-separated plain text — functional, but ugly to share. HTML is the language of web pages, where a table can be styled, sorted by eye and read in any browser. Converting TSV to HTML turns plain rows into a proper web table you can publish, embed or send as a page.",
+   "Data exports that must be shown to non-technical readers, results published on a simple web page, and tables embedded in documentation all take this path. The HTML is generated in your browser, so the data never leaves your device. Adding a heading and one line explaining the data above the table turns a bare export into a page readers can understand without asking whoever produced it."
+  ],
+  "uses": [
+   "Publish TSV data as a readable table on a web page.",
+   "Share exports with non-technical readers as an HTML page.",
+   "Embed tab-separated data in documentation as a styled table.",
+   "Turn plain rows into a browser-ready table instantly."
+  ],
+  "watch": "The output is a plain, honest table — styling is basic until you add your own CSS, and huge TSV files make huge pages that browsers render slowly. Values are shown as text exactly as exported. For interactive sorting or filtering, the table can be enhanced with scripts after conversion.",
+  "faqs": [
+   [
+    "Can I style the table?",
+    "Yes — the HTML table accepts CSS like any web table. Add your stylesheet for colours, borders and responsive behaviour."
+   ],
+   [
+    "Will it open in any browser?",
+    "Yes, HTML tables are as old as the web. The file opens offline in every browser without any server."
+   ],
+   [
+    "What about very large TSV data?",
+    "Thousands of rows make a heavy page. Consider splitting, or publishing a summary with the full data as a download."
+   ],
+   [
+    "Are values changed in conversion?",
+    "No — cell text is carried over as-is, including leading zeros and date strings, exactly as exported."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "pdf-to-html",
+    "PDF to HTML"
+   ],
+   [
+    "tsv-to-docx",
+    "TSV to DOCX"
+   ],
+   [
+    "docx-to-html",
+    "DOCX to HTML"
+   ]
+  ]
+ },
+ "tsv-to-md": {
+  "intro": [
+   "TSV is tab-separated plain text from databases and scripts; Markdown is the plain-text format of documentation, where tables are written with pipes and dashes. Converting TSV to Markdown turns exported rows into a Markdown table that renders beautifully in READMEs, wikis and documentation sites.",
+   "Developers publishing data tables, analysts documenting results, and teams moving exports into a wiki use this instead of hand-writing pipe characters row by row. The Markdown is generated in your browser, so the data is never uploaded. One sentence of context above the table, saying what the data represents and when it was exported, saves every future reader from guessing at its meaning. Because the output is plain text, it can be reviewed, diffed and versioned like code, which makes data changes visible in a way binary spreadsheet files never are for anyone reviewing them later on."
+  ],
+  "uses": [
+   "Publish TSV exports as Markdown tables in documentation.",
+   "Move database rows into a wiki or README table.",
+   "Document results as a readable, renderable plain-text table.",
+   "Share data that displays formatted wherever Markdown renders."
+  ],
+  "watch": "Markdown tables are for reading: huge datasets become unwieldy, and cell text containing pipe characters must be escaped. There is no calculation or filtering — for that, keep the TSV or use a spreadsheet. Trim to the rows readers need before publishing.",
+  "faqs": [
+   [
+    "What does the output look like?",
+    "A header row, dashed separator and pipe-separated lines — readable as raw text and rendered as a table by Markdown tools."
+   ],
+   [
+    "What if cells contain pipe characters?",
+    "They need escaping as \\| so the table structure holds. Check text-heavy data for stray pipes after converting."
+   ],
+   [
+    "How many rows are sensible?",
+    "Dozens read well; hundreds overwhelm. Publish summaries in Markdown and link the full TSV for download."
+   ],
+   [
+    "Where does Markdown table syntax work?",
+    "READMEs, documentation generators, wikis and most issue trackers — anywhere GitHub-style Markdown is supported."
+   ]
+  ],
+  "tools": [
+   [
+    "tsv-to-pdf",
+    "TSV to PDF"
+   ],
+   [
+    "pdf-to-md",
+    "PDF to MD"
+   ],
+   [
+    "tsv-to-docx",
+    "TSV to DOCX"
+   ],
+   [
+    "docx-to-md",
+    "DOCX to MD"
+   ]
+  ]
+ },
+ "xml-to-sql": {
+  "intro": [
+   "XML wraps data in nested named tags — the format of enterprise systems, government feeds and old APIs. Databases, meanwhile, want tables. Converting XML to SQL flattens repeating XML records into CREATE TABLE and INSERT statements that load the data into MySQL, PostgreSQL or SQLite.",
+   "Integrations are the usual story: a partner feed, a government data file or a legacy export arrives as XML, and the application needs it in a database. Generating the SQL in your browser keeps the feed data on your device, never uploaded. Testing with a small sample of the feed first is wise, because a handful of records reveals mapping problems quickly before thousands of rows are loaded into a table you then have to clean. Once the data sits in tables, ordinary SQL queries can filter, join and summarise it in seconds, instead of parsing XML documents again for every question."
+  ],
+  "uses": [
+   "Load XML feeds from partners or government portals into a database.",
+   "Turn legacy XML exports into queryable database tables.",
+   "Import API XML responses into MySQL, PostgreSQL or SQLite.",
+   "Bridge enterprise XML systems and relational databases."
+  ],
+  "watch": "XML can nest deeply, and a flat table cannot hold every shape — deeply nested or irregular records may need several tables or lose structure. Attributes and element text must be mapped sensibly, and types are inferred. Inspect the generated schema against your XML before importing anything important.",
+  "faqs": [
+   [
+    "How are nested elements handled?",
+    "Repeating record elements become rows and their fields become columns. Deeply nested structures may flatten or need manual schema design."
+   ],
+   [
+    "Which databases accept the script?",
+    "Standard INSERT syntax runs in MySQL, PostgreSQL, SQLite and SQL Server with minor dialect differences."
+   ],
+   [
+    "What about XML attributes?",
+    "Attributes are typically mapped to columns alongside element values, so data held in attributes is not lost."
+   ],
+   [
+    "Should I review before importing?",
+    "Yes — check table structure, types and sample rows, and test on a staging database first."
+   ]
+  ],
+  "tools": [
+   [
+    "xml-to-pdf",
+    "XML to PDF"
+   ],
+   [
+    "xml-to-csv",
+    "XML to CSV"
+   ],
+   [
+    "csv-to-sql",
+    "CSV to SQL"
+   ],
+   [
+    "xml-to-json",
+    "XML to JSON"
+   ]
+  ]
+ },
+ "yaml-to-pdf": {
+  "intro": [
+   "YAML is the human-friendly configuration format — indentation instead of brackets — behind CI pipelines, Kubernetes and countless application settings. PDF is the fixed-layout document everyone can read and print. Converting YAML to PDF produces a clean, presentable document of a configuration file for reviews, audits and handovers.",
+   "Teams documenting infrastructure, auditors asking for configuration records, and managers who will never open a YAML file all benefit from a PDF rendering with structure intact. It is generated in your browser, so configuration — which may hint at secrets — is never uploaded. Including the file name and date in the document makes the record traceable, so anyone reading the PDF later knows exactly which version of the configuration they are looking at."
+  ],
+  "uses": [
+   "Document configuration files as PDFs for audit or review.",
+   "Share YAML settings with non-technical readers as a document.",
+   "Archive infrastructure configuration in a printable form.",
+   "Present configuration in meetings without a code editor."
+  ],
+  "watch": "A PDF is a picture of the configuration at one moment — it goes stale the moment the YAML changes, and it cannot be applied to any system. Check that no secrets or tokens are in the file before sharing the PDF; configuration files are notorious for hiding credentials. Keep the YAML as the living source.",
+  "faqs": [
+   [
+    "Does the structure stay readable?",
+    "Yes — indentation, keys and nested sections are rendered clearly so the hierarchy can be followed on paper or screen."
+   ],
+   [
+    "Can the PDF be converted back to YAML?",
+    "Not reliably; PDF is for reading. Keep the original YAML file as the source you edit and apply."
+   ],
+   [
+    "What about secrets in my YAML?",
+    "Remove or mask tokens and passwords before converting and sharing. A PDF circulates easily and cannot be recalled."
+   ],
+   [
+    "Why PDF instead of sharing the YAML?",
+    "Recipients without developer tools can open, print and file a PDF anywhere. YAML needs a text editor and some technical comfort."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-pdf",
+    "PNG to PDF"
+   ],
+   [
+    "jpg-to-pdf",
+    "JPG to PDF"
+   ],
+   [
+    "docx-to-pdf",
+    "DOCX to PDF"
+   ],
+   [
+    "webp-to-pdf",
+    "WEBP to PDF"
+   ]
+  ]
+ },
+ "toml-to-csv": {
+  "intro": [
+   "TOML is the unambiguous configuration format of Rust's Cargo, Python packaging and many Go projects — sections, keys and values designed to be obvious. CSV is the universal table text. Converting TOML to CSV flattens configuration or data records into rows and columns that spreadsheets and analysis tools can chew on.",
+   "When TOML holds lists of records — servers, packages, settings per environment — a CSV view makes comparison and reporting easy for non-developers. The flattening happens in your browser, so configuration data is never uploaded to a server. Opening the CSV once to check that columns line up as expected is worthwhile, since nested TOML structures can flatten in ways that surprise people who have not seen the original file."
+  ],
+  "uses": [
+   "Turn TOML record lists into spreadsheet-friendly CSV rows.",
+   "Compare configuration across environments in a table.",
+   "Share TOML data with analysts who live in spreadsheets.",
+   "Feed TOML records into tools that only read CSV."
+  ],
+  "watch": "TOML nests sections and arrays in ways a flat CSV cannot fully hold — deeply nested structures flatten awkwardly or lose detail. This works best when the TOML is really a list of similar records. Keep the TOML as the source of truth; the CSV is a view for analysis, not a replacement.",
+  "faqs": [
+   [
+    "How are TOML sections mapped?",
+    "Record-like sections become rows and their keys become columns. Nested tables flatten into dotted column names where possible."
+   ],
+   [
+    "What if my TOML is pure configuration?",
+    "It still converts to key-value rows, useful for comparison and audit, though deeply nested config reads better in its native form."
+   ],
+   [
+    "Will types survive in CSV?",
+    "CSV is plain text, so numbers, booleans and dates become text representations. Spreadsheet tools will re-interpret them on opening."
+   ],
+   [
+    "Can I convert CSV back to TOML?",
+    "Yes, for record-like data. The round trip works best when the original TOML was a flat list of similar records."
+   ]
+  ],
+  "tools": [
+   [
+    "toml-to-pdf",
+    "TOML to PDF"
+   ],
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ],
+   [
+    "json-to-csv",
+    "JSON to CSV"
+   ],
+   [
+    "toml-to-xlsx",
+    "TOML to XLSX"
+   ]
+  ]
+ },
+ "toml-to-xlsx": {
+  "intro": [
+   "TOML configures Rust, Python and Go projects with clear sections and keys. XLSX is Excel's workbook, where managers and analysts compare, filter and chart data. Converting TOML to XLSX turns configuration records into a spreadsheet that non-developers can actually work with.",
+   "Environment settings, server lists, package inventories and feature flags held in TOML become comparable tables in Excel — useful for audits, reviews and planning. The workbook is generated in your browser, so configuration data is never uploaded anywhere. Freezing the header row and adding filters in Excel makes the workbook immediately useful for comparison, and noting the source file and date prevents confusion when configurations change next month. Excel's filters and conditional formatting also make outliers obvious — a wrong port, a missing value, an environment that differs from the rest stands out immediately."
+  ],
+  "uses": [
+   "Compare TOML configuration across environments in Excel.",
+   "Give managers spreadsheet views of TOML-held records.",
+   "Audit settings and inventories with Excel filters and sorting.",
+   "Turn developer configuration into analyst-friendly workbooks."
+  ],
+  "watch": "Deeply nested TOML flattens imperfectly into rows and columns, and the XLSX is a snapshot that goes stale when the TOML changes. Treat it as a reporting view, never as the configuration source — editing the spreadsheet does not update your project. Check for secrets before sharing the workbook.",
+  "faqs": [
+   [
+    "How is TOML structure mapped to sheets?",
+    "Record-like sections become rows with keys as columns; nested tables flatten into combined column names where possible."
+   ],
+   [
+    "Can I edit config in Excel and convert back?",
+    "For flat record data, a round trip is possible, but the TOML file should remain the source of truth for real configuration."
+   ],
+   [
+    "What about secrets in the TOML?",
+    "Remove tokens and passwords before converting and sharing. Spreadsheets circulate widely and are hard to recall."
+   ],
+   [
+    "Why XLSX instead of CSV?",
+    "XLSX keeps number and date types, multiple sheets and formatting, and opens directly in Excel without import steps."
+   ]
+  ],
+  "tools": [
+   [
+    "toml-to-pdf",
+    "TOML to PDF"
+   ],
+   [
+    "toml-to-csv",
+    "TOML to CSV"
+   ],
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ],
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ]
+  ]
+ },
+ "flac-to-aac": {
+  "intro": [
+   "FLAC is lossless audio — every sample preserved, files roughly half the size of WAV but still large. AAC is the efficient lossy codec behind iTunes, YouTube and digital broadcasting, sounding better than MP3 at the same bitrate. Converting FLAC to AAC shrinks an archive-quality recording into a file phones and players handle easily.",
+   "Music collectors with FLAC libraries convert for phones, cars and portable players where storage and compatibility matter more than archival perfection. The encoding runs in your browser, so your music collection is never uploaded to a server. Tagging the AAC files with artist, album and track information before copying them to a phone keeps the library organised, since players rely on those tags rather than file names for browsing."
+  ],
+  "uses": [
+   "Fit a FLAC music library onto a phone or portable player.",
+   "Make AAC files for Apple devices and car stereos.",
+   "Shrink lossless recordings for sharing with friends.",
+   "Create efficient listening copies while archiving the FLAC masters."
+  ],
+  "watch": "AAC is lossy: detail discarded here cannot be recovered, so keep the FLAC originals as your archive. At generous bitrates most listeners cannot tell the difference, but converting AAC back to FLAC later only inflates the file without restoring quality. Choose bitrate for your ears and storage, not by habit.",
+  "faqs": [
+   [
+    "How much smaller is AAC than FLAC?",
+    "Typically five to ten times smaller. A 30 MB FLAC track often becomes 4–6 MB as high-quality AAC."
+   ],
+   [
+    "Can I hear the difference?",
+    "At 192–256 kbps, most listeners on most equipment cannot. Critical listening on revealing headphones may prefer the FLAC original."
+   ],
+   [
+    "AAC or MP3 for compatibility?",
+    "MP3 plays absolutely everywhere; AAC sounds better per kilobyte and is supported by all modern phones, browsers and players."
+   ],
+   [
+    "Should I delete the FLAC afterwards?",
+    "No — FLAC is your lossless master. AAC is the portable copy. Storage is cheaper than re-ripping a collection."
+   ]
+  ],
+  "tools": [
+   [
+    "flac-to-mp3",
+    "FLAC to MP3"
+   ],
+   [
+    "mp3-to-aac",
+    "MP3 to AAC"
+   ],
+   [
+    "mp4-to-aac",
+    "MP4 to AAC"
+   ],
+   [
+    "flac-to-wav",
+    "FLAC to WAV"
+   ]
+  ]
+ },
+ "opus-to-aac": {
+  "intro": [
+   "Opus is the modern open codec behind voice chat and much streaming — superb quality at tiny bitrates. AAC is the codec of Apple devices, YouTube and broadcasting, supported by virtually every phone and player. Converting Opus to AAC moves audio from the open-web world into the Apple-and-broadcast world without fuss.",
+   "Voice notes, podcast downloads and recordings saved as Opus often refuse to play in iTunes, car stereos or older players. AAC fixes that. The conversion runs in your browser, so private voice recordings are never uploaded anywhere. Keeping the original Opus file alongside the AAC copy costs little storage and preserves the best available quality, which matters if the recording is ever needed for editing or republication later."
+  ],
+  "uses": [
+   "Play Opus voice notes on iPhone, iTunes and car stereos.",
+   "Make podcast or recording downloads compatible with Apple devices.",
+   "Move Opus audio into broadcast and editing workflows expecting AAC.",
+   "Share recordings with people whose players reject Opus."
+  ],
+  "watch": "Both codecs are lossy, so transcoding discards a little more detail — keep the Opus original if quality matters. At sensible bitrates the loss is inaudible for voice and most music. If the destination is the web rather than a device, Opus itself is usually the better format to keep.",
+  "faqs": [
+   [
+    "Why won't my Opus file play everywhere?",
+    "Opus support is excellent in browsers and Android, but Apple software, car stereos and older players often lack it. AAC is their native tongue."
+   ],
+   [
+    "Does quality drop?",
+    "Slightly in theory — lossy-to-lossy transcoding always discards something. At good bitrates, voice and music remain effectively identical."
+   ],
+   [
+    "AAC or MP3 as the destination?",
+    "AAC sounds better at the same size and suits Apple devices. MP3 wins only for the oldest hardware."
+   ],
+   [
+    "What bitrate should I use?",
+    "Around 128 kbps for voice and podcasts, 192 kbps or more for music, balances size and quality well."
+   ]
+  ],
+  "tools": [
+   [
+    "aac-to-opus",
+    "AAC to OPUS"
+   ],
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "mp3-to-aac",
+    "MP3 to AAC"
+   ],
+   [
+    "mp4-to-aac",
+    "MP4 to AAC"
+   ]
+  ]
+ },
+ "mp4-to-opus": {
+  "intro": [
+   "MP4 is the universal video container; Opus is the modern open audio codec that stays clear at remarkably low bitrates. Converting MP4 to Opus extracts just the sound — a lecture, interview, podcast or song — into a tiny, high-quality audio file, leaving the heavy video behind.",
+   "Students saving lecture audio, podcasters extracting episode sound, and anyone rescuing music or speech from a video use this. Opus files are small enough to share easily and play in browsers and Android. Extraction runs in your browser, so the video is never uploaded. Naming the extracted audio clearly, with the lecture or episode title and date, makes a folder of small Opus files easy to search later instead of a pile of identical-looking downloads."
+  ],
+  "uses": [
+   "Extract lecture or interview audio from MP4 video as small Opus files.",
+   "Save podcast sound from video episodes for easy listening.",
+   "Rescue speech or music from a video without the video weight.",
+   "Create tiny, clear voice recordings from MP4 sources."
+  ],
+  "watch": "Opus support is superb on the web and Android but patchy in Apple software and car stereos — for those, extract MP3 or AAC instead. The video is discarded entirely, so keep the MP4 if pictures matter. Very low bitrates suit voice; music deserves a higher setting.",
+  "faqs": [
+   [
+    "Why Opus instead of MP3 for extracted audio?",
+    "Opus sounds clearer at much smaller sizes, especially for voice. MP3 wins only on compatibility with old players and Apple software."
+   ],
+   [
+    "Will the Opus play on iPhone?",
+    "Support in Apple software is limited. For iPhone and iTunes, extract AAC or MP3 from the MP4 instead."
+   ],
+   [
+    "What bitrate suits speech?",
+    "Opus voice stays intelligible at 24–32 kbps and sounds natural around 64 kbps. Music benefits from 128 kbps or more."
+   ],
+   [
+    "Is the video kept anywhere?",
+    "No — the result is audio only. Your original MP4 remains untouched on your device."
+   ]
+  ],
+  "tools": [
+   [
+    "mp4-to-png",
+    "MP4 to PNG"
+   ],
+   [
+    "mp4-to-jpg",
+    "MP4 to JPG"
+   ],
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "mp3-to-opus",
+    "MP3 to OPUS"
+   ]
+  ]
+ },
+ "webm-to-ogg": {
+  "intro": [
+   "WebM is the open web video container, usually holding VP9 video and Opus audio. OGG is the open audio container, also typically carrying Opus. Converting WebM to OGG extracts the soundtrack into an audio file for players, games and voice tools that speak OGG — often without re-encoding the audio at all.",
+   "Downloaded WebM clips, screen recordings and web videos often matter only for their sound: a talk, a song, a sound effect. OGG keeps that audio small and open-format. Extraction happens in your browser, so the video is never uploaded to a server. Clear file names with the title and date make extracted audio easy to find later, especially when several clips from the same source end up in one folder. For voice content especially, OGG/Opus keeps speech clear at file sizes small enough to attach to messages or embed in pages without worrying about bandwidth."
+  ],
+  "uses": [
+   "Extract audio from WebM clips as OGG for players and games.",
+   "Save the soundtrack of web videos without the video weight.",
+   "Move WebM audio into voice tools that expect OGG files.",
+   "Create small open-format audio from screen recordings."
+  ],
+  "watch": "OGG support is strong in browsers, Android, games and open-source tools, but weak in Apple software and car stereos — extract MP3 or AAC for those. The picture is discarded, so keep the WebM if visuals matter. Voice content compresses tiny; music deserves a higher bitrate.",
+  "faqs": [
+   [
+    "Is the audio re-encoded?",
+    "WebM usually already contains Opus audio, which OGG also carries, so extraction can be nearly lossless. Other source codecs are transcoded."
+   ],
+   [
+    "Where does OGG play well?",
+    "Browsers, Android, VLC-style players, games and voice-chat tools. Apple software and car stereos often refuse it."
+   ],
+   [
+    "OGG or MP3 for sharing?",
+    "MP3 for universal reach, OGG for smaller files and open-format workflows. Choose by the listener's player."
+   ],
+   [
+    "What happens to the video?",
+    "It is discarded; the result is audio only. Your original WebM stays untouched."
+   ]
+  ],
+  "tools": [
+   [
+    "webm-to-png",
+    "WEBM to PNG"
+   ],
+   [
+    "webm-to-jpg",
+    "WEBM to JPG"
+   ],
+   [
+    "webm-to-mp3",
+    "WEBM to MP3"
+   ],
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ]
+  ]
+ },
+ "mov-to-ogg": {
+  "intro": [
+   "MOV is Apple's QuickTime container — what iPhones and Mac screen recordings produce, often with HEVC video Windows cannot play. OGG is the open audio container carrying Opus, beloved of browsers, games and voice tools. Converting MOV to OGG extracts the sound from an Apple video into small, open-format audio.",
+   "Interviews, lectures and voice recordings shot on iPhone often matter only as audio. OGG keeps that sound tiny and playable on the web and Android. Extraction runs in your browser, so personal recordings are never uploaded anywhere. Naming the extracted file with the subject and date keeps a folder of voice recordings searchable, instead of leaving identical-looking audio files whose contents nobody remembers. For spoken content, OGG/Opus keeps voices clear at sizes small enough to message or embed easily, which is why podcast and voice workflows favour it."
+  ],
+  "uses": [
+   "Extract interview or lecture audio from iPhone MOV recordings.",
+   "Save voice recordings from MOV as small OGG files.",
+   "Move Apple video sound into web and game audio workflows.",
+   "Create shareable audio from Mac screen recordings."
+  ],
+  "watch": "OGG is refused by much Apple software — ironic but true — so for iPhone or iTunes playback extract AAC or MP3 instead. The video is discarded entirely; keep the MOV if the picture matters. Speech compresses to tiny files, while music deserves a higher bitrate.",
+  "faqs": [
+   [
+    "Why OGG instead of MP3 from my MOV?",
+    "OGG/Opus gives clearer voice at far smaller sizes and suits web and Android. MP3 suits Apple devices and old players."
+   ],
+   [
+    "Will OGG play on my iPhone?",
+    "Generally not in Apple's own apps. For iPhone playback, extract AAC or MP3 from the MOV."
+   ],
+   [
+    "What quality should I choose?",
+    "Voice is clear at low bitrates; choose higher settings for music or recordings with background detail you care about."
+   ],
+   [
+    "Is my MOV changed?",
+    "No. A new OGG audio file is created; the original video stays untouched on your device."
+   ]
+  ],
+  "tools": [
+   [
+    "mov-to-png",
+    "MOV to PNG"
+   ],
+   [
+    "mov-to-jpg",
+    "MOV to JPG"
+   ],
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mp3-to-ogg",
+    "MP3 to OGG"
+   ]
+  ]
+ },
+ "m4v-to-wav": {
+  "intro": [
+   "M4V is Apple's variant of MP4 video, from iTunes downloads and Apple devices. WAV is uncompressed audio — the raw samples, exactly as decoded, in the format every audio editor loves. Converting M4V to WAV extracts the soundtrack at full quality for editing, transcription or archiving.",
+   "Editors pulling dialogue from video, musicians sampling a performance, and transcribers who need clean audio all want WAV's lossless, editor-friendly form. Extraction happens in your browser, so the video file is never uploaded to a server. Because WAV files are large, checking available disk space before extracting audio from a long video avoids an unpleasant surprise halfway through the job. Editors also appreciate that WAV needs no decoding before use, so timelines, transcription tools and analysis software all accept it without conversion delays."
+  ],
+  "uses": [
+   "Extract full-quality audio from M4V video for editing.",
+   "Prepare dialogue or music from video for transcription tools.",
+   "Sample a performance from an Apple video file as WAV.",
+   "Archive the soundtrack of an M4V without further compression."
+  ],
+  "watch": "WAV files are large — roughly 10 MB per minute of stereo — because nothing is compressed. That is the point for editing, but wasteful for sharing; convert to MP3 or AAC for distribution. Also, WAV cannot exceed the quality already in the M4V; it preserves the decoded audio, it does not enhance it.",
+  "faqs": [
+   [
+    "Why WAV instead of MP3 for extracted audio?",
+    "WAV is uncompressed and ideal for editing, mixing and transcription. MP3 is far smaller and better for sharing and listening."
+   ],
+   [
+    "How large will the WAV be?",
+    "About 10 MB per minute for CD-quality stereo. Long videos produce very large audio files."
+   ],
+   [
+    "Does WAV improve the sound?",
+    "No — it preserves exactly what the M4V contained, decoded without further loss. Quality is capped by the source."
+   ],
+   [
+    "What if the M4V is copy-protected?",
+    "Protected iTunes purchases cannot be converted. Only unprotected M4V files — your own recordings and exports — work."
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-png",
+    "M4V to PNG"
+   ],
+   [
+    "m4v-to-jpg",
+    "M4V to JPG"
+   ],
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "mp3-to-wav",
+    "MP3 to WAV"
+   ]
+  ]
+ },
+ "tar-to-tgz": {
+  "intro": [
+   "TAR bundles files together without compressing them, preserving Unix permissions and structure — the tape archive of the Linux world. TGZ is that same bundle after gzip compression: the standard .tar.gz distribution format, just with the shorter extension. Converting TAR to TGZ simply adds compression, often shrinking the archive dramatically.",
+   "Source code releases, backups and server transfers travel as TGZ because bandwidth and storage cost money, while plain TAR wastes both. If a system handed you an uncompressed TAR, gzipping it is the obvious next step — done in your browser, with the archive never uploaded. Keeping the original TAR until the TGZ has been tested by listing or extracting its contents is prudent, since a verified compressed copy is the whole point of the exercise."
+  ],
+  "uses": [
+   "Compress a TAR backup into a smaller TGZ for storage or transfer.",
+   "Prepare a source release in the standard gzipped-tar form.",
+   "Shrink server archives before downloading or emailing them.",
+   "Convert plain TAR bundles to the format tools expect by default."
+  ],
+  "watch": "Compression gains depend on content: text and code shrink enormously, while already-compressed media — JPGs, MP4s, ZIPs inside — barely budge, and gzip time is wasted on them. The files inside are untouched and permissions preserved; TGZ is TAR plus gzip, nothing more mysterious than that.",
+  "faqs": [
+   [
+    "What is the difference between TGZ and TAR.GZ?",
+    "None in content — TGZ is simply the short extension for a gzipped tar archive. Tools treat them identically."
+   ],
+   [
+    "How much smaller will it get?",
+    "Text-heavy archives often shrink to a quarter or less. Archives of photos or video barely shrink because that data is already compressed."
+   ],
+   [
+    "Are file permissions preserved?",
+    "Yes. TAR records Unix permissions and structure, and gzip compresses the bundle without altering what is inside."
+   ],
+   [
+    "Can I reverse it later?",
+    "Yes — decompressing the TGZ returns the original TAR, and extracting that returns your files exactly."
+   ]
+  ],
+  "tools": [
+   [
+    "tgz-to-tar",
+    "TGZ to TAR"
+   ],
+   [
+    "tar-to-zip",
+    "TAR to ZIP"
+   ],
+   [
+    "zip-to-tgz",
+    "ZIP to TGZ"
+   ],
+   [
+    "tar-to-gz",
+    "TAR to GZ"
+   ]
+  ]
+ }
+}

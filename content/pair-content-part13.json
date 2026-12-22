@@ -1,0 +1,1227 @@
+{
+ "gif-to-svg": {
+  "intro": [
+   "GIF is the looping, 256-colour animation format of reaction clips and old web graphics; every frame is a grid of pixels. SVG is the opposite idea: shapes described mathematically, infinitely scalable, and editable as text. Converting a GIF to SVG therefore means taking a still frame of that pixel grid and wrapping it in a vector container that design tools, browsers and documentation systems can place at any size.",
+   "People do this when a GIF screenshot, diagram or logo frame must live inside an SVG-based workflow — a wiki that only accepts SVG uploads, a slide template, or a design file where every asset is vector. The conversion runs in your browser, so the original clip never leaves your device."
+  ],
+  "uses": [
+   "Place a GIF frame inside an SVG-only wiki, docs site or template.",
+   "Use an old GIF logo in a design file that expects vector assets.",
+   "Scale a diagram frame up in print without the browser resampling it.",
+   "Archive a key frame of an animation in an editable, text-based file."
+  ],
+  "watch": "Be honest with yourself about what this is: the result is a raster picture inside an SVG wrapper, not a true traced vector. It will not stay sharp at huge sizes the way a hand-drawn SVG does, and the animation is gone — only one frame survives. If you need genuine scalable artwork, the frame needs tracing in a vector editor afterwards.",
+  "faqs": [
+   [
+    "Does the animation survive in the SVG?",
+    "No. SVG can animate, but this conversion keeps a single still frame. If the motion matters, keep the GIF, or convert to WebP or MP4 instead."
+   ],
+   [
+    "Will the SVG be sharp at any size?",
+    "Only up to the GIF's own resolution. The frame inside is still pixels, so enlarging far beyond its original size will soften it, unlike a true vector drawing."
+   ],
+   [
+    "Why would a system insist on SVG?",
+    "Documentation wikis, icon systems and design templates standardise on SVG because it scales and can be styled with CSS. A wrapped frame lets a GIF asset join that system."
+   ],
+   [
+    "Can I edit the result afterwards?",
+    "Yes. The SVG opens in vector editors, where you can crop, place text over it, or use it as a tracing reference to redraw the artwork properly."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-gif",
+    "SVG to GIF"
+   ],
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "png-to-svg",
+    "PNG to SVG"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ]
+  ]
+ },
+ "gif-to-tiff": {
+  "intro": [
+   "A GIF frame is small, palette-limited and built for screens; TIFF is the heavyweight of scanning, print and archives, storing pixels losslessly at high bit depth with room for metadata. Turning a GIF into TIFF sounds backwards until an institution asks for it: archives, print shops and government portals often accept only TIFF for image submissions, whatever the source was.",
+   "This conversion takes the GIF's frame and writes it as a proper TIFF, so an old animation frame, a scanned diagram saved as GIF, or a screenshot from legacy software can enter a print or archival workflow. It happens locally in your browser, with nothing uploaded."
+  ],
+  "uses": [
+   "Submit a GIF-sourced image to an archive that accepts only TIFF.",
+   "Send a diagram frame to a print shop in their required format.",
+   "Preserve a legacy GIF screenshot losslessly for records.",
+   "Feed a GIF frame into scanner or OCR software expecting TIFF."
+  ],
+  "watch": "TIFF cannot invent quality the GIF never had: the 256-colour palette and the original resolution are the ceiling, and the file will grow much larger because TIFF stores pixels without GIF's palette tricks. Animation is also lost — one frame only. If the destination merely wants a good still image, PNG is smaller and just as lossless.",
+  "faqs": [
+   [
+    "Why is the TIFF so much bigger than the GIF?",
+    "GIF compresses with a tiny colour palette; TIFF stores full pixel data losslessly. The picture is identical, the packaging is far less economical."
+   ],
+   [
+    "Does TIFF improve the image quality?",
+    "No. It preserves exactly what the GIF frame contained — no new colours, no extra detail. It only changes the container to one print and archive systems accept."
+   ],
+   [
+    "Which frame is converted?",
+    "A single still frame, normally the first. If you need a later moment of the animation, extract that frame first, then convert it."
+   ],
+   [
+    "Is TIFF better than PNG here?",
+    "For pure quality they are equal, and PNG is smaller. TIFF wins only where the receiving system specifically demands TIFF, as archives and print workflows often do."
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-gif",
+    "TIFF to GIF"
+   ],
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "png-to-tiff",
+    "PNG to TIFF"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ]
+  ]
+ },
+ "svg-to-icns": {
+  "intro": [
+   "SVG artwork is resolution-independent — one file, sharp at every size — which makes it the ideal starting point for an icon. ICNS is Apple's icon container for macOS: a single file bundling the same artwork at many sizes, from a 16-pixel menu glyph to a 1024-pixel Finder preview, so the system always has a crisp version ready.",
+   "Converting SVG to ICNS is the step between designing a Mac app icon and shipping it. You draw once as vector, then generate the multi-size bundle macOS expects for the Dock, Finder and the app bundle. The rendering happens in your browser, so unpublished artwork stays on your machine."
+  ],
+  "uses": [
+   "Create the macOS app icon for an application you are shipping.",
+   "Replace a blurry Dock icon with a proper multi-size ICNS bundle.",
+   "Package a logo as an ICNS for a Mac installer or disk image.",
+   "Generate icon sizes from one vector master instead of exporting each by hand."
+  ],
+  "watch": "An icon is judged at 16 pixels, where fine SVG detail turns to mush. Simplify the artwork first — bold shapes, few colours, no thin lines or small text — and check the smallest sizes after converting. Also note that macOS masks app icons into its rounded-square shape, so keep important elements away from the corners.",
+  "faqs": [
+   [
+    "What sizes does an ICNS contain?",
+    "Typically 16, 32, 64, 128, 256, 512 and 1024 pixels, each possibly with a retina double. macOS picks the closest size for each place the icon appears."
+   ],
+   [
+    "Why does my detailed logo look bad as an icon?",
+    "At 16 or 32 pixels, detail simply has nowhere to go. Icons need simplified, bold artwork; test at small sizes and remove anything that disappears."
+   ],
+   [
+    "Can I use ICNS on Windows or the web?",
+    "No — ICNS is Apple-only. Windows uses ICO and websites use PNG or SVG favicons. Convert the same SVG to ICO for a Windows version."
+   ],
+   [
+    "Does the SVG need to be square?",
+    "Yes, icons are square. A non-square SVG will be padded or squeezed, so set a square viewBox with the artwork centred before converting."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "png-to-icns",
+    "PNG to ICNS"
+   ],
+   [
+    "svg-to-jpg",
+    "SVG to JPG"
+   ],
+   [
+    "jpg-to-icns",
+    "JPG to ICNS"
+   ]
+  ]
+ },
+ "heic-to-ico": {
+  "intro": [
+   "HEIC is the iPhone's photo format — efficient, high quality, and unreadable by most Windows software. ICO is the opposite corner of the computing world: the Windows icon container, holding one image at several small sizes for shortcuts, folders and applications. Converting HEIC to ICO turns an iPhone photo into a Windows icon in one step.",
+   "The usual story is personalisation: a favourite photo as a folder icon, a shortcut picture, or an icon for a small Windows program, where the only copy of the image sits in an iPhone camera roll as HEIC. The conversion happens in your browser, so the photo is never uploaded anywhere."
+  ],
+  "uses": [
+   "Turn an iPhone photo into a Windows folder or shortcut icon.",
+   "Make an application icon from a picture shot on an iPhone.",
+   "Use a HEIC image where Windows demands an .ico file.",
+   "Create a favicon-style icon from a phone photo for a local page."
+  ],
+  "watch": "Icons are tiny — 16 to 256 pixels — so a detailed photograph becomes an unrecognisable smudge at small sizes. Crop tightly to one bold subject before converting, and expect the photographic detail to be thrown away. For anything meant to be looked at rather than clicked, convert HEIC to JPG instead and keep the full picture.",
+  "faqs": [
+   [
+    "Why does Windows not open my HEIC photo directly?",
+    "Windows has no built-in HEIC decoder without paid extensions, because the format is patent-encumbered. Converting first — to ICO for icons, JPG for viewing — avoids the problem."
+   ],
+   [
+    "What sizes will the ICO contain?",
+    "The usual set from 16 up to 256 pixels, so Windows can pick the right one for the desktop, Explorer lists or the taskbar."
+   ],
+   [
+    "Will my photo look good as an icon?",
+    "Only if the subject is bold and tightly cropped. Faces and simple shapes survive; landscapes and group photos turn to mush at 32 pixels."
+   ],
+   [
+    "Is the original HEIC changed?",
+    "No. Conversion creates a new ICO file; your iPhone photo stays untouched on your device, and nothing is uploaded during the process."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ],
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "jpg-to-ico",
+    "JPG to ICO"
+   ]
+  ]
+ },
+ "heic-to-avif": {
+  "intro": [
+   "HEIC and AVIF are cousins: both descend from modern video codecs — HEVC in the iPhone's case, AV1 in AVIF's — and both squeeze a photo far smaller than JPG at the same quality. The difference is openness. HEIC is patent-encumbered and shut out of browsers; AVIF is royalty-free and displays in every current browser, which makes it the web-friendly heir to the iPhone photo.",
+   "Converting HEIC to AVIF is for people publishing iPhone photos on websites they control: the file stays small, quality stays high, and visitors actually see the picture instead of a broken-image icon. It all runs in your browser, so personal photos are never uploaded to a server."
+  ],
+  "uses": [
+   "Publish iPhone photos on your website in a browser-supported format.",
+   "Keep HEIC-level small file sizes without HEIC's compatibility wall.",
+   "Move a photo archive from a patent-encumbered format to an open one.",
+   "Serve AVIF images to modern browsers with JPG as the fallback."
+  ],
+  "watch": "AVIF support outside browsers is still patchy — many desktop editors, older phones and office tools cannot open one — so keep a JPG fallback for sharing with people. Encoding AVIF is also slow, and very high quality settings can produce files no smaller than HEIC. For sending a photo to a person, JPG remains the safe choice.",
+  "faqs": [
+   [
+    "Is AVIF smaller than HEIC?",
+    "Usually comparable, sometimes a little smaller at the same visible quality, sometimes not. The real gain is browser support and freedom from patents, not size."
+   ],
+   [
+    "Will everyone see my AVIF photo?",
+    "In a current browser, yes. In older software, email clients or chat apps, often no — which is why websites pair AVIF with a JPG fallback."
+   ],
+   [
+    "Does quality drop in the conversion?",
+    "Both formats are lossy, so re-encoding discards a little more detail. At high quality settings the loss is invisible, but keep the HEIC original as your master."
+   ],
+   [
+    "Why not just use JPG?",
+    "JPG works everywhere but is roughly twice the size. If page speed matters and your audience uses modern browsers, AVIF earns its place; otherwise JPG is simpler."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "png-to-avif",
+    "PNG to AVIF"
+   ],
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "jpg-to-avif",
+    "JPG to AVIF"
+   ]
+  ]
+ },
+ "tiff-to-gif": {
+  "intro": [
+   "TIFF is the archival heavyweight — lossless, high bit depth, often many megabytes from a scanner. GIF is its scrappy opposite: 256 colours, tiny files, and universal support in browsers, chats and old software. Converting TIFF to GIF is a deliberate act of shrinking, trading fidelity for a picture that loads instantly and pastes anywhere.",
+   "The common case is a scanned diagram, map or line drawing saved as TIFF that must go into a web page, a chat thread or a document with a size limit. Flat graphics survive the 256-colour palette beautifully, which is exactly the material scanners produce. Conversion runs in your browser; the scan is never uploaded."
+  ],
+  "uses": [
+   "Put a scanned diagram on a web page as a fast-loading GIF.",
+   "Share a TIFF scan in chat apps that reject large attachments.",
+   "Shrink a line drawing for a document with a strict size limit.",
+   "Preview a TIFF archive image in software that cannot open TIFF."
+  ],
+  "watch": "Photographs suffer badly: 256 colours band skies and skin into visible steps, and dithering adds noise. For photos use JPG or WebP instead. GIF also caps dimensions in practice — a huge TIFF becomes a huge GIF — so resize first if the scan is enormous. Keep the TIFF as your archival master either way.",
+  "faqs": [
+   [
+    "Why does my photo look banded as a GIF?",
+    "GIF allows only 256 colours per frame. Smooth gradients in photos need thousands, so they collapse into visible bands. JPG or WebP handles photos far better."
+   ],
+   [
+    "Is GIF good for scanned text and diagrams?",
+    "Excellent — flat colours and sharp edges are exactly what GIF compresses best, often smaller than JPG with no smudging around letters."
+   ],
+   [
+    "Does the TIFF's extra quality help?",
+    "It gives the converter clean source pixels, but the GIF palette is still the ceiling. The result can never show more than 256 colours."
+   ],
+   [
+    "Can the GIF be animated from a multi-page TIFF?",
+    "A multi-page TIFF could become frames, but this conversion produces a still GIF from the image. For animation, assemble frames in a GIF editor instead."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-tiff",
+    "GIF to TIFF"
+   ],
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "png-to-gif",
+    "PNG to GIF"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ]
+  ]
+ },
+ "tiff-to-ico": {
+  "intro": [
+   "A TIFF is usually a scan or a print file — large, lossless, and meant to be looked at closely. An ICO is a Windows icon: the same picture reduced to a handful of tiny sizes so it can sit on a shortcut, folder or application. Converting TIFF to ICO bridges those worlds when the only copy of a logo or artwork lives in a TIFF scan.",
+   "Designers scanning old artwork, offices digitising a letterhead logo, and anyone building a Windows shortcut picture from a print file all land here. The icon bundle is generated in your browser, so the source scan never leaves your machine."
+  ],
+  "uses": [
+   "Make a Windows icon from a scanned logo saved as TIFF.",
+   "Turn print artwork into a shortcut or folder picture.",
+   "Create an application icon from a high-resolution TIFF master.",
+   "Use a TIFF image where Windows insists on an .ico file."
+  ],
+  "watch": "At 16 and 32 pixels, almost all of a TIFF's detail vanishes — thin lines, small text and subtle shading turn to grey mush. Crop to one bold shape, simplify if you can, and judge the result at actual icon size, not zoomed in. The TIFF remains your master; the ICO is a disposable derivative.",
+  "faqs": [
+   [
+    "What sizes does the ICO contain?",
+    "The standard Windows set, typically 16, 32, 48 and 256 pixels, so Explorer and the taskbar each get a version sized for them."
+   ],
+   [
+    "Why does my detailed scan look blurry as an icon?",
+    "Because an icon has almost no pixels to spend. Detail that sings in a TIFF cannot survive at 32 pixels; bold, simple shapes are the only cure."
+   ],
+   [
+    "Should I crop before converting?",
+    "Yes — crop tightly to the main subject and make it square. Empty margins waste precious icon pixels and make the subject look smaller."
+   ],
+   [
+    "Can I use the ICO as a website favicon?",
+    "Yes, ICO is still accepted as a favicon, though most sites now use PNG or SVG. The same file works for Windows shortcuts and browser tabs."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-tiff",
+    "ICO to TIFF"
+   ],
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ]
+  ]
+ },
+ "tiff-to-avif": {
+  "intro": [
+   "TIFF files from scanners and cameras are enormous because they store every pixel losslessly. AVIF, built on the AV1 video codec, compresses a photograph to a fraction of that size — often a tenth of the TIFF — while keeping quality that is visually indistinguishable at sensible settings. It is the modern way to put a scanned or archived photo on the web.",
+   "Convert TIFF to AVIF when a high-quality scan must load fast on a website: portfolios, product photos, museum collections and scanned documents with photographs all benefit. The encoding runs in your browser, so valuable scans are never uploaded to anyone's server."
+  ],
+  "uses": [
+   "Publish scanned photographs on a website without megabyte downloads.",
+   "Shrink a TIFF photo archive for web delivery while keeping quality.",
+   "Serve modern browsers AVIF with a JPG fallback for older ones.",
+   "Turn print-master TIFFs into fast-loading portfolio images."
+  ],
+  "watch": "AVIF is lossy, so it is a delivery format, not an archive — keep the TIFF master. Support outside current browsers is patchy, and encoding at high quality is slow. Text-heavy scans and line art may also compress less impressively than photographs; for those, PNG or a well-made PDF can be the better destination.",
+  "faqs": [
+   [
+    "How much smaller is AVIF than TIFF?",
+    "Dramatically — a 30 MB TIFF photograph commonly becomes a few hundred kilobytes as AVIF at quality most viewers cannot distinguish from the original."
+   ],
+   [
+    "Is AVIF safe for archiving my scans?",
+    "No. AVIF discards information permanently. Archive the TIFF, and treat AVIF purely as the copy you publish or share."
+   ],
+   [
+    "Will visitors see the AVIF image?",
+    "Every current browser displays AVIF. Older software may not, so websites normally offer a JPG fallback alongside it."
+   ],
+   [
+    "What about scanned documents with text?",
+    "AVIF handles them, but sharp text edges can soften at aggressive settings. Use high quality, or choose PNG/PDF for document scans."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-tiff",
+    "AVIF to TIFF"
+   ],
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "png-to-avif",
+    "PNG to AVIF"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ]
+  ]
+ },
+ "avif-to-ico": {
+  "intro": [
+   "AVIF is the web's newest image format — tiny, high quality, and displayed by every modern browser. ICO is the Windows icon container from another era, still required for shortcuts, folders, applications and traditional favicons. When a logo or image exists only as AVIF, converting it to ICO is how it becomes a Windows icon.",
+   "The typical path: a website's AVIF logo or a downloaded AVIF picture needs to become a desktop shortcut icon, a folder picture, or the icon of a small Windows program. The multi-size ICO bundle is built in your browser, with nothing uploaded. Check the finished icon on the actual desktop or taskbar before distributing it, because a picture that looks clear in a preview can still read poorly at sixteen pixels next to other icons."
+  ],
+  "uses": [
+   "Make a Windows shortcut icon from an AVIF logo or picture.",
+   "Turn a website's AVIF artwork into a traditional favicon ICO.",
+   "Create a folder picture from an image saved only as AVIF.",
+   "Package an AVIF image as an application icon for Windows."
+  ],
+  "watch": "Icons live at 16 to 256 pixels, so AVIF's photographic quality mostly evaporates — what matters is a bold, recognisable shape. Crop square and tight before converting, and check the smallest size. If the image is really meant to be viewed rather than clicked, convert AVIF to PNG or JPG and keep the detail.",
+  "faqs": [
+   [
+    "Why can't Windows use the AVIF directly as an icon?",
+    "Windows icons must be ICO files containing several sizes. AVIF is a single image in a format Windows Explorer does not accept for icons."
+   ],
+   [
+    "What sizes will the ICO hold?",
+    "The usual 16, 32, 48 and 256 pixel versions, letting Windows choose appropriately for the desktop, lists and taskbar."
+   ],
+   [
+    "Will transparency survive?",
+    "Yes. AVIF supports transparency and ICO preserves it, so a logo with a clear background stays clear as an icon."
+   ],
+   [
+    "Is ICO still needed for favicons?",
+    "Modern browsers accept PNG and SVG favicons, but ICO remains the fallback older browsers and Windows shortcuts understand."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-avif",
+    "ICO to AVIF"
+   ],
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ]
+  ]
+ },
+ "ico-to-gif": {
+  "intro": [
+   "ICO files hide inside Windows shortcuts, applications and website favicons, bundling one image at several tiny sizes. GIF is the universal small-image format that every browser, chat app and document tool displays inline. Converting ICO to GIF extracts the icon's picture into a form you can actually share, embed and view anywhere.",
+   "People do this to reuse a favicon in a presentation, show an app's icon in documentation, or rescue artwork that exists only inside an .ico file. The largest size in the bundle is used, and the whole extraction happens in your browser — the icon file is never uploaded."
+  ],
+  "uses": [
+   "Embed a website favicon in slides, docs or a chat message.",
+   "Show an application's icon in documentation or a tutorial.",
+   "Rescue artwork that exists only inside an ICO file.",
+   "Preview an icon bundle in tools that cannot open ICO."
+  ],
+  "watch": "An icon's largest size is usually 256 pixels, and often only 32 or 48 — so the GIF will be small, and enlarging it will pixelate. GIF's 256-colour palette can also shift subtle icon shading. If you need a crisp large version, find the original artwork; if you need a shareable small picture, this is exactly right.",
+  "faqs": [
+   [
+    "Which size from the ICO becomes the GIF?",
+    "The largest available, typically 256 pixels in modern icons. Older ICO files may top out at 32 or 48 pixels, and the GIF will be that small."
+   ],
+   [
+    "Will transparency be preserved?",
+    "GIF supports simple on/off transparency, so clear backgrounds stay clear, though soft semi-transparent edges may harden slightly."
+   ],
+   [
+    "Why not convert ICO to PNG instead?",
+    "PNG keeps full colour and smooth transparency and is usually the better extraction. GIF wins where a system specifically wants GIF, or for maximum old-software compatibility."
+   ],
+   [
+    "Can I get every size out of the ICO?",
+    "This conversion gives you the largest picture as one GIF. Extracting each size separately needs an icon editor."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-ico",
+    "GIF to ICO"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "png-to-gif",
+    "PNG to GIF"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ]
+  ]
+ },
+ "ico-to-avif": {
+  "intro": [
+   "An ICO bundle holds a Windows icon at several small sizes; AVIF is the modern web image format, compressing photographs and graphics to very small files that every current browser displays. Converting ICO to AVIF extracts the icon's largest picture and re-encodes it for the web, where AVIF's efficiency beats the old icon container.",
+   "This suits websites modernising their assets: a favicon or app icon that must appear in web pages, app-store listings or documentation can be served as a tiny AVIF instead of a comparatively heavy ICO or PNG. Extraction and encoding happen in your browser, so nothing is uploaded."
+  ],
+  "uses": [
+   "Serve a former Windows icon on web pages as a tiny AVIF image.",
+   "Modernise favicon assets for browsers that support AVIF.",
+   "Show an app icon in online documentation with minimal page weight.",
+   "Extract icon artwork into a current, widely displayed web format."
+  ],
+  "watch": "The source is the limit: an icon's largest frame is at most 256 pixels, so the AVIF will be small and will pixelate if displayed large. AVIF also cannot be opened by much desktop software, so keep a PNG version for general sharing. For a crisp large logo, the original artwork is the only real answer.",
+  "faqs": [
+   [
+    "Which icon size is converted?",
+    "The largest in the ICO bundle, typically 256 pixels. If the ICO is old and tops out at 48 pixels, the AVIF will be that small."
+   ],
+   [
+    "Why AVIF instead of PNG for an icon?",
+    "AVIF files are usually much smaller at the same quality, which matters for page speed. PNG remains more compatible with desktop software."
+   ],
+   [
+    "Does transparency survive?",
+    "Yes. AVIF supports an alpha channel, so an icon with a clear background keeps it in the AVIF version."
+   ],
+   [
+    "Can browsers use AVIF as a favicon?",
+    "Current browsers accept AVIF images in pages, and favicon support is growing, but ICO or PNG remains the safest favicon choice for now."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-ico",
+    "AVIF to ICO"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "png-to-avif",
+    "PNG to AVIF"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ]
+  ]
+ },
+ "gif-to-docx": {
+  "intro": [
+   "A GIF is a small looping animation or a palette-limited still, at home in chats and web pages. DOCX is Microsoft Word's document format, where images live inside reports, assignments and office files. Converting GIF to DOCX puts the picture into an editable Word document, ready to caption, annotate and send through office channels.",
+   "The usual need is practical: a diagram, screenshot or reaction frame saved as GIF must appear in a report or school assignment, and the recipient expects a Word file. The frame is placed in a DOCX in your browser, so the image is never uploaded anywhere."
+  ],
+  "uses": [
+   "Insert a GIF diagram or screenshot into a Word report or assignment.",
+   "Send an image as an editable DOCX when the office expects Word files.",
+   "Caption and annotate a GIF frame inside a document.",
+   "Package several GIF stills into one Word file for a colleague."
+  ],
+  "watch": "Word documents do not animate GIFs reliably — expect a still frame, not the loop. The 256-colour palette also means photographs will look banded in the document; for photo quality, convert to JPG first and insert that. And if the document is really meant for reading rather than editing, PDF preserves layout better than DOCX.",
+  "faqs": [
+   [
+    "Will the GIF animate inside Word?",
+    "Generally no — Word shows a still frame. If the animation matters, share the GIF itself or convert it to MP4 for video players."
+   ],
+   [
+    "Can I edit the document afterwards?",
+    "Yes. The DOCX opens in Word, LibreOffice or Google Docs, where you can add captions, resize the picture and write around it."
+   ],
+   [
+    "Why does the picture look banded?",
+    "GIF holds only 256 colours, so gradients step visibly. That limitation travels into the DOCX; a JPG source would look smoother for photographs."
+   ],
+   [
+    "Is DOCX better than PDF for this?",
+    "DOCX is editable, PDF is fixed. Choose DOCX when the recipient must change the document, PDF when they must only read or print it."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "gif-to-jpg",
+    "GIF to JPG"
+   ],
+   [
+    "jpg-to-docx",
+    "JPG to DOCX"
+   ]
+  ]
+ },
+ "bmp-to-docx": {
+  "intro": [
+   "BMP is Windows' original uncompressed image format — huge files, perfect pixels, and a habit of emerging from old scanners, industrial software and legacy Windows programs. DOCX is Word's document format. Converting BMP to DOCX embeds that bulky picture into an editable document that offices, schools and government desks actually accept.",
+   "Typical cases: a screenshot from old machinery software, a scanned form saved as BMP, or a diagram from a legacy tool that must go into a report. The image is placed into the DOCX in your browser, so even sensitive workplace screenshots are never uploaded."
+  ],
+  "uses": [
+   "Put a legacy BMP screenshot into a Word report or manual.",
+   "Send a BMP scan as a DOCX the office can open and annotate.",
+   "Embed an old Windows bitmap diagram in an assignment.",
+   "Package BMP images into one editable document for a colleague."
+  ],
+  "watch": "BMP's uncompressed pixels make the DOCX heavy if the image is large — a full-screen BMP can add megabytes. If file size matters, convert BMP to PNG or JPG first, then insert the smaller picture. Also check the image dimensions: a huge BMP scaled into a page may need resizing in Word to sit sensibly.",
+  "faqs": [
+   [
+    "Why is the DOCX so large?",
+    "BMP stores pixels uncompressed, and that bulk travels into the document. Converting the image to PNG or JPG first usually shrinks it dramatically."
+   ],
+   [
+    "Does image quality change?",
+    "No. The BMP's pixels are embedded as they are, so the picture in Word matches the original exactly."
+   ],
+   [
+    "Can the recipient edit around the picture?",
+    "Yes. It is a normal Word document — captions, text and layout can all be changed in Word, LibreOffice or Google Docs."
+   ],
+   [
+    "When is PDF the better destination?",
+    "When the document must look identical everywhere and not be edited. DOCX wins when the recipient needs to work on it."
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "jpg-to-docx",
+    "JPG to DOCX"
+   ]
+  ]
+ },
+ "tiff-to-docx": {
+  "intro": [
+   "TIFF is the format of scanners, archives and print shops — lossless, often multi-megabyte, and awkward to share. DOCX is the format of offices: Word documents that anyone can open, annotate and forward. Converting TIFF to DOCX moves a scanned page or photograph into the document world where most recipients actually live.",
+   "Scanned certificates, signed forms, old photographs and print proofs all arrive as TIFF and then need to enter reports, applications and office files. Embedding the image in a DOCX makes that possible, and doing it in your browser means personal scans are never uploaded to a server."
+  ],
+  "uses": [
+   "Put a scanned certificate or form into an editable Word document.",
+   "Send a TIFF photograph inside a DOCX an office can open.",
+   "Add captions and notes around a scanned page in Word.",
+   "Package archive scans into a document for a colleague or desk."
+  ],
+  "watch": "A high-resolution TIFF can make the DOCX enormous, and Word may scale it unpredictably on the page. If the file must be emailed, consider converting the TIFF to JPG first for a far smaller document. Also remember the scan stays a picture — text inside it is not editable unless you run OCR separately.",
+  "faqs": [
+   [
+    "Why is the DOCX file huge?",
+    "TIFF pixels are stored losslessly and often at very high resolution. That data embeds into the DOCX; a JPG version would be a fraction of the size."
+   ],
+   [
+    "Can I edit the text in the scan?",
+    "Not directly — the scan is a picture inside the document. Run OCR on the TIFF first if you need editable text."
+   ],
+   [
+    "Does quality survive in Word?",
+    "Yes, the image data is embedded faithfully. Word may display it scaled to the page, but the underlying pixels remain."
+   ],
+   [
+    "DOCX or PDF for a scanned form?",
+    "PDF for submitting and printing exactly as scanned; DOCX when someone must annotate, caption or build a report around the scan."
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ],
+   [
+    "jpg-to-docx",
+    "JPG to DOCX"
+   ]
+  ]
+ },
+ "avif-to-docx": {
+  "intro": [
+   "AVIF images are tiny and beautiful on websites, but they are strangers in the office: Word documents, older editors and many workplace systems cannot use an AVIF picture directly. DOCX is the universal office document. Converting AVIF to DOCX embeds the web image into a Word file that any desk can open, print and annotate.",
+   "The story is usually a downloaded AVIF — a product photo, chart or screenshot from a modern website — that must appear in a report, assignment or presentation document. The conversion happens in your browser, so the image never leaves your device."
+  ],
+  "uses": [
+   "Insert a downloaded AVIF image into a Word report or assignment.",
+   "Send a web AVIF picture inside a DOCX an office can open.",
+   "Caption and annotate an AVIF chart within a document.",
+   "Package AVIF images into one editable file for colleagues."
+  ],
+  "watch": "Inside the DOCX the picture is stored in a Word-friendly form, so the file will be larger than the lean AVIF original — that is the price of compatibility. Very large AVIF images may also need resizing in Word to fit the page sensibly. Keep the AVIF if web use is planned; the DOCX is for office circulation.",
+  "faqs": [
+   [
+    "Why can't I just insert AVIF into Word?",
+    "Word's image support for AVIF is limited or absent in many versions. Embedding via conversion guarantees the picture displays for every recipient."
+   ],
+   [
+    "Will quality drop?",
+    "The picture is re-encoded for the document at high quality, so visually it should match the AVIF. Pixel-perfect identity is not guaranteed."
+   ],
+   [
+    "Can recipients edit the document?",
+    "Yes — captions, text and layout are all editable in Word, LibreOffice or Google Docs, like any DOCX."
+   ],
+   [
+    "Is PDF better for sharing the image?",
+    "PDF fixes the layout for reading and printing. DOCX is better when the recipient must edit, annotate or reuse the content."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "jpg-to-docx",
+    "JPG to DOCX"
+   ]
+  ]
+ },
+ "odt-to-rtf": {
+  "intro": [
+   "ODT is the open document standard of LibreOffice Writer — structured, capable, and an ISO standard. RTF is the veteran exchange format from 1987 that virtually every word processor ever shipped can open. Converting ODT to RTF trades modern structure for maximum compatibility when the recipient's software is unknown or ancient.",
+   "Government desks, old office systems, legal software and simple text editors all speak RTF. If your LibreOffice document must land safely in such a place, RTF is the dependable envelope. The conversion runs in your browser, so the document is never uploaded. A sensible workflow is to keep the ODT as your master copy, export RTF only for the recipient who needs it, and confirm that tables and images arrived intact before treating the exchange as finished."
+  ],
+  "uses": [
+   "Send a LibreOffice document to a system that only accepts RTF.",
+   "Share a formatted document with someone on very old software.",
+   "Move a document into legal or government tools that demand RTF.",
+   "Create a plain, inspectable copy of an ODT for records."
+  ],
+  "watch": "RTF is old and limited: complex tables, tracked changes, comments, embedded objects and modern styling may simplify or vanish. Images usually survive, but check the result before sending anything important. For a recipient with modern Word or LibreOffice, DOCX or the original ODT preserves far more.",
+  "faqs": [
+   [
+    "What formatting survives into RTF?",
+    "Headings, bold, italic, lists, links, simple tables and images generally carry over. Tracked changes, comments and advanced layout often do not."
+   ],
+   [
+    "Why RTF instead of DOCX?",
+    "Compatibility. RTF opens in almost every word processor ever made, including very old ones, while DOCX needs reasonably modern software."
+   ],
+   [
+    "Can the recipient edit the RTF?",
+    "Yes, RTF is a normal editable document in Word, LibreOffice, TextEdit and countless other editors."
+   ],
+   [
+    "Will my images appear?",
+    "Usually yes, embedded in the RTF. Very large images make the file heavy, so check the size before emailing."
+   ]
+  ],
+  "tools": [
+   [
+    "rtf-to-odt",
+    "RTF to ODT"
+   ],
+   [
+    "odt-to-png",
+    "ODT to PNG"
+   ],
+   [
+    "odt-to-jpg",
+    "ODT to JPG"
+   ],
+   [
+    "odt-to-pdf",
+    "ODT to PDF"
+   ]
+  ]
+ },
+ "rtf-to-odt": {
+  "intro": [
+   "RTF documents arrive from old systems, legal software, government portals and simple editors — readable everywhere, but limited and dated. ODT is the open, modern document standard used by LibreOffice Writer, with proper styles, tables and structure. Converting RTF to ODT brings an old document into a current, fully editable home.",
+   "This is the migration step when an archive of RTF files must join a LibreOffice workflow, or when you want proper heading styles and a table of contents that RTF handles poorly. Conversion happens in your browser, so confidential documents are never uploaded. Once converted, applying proper heading styles in Writer pays off immediately: navigation becomes easier, a contents page can be generated, and future edits stop depending on manual spacing tricks inherited from the old file."
+  ],
+  "uses": [
+   "Bring old RTF documents into a LibreOffice Writer workflow.",
+   "Give an RTF file proper styles and modern document structure.",
+   "Archive RTF records in an open ISO-standard format.",
+   "Edit an RTF from a legal or government system with full tools."
+  ],
+  "watch": "RTF's limitations travel with it: if the original used crude spacing instead of styles, the ODT inherits that crudeness until you clean it up. Exotic RTF features from particular programs may also translate imperfectly. Check tables and images after converting, especially in long documents.",
+  "faqs": [
+   [
+    "Does formatting survive the move to ODT?",
+    "Headings, emphasis, lists, tables and images generally convert cleanly. Unusual RTF constructs from specific programs may need a quick tidy."
+   ],
+   [
+    "Why ODT instead of DOCX?",
+    "ODT is an open ISO standard and LibreOffice's native format, free of vendor lock-in. DOCX is better only when the next reader is firmly in Microsoft Word."
+   ],
+   [
+    "Can I add a table of contents afterwards?",
+    "Yes — once headings are real styles in ODT, LibreOffice can generate contents, cross-references and indexes that RTF could not support."
+   ],
+   [
+    "Is the original RTF changed?",
+    "No. Conversion creates a new ODT file; the RTF stays untouched on your device."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-rtf",
+    "ODT to RTF"
+   ],
+   [
+    "rtf-to-png",
+    "RTF to PNG"
+   ],
+   [
+    "rtf-to-jpg",
+    "RTF to JPG"
+   ],
+   [
+    "rtf-to-pdf",
+    "RTF to PDF"
+   ]
+  ]
+ },
+ "rtf-to-md": {
+  "intro": [
+   "RTF is the old exchange format of word processors — formatted text wrapped in backslash codes. Markdown is the plain-text format of developers, documentation sites and note-taking apps, where a hash sign makes a heading and asterisks make emphasis. Converting RTF to Markdown strips the document down to clean, portable text with its structure intact.",
+   "Writers moving drafts into a documentation site, students putting notes into a Markdown app, and developers rescuing text from an old RTF export all need this. The conversion runs in your browser, so the document is never uploaded to a server. After converting, skim the Markdown once for stray spacing and broken lists, because documents built with tabs and manual line breaks sometimes need a small cleanup before they render exactly as intended."
+  ],
+  "uses": [
+   "Move an RTF draft into a Markdown documentation site or wiki.",
+   "Turn word-processor notes into Markdown for a notes app.",
+   "Extract clean structured text from an old RTF export.",
+   "Prepare RTF content for a static site generator or README."
+  ],
+  "watch": "Markdown is deliberately simpler than RTF: fonts, colours, exact spacing, headers, footers and complex tables have no equivalent and are dropped or flattened. Images embedded in the RTF generally do not carry over as files. What you gain is text that will render cleanly everywhere Markdown is understood — check the result for anything that mattered visually.",
+  "faqs": [
+   [
+    "What formatting becomes Markdown?",
+    "Headings, bold, italic, lists, links and simple tables become their Markdown equivalents. Fonts, colours and page layout are discarded."
+   ],
+   [
+    "Do images survive?",
+    "Generally no — embedded RTF images are not extracted as separate files. Re-insert pictures manually in your Markdown editor if needed."
+   ],
+   [
+    "Why Markdown instead of plain text?",
+    "Markdown keeps the document's structure — headings, lists, emphasis — in readable plain text, while TXT throws structure away entirely."
+   ],
+   [
+    "Can I convert the Markdown back later?",
+    "Yes, Markdown converts cleanly to HTML, DOCX, PDF and RTF, which is exactly why it makes a good long-term home for the text."
+   ]
+  ],
+  "tools": [
+   [
+    "md-to-rtf",
+    "MD to RTF"
+   ],
+   [
+    "rtf-to-png",
+    "RTF to PNG"
+   ],
+   [
+    "rtf-to-jpg",
+    "RTF to JPG"
+   ],
+   [
+    "rtf-to-pdf",
+    "RTF to PDF"
+   ]
+  ]
+ },
+ "txt-to-odt": {
+  "intro": [
+   "Plain text is the most durable format in computing — just characters, readable by everything, forever. But a .txt file has no headings, no bold, no page layout, and offices expect documents. ODT is LibreOffice Writer's open document format. Converting TXT to ODT wraps raw text in a proper document you can style, print and share.",
+   "Logs, notes, exported records and plain-text drafts often need to become presentable documents for a desk, a class or a file record. This conversion gives the text a document home in your browser, with nothing uploaded anywhere. If the text came from a system export, keep the original file unchanged as your record and treat the ODT as the presentable copy, so nothing about the source data is ever in doubt later."
+  ],
+  "uses": [
+   "Turn plain-text notes into a formatted LibreOffice document.",
+   "Make a log or record file presentable for an office desk.",
+   "Give a text draft headings and styling in Writer.",
+   "Package plain text as an open-standard document for records."
+  ],
+  "watch": "The converter cannot know your intended structure: lines become paragraphs, and headings, lists or tables must be styled by you afterwards in Writer. Long lines and ASCII-art tables may wrap awkwardly until you switch to a monospace font. What you get is a clean starting document, not a finished layout.",
+  "faqs": [
+   [
+    "Does the text keep its line breaks?",
+    "Yes, lines and paragraphs are preserved as document paragraphs. You can then apply heading styles and formatting in LibreOffice Writer."
+   ],
+   [
+    "Why ODT instead of DOCX?",
+    "ODT is the open ISO standard and LibreOffice's native format. Choose DOCX only when the recipient specifically needs Microsoft Word."
+   ],
+   [
+    "Can I format it afterwards?",
+    "Fully — it is a normal Writer document. Add headings, a table of contents, page numbers and styles as you would any ODT."
+   ],
+   [
+    "What about very large text files?",
+    "Large logs convert, but the resulting document may be heavy to open. Consider trimming or splitting extremely long text first."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-txt",
+    "ODT to TXT"
+   ],
+   [
+    "txt-to-png",
+    "TXT to PNG"
+   ],
+   [
+    "txt-to-jpg",
+    "TXT to JPG"
+   ],
+   [
+    "txt-to-pdf",
+    "TXT to PDF"
+   ]
+  ]
+ },
+ "md-to-odt": {
+  "intro": [
+   "Markdown is where developers and writers draft: plain text, hash-sign headings, asterisk emphasis, readable before it is rendered. ODT is LibreOffice Writer's open document format, built for offices, printing and formal documents. Converting Markdown to ODT turns a draft into a proper document with real heading styles and page layout.",
+   "Documentation that must go to a manager, notes that become a formal report, and README content that a non-technical desk must read all take this path. The rendering happens in your browser, so drafts are never uploaded to anyone's server. Writers often keep drafting in Markdown and convert only at the point of sharing, which preserves a clean plain-text master while still giving office readers the styled document they expect to receive."
+  ],
+  "uses": [
+   "Turn Markdown notes into a formal LibreOffice document.",
+   "Send documentation to an office desk as a styled ODT.",
+   "Give a Markdown draft page layout, styles and print readiness.",
+   "Archive Markdown content in an open document standard."
+  ],
+  "watch": "Markdown extras have limits in ODT: task lists, footnotes and embedded HTML simplify, and syntax-highlighted code loses its colours. Images referenced by file path may not embed, so check picture-heavy documents after converting. For polished output, a quick pass in Writer to fix styles is usually worthwhile.",
+  "faqs": [
+   [
+    "What formatting carries over?",
+    "Headings, emphasis, lists, links, blockquotes, code blocks and tables become real ODT structure with proper styles you can restyle."
+   ],
+   [
+    "Do my images appear?",
+    "Images referenced by path often do not embed automatically. Check the ODT and insert any missing pictures in Writer."
+   ],
+   [
+    "Why ODT instead of DOCX?",
+    "ODT is the open standard and LibreOffice's native format, ideal for open workflows. DOCX suits recipients firmly on Microsoft Word."
+   ],
+   [
+    "Can I generate a table of contents?",
+    "Yes — headings arrive as real styles, so Writer can build contents, cross-references and indexes from them."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-md",
+    "ODT to MD"
+   ],
+   [
+    "md-to-png",
+    "MD to PNG"
+   ],
+   [
+    "md-to-jpg",
+    "MD to JPG"
+   ],
+   [
+    "md-to-pdf",
+    "MD to PDF"
+   ]
+  ]
+ },
+ "html-to-odt": {
+  "intro": [
+   "HTML is the language of web pages — structured text that any browser renders. ODT is LibreOffice Writer's document format, made for editing, printing and office circulation. Converting HTML to ODT takes a web page or exported HTML file and turns it into a proper document with styles you can revise offline.",
+   "Saved articles, exported wiki pages, HTML reports from tools and email-as-HTML all become editable documents this way — for annotation, printing, or filing in a record system. The conversion runs in your browser, so the page content is never uploaded. For long pages, deleting navigation bars, advertisements and footers after conversion makes the document far more readable, and Writer's styles let you rebuild a clean heading hierarchy in a few minutes."
+  ],
+  "uses": [
+   "Turn a saved web page into an editable LibreOffice document.",
+   "Convert an HTML report from a tool into a printable ODT.",
+   "Archive wiki or documentation pages as open-standard documents.",
+   "Edit HTML content offline with full word-processor tools."
+  ],
+  "watch": "Web layout does not translate perfectly to pages: complex CSS, scripts, interactive elements and web fonts are dropped or simplified, and images referenced by URL may not embed. What survives well is the substance — headings, paragraphs, lists, tables and links. Expect to tidy styles in Writer for anything formal.",
+  "faqs": [
+   [
+    "What survives from the HTML?",
+    "Headings, paragraphs, emphasis, lists, tables, links and basic structure become ODT equivalents. Scripts and interactive elements do not."
+   ],
+   [
+    "Do images come across?",
+    "Images embedded in the file may; images referenced by external URLs often do not. Check the document and insert missing pictures manually."
+   ],
+   [
+    "Why ODT instead of keeping HTML?",
+    "ODT is for editing, printing and office circulation with page layout. HTML is better for screens and browsers."
+   ],
+   [
+    "Can I restyle the document?",
+    "Yes — content arrives with document styles, so changing fonts, heading looks and spacing in Writer is straightforward."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-html",
+    "ODT to HTML"
+   ],
+   [
+    "html-to-png",
+    "HTML to PNG"
+   ],
+   [
+    "html-to-jpg",
+    "HTML to JPG"
+   ],
+   [
+    "html-to-pdf",
+    "HTML to PDF"
+   ]
+  ]
+ },
+ "epub-to-odt": {
+  "intro": [
+   "EPUB is the open ebook format — reflowable text that adapts to any screen, used by every major reader except one. ODT is LibreOffice Writer's document format, fixed to pages and built for editing. Converting EPUB to ODT turns a book into a document you can annotate, excerpt, print or rework with word-processor tools.",
+   "Students quoting a textbook, editors revising an ebook draft, and readers who want a printable copy all take this route. The book's chapters become styled document sections, and the conversion happens in your browser, so your library is never uploaded. For study purposes, converting one chapter at a time keeps the document manageable and makes highlighting, margin notes and quotation gathering much easier than wrestling with an entire book in a single file."
+  ],
+  "uses": [
+   "Edit or annotate an ebook's text in LibreOffice Writer.",
+   "Print selected chapters of an EPUB as a proper document.",
+   "Extract quotable text from an ebook with structure intact.",
+   "Revise an ebook draft using full word-processor tools."
+  ],
+  "watch": "An ebook's reflowable layout becomes fixed pages, so line breaks and page numbers are new inventions of the conversion. Complex EPUB features — fixed-layout pages, media overlays, interactive elements — simplify or vanish, and images may shift position. For reading, keep the EPUB; ODT is for working on the text.",
+  "faqs": [
+   [
+    "Do chapters and headings survive?",
+    "Yes — EPUB structure becomes document headings and sections, so navigation and a table of contents can be built in Writer."
+   ],
+   [
+    "What about images in the book?",
+    "Most embedded images carry over, though their placement may move as text reflows into pages. Check illustrated books after converting."
+   ],
+   [
+    "Can I print the ODT?",
+    "Yes, that is a main use. Set page size and margins in Writer, then print or export to PDF for a fixed copy."
+   ],
+   [
+    "Is this allowed for books I bought?",
+    "Converting your own copy for personal study and annotation is the intended use. Redistributing the result is a different matter — respect the book's licence."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-epub",
+    "ODT to EPUB"
+   ],
+   [
+    "epub-to-png",
+    "EPUB to PNG"
+   ],
+   [
+    "epub-to-jpg",
+    "EPUB to JPG"
+   ],
+   [
+    "epub-to-pdf",
+    "EPUB to PDF"
+   ]
+  ]
+ },
+ "epub-to-rtf": {
+  "intro": [
+   "EPUB is the reflowable ebook standard — text that adapts to the reader's screen and font size. RTF is the old word-processor exchange format that opens in practically everything, including very old software. Converting EPUB to RTF turns a book into a formatted document readable on systems far too old or simple for ebooks.",
+   "Old office machines, basic text editors, legal software and legacy reading devices all understand RTF. If an ebook's text must live in such a place — or be quoted and edited there — RTF is the dependable envelope. Conversion runs in your browser; the book is never uploaded. If the book is long, converting chapter by chapter keeps each RTF file light enough for old software to open quickly, and makes finding a particular passage later far less painful."
+  ],
+  "uses": [
+   "Read an ebook's text on old software that only opens RTF.",
+   "Move book content into legal or office tools demanding RTF.",
+   "Quote and edit ebook passages in a simple word processor.",
+   "Archive an ebook's text in a plain, inspectable format."
+  ],
+  "watch": "RTF cannot hold an ebook's finer structure: complex tables, embedded fonts, fixed layouts and media features simplify or disappear, and images may not all survive. Chapter headings and basic formatting generally do. For modern editing, ODT or DOCX preserves more; RTF is chosen purely for reach.",
+  "faqs": [
+   [
+    "What formatting survives into RTF?",
+    "Headings, emphasis, lists and basic tables generally carry over. Ebook-specific features like media overlays and fixed layout do not."
+   ],
+   [
+    "Do images from the book appear?",
+    "Often yes, embedded in the RTF, but large illustrated books can produce very heavy files. Check the result before sharing."
+   ],
+   [
+    "Why RTF instead of ODT or DOCX?",
+    "Reach. RTF opens in almost every word processor ever made. ODT and DOCX preserve more but need modern software."
+   ],
+   [
+    "Can I edit the RTF afterwards?",
+    "Yes, in Word, LibreOffice, TextEdit or almost any editor — it is a normal editable document."
+   ]
+  ],
+  "tools": [
+   [
+    "rtf-to-epub",
+    "RTF to EPUB"
+   ],
+   [
+    "epub-to-png",
+    "EPUB to PNG"
+   ],
+   [
+    "epub-to-jpg",
+    "EPUB to JPG"
+   ],
+   [
+    "epub-to-pdf",
+    "EPUB to PDF"
+   ]
+  ]
+ },
+ "rtf-to-jpg": {
+  "intro": [
+   "RTF is a formatted document format from the word-processor era — editable, structured, and impossible to paste into a chat as a picture. JPG is the universal image. Converting RTF to JPG renders the document's page as a photograph-like image that can be shared, previewed and posted anywhere images go.",
+   "The need appears when a document must be shown rather than edited: a notice, certificate draft, letter or formatted note that has to go into WhatsApp, a social post, or a system accepting only images. Rendering happens in your browser, so the document is never uploaded. For a notice or certificate, one page per image is the clearest approach, since readers on phones can zoom into a single page instead of squinting at a whole document shrunk into one picture."
+  ],
+  "uses": [
+   "Share an RTF notice or letter as an image in chat or social posts.",
+   "Preview an RTF document where only images are accepted.",
+   "Post a formatted document page as a picture.",
+   "Create an image copy of an RTF for records or thumbnails."
+  ],
+  "watch": "A JPG is a picture of the page, not the document: text cannot be selected, searched or edited, and small fonts may blur if the image is compressed or shrunk. Multi-page RTFs become page images, so check you have every page. When the recipient must work with the text, send the RTF or a DOCX instead.",
+  "faqs": [
+   [
+    "Can the recipient copy text from the JPG?",
+    "No — it is a picture. They would need OCR to recover text. Send the document itself if editing or searching matters."
+   ],
+   [
+    "Will small text stay readable?",
+    "At full size, yes. If the image is shrunk by a chat app, small fonts can blur, so keep the JPG large for text-heavy pages."
+   ],
+   [
+    "What happens to multiple pages?",
+    "Each page renders as an image. Make sure you download and share all pages, not just the first."
+   ],
+   [
+    "JPG or PNG for document pages?",
+    "PNG keeps text edges crisper; JPG is smaller. For sharing in chat, JPG's size usually wins; for archiving, PNG is cleaner."
+   ]
+  ],
+  "tools": [
+   [
+    "rtf-to-png",
+    "RTF to PNG"
+   ],
+   [
+    "png-to-jpg",
+    "PNG to JPG"
+   ],
+   [
+    "rtf-to-pdf",
+    "RTF to PDF"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ]
+  ]
+ },
+ "md-to-jpg": {
+  "intro": [
+   "Markdown is plain text with light formatting marks — the draft format of developers, documentation and notes. JPG is the universal picture. Converting Markdown to JPG renders your formatted text as an image: a clean, styled picture of the content that can be posted, shared and embedded anywhere images are accepted.",
+   "People render Markdown to JPG for social posts, chat sharing, slides, and systems that accept images but not documents — a formatted note, a code explanation, a checklist that must look right everywhere. Rendering runs in your browser, so the text is never uploaded. A short heading, a few lines and generous spacing make the most readable image, so trimming the Markdown before rendering usually improves the result more than any quality setting afterwards."
+  ],
+  "uses": [
+   "Share a formatted Markdown note as an image in chat or social media.",
+   "Put Markdown content into slides as a styled picture.",
+   "Post a checklist or explanation where only images are accepted.",
+   "Create a visual preview of Markdown documentation."
+  ],
+  "watch": "The JPG is a picture, not text: it cannot be searched, copied or edited, and long documents become very tall images that chat apps shrink into illegibility. Keep the Markdown short for image sharing, or split it into sections. When the reader needs the words themselves, share the Markdown, HTML or PDF instead.",
+  "faqs": [
+   [
+    "Does the formatting show in the JPG?",
+    "Yes — headings, bold, lists, code blocks and tables render styled, as they would on a documentation page, then become a picture."
+   ],
+   [
+    "Why is my long document unreadable as an image?",
+    "A tall image gets shrunk to fit screens, making text tiny. Split long Markdown into shorter sections, each rendered separately."
+   ],
+   [
+    "Can people copy text from the JPG?",
+    "No, it is a picture. They would need OCR. Share the Markdown file itself when copying matters."
+   ],
+   [
+    "JPG or PNG for rendered text?",
+    "PNG keeps text edges sharper; JPG is smaller and friendlier for chat and social sharing. Choose by where the image will live."
+   ]
+  ],
+  "tools": [
+   [
+    "md-to-png",
+    "MD to PNG"
+   ],
+   [
+    "png-to-jpg",
+    "PNG to JPG"
+   ],
+   [
+    "md-to-pdf",
+    "MD to PDF"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ]
+  ]
+ }
+}

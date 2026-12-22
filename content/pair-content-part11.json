@@ -1,0 +1,1227 @@
+{
+ "png-to-icns": {
+  "intro": [
+   "PNG is the lossless picture format of the web: sharp edges, clean transparency, and support in every browser ever made. ICNS is Apple's icon container for macOS, a single file that bundles the same artwork at many sizes, from a tiny 16-pixel list view up to the large 1024-pixel Retina version the Dock and Finder can ask for.",
+   "Convert PNG to ICNS when you are packaging a Mac app, a disk image or a custom folder icon and the artwork already exists as a PNG. Start from the largest square PNG you have, ideally 1024 by 1024, and the smaller sizes are derived from it. The work happens in your browser, so an unreleased app icon is never uploaded anywhere."
+  ],
+  "uses": [
+   "Package a macOS app whose icon was designed and exported as a PNG.",
+   "Make a custom icon for a folder, disk image or shortcut on a Mac.",
+   "Turn a logo PNG into the multi-size icon a Mac installer expects.",
+   "Replace a generic document icon with your own artwork at every size."
+  ],
+  "watch": "ICNS only makes sense square. A wide or tall PNG will be padded or squeezed into a square canvas, so crop to a square first and leave a little breathing room around the artwork, because macOS icons are usually drawn with margins. A small source also cannot invent detail: a 128-pixel PNG stretched into the 1024 slot will look soft on a Retina screen.",
+  "faqs": [
+   [
+    "What size PNG should I start with?",
+    "Use 1024 by 1024 pixels if you have it. That is the largest size macOS asks for, and every smaller icon in the ICNS file can be scaled down cleanly from it. Smaller sources still convert, but the big sizes will be upscaled and blurry."
+   ],
+   [
+    "Does transparency survive?",
+    "Yes. PNG transparency is carried into the icon, so rounded corners and cut-out shapes show the desktop or window behind them instead of a white box. That is exactly how Mac app icons are meant to behave."
+   ],
+   [
+    "Is ICNS the same as ICO?",
+    "No. ICO is the Windows icon container and ICNS is the Apple one; they hold similar multi-size artwork but are not interchangeable. Use ICO for Windows programs and favicons, ICNS for macOS apps and folders."
+   ],
+   [
+    "Will the icon work on an iPhone or iPad?",
+    "Not directly. iOS and iPadOS apps take their icons from an asset catalogue of PNG files, not from a single ICNS. For those, keep the PNG sizes; ICNS is specifically the Mac format."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "png-to-jpg",
+    "PNG to JPG"
+   ],
+   [
+    "resize-image",
+    "Resize Image"
+   ]
+  ]
+ },
+ "webp-to-svg": {
+  "intro": [
+   "WebP is Google's web picture format: photographs and graphics squeezed far smaller than JPEG or PNG, with transparency when needed, which is why so many websites now serve it. SVG is the opposite idea — not pixels at all, but drawing instructions, shapes and paths that a browser redraws crisply at any size.",
+   "Convert WebP to SVG when a logo, icon or flat illustration arrived as a WebP and you need it scalable for a website, a slide deck or print. Flat artwork is traced into real vector shapes; the conversion runs in your browser, so brand assets are not uploaded to anyone's server."
+  ],
+  "uses": [
+   "Turn a WebP logo from a website into a scalable SVG for your own pages.",
+   "Make an icon or flat illustration resolution-independent for large screens.",
+   "Prepare artwork that must print sharply at poster size.",
+   "Get editable shapes from a flat graphic so colours can be changed."
+  ],
+  "watch": "A photograph cannot honestly become a vector. Tracing one produces thousands of posterised blobs, so for photographic WebP files the picture is embedded inside an SVG shell instead — it opens everywhere and looks identical, but zooming shows the same pixels as the source. The result card tells you which of the two you got. Gradients and soft shadows also trace imperfectly, so check edges before printing.",
+  "faqs": [
+   [
+    "Will my SVG stay sharp at any size?",
+    "If the artwork is flat — a logo, icon or line illustration — yes, it is traced into real paths that scale without blur. If it is a photograph, the pixels are embedded as they are, and enlarging behaves like enlarging the original WebP."
+   ],
+   [
+    "Why does the traced version look slightly simplified?",
+    "Tracing rebuilds the picture from a limited palette of shapes, so tiny details, anti-aliased edges and subtle colour shifts are approximated. For logos this is usually invisible; for detailed illustration, compare side by side before using it."
+   ],
+   [
+    "Does transparency carry over?",
+    "Yes. Transparent areas of the WebP stay transparent in the SVG, whether the result is traced shapes or an embedded picture, so the graphic can sit on any background colour."
+   ],
+   [
+    "Should I keep the original WebP?",
+    "Keep it as your master. The SVG is a working copy for scaling and editing; the WebP remains the faithful record of the original pixels if you ever need them again."
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "png-to-svg",
+    "PNG to SVG"
+   ],
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "webp-to-jpg",
+    "WEBP to JPG"
+   ]
+  ]
+ },
+ "gif-to-ico": {
+  "intro": [
+   "GIF is the 1987 picture format that refused to die: a palette of at most 256 colours, simple transparency, and the animation everyone still uses for reaction images. ICO is the Windows icon container, holding one artwork at several small sizes so Explorer, the taskbar and browser tabs can each pick the size they need.",
+   "Convert GIF to ICO when an old logo, badge or pixel-art sprite only exists as a GIF and you need a Windows shortcut icon or a website favicon from it. The first frame becomes the icon. Everything runs in your browser, so nothing is uploaded."
+  ],
+  "uses": [
+   "Make a favicon for a website from an existing GIF logo.",
+   "Create a Windows shortcut or program icon from pixel art saved as GIF.",
+   "Reuse a retro badge or button graphic as a desktop icon.",
+   "Turn the first frame of an animated GIF into a static icon."
+  ],
+  "watch": "An icon is a still picture, so animation is gone — only the first frame is used, and if that frame is a fade-in or a blank, the icon will be too. GIF's 256-colour palette also means gradients may already be banded in the source; converting cannot restore colours that were never stored. Square artwork works best, since icons are square by definition.",
+  "faqs": [
+   [
+    "What happens to the animation?",
+    "It is dropped. ICO files can hold several sizes of one image, but not a moving sequence, so the converter takes the first frame. If another frame represents the artwork better, extract that frame as a PNG first and convert the PNG."
+   ],
+   [
+    "Why does my icon look pixelated at large sizes?",
+    "Icons are shown as large as 256 pixels in Windows, and a small GIF simply does not contain that detail. Start from the biggest version of the artwork you can find; upscaling a 32-pixel GIF will always look soft."
+   ],
+   [
+    "Does GIF transparency work in an icon?",
+    "Yes. The transparent colour in the GIF becomes transparent in the ICO, so the icon sits cleanly on the desktop or in a browser tab instead of inside a coloured square."
+   ],
+   [
+    "Can I use the ICO as a favicon?",
+    "Yes, ICO is still the classic favicon format and every browser understands it. Name it favicon.ico and reference it from your pages, or keep it for Windows shortcuts — the same file serves both."
+   ]
+  ],
+  "tools": [
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "jpg-to-ico",
+    "JPG to ICO"
+   ]
+  ]
+ },
+ "gif-to-avif": {
+  "intro": [
+   "GIF carries animation in a format from 1987: at most 256 colours per frame and compression that barely squeezes photographic content, which is why a few seconds of GIF can weigh many megabytes. AVIF is the modern still-and-sequence format built on the AV1 video codec, typically a fraction of the size with far better colour.",
+   "Convert GIF to AVIF when a page, a chat app or a storage limit is choking on heavy GIFs and the audience uses current browsers. The conversion runs in your browser, so the clip is never uploaded. Keep the GIF if the destination is an old system that only understands the classic format."
+  ],
+  "uses": [
+   "Shrink animated GIFs that slow down a web page or a product listing.",
+   "Fit a reaction clip under a chat or forum size limit.",
+   "Modernise an old GIF library without visibly losing quality.",
+   "Send a short loop where bandwidth is expensive or capped."
+  ],
+  "watch": "Support is the honest catch. AVIF animation plays in current Chrome, Firefox and Safari, but older browsers, some email clients and many desktop viewers still show only the first frame or nothing at all. Colour is also re-encoded, so a GIF's exact flat palette can shift slightly. Test the AVIF where it will actually be viewed before deleting the GIF.",
+  "faqs": [
+   [
+    "How much smaller will the AVIF be?",
+    "Often dramatically — AVIF commonly lands at a fifth to a tenth of a photographic GIF's size at similar quality, because it borrows real video compression. Flat, few-colour GIFs shrink less, since they were already compact."
+   ],
+   [
+    "Does the animation and looping survive?",
+    "Yes, the frames and their timing are carried into an animated AVIF that loops the same way. What changes is compatibility, not the motion itself."
+   ],
+   [
+    "Why does the AVIF not move in my image viewer?",
+    "Many desktop viewers decode AVIF stills but not AVIF sequences, so they show frame one. A current browser is the reliable test. If the audience uses older software, animated WebP is the safer modern choice."
+   ],
+   [
+    "Will colours change?",
+    "Slightly, possibly. GIF stores exact palette colours; AVIF re-encodes with lossy compression, so flat brand colours can shift by a shade. For a logo that must match exactly, a still PNG or SVG is the right tool instead."
+   ]
+  ],
+  "tools": [
+   [
+    "gif-to-webp",
+    "GIF to WEBP"
+   ],
+   [
+    "avif-to-gif",
+    "AVIF to GIF"
+   ],
+   [
+    "gif-to-png",
+    "GIF to PNG"
+   ],
+   [
+    "webp-to-avif",
+    "WEBP to AVIF"
+   ]
+  ]
+ },
+ "bmp-to-svg": {
+  "intro": [
+   "BMP is the uncompressed bitmap Windows has carried since the early 1990s: every pixel stored plainly, no cleverness, which makes files huge but decoding trivial. SVG is its philosophical opposite — vector shapes and paths that redraw crisply at any size and weigh almost nothing for flat artwork.",
+   "Convert BMP to SVG when a scanned logo, an old clipart file or a screenshot from legacy software needs to become scalable artwork for a website or print. Flat shapes are traced into real vectors in your browser; nothing is uploaded, which suits unreleased brand material."
+  ],
+  "uses": [
+   "Turn a BMP logo from old software into a scalable website graphic.",
+   "Make scanned line art or a stamp resolution-independent.",
+   "Prepare a diagram that must print sharply at any size.",
+   "Get editable shapes from flat BMP artwork to recolour it."
+  ],
+  "watch": "Tracing works on shapes, not photographs. A photographic or heavily shaded BMP will either trace into thousands of posterised blobs or be embedded as pixels inside an SVG shell, in which case zooming shows the original pixels. The result tells you which happened. BMP also has no transparency in most files, so a white background in the source stays a white shape unless you remove it first.",
+  "faqs": [
+   [
+    "Will the SVG be a true vector?",
+    "For flat artwork — logos, icons, line drawings — yes, traced into real paths. For photographs the pixels are embedded unchanged inside the SVG, because a traced photo looks worse and weighs more than the original."
+   ],
+   [
+    "Why is my BMP so large compared with the SVG?",
+    "BMP stores every pixel uncompressed, so even a modest image runs to megabytes. A traced SVG stores only the outlines of shapes, which for flat art is often a few kilobytes."
+   ],
+   [
+    "What happens to the white background?",
+    "Most BMP files have no transparency, so white is just another colour and traces as a white shape. If you need the artwork on coloured backgrounds, remove the background first or convert via PNG with transparency."
+   ],
+   [
+    "Can I edit the result afterwards?",
+    "Yes, traced paths open in any vector editor, where you can recolour shapes, delete stray specks from scanning, and tidy curves. An embedded-pixel SVG offers nothing to edit beyond the picture itself."
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "png-to-svg",
+    "PNG to SVG"
+   ],
+   [
+    "svg-to-bmp",
+    "SVG to BMP"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ]
+  ]
+ },
+ "bmp-to-tiff": {
+  "intro": [
+   "BMP is Windows' plain bitmap: pixels stored with little or no compression, simple and enormous. TIFF, created in the 1980s for scanners and publishing, is the archive format of the print world — it can hold the same pixels losslessly but compressed, along with resolution, colour profile and other metadata professionals rely on.",
+   "Convert BMP to TIFF when a scan, a medical or industrial capture, or old artwork must enter a print, archive or document workflow that expects TIFF. The pixels are preserved exactly and the file usually shrinks a great deal. Conversion happens in your browser, so sensitive scans are never uploaded."
+  ],
+  "uses": [
+   "Archive a BMP scan in the format print shops and libraries expect.",
+   "Hand artwork to a publisher whose workflow is built around TIFF.",
+   "Shrink an uncompressed BMP without losing a single pixel.",
+   "Add proper resolution metadata for print sizing."
+  ],
+  "watch": "TIFF is a container with many dialects, and not every program reads every flavour; this conversion writes a widely compatible baseline TIFF, but very old software can still be picky. TIFF files also remain large compared with JPEG or WebP — that is the price of lossless pixels, so TIFF is for archiving and print, not for web pages.",
+  "faqs": [
+   [
+    "Will quality change?",
+    "No. Both formats can hold the exact same pixels, and the conversion is lossless: every pixel value in the BMP is preserved in the TIFF. Only the packaging and compression change."
+   ],
+   [
+    "Why is the TIFF smaller than the BMP?",
+    "BMP usually stores pixels raw, while TIFF compresses them losslessly, like a zip archive for images. Flat graphics and scans with large plain areas shrink the most; noisy photographs shrink least."
+   ],
+   [
+    "Should I use TIFF or PNG for archiving?",
+    "PNG is smaller and universally supported for screen images. TIFF earns its place where print workflows, scanners or archives demand it, or where CMYK and rich metadata matter."
+   ],
+   [
+    "Can I put a TIFF on a website?",
+    "Browsers generally cannot display TIFF, so visitors would see a broken image. For the web, convert the BMP to PNG, JPEG or WebP instead and keep TIFF for print and storage."
+   ]
+  ],
+  "tools": [
+   [
+    "bmp-to-png",
+    "BMP to PNG"
+   ],
+   [
+    "tiff-to-bmp",
+    "TIFF to BMP"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "png-to-tiff",
+    "PNG to TIFF"
+   ]
+  ]
+ },
+ "svg-to-bmp": {
+  "intro": [
+   "SVG is vector artwork: shapes and paths described mathematically, redrawn perfectly at any size, and the natural format for logos and icons on the web. BMP is the old Windows bitmap, a plain grid of pixels with no scaling intelligence at all — but some software, especially older industrial, medical and embedded tools, accepts nothing else.",
+   "Convert SVG to BMP when a logo or diagram must be fed to a machine, a legacy program or a device that only understands bitmaps. Choose a generous output size, because the BMP freezes the artwork at exactly those pixels. The rendering happens in your browser; the artwork is not uploaded."
+  ],
+  "uses": [
+   "Feed a logo into legacy software that only imports BMP files.",
+   "Prepare artwork for an industrial panel, printer or embedded display.",
+   "Get an uncompressed pixel version for exact colour matching.",
+   "Supply a bitmap where a tender or form specifies BMP by name."
+  ],
+  "watch": "Once rasterised, the vector advantage is gone: enlarge the BMP and it pixelates like any bitmap, so render larger than you think you need. BMP also has no real transparency in most uses, so transparent parts of the SVG are flattened onto a background. And the file will be big — uncompressed pixels always are.",
+  "faqs": [
+   [
+    "What size should I render?",
+    "Render at the largest size the artwork will ever be displayed or printed, or bigger. You can always shrink a BMP later without visible loss, but enlarging one invents blurry pixels."
+   ],
+   [
+    "What happens to transparency?",
+    "It is flattened, usually onto white, because BMP transparency is unreliable across software. If the artwork must sit on a colour, place that background in the SVG before converting."
+   ],
+   [
+    "Why is the BMP so much bigger than the SVG?",
+    "The SVG stores a few shape outlines; the BMP stores every pixel of the rendered picture, uncompressed. A large render can run to many megabytes even for simple artwork."
+   ],
+   [
+    "Should I keep the SVG?",
+    "Absolutely. The SVG is the master that can produce a BMP, PNG or print file at any size. The BMP is a one-size copy for a specific machine or program."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "bmp-to-svg",
+    "BMP to SVG"
+   ],
+   [
+    "svg-to-jpg",
+    "SVG to JPG"
+   ],
+   [
+    "resize-image",
+    "Resize Image"
+   ]
+  ]
+ },
+ "svg-to-tiff": {
+  "intro": [
+   "SVG describes artwork as vector shapes that scale forever, ideal for logos and diagrams on screens. TIFF is the print world's raster archive: fixed pixels, lossless compression, and the resolution metadata that publishers, newspapers and print shops have demanded for decades.",
+   "Convert SVG to TIFF when a print house, journal or archive asks for TIFF and will not take the vector original. Render generously — 300 DPI at the final print size is the usual expectation — because the TIFF freezes the artwork at that resolution. Everything runs in your browser, so unpublished artwork stays on your device."
+  ],
+  "uses": [
+   "Supply a logo or figure to a journal that specifies TIFF artwork.",
+   "Prepare print-ready raster artwork from a vector diagram.",
+   "Archive a rendered version alongside the vector master.",
+   "Meet a print shop's TIFF-only upload requirement."
+  ],
+  "watch": "A TIFF cannot be enlarged gracefully: print it bigger than it was rendered and edges soften, exactly like a photograph. So the size you choose now is a real decision, not a formality. Transparency is also flattened in most TIFF workflows, and the file will be far larger than the SVG — that is normal for lossless print pixels.",
+  "faqs": [
+   [
+    "What resolution should I choose?",
+    "For print, aim for 300 pixels per inch at the final physical size: a figure printed 10 cm wide needs roughly 1200 pixels across. When in doubt, render larger; print shops can always scale down."
+   ],
+   [
+    "Why not just send the SVG?",
+    "If the recipient accepts SVG or PDF, do — vectors print perfectly at any size. TIFF is for workflows that insist on raster files, which is still common in journals and older print pipelines."
+   ],
+   [
+    "Does transparency survive?",
+    "TIFF can carry an alpha channel, but many print workflows ignore or flatten it. Assume the artwork will sit on white unless the recipient confirms otherwise."
+   ],
+   [
+    "Why is the TIFF file so large?",
+    "Lossless pixels at print resolution simply weigh a lot, even compressed. A few megabytes for a detailed figure is normal; the tiny SVG remains your master copy."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "svg-to-pdf",
+    "SVG to PDF"
+   ],
+   [
+    "png-to-tiff",
+    "PNG to TIFF"
+   ]
+  ]
+ },
+ "svg-to-avif": {
+  "intro": [
+   "SVG is resolution-independent vector artwork, perfect wherever browsers can draw it. AVIF is the newest widely supported raster format, built on the AV1 video codec, squeezing photographic and graphic content far smaller than JPEG, PNG or even WebP at the same visual quality.",
+   "Convert SVG to AVIF when a platform, app or email tool refuses SVG uploads — many do, for security reasons — but accepts modern images, or when you need a fixed-size raster that is as light as possible. Rendering happens in your browser; the artwork is never uploaded."
+  ],
+  "uses": [
+   "Upload a logo where SVG is blocked but AVIF is accepted.",
+   "Make a lightweight fixed-size version of vector artwork for an app.",
+   "Prepare social or preview images from an SVG original.",
+   "Shrink a large rendered graphic for a fast-loading page."
+  ],
+  "watch": "AVIF is lossy, so razor-sharp vector edges and flat brand colours can pick up faint compression artefacts, especially at small sizes or low quality settings; check text-heavy artwork closely. Support is broad in current browsers but not universal in older apps and editors, and once rasterised the artwork no longer scales — render at the size you need.",
+  "faqs": [
+   [
+    "Will edges stay sharp?",
+    "Mostly, at sensible quality settings, but AVIF is a photographic codec and very fine lines or tiny text can soften slightly. If pixel-perfect edges matter more than size, PNG is the safer raster."
+   ],
+   [
+    "What size should I render?",
+    "The exact size it will be displayed, or double for high-density screens. AVIF files are small, so a 2x render is cheap insurance against blur on Retina displays."
+   ],
+   [
+    "Does transparency work?",
+    "Yes, AVIF supports an alpha channel, so logos and icons can sit on any background. Some older viewers ignore the alpha and show a background instead — test where it will be used."
+   ],
+   [
+    "Why not keep using SVG?",
+    "Where SVG is accepted, keep it: it scales forever and is usually smallest for flat art. AVIF is the answer for platforms that block SVG or need a true raster image."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-webp",
+    "SVG to WEBP"
+   ],
+   [
+    "avif-to-svg",
+    "AVIF to SVG"
+   ],
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "webp-to-avif",
+    "WEBP to AVIF"
+   ]
+  ]
+ },
+ "ico-to-svg": {
+  "intro": [
+   "ICO is the Windows icon container: one small artwork bundled at several sizes, from 16-pixel list icons to the 256-pixel version Explorer shows on large views. SVG is scalable vector artwork, the format websites and design tools prefer for logos and icons that must stay sharp everywhere.",
+   "Convert ICO to SVG when the only surviving copy of a logo or program icon is an ICO file and you need artwork that can scale for a website, document or presentation. The largest image inside the ICO is used as the source, and flat artwork is traced into real shapes in your browser — nothing is uploaded."
+  ],
+  "uses": [
+   "Recover a logo whose only copy is a Windows program icon.",
+   "Make a website-ready scalable graphic from an old favicon.",
+   "Reuse a desktop icon in documents and slides at large size.",
+   "Get editable shapes from a flat icon to recolour or tidy it."
+  ],
+  "watch": "An ICO is still a raster at heart, and often a small one. Tracing a 32 or 48 pixel icon can only approximate the original drawing, so curves may wobble and fine detail is guessed. If the ICO contains a 256-pixel version, results are far better. Photographic icons will be embedded as pixels rather than truly vectorised, and the result card says which you received.",
+  "faqs": [
+   [
+    "Which size inside the ICO is used?",
+    "The largest one available, since it holds the most detail for tracing. Modern ICO files often contain a 256-pixel PNG; older ones may top out at 48 pixels, which limits how clean the vector can be."
+   ],
+   [
+    "Will the SVG be a true vector?",
+    "For flat icon artwork, yes — traced into paths that scale without blur. For photographic or heavily shaded icons, the pixels are embedded in an SVG shell instead, because tracing them would look worse."
+   ],
+   [
+    "Does transparency survive?",
+    "Yes. Icon transparency carries into the SVG, so the artwork can sit on any background colour, just as it did on the desktop."
+   ],
+   [
+    "Can I turn it back into an ICO later?",
+    "Yes, the SVG can be converted back to ICO at any sizes you need. Keep the SVG as the master; it is the most flexible copy of the artwork you now have."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "png-to-svg",
+    "PNG to SVG"
+   ],
+   [
+    "svg-to-ico",
+    "SVG to ICO"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ]
+  ]
+ },
+ "ico-to-bmp": {
+  "intro": [
+   "ICO is the Windows icon container, bundling one artwork at the several small sizes Explorer, taskbars and browser tabs need. BMP is the plain Windows bitmap: an uncompressed grid of pixels that almost any program, however old, can open without complaint.",
+   "Convert ICO to BMP when an icon must go into software, a document or a device that wants a plain bitmap and does not understand icon containers. The largest size inside the ICO becomes the BMP, so you start from the most detail available. The extraction runs in your browser and uploads nothing."
+  ],
+  "uses": [
+   "Extract icon artwork for a program that only imports BMP.",
+   "Put a program's icon into a manual or inventory document.",
+   "Feed an old device or panel that accepts plain bitmaps only.",
+   "Get an uncompressed copy of icon pixels for editing."
+  ],
+  "watch": "The BMP can only be as detailed as the largest image inside the ICO — often 256 pixels, sometimes just 48 — so it will not survive being printed large. Transparency is flattened onto a background in most BMP uses, and the uncompressed file is bigger than the ICO it came from, which surprises people but is normal.",
+  "faqs": [
+   [
+    "Which size is extracted?",
+    "The largest image stored in the ICO, because it carries the most detail. If you specifically need a small size, convert to PNG and resize, or shrink the BMP afterwards — shrinking loses nothing visible."
+   ],
+   [
+    "What happens to transparency?",
+    "It is flattened, usually onto white, since BMP transparency is unreliable across programs. If the icon must sit on a colour, that colour needs to be baked in during editing afterwards."
+   ],
+   [
+    "Why is the BMP bigger than the ICO?",
+    "ICO files compress their images, often as PNG data. BMP stores pixels raw and uncompressed, so the same picture weighs more. That is the trade for maximum compatibility."
+   ],
+   [
+    "Should I use BMP or PNG for documents?",
+    "PNG, almost always: smaller, transparent, and supported everywhere modern. BMP is for the specific old program or device that asks for it by name."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "bmp-to-ico",
+    "BMP to ICO"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ],
+   [
+    "png-to-bmp",
+    "PNG to BMP"
+   ]
+  ]
+ },
+ "heic-to-bmp": {
+  "intro": [
+   "HEIC is the format iPhones have used since 2017: photos compressed with HEVC video technology, roughly half the size of JPEG at the same quality, with room for depth maps and bursts. BMP is the plain Windows bitmap from the 1990s — uncompressed pixels that any program can open, at the cost of very large files.",
+   "Convert HEIC to BMP when an iPhone photo must enter older Windows software, an industrial or medical tool, or a workflow that specifies BMP and cannot read HEIC at all. The conversion runs in your browser, so personal photos are never uploaded to a server."
+  ],
+  "uses": [
+   "Open an iPhone photo in legacy Windows software that rejects HEIC.",
+   "Feed a phone picture into a machine or panel that wants BMP.",
+   "Get an uncompressed pixel copy for exact editing or measurement.",
+   "Meet a form or tender that specifies BMP images by name."
+  ],
+  "watch": "Expect a big file: a 12-megapixel photo becomes tens of megabytes as BMP, because nothing is compressed. That makes BMP a poor choice for emailing or uploading, and the wide colour and HDR information in newer iPhone photos is flattened into ordinary pixels. For everyday sharing, JPG or PNG is the sensible target; BMP is for compatibility with specific old tools.",
+  "faqs": [
+   [
+    "Will quality be lost?",
+    "The pixels are written without further compression, so no new loss is added beyond what HEIC already discarded when the photo was taken. What you lose is file-size efficiency and extras like depth data."
+   ],
+   [
+    "Why is the BMP so huge?",
+    "BMP stores every pixel raw. A modern phone photo has millions of pixels, so the file balloons compared with the compact HEIC original. That is normal, not a sign something went wrong."
+   ],
+   [
+    "Does the photo's location or date survive?",
+    "Metadata handling varies, and BMP has almost nowhere to store EXIF data, so location, camera settings and timestamps are generally not carried over. Keep the HEIC if that information matters."
+   ],
+   [
+    "Should I convert to BMP or JPG for sharing?",
+    "JPG, for anything involving other people: it is small and opens everywhere. Choose BMP only when a particular program or requirement demands that exact format."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "bmp-to-jpg",
+    "BMP to JPG"
+   ],
+   [
+    "heic-to-pdf",
+    "HEIC to PDF"
+   ]
+  ]
+ },
+ "heic-to-svg": {
+  "intro": [
+   "HEIC is how iPhones store photos: HEVC-compressed, compact, and full of detail that Windows and many websites still refuse to open. SVG is vector artwork — shapes instead of pixels — which is why it suits logos and icons, and why it is an unusual destination for a photograph.",
+   "Convert HEIC to SVG when what you photographed is really flat artwork: a logo on a sign, a whiteboard diagram, a printed icon you need as scalable shapes. Flat, few-colour images are traced into vectors in your browser; your photos are never uploaded. For ordinary photographs, JPG or PNG is the honest target."
+  ],
+  "uses": [
+   "Trace a photographed logo or sign into scalable artwork.",
+   "Turn a whiteboard sketch photo into clean editable shapes.",
+   "Recover vector art from a photo of printed material.",
+   "Make an icon from a flat graphic captured on an iPhone."
+  ],
+  "watch": "A photograph cannot truly become a vector. Detailed HEIC photos will be embedded as pixels inside an SVG shell — the file opens as SVG but zooms like the photo it is — because tracing a photo yields thousands of posterised blobs. Shadows, perspective and glare in the photo also become part of the trace, so a straight, evenly lit shot of flat artwork works far better than a casual snap.",
+  "faqs": [
+   [
+    "Will my photo become a real vector?",
+    "Only if it is flat artwork with few colours, like a logo or diagram. A normal photograph is embedded unchanged inside the SVG, since no tracing can invent the shapes a photo never had."
+   ],
+   [
+    "Why trace a photo at all?",
+    "Sometimes the photo is the only copy of a logo, sign or sketch. Tracing gives you scalable, recolourable shapes from it — imperfect, but usable where a blurry photo is not."
+   ],
+   [
+    "How do I get the cleanest trace?",
+    "Photograph straight on, in even light, filling the frame, with no shadows or reflections. The fewer colours and the flatter the artwork, the cleaner the resulting paths."
+   ],
+   [
+    "What should I use for ordinary photos?",
+    "HEIC to JPG for sharing, or HEIC to PNG for lossless editing. SVG only earns its place when the picture is really artwork made of shapes."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-png",
+    "HEIC to PNG"
+   ],
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "png-to-svg",
+    "PNG to SVG"
+   ],
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ]
+  ]
+ },
+ "tiff-to-svg": {
+  "intro": [
+   "TIFF is the archive raster of scanning and print: lossless pixels, high resolution, and decades of trust in publishing, medicine and libraries. SVG is vector artwork, shapes that scale forever, which is what logos, diagrams and line art want to be when they leave the printed page for screens.",
+   "Convert TIFF to SVG when a scanned logo, engraving, map or line drawing must become scalable artwork for a website, presentation or reprint at a new size. Flat, few-colour scans trace into real vector paths in your browser, and the scan itself is never uploaded."
+  ],
+  "uses": [
+   "Turn a scanned logo from a TIFF archive into web-ready vector art.",
+   "Make an old line drawing or engraving resolution-independent.",
+   "Recover editable shapes from a scanned diagram or map.",
+   "Prepare artwork that must print sharply at a different size."
+  ],
+  "watch": "Tracing follows shapes, so photographic TIFFs — portraits, product shots, continuous-tone scans — cannot become true vectors; their pixels are embedded in an SVG shell instead, and the result card says so. Dust, specks and uneven backgrounds in old scans also trace as tiny shapes, so a clean scan gives a far cleaner vector. Check fine lines before relying on the result.",
+  "faqs": [
+   [
+    "What kind of TIFF traces well?",
+    "Line art, logos, diagrams, stamps and maps: flat areas of few colours with clear edges. The higher the scan resolution, the more faithfully curves are followed."
+   ],
+   [
+    "What happens with a photographic TIFF?",
+    "The pixels are embedded unchanged inside an SVG file. It opens anywhere SVG does, but enlarging behaves like enlarging the original scan, because that is what it contains."
+   ],
+   [
+    "Why are there specks in my vector?",
+    "Scanners record dust, paper grain and show-through as real marks, and the tracer faithfully turns them into shapes. Clean the scan first, or delete stray paths in a vector editor afterwards."
+   ],
+   [
+    "Should I keep the TIFF?",
+    "Yes. The TIFF is the archival record of the scan; the SVG is a working derivative for scaling and editing. Archives keep masters, and so should you."
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "png-to-svg",
+    "PNG to SVG"
+   ],
+   [
+    "svg-to-tiff",
+    "SVG to TIFF"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ]
+  ]
+ },
+ "tiff-to-bmp": {
+  "intro": [
+   "TIFF is the professional raster archive: lossless, metadata-rich, and standard in scanning, publishing and medical imaging. BMP is the plain Windows bitmap, uncompressed pixels in the simplest possible wrapper, understood by practically every program written in the last thirty years.",
+   "Convert TIFF to BMP when a scan or image must enter older Windows software, an industrial tool or a device that accepts BMP but not TIFF. The pixels transfer without further compression, and the conversion runs in your browser, so sensitive scans stay on your device."
+  ],
+  "uses": [
+   "Open a TIFF scan in legacy software that only imports BMP.",
+   "Feed an image to a machine or panel that wants plain bitmaps.",
+   "Get an uncompressed copy where every pixel value is explicit.",
+   "Satisfy a specification that names BMP as the required format."
+  ],
+  "watch": "BMP has almost no metadata: resolution, colour profile and scanner information stored in the TIFF are largely left behind, so print sizing may need to be set again in the receiving program. Multi-page TIFFs also become separate images, since BMP holds one picture. And the file grows — uncompressed pixels always weigh more than TIFF's lossless compression.",
+  "faqs": [
+   [
+    "Is quality preserved?",
+    "Yes, pixel for pixel. BMP stores the same values uncompressed, so nothing is lost in the transfer; only metadata and compression are given up."
+   ],
+   [
+    "What happens to a multi-page TIFF?",
+    "Each page becomes its own BMP image, because BMP is a single-picture format. Keep the page order from the filenames if the sequence matters."
+   ],
+   [
+    "Why did the file get bigger?",
+    "TIFF compresses losslessly; BMP does not compress at all. The same pixels in raw form simply take more room, especially for large scans."
+   ],
+   [
+    "Should I use BMP or PNG from TIFF?",
+    "PNG for almost everything modern: lossless, smaller, transparent. BMP only where a specific old program or device insists on it."
+   ]
+  ],
+  "tools": [
+   [
+    "tiff-to-png",
+    "TIFF to PNG"
+   ],
+   [
+    "bmp-to-tiff",
+    "BMP to TIFF"
+   ],
+   [
+    "tiff-to-jpg",
+    "TIFF to JPG"
+   ],
+   [
+    "png-to-bmp",
+    "PNG to BMP"
+   ]
+  ]
+ },
+ "avif-to-bmp": {
+  "intro": [
+   "AVIF is the modern web image format built on the AV1 video codec: excellent quality at a fraction of JPEG's size, with transparency and wide colour support, which is why large websites have adopted it. BMP is the plain Windows bitmap, uncompressed pixels that even decades-old software can open.",
+   "Convert AVIF to BMP when an image saved from a website must go into older Windows software, a device or a workflow that has never heard of AVIF. The decoding happens in your browser, so the picture is not uploaded anywhere in the process."
+  ],
+  "uses": [
+   "Open a website's AVIF image in legacy software that rejects it.",
+   "Feed a modern web graphic into a machine that wants plain BMP.",
+   "Get an uncompressed pixel copy for editing or measurement.",
+   "Meet an upload form that specifies BMP and nothing newer."
+  ],
+  "watch": "The BMP will be startlingly larger than the AVIF — often fifty times or more — because AVIF's clever compression is replaced by raw pixels. Transparency is flattened in most BMP uses, and AVIF's wide-gamut or HDR colour is squeezed into ordinary sRGB pixels. For everyday use PNG or JPG is a far better destination; BMP is purely for compatibility.",
+  "faqs": [
+   [
+    "Will quality drop?",
+    "No new loss is added: the AVIF is decoded and its pixels written raw. But detail AVIF already discarded when the file was created cannot come back, whatever format you convert to."
+   ],
+   [
+    "Why is the BMP enormous?",
+    "AVIF compresses with video-codec technology; BMP stores every pixel uncompressed. The same picture in raw form simply weighs far more."
+   ],
+   [
+    "What happens to transparency?",
+    "It is flattened onto a background, usually white, because BMP transparency is unreliable across programs. Convert to PNG instead if the transparency must survive."
+   ],
+   [
+    "Should I choose BMP or PNG?",
+    "PNG, unless a specific old program or form demands BMP by name. PNG is lossless, transparent and a fraction of BMP's size."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "bmp-to-avif",
+    "BMP to AVIF"
+   ],
+   [
+    "png-to-bmp",
+    "PNG to BMP"
+   ]
+  ]
+ },
+ "avif-to-tiff": {
+  "intro": [
+   "AVIF is the web's newest image format, using AV1 video compression to deliver high quality at very small sizes. TIFF is the opposite end of the spectrum: the lossless archive raster that print shops, journals and scanners have trusted since the 1980s, with room for resolution and colour metadata.",
+   "Convert AVIF to TIFF when a web image must enter a print or archive workflow that specifies TIFF — a journal figure, a print shop upload, a records system. The decoded pixels are stored losslessly from that point on. Conversion runs in your browser; the image is never uploaded."
+  ],
+  "uses": [
+   "Submit a web-sourced figure to a journal that requires TIFF.",
+   "Hand an image to a print shop whose pipeline is TIFF-based.",
+   "Archive a decoded copy that will not degrade further.",
+   "Meet a records or tender specification naming TIFF."
+  ],
+  "watch": "TIFF cannot restore what AVIF threw away. The source was lossily compressed for the web, so converting to a print format does not make it print-quality: a small AVIF printed large will still look soft, now in a much bigger file. Check the pixel dimensions against the print size before submitting, and keep expectations honest.",
+  "faqs": [
+   [
+    "Does TIFF make the image print-ready?",
+    "Only if the AVIF had enough pixels to begin with. TIFF is a container, not a quality upgrade: roughly 300 pixels per printed inch is the usual requirement, whatever the format."
+   ],
+   [
+    "Why is the TIFF so much larger?",
+    "AVIF compresses aggressively with a video codec; TIFF stores pixels losslessly. The same picture weighs far more once every pixel is kept exactly."
+   ],
+   [
+    "Will colours change?",
+    "AVIF can hold wide-gamut colour that a basic TIFF workflow may convert to sRGB, slightly shifting saturated colours. For ordinary web images the change is negligible."
+   ],
+   [
+    "Should I archive the AVIF or the TIFF?",
+    "Keep the AVIF as the original you received, and the TIFF as the print or archive derivative. The AVIF is smaller; the TIFF is what older professional workflows understand."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "tiff-to-avif",
+    "TIFF to AVIF"
+   ],
+   [
+    "avif-to-jpg",
+    "AVIF to JPG"
+   ],
+   [
+    "png-to-tiff",
+    "PNG to TIFF"
+   ]
+  ]
+ },
+ "avif-to-svg": {
+  "intro": [
+   "AVIF is the modern compressed raster of the web, small and high-quality, increasingly what websites serve instead of JPEG or PNG. SVG is vector artwork — shapes and paths — the format logos and icons want, because it scales from a favicon to a billboard without a hint of blur.",
+   "Convert AVIF to SVG when a logo, icon or flat illustration downloaded from a website needs to become scalable artwork for your own pages, slides or print. Flat graphics are traced into real vector shapes in your browser, and the image is never uploaded."
+  ],
+  "uses": [
+   "Turn a website's AVIF logo into scalable artwork for your pages.",
+   "Make a downloaded icon resolution-independent for large screens.",
+   "Recover editable shapes from flat AVIF illustration.",
+   "Prepare artwork that must print sharply at poster size."
+  ],
+  "watch": "Photographs do not become vectors. A photographic AVIF will be embedded as pixels inside an SVG shell — it opens as SVG but zooms like the photo — because tracing it would produce thousands of posterised blobs. The result card tells you which you got. AVIF's compression can also soften edges slightly, which the tracer may follow as wobble in curves.",
+  "faqs": [
+   [
+    "Will the SVG be a true vector?",
+    "For flat artwork — logos, icons, line illustration — yes, traced into paths. For photographs the pixels are embedded unchanged, since no honest vector version of a photo exists."
+   ],
+   [
+    "Why do traced edges look slightly wobbly?",
+    "AVIF compression softens hard edges a little, and the tracer follows that softness. Starting from a larger, higher-quality source gives cleaner curves."
+   ],
+   [
+    "Does transparency survive?",
+    "Yes. AVIF transparency carries into the SVG whether the result is traced shapes or an embedded picture, so the artwork sits on any background."
+   ],
+   [
+    "Should I keep the AVIF?",
+    "Keep it as the original download. The SVG is your scalable working copy; the AVIF remains the faithful record of the pixels you received."
+   ]
+  ],
+  "tools": [
+   [
+    "avif-to-png",
+    "AVIF to PNG"
+   ],
+   [
+    "png-to-svg",
+    "PNG to SVG"
+   ],
+   [
+    "svg-to-avif",
+    "SVG to AVIF"
+   ],
+   [
+    "avif-to-webp",
+    "AVIF to WEBP"
+   ]
+  ]
+ },
+ "webp-to-docx": {
+  "intro": [
+   "WebP is the web's efficient picture format, smaller than JPEG or PNG at the same quality, which is why images saved from websites so often arrive as WebP. DOCX is the Word document format of offices, schools and government forms everywhere — and Word has historically been unreliable at displaying WebP pictures pasted or inserted into documents.",
+   "Convert WebP to DOCX when an image needs to travel inside a Word document: a report, an assignment, a form with a photo page. The picture is placed into a DOCX that opens cleanly in Word and compatible editors. Everything runs in your browser, so documents and images are never uploaded."
+  ],
+  "uses": [
+   "Put a website image into a Word report without broken-picture errors.",
+   "Prepare an assignment document containing downloaded WebP figures.",
+   "Send a photo inside a DOCX where the recipient expects Word files.",
+   "Build a simple document around an image for printing or signing."
+  ],
+  "watch": "The result is a document containing a picture, not editable text: any words inside the image stay pixels, so they cannot be searched or corrected without OCR. The image is also re-encoded into a format Word embeds reliably, which can make the DOCX larger than the lean WebP original. For many images in one file, check page size and margins after opening.",
+  "faqs": [
+   [
+    "Why does Word struggle with WebP directly?",
+    "Older Word versions cannot decode WebP at all, and even newer ones handle it inconsistently across platforms. Embedding the picture in a universally supported encoding inside the DOCX removes that gamble."
+   ],
+   [
+    "Can I edit text inside the image afterwards?",
+    "No. The picture is placed as a picture. If you need the words as text, run the image through OCR first, then build the document from the recognised text."
+   ],
+   [
+    "Will the image stay sharp in the document?",
+    "It is embedded at its original pixel size, so sharpness depends on the source. A small WebP stretched across a full page will look soft, in DOCX just as anywhere else."
+   ],
+   [
+    "Can I add more images or text later?",
+    "Yes. The DOCX is an ordinary Word document: open it, type around the picture, add pages and more images, and save. Nothing about it is locked or special."
+   ]
+  ],
+  "tools": [
+   [
+    "webp-to-png",
+    "WEBP to PNG"
+   ],
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "docx-to-pdf",
+    "DOCX to PDF"
+   ],
+   [
+    "images-to-pdf",
+    "Images to PDF"
+   ]
+  ]
+ },
+ "svg-to-docx": {
+  "intro": [
+   "SVG is vector artwork, the crisp scalable format of web logos, icons and diagrams. DOCX is the Word document the office world runs on — and while newer Word versions can display SVG, older ones and many compatible editors show a blank box or refuse the file, which is a real problem when a document must open everywhere.",
+   "Convert SVG to DOCX when a logo or diagram needs to live inside a Word document that anyone can open: a proposal, a letterhead, a report figure. The artwork is rendered and embedded reliably, in your browser, so brand material is never uploaded."
+  ],
+  "uses": [
+   "Place a logo into a Word proposal that must open on any computer.",
+   "Put a diagram figure into a report DOCX for colleagues on older Word.",
+   "Build a letterhead document around vector artwork.",
+   "Send artwork inside the format offices actually ask for."
+  ],
+  "watch": "Inside the DOCX the artwork is a rendered picture, so it no longer scales infinitely: enlarge it far beyond the rendered size in Word and edges will soften. Render at a generous size if the document may be printed large. Text that was part of the SVG also becomes pixels, not editable Word text, so wording changes mean reconverting.",
+  "faqs": [
+   [
+    "Why not insert the SVG into Word directly?",
+    "Recent Word handles SVG, but older versions and some alternative editors do not, and the recipient's setup is unknown. A rendered embedding trades infinite scaling for universal opening."
+   ],
+   [
+    "What size is the artwork rendered at?",
+    "Large enough for document use and ordinary printing. If the figure will fill a full page or be printed big, check it at 100 percent zoom after opening the DOCX."
+   ],
+   [
+    "Can I edit the artwork in Word afterwards?",
+    "You can move, crop and resize it like any picture, but not edit its shapes or text. Keep the SVG master for changes, then reconvert."
+   ],
+   [
+    "Does transparency survive?",
+    "The rendered picture keeps transparent surroundings where the artwork has them, so a logo can sit on the page or a coloured heading band without a white box."
+   ]
+  ],
+  "tools": [
+   [
+    "svg-to-png",
+    "SVG to PNG"
+   ],
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "docx-to-pdf",
+    "DOCX to PDF"
+   ],
+   [
+    "svg-to-pdf",
+    "SVG to PDF"
+   ]
+  ]
+ },
+ "ico-to-pdf": {
+  "intro": [
+   "ICO is the Windows icon container, one small artwork bundled at several sizes for Explorer, taskbars and tabs. PDF is the universal document: fixed pages that look identical everywhere, which is why forms, manuals and records are exchanged as PDF and almost nothing else.",
+   "Convert ICO to PDF when an icon needs to appear inside a document workflow: an asset sheet, an inventory, a manual page, or a submission that only accepts PDF uploads. The largest image in the ICO is placed on the page. Conversion runs in your browser; nothing is uploaded."
+  ],
+  "uses": [
+   "Put a program icon into a PDF asset sheet or inventory.",
+   "Submit icon artwork where the portal accepts only PDF.",
+   "Document an icon set on fixed pages for approval.",
+   "Print an icon proof without it shifting between computers."
+  ],
+  "watch": "The PDF page will show the icon at the resolution the ICO contains — often 256 pixels, sometimes far less — so printing it large will look pixelated no matter how professional the PDF wrapper is. Transparency is placed on the white page. If the artwork must print big and sharp, you need the original vector or a large PNG, not an icon file.",
+  "faqs": [
+   [
+    "Which size from the ICO is used?",
+    "The largest stored image, since it holds the most detail. Modern ICO files usually contain a 256-pixel version; older ones may only reach 48 pixels."
+   ],
+   [
+    "Why does the icon look small or blurry on the page?",
+    "Icons are designed for screens at small sizes. On an A4 page, 256 pixels is a small picture; enlarging it spreads those pixels thin. That is a source limitation, not a conversion fault."
+   ],
+   [
+    "Can I add text or more icons to the PDF?",
+    "This conversion makes a simple PDF of the icon. For a full asset sheet, convert icons to PNG and assemble them in a document, then export that document to PDF."
+   ],
+   [
+    "Is the PDF suitable for printing?",
+    "For a proof or record, yes. For production printing of the artwork itself, ask for the vector original; an icon was never meant to be a print master."
+   ]
+  ],
+  "tools": [
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ],
+   [
+    "images-to-pdf",
+    "Images to PDF"
+   ],
+   [
+    "png-to-pdf",
+    "PNG to PDF"
+   ],
+   [
+    "ico-to-jpg",
+    "ICO to JPG"
+   ]
+  ]
+ },
+ "heic-to-docx": {
+  "intro": [
+   "HEIC is the iPhone photo format: compact, high-quality, and still refused by much office software, including older Word versions that show an error instead of your picture. DOCX is the Word document format that offices, schools and government departments exchange by default.",
+   "Convert HEIC to DOCX when an iPhone photo must travel inside a Word document — an assignment with photographed work, a report with site photos, a form needing a picture page. The photo is embedded in a form Word opens reliably, and the conversion happens in your browser, so personal photos are never uploaded."
+  ],
+  "uses": [
+   "Put photographed handwritten work into a Word assignment.",
+   "Add iPhone site photos to a Word report colleagues can open.",
+   "Send a photo inside a DOCX where Word files are expected.",
+   "Build a document around a phone photo for printing or signing."
+  ],
+  "watch": "The photo inside the DOCX is a picture, not text: handwriting in it cannot be searched or edited without OCR. Phone photos are also large, so the DOCX can become heavy to email; resizing the photo first keeps documents manageable. Location and camera metadata from the HEIC are not carried into the document, which is usually a privacy benefit.",
+  "faqs": [
+   [
+    "Why not insert the HEIC into Word directly?",
+    "Many Word installations, especially older ones on Windows, cannot decode HEIC and show a placeholder or error. Embedding a universally supported encoding removes that risk for the recipient."
+   ],
+   [
+    "Will the photo stay sharp in the document?",
+    "Yes, it is embedded at full resolution unless you resize it. Printed across a full page, a modern iPhone photo is more than sharp enough."
+   ],
+   [
+    "Can I type around the photo afterwards?",
+    "Yes. The DOCX is an ordinary Word document: add headings, captions and more pages, then save or export to PDF as needed."
+   ],
+   [
+    "Does my photo location go into the document?",
+    "No. The embedded picture does not carry the HEIC's GPS or camera metadata into the DOCX, so sharing the document does not share where the photo was taken."
+   ]
+  ],
+  "tools": [
+   [
+    "heic-to-jpg",
+    "HEIC to JPG"
+   ],
+   [
+    "heic-to-pdf",
+    "HEIC to PDF"
+   ],
+   [
+    "png-to-docx",
+    "PNG to DOCX"
+   ],
+   [
+    "docx-to-pdf",
+    "DOCX to PDF"
+   ]
+  ]
+ },
+ "pdf-to-ico": {
+  "intro": [
+   "PDF is the fixed-page document format of forms, manuals and records, designed to look identical everywhere. ICO is the Windows icon container, holding one small artwork at the several sizes Explorer, taskbars and browser tabs each require.",
+   "Convert PDF to ICO when the artwork you need as an icon — a logo, a seal, a cover mark — exists only inside a PDF. The first page is rendered and turned into a multi-size icon, in your browser, so the document is never uploaded. It works best when the PDF page is mostly the artwork itself, not a full page of text."
+  ],
+  "uses": [
+   "Make a desktop icon from a logo supplied only as a PDF.",
+   "Turn a document seal or stamp page into a shortcut icon.",
+   "Create a favicon from artwork locked inside a PDF brochure.",
+   "Reuse a cover emblem as a Windows program icon."
+  ],
+  "watch": "An icon is tiny and square, so a whole PDF page of text shrunk into it becomes unreadable mush. Crop or prepare a PDF whose first page is the artwork, ideally square, before converting. Fine lines and small lettering also disappear at 16 and 32 pixel sizes; bold, simple shapes survive best. The result is a raster icon, not a vector, so keep the PDF as your master.",
+  "faqs": [
+   [
+    "Which page becomes the icon?",
+    "The first page. If the artwork is deeper in the document, extract or print that page to its own PDF first, then convert."
+   ],
+   [
+    "Why does my icon look blurry or crowded?",
+    "Probably because a full page was squeezed into a square icon. Icons need one bold shape with margins; a page of text or a detailed scene cannot read at icon sizes."
+   ],
+   [
+    "Does transparency work?",
+    "PDF pages are usually white-backed, so the icon will typically have a white background rather than transparency. Artwork on a transparent page background can carry that through."
+   ],
+   [
+    "What sizes are inside the ICO?",
+    "The standard Windows set, from small list sizes up to the large 256-pixel version, so Explorer and the taskbar each get a crisp size instead of scaling one image."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "png-to-ico",
+    "PNG to ICO"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "ico-to-png",
+    "ICO to PNG"
+   ]
+  ]
+ },
+ "pdf-to-avif": {
+  "intro": [
+   "PDF is the fixed-layout document of forms, reports and e-books, identical on every device. AVIF is the newest web image format, using AV1 video compression to make pictures dramatically smaller than JPEG or PNG at the same quality — ideal when a document page must become a light image for a website or app.",
+   "Convert PDF to AVIF when pages need to be shown as images online: a brochure preview, a certificate thumbnail, a scanned page in a gallery. Each page is rendered and encoded in your browser, so the document itself is never uploaded."
+  ],
+  "uses": [
+   "Show PDF pages as fast-loading images on a website.",
+   "Make lightweight previews of a brochure or catalogue PDF.",
+   "Turn scanned PDF pages into small gallery images.",
+   "Share a document page where only images are accepted."
+  ],
+  "watch": "An AVIF of a page is a picture of text, not text: it cannot be searched, copied or read by screen readers, and small print can suffer from lossy compression if quality is set low. AVIF support is strong in current browsers but weaker in older apps and editors. For documents people must read closely, keep the PDF available alongside the images.",
+  "faqs": [
+   [
+    "What happens with a multi-page PDF?",
+    "Pages are rendered as separate images, bundled for download when there are several, so you can place or share each page individually."
+   ],
+   [
+    "Will text stay readable?",
+    "At sensible resolution and quality, yes — headings and body text render crisply. Very small print or faint scans need higher settings; zoom into the result to check before publishing."
+   ],
+   [
+    "Why AVIF instead of PNG for pages?",
+    "Size. A rendered page as PNG can be several megabytes; as AVIF it is often a tenth of that, which matters for page speed and mobile data. PNG remains the lossless choice for archival captures."
+   ],
+   [
+    "Can the AVIF be turned back into a PDF?",
+    "It can be placed into a PDF as a page image, but the original text and vector sharpness do not return. Keep the source PDF as the master document."
+   ]
+  ],
+  "tools": [
+   [
+    "pdf-to-png",
+    "PDF to PNG"
+   ],
+   [
+    "pdf-to-webp",
+    "PDF to WEBP"
+   ],
+   [
+    "pdf-to-jpg",
+    "PDF to JPG"
+   ],
+   [
+    "avif-to-pdf",
+    "AVIF to PDF"
+   ]
+  ]
+ },
+ "odt-to-md": {
+  "intro": [
+   "ODT is the OpenDocument text format of LibreOffice and the open-source office world: a zipped XML document with styles, tables and images. Markdown is the plain-text writing format of developers and documentation, where headings, lists and links are typed as simple symbols and the file stays readable anywhere, forever.",
+   "Convert ODT to Markdown when a document needs to enter a documentation site, a code repository, a static website or a notes system that speaks Markdown. Headings, emphasis, lists and links are mapped to Markdown syntax in your browser; the document is never uploaded."
+  ],
+  "uses": [
+   "Move a LibreOffice document into a documentation website.",
+   "Turn office notes into Markdown for a code repository readme.",
+   "Publish a document through a static site generator.",
+   "Keep a plain-text, future-proof copy of an ODT document."
+  ],
+  "watch": "Markdown is deliberately simpler than ODT, so complex page layout, precise table styling, headers, footers and floating images do not survive as-is; tables become plain Markdown tables and images become references you may need to place. Tracked changes and comments are also left behind. For documents whose layout is the point, PDF preserves it; Markdown preserves the words and structure.",
+  "faqs": [
+   [
+    "What formatting survives?",
+    "Headings, bold, italic, lists, links, blockquotes and simple tables map cleanly to Markdown. Fonts, colours, page margins and exact spacing do not, because Markdown has no concept of them."
+   ],
+   [
+    "What happens to images in the document?",
+    "They cannot live inside a plain-text Markdown file, so they are referenced as image links. You will need the image files alongside the Markdown for them to display."
+   ],
+   [
+    "Will tables convert correctly?",
+    "Simple tables become Markdown pipe tables. Merged cells, nested tables and heavy styling are flattened or simplified, so check important tables after converting."
+   ],
+   [
+    "Why Markdown instead of plain text?",
+    "Markdown keeps the document's structure — headings, lists, links — in a file that is still plain text and readable without any special software. TXT keeps only the words."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-docx",
+    "ODT to DOCX"
+   ],
+   [
+    "md-to-odt",
+    "MD to ODT"
+   ],
+   [
+    "odt-to-txt",
+    "ODT to TXT"
+   ],
+   [
+    "docx-to-md",
+    "DOCX to MD"
+   ]
+  ]
+ }
+}

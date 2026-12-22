@@ -1,0 +1,1227 @@
+{
+ "md-to-rtf": {
+  "intro": [
+   "Markdown is the plain-text format developers and writers use for notes, readmes and documentation: headings with hash signs, emphasis with asterisks, readable even before it is rendered. RTF, Rich Text Format, is the veteran interchange format from 1987 that practically every word processor on every platform can open with formatting intact.",
+   "Convert Markdown to RTF when notes or documentation must go to someone in the office world — a manager, a client, a government desk — who expects a formatted document, not markup symbols. The rendering happens in your browser, so drafts are never uploaded."
+  ],
+  "uses": [
+   "Send Markdown notes as a formatted document anyone can open.",
+   "Turn a readme into an RTF handout for non-technical readers.",
+   "Move documentation into an old word processor that rejects Markdown.",
+   "Share a draft with formatting but without locking it into DOCX."
+  ],
+  "watch": "RTF is an old, limited format: it handles headings, bold, italic, lists and simple tables, but modern Markdown extras — task lists, footnotes, embedded HTML, syntax-highlighted code blocks — are simplified or shown plainly. Images referenced by the Markdown may not embed, so check the result if your notes are picture-heavy. For polished documents, DOCX or PDF is the stronger destination.",
+  "faqs": [
+   [
+    "What formatting carries over?",
+    "Headings, emphasis, lists, links, blockquotes and basic tables become real RTF formatting. Code blocks appear in a monospace font without colour highlighting."
+   ],
+   [
+    "Why RTF instead of DOCX?",
+    "RTF opens in virtually every word processor ever made, including very old ones, and is a plain, inspectable format. DOCX is richer; RTF is the maximum-compatibility choice."
+   ],
+   [
+    "Do images in my Markdown appear?",
+    "Images stored as separate files and referenced by path generally do not embed automatically. Check the RTF, and insert any missing pictures manually in your word processor."
+   ],
+   [
+    "Can the recipient edit the RTF?",
+    "Yes, RTF is a normal editable document. The recipient can revise it in Word, LibreOffice, TextEdit or almost anything else, and save it in their preferred format."
+   ]
+  ],
+  "tools": [
+   [
+    "md-to-docx",
+    "MD to DOCX"
+   ],
+   [
+    "rtf-to-md",
+    "RTF to MD"
+   ],
+   [
+    "md-to-pdf",
+    "MD to PDF"
+   ],
+   [
+    "docx-to-rtf",
+    "DOCX to RTF"
+   ]
+  ]
+ },
+ "odt-to-jpg": {
+  "intro": [
+   "ODT is the OpenDocument text format of LibreOffice and open-source offices, carrying styles, tables and images in a zipped XML package. JPG is the universal photograph format, understood by every phone, browser and social platform, which makes it the easiest way to show a document page to someone who has no office software.",
+   "Convert ODT to JPG when pages need to be shared as pictures: a notice on WhatsApp, a page preview on a website, a document snapshot in a chat where files cannot be attached. Pages are rendered in your browser, so the document is never uploaded."
+  ],
+  "uses": [
+   "Share a document page as a photo in a chat or social post.",
+   "Make page previews of an ODT document for a website.",
+   "Show a notice or circular to people without office software.",
+   "Snapshot a formatted page exactly as it looks."
+  ],
+  "watch": "A JPG of a page is a picture of text: it cannot be searched, copied, edited or read by screen readers, and small print can blur under JPEG compression, especially if the image is later shrunk by a chat app. Multi-page documents become separate images. For anything recipients must read carefully or act on, send the document or a PDF as well.",
+  "faqs": [
+   [
+    "What happens with many pages?",
+    "Each page becomes its own JPG image, bundled for download, so you can share pages individually or in order."
+   ],
+   [
+    "Will small text stay readable?",
+    "At full render size, yes. Problems start when chat apps recompress and shrink the image; for dense pages, PNG keeps text crisper, or send a PDF for serious reading."
+   ],
+   [
+    "Why JPG instead of PNG for pages?",
+    "JPG files are smaller and every platform accepts them, which suits sharing. PNG is lossless and keeps sharp text edges better, at a larger file size."
+   ],
+   [
+    "Can I convert the JPG back to a document?",
+    "Only through OCR, which recognises the text imperfectly and loses layout. Keep the ODT as the master; the JPG is a viewing copy."
+   ]
+  ],
+  "tools": [
+   [
+    "odt-to-pdf",
+    "ODT to PDF"
+   ],
+   [
+    "odt-to-png",
+    "ODT to PNG"
+   ],
+   [
+    "docx-to-jpg",
+    "DOCX to JPG"
+   ],
+   [
+    "images-to-pdf",
+    "Images to PDF"
+   ]
+  ]
+ },
+ "txt-to-jpg": {
+  "intro": [
+   "TXT is the simplest file there is: plain characters, no fonts, no layout, readable on every device ever made. JPG is the universal picture format. Turning one into the other sounds odd until you need words to travel where only images are accepted — a social post, a status, a chat that mangles long text.",
+   "Convert TXT to JPG when a poem, a notice, a quote, a price list or instructions must be shared as a picture that looks the same on every phone. The text is rendered onto page images in your browser; your words are never uploaded."
+  ],
+  "uses": [
+   "Share a poem, quote or notice as an image post.",
+   "Send instructions as a picture that cannot be reflowed or mangled.",
+   "Post a price list or menu where only images are accepted.",
+   "Make a readable snapshot of plain text for a status or story."
+  ],
+  "watch": "Once text becomes a picture, it stops being text: it cannot be searched, copied, translated or read aloud by screen readers, and JPEG compression can fuzz small lettering if the image is shrunk later. Long text also becomes multiple page images. For accessibility and future editing, keep and share the TXT alongside the image whenever you can.",
+  "faqs": [
+   [
+    "How is long text handled?",
+    "It flows onto as many page images as needed, in order, so nothing is cut off. Very long documents are usually better shared as PDF or the original TXT."
+   ],
+   [
+    "Will the text stay sharp?",
+    "Yes at the rendered size. If a chat app shrinks the JPG heavily, small text can blur; PNG keeps lettering crisper for text-heavy images."
+   ],
+   [
+    "Can I choose the look?",
+    "The rendering uses a clean, readable layout. For designed posters with colours and fonts, a design tool gives more control; this conversion is for faithful, legible text pictures."
+   ],
+   [
+    "Why not just send the TXT file?",
+    "Often you should — it is smaller and accessible. JPG is for places that accept only images, or where you want the words to look identical on every screen."
+   ]
+  ],
+  "tools": [
+   [
+    "txt-to-png",
+    "TXT to PNG"
+   ],
+   [
+    "txt-to-pdf",
+    "TXT to PDF"
+   ],
+   [
+    "image-to-text",
+    "Image to Text"
+   ],
+   [
+    "txt-to-docx",
+    "TXT to DOCX"
+   ]
+  ]
+ },
+ "rtf-to-png": {
+  "intro": [
+   "RTF, Rich Text Format, is the 1987 interchange document that every word processor can open, carrying fonts, colours and basic layout in a plain, inspectable file. PNG is the lossless picture format of screenshots and graphics, keeping text edges razor sharp with no compression fuzz.",
+   "Convert RTF to PNG when a document page must be shown as an exact picture: a preview on a website, an attachment in a system that accepts only images, a snapshot for a chat. Pages render in your browser, so the document is never uploaded."
+  ],
+  "uses": [
+   "Show an RTF document page as a sharp image preview.",
+   "Attach a document snapshot where only images are accepted.",
+   "Share a formatted notice as a picture that looks identical everywhere.",
+   "Capture a page exactly as laid out, for records or approval."
+  ],
+  "watch": "A PNG page is a picture of the document, not the document: text cannot be selected, searched or edited, and screen readers cannot read it. PNG files of full pages are also larger than JPG versions. Multi-page RTF documents become one image per page. When recipients need to work with the words, send the RTF or a PDF alongside.",
+  "faqs": [
+   [
+    "Why PNG instead of JPG for a document page?",
+    "PNG is lossless, so small text and line art stay perfectly sharp. JPG is smaller but its compression can fuzz lettering, which matters on dense pages."
+   ],
+   [
+    "What happens with multiple pages?",
+    "Each page becomes a separate PNG, bundled for download in order, so pages can be shared or embedded individually."
+   ],
+   [
+    "Will fonts look the same?",
+    "The page renders with available fonts in your browser. If the RTF names an unusual font that is not installed, a substitute is used and line breaks may shift slightly."
+   ],
+   [
+    "Can the PNG be edited as text later?",
+    "Only via OCR, with imperfect recognition. Keep the RTF as the editable master; the PNG is a faithful viewing copy."
+   ]
+  ],
+  "tools": [
+   [
+    "rtf-to-pdf",
+    "RTF to PDF"
+   ],
+   [
+    "rtf-to-jpg",
+    "RTF to JPG"
+   ],
+   [
+    "docx-to-png",
+    "DOCX to PNG"
+   ],
+   [
+    "images-to-pdf",
+    "Images to PDF"
+   ]
+  ]
+ },
+ "xlsx-to-docx": {
+  "intro": [
+   "XLSX is the modern Excel workbook: sheets of cells, formulas, formatting and charts in a zipped XML package, the default language of business data. DOCX is the Word document, built for prose, reports and letters. Sometimes data must cross from the spreadsheet world into a document someone will read, sign or print.",
+   "Convert XLSX to DOCX when a table — a price list, a marks sheet, an inventory — needs to live inside a Word document for a report, a notice or a letter. Cell values become a formatted Word table in your browser; your data is never uploaded."
+  ],
+  "uses": [
+   "Put a price list or inventory table into a Word document.",
+   "Turn a marks or attendance sheet into a document for signing.",
+   "Embed spreadsheet data in a report written in Word.",
+   "Send table data to someone who expects a DOCX file."
+  ],
+  "watch": "A Word table is a snapshot, not a spreadsheet: formulas arrive as their calculated values, and editing a number will not recalculate anything. Very wide sheets also fit badly on a portrait page, so check column widths and consider landscape orientation after opening. Charts and multiple sheets need attention too — decide which sheet the document really needs.",
+  "faqs": [
+   [
+    "Do formulas survive?",
+    "No, their results do. The DOCX table shows the values the formulas calculated, as static numbers and text. Keep the XLSX if the calculations must stay live."
+   ],
+   [
+    "What about multiple sheets?",
+    "Sheets become tables in the document; for workbooks with many sheets, the document can grow long. Converting only the needed sheet keeps the result tidy."
+   ],
+   [
+    "Will formatting carry over?",
+    "Basic formatting — bold headings, number formats, alignment — is preserved as far as Word tables allow. Conditional formatting and data validation do not translate."
+   ],
+   [
+    "Should I use DOCX or PDF for sharing a table?",
+    "PDF when the table must look identical everywhere and not be edited; DOCX when the recipient needs to type around it, sign it, or adjust the numbers."
+   ]
+  ],
+  "tools": [
+   [
+    "xlsx-to-pdf",
+    "XLSX to PDF"
+   ],
+   [
+    "csv-to-docx",
+    "CSV to DOCX"
+   ],
+   [
+    "xlsx-to-html",
+    "XLSX to HTML"
+   ],
+   [
+    "xlsx-to-csv",
+    "XLSX to CSV"
+   ]
+  ]
+ },
+ "xlsx-to-sql": {
+  "intro": [
+   "XLSX is where business data so often starts: an Excel workbook of customers, products, prices or marks, maintained by hand. SQL is the language databases speak, and an .sql file of INSERT statements is how rows travel into MySQL, PostgreSQL, SQLite and their relatives in a controlled, repeatable way.",
+   "Convert XLSX to SQL when a spreadsheet must become database rows: seeding a new system, importing a price list, loading master data. The first row is treated as column names and each following row becomes an INSERT. Everything runs in your browser, so customer or financial data is never uploaded."
+  ],
+  "uses": [
+   "Import a customer or product spreadsheet into a database table.",
+   "Seed a new application with master data maintained in Excel.",
+   "Load a price list or catalogue into a shop database.",
+   "Migrate hand-kept records into a proper database system."
+  ],
+  "watch": "A spreadsheet is loose where a database is strict. Mixed types in a column — numbers, text, blanks, dates in three formats — can make INSERTs fail or store nonsense, and duplicate keys will be rejected by the database, not by the converter. Clean the sheet first, decide the table name and key columns, and test the SQL on a copy before running it on live data.",
+  "faqs": [
+   [
+    "How are columns and types decided?",
+    "The header row supplies column names, and values are written as numbers or quoted text based on what the cells contain. Review the generated SQL before running it, especially date and currency columns."
+   ],
+   [
+    "What happens to formulas?",
+    "Their calculated values are exported, not the formulas themselves. A database stores data, not spreadsheet logic; recreate any calculations as queries or application code."
+   ],
+   [
+    "Will the SQL run on my database?",
+    "Standard INSERT statements run on MySQL, PostgreSQL, SQLite and most others, but quoting and date formats vary slightly. Test on a small copy first if the database is production."
+   ],
+   [
+    "What about multiple sheets?",
+    "Each sheet is its own table's worth of data. Convert sheets separately with clear table names so the import stays understandable."
+   ]
+  ],
+  "tools": [
+   [
+    "xlsx-to-csv",
+    "XLSX to CSV"
+   ],
+   [
+    "csv-to-sql",
+    "CSV to SQL"
+   ],
+   [
+    "json-to-sql",
+    "JSON to SQL"
+   ],
+   [
+    "xlsx-to-json",
+    "XLSX to JSON"
+   ]
+  ]
+ },
+ "xls-to-html": {
+  "intro": [
+   "XLS is the binary Excel format of 1997 to 2003, still turning up in government templates, old accounting exports and archives. HTML is the language of web pages, and an HTML table is how spreadsheet data gets displayed on a website, in an email or inside a documentation page.",
+   "Convert XLS to HTML when an old workbook's table must be published on a web page or pasted into a web-based system. Rows and columns become a clean HTML table in your browser; the workbook itself is never uploaded, which matters for financial or student data."
+  ],
+  "uses": [
+   "Publish an old Excel table on a website or intranet page.",
+   "Turn a legacy price list into a web page table.",
+   "Embed spreadsheet data in documentation or a blog post.",
+   "Show XLS data to people who have no Excel installed."
+  ],
+  "watch": "HTML tables show values, not spreadsheet behaviour: formulas arrive as results, and formatting is approximated with basic styling rather than Excel's exact look. Very wide sheets will overflow narrow screens unless the page adds scrolling or responsive styling. Also remember the published table is public to whoever can see the page — check for personal data before posting.",
+  "faqs": [
+   [
+    "Do formulas and formatting survive?",
+    "Formula results appear as values; bold, colours and alignment are approximated in HTML and CSS. Exact Excel appearance is not the goal — a clean, readable web table is."
+   ],
+   [
+    "Can I paste the HTML into my website?",
+    "Yes, the output is a standard HTML table you can drop into a page or CMS. Add your site's CSS classes if you want it to match your design."
+   ],
+   [
+    "What about multiple sheets?",
+    "Each sheet becomes its own table. For a workbook with many sheets, consider publishing only the relevant one to keep the page readable."
+   ],
+   [
+    "Should I convert XLS to XLSX first?",
+    "Not necessary for display. Convert to XLSX when someone needs to keep editing in modern Excel; HTML is for showing the data, not editing it."
+   ]
+  ],
+  "tools": [
+   [
+    "xls-to-xlsx",
+    "XLS to XLSX"
+   ],
+   [
+    "xlsx-to-html",
+    "XLSX to HTML"
+   ],
+   [
+    "csv-to-html",
+    "CSV to HTML"
+   ],
+   [
+    "xls-to-csv",
+    "XLS to CSV"
+   ]
+  ]
+ },
+ "csv-to-docx": {
+  "intro": [
+   "CSV is plain-text data: values separated by commas, the universal export format of banks, software systems and government portals. DOCX is the Word document of reports and letters. When raw exported data must be presented to people — a committee, a client, an auditor — a document table reads far better than a data file.",
+   "Convert CSV to DOCX when exported rows need to become a Word table inside a report, notice or letter that someone will read, sign or print. The table is built in your browser, so account or customer data in the CSV is never uploaded."
+  ],
+  "uses": [
+   "Present exported data as a table in a Word report.",
+   "Turn a system CSV export into a document for signing.",
+   "Put a price or stock list into a letter or notice DOCX.",
+   "Share data with people who expect Word documents, not data files."
+  ],
+  "watch": "A Word table is a presentation snapshot: numbers arrive as text, sorting and filtering are gone, and very wide CSVs fit poorly on a portrait page. Long numbers like account IDs and phone numbers should be checked, because they must remain exact text, not rounded numbers. For data people will analyse, send the CSV itself; DOCX is for reading.",
+  "faqs": [
+   [
+    "Will leading zeros and long numbers survive?",
+    "They are written as the text found in the CSV, so codes like 00123 stay intact. Always spot-check ID, phone and account columns in the document before sending."
+   ],
+   [
+    "What if the CSV is very wide or long?",
+    "Wide tables may need landscape orientation or smaller fonts in Word; long ones simply flow over pages. For thousands of rows, a document is the wrong container — share the data file instead."
+   ],
+   [
+    "Can I edit the table in Word afterwards?",
+    "Yes, it is an ordinary Word table: adjust widths, add headings, type around it, and save. Nothing is locked."
+   ],
+   [
+    "Should I use DOCX or PDF for presenting data?",
+    "PDF for a fixed, identical-everywhere presentation; DOCX when the recipient must edit, sign or build on the document."
+   ]
+  ],
+  "tools": [
+   [
+    "csv-to-xlsx",
+    "CSV to XLSX"
+   ],
+   [
+    "xlsx-to-docx",
+    "XLSX to DOCX"
+   ],
+   [
+    "csv-to-pdf",
+    "CSV to PDF"
+   ],
+   [
+    "csv-to-html",
+    "CSV to HTML"
+   ]
+  ]
+ },
+ "xls-to-xml": {
+  "intro": [
+   "XLS is the legacy binary Excel format, still embedded in old templates and accounting systems. XML is the structured text format that software systems exchange: tagged, self-describing data that programs can validate and process without guessing where columns begin or end.",
+   "Convert XLS to XML when spreadsheet data must feed another system — an import interface, a government portal upload, an integration that speaks XML. Rows become elements and columns become fields, in your browser, so the workbook is never uploaded."
+  ],
+  "uses": [
+   "Feed legacy Excel data into a system that imports XML.",
+   "Prepare a portal upload that specifies XML format.",
+   "Exchange table data with software that cannot read XLS.",
+   "Archive spreadsheet data in a structured, self-describing form."
+  ],
+  "watch": "XML has rules a spreadsheet does not: element names cannot contain spaces or start with numbers, so messy headers may be cleaned up in ways the receiving system must expect. Types are also just text in XML unless a schema defines them, so dates and numbers need agreement between sender and receiver. Test the file against the target system's sample before a bulk upload.",
+  "faqs": [
+   [
+    "How do rows and columns map to XML?",
+    "Each row becomes a record element and each column a child element named from the header row. Clean, simple headers produce the cleanest XML."
+   ],
+   [
+    "What happens to formulas and formatting?",
+    "Formula results are exported as values; formatting, colours and print settings are left behind, because XML carries data, not appearance."
+   ],
+   [
+    "Will the receiving system accept my XML?",
+    "Only if element names and structure match what it expects. Compare with the system's sample file or schema, and adjust headers in the sheet before converting if needed."
+   ],
+   [
+    "Should I use XML or CSV for data exchange?",
+    "CSV for simple flat tables between people and tools; XML when the receiving system demands tagged, structured data or nested records."
+   ]
+  ],
+  "tools": [
+   [
+    "xls-to-xlsx",
+    "XLS to XLSX"
+   ],
+   [
+    "xlsx-to-xml",
+    "XLSX to XML"
+   ],
+   [
+    "csv-to-xml",
+    "CSV to XML"
+   ],
+   [
+    "xml-to-csv",
+    "XML to CSV"
+   ]
+  ]
+ },
+ "xml-to-toml": {
+  "intro": [
+   "XML is the tagged data format of enterprise systems, feeds and configuration from the 2000s: explicit, verbose, and everywhere in older software. TOML is the friendly configuration format of modern developer tools, designed to be obvious to read and edit by hand, with tables and key-value pairs that map neatly onto program settings.",
+   "Convert XML to TOML when configuration or structured data must move from an XML-based system into a tool that expects TOML. Elements become tables and keys, in your browser, so config files — which often hold paths and settings you would rather not share — are never uploaded."
+  ],
+  "uses": [
+   "Migrate configuration from an XML system to a TOML-based tool.",
+   "Turn an XML settings file into readable TOML for editing.",
+   "Feed structured XML data into a modern developer tool.",
+   "Modernise legacy config without retyping every value."
+  ],
+  "watch": "XML and TOML model data differently. XML attributes, mixed content — text alongside child elements — and repeated elements with the same name do not map perfectly onto TOML tables, so some structure is approximated. Namespaces and comments are typically dropped. Always diff the result against the original settings before deploying it, especially for production configuration.",
+  "faqs": [
+   [
+    "What happens to XML attributes?",
+    "They become key-value pairs alongside child elements, since TOML has no separate attribute concept. If an attribute and a child share a name, check the result for collisions."
+   ],
+   [
+    "Are numbers and booleans typed in the TOML?",
+    "Values that clearly look like numbers or booleans are written as TOML types; everything else stays a quoted string. Verify IDs and version strings, which should usually remain text."
+   ],
+   [
+    "What about repeated elements?",
+    "Repeated elements of the same name become an array of tables in TOML, which is the natural equivalent. Confirm the receiving tool expects that shape."
+   ],
+   [
+    "Should I keep the XML original?",
+    "Yes, until the TOML version is proven in the target tool. Conversion is a migration step, and the XML remains your fallback if a setting maps unexpectedly."
+   ]
+  ],
+  "tools": [
+   [
+    "xml-to-json",
+    "XML to JSON"
+   ],
+   [
+    "toml-to-xml",
+    "TOML to XML"
+   ],
+   [
+    "yaml-to-toml",
+    "YAML to TOML"
+   ],
+   [
+    "json-to-toml",
+    "JSON to TOML"
+   ]
+  ]
+ },
+ "yaml-to-toml": {
+  "intro": [
+   "YAML is the indentation-based configuration format of Kubernetes, CI pipelines and countless developer tools: readable, flexible, and famously sensitive to spaces. TOML is its stricter cousin, designed for configuration files that humans edit, with explicit tables and typed values and far fewer ways to surprise you.",
+   "Convert YAML to TOML when a tool, framework or deployment system expects TOML configuration and your settings currently live in YAML. The structure is mapped table by table in your browser, so config files are never uploaded."
+  ],
+  "uses": [
+   "Move configuration into a tool that only reads TOML.",
+   "Turn YAML settings into explicit, typed TOML tables.",
+   "Migrate a project config between ecosystems without retyping.",
+   "Make configuration safer to hand-edit by removing YAML ambiguity."
+  ],
+  "watch": "YAML can express things TOML cannot: anchors and aliases, complex keys, sets, and values whose type depends on YAML's loose rules — the classic trap where an unquoted yes, on or a version like 1.10 changes meaning. Anchors are expanded during conversion, and ambiguous scalars need checking. Diff the TOML against the original settings before deploying.",
+  "faqs": [
+   [
+    "What happens to YAML anchors and aliases?",
+    "They are resolved and expanded into plain values, because TOML has no anchor mechanism. The result is more explicit and sometimes longer, but means the same."
+   ],
+   [
+    "Are types preserved?",
+    "Numbers, booleans and strings map to TOML types, but YAML's loose typing can mislead: values like yes, on, or 0123 may be read as boolean or number. Check such entries in the output."
+   ],
+   [
+    "What about deeply nested YAML?",
+    "Nesting becomes TOML tables and arrays of tables. Very deep structures stay valid but can be harder to read; that is inherent to TOML's table style."
+   ],
+   [
+    "Should I keep the YAML original?",
+    "Until the TOML config is proven in the target tool, yes. Keep both in version control during migration so any mapping surprise is easy to trace."
+   ]
+  ],
+  "tools": [
+   [
+    "yaml-to-json",
+    "YAML to JSON"
+   ],
+   [
+    "toml-to-yaml",
+    "TOML to YAML"
+   ],
+   [
+    "json-to-toml",
+    "JSON to TOML"
+   ],
+   [
+    "xml-to-toml",
+    "XML to TOML"
+   ]
+  ]
+ },
+ "toml-to-xml": {
+  "intro": [
+   "TOML is the human-friendly configuration format of modern developer tools: explicit tables, typed values, and syntax meant to be edited by hand without fear. XML is the tagged data format of enterprise systems, older integrations and many government and industry interfaces that still require it.",
+   "Convert TOML to XML when configuration or structured data must enter a system that speaks XML — a legacy integration, a partner interface, a tool from the enterprise era. Tables become elements and keys become fields, in your browser, so config files are never uploaded."
+  ],
+  "uses": [
+   "Feed TOML configuration into a legacy XML-based system.",
+   "Produce XML for a partner or government interface from TOML data.",
+   "Bridge a modern tool's config into older enterprise software.",
+   "Exchange structured settings where XML is the required format."
+  ],
+  "watch": "TOML types — dates, floats, booleans, arrays — become plain text inside XML elements unless the receiving system defines a schema, so both sides must agree on how values are written. Key names with characters XML forbids in element names may be adjusted. Compare the output with the target system's sample file before relying on it for a real interface.",
+  "faqs": [
+   [
+    "How do TOML tables map to XML?",
+    "Each table becomes a parent element and its keys become child elements holding the values. Arrays become repeated elements with the same name."
+   ],
+   [
+    "Are types preserved in the XML?",
+    "Values are written as text, in TOML's canonical forms for dates and numbers. The receiving system interprets them, ideally against a schema both sides share."
+   ],
+   [
+    "What about comments in my TOML?",
+    "Comments are for humans editing the file and are not carried into the XML data. Keep the TOML original if the comments document important decisions."
+   ],
+   [
+    "Should I validate the XML afterwards?",
+    "Yes, against the receiving system's schema or sample if one exists. Structural conversion is exact, but interface contracts often demand specific element names and ordering."
+   ]
+  ],
+  "tools": [
+   [
+    "toml-to-yaml",
+    "TOML to YAML"
+   ],
+   [
+    "xml-to-toml",
+    "XML to TOML"
+   ],
+   [
+    "toml-to-json",
+    "TOML to JSON"
+   ],
+   [
+    "json-to-xml",
+    "JSON to XML"
+   ]
+  ]
+ },
+ "wav-to-opus": {
+  "intro": [
+   "WAV is uncompressed audio: every sample stored plainly, perfect quality, and roughly ten megabytes per minute of stereo. Opus is the modern open codec behind voice calls and much streaming audio, designed to sound excellent at very low bitrates and to handle everything from speech to music in one format.",
+   "Convert WAV to Opus when recordings — voice notes, podcasts, lectures, field audio — must be small enough to send, store or stream without giving up clarity. Encoding happens in your browser, so private recordings are never uploaded."
+  ],
+  "uses": [
+   "Shrink voice recordings for sending over chat or email.",
+   "Compress podcast or lecture WAV masters for distribution.",
+   "Fit hours of field recordings onto limited storage.",
+   "Prepare audio for a web player that supports Opus."
+  ],
+  "watch": "Opus is lossy: at sensible bitrates the difference from WAV is inaudible for speech and most music, but the discarded detail cannot be recovered, so keep the WAV as your master for editing. Opus support is excellent in browsers and Android, but some older players and Apple tools still prefer MP3 or M4A — check where the file will be played.",
+  "faqs": [
+   [
+    "How much smaller will Opus be?",
+    "Dramatically. Speech at 32 to 64 kbps in Opus is clear and intelligible, making files roughly twenty times smaller than WAV; music at 96 to 128 kbps still saves about ninety percent."
+   ],
+   [
+    "Is Opus good for music or only voice?",
+    "Both. Opus was designed to cover speech and music in one codec and performs very well on music at moderate bitrates, often beating MP3 at the same size."
+   ],
+   [
+    "Will it play everywhere?",
+    "Browsers, Android and most modern players handle Opus, often in an OGG container. For maximum compatibility with older devices and car stereos, MP3 remains the safer choice."
+   ],
+   [
+    "Should I keep the WAV master?",
+    "Yes. Edit and archive from WAV, distribute as Opus. Converting Opus back to WAV only makes a bigger file, not a better one."
+   ]
+  ],
+  "tools": [
+   [
+    "wav-to-mp3",
+    "WAV to MP3"
+   ],
+   [
+    "opus-to-wav",
+    "OPUS to WAV"
+   ],
+   [
+    "wav-to-ogg",
+    "WAV to OGG"
+   ],
+   [
+    "mp3-to-opus",
+    "MP3 to OPUS"
+   ]
+  ]
+ },
+ "m4a-to-aac": {
+  "intro": [
+   "M4A is AAC audio inside an MP4 container: the format of iTunes purchases, Apple voice memos and many podcast feeds, carrying tags, chapters and artwork along with the sound. A raw AAC file is the same compressed audio stream without the container — what some players, editors and broadcast tools specifically ask for.",
+   "Convert M4A to AAC when a device, editing tool or upload system wants the bare AAC stream rather than the M4A package. The audio itself is not re-encoded from scratch where it can be copied, so quality is preserved. Everything runs in your browser; recordings are never uploaded."
+  ],
+  "uses": [
+   "Extract the AAC stream for a tool that rejects M4A containers.",
+   "Prepare audio for a player or system specifying .aac files.",
+   "Strip container metadata before sharing a recording.",
+   "Feed Apple voice memos into software expecting raw AAC."
+  ],
+  "watch": "The container carries things the bare stream does not: title and artist tags, artwork, chapter markers and precise duration information may be lost or read inconsistently by players. Some software also handles raw AAC seeking poorly. If your player accepts M4A, there is no quality reason to convert — this is purely about compatibility with specific tools.",
+  "faqs": [
+   [
+    "Does quality change?",
+    "No. M4A already contains AAC audio, so conversion is essentially unpacking the stream rather than re-encoding it. The sound is identical; only the wrapper changes."
+   ],
+   [
+    "Why would a tool want AAC instead of M4A?",
+    "Some broadcast, editing and embedded systems work with raw elementary streams and do not parse MP4 containers. The .aac extension is what their import filters look for."
+   ],
+   [
+    "What happens to tags and artwork?",
+    "They generally do not survive into a raw AAC file, which has no standard place for them. Keep the M4A if titles, artwork or chapters matter."
+   ],
+   [
+    "Can I convert back to M4A?",
+    "Yes, the AAC stream can be packaged into M4A again, though tags and artwork would need to be added back manually."
+   ]
+  ],
+  "tools": [
+   [
+    "m4a-to-mp3",
+    "M4A to MP3"
+   ],
+   [
+    "aac-to-m4a",
+    "AAC to M4A"
+   ],
+   [
+    "m4a-to-wav",
+    "M4A to WAV"
+   ],
+   [
+    "mp3-to-aac",
+    "MP3 to AAC"
+   ]
+  ]
+ },
+ "aac-to-ogg": {
+  "intro": [
+   "AAC is the efficient successor to MP3, standard in Apple devices, YouTube audio and digital broadcasting, delivering better quality than MP3 at the same bitrate. OGG is the open container most associated with Vorbis audio — the format of open-source software, many games and web audio that avoids patented codecs.",
+   "Convert AAC to OGG when audio must play in a system built around open formats: a game engine, a Linux application, a web player or a tool that lists OGG as its expected input. Conversion runs in your browser, so recordings are never uploaded."
+  ],
+  "uses": [
+   "Prepare sound effects or music for a game engine using OGG.",
+   "Move AAC audio into open-source software that prefers OGG.",
+   "Supply web audio in an open format for browsers.",
+   "Convert Apple-ecosystem recordings for a Linux workflow."
+  ],
+  "watch": "Both formats are lossy, so converting re-encodes already-compressed audio and discards a little more detail; at sensible bitrates this is inaudible, but repeated conversions should be avoided. Tags and artwork may not carry across cleanly either. If the destination accepts AAC or M4A directly, converting gains nothing — OGG is for systems that ask for it.",
+  "faqs": [
+   [
+    "Will quality drop?",
+    "Slightly in theory, inaudibly in practice at good bitrates. AAC decoding followed by OGG encoding loses a small amount of detail that was already approximated once."
+   ],
+   [
+    "Is OGG better than AAC?",
+    "They are comparable in quality per bit. OGG Vorbis is fully open and patent-free, which is why games and open-source tools favour it; AAC has wider device support through Apple and broadcasting."
+   ],
+   [
+    "Does metadata survive?",
+    "Basic tags usually carry over, but artwork and chapter information may not. Check the result in your target player if tags matter."
+   ],
+   [
+    "Should I keep the AAC original?",
+    "Yes. Keep the earliest, highest-quality copy as master and treat the OGG as a compatibility copy for the specific system that needs it."
+   ]
+  ],
+  "tools": [
+   [
+    "aac-to-mp3",
+    "AAC to MP3"
+   ],
+   [
+    "ogg-to-aac",
+    "OGG to AAC"
+   ],
+   [
+    "aac-to-m4a",
+    "AAC to M4A"
+   ],
+   [
+    "aac-to-wav",
+    "AAC to WAV"
+   ]
+  ]
+ },
+ "ogg-to-aac": {
+  "intro": [
+   "OGG, usually carrying Vorbis audio, is the open format of games, open-source software and web audio. AAC is the efficient codec of Apple devices, broadcasting and much streaming, and the audio format many phones, editors and upload systems expect by default.",
+   "Convert OGG to AAC when audio from a game, a recording app or an open-source tool must play on Apple devices, in an editor, or in a system that lists AAC or M4A as its input. Conversion runs in your browser; the audio is never uploaded."
+  ],
+  "uses": [
+   "Move game or app audio onto iPhones and Apple software.",
+   "Prepare OGG recordings for an editor that expects AAC.",
+   "Convert open-format audio for a broadcast or upload system.",
+   "Make voice recordings playable where OGG is refused."
+  ],
+  "watch": "Both codecs are lossy, so re-encoding discards a little more detail; at good bitrates nobody hears it, but avoid chaining conversions. Loop points and game-specific metadata in OGG files do not carry into AAC, which matters if the file came from a game engine. Tags may also need checking in the target player.",
+  "faqs": [
+   [
+    "Will quality drop?",
+    "Marginally in theory, inaudibly at sensible bitrates. The OGG already discarded detail once; AAC encoding discards a little more. Keep the OGG as master."
+   ],
+   [
+    "AAC or M4A — which should I choose?",
+    "They hold the same audio; M4A is AAC in a container with tags and artwork, and is what Apple software prefers. Raw AAC suits tools that specifically ask for the .aac stream."
+   ],
+   [
+    "Do loop points survive?",
+    "No. Game loop metadata stored in OGG comments is not part of AAC, so loops must be recreated in the target engine or editor if needed."
+   ],
+   [
+    "Why not convert OGG to MP3 instead?",
+    "MP3 has the widest legacy support, AAC better quality per bit and Apple-ecosystem support. Choose by where the file will actually play."
+   ]
+  ],
+  "tools": [
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ],
+   [
+    "aac-to-ogg",
+    "AAC to OGG"
+   ],
+   [
+    "ogg-to-m4a",
+    "OGG to M4A"
+   ],
+   [
+    "ogg-to-wav",
+    "OGG to WAV"
+   ]
+  ]
+ },
+ "opus-to-ogg": {
+  "intro": [
+   "Opus is the modern open audio codec of voice calls, messaging apps and streaming, excellent at low bitrates for both speech and music. It usually travels inside an OGG container, but files named .opus and .ogg are not always treated the same by players and upload systems, even when the audio inside is identical.",
+   "Convert Opus to OGG when a recording — often a WhatsApp or Telegram voice note, or a call recording — must be accepted by a player, editor or system that expects the .ogg name and container. The audio is repackaged in your browser and never uploaded, which matters for private voice notes."
+  ],
+  "uses": [
+   "Make a voice note acceptable to an editor that wants .ogg files.",
+   "Repackage Opus recordings for a system listing OGG as input.",
+   "Prepare call recordings for transcription tools expecting OGG.",
+   "Fix file-extension rejection without changing the audio."
+  ],
+  "watch": "This is mostly a packaging change: the Opus audio itself is preserved, so quality does not drop, but metadata and duration information are rewritten for the OGG container. The honest limit is compatibility in the other direction — some players that accept .opus still stumble on OGG, and Apple software remains lukewarm about both. Test the result where it will be used.",
+  "faqs": [
+   [
+    "Does quality change?",
+    "No. The Opus audio stream is carried into the OGG container without re-encoding, so the sound is identical; only the wrapper and filename change."
+   ],
+   [
+    "Why do some tools accept OGG but not OPUS?",
+    "Their import filters were written around the older .ogg extension and Vorbis-era assumptions. Repackaging satisfies the filter without touching the audio."
+   ],
+   [
+    "Will it play on an iPhone?",
+    "Not reliably in native Apple apps, which prefer M4A or MP3. For Apple recipients, convert the voice note to M4A or MP3 instead."
+   ],
+   [
+    "Can I convert back to .opus?",
+    "Yes, the stream can be repackaged either way without quality loss, since the audio data itself is unchanged by the container."
+   ]
+  ],
+  "tools": [
+   [
+    "opus-to-mp3",
+    "OPUS to MP3"
+   ],
+   [
+    "ogg-to-opus",
+    "OGG to OPUS"
+   ],
+   [
+    "opus-to-wav",
+    "OPUS to WAV"
+   ],
+   [
+    "opus-to-m4a",
+    "OPUS to M4A"
+   ]
+  ]
+ },
+ "mp4-to-ogg": {
+  "intro": [
+   "MP4 is the universal video container: lectures, screen recordings, phone clips and downloads all arrive as MP4, with an audio track riding alongside the picture. OGG is the open audio container of web and open-source software, most often carrying Vorbis or Opus sound without any video at all.",
+   "Convert MP4 to OGG when you need only the sound — a lecture to listen to, a podcast extracted from video, audio for a web player or game — in an open format. The audio track is extracted and encoded in your browser, so the video is never uploaded."
+  ],
+  "uses": [
+   "Extract lecture or talk audio from video for listening on the move.",
+   "Turn a video podcast into an open-format audio episode.",
+   "Get sound effects or music out of an MP4 for a game or web page.",
+   "Shrink a video file to just its audio for storage or sending."
+  ],
+  "watch": "The picture is discarded entirely, so anything shown on screen — slides, demonstrations, captions burned into the video — is lost; check that the audio alone makes sense. Re-encoding to OGG is lossy, though inaudibly so at good bitrates. And OGG support, while strong in browsers and Android, is weaker in Apple software, where M4A or MP3 travels better.",
+  "faqs": [
+   [
+    "What happens to the video?",
+    "It is dropped; only the audio track is kept. That is the point — the OGG file is a small fraction of the MP4's size and plays as pure audio."
+   ],
+   [
+    "Will audio quality suffer?",
+    "At sensible bitrates, no audible difference. The MP4's audio was already compressed once, so avoid converting the OGG further into other lossy formats."
+   ],
+   [
+    "OGG or MP3 for extracted audio?",
+    "MP3 for maximum compatibility with cars, older players and Apple devices; OGG for web players, games and open-source workflows that prefer open formats."
+   ],
+   [
+    "Can I extract audio from a long video?",
+    "Yes, length mainly affects processing time in your browser. Very long recordings are best converted on a desktop with the tab left open until finished."
+   ]
+  ],
+  "tools": [
+   [
+    "mp4-to-mp3",
+    "MP4 to MP3"
+   ],
+   [
+    "mp4-to-wav",
+    "MP4 to WAV"
+   ],
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "ogg-to-mp3",
+    "OGG to MP3"
+   ]
+  ]
+ },
+ "mov-to-aac": {
+  "intro": [
+   "MOV is Apple's QuickTime video container, the format iPhones and many cameras record in, with high-quality video and an AAC audio track inside. Raw AAC is that audio stream on its own — the format some editors, broadcast tools and upload systems specifically request.",
+   "Convert MOV to AAC when you need only the sound from an iPhone or camera clip, in the bare AAC stream a particular tool expects: an interview recording, a voiceover, audio for transcription. Extraction happens in your browser, so personal video is never uploaded."
+  ],
+  "uses": [
+   "Extract interview or voiceover audio from an iPhone MOV clip.",
+   "Get the AAC stream a broadcast or editing tool asks for.",
+   "Turn a recorded talk into audio for transcription software.",
+   "Keep the sound of a clip without storing the whole video."
+  ],
+  "watch": "The picture is discarded, so visual context goes with it. Raw AAC also carries no tags, artwork or chapter information, and some players handle seeking in bare AAC poorly; for everyday listening, M4A — the same audio in a proper container — behaves better. This conversion is for tools that specifically want the .aac stream.",
+  "faqs": [
+   [
+    "Does audio quality change?",
+    "Essentially no. MOV clips from Apple devices already contain AAC audio, so extraction preserves the stream rather than re-encoding it into something worse."
+   ],
+   [
+    "AAC or M4A for extracted audio?",
+    "M4A for listening, sharing and Apple software, since it carries tags and seeks reliably. Raw AAC only where a tool or specification demands the .aac file itself."
+   ],
+   [
+    "What happens to the video?",
+    "It is dropped entirely. The resulting file is audio only and a small fraction of the MOV's size."
+   ],
+   [
+    "Can I extract from a long MOV recording?",
+    "Yes, though processing happens in your browser, so long clips take time and memory. A desktop browser with the tab left open is the reliable route."
+   ]
+  ],
+  "tools": [
+   [
+    "mov-to-mp3",
+    "MOV to MP3"
+   ],
+   [
+    "mov-to-m4a",
+    "MOV to M4A"
+   ],
+   [
+    "mov-to-wav",
+    "MOV to WAV"
+   ],
+   [
+    "mp4-to-aac",
+    "MP4 to AAC"
+   ]
+  ]
+ },
+ "m4v-to-m4a": {
+  "intro": [
+   "M4V is Apple's variant of the MP4 video container, used by iTunes video, Apple TV content and some camera exports, with the same H.264 or HEVC picture and AAC sound inside. M4A is its audio-only sibling: the same AAC stream in a container built for music, podcasts and voice recordings, with tags and artwork.",
+   "Convert M4V to M4A when you need only the sound from an Apple-ecosystem video — a lecture, a downloaded talk, a recorded performance — as a proper audio file for a phone or music library. Extraction runs in your browser; the video is never uploaded."
+  ],
+  "uses": [
+   "Extract lecture audio from an M4V video for listening anywhere.",
+   "Turn a downloaded talk into a podcast-style M4A episode.",
+   "Keep the sound of a performance without the video's bulk.",
+   "Move Apple video audio into a music or audiobook library."
+  ],
+  "watch": "The picture is discarded completely, including any slides or demonstrations the audio refers to. Copy-protected M4V files from stores also cannot be converted — protection is not something a converter may or can remove. For unprotected files, the AAC audio is preserved without quality loss, and tags can be added in your music app afterwards.",
+  "faqs": [
+   [
+    "Does audio quality drop?",
+    "No. M4V already contains AAC audio, and M4A is the same stream in an audio container, so the sound is preserved rather than re-encoded."
+   ],
+   [
+    "What about protected iTunes videos?",
+    "DRM-protected M4V files cannot be converted by this or any legitimate tool. Only unprotected videos — your own recordings and DRM-free downloads — can be extracted."
+   ],
+   [
+    "M4A or MP3 for the extracted audio?",
+    "M4A for Apple devices and libraries, with tags and chapters; MP3 for cars, older players and maximum compatibility everywhere else."
+   ],
+   [
+    "Can I add title and artwork afterwards?",
+    "Yes. M4A supports full tagging, so your music app can add title, artist, album and cover art to the extracted audio."
+   ]
+  ],
+  "tools": [
+   [
+    "m4v-to-mp3",
+    "M4V to MP3"
+   ],
+   [
+    "m4v-to-mp4",
+    "M4V to MP4"
+   ],
+   [
+    "mp4-to-m4a",
+    "MP4 to M4A"
+   ],
+   [
+    "m4v-to-wav",
+    "M4V to WAV"
+   ]
+  ]
+ },
+ "obj-to-gltf": {
+  "intro": [
+   "OBJ is the veteran 3D format from the 1990s: plain-text vertices and faces, understood by practically every modelling and engineering program, with materials in a companion MTL file. glTF is the modern standard for 3D on the web and in AR, describing scenes, materials and textures in a structured JSON-based format that viewers load fast.",
+   "Convert OBJ to glTF when a classic model must enter a web viewer, an AR experience, a game engine or a modern asset pipeline. Geometry and basic materials are mapped into glTF structure in your browser, so client models are never uploaded."
+  ],
+  "uses": [
+   "Bring a legacy OBJ model into a web 3D viewer or AR scene.",
+   "Prepare a classic asset for a modern game or engine pipeline.",
+   "Share a model in the format browsers and phones expect.",
+   "Modernise an old model library without remodelling anything."
+  ],
+  "watch": "OBJ is geometry-first, so the glTF can only contain what the OBJ and its MTL described: no animation, no rigging, and materials limited to what MTL expresses, which is far simpler than glTF's physical materials. Textures referenced by the MTL must be present and may travel as separate files alongside the glTF. Units are another trap — OBJ carries none, glTF assumes metres, so check scale after importing.",
+  "faqs": [
+   [
+    "GLTF or GLB — which should I choose?",
+    "GLB is the single binary file, easiest to share and upload. GLTF with separate texture files suits pipelines where textures are edited or shared between models. The scene content is the same."
+   ],
+   [
+    "What happens to materials and textures?",
+    "Basic MTL colours and texture references are mapped to glTF materials. Keep texture images with the model, or surfaces will render plain grey in viewers."
+   ],
+   [
+    "Why is my model the wrong size in the viewer?",
+    "OBJ has no unit information and glTF measures in metres. If the model was modelled in centimetres or inches, rescale it in the viewer or editor after import."
+   ],
+   [
+    "Does animation come across?",
+    "OBJ has no animation to bring. If the original asset was animated, you need its source format; converting the OBJ gives a static glTF of the shape."
+   ]
+  ],
+  "tools": [
+   [
+    "obj-to-glb",
+    "OBJ to GLB"
+   ],
+   [
+    "gltf-to-obj",
+    "GLTF to OBJ"
+   ],
+   [
+    "obj-to-stl",
+    "OBJ to STL"
+   ],
+   [
+    "glb-to-gltf",
+    "GLB to GLTF"
+   ]
+  ]
+ },
+ "glb-to-gltf": {
+  "intro": [
+   "GLB is glTF packed into one binary file: geometry, materials, textures and animation in a single compact package, ideal for sharing 3D models and loading them in web and AR viewers. Plain glTF is the same scene unpacked — a JSON description with geometry buffers and texture images as separate, inspectable files.",
+   "Convert GLB to glTF when you need to inspect, edit or process a model's parts: replace a texture, examine the scene structure, or feed a pipeline that expects separate files. Unpacking runs in your browser, so unreleased product models are never uploaded."
+  ],
+  "uses": [
+   "Extract textures from a GLB to edit or replace them.",
+   "Inspect a model's scene structure in readable JSON.",
+   "Feed a pipeline that processes geometry and textures separately.",
+   "Share model parts with collaborators working on different pieces."
+  ],
+  "watch": "Unpacking multiplies files: the glTF JSON, binary buffers and texture images must stay together with their relative paths intact, or viewers will fail to load the model. Nothing about the scene improves or degrades — it is the same data, spread out. For simply sharing or uploading a model, the single GLB remains the more robust choice.",
+  "faqs": [
+   [
+    "Is anything lost in unpacking?",
+    "No. GLB and glTF describe the same scene; conversion separates the packed data into its component files without changing geometry, materials or animation."
+   ],
+   [
+    "Why unpack at all?",
+    "To edit a texture without rebuilding the model, to inspect or script the scene JSON, or because a tool in your pipeline expects separate files. For distribution, GLB is usually better."
+   ],
+   [
+    "What files will I get?",
+    "A .gltf JSON file plus buffer and texture files it references, bundled for download. Keep them in one folder so the references resolve."
+   ],
+   [
+    "Can I pack it back into GLB?",
+    "Yes, converting glTF to GLB repacks everything into one file, which is the right final step before sharing or uploading the edited model."
+   ]
+  ],
+  "tools": [
+   [
+    "glb-to-obj",
+    "GLB to OBJ"
+   ],
+   [
+    "gltf-to-glb",
+    "GLTF to GLB"
+   ],
+   [
+    "obj-to-gltf",
+    "OBJ to GLTF"
+   ],
+   [
+    "glb-to-stl",
+    "GLB to STL"
+   ]
+  ]
+ },
+ "gltf-to-glb": {
+  "intro": [
+   "glTF is the modern 3D scene format for web and AR, but in its plain form it is a family of files: a JSON description referencing binary buffers and texture images that must travel together. GLB is the same scene packed into one binary file, which is why viewers, stores and upload forms overwhelmingly prefer it.",
+   "Convert glTF to GLB when a model must be shared, uploaded or embedded as a single file that cannot lose its textures on the way. Packing happens in your browser, so the model is never uploaded during conversion."
+  ],
+  "uses": [
+   "Package a multi-file glTF model into one shareable GLB.",
+   "Upload a 3D model where only a single file is accepted.",
+   "Embed a model in a web page or AR experience reliably.",
+   "Archive a finished model without loose texture files."
+  ],
+  "watch": "Packing is faithful, but only as good as the inputs: if a referenced texture or buffer file is missing or renamed, the GLB will be incomplete or fail to build, so keep the glTF family together before converting. External references to web URLs are another weak point. Once packed, editing a single texture means unpacking again — keep the glTF source if the model is still changing.",
+  "faqs": [
+   [
+    "Is anything lost in packing?",
+    "No. GLB contains the same geometry, materials, textures and animation as the glTF set, just in one binary container instead of separate files."
+   ],
+   [
+    "Why did my model lose its textures?",
+    "Usually because texture files were not alongside the glTF when packing, or their names no longer matched the references. Keep the whole family in one folder and convert again."
+   ],
+   [
+    "Should I share GLB or glTF?",
+    "GLB, almost always: one file, no broken references, accepted by viewers and stores. glTF suits active editing pipelines where parts change separately."
+   ],
+   [
+    "Can I unpack the GLB later?",
+    "Yes, GLB to glTF separates the parts again without loss, so packing is not a one-way door."
+   ]
+  ],
+  "tools": [
+   [
+    "glb-to-gltf",
+    "GLB to GLTF"
+   ],
+   [
+    "obj-to-glb",
+    "OBJ to GLB"
+   ],
+   [
+    "gltf-to-obj",
+    "GLTF to OBJ"
+   ],
+   [
+    "stl-to-glb",
+    "STL to GLB"
+   ]
+  ]
+ },
+ "gz-to-zip": {
+  "intro": [
+   "GZ, gzip, is the Unix world's compression: a single stream squeezed with the DEFLATE algorithm, usually wrapping a TAR archive or one large file like a database dump or log. ZIP is the archive format everyone else knows — Windows, macOS and phones open it natively, with a directory of named files inside.",
+   "Convert GZ to ZIP when a file from a server or Linux system must be opened by people on Windows or shared through tools that expect ZIP. The contents are repacked in your browser, so server files and dumps are never uploaded."
+  ],
+  "uses": [
+   "Make a server .gz file openable on Windows without extra tools.",
+   "Share a Linux archive with colleagues who expect ZIP.",
+   "Repack a database dump or log for a support ticket upload.",
+   "Convert a downloaded .gz package for a ZIP-only system."
+  ],
+  "watch": "Gzip compresses one stream, so a plain .gz holds one file, while .tar.gz holds a whole archive; the conversion preserves whichever contents are inside, but filenames and folder structure come from that inner content. Permissions and ownership from Unix archives are not meaningful in ZIP and are dropped. For very large dumps, browser memory is the practical limit.",
+  "faqs": [
+   [
+    "What is inside my GZ file?",
+    "Either one compressed file or, if the name ends .tar.gz, a TAR archive of many files. The ZIP result contains whatever was inside, with the same names and folders."
+   ],
+   [
+    "Does recompression lose anything?",
+    "No. Both formats compress losslessly, so file contents are bit-for-bit identical after conversion. Only the archive wrapper changes."
+   ],
+   [
+    "Why is the ZIP a different size?",
+    "Compression settings differ between gzip and ZIP, so sizes vary a little either way. The contents, not the byte count, are what is preserved."
+   ],
+   [
+    "Should I keep the GZ original?",
+    "If the file must go back to a Linux system or a script expects .gz, keep it. ZIP is the copy for people and tools outside that world."
+   ]
+  ],
+  "tools": [
+   [
+    "zip-to-gz",
+    "ZIP to GZ"
+   ],
+   [
+    "gz-to-tar",
+    "GZ to TAR"
+   ],
+   [
+    "tar-to-zip",
+    "TAR to ZIP"
+   ],
+   [
+    "unzip",
+    "Unzip"
+   ]
+  ]
+ },
+ "tgz-to-zip": {
+  "intro": [
+   "TGZ is a TAR archive compressed with gzip — the classic Unix and Linux software bundle, also written .tar.gz, carrying whole folder trees with their permissions. ZIP is the cross-platform archive that Windows, macOS and phones open natively, which makes it the format for sharing files with people outside the Unix world.",
+   "Convert TGZ to ZIP when a Linux package, backup or source bundle must be opened on Windows, uploaded to a ZIP-only system, or shared with non-technical recipients. Files and folders are repacked in your browser, so archives are never uploaded."
+  ],
+  "uses": [
+   "Open a Linux .tgz bundle on Windows without extra software.",
+   "Share a source or backup archive with people who expect ZIP.",
+   "Upload an archive to a system that accepts only ZIP.",
+   "Inspect a TGZ package's contents in a familiar format."
+  ],
+  "watch": "ZIP does not preserve Unix permissions, ownership or symbolic links the way TAR does, so an archive meant to be restored on Linux should stay TGZ. Filenames and folder structure carry over faithfully, and contents are bit-identical, since both formats compress losslessly. Very large archives are limited by browser memory during conversion.",
+  "faqs": [
+   [
+    "Is TGZ the same as TAR.GZ?",
+    "Yes. TGZ is just the short extension for a gzip-compressed TAR archive, common where three-letter extensions were preferred. The contents are identical either way."
+   ],
+   [
+    "Does anything get lost converting to ZIP?",
+    "File contents and folder structure are preserved exactly. Unix permissions, ownership and symlinks are not meaningful in ZIP and are dropped, which only matters for Linux restores."
+   ],
+   [
+    "Why is the ZIP size different?",
+    "Gzip and ZIP compress with different settings and ZIP compresses each file separately, so totals vary slightly. Nothing about the contents changes."
+   ],
+   [
+    "Should I keep the TGZ original?",
+    "For Linux installation or restore, yes — tools there expect TGZ and its permissions. ZIP is the sharing copy for everyone else."
+   ]
+  ],
+  "tools": [
+   [
+    "tgz-to-tar",
+    "TGZ to TAR"
+   ],
+   [
+    "zip-to-tgz",
+    "ZIP to TGZ"
+   ],
+   [
+    "tar-to-zip",
+    "TAR to ZIP"
+   ],
+   [
+    "unzip",
+    "Unzip"
+   ]
+  ]
+ }
+}

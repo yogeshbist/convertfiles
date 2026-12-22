@@ -2364,6 +2364,183 @@ def hall_docs_box(e, lang):
         ''.join('<li>%s</li>' % esc(x) for x in docs)))
 
 
+# ------------------------------------------------------- Exam meta (short)
+# Audit 22 Dec 2026, P1-3: exam titles had a 157-char median and every
+# description was >170 chars, so SERPs truncated both. Titles now fit
+# ~60 chars (exam name + posts, last date only when it fits) and
+# descriptions ~155 chars (posts / last date / qualification). Only the
+# <title> and meta description change — H1, the seedha-jawab block and
+# page content are untouched. og:/twitter: reuse the same short pair
+# via page_meta.
+_META_DANGLING = {'&', 'and', 'or', '/', '(', '+', 'और', 'या', 'के', 'की',
+                  'का', 'में', 'से', 'पर', 'with', 'for', 'of', 'the', 'a',
+                  'an', 'in', 'on', 'to', 'senior', 'junior', 'deputy',
+                  'physical', 'skilled', 'chief', 'general', 'special',
+                  'technical', 'only', 'सीनियर', 'जूनियर', 'डिप्टी'}
+
+
+def _meta_clip(text, budget):
+    """Word-boundary clip (never mid-word) that also drops a dangling
+    connector/adjective or an incomplete parenthetical left at the cut."""
+    t = clip(text, budget)
+    if not t:
+        # One long slash-chained token (e.g. a qualification list):
+        # cut at the last '/' inside the budget instead of giving up.
+        cut = ' '.join(text.split())[:budget + 1]
+        sp = cut.rfind('/')
+        t = cut[:sp].rstrip(' ,;:-—') if sp > 0 else ''
+    if t.count('(') > t.count(')'):
+        t = t[:t.rfind('(')].rstrip(' ,;:-—&/')
+    while t:
+        last = t.split()[-1].strip(' ,;:-—')
+        if last.lower() in _META_DANGLING:
+            t = ' '.join(t.split()[:-1]).rstrip(' ,;:-—&/+')
+        else:
+            break
+    return t.rstrip(' ,;:-—&/+')
+
+
+def _short_date(iso, lang, year=True):
+    """'2026-12-31' -> '31 Dec 2026' / '31 दिसंबर 2026' (meta-sized)."""
+    y, m, dd = (int(x) for x in iso.split('-'))
+    if lang == 'hi':
+        return ('%d %s %d' % (dd, MONTHS_HI[m - 1], y)) if year else \
+               ('%d %s' % (dd, MONTHS_HI[m - 1]))
+    return ('%d %s %d' % (dd, MONTHS_EN[m - 1][:3], y)) if year else \
+           ('%d %s' % (dd, MONTHS_EN[m - 1][:3]))
+
+
+def _title_name(name, budget):
+    """Exam name fitted to `budget`: a trailing '— N Posts' suffix and
+    filler 'Recruitment/भर्ती' go only when the name does not fit as-is,
+    then a word-boundary clip — a word is never cut in the middle."""
+    n = ' '.join(name.split())
+    if len(n) <= budget:
+        return n
+    n = re.sub(r'\s*[—–-]\s*[\d,]+\s*(?:Posts|पद)\b.*$', '', n)
+    n = re.sub(r'\s+(?:Direct\s+)?(?:Recruitment|भर्ती)'
+               r'(?=\s+(?:19|20)\d\d\b|\s*[—–-]|\s*$)', '', n)
+    n = ' '.join(n.split())
+    return n if len(n) <= budget else _meta_clip(n, budget)
+
+
+def exam_meta(e, lang):
+    """(title, description) for one exam page: title <=60 chars,
+    description <=158 chars, EN and HI alike."""
+    hi = lang == 'hi'
+    c, d = e[lang], e['dates']
+    stage = exam_stage(e)
+    today = datetime.date.today().isoformat()
+    # Admit-card precedence mirrors the old template (speed rule: the
+    # admit label leads the title as soon as the card is out).
+    label = None
+    if e.get('admit_page'):
+        label = next((w for w in ('Admit Card', 'Hall Ticket', 'Call Letter')
+                      if w in c['name']), 'Admit Card')
+    elif (e.get('admit') or {}).get('status') == 'out' and stage != 'result-out':
+        chip = ((e.get('admit') or {}).get('chip_en') or '').lower()
+        label = ('Hall Ticket' if 'hall' in chip else
+                 'City Slip' if 'city' in chip else 'Admit Card')
+    posts_bit = None
+    if e.get('posts'):
+        posts_bit = ('{:,} पद'.format(e['posts'])) if hi else \
+                    ('{:,} Posts'.format(e['posts']))
+    name = ' '.join(c['name'].split())
+
+    # ---- title: name + posts (+ last date only when it fits whole)
+    if label:
+        core = '' if label.lower() in name.lower() else ' ' + label
+        suffix = (' — ' + posts_bit) if posts_bit else ''
+        title = (name + core + suffix) if len(name + core + suffix) <= 60 \
+            else _title_name(name, 60 - len(core)) + core
+    elif stage == 'open':
+        # The date worth showing: apply last date while applying runs,
+        # the correction end once only correction is left, none after.
+        if today <= d['apply_end']:
+            last = (', अंतिम तिथि %s' % _short_date(d['apply_end'], lang, year=False)) if hi else \
+                   (', Last Date %s' % _short_date(d['apply_end'], lang, year=False))
+        elif d.get('correction_end') and today <= d['correction_end']:
+            last = (', Correction %s तक' % _short_date(d['correction_end'], lang, year=False)) if hi else \
+                   (', Correction Till %s' % _short_date(d['correction_end'], lang, year=False))
+        else:
+            last = ''
+        if posts_bit:
+            if last and len(name) + len(' — ' + posts_bit) + len(last) <= 60:
+                title = name + ' — ' + posts_bit + last
+            elif len(name) <= 60 and re.search(r'[—–-]\s*[\d,]+\s*(?:Posts|पद)\b', name):
+                title = name  # posts already part of the name
+            else:
+                title = _title_name(name, 60 - len(' — ' + posts_bit)) + ' — ' + posts_bit
+        elif last:
+            suffix = ' —' + last[1:]
+            title = _title_name(name, 60 - len(suffix)) + suffix
+        else:
+            title = _title_name(name, 60)
+    else:
+        core = ' Result Out' if stage == 'result-out' else ' Result'
+        suffix = (' — ' + posts_bit) if posts_bit else ''
+        if len(name + core + suffix) <= 60:
+            title = name + core + suffix
+        elif len(name + core) <= 60:
+            title = name + core
+        else:
+            title = _title_name(name, 60 - len(core)) + core
+
+    # ---- description: posts / last date / qualification
+    if label:
+        head = ('%s — %s आ गया है।' % (posts_bit, label)) if (posts_bit and hi) else \
+               ('%s — %s is out.' % (posts_bit, label)) if posts_bit else \
+               ('%s आ गया है।' % label) if hi else ('%s is out.' % label)
+        tail = (' Official download link, exam date aur checklist — bilkul free।' if hi else
+                ' Official download link, exam date and checklist — free.')
+    elif stage == 'open' and today <= d['apply_end']:
+        head = ('%s — ऑनलाइन फॉर्म की अंतिम तिथि %s।' % (posts_bit, _short_date(d['apply_end'], lang))) if (posts_bit and hi) else \
+               ('%s — online form last date %s.' % (posts_bit, _short_date(d['apply_end'], lang))) if posts_bit else \
+               ('ऑनलाइन फॉर्म की अंतिम तिथि %s।' % _short_date(d['apply_end'], lang)) if hi else \
+               ('Online form last date %s.' % _short_date(d['apply_end'], lang))
+        tail = (' आधिकारिक apply link और form kit — बिल्कुल फ्री।' if hi else
+                ' Official apply link and form kit — free.')
+    elif stage == 'open' and d.get('correction_end') and today <= d['correction_end']:
+        # Apply band, correction window baki/chal raha hai — wahi date
+        # aage rakho, purani last date par apply ka bulawa mat do.
+        head = ('%s — आवेदन बंद, correction window %s तक।' % (posts_bit, _short_date(d['correction_end'], lang))) if (posts_bit and hi) else \
+               ('%s — applications closed, correction window till %s.' % (posts_bit, _short_date(d['correction_end'], lang))) if posts_bit else \
+               ('आवेदन बंद, correction window %s तक।' % _short_date(d['correction_end'], lang)) if hi else \
+               ('Applications closed, correction window till %s.' % _short_date(d['correction_end'], lang))
+        tail = (' आधिकारिक link और form kit — बिल्कुल फ्री।' if hi else
+                ' Official link and form kit — free.')
+    elif stage == 'result-out' and d.get('result'):
+        head = ('%s — Result %s को घोषित।' % (posts_bit, _short_date(d['result'], lang))) if (posts_bit and hi) else \
+               ('%s — result declared %s.' % (posts_bit, _short_date(d['result'], lang))) if posts_bit else \
+               ('Result %s को घोषित।' % _short_date(d['result'], lang)) if hi else \
+               ('Result declared %s.' % _short_date(d['result'], lang))
+        tail = (' Merit list और आधिकारिक result link — बिल्कुल फ्री।' if hi else
+                ' Merit list and official result link — free.')
+    else:
+        head = ('%s — आवेदन %s को बंद हुए, result का इंतज़ार।' % (posts_bit, _short_date(d['apply_end'], lang))) if (posts_bit and hi) else \
+               ('%s — applications closed %s, result awaited.' % (posts_bit, _short_date(d['apply_end'], lang))) if posts_bit else \
+               ('आवेदन %s को बंद हुए, result का इंतज़ार।' % _short_date(d['apply_end'], lang)) if hi else \
+               ('Applications closed %s, result awaited.' % _short_date(d['apply_end'], lang))
+        tail = (' Result update और आधिकारिक link — बिल्कुल फ्री।' if hi else
+                ' Result updates and official link — free.')
+    desc = head
+    qual = ' '.join((c.get('qual') or '').split())
+    if qual:
+        qlabel = ' योग्यता: ' if hi else ' Qualification: '
+        budget = 158 - len(head) - len(tail) - len(qlabel) - 1
+        if budget >= 25:
+            q = _meta_clip(qual, budget)
+            if q and len(q) < len(qual) and ';' in q and \
+                    len(q.rsplit(';', 1)[1].strip()) < 25:
+                # A clipped-off '; final-year' stub reads as a fragment;
+                # the complete first clause alone is cleaner.
+                q = q.rsplit(';', 1)[0].rstrip(' ,;:-—')
+            if q:
+                desc = head + qlabel + q + ('।' if hi else '.')
+    desc += tail
+    return title, (_meta_clip(desc, 158) if len(desc) > 158 else desc)
+
+
 def exam_detail(e, lang):
     c, d = e[lang], e['dates']
     hi = lang == 'hi'
@@ -2760,62 +2937,16 @@ def exam_detail(e, lang):
     body.append('</section>')
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
               'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]}
-    _posts_bit = ('%s पद, ' % '{:,}'.format(e['posts'])) if e.get('posts') else ''
-    _posts_bit_en = ('%s Posts, ' % '{:,}'.format(e['posts'])) if e.get('posts') else ''
-    title = ('%s (%s) ऑनलाइन फॉर्म 2026 — %sअंतिम तिथि, शुल्क, फोटो और हस्ताक्षर का size' % (c['name'], e['advt'], _posts_bit)) if hi else \
-            ('%s (%s) Online Form 2026 — %sLast Date, Fees, Photo & Signature Size' % (c['name'], e['advt'], _posts_bit_en))
-    desc = c['tagline'] + (' अंतिम तिथि %s। Correction, परीक्षा तिथि और result के update, form kit और आधिकारिक apply link — सब फ्री, कुछ upload नहीं होता।' % dstr(d['apply_end'], 'hi') if hi else
-                           ' Last date %s. Correction, exam-date and result updates, the form kit and the official apply link — everything free, nothing uploaded.' % dstr(d['apply_end']))
-    if _stage == 'open':
-        # Per-exam CTR overrides (answer-first title/desc) live in the data.
+    # Short meta (audit P1-3): title <=60, description <=158 — see
+    # exam_meta(). Per-exam CTR overrides in the data still win on open
+    # pages, but they pass through the same length caps; an admit-card
+    # page keeps its admit label over any override, as before.
+    title, desc = exam_meta(e, lang)
+    if _stage == 'open' and not e.get('admit_page') and _admit.get('status') != 'out':
         if c.get('seo_title'):
-            title = c['seo_title']
+            title = _meta_clip(c['seo_title'], 60)
         if c.get('seo_desc'):
-            desc = c['seo_desc']
-    if _stage != 'open':
-        title = ('%s (%s) Result 2026 — Result की तिथि, Merit List और आधिकारिक Result Link' % (c['name'], e['advt'])) if hi else \
-                ('%s (%s) Result 2026 — Result Date, Merit List & Official Result Link' % (c['name'], e['advt']))
-        desc = ('%s आवेदन %s को बंद हुए। Result के update, merit list और आधिकारिक result link — सब यहीं, बिल्कुल फ्री।' % (c['tagline'], dstr(d['apply_end'], 'hi'))) if hi else \
-               ('%s Applications closed on %s. Result updates, the merit list and the official result link — all here, free.' % (c['tagline'], dstr(d['apply_end'])))
-        if _stage == 'result-out' and d.get('result'):
-            desc += (' Result %s को घोषित हो गया है।' % dstr(d['result'], 'hi')) if hi else (' The result was declared on %s.' % dstr(d['result']))
-    if e.get('admit_page'):
-        # Admit-card section pages only (Yogesh, 4 Dec 2026): the page's
-        # primary stage IS the admit card, so its title/description lead
-        # with that. Form pages that merely carry an admit panel and all
-        # result pages keep their own titles.
-        _nm = c['name']
-        _base = _nm[:-5].rstrip() if _nm.endswith(' 2026') else _nm
-        if any(w in _base for w in ('Admit Card', 'Hall Ticket', 'Call Letter')):
-            _t = _base if '2026' in _base else _base + ' 2026'
-            title = ('%s — Download Link और Exam Date' % _t) if hi else ('%s — Download Link, Exam Date' % _t)
-        elif '2026' in _base:
-            title = '%s Admit Card — Download Link, Exam Date' % _base
-        else:
-            title = '%s Admit Card 2026 — Download Link, Exam Date' % _base
-        desc = c['tagline'] + (' Official admit-card link, exam date, reporting time aur exam-day checklist — bilkul free।' if hi else
-                               ' Official admit-card download link, exam date, reporting time and exam-day checklist — free.')
-    elif _admit.get('status') == 'out' and _stage != 'result-out':
-        # Speed rule (Yogesh, 18 Dec 2026): admit card out hote hi title me
-        # 'Admit Card' aage — form/result-awaited page par bhi, sirf
-        # admit_page par nahi. Chip ke hisaab se sahi shabd (hall ticket /
-        # city slip / admit card) taaki title jhootha na ho.
-        _chip = (_admit.get('chip_en') or '').lower()
-        _label = ('Hall Ticket' if 'hall' in _chip else
-                  'City Slip' if 'city' in _chip else 'Admit Card')
-        _nm = c['name']
-        _base = _nm[:-5].rstrip() if _nm.endswith(' 2026') else _nm
-        if _label.lower() in _base.lower():
-            title = ('%s 2026 — Download Link और Exam Date' % _base) if hi else \
-                    ('%s 2026 — Download Link, Exam Date' % _base)
-        elif '2026' in _base:
-            title = ('%s %s — Download Link और Exam Date' % (_base, _label)) if hi else \
-                    ('%s %s — Download Link, Exam Date' % (_base, _label))
-        else:
-            title = ('%s %s 2026 — Download Link और Exam Date' % (_base, _label)) if hi else \
-                    ('%s %s 2026 — Download Link, Exam Date' % (_base, _label))
-        desc = c['tagline'] + (' Official download link, exam date aur exam-day checklist — bilkul free।' if hi else
-                               ' Official download link, exam date and exam-day checklist — free.')
+            desc = _meta_clip(c['seo_desc'], 158)
     _jsonld = [crumb_ld, faq_ld]
     if _stage == 'open':
         # JobPosting only while the form runs — never on closed pages,

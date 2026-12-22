@@ -767,7 +767,7 @@ table.dates td{color:var(--ink-2)}
 .share-row{margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
 .btn.wa-share{background:var(--ok-soft);color:var(--ok);border:1px solid var(--line-2)}
 .btn.tg-share{background:var(--accent-soft);color:var(--accent);border:1px solid var(--line-2)}
-.btn.share-ico{padding:7px 10px;line-height:1}
+.share-svg{flex:none;display:block}
 .exam-disc{font-size:13px;color:var(--muted);line-height:1.65;border-top:1px solid var(--line);padding-top:14px;margin-top:28px}
 .official-links{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 14px}
 @media (max-width:760px){.tabs{overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}}

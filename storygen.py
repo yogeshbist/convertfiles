@@ -138,7 +138,7 @@ def make_slides(facts, fields, outdir):
         # vacancy count, so the cover says PANEL instead of a number.
         posts, posts_label = 'PANEL', 'RECRUITMENT'
     _center(d, 830, posts, fit(posts, 330), BLUE)
-    _center(d, 1220, posts_label, F(_fb, 140), INK)
+    _center(d, 1220, posts_label, fit(posts_label, 140), INK)
     _center(d, 1440, fields['cover_sub'], fit(fields['cover_sub'], 52, bold=False), GREY)
     img.convert('RGB').save(os.path.join(outdir, 'p1.jpg'), quality=86)
 

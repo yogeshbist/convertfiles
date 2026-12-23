@@ -20,7 +20,23 @@
   var msg = document.getElementById('cfBellMsg');
   var offBtn = document.getElementById('cfBellOff');
   var boxes = panel.querySelectorAll('input[data-topic]');
-  if (location.pathname.indexOf('/hi/') === 0) {  // Hindi pages keep Hindi bell text
+  var HI = location.pathname.indexOf('/hi/') === 0;
+  var L = HI ? {
+    soon: 'Alerts abhi shuru ho rahe hain — jald hi ghanti bajegi!',
+    wait: 'Ek second… phir se dabao.',
+    allow: 'Notification allow karne par hi alert milega. Browser settings se allow karke phir dabao.',
+    done: 'Ho gaya! Ab naye exams, last-date aur result ke alerts milenge.',
+    err: 'Kuch gadbad ho gayi — thodi der baad phir koshish karo.',
+    off: 'Alerts band kar diye. Phir chahiye to ghanti dabao.'
+  } : {
+    soon: 'Alerts are starting soon — the bell will ring shortly!',
+    wait: 'One second… tap again.',
+    allow: 'Alerts need notification permission. Allow notifications in your browser settings, then tap again.',
+    done: 'Done! You will now get new-exam, last-date and result alerts.',
+    err: 'Something went wrong — please try again in a little while.',
+    off: 'Alerts turned off. Tap the bell any time to turn them back on.'
+  };
+  if (HI) {  // Hindi pages keep Hindi bell text
     var bt = wrap.querySelector('.cf-bell-txt'); if (bt) bt.textContent = 'Exam alerts ke liye ghanti dabao — free hai';
     btn.setAttribute('aria-label', 'Exam alerts on karo');
     if (msg) msg.textContent = 'Kaun se alerts chahiye?';
@@ -69,14 +85,14 @@
   btn.addEventListener('click', function () {
     if (sub) { panel.hidden = !panel.hidden; return; }
     if (VAPID_PUBLIC_KEY.indexOf('__CF_') === 0) {
-      msg.textContent = 'Alerts abhi shuru ho rahe hain — jald hi ghanti bajegi!';
+      msg.textContent = L.soon;
       panel.hidden = false;
       return;
     }
-    if (!reg) { msg.textContent = 'Ek second… phir se dabao.'; panel.hidden = false; return; }
+    if (!reg) { msg.textContent = L.wait; panel.hidden = false; return; }
     Notification.requestPermission().then(function (perm) {
       if (perm !== 'granted') {
-        msg.textContent = 'Notification allow karne par hi alert milega. Browser settings se allow karke phir dabao.';
+        msg.textContent = L.allow;
         panel.hidden = false;
         return;
       }
@@ -86,12 +102,12 @@
       sub = s;
       var j = sub.toJSON();
       return post('/push/subscribe', { endpoint: sub.endpoint, keys: j.keys, topics: topics() }).then(function () {
-        msg.textContent = 'Ho gaya! Ab naye exams, last-date aur result ke alerts milenge.';
+        msg.textContent = L.done;
         panel.hidden = false;
         refresh();
       });
     }).catch(function () {
-      msg.textContent = 'Kuch gadbad ho gayi — thodi der baad phir koshish karo.';
+      msg.textContent = L.err;
       panel.hidden = false;
     });
   });
@@ -103,7 +119,7 @@
     sub.unsubscribe().catch(function () {}).then(function () {
       sub = null;
       post('/push/unsubscribe', { endpoint: ep }).catch(function () {});
-      msg.textContent = 'Alerts band kar diye. Phir chahiye to ghanti dabao.';
+      msg.textContent = L.off;
       refresh();
     });
   });

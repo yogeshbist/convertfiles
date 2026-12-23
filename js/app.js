@@ -1365,6 +1365,7 @@
   function renderFeedback() {
     var d = FB.data, box = $('#fb-summary'), list = $('#fb-list'), cnt = $('#fb-count');
     if (!d || !box) return;
+    var sec = $('#feedback'); if (sec) sec.hidden = false;  // section ships hidden so crawlers never see a stuck loader
     box.innerHTML = ''; list.innerHTML = '';
     if (!d.count) { box.appendChild(el('p', 'fb-empty', 'No ratings yet — be the first.')); cnt.textContent = ''; return; }
     var big = el('div', 'fb-big');

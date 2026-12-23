@@ -1119,6 +1119,16 @@ if '<!-- home:mock -->' not in index:
         '      <div class="guides" id="home-mock"><!-- home:mock -->\n<!-- /home:mock --></div>\n'
         '    </section>\n\n'
         '    <section class="home rv" id="about">', 1)
+# Crawler-clean homepage guards (23 Dec 2026): the ratings section ships
+# hidden with no loader text (JS unhides it only after real data loads),
+# and the English Mock Tests lead stays English — index.html is both the
+# template and the output, so normalise every build.
+index = index.replace('<p class="u">Loading ratings&hellip;</p>', '')
+index = index.replace('<section class="home rv" id="feedback" aria-labelledby="fb-h">',
+                      '<section class="home rv" id="feedback" aria-labelledby="fb-h" hidden>')
+index = index.replace(
+    'Free online mock tests \u2014 asal previous-year papers aur official pattern par bane model (sample) papers, timer, auto-submit, instant result aur topic-wise feedback ke saath. Koi sign-up nahi.',
+    'Free online mock tests \u2014 real previous-year papers and official-pattern model (sample) papers, with a timer, auto-submit, instant results and topic-wise feedback. No sign-up.')
 # Homepage cards are per-EXAM (Yogesh, 2 Dec): an exam that has both tests
 # shows both start buttons on one card — Start PYQ Test + Start Mock Test
 # (Sample); a model-only exam shows its one button. Both-test exams first,
@@ -4616,6 +4626,14 @@ REDIRECT_STUBS = {
 # twin so indexed/shared links keep working; stubs stay out of sitemap.
 REDIRECT_STUBS['guides'] = '/blog/'
 REDIRECT_STUBS['hi/guides'] = '/hi/blog/'
+# Retired exam-specific guides (not in guides.json) pointed at the old
+# general guide URL — send them straight to the blog twin, no double hop.
+for _retired in ('rrb-ntpc-photo-signature-size', 'rrb-station-master-photo-signature-size',
+                 'up-tgt-photo-signature-size', 'up-principal-photo-signature-size',
+                 'up-headmaster-photo-signature-size'):
+    REDIRECT_STUBS['guides/' + _retired] = '/blog/exam-form-photo-signature-size/'
+    REDIRECT_STUBS['hi/guides/' + _retired.replace('-size', '-hindi')] = \
+        '/hi/blog/exam-form-photo-signature-hindi/'
 for _g in CONTENT['GUIDES']:
     _old = ('hi/guides/%s' if _g.get('lang') == 'hi' else 'guides/%s') % _g['slug']
     REDIRECT_STUBS[_old] = '/' + guide_path(_g)

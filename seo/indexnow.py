@@ -38,7 +38,13 @@ if len(sys.argv) > 1:
     urls = [DOMAIN + p if p.startswith('/') else p for p in sys.argv[1:]]
 else:
     sitemap = (ROOT / 'sitemap.xml').read_text()
-    urls = re.findall(r'<loc>([^<]+)</loc>', sitemap)
+    urls = []
+    if '<sitemapindex' in sitemap:  # segmented sitemaps: follow the index
+        for loc in re.findall(r'<loc>([^<]+)</loc>', sitemap):
+            urls += re.findall(r'<loc>([^<]+)</loc>',
+                               (ROOT / loc.rsplit('/', 1)[-1]).read_text())
+    else:
+        urls = re.findall(r'<loc>([^<]+)</loc>', sitemap)
 
 # 10,000 per request is the protocol limit; ours is far under it
 body = json.dumps({'host': HOST, 'key': KEY, 'keyLocation': '%s/%s.txt' % (DOMAIN, KEY), 'urlList': urls}).encode()

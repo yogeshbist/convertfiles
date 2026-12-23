@@ -1016,10 +1016,11 @@
     // Prefer the real worldwide total; fall back to this device's count offline.
     var convTile = globalTotals
       ? [fmtInt(globalTotals.conv), 'files converted', here ? fmtInt(here) + ' of them by you on this device' : 'by everyone using Convert Files']
-      : [fmtInt(here), 'files converted here', since ? 'on this device since ' + new Date(since).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : 'on this device'];
+      : (here > 0 ? [fmtInt(here), 'files converted here', since ? 'on this device since ' + new Date(since).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : 'on this device']
+                  : ['0', 'files uploaded', 'processed locally on your device']);
     var stampedEl = document.getElementById('m-pairs'), stampedN = stampedEl ? parseInt(stampedEl.textContent, 10) : 0;
     [[fmtInt(stampedN > 0 ? stampedN : C.pairCount()), 'conversions available', 'every one free — nothing is uploaded'],
-     [fmtInt(sources.length - 1) + ' / ' + fmtInt(Object.keys(targets).length), 'formats in / out', 'plus any file to zip, tar or gz'],
+     [(function(){var s=document.getElementById('m-sources'),t=document.getElementById('m-targets'),sn=s?parseInt(s.textContent,10):0,tn=t?parseInt(t.textContent,10):0;return (sn>0?sn:sources.length-1)+' / '+(tn>0?tn:Object.keys(targets).length);})(), 'formats in / out', 'primary formats — plus any file to zip, tar or gz'],
      convTile,
      ['0', 'files uploaded', 'everything runs on your computer']
     ].forEach(function (k) {
@@ -1350,7 +1351,7 @@
     // Any failure — network, a non-OK status, a non-JSON or wrong-shaped
     // body — hides the whole section. An error message in a visible
     // "What people say" block helps nobody.
-    fetch(SITE.api + '/feedback', { credentials: 'omit' })
+    fetch(SITE.api + '/feedback', { credentials: 'omit', signal: (window.AbortSignal && AbortSignal.timeout) ? AbortSignal.timeout(4000) : undefined })
       .then(function (r) {
         if (!r.ok) throw new Error('feedback ' + r.status);
         return r.json();

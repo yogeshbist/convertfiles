@@ -20,6 +20,12 @@
   var msg = document.getElementById('cfBellMsg');
   var offBtn = document.getElementById('cfBellOff');
   var boxes = panel.querySelectorAll('input[data-topic]');
+  if (location.pathname.indexOf('/hi/') === 0) {  // Hindi pages keep Hindi bell text
+    var bt = wrap.querySelector('.cf-bell-txt'); if (bt) bt.textContent = 'Exam alerts ke liye ghanti dabao — free hai';
+    btn.setAttribute('aria-label', 'Exam alerts on karo');
+    if (msg) msg.textContent = 'Kaun se alerts chahiye?';
+    if (offBtn) offBtn.textContent = 'Alerts band karo';
+  }
   var reg = null, sub = null;
 
   function topics() {

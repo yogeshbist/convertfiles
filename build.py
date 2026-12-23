@@ -69,12 +69,24 @@ if '--minify' in sys.argv:
 SITE = json.load(open('site.json'))
 DOMAIN = SITE['domain'].rstrip('/')
 HOST = re.sub(r'^https?://', '', DOMAIN)
-TODAY = datetime.date.today().strftime('%d %B %Y')
+def _ist_today():
+    # Build runners are UTC; exam dates are IST. Between 00:00-05:30 IST a
+    # UTC date is still 'yesterday', which froze countdowns a day behind.
+    return (datetime.datetime.now(datetime.timezone.utc)
+            + datetime.timedelta(hours=5, minutes=30)).date()
+
+
+TODAY = _ist_today().strftime('%d %B %Y')
 GENERATED = []                                           # (path, lastmod) for the sitemap
 
 
 def esc(s):
     return html.escape(str(s), quote=True)
+
+
+def _clip(s, n):
+    s = str(s)
+    return s if len(s) <= n else s[:n - 1].rsplit(' ', 1)[0] + '\u2026'
 
 
 # --------------------------------------------------------------- content
@@ -347,15 +359,15 @@ def mark_nav(path, text):
 # build.py does not generate). js/push.js drives it; the subscription lives
 # server-side via the API Worker. Text under the bell as asked.
 BELL_HTML = ('<div class="cf-bell-wrap" id="cfBellWrap">'
-             '<button type="button" class="cf-bell" id="cfBellBtn" aria-label="Exam alerts on karo">🔔'
+             '<button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔'
              '<span class="cf-bell-dot" id="cfBellDot" hidden></span></button>'
-             '<span class="cf-bell-txt">Exam alerts ke liye ghanti dabao — free hai</span>'
+             '<span class="cf-bell-txt">Tap the bell for free exam alerts</span>'
              '<div class="cf-bell-panel" id="cfBellPanel" hidden>'
-             '<p class="cf-bell-msg" id="cfBellMsg">Kaun se alerts chahiye?</p>'
-             '<label><input type="checkbox" data-topic="new" checked> Naye exams</label>'
+             '<p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p>'
+             '<label><input type="checkbox" data-topic="new" checked> New exams</label>'
              '<label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label>'
              '<label><input type="checkbox" data-topic="results" checked> Results</label>'
-             '<button type="button" class="cf-bell-off" id="cfBellOff">Alerts band karo</button>'
+             '<button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button>'
              '</div></div><script src="/js/push.js?v=%s" defer></script>') % VER
 
 
@@ -413,7 +425,7 @@ def jobposting_ld(e, lang):
     correction_end; once both have passed there is no JobPosting at
     all (returns None) — an expired validThrough is worse than none."""
     c, d = e[lang], e['dates']
-    today = datetime.date.today().isoformat()
+    today = _ist_today().isoformat()
     if today <= d['apply_end']:
         valid_through = d['apply_end']
     elif d.get('correction_end') and today <= d['correction_end']:
@@ -514,7 +526,7 @@ ADMIT_ITEMS = (
 # after SPOTLIGHT_UNTIL simply stops pinning, no data edit needed.
 SPOTLIGHT_SLUG = 'ugc-net-december-2026'
 SPOTLIGHT_UNTIL = datetime.date(2026, 12, 14)
-SPOTLIGHT_ACTIVE = datetime.date.today() <= SPOTLIGHT_UNTIL
+SPOTLIGHT_ACTIVE = _ist_today() <= SPOTLIGHT_UNTIL
 
 OPEN_EXAMS = [e for e in EXAMS if exam_stage(e) == 'open']
 RESULT_EXAMS = sorted((e for e in EXAMS if exam_stage(e) != 'open'),
@@ -624,13 +636,13 @@ if STORY_MAP:
         # The date slide's wording changes daily inside the last 2 days
         # (e.g. "2 DIN" -> "KAL" -> "AAJ"), so urgent stories re-render on
         # every build; the rest re-render only when a source file is newer.
-        _urgent = (_end - datetime.date.today()).days <= 2
+        _urgent = (_end - _ist_today()).days <= 2
         _fresh = _slides_ok and os.path.getmtime(os.path.join(_outdir, 'p1.jpg')) > _src_mtime
         if _urgent or not _fresh:
             if _storygen is not None:
                 _storygen.make_slides(
                     {'posts': _e['posts'], 'apply_end': _end,
-                     'today': datetime.date.today()},
+                     'today': _ist_today()},
                     _s, _outdir)
             elif not _slides_ok:
                 print('WARNING: story %s has no committed slides and Pillow is unavailable — story skipped' % _slug)
@@ -659,7 +671,7 @@ def dstr(iso, lang='en'):
 
 def exam_status(e):
     """(css class, EN label, HI label) from the exam's dates, at build time."""
-    today = datetime.date.today()
+    today = _ist_today()
     d = e['dates']
     start = datetime.date.fromisoformat(d['apply_start'])
     end = datetime.date.fromisoformat(d['apply_end'])
@@ -677,7 +689,7 @@ def exam_status(e):
 def days_left_text(iso, lang='en'):
     """'6 days left' / '1 day left' / 'Last day today' / 'Closed' (+ Hindi)."""
     hi = lang == 'hi'
-    dl = (datetime.date.fromisoformat(iso) - datetime.date.today()).days
+    dl = (datetime.date.fromisoformat(iso) - _ist_today()).days
     if dl > 1:
         return '%d \u0926\u093f\u0928 \u092c\u093e\u0915\u0940' % dl if hi else '%d days left' % dl
     if dl == 1:
@@ -692,7 +704,7 @@ def next_deadline(e=None):
     kind is 'apply_end', 'correction_start' or 'correction_end'; target is
     the ISO datetime the countdown runs to (IST). With no exam given, every
     exam in EXAMS is searched."""
-    today = datetime.date.today()
+    today = _ist_today()
     best = None
     for x in ([e] if e else EXAMS):
         d = x['dates']
@@ -747,7 +759,7 @@ def cd_chip(e, lang):
     Static text is the existing days-left / date wording (no-JS fallback).
     Empty string when nothing is upcoming."""
     events = deadline_events(e)
-    today = datetime.date.today()
+    today = _ist_today()
     upcoming = [ev for ev in events if ev[1] >= today]
     if not upcoming:
         return ''
@@ -829,7 +841,7 @@ def chip_html(ext):
 # Static, crawlable versions of the two link lists the app would otherwise build
 # in JavaScript. The app leaves them alone when they are already filled.
 _pop = []
-for _p in load_json('popular'):
+for _p in load_json('popular')[:16]:
     _pop.append('<a href="/%s-to-%s/">%s<span style="color:var(--muted)">&rarr;</span>%s<span class="lbl">%s</span></a>'
                 % (_p['from'], _p['to'], chip_html(_p['from']), chip_html(_p['to']), esc(_p['label'])))
 index = replace_block(index, 'popular:tiles', ''.join(_pop))
@@ -884,7 +896,7 @@ def _guide_exams(g):
     return [e for e in EXAMS if e['slug'] == base or e['slug'].startswith(base + '-')]
 
 
-_TODAY_ISO = datetime.date.today().isoformat()
+_TODAY_ISO = _ist_today().isoformat()
 _home_guides = []
 for _g in _EN_GUIDES:
     _ges = _guide_exams(_g)
@@ -966,7 +978,8 @@ if '<!-- home:latest -->' not in index:
         '      <div class="lx-list" id="home-latest"><!-- home:latest -->\n<!-- /home:latest --></div>\n'
         '    </section>', 1)
 _latest = [e for e in reversed(EXAMS)
-           if exam_stage(e) == 'open' and e['dates']['apply_end'] >= _TODAY_ISO][:10]
+           if exam_stage(e) == 'open' and e['dates']['apply_end'] >= _TODAY_ISO
+           and (not e.get('posts') or e['posts'] >= 100)][:10]  # prime slots: major exams only
 _latest.sort(key=lambda e: e['dates']['apply_end'])
 _lx = []
 for _e in _latest:
@@ -1053,7 +1066,7 @@ _cats = ('<div class="home-h"><h2>Tool categories</h2><a class="btn sm" href="/t
          '<a class="tool-cat" href="/compress-image/"><h3>🖼️ Photo &amp; Signature</h3><p>Photo/signature exact KB me resize, crop, passport photo — form ke size par set.</p></a>'
          '<a class="tool-cat" href="/compress-pdf/"><h3>📄 PDF Tools</h3><p>Compress, merge, split, sign, PDF to Word — sab browser me, upload nahi.</p></a>'
          '<a class="tool-cat" href="/formats/"><h3>🔁 File Converter</h3><p>Image, document, audio, video, font aur 3D — %d conversion pages.</p></a>'
-         '<a class="tool-cat" href="/mock-tests/"><h3>🎯 Mock Tests</h3><p>%d free tests — PYQ aur official-pattern model papers, timer ke saath.</p></a>'
+         '<a class="tool-cat" href="/mock-tests/"><h3>🎯 Mock Tests</h3><p>%d free tests — PYQ and official-pattern model papers, with a timer.</p></a>'
          '<a class="tool-cat" href="/exam-forms/"><h3>📝 Exam Form Centre</h3><p>%d khule sarkari form — last date, fee, photo size, official apply link.</p></a>'
          '<a class="tool-cat" href="/blog/"><h3>📚 Blog</h3><p>How-to guides Hindi + English — har article seedha tool par le jata hai.</p></a>'
          '</div>' % (STATS_PAIRS, len(MOCKTESTS), len(OPEN_EXAMS)))
@@ -1102,7 +1115,7 @@ if '<!-- home:mock -->' not in index:
     index = index.replace('    <section class="home rv" id="about">',
         '    <section class="home rv">\n'
         '      <div class="home-h"><h2>Mock Tests</h2><a class="btn sm" href="/mock-tests/">All mock tests</a></div>\n'
-        '      <p class="lead">Free online mock tests \u2014 asal previous-year papers aur official pattern par bane model (sample) papers, timer, auto-submit, instant result aur topic-wise feedback ke saath. Koi sign-up nahi.</p>\n'
+        '      <p class="lead">Free online mock tests \u2014 real previous-year papers and official-pattern model (sample) papers, with a timer, auto-submit, instant results and topic-wise feedback. No sign-up.</p>\n'
         '      <div class="guides" id="home-mock"><!-- home:mock -->\n<!-- /home:mock --></div>\n'
         '    </section>\n\n'
         '    <section class="home rv" id="about">', 1)
@@ -1165,7 +1178,10 @@ index = index.replace('>Facebook</a></span>',
 # re-runs idempotent (index.html on disk already contains it after the
 # first build). The embed page strips it again below; AMP stories never
 # use this template.
-if 'cfBellWrap' not in index:
+if 'cfBellWrap' in index:  # refresh bell text/version every build (23 Dec EN)
+    index = re.sub(r'<div class="cf-bell-wrap".*?</body>',
+                   lambda m: BELL_HTML + '</body>', index, count=1, flags=re.S)
+else:
     index = index.replace('</body>', BELL_HTML + '</body>', 1)
 # The on-disk template already carries the bell, so the guard above never
 # re-injects it — normalize the push.js tag to the current asset version on
@@ -1785,7 +1801,7 @@ for gd in CONTENT['GUIDES']:
                        'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in gd['faq']]})
     for _extra_ld in gd.get('extra_jsonld', []):
         jsonld.append(_extra_ld)
-    page = replace_block(BASE, 'page:meta', page_meta(gd.get('seo_title', gd['title']) + ' · Convert Files', gd['teaser'], path, kind='article',
+    page = replace_block(BASE, 'page:meta', page_meta(_clip(gd.get('seo_title', gd['title']), 45) + ' · Convert Files', _clip(gd['teaser'], 155), path, kind='article',
                                                        extra_meta='<meta name="cf-guide" content="%s">' % gd['slug'] + hreflang_links(gd), jsonld=jsonld))
     if hindi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
@@ -1862,7 +1878,7 @@ def blog_index(hindi):
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
     page = replace_block(page, 'page:body', '\n'.join(out))
     page = page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>',
-                        '<h1>%s</h1>' % ('ब्लॉग' if hindi else 'Blog'))
+                        '<p class="lede">%s</p>' % ('ब्लॉग' if hindi else 'Blog'))
     page = page.replace(HERO_P, '<p>%s</p>' % (
         '%d लेख, आसान हिन्दी में।' % len(items) if hindi else
         '%d articles on the formats people ask about most.' % len(items)))
@@ -2148,7 +2164,7 @@ def exam_card(e, lang, mini=False):
         cells.append(('\u0915\u0941\u0932 \u092a\u0926' if hi else 'Total posts', '{:,}'.format(e['posts'])))
     if c.get('qual'):
         cells.append(('\u092f\u094b\u0917\u094d\u092f\u0924\u093e' if hi else 'Qualification', esc(c['qual'])))
-    _dl = (datetime.date.fromisoformat(e['dates']['apply_end']) - datetime.date.today()).days
+    _dl = (datetime.date.fromisoformat(e['dates']['apply_end']) - _ist_today()).days
     last = (dstr(e['dates']['apply_end'], lang) + ' \u00b7 <span class="dl%s">%s</span>'
             % (' hot' if 0 <= _dl <= 3 else '', days_left_text(e['dates']['apply_end'], lang)))
     cells.append(('\u0905\u0902\u0924\u093f\u092e \u0924\u093f\u0925\u093f' if hi else 'Last date', last))
@@ -2652,7 +2668,7 @@ def exams_for_tool(t):
 
 def _stamp_today():
     """'6 Dec 2026' — the build date, for 'Updated:' stamps."""
-    t = datetime.date.today()
+    t = _ist_today()
     return '%d %s %d' % (t.day, t.strftime('%b'), t.year)
 
 
@@ -2789,7 +2805,7 @@ def exam_meta(e, lang):
     hi = lang == 'hi'
     c, d = e[lang], e['dates']
     stage = exam_stage(e)
-    today = datetime.date.today().isoformat()
+    today = _ist_today().isoformat()
     # Admit-card precedence mirrors the old template (speed rule: the
     # admit label leads the title as soon as the card is out).
     label = None
@@ -3340,8 +3356,8 @@ def exam_detail(e, lang):
     body.append('<h2>%s</h2><dl class="faq-list">%s</dl>' % ('आम सवाल' if hi else 'Questions',
                 ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in faqs)))
     body.append('<p class="exam-disc">%s</p>' % (
-        'सभी जानकारी आधिकारिक अधिसूचना से ली गई है। फॉर्म अंत में सिर्फ आधिकारिक portal (%s) पर ही submit होता है — Convert Files एक फ्री मदद platform है, कोई सरकारी website नहीं। यहाँ हर चीज़ फ्री है; कोई sign-up नहीं चाहिए।' % e['portal'] if hi else
-        'All information here is taken from the official notification. The form is finally submitted only on the official portal (%s) — Convert Files is a free help platform, not a government website. Everything here is free; no sign-up is needed.' % e['portal']))
+        'अंतिम अपडेट: %s। सभी जानकारी आधिकारिक अधिसूचना से ली गई है।' % _stamp_today() + ' फॉर्म अंत में सिर्फ आधिकारिक portal (%s) पर ही submit होता है — Convert Files एक फ्री मदद platform है, कोई सरकारी website नहीं। यहाँ हर चीज़ फ्री है; कोई sign-up नहीं चाहिए।' % e['portal'] if hi else
+        'Last updated: %s. All information here is taken from the official notification.' % _stamp_today() + ' The form is finally submitted only on the official portal (%s) — Convert Files is a free help platform, not a government website. Everything here is free; no sign-up is needed.' % e['portal']))
     body.append('<p class="seo-more"><a href="/%s">%s</a> \u00b7 <a href="/%s#exam-results">%s</a> \u00b7 <a href="/%s">%s</a> \u00b7 <a href="/%s">%s</a></p>' % (
         hub_path, 'सभी परीक्षाएँ' if hi else 'All exams', hub_path, 'Exam Results',
         'hi/admit-cards/' if hi else 'admit-cards/', 'Admit Card',
@@ -3734,7 +3750,7 @@ wd.append('<h2>The code</h2><p>Paste this where you want the converter to appear
 wd.append('<h2>What it looks like</h2><div class="widget-demo">%s</div>' % snippet)
 exam_snippet = snippet + '\n<p>Free Exam Photo &amp; Signature Resizer by <a href="https://convertfiles.in/">ConvertFiles.in</a></p>'
 wd.append('<h2>For exam &amp; job blogs: the photo / signature resizer</h2>'
-          '<p>Run a Sarkari result, job-alert or cyber-café blog? Give your readers the exam photo and signature '
+          '<p>Run a job-alert or cyber-café blog? Give your readers the exam photo and signature '
           'resizer they keep leaving your site to find — the same converter, with the exam presets (SSC, bank, railway, '
           'PAN, passport sizes) built in. Paste this where the resizer should appear; the “Powered by” line under it '
           'is part of the deal, please keep it as it is:</p>'
@@ -4074,10 +4090,10 @@ for _lang in ('en', 'hi'):
     _faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
                'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _faq_items]}
     _hpage = replace_block(BASE, 'page:meta', page_meta(
-        'Mock Tests — पिछले Papers और Model Papers के Free Online Test, Timer और Feedback के साथ' if _hi else
-        'Mock Tests — Free Online Mock Tests: Previous-Year Papers & Model Practice Tests',
-        'पिछले सालों के असल sarkari exam papers के free online mock test, और जहाँ board paper public नहीं करता वहाँ official pattern पर बने model papers — timer, auto-submit, instant result और topic-wise feedback। RRB NTPC समेत सारे exams card-wise, आने वाले exam पहले। कोई sign-up नहीं।' if _hi else
-        'Free online mock tests from real previous-year sarkari exam papers, plus model papers built on the official pattern where boards publish no papers — timer, auto-submit, instant result and topic-wise feedback. Every exam as a card, upcoming exams first. No sign-up.',
+        'Mock Tests — Free Online PYQ और Model Papers' if _hi else
+        'Free Mock Tests — PYQ & Model Papers | Convert Files',
+        'पिछले सालों के असल papers और official pattern पर बने model papers के free mock test — timer, instant result, topic-wise feedback। कोई sign-up नहीं।' if _hi else
+        'Free mock tests from real previous-year papers and official-pattern model papers — timer, auto-submit, instant result, topic-wise feedback. No sign-up.',
         _base + 'mock-tests/', jsonld=[_hc_ld, _faq_ld],
         extra_meta='<link rel="alternate" hreflang="en" href="%s/mock-tests/"><link rel="alternate" hreflang="hi" href="%s/hi/mock-tests/"><link rel="alternate" hreflang="x-default" href="%s/mock-tests/">' % (DOMAIN, DOMAIN, DOMAIN)))
     _hpage = replace_block(_hpage, 'page:body', '\n'.join(_hb))
@@ -4247,7 +4263,7 @@ for _m in MOCKTESTS:
                '<li>Result ke baad kamzor topics theek karke yehi test kuch din baad dobara do aur score compare karo. Jawab kahin save nahi hote, isliye test kitni bhi baar de sakte ho.</li></ol>')
     if _exam:
         _stage = exam_stage(_exam)
-        if _stage == 'open' and _exam['dates']['apply_end'] >= datetime.date.today().isoformat():
+        if _stage == 'open' and _exam['dates']['apply_end'] >= _ist_today().isoformat():
             _exam_line = ('Form abhi khula hai — last date <b>%s</b>. Eligibility, fees, photo-signature size aur official apply link exam ke apne page par hai.'
                           % dstr(_exam['dates']['apply_end']))
         elif _stage == 'open':
@@ -4623,7 +4639,7 @@ for _src, _dst in sorted(REDIRECT_STUBS.items()):
         '</body>\n</html>\n' % (DOMAIN, _dst, _dst, _dst, _dst))
 
 # --------------------------------------------------- sitemap, robots, ads, CNAME
-today = datetime.date.today().isoformat()
+today = _ist_today().isoformat()
 
 # lastmod is per page and content-based (seo/lastmod.py): a page keeps its
 # old date until its meaningful content actually changes, so the daily
@@ -4666,7 +4682,36 @@ for p in _pages:
     sitemap.append('  <url><loc>%s</loc><lastmod>%s</lastmod>%s</url>'
                    % (esc(_url_of(p)), _date, _alts))
 sitemap.append('</urlset>')
-write('sitemap.xml', '\n'.join(sitemap) + '\n')
+# Segmented sitemaps (23 Dec 2026 audit): sitemap.xml becomes an index so
+# GSC can report indexing per content type. Segments reuse the exact same
+# <url> lines (same lastmod/hreflang) — no URL added or dropped.
+_seg_lines = {}
+_open_slugs = {e['slug'] for e in EXAMS if exam_stage(e) == 'open'}
+for _line, _p in zip(sitemap[2:-1], _pages):
+    _q = _p[3:] if _p.startswith('hi/') else _p
+    if _q.startswith('mock-tests/'):
+        _seg = 'sitemap-mocktests.xml'
+    elif _q.startswith('blog/'):
+        _seg = 'sitemap-blog.xml'
+    elif _q.startswith('exam-forms/') and _q.count('/') >= 2:
+        _seg = ('sitemap-exams-open.xml' if _q.split('/')[1] in _open_slugs
+                else 'sitemap-exams-archive.xml')
+    elif '-to-' in _q.split('/')[0]:
+        _seg = 'sitemap-conversions.xml'
+    elif '/' in _q and _q.split('/')[0] in {t['slug'] for t in TOOLPAGES.TOOLS}:
+        _seg = 'sitemap-tools.xml'
+    else:
+        _seg = 'sitemap-pages.xml'
+    _seg_lines.setdefault(_seg, []).append(_line)
+for _seg in sorted(_seg_lines):
+    write(_seg, '\n'.join(sitemap[:2] + _seg_lines[_seg] + ['</urlset>']) + '\n')
+_index = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for _seg in sorted(_seg_lines):
+    _index.append('  <sitemap><loc>%s/%s</loc><lastmod>%s</lastmod></sitemap>'
+                  % (DOMAIN, _seg, today))
+_index.append('</sitemapindex>')
+write('sitemap.xml', '\n'.join(_index) + '\n')
 LASTMOD.save_manifest(_new_manifest)
 
 # Stale-file guard: build.py writes in place and never deletes, so a page

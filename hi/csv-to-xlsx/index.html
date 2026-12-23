@@ -29,7 +29,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/css/app.css?v=ad7995d4" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=ad7995d4"></noscript>
+<link rel="preload" href="/css/app.css?v=a53da599" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=a53da599"></noscript>
 <!-- site:head -->
 <meta name="p:domain_verify" content="25a2197cf2b38fa34d24fcda0df57851">
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
@@ -114,15 +114,12 @@
 
   <!-- ================================================= CONVERT -->
   <section class="view" id="view-convert">
-    
     <div class="convert-grid">
     <div class="convert-main">
     <div class="hero">
       <span class="eyebrow"><svg><use href="#i-bolt"/></svg>Convert your files in seconds</span>
       <h1>मुफ़्त CSV से Excel (XLSX) converter</h1>
       <p>Comma-separated values को Excel workbook में मुफ़्त बदलें, अपने browser में, कुछ seconds में — कुछ भी कहीं upload नहीं होता।</p>
-
-      
 
       <div class="drop" id="drop" tabindex="0" role="button">
         <div class="drop-ic"><svg><use href="#i-upload"/></svg></div>
@@ -131,6 +128,8 @@
         <span class="btn browse-btn" aria-hidden="true">Browse files</span>
       </div>
       <input type="file" id="file" multiple hidden>
+
+
 
       <div class="picked" id="picked" hidden></div>
       <div class="warn" id="warn" hidden></div>
@@ -211,6 +210,7 @@
 </section>
 <!-- /page:body -->
 
+    
     <!-- ---- editorial sections ---- -->
     
   </section>
@@ -254,7 +254,7 @@
   <section class="view" id="view-guides" hidden>
     <div id="guides-list">
       <div class="page-h">
-        <div><h2 class="view-title">Blog</h2><p>Practical, plain-language answers about file formats and the conversions people ask about most.</p></div>
+        <div><p class="view-title">Blog</p><p>Practical, plain-language answers about file formats and the conversions people ask about most.</p></div>
       </div>
       <div class="guides" id="guides-grid"></div>
     </div>
@@ -290,14 +290,14 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=ad7995d4"></script>
-<script defer src="/js/encoders.js?v=ad7995d4"></script>
-<script defer src="/js/docmodel.js?v=ad7995d4"></script>
-<script defer src="/js/convert.js?v=ad7995d4"></script>
-<script defer src="/js/db.js?v=ad7995d4"></script>
-<script defer src="/js/lang.js?v=ad7995d4"></script>
-<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=ad7995d4"><\/script>')</script>
-<script defer src="/js/app.js?v=ad7995d4"></script>
-<script defer src="/js/theme.js?v=ad7995d4"></script>
-<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Exam alerts on karo">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Exam alerts ke liye ghanti dabao — free hai</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Kaun se alerts chahiye?</p><label><input type="checkbox" data-topic="new" checked> Naye exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Alerts band karo</button></div></div><script src="/js/push.js?v=ad7995d4" defer></script></body>
+<script defer src="/js/formats.js?v=a53da599"></script>
+<script defer src="/js/encoders.js?v=a53da599"></script>
+<script defer src="/js/docmodel.js?v=a53da599"></script>
+<script defer src="/js/convert.js?v=a53da599"></script>
+<script defer src="/js/db.js?v=a53da599"></script>
+<script defer src="/js/lang.js?v=a53da599"></script>
+<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=a53da599"><\/script>')</script>
+<script defer src="/js/app.js?v=a53da599"></script>
+<script defer src="/js/theme.js?v=a53da599"></script>
+<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=a53da599" defer></script></body>
 </html>

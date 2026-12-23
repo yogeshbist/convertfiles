@@ -26,7 +26,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/css/app.css?v=ad7995d4" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=ad7995d4"></noscript>
+<link rel="preload" href="/css/app.css?v=a53da599" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=a53da599"></noscript>
 <!-- site:head -->
 <meta name="p:domain_verify" content="25a2197cf2b38fa34d24fcda0df57851">
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
@@ -111,15 +111,12 @@
 
   <!-- ================================================= CONVERT -->
   <section class="view" id="view-convert">
-    
     <div class="convert-grid">
     <div class="convert-main">
     <div class="hero">
       <span class="eyebrow"><svg><use href="#i-bolt"/></svg>Convert your files in seconds</span>
       <h1>Put a free file converter on your website</h1>
       <p>One line of HTML. Free. Your visitors’ files stay in their browser.</p>
-
-      
 
       <div class="drop" id="drop" hidden tabindex="0" role="button">
         <div class="drop-ic"><svg><use href="#i-upload"/></svg></div>
@@ -128,6 +125,8 @@
         <span class="btn browse-btn" aria-hidden="true">Browse files</span>
       </div>
       <input type="file" id="file" multiple hidden>
+
+
 
       <div class="picked" id="picked" hidden></div>
       <div class="warn" id="warn" hidden></div>
@@ -188,13 +187,14 @@
 <p class="lead">Put a working file converter on your own website with one line of HTML. It is free, carries no ads of ours, and your visitors’ files never leave their browser — they are not sent to you, and not to us.</p>
 <h2>The code</h2><p>Paste this where you want the converter to appear:</p><pre class="snippet">&lt;iframe src=&quot;https://convertfiles.in/embed/&quot; title=&quot;Convert Files — free file converter&quot; width=&quot;100%&quot; height=&quot;620&quot; style=&quot;border:0;border-radius:12px&quot; loading=&quot;lazy&quot; allow=&quot;clipboard-write&quot;&gt;&lt;/iframe&gt;</pre>
 <h2>What it looks like</h2><div class="widget-demo"><iframe src="https://convertfiles.in/embed/" title="Convert Files — free file converter" width="100%" height="620" style="border:0;border-radius:12px" loading="lazy" allow="clipboard-write"></iframe></div>
-<h2>For exam &amp; job blogs: the photo / signature resizer</h2><p>Run a Sarkari result, job-alert or cyber-café blog? Give your readers the exam photo and signature resizer they keep leaving your site to find — the same converter, with the exam presets (SSC, bank, railway, PAN, passport sizes) built in. Paste this where the resizer should appear; the “Powered by” line under it is part of the deal, please keep it as it is:</p><pre class="snippet">&lt;iframe src=&quot;https://convertfiles.in/embed/&quot; title=&quot;Convert Files — free file converter&quot; width=&quot;100%&quot; height=&quot;620&quot; style=&quot;border:0;border-radius:12px&quot; loading=&quot;lazy&quot; allow=&quot;clipboard-write&quot;&gt;&lt;/iframe&gt;
+<h2>For exam &amp; job blogs: the photo / signature resizer</h2><p>Run a job-alert or cyber-café blog? Give your readers the exam photo and signature resizer they keep leaving your site to find — the same converter, with the exam presets (SSC, bank, railway, PAN, passport sizes) built in. Paste this where the resizer should appear; the “Powered by” line under it is part of the deal, please keep it as it is:</p><pre class="snippet">&lt;iframe src=&quot;https://convertfiles.in/embed/&quot; title=&quot;Convert Files — free file converter&quot; width=&quot;100%&quot; height=&quot;620&quot; style=&quot;border:0;border-radius:12px&quot; loading=&quot;lazy&quot; allow=&quot;clipboard-write&quot;&gt;&lt;/iframe&gt;
 &lt;p&gt;Free Exam Photo &amp;amp; Signature Resizer by &lt;a href=&quot;https://convertfiles.in/&quot;&gt;ConvertFiles.in&lt;/a&gt;&lt;/p&gt;</pre>
 <h2>Live preview of the resizer embed</h2><div class="widget-demo"><iframe src="https://convertfiles.in/embed/" title="Convert Files — free file converter" width="100%" height="620" style="border:0;border-radius:12px" loading="lazy" allow="clipboard-write"></iframe><p>Free Exam Photo &amp; Signature Resizer by <a href="https://convertfiles.in/">ConvertFiles.in</a></p></div>
 <h2>Questions</h2><dl class="faq-list"><dt>Does it cost anything?</dt><dd>No. Use it on any site, commercial or not.</dd><dt>Do my visitors’ files go through your server?</dt><dd>No. The widget is the same browser-side converter as the site: files are read, converted and downloaded on the visitor’s own device.</dd><dt>Can I change the look?</dt><dd>The width and height are yours to set. The colours follow the visitor’s light or dark setting.</dd><dt>What do you get out of it?</dt><dd>A small “Powered by Convert Files” line under the converter, linking here. Please keep it.</dd></dl>
 </section>
 <!-- /page:body -->
 
+    
     <!-- ---- editorial sections ---- -->
     
   </section>
@@ -238,7 +238,7 @@
   <section class="view" id="view-guides" hidden>
     <div id="guides-list">
       <div class="page-h">
-        <div><h2 class="view-title">Blog</h2><p>Practical, plain-language answers about file formats and the conversions people ask about most.</p></div>
+        <div><p class="view-title">Blog</p><p>Practical, plain-language answers about file formats and the conversions people ask about most.</p></div>
       </div>
       <div class="guides" id="guides-grid"></div>
     </div>
@@ -274,14 +274,14 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=ad7995d4"></script>
-<script defer src="/js/encoders.js?v=ad7995d4"></script>
-<script defer src="/js/docmodel.js?v=ad7995d4"></script>
-<script defer src="/js/convert.js?v=ad7995d4"></script>
-<script defer src="/js/db.js?v=ad7995d4"></script>
-<script defer src="/js/lang.js?v=ad7995d4"></script>
-<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=ad7995d4"><\/script>')</script>
-<script defer src="/js/app.js?v=ad7995d4"></script>
-<script defer src="/js/theme.js?v=ad7995d4"></script>
-<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Exam alerts on karo">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Exam alerts ke liye ghanti dabao — free hai</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Kaun se alerts chahiye?</p><label><input type="checkbox" data-topic="new" checked> Naye exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Alerts band karo</button></div></div><script src="/js/push.js?v=ad7995d4" defer></script></body>
+<script defer src="/js/formats.js?v=a53da599"></script>
+<script defer src="/js/encoders.js?v=a53da599"></script>
+<script defer src="/js/docmodel.js?v=a53da599"></script>
+<script defer src="/js/convert.js?v=a53da599"></script>
+<script defer src="/js/db.js?v=a53da599"></script>
+<script defer src="/js/lang.js?v=a53da599"></script>
+<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=a53da599"><\/script>')</script>
+<script defer src="/js/app.js?v=a53da599"></script>
+<script defer src="/js/theme.js?v=a53da599"></script>
+<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=a53da599" defer></script></body>
 </html>

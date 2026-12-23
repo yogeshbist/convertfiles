@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Daily rebuild 00:35 IST (19:05 UTC) so countdowns/last-date badges
+    # roll over even on days with no push (23 Dec 2026 P0: homepage had
+    # been serving stale build-time dates between pushes).
+    - cron: '5 19 * * *'
 
 permissions:
   contents: read

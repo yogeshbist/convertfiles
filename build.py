@@ -190,13 +190,14 @@ def site_head():
     # ad slots queue on window.adsbygoogle the same way (js/app.js pushes
     # into the array) and fill when the library lands.
     if ga:
+        # GA4 standard async (23 Dec 2026): short mobile visits were going
+        # untracked while gtag.js waited for interaction/3-8s. AdSense stays
+        # lazy below for CWV.
+        lines.append('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>' % ga)
         lines.append("<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','%s',{anonymize_ip:true});</script>" % ga)
-    if ads or ga:
+    if ads:
         inject = []
-        if ads:
-            inject.append("s('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s',1);" % ads)
-        if ga:
-            inject.append("s('https://www.googletagmanager.com/gtag/js?id=%s');" % ga)
+        inject.append("s('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s',1);" % ads)
         lines.append('<script>(function(){var d=false;'
                      'function s(u,x){var e=document.createElement("script");e.async=true;e.src=u;if(x)e.crossOrigin="anonymous";document.head.appendChild(e)}'
                      'function go(){if(d)return;d=true;' + ''.join(inject) + '}'
@@ -811,7 +812,7 @@ home_jsonld = [{
 }, {
     '@context': 'https://schema.org', '@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/',
     'logo': DOMAIN + '/assets/icon-512.png',
-    'sameAs': ['https://www.pinterest.com/convertfilesin/', 'https://www.quora.com/profile/Yogesh-Bisht-38']
+    'sameAs': ['https://www.pinterest.com/convertfilesin/', 'https://www.facebook.com/profile.php?id=61596553749762', 'https://t.me/convertfilesin']
 }, {
     '@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Convert Files', 'url': DOMAIN + '/',
     'publisher': {'@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/'}

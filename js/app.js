@@ -1087,9 +1087,7 @@
       sp.appendChild(nm);
       if (SP.tagline) sp.appendChild(el('span', 'st', SP.tagline));
     } else {
-      sp.appendChild(el('span', 'sk', 'Sponsor slot'));
-      sp.appendChild(el('span', 'st', 'One sponsor, one line, seen by every visitor. No tracking, no pop-ups \u2014 just a name and a link here.'));
-      if (SP.contact) { var c = el('a', 'tip-link', 'Get in touch'); c.href = 'mailto:' + SP.contact; sp.appendChild(c); }
+      sp.hidden = true; /* unsold: hide until a sponsor is set in content/sponsor.json */
     }
   }
   function goSupport() {

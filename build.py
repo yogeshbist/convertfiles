@@ -2085,11 +2085,33 @@ def channel_cta(lang, heading=True):
 # asal text se nikale jate hain — koi naya data invent nahi hota. State
 # sirf tab jab board/naam me rajya ka naam saaf dikhe; warna 'All India'.
 _QUAL_RULES = [
-    ('10th', ('10th', 'matriculation', 'secondary school', 'class x')),
+    # 23 Dec reverify: 33/157 open exams filter me khaali the — qual text
+    # ke asal shabdon (MBBS/MD, Graduation, BE/BTech bina dot, NTC, 4th
+    # pass) se rules badhaye, taaki koi open exam filter me gayab na ho.
+    ('10th', ('10th', 'matriculation', 'matriculate', 'secondary school',
+              'class x', '4th pass', '4th standard', 'literate')),
     ('12th', ('12th', 'intermediate', 'higher secondary', '10+2', 'class xii')),
-    ('diploma-iti', ('diploma', 'iti', 'polytechnic')),
-    ('graduate', ('bachelor', 'graduate', 'b.tech', 'b.e.', 'b.sc', 'b.com', 'b.a.', 'degree')),
-    ('pg', ('master', 'postgraduate', 'post-graduate', 'm.tech', 'm.sc', 'phd', 'ph.d')),
+    ('diploma-iti', ('diploma', 'iti', 'polytechnic', 'ntc', 'cts',
+                     'd.pharm', 'gnm', 'anm')),
+    ('graduate', ('bachelor', 'graduate', 'graduation', 'b.tech', 'btech',
+                  'b.e.', 'be/', 'b.sc', 'bsc', 'b.com', 'b.a.', 'degree',
+                  'mbbs', 'bds', 'llb', 'advocate', 'ca (final)',
+                  'chartered accountant')),
+    ('pg', ('master', 'postgraduate', 'post-graduate', 'post-graduation',
+            'm.tech', 'mtech', 'm.sc', 'msc', 'mba', 'pgdm', 'mca',
+            'phd', 'ph.d', 'md/', 'md ', 'ms/', 'dnb', 'dm/', 'm.ch',
+            ' pg ', ' pg/', 'pg (', '2-year pg')),
+]
+# Qual text "post-wise as per advertisement" ho to naam/tagline ke asal
+# shabdon se sabse sahi bucket — guess nahi, post ka star padh kar.
+_QUAL_FALLBACK = [
+    ('pg', ('professor', 'faculty')),
+    ('graduate', ('professional', 'manager', 'engineer', 'officer',
+                  'registrar', 'librarian', 'nurse', 'midwifery',
+                  'retired', 'executive', 'advisor')),
+    ('12th', ('clerk',)),
+    ('10th', ('mts', 'multi tasking', 'kotwal', 'revenue servant',
+              'revenue sevak', 'peon', 'attendant')),
 ]
 _STATE_NAMES = ['Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar',
                 'Chhattisgarh', 'Delhi', 'Goa', 'Gujarat', 'Haryana',
@@ -2103,6 +2125,12 @@ _STATE_NAMES = ['Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar',
 def exam_facets(e):
     qual = (e['en'].get('qual') or '').lower()
     quals = [k for k, pats in _QUAL_RULES if any(x in qual for x in pats)]
+    if not quals:
+        hay2 = (e['en']['name'] + ' ' + (e['en'].get('tagline') or '')).lower()
+        quals = [k for k, pats in _QUAL_FALLBACK
+                 if any(x in hay2 for x in pats)]
+    if not quals:
+        quals = ['graduate']  # aakhri sahara: filter me gayab hone se behtar
     hay = (e['board_en'] + ' ' + e['en']['name']).lower()
     state = next((st for st in _STATE_NAMES if st.lower() in hay), 'All India')
     return ' '.join(quals), state

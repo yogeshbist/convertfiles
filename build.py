@@ -8,7 +8,7 @@ Reads site.json and:
   - stamps the AdSense / analytics tags and window.SITE into index.html and admin/ (site:head block)
   - versions the CSS/JS URLs with a content hash
   - writes privacy.html, terms.html, contact.html, 404.html from pages/
-  - writes one static page per popular conversion (/heic-to-jpg/) and per guide (/guides/<slug>/)
+  - writes one static page per popular conversion (/heic-to-jpg/) and per blog article (/blog/<slug>/)
   - writes sitemap.xml, robots.txt, ads.txt and CNAME
 Everything is idempotent: run it again after any edit, then commit.
 
@@ -314,7 +314,7 @@ def lazy_content(page):
 # passes through write() and keeps its JS-driven marking exactly as-is.
 NAV_SECTIONS = (('exam-forms/', 'exams'), ('exam-results/', 'exams'), ('admit-cards/', 'exams'),
                 ('mock-tests/', 'mock'),
-                ('guides/', 'guides'), ('formats/', 'formats'), ('tools/', 'tools'))
+                ('blog/', 'guides'), ('guides/', 'guides'), ('formats/', 'formats'), ('tools/', 'tools'))
 
 def nav_section(path):
     if path == 'index.html':
@@ -901,7 +901,7 @@ if len(_home_guides) < 3:
 _gc = []
 for _g in _home_guides:
     _words = len(re.sub(r'<[^>]+>', '', ' '.join(_g['body'])).split())
-    _gc.append('<a class="gcard rv" href="/guides/%s/"><span class="cat" style="--fam:var(--f-%s)">%s</span>'
+    _gc.append('<a class="gcard rv" href="/blog/%s/"><span class="cat" style="--fam:var(--f-%s)">%s</span>'
                '<h3>%s</h3><p>%s</p><span class="rt">%d min read</span></a>'
                % (_g['slug'], _g['fam'], esc(_g['cat']), esc(_g['title']), esc(_g['teaser']), max(2, round(_words / 200))))
 index = replace_block(index, 'home:guides', ''.join(_gc))
@@ -1059,9 +1059,9 @@ index = re.sub(r'(<a class="btn sm" href="/exam-forms/">)(?:All exams|See all \d
 # 13 Nov 2026 for SEO). The anchor sequence includes the following Hindi
 # link, which the inserted links displace — so re-running the build on its
 # own output cannot insert them twice.
-index = index.replace('<a href="/guides/">Guides</a><a href="/hi/guides/"',
-                      '<a href="/guides/">Guides</a><a href="/exam-results/">Exam Results</a>'
-                      '<a href="/admit-cards/">Admit Card</a><a href="/hi/guides/"', 1)
+index = index.replace('<a href="/blog/">Blog</a><a href="/hi/blog/"',
+                      '<a href="/blog/">Blog</a><a href="/exam-results/">Exam Results</a>'
+                      '<a href="/admit-cards/">Admit Card</a><a href="/hi/blog/"', 1)
 # Facebook Page link in the sitewide footer (added 20 Nov 2026 — Page
 # "ConvertFiles", id 61596553749762, created on Yogesh's order). Telegram
 # channel link added beside it 30 Nov 2026 (channel "ConvertFiles — Exam
@@ -1276,7 +1276,7 @@ for f, t in SEO_PAIRS:
     _hi_link = (' &middot; <a href="/hi/%s/" hreflang="hi" lang="hi">हिंदी में देखें</a>'
                 % _pair_slug) if _pair_slug in PAIR_CONTENT_HI else ''
     body.append('<p class="seo-more"><a href="/formats/">See all %s conversions</a> &middot; '
-                '<a href="/guides/">Read the guides</a>%s</p>' % (len(SEO_PAIRS), _hi_link))
+                '<a href="/blog/">Read the blog</a>%s</p>' % (len(SEO_PAIRS), _hi_link))
     body.append('</section>')
 
     howto_ld = {'@context': 'https://schema.org', '@type': 'HowTo',
@@ -1350,7 +1350,7 @@ for f, t in SEO_PAIRS:
                     'hi/' if '%s-to-%s' % (a, b) in PAIR_CONTENT_HI else '',
                     a, b, a.upper(), b.upper()) for a, b in rel) + '</div>')
         body_hi.append('<p class="seo-more"><a href="/formats/">सभी %s conversions देखें</a> &middot; '
-                       '<a href="/hi/guides/">हिन्दी में गाइड पढ़ें</a> &middot; '
+                       '<a href="/hi/blog/">हिन्दी में ब्लॉग पढ़ें</a> &middot; '
                        '<a href="/%s/" hreflang="en" lang="en">Read in English</a></p>'
                        % (len(SEO_PAIRS), slug))
         body_hi.append('</section>')
@@ -1460,6 +1460,124 @@ def render_body(lines):
     return '\n'.join(out)
 
 
+# ------------------------------------------------------------- blog pages
+# Blog (23 Dec 2026, Yogesh approved the animated demo): the guides section
+# is now the ConvertFiles Blog — /blog/ + /hi/blog/ indexes and
+# /blog/<slug>/ articles, same editorial data (content/guides.json).
+# Design is ours (Liquid Glass aurora, no gold): featured card, category
+# chips, search, staggered card grid; articles get TOC, key takeaways,
+# tool CTA, FAQ, share and related cards. Old /guides/ URLs redirect via
+# REDIRECT_STUBS additions near the end of this file.
+BLOG_CSS = """<style>
+.blog-wrap{position:relative;max-width:1040px;margin:0 auto;padding:8px 4px 10px;overflow:visible}
+.blog-aurora{position:absolute;inset:-40px -20px auto;height:420px;pointer-events:none;z-index:0;overflow:hidden;border-radius:32px}
+.blog-aurora i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:blogDrift 14s ease-in-out infinite alternate}
+.blog-aurora i:nth-child(1){width:340px;height:340px;left:-60px;top:-120px;background:#2dd4bf}
+.blog-aurora i:nth-child(2){width:300px;height:300px;right:-40px;top:-100px;background:#8b5cf6;animation-delay:-5s}
+.blog-aurora i:nth-child(3){width:240px;height:240px;left:42%;top:40px;background:#fb7185;opacity:.4;animation-delay:-9s}
+@keyframes blogDrift{from{transform:translate(0,0) scale(1)}to{transform:translate(46px,30px) scale(1.14)}}
+.blog-hero{position:relative;z-index:1;text-align:center;padding:34px 12px 8px}
+.blog-hero h1{font-family:var(--display);font-size:clamp(34px,6vw,54px);letter-spacing:-.03em;margin:6px 0;background:linear-gradient(92deg,#0d9488,#7c3aed 55%,#e11d48);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:blogGrad 7s ease infinite}
+@keyframes blogGrad{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.blog-hero p{color:var(--ink-2);max-width:62ch;margin:0 auto;font-size:15.5px;line-height:1.65}
+.blog-kicker{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.blog-tools{position:relative;z-index:1;display:flex;flex-direction:column;gap:14px;align-items:center;margin:22px 0 8px}
+.blog-search{width:min(520px,100%);display:flex;align-items:center;gap:10px;background:color-mix(in srgb,var(--surface) 78%,transparent);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:11px 18px;box-shadow:var(--shadow);transition:width .35s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.blog-search:focus-within{width:min(640px,100%);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 30%,transparent),var(--shadow-lg)}
+.blog-search input{flex:1;min-width:0;border:0;background:none;outline:none;font:inherit;color:var(--ink)}
+.blog-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.blog-chip{border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 80%,transparent);backdrop-filter:blur(10px);color:var(--ink-2);border-radius:999px;padding:7px 15px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:transform .2s,background .25s,color .25s}
+.blog-chip:hover{transform:translateY(-2px)}
+.blog-chip.on{background:linear-gradient(92deg,#0d9488,#7c3aed);color:#fff;border-color:transparent}
+.blog-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px;margin-top:20px}
+.blog-card{position:relative;display:flex;flex-direction:column;gap:9px;text-decoration:none;color:inherit;background:color-mix(in srgb,var(--surface) 86%,transparent);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow);overflow:hidden;opacity:.28;transform:translateY(26px);transition:opacity .6s,transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.blog-card.in{opacity:1;transform:none}
+.blog-card:hover{transform:translateY(-6px);box-shadow:0 22px 44px -18px color-mix(in srgb,var(--fam,var(--accent)) 65%,transparent)}
+.blog-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 48%,transparent 62%);transform:translateX(-120%);transition:transform .8s;pointer-events:none}
+.blog-card:hover::after{transform:translateX(120%)}
+.blog-card .cat{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:color-mix(in srgb,var(--fam,var(--accent)) 75%,var(--ink))}
+.blog-card h2,.blog-card h3{font-family:var(--display);font-size:18px;line-height:1.32;margin:0;letter-spacing:-.01em;color:var(--ink)}
+.blog-card p{margin:0;color:var(--ink-2);font-size:14px;line-height:1.6;flex:1}
+.blog-card .rt{font-size:12.5px;color:var(--muted);font-weight:600}
+.blog-card .go{font-weight:800;font-size:13.5px;color:var(--accent)}
+.blog-feat{grid-column:1/-1;padding:30px;background:linear-gradient(120deg,color-mix(in srgb,#2dd4bf 20%,var(--surface)),color-mix(in srgb,#8b5cf6 18%,var(--surface)) 60%,color-mix(in srgb,#fb7185 16%,var(--surface)))}
+.blog-feat h2{font-size:clamp(22px,3.4vw,32px)}
+.blog-feat p{font-size:15.5px;max-width:72ch}
+.blog-badge{align-self:flex-start;background:linear-gradient(92deg,#0d9488,#7c3aed);color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.blog-empty{display:none;text-align:center;color:var(--muted);padding:34px 10px;font-weight:600}
+.blog-progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(92deg,#14b8a6,#8b5cf6,#f43f5e);z-index:80;transition:width .12s linear}
+.blog-article{position:relative;z-index:1;animation:blogIn .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes blogIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.blog-take{background:linear-gradient(120deg,color-mix(in srgb,#2dd4bf 16%,var(--surface)),color-mix(in srgb,#8b5cf6 14%,var(--surface)));border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:20px 0}
+.blog-take b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.blog-take p{margin:0;color:var(--ink-2);line-height:1.65}
+.blog-toc{background:color-mix(in srgb,var(--surface) 86%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin:20px 0}
+.blog-toc b{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.blog-toc ol{margin:10px 0 0;padding-left:20px;display:grid;gap:6px}
+.blog-toc a{color:var(--ink-2);text-decoration:none;font-weight:600;font-size:14.5px}
+.blog-toc a:hover,.blog-toc a.on{color:var(--accent)}
+.blog-share{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 6px}
+.blog-share a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:13.5px;border-radius:999px;padding:10px 18px;color:#fff;transition:transform .2s}
+.blog-share a:hover{transform:translateY(-2px) scale(1.03)}
+.blog-share .wa{background:#128c4a}.blog-share .tg{background:#1d7fb8}
+.blog-article .try{animation:blogPulse 3.2s ease-in-out infinite}
+@keyframes blogPulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 0%,transparent)}50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 16%,transparent)}}
+.blog-article .body table{display:block;overflow-x:auto;max-width:100%}
+.blog-rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:14px;margin-top:14px}
+@media (prefers-reduced-motion:reduce){.blog-aurora i,.blog-hero h1,.blog-article,.blog-article .try{animation:none}.blog-card{opacity:1;transform:none;transition:none}.blog-card::after{display:none}.blog-search,.blog-chip,.blog-share a{transition:none}}
+</style>"""
+BLOG_JS = """<script>
+(function(){
+ var cards=[].slice.call(document.querySelectorAll('.blog-card'));
+ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('in')},(i%6)*70);io.unobserve(e.target)}})},{threshold:.08});
+  cards.forEach(function(c){io.observe(c)});
+ }else{cards.forEach(function(c){c.classList.add('in')})}
+ var chips=[].slice.call(document.querySelectorAll('.blog-chip'));
+ var search=document.getElementById('blog-search');
+ var empty=document.getElementById('blog-empty');
+ var cat='all';
+ function apply(){
+  var q=search?search.value.trim().toLowerCase():'';
+  var shown=0;
+  cards.forEach(function(c){
+   var ok=(cat==='all'||c.getAttribute('data-cat')===cat)&&(!q||c.getAttribute('data-search').indexOf(q)>-1);
+   c.style.display=ok?'':'none';if(ok){shown++;c.classList.add('in')}
+  });
+  if(empty)empty.style.display=shown?'none':'block';
+ }
+ chips.forEach(function(ch){ch.addEventListener('click',function(){
+  chips.forEach(function(x){x.classList.remove('on')});ch.classList.add('on');
+  cat=ch.getAttribute('data-cat');apply();
+ })});
+ if(search)search.addEventListener('input',apply);
+ var bar=document.getElementById('blog-progress');
+ if(bar){addEventListener('scroll',function(){
+  var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;
+  bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+ },{passive:true})}
+ var toc=[].slice.call(document.querySelectorAll('.blog-toc a'));
+ if(toc.length&&'IntersectionObserver' in window){
+  var map={};toc.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(e){
+   if(e.isIntersecting){toc.forEach(function(a){a.classList.remove('on')});
+    var a=map[e.target.id];if(a)a.classList.add('on')}
+  })},{rootMargin:'-20% 0px -70% 0px'});
+  toc.forEach(function(a){var t=document.getElementById(a.getAttribute('href').slice(1));if(t)io2.observe(t)});
+ }
+})();
+</script>"""
+
+
+def blog_inject(page):
+    """Blog-only CSS in <head>, blog JS before </body> (idempotent)."""
+    if 'blog-aurora' not in page:
+        page = page.replace('</head>', BLOG_CSS + '\n</head>', 1)
+    if 'blog-progress' not in page.split('</body>')[0].split('blog-wrap')[-1]:
+        page = page.replace('</body>', BLOG_JS + '\n</body>', 1)
+    return page
+
+
 GUIDE_BY_SLUG = {g['slug']: g for g in CONTENT['GUIDES']}
 
 # Language pairs are two-way even when only one side records the "alt" slug:
@@ -1475,7 +1593,7 @@ for _pg in CONTENT['GUIDES']:
 
 
 def guide_path(g):
-    return ('hi/guides/%s/' if g.get('lang') == 'hi' else 'guides/%s/') % g['slug']
+    return ('hi/blog/%s/' if g.get('lang') == 'hi' else 'blog/%s/') % g['slug']
 
 
 def hreflang_links(g):
@@ -1489,13 +1607,33 @@ def hreflang_links(g):
             '<link rel="alternate" hreflang="x-default" href="%s/%s">' % (DOMAIN, guide_path(en)))
 
 
+def _blog_read_min(gd, hindi):
+    words = len(re.sub(r'<[^>]+>', '', ' '.join(gd['body'])).split())
+    return max(2, round(words / (180 if hindi else 200)))
+
+
 for gd in CONTENT['GUIDES']:
     path = guide_path(gd)
     hindi = gd.get('lang') == 'hi'
-    words = len(re.sub(r'<[^>]+>', '', ' '.join(gd['body'])).split())
-    article = ['<div class="cat">%s</div>' % esc(gd['cat']), '<h1>%s</h1>' % esc(gd['title']),
-               '<div class="meta">%s</div>' % (('%d मिनट में पढ़ें · Convert Files' % max(2, round(words / 180))) if hindi else ('%d min read · Convert Files guides' % max(2, round(words / 200)))),
-               '<div class="body">' + render_body(gd['body']) + '</div>']
+    # TOC from the body's own h: headings; ids are stamped onto the
+    # rendered <h2>s in the same order.
+    _heads = [re.sub(r'<[^>]+>', '', ln[2:]).strip()
+              for ln in gd['body'] if ln.startswith('h:')]
+    _body_html = render_body(gd['body'])
+    for _hi_i, _h in enumerate(_heads):
+        _body_html = _body_html.replace(
+            '<h2>%s</h2>' % _h, '<h2 id="sec-%d">%s</h2>' % (_hi_i + 1, _h), 1)
+    article = ['<div class="blog-progress" id="blog-progress"></div>',
+               '<div class="cat">%s</div>' % esc(gd['cat']), '<h1>%s</h1>' % esc(gd['title']),
+               '<div class="meta">%s</div>' % (('%d मिनट में पढ़ें · ConvertFiles Blog · Updated Dec 2026' % _blog_read_min(gd, hindi)) if hindi else ('%d min read · ConvertFiles Blog · Updated Dec 2026' % _blog_read_min(gd, hindi))),
+               '<div class="blog-take"><b>%s</b><p>%s</p></div>' % (
+                   'मुख्य बातें' if hindi else 'Key takeaways', esc(gd['teaser']))]
+    if _heads:
+        article.append('<nav class="blog-toc"><b>%s</b><ol>%s</ol></nav>' % (
+            'इस लेख में' if hindi else 'In this article',
+            ''.join('<li><a href="#sec-%d">%s</a></li>' % (i + 1, esc(h))
+                    for i, h in enumerate(_heads))))
+    article.append('<div class="body">' + _body_html + '</div>')
     if gd.get('faq'):
         article.append('<h2>%s</h2><dl class="faq-list">%s</dl>' % (
             'आम सवाल' if hindi else 'Questions',
@@ -1515,10 +1653,18 @@ for gd in CONTENT['GUIDES']:
         else:
             article.append('<div class="try"><span class="t">Every date, the fees, the form kit and the official apply link for this exam — see the Exam Form Centre: %s (%s)</span><a class="btn primary" href="/%s">Exam Form Centre</a></div>'
                            % (esc(_xname), esc(_xe['advt']), exam_path(_xe, 'en')))
-    # Related guides + language twin as real links (crawling audit
+    _share_url = DOMAIN + '/' + path
+    _share_txt = _urlquote(gd['title'] + ' — ' + _share_url)
+    article.append('<div class="blog-share">'
+                   '<a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=%s">%s</a>'
+                   '<a class="tg" target="_blank" rel="noopener" href="https://t.me/share/url?url=%s&text=%s">%s</a></div>' % (
+                       _share_txt, 'WhatsApp पर शेयर करें' if hindi else 'Share on WhatsApp',
+                       _urlquote(_share_url), _urlquote(gd['title']),
+                       'Telegram पर शेयर करें' if hindi else 'Share on Telegram'))
+    # Related articles + language twin as real links (crawling audit
     # 21 Dec 2026: 12 guides were linked from their hub alone). Same
     # category first, then ring neighbours in the same-language list, so
-    # every guide is guaranteed peer inbound links as the list grows.
+    # every article is guaranteed peer inbound links as the list grows.
     _same_lang = [g for g in CONTENT['GUIDES']
                   if (g.get('lang') == 'hi') == hindi]
     _gi = next(i for i, g in enumerate(_same_lang) if g['slug'] == gd['slug'])
@@ -1529,9 +1675,11 @@ for gd in CONTENT['GUIDES']:
             _seen_g.add(_cand['slug'])
             _rel_guides.append(_cand)
     if _rel_guides:
-        article.append('<h2>%s</h2><div class="rel">%s</div>' % (
-            'और गाइड पढ़ें' if hindi else 'More guides',
-            ''.join('<a href="/%s">%s</a>' % (guide_path(g), esc(g['title']))
+        article.append('<h2>%s</h2><div class="blog-rel">%s</div>' % (
+            'और लेख पढ़ें' if hindi else 'More from the blog',
+            ''.join('<a class="blog-card in" style="--fam:var(--f-%s)" href="/%s"><span class="cat">%s</span><h3>%s</h3><p>%s</p><span class="go">%s →</span></a>'
+                    % (g['fam'], guide_path(g), esc(g['cat']), esc(g['title']),
+                       esc(g['teaser']), 'पढ़ें' if hindi else 'Read more')
                     for g in _rel_guides)))
     _twin = GUIDE_PAIR.get(gd['slug'])
     if _twin:
@@ -1539,7 +1687,7 @@ for gd in CONTENT['GUIDES']:
             guide_path(_twin), 'en' if hindi else 'hi',
             'en' if hindi else 'hi',
             'Read in English' if hindi else 'हिंदी में पढ़ें'))
-    guides_crumb = ('हिन्दी गाइड', '/hi/guides/') if hindi else ('Guides', '/guides/')
+    guides_crumb = ('ब्लॉग', '/hi/blog/') if hindi else ('Blog', '/blog/')
     _, gcrumb_ld = crumbs([('Home', '/'), guides_crumb, (gd['title'], None)])
     jsonld = [gcrumb_ld, {'@context': 'https://schema.org', '@type': 'Article', 'headline': gd['title'], 'description': gd['teaser'],
               'author': {'@type': 'Organization', 'name': 'Convert Files'}, 'publisher': {'@type': 'Organization', 'name': 'Convert Files'},
@@ -1549,7 +1697,7 @@ for gd in CONTENT['GUIDES']:
                        'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in gd['faq']]})
     for _extra_ld in gd.get('extra_jsonld', []):
         jsonld.append(_extra_ld)
-    page = replace_block(BASE, 'page:meta', page_meta(gd.get('seo_title', gd['title']) + ' \u00b7 Convert Files', gd['teaser'], path, kind='article',
+    page = replace_block(BASE, 'page:meta', page_meta(gd.get('seo_title', gd['title']) + ' · Convert Files', gd['teaser'], path, kind='article',
                                                        extra_meta='<meta name="cf-guide" content="%s">' % gd['slug'] + hreflang_links(gd), jsonld=jsonld))
     if hindi:
         page = page.replace('<html lang="en">', '<html lang="hi">', 1)
@@ -1560,55 +1708,82 @@ for gd in CONTENT['GUIDES']:
     page = page.replace('<section class="view" id="view-convert">', '<section class="view" id="view-convert" hidden>')
     page = page.replace('<section class="view" id="view-guides" hidden>', '<section class="view" id="view-guides">')
     page = page.replace('<div id="guides-list">', '<div id="guides-list" hidden>')
-    page = page.replace('<article class="article" id="article" hidden></article>', '<article class="article" id="article">' + '\n'.join(article) + '</article>')
+    page = page.replace('<article class="article" id="article" hidden></article>', '<article class="article blog-article" id="article">' + '\n'.join(article) + '</article>')
     page = page.replace('id="nav-convert" role="tab" aria-selected="true"', 'id="nav-convert" role="tab" aria-selected="false"')
     gc_html, gc_ld = crumbs([('Home', '/'), guides_crumb, (gd['title'], None)])
-    page = page.replace('<article class="article" id="article">', '<article class="article" id="article">' + gc_html)
-    write(path + 'index.html', strip_home(page))
+    page = page.replace('<article class="article blog-article" id="article">', '<article class="article blog-article" id="article">' + gc_html)
+    write(path + 'index.html', blog_inject(strip_home(page)))
 
 
-# ------------------------------------------------------------ guides index
-gi = ['<section class="seo">']
-gi_crumb, gi_crumb_ld = crumbs([('Home', '/'), ('Guides', None)])
-gi.append(gi_crumb)
-gi.append('<p class="lead">Plain-language explanations of the file formats people wrestle with most, and what actually '
-          'happens when you convert between them.</p>')
+# ------------------------------------------------------------ blog indexes
 EN_GUIDES = [g for g in CONTENT['GUIDES'] if g.get('lang') != 'hi']
 HI_GUIDES = [g for g in CONTENT['GUIDES'] if g.get('lang') == 'hi']
-for gd in EN_GUIDES:
-    gi.append('<article class="hub-guide"><h2><a href="/guides/%s/">%s</a></h2><p>%s</p></article>'
-              % (gd['slug'], esc(gd['title']), esc(gd['teaser'])))
-gi.append('<p class="seo-more"><a href="/hi/guides/" lang="hi">हिन्दी में गाइड पढ़ें</a></p>')
-gi.append('</section>')
-gi_page = replace_block(BASE, 'page:meta', page_meta(
-    'Guides \u2014 file formats explained without the jargon',
-    'Short, practical guides to HEIC, PDF and Word, image formats, video for the web, 3D models for AR, spreadsheets and '
-    'privacy when converting files online.', 'guides/', jsonld=[gi_crumb_ld],
-    extra_meta='<link rel="alternate" hreflang="en" href="%s/guides/"><link rel="alternate" hreflang="hi" href="%s/hi/guides/"><link rel="alternate" hreflang="x-default" href="%s/guides/">' % (DOMAIN, DOMAIN, DOMAIN)))
-gi_page = replace_block(gi_page, 'page:body', '\n'.join(gi))
-gi_page = gi_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>Guides</h1>')
-gi_page = gi_page.replace('<p>Free, no sign-up &mdash; pick a file, choose what it should become, download the result. Everything runs inside your browser; nothing is uploaded.</p>',
-                          '<p>%d guides to the formats people ask about most.</p>' % len(EN_GUIDES))
-write('guides/index.html', lazy_content(hide_converter(strip_home(gi_page))))
 
-# ---- /hi/guides/: the Hindi index
-hg = ['<section class="seo">']
-hg_crumb, hg_crumb_ld = crumbs([('Home', '/'), ('हिन्दी गाइड', None)])
-hg.append(hg_crumb)
-hg.append('<p class="lead">फोटो और PDF का साइज़ कम करना, पासपोर्ट फोटो बनाना, iPhone की फोटो खोलना — आसान हिन्दी में, बिना किसी ऐप के। सब कुछ आपके फोन या कंप्यूटर के ब्राउज़र में होता है; कोई फाइल अपलोड नहीं होती।</p>')
-for gd in HI_GUIDES:
-    hg.append('<article class="hub-guide"><h2><a href="/hi/guides/%s/">%s</a></h2><p>%s</p></article>' % (gd['slug'], esc(gd['title']), esc(gd['teaser'])))
-hg.append('<p class="seo-more"><a href="/guides/">Guides in English</a> &middot; <a href="/tools/">सभी टूल</a></p>')
-hg.append('</section>')
-hg_page = replace_block(BASE, 'page:meta', page_meta('हिन्दी गाइड — फोटो, PDF और फाइल कन्वर्ट करने के आसान तरीके',
-                                                    'फोटो का साइज़ कम करना, PDF छोटी करना, पासपोर्ट साइज़ फोटो बनाना और HEIC को JPG में बदलना — हिन्दी में, फ्री, बिना अपलोड।',
-                                                    'hi/guides/', jsonld=[hg_crumb_ld],
-                                                    extra_meta='<link rel="alternate" hreflang="en" href="%s/guides/"><link rel="alternate" hreflang="hi" href="%s/hi/guides/"><link rel="alternate" hreflang="x-default" href="%s/guides/">' % (DOMAIN, DOMAIN, DOMAIN)))
-hg_page = hg_page.replace('<html lang="en">', '<html lang="hi">', 1)
-hg_page = replace_block(hg_page, 'page:body', '\n'.join(hg))
-hg_page = hg_page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>', '<h1>हिन्दी गाइड</h1>')
-hg_page = hg_page.replace(HERO_P, '<p>%d गाइड, आसान हिन्दी में।</p>' % len(HI_GUIDES))
-write('hi/guides/index.html', lazy_content(hide_converter(strip_home(hg_page))))
+
+def blog_index(hindi):
+    items = HI_GUIDES if hindi else EN_GUIDES
+    cats = []
+    for g in items:
+        if g['cat'] not in cats:
+            cats.append(g['cat'])
+    crumb, crumb_ld = crumbs([('Home', '/'), ('ब्लॉग' if hindi else 'Blog', None)])
+    out = ['<div class="blog-wrap"><div class="blog-aurora"><i></i><i></i><i></i></div>',
+           crumb,
+           '<div class="blog-hero"><div class="blog-kicker">ConvertFiles Blog</div>'
+           '<h1>%s</h1><p>%s</p></div>' % (
+               'फ़ाइलों की हर उलझन, आसान भाषा में' if hindi else 'File problems, explained simply',
+               'फोटो और PDF का साइज़, पासपोर्ट फोटो, iPhone की HEIC फोटो, प्राइवेसी — आसान हिन्दी में, बिना किसी ऐप के। सब कुछ आपके ब्राउज़र में होता है; कोई फाइल अपलोड नहीं होती।' if hindi else
+               'Photo and PDF sizes, HEIC photos, privacy and the formats people wrestle with most — plain-language articles, each with the free tool that fixes it. Nothing is ever uploaded.'),
+           '<div class="blog-tools"><label class="blog-search">🔍'
+           '<input id="blog-search" type="search" placeholder="%s" aria-label="%s"></label>'
+           '<div class="blog-chips"><button class="blog-chip on" data-cat="all">%s</button>%s</div></div>' % (
+               'लेख खोजें…' if hindi else 'Search articles…',
+               'लेख खोजें' if hindi else 'Search articles',
+               'सभी' if hindi else 'All',
+               ''.join('<button class="blog-chip" data-cat="%s">%s</button>' % (esc(c), esc(c)) for c in cats)),
+           '<div class="blog-grid">']
+    for i, gd in enumerate(items):
+        feat = i == 0
+        out.append(
+            '<a class="blog-card%s" style="--fam:var(--f-%s)" data-cat="%s" data-search="%s" href="/%s">'
+            '%s<span class="cat">%s</span><h2>%s</h2><p>%s</p>'
+            '<span class="rt">%s · %d %s</span><span class="go">%s →</span></a>' % (
+                ' blog-feat' if feat else '', gd['fam'], esc(gd['cat']),
+                esc((gd['title'] + ' ' + gd['teaser'] + ' ' + gd['cat']).lower()),
+                guide_path(gd),
+                ('<span class="blog-badge">%s</span>' % ('सबसे नया' if hindi else 'Featured')) if feat else '',
+                esc(gd['cat']), esc(gd['title']), esc(gd['teaser']),
+                'Updated Dec 2026', _blog_read_min(gd, hindi),
+                'मिनट में पढ़ें' if hindi else 'min read',
+                'पढ़ें' if hindi else 'Read more'))
+    out.append('</div><p class="blog-empty" id="blog-empty">%s</p>' % (
+        'कोई लेख नहीं मिला — दूसरा शब्द आज़माएँ।' if hindi else
+        'No article matches — try another word.'))
+    out.append('<p class="seo-more">%s</p></div>' % (
+        '<a href="/blog/">Blog in English</a> &middot; <a href="/tools/">सभी टूल</a>' if hindi else
+        '<a href="/hi/blog/" lang="hi">हिन्दी में ब्लॉग पढ़ें</a>'))
+    path = 'hi/blog/' if hindi else 'blog/'
+    page = replace_block(BASE, 'page:meta', page_meta(
+        'ConvertFiles ब्लॉग — फोटो, PDF और फाइल कन्वर्ट करने के आसान तरीके' if hindi else
+        'ConvertFiles Blog — photo, PDF and file-format help without the jargon',
+        'फोटो का साइज़ कम करना, PDF छोटी करना, पासपोर्ट साइज़ फोटो और HEIC को JPG में बदलना — हिन्दी में, फ्री, बिना अपलोड।' if hindi else
+        'Practical articles on photo and signature sizes, compressing PDFs, HEIC photos, image formats and converting files privately — each with the free tool that does it.',
+        path, jsonld=[crumb_ld],
+        extra_meta='<link rel="alternate" hreflang="en" href="%s/blog/"><link rel="alternate" hreflang="hi" href="%s/hi/blog/"><link rel="alternate" hreflang="x-default" href="%s/blog/">' % (DOMAIN, DOMAIN, DOMAIN)))
+    if hindi:
+        page = page.replace('<html lang="en">', '<html lang="hi">', 1)
+    page = replace_block(page, 'page:body', '\n'.join(out))
+    page = page.replace('<h1>Free Online File Converter<br><span class="h1-accent">Nothing Uploaded. Ever.</span></h1>',
+                        '<h1>%s</h1>' % ('ब्लॉग' if hindi else 'Blog'))
+    page = page.replace(HERO_P, '<p>%s</p>' % (
+        '%d लेख, आसान हिन्दी में।' % len(items) if hindi else
+        '%d articles on the formats people ask about most.' % len(items)))
+    write(path + 'index.html', blog_inject(lazy_content(hide_converter(strip_home(page)))))
+
+
+blog_index(False)
+blog_index(True)
+
 
 # --------------------------------------------- Exam Form Centre: hubs + pages
 def exam_hreflang(e):
@@ -1819,7 +1994,7 @@ def exam_card(e, lang, mini=False):
     gsl = e['guide'].get(lang)
     gbtn = ''
     if gsl and gsl in GUIDE_BY_SLUG:
-        gbtn = '<a class="btn" href="/%s">%s</a>' % ((('hi/guides/%s/' if hi else 'guides/%s/') % gsl), '\u0917\u093e\u0907\u0921' if hi else 'Guide')
+        gbtn = '<a class="btn" href="/%s">%s</a>' % ((('hi/blog/%s/' if hi else 'blog/%s/') % gsl), '\u0917\u093e\u0907\u0921' if hi else 'Guide')
     tag = '' if mini else '<p>%s</p>' % esc(c['tagline'])
     # Card share icons (21 Dec 2026): bina page khole wahi exam share ho.
     # Result-out exam par share nahi (Yogesh: result par share nahi).
@@ -2917,7 +3092,7 @@ def exam_detail(e, lang):
         ''.join('<div class="tl-step"><b>%s</b><span>%s</span></div>' % (esc(k), esc(v)) for k, v in tl)))
     gsl = e['guide'].get('hi' if hi else 'en')
     if gsl and gsl in GUIDE_BY_SLUG:
-        gpath = ('hi/guides/%s/' if hi else 'guides/%s/') % gsl
+        gpath = ('hi/blog/%s/' if hi else 'blog/%s/') % gsl
         body.append('<div class="exam-note">%s <a href="/%s"><b>%s</b></a></div>' % (
             'फोटो और हस्ताक्षर के नियम पूरी detail में चाहिए? हमारी गाइड पढ़ो:' if hi else
             'Want the photo and signature rules in full detail? Read the guide:', gpath, esc(GUIDE_BY_SLUG[gsl]['title'])))
@@ -2958,7 +3133,7 @@ def exam_detail(e, lang):
     body.append('<p class="seo-more"><a href="/%s">%s</a> \u00b7 <a href="/%s#exam-results">%s</a> \u00b7 <a href="/%s">%s</a> \u00b7 <a href="/%s">%s</a></p>' % (
         hub_path, 'सभी परीक्षाएँ' if hi else 'All exams', hub_path, 'Exam Results',
         'hi/admit-cards/' if hi else 'admit-cards/', 'Admit Card',
-        'hi/guides/' if hi else 'guides/', 'गाइड' if hi else 'Guides'))
+        'hi/blog/' if hi else 'blog/', 'ब्लॉग' if hi else 'Blog'))
     body.append('</section>')
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage',
               'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]}
@@ -3073,7 +3248,7 @@ for _lang in ('en', 'hi'):
            '<p class="seo-more"><a href="/%s">%s</a> \u00b7 <a href="/tools/">%s</a> \u00b7 '
            '<a href="/stories/">Web Stories</a> \u00b7 '
            '<a href="/%sexam-forms/" hreflang="%s" lang="%s">%s</a></p>' % (
-               'hi/guides/' if _hi else 'guides/', 'फोटो-हस्ताक्षर गाइड' if _hi else 'Photo & signature guides',
+               'hi/blog/' if _hi else 'blog/', 'फोटो-हस्ताक्षर ब्लॉग' if _hi else 'Photo & signature blog',
                'सभी टूल' if _hi else 'All tools',
                '' if _hi else 'hi/', 'en' if _hi else 'hi', 'en' if _hi else 'hi',
                'Exam forms in English' if _hi else 'हिंदी में परीक्षा फॉर्म'),
@@ -3876,7 +4051,7 @@ for _m in MOCKTESTS:
         _gsl = (_exam.get('guide') or {}).get('en')
         _guide_line = ''
         if _gsl and _gsl in GUIDE_BY_SLUG:
-            _guide_line = ('<p>Photo aur signature ke niyam poori detail me chahiye? <a href="/guides/%s/"><b>%s</b></a></p>'
+            _guide_line = ('<p>Photo aur signature ke niyam poori detail me chahiye? <a href="/blog/%s/"><b>%s</b></a></p>'
                            % (_gsl, esc(GUIDE_BY_SLUG[_gsl]['title'])))
         _sb.append('<h3 class="mt-h3">Form Kit — photo, signature aur document yahin taiyaar karo (free)</h3>'
                    '<div class="kit">%s</div>%s'
@@ -4127,6 +4302,13 @@ REDIRECT_STUBS = {
     'exam-results/ssc-cgl-result-2026': '/exam-forms/ssc-cgl-2026-tier1-result/',
     'exam-results/up-police-result-2026': '/exam-results/',
 }
+# Blog move (23 Dec 2026): every old /guides/ URL redirects to its blog
+# twin so indexed/shared links keep working; stubs stay out of sitemap.
+REDIRECT_STUBS['guides'] = '/blog/'
+REDIRECT_STUBS['hi/guides'] = '/hi/blog/'
+for _g in CONTENT['GUIDES']:
+    _old = ('hi/guides/%s' if _g.get('lang') == 'hi' else 'guides/%s') % _g['slug']
+    REDIRECT_STUBS[_old] = '/' + guide_path(_g)
 for _src, _dst in sorted(REDIRECT_STUBS.items()):
     _path = _src + '/index.html'
     if _path in GENERATED:
@@ -4289,6 +4471,10 @@ LLMS = """# ConvertFiles.in
 - Admit cards: https://convertfiles.in/admit-cards/
 - Exam results: https://convertfiles.in/exam-results/
 - Web stories: https://convertfiles.in/stories/
+
+## Blog
+- Blog (English): https://convertfiles.in/blog/
+- Blog (Hindi): https://convertfiles.in/hi/blog/
 
 ## File Tools
 - All tools (home): https://convertfiles.in/

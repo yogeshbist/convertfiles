@@ -904,7 +904,7 @@
   }
   function guideCard(gd) {
     var c = el('a', 'gcard');
-    c.href = '/guides/' + gd.slug + '/';
+    c.href = (gd.lang === 'hi' ? '/hi/blog/' : '/blog/') + gd.slug + '/';
     var cat = el('span', 'cat', gd.cat); cat.style.setProperty('--fam', FAM_VAR[gd.fam] || 'var(--accent)');
     c.appendChild(cat);
     c.appendChild(el('h3', null, gd.title));
@@ -1093,10 +1093,10 @@
     $('#guides-list').hidden = true;
     var a = $('#article'); a.hidden = false; a.innerHTML = '';
     var hindi = gd.lang === 'hi';
-    var back = el('a', 'btn sm nav-back'); back.href = hindi ? '/hi/guides/' : '/guides/'; back.appendChild(el('span', null, hindi ? 'सभी गाइड' : 'All guides')); a.appendChild(back);
+    var back = el('a', 'btn sm nav-back'); back.href = hindi ? '/hi/blog/' : '/blog/'; back.appendChild(el('span', null, hindi ? 'सभी लेख' : 'All articles')); a.appendChild(back);
     var cat = el('div', 'cat', gd.cat); cat.style.setProperty('--fam', FAM_VAR[gd.fam] || 'var(--accent)'); a.appendChild(cat);
     a.appendChild(el('h1', null, gd.title));
-    a.appendChild(el('div', 'meta', hindi ? (readTime(gd) + ' मिनट में पढ़ें · Convert Files') : (readTime(gd) + ' min read · Convert Files guides')));
+    a.appendChild(el('div', 'meta', hindi ? (readTime(gd) + ' मिनट में पढ़ें · Convert Files') : (readTime(gd) + ' min read · ConvertFiles Blog')));
     var body = el('div', 'body');
     gd.body.forEach(function (line) {
       var kind = line.slice(0, 1), text = line.slice(2);

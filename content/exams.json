@@ -36929,7 +36929,8 @@
   "portal": "cetonline.karnataka.gov.in",
   "posts": 355,
   "slug": "karnataka-forest-beat-forester-2026",
-  "model": "karnataka-beat-forester-model-1"
+  "model": "karnataka-beat-forester-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. RECPDCL/HR/2026/03 dated 27.10.2026",
@@ -42556,7 +42557,8 @@
   "photo_kind": "upload",
   "portal": "nmdc.co.in",
   "posts": 247,
-  "slug": "nmdc-apprentice-2026"
+  "slug": "nmdc-apprentice-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. HRD/Rectt./Advt./2026-27/12",
@@ -52787,7 +52789,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ssc-stenographer-grade-c-ldce-2026",
@@ -53011,7 +53014,8 @@
     }
    ]
   },
-  "model": "ssc-steno-grade-c-ldce-model-1"
+  "model": "ssc-steno-grade-c-ldce-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "tn-nhm-staff-nurse-2026",
@@ -54591,7 +54595,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "upsc-cds-1-2027",
@@ -54822,7 +54827,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "sbi-sco-rajbhasha-adhikari-2026",
@@ -57588,7 +57594,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "dshm-delhi-medical-officer-pharmacist-mphw-2026",
@@ -73094,7 +73101,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "esic-tiruppur-specialist-senior-resident-2026",
@@ -77378,7 +77386,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "meghalaya-psc-aro-coach-2026",
@@ -81452,7 +81461,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "gssc-food-safety-veterinary-assistant-2026",
@@ -86891,7 +86901,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "rlbcau-jhansi-teaching-2026",
@@ -88636,7 +88647,8 @@
     }
    ]
   },
-  "model": "htet-level-1-model-1"
+  "model": "htet-level-1-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "kea-sericulture-inspector-marketing-overseer-kk-2026",
@@ -94835,6 +94847,176 @@
      "title": "Certificates ek PDF me jodo",
      "text": "Saare documents ko ek saaf PDF me jodkar upload ke liye ready rakho.",
      "tool": "compress-pdf"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ssc-mts-havaldar-2025-result",
+  "advt": "Multi Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination, 2025",
+  "board_en": "Staff Selection Commission (SSC)",
+  "board_hi": "कर्मचारी चयन आयोग (SSC)",
+  "portal": "ssc.gov.in",
+  "posts": 8583,
+  "stage": "result-out",
+  "dates": {
+   "apply_start": "2025-06-26",
+   "apply_end": "2025-07-24",
+   "fee_end": "2025-07-25",
+   "correction_start": "2025-07-29",
+   "correction_end": "2025-07-31",
+   "exam": "Computer Based Examination: 4–20 February 2026 · FRTA result: 18 December 2026 (OUT — 8,553 provisionally shortlisted against 8,583 vacancies) · Next: Sliding Mechanism + Identity Verification at SSC Regional Office (schedule awaited); final result after that",
+   "exam_hi": "Computer Based Examination: 4–20 February 2026 · FRTA result: 18 December 2026 (AA GAYA — 8,583 vacancies ke against 8,553 provisionally shortlisted) · Aage: Sliding Mechanism + Identity Verification SSC Regional Office par (schedule aana baaki); final result uske baad",
+   "result": "2026-12-18"
+  },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "papers": [],
+  "links": {
+   "apply": "https://ssc.gov.in/",
+   "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/result_writeup_18122026.pdf",
+   "site": "https://ssc.gov.in/",
+   "result": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_1_18122026.pdf"
+  },
+  "photo_kind": "upload",
+  "model": null,
+  "result_url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_1_18122026.pdf",
+  "result_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_1_18122026.pdf",
+  "result_note_en": "FRTA (First Round of Tentative Allocation) declared 18 December 2026: 8,553 candidates provisionally shortlisted against 8,583 vacancies — MTS 7,565 of 7,565 (List-I, search box on this page) and Havaldar 988 of 1,018 (List-II: https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_2_18122026.pdf). This is NOT the final result: shortlisted candidates must attend the Sliding Mechanism and Identity Verification at their SSC Regional Office (schedule to be announced on ssc.gov.in); the final result comes after that. State/UT-wise cut-offs are in the official write-up linked on this page.",
+  "result_note_hi": "FRTA (First Round of Tentative Allocation) 18 December 2026 ko ghoshit: 8,583 vacancies ke against 8,553 ummeedwar provisionally shortlisted — MTS 7,565 me se 7,565 (List-I, is page ka search box) aur Havaldar 1,018 me se 988 (List-II: https://ssc.gov.in/api/attachment/uploads/masterData/Results/MTS2025_LIST_2_18122026.pdf). Ye FINAL result NAHI hai: shortlist hue ummeedwaron ko apne SSC Regional Office par Sliding Mechanism aur Identity Verification ke liye jana hoga (schedule ssc.gov.in par aayega); final result uske baad aayega. State/UT-wise cut-off is page par lage official write-up me hai.",
+  "en": {
+   "name": "SSC MTS & Havaldar 2025",
+   "tagline": "SSC MTS & Havaldar Examination 2025 FRTA result is OUT — declared 18 December 2026 on ssc.gov.in. 8,553 candidates (MTS 7,565 + Havaldar 988) are provisionally shortlisted against 8,583 vacancies. Search your roll number/name in List-I on this page; Havaldar candidates check List-II. Next stage: Sliding Mechanism + Identity Verification.",
+   "qual": "Class 10 (Matriculation) or equivalent from a recognised board",
+   "eligibility": [
+    "Posts: 8,583 vacancies (updated final vacancy as on 14 December 2026) — MTS 7,565 (age 18–25: 6,588; age 18–27: 977) and Havaldar (CBIC & CBN) 1,018.",
+    "Applications ran from 26 June to 24 July 2025 on ssc.gov.in; the Computer Based Examination was held from 4 to 20 February 2026.",
+    "FRTA result was declared on 18 December 2026 — List-I (MTS, 7,565 candidates, 145 pages) and List-II (Havaldar, 988 candidates, 20 pages), both in roll-number order.",
+    "FRTA is a tentative allocation, not the final result. Shortlisted candidates go through the Sliding Mechanism and Identity Verification at the SSC Regional Office; final allocation follows."
+   ],
+   "fees": [
+    "Checking the result is free on ssc.gov.in — do not pay anyone for it."
+   ],
+   "fees_short": "Result check free",
+   "specs": [
+    "Keep your roll number ready — both lists are in roll-number order with name columns.",
+    "Havaldar candidates: your list is List-II, not the List-I search box on this page — open the List-II PDF from the result note above."
+   ],
+   "steps": [
+    "Search your roll number or name in the List-I search box on this page (MTS candidates).",
+    "Havaldar candidates: open the official List-II PDF linked in the result note and search your roll number (Ctrl+F).",
+    "Read the official FRTA write-up for state/UT-wise cut-offs and your tentative allocation.",
+    "Watch ssc.gov.in for the Sliding Mechanism + Identity Verification schedule for your Regional Office."
+   ],
+   "kit": [
+    {
+     "title": "Roll number",
+     "text": "Both FRTA lists are in roll-number order — your admit card roll number is the fastest way to find yourself."
+    }
+   ],
+   "checklist": [
+    "Roll number checked in the correct list (MTS List-I / Havaldar List-II)",
+    "FRTA write-up read for cut-off and tentative allocation",
+    "Sliding + Identity Verification schedule watch started on ssc.gov.in",
+    "Original documents kept ready for Identity Verification"
+   ],
+   "documents": [
+    "CBE admit card (for roll number)",
+    "Photo ID proof",
+    "Class 10 certificate",
+    "Category certificate (if applicable)"
+   ],
+   "dos": [
+    "Check the result only on ssc.gov.in or through the official PDF links on this page.",
+    "Save the result list PDF and write-up the same day.",
+    "Read the write-up fully — Identity Verification instructions are inside it."
+   ],
+   "donts": [
+    "Do not treat FRTA as the final result — allocation can change in the sliding process.",
+    "Do not trust result links shared on social media.",
+    "Do not pay anyone for a result or allocation — checking is free."
+   ],
+   "extra_faq": [
+    {
+     "q": "When was the SSC MTS & Havaldar 2025 result declared?",
+     "a": "The FRTA (First Round of Tentative Allocation) was declared on 18 December 2026 on ssc.gov.in — 8,553 candidates provisionally shortlisted against 8,583 vacancies."
+    },
+    {
+     "q": "Is FRTA the final result?",
+     "a": "No. FRTA is a tentative allocation. The final result comes after the Sliding Mechanism and Identity Verification at SSC Regional Offices; the schedule will be announced on ssc.gov.in."
+    },
+    {
+     "q": "Where is the Havaldar list?",
+     "a": "Havaldar candidates are in List-II (988 candidates, 20 pages) — the official PDF link is in the result note on this page. The search box on this page searches List-I (MTS)."
+    }
+   ]
+  },
+  "hi": {
+   "name": "SSC MTS & Havaldar 2025",
+   "tagline": "SSC MTS & Havaldar Examination 2025 FRTA result AA GAYA hai — 18 December 2026 ko ssc.gov.in par ghoshit. 8,583 vacancies ke against 8,553 ummeedwar (MTS 7,565 + Havaldar 988) provisionally shortlisted hain. Apna roll number/naam is page par List-I me search karo; Havaldar ummeedwar List-II dekhen. Agla stage: Sliding Mechanism + Identity Verification.",
+   "qual": "Class 10 (Matriculation) ya barabar ki yogyata recognised board se",
+   "eligibility": [
+    "Posts: 8,583 vacancies (14 December 2026 ki updated final vacancy) — MTS 7,565 (umar 18–25: 6,588; umar 18–27: 977) aur Havaldar (CBIC & CBN) 1,018.",
+    "Form 26 June se 24 July 2025 tak ssc.gov.in par bhare gaye the; Computer Based Examination 4 se 20 February 2026 tak hua.",
+    "FRTA result 18 December 2026 ko ghoshit hua — List-I (MTS, 7,565 ummeedwar, 145 pages) aur List-II (Havaldar, 988 ummeedwar, 20 pages), dono roll-number order me.",
+    "FRTA tentative allocation hai, final result nahi. Shortlist hue ummeedwar SSC Regional Office par Sliding Mechanism aur Identity Verification se guzrenge; final allocation uske baad hoga."
+   ],
+   "fees": [
+    "Result check karna ssc.gov.in par muft hai — kisi ko paise mat do."
+   ],
+   "fees_short": "Result check muft",
+   "specs": [
+    "Apna roll number taiyaar rakho — dono lists roll-number order me hain, naam ke column ke saath.",
+    "Havaldar ummeedwar: tumhari list List-II hai, is page ka List-I search box nahi — upar result note se List-II PDF kholo."
+   ],
+   "steps": [
+    "Is page ke List-I search box me apna roll number ya naam search karo (MTS ummeedwar).",
+    "Havaldar ummeedwar: result note me lage official List-II PDF ko khol kar roll number search karo (Ctrl+F).",
+    "State/UT-wise cut-off aur apni tentative allocation ke liye official FRTA write-up padho.",
+    "Apne Regional Office ke Sliding Mechanism + Identity Verification schedule ke liye ssc.gov.in dekhte raho."
+   ],
+   "kit": [
+    {
+     "title": "Roll number",
+     "text": "Dono FRTA lists roll-number order me hain — admit card wala roll number sabse tez tareeka hai khud ko dhoondhne ka."
+    }
+   ],
+   "checklist": [
+    "Roll number sahi list me check kiya (MTS List-I / Havaldar List-II)",
+    "Cut-off aur tentative allocation ke liye FRTA write-up padha",
+    "ssc.gov.in par Sliding + Identity Verification schedule ki nigrani shuru",
+    "Identity Verification ke liye original documents taiyaar rakhe"
+   ],
+   "documents": [
+    "CBE admit card (roll number ke liye)",
+    "Photo ID proof",
+    "Class 10 certificate",
+    "Category certificate (agar lagu ho)"
+   ],
+   "dos": [
+    "Result sirf ssc.gov.in par ya is page ke official PDF links se check karo.",
+    "Result list PDF aur write-up usi din save kar lo.",
+    "Write-up poora padho — Identity Verification ke nirdesh usi me hain."
+   ],
+   "donts": [
+    "FRTA ko final result mat samjho — sliding process me allocation badal sakta hai.",
+    "Social media par share hue result links par bharosa mat karo.",
+    "Result ya allocation ke liye kisi ko paise mat do — check karna muft hai."
+   ],
+   "extra_faq": [
+    {
+     "q": "SSC MTS & Havaldar 2025 result kab ghoshit hua?",
+     "a": "FRTA (First Round of Tentative Allocation) 18 December 2026 ko ssc.gov.in par ghoshit hua — 8,583 vacancies ke against 8,553 ummeedwar provisionally shortlisted hain."
+    },
+    {
+     "q": "Kya FRTA hi final result hai?",
+     "a": "Nahi. FRTA tentative allocation hai. Final result SSC Regional Offices par Sliding Mechanism aur Identity Verification ke baad aayega; schedule ssc.gov.in par ghoshit hoga."
+    },
+    {
+     "q": "Havaldar ki list kahan hai?",
+     "a": "Havaldar ummeedwar List-II me hain (988 ummeedwar, 20 pages) — official PDF link is page ke result note me hai. Is page ka search box List-I (MTS) search karta hai."
     }
    ]
   }

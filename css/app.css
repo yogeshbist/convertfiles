@@ -596,7 +596,7 @@ main:has(.convert-grid.two){max-width:none;padding-left:max(48px,6vw);padding-ri
    the two hub pages carry; detail pages keep the shared widths. The card
    grid override is scoped for the same reason: detail pages reuse
    .exam-grid for their related-exams block. */
-main:has(.exam-hub){max-width:1600px}
+main:has(.exam-hub){max-width:none;padding-left:clamp(12px,1.6vw,26px);padding-right:clamp(12px,1.6vw,26px)}
 .seo.exam-hub{max-width:none}
 .exam-hub .exam-grid{grid-template-columns:repeat(3,1fr)}
 @media (max-width:1024px){.exam-hub .exam-grid{grid-template-columns:repeat(2,1fr)}}
@@ -673,10 +673,19 @@ table.dates.wide th:first-child{width:32%}
    a left sidebar with the recent-results and admit-card panels, and the
    two full list pages. The old bottom results block + anchor pill from
    d7652b5d4 are superseded by this layout. */
-.exam-seg{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:4px;margin:14px 0 4px;max-width:560px}
-.exam-seg a,.exam-seg span{flex:1;text-align:center;font-size:14px;font-weight:700;padding:9px 6px;border-radius:9px;color:var(--muted);text-decoration:none}
-.exam-seg .cur{background:var(--accent);color:var(--accent-ink)}
-.exam-seg a:hover{color:var(--ink)}
+/* Variant B (Yogesh, 23 Dec 2026): three equal tabs across the FULL
+   container width — no empty space on the right. A gradient indicator
+   slides in under the active tab (--seg-i from build.py); count badges
+   ride inside each tab. Liquid Glass surface, theme tokens only, no gold. */
+.exam-seg{position:relative;display:flex;width:100%;background:color-mix(in srgb,var(--surface) 82%,transparent);border:1px solid var(--line);border-radius:16px;padding:5px;gap:5px;margin:14px 0 6px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+.exam-seg::before{content:"";position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 20px)/3);border-radius:12px;background:linear-gradient(120deg,var(--accent),var(--pop));box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 45%,transparent);transform:translateX(calc(var(--seg-i,0)*(100% + 5px)));transition:transform .45s cubic-bezier(.65,0,.25,1)}
+.exam-seg>a,.exam-seg>.cur{position:relative;z-index:1;flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;font-size:15.5px;font-weight:800;padding:14px 8px;border-radius:12px;color:var(--muted);text-decoration:none;white-space:nowrap;transition:color .3s ease,background .3s ease,text-shadow .3s ease}
+.exam-seg .cur{color:var(--accent-ink)}
+.exam-seg a:hover{color:var(--ink);background:color-mix(in srgb,var(--accent) 12%,transparent);text-shadow:0 0 14px color-mix(in srgb,var(--accent) 65%,transparent)}
+.exam-seg .seg-badge{font-size:11.5px;font-weight:800;line-height:1;padding:3px 8px;border-radius:99px;background:color-mix(in srgb,var(--accent) 16%,transparent);border:1px solid var(--line);color:inherit}
+.exam-seg .cur .seg-badge{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.35)}
+@media (max-width:560px){.exam-seg>a,.exam-seg>.cur{font-size:13px;padding:12px 4px;gap:5px}.exam-seg .seg-ic{display:none}.exam-seg .seg-badge{font-size:10.5px;padding:2px 6px}}
+@media (prefers-reduced-motion:reduce){.exam-seg::before{transition:none}}
 .exam-hub .hub-cols{display:grid;grid-template-columns:348px 1fr;gap:20px;margin-top:16px;align-items:start}
 .exam-hub .hub-cols .exam-grid{grid-template-columns:repeat(2,1fr)}
 @media (max-width:900px){.exam-hub .hub-cols{grid-template-columns:1fr}}
@@ -699,7 +708,21 @@ a.prow:hover{background:var(--surface-2)}
 .stag.out{background:var(--ok-soft);color:var(--ok)}
 .pfoot{display:block;padding:11px 16px;font-weight:700;font-size:14px;color:var(--accent-d);text-decoration:none;background:var(--surface-2);border-top:1px solid var(--line)}
 .pfoot:hover{text-decoration:underline}
+/* Bigger hub cards (Yogesh, 23 Dec 2026: card thoda aur bada) — scoped to
+   .exam-hub so detail-page related cards keep their size. */
+.exam-hub .exam-grid{gap:20px}
+.exam-hub .ecard{padding:24px 26px;gap:11px;border-radius:18px}
+.exam-hub .ecard h3{font-size:19.5px;line-height:1.35}
+.exam-hub .ecard p{font-size:14.5px}
+.exam-hub .ecard-grid{gap:12px 18px;padding:14px 16px;border-radius:12px}
+.exam-hub .ecell b{font-size:15px}
+.exam-hub .ecell span{font-size:11px}
+.exam-hub .advt-chip{font-size:12px;padding:4px 11px}
+.exam-hub .status-chip{font-size:12.5px;padding:4px 12px}
+.exam-hub .ecard .cat{font-size:12px}
+@media (max-width:620px){.exam-hub .ecard{padding:20px 18px}.exam-hub .ecard h3{font-size:18px}.exam-hub .exam-grid{gap:14px}}
 .exam-hub.notice-hub .exam-grid{grid-template-columns:repeat(2,1fr)}
+@media (min-width:1500px){.exam-hub.notice-hub .exam-grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:620px){.exam-hub.notice-hub .exam-grid{grid-template-columns:1fr}}
 .result-panel{background:var(--surface);border:1px solid var(--line-2);border-left:4px solid var(--pop);border-radius:var(--r-lg);padding:16px 18px;margin:14px 0}
 .result-panel.out{border-left-color:var(--ok)}

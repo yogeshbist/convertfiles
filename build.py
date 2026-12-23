@@ -2218,22 +2218,30 @@ def result_card(e, lang):
 
 
 def exam_tabs(active, lang):
-    """Segmented tab bar shared by the three Exam Centre pages (Sample 2,
-    approved 13 Nov 2026): Exam Forms | Results | Admit Card. The active
-    tab is a filled span; the others link to their page."""
+    """Full-width tab bar shared by the three Exam Centre pages (Variant B,
+    approved by Yogesh 23 Dec 2026): Exam Forms | Results | Admit Card,
+    three equal tabs spanning the whole container width (no empty space on
+    the right), each with its live count badge. The active tab rides on a
+    sliding gradient indicator (CSS --seg-i); the others link to their page."""
     hi = lang == 'hi'
     base = 'hi/' if hi else ''
-    tabs = [('forms', 'परीक्षा फॉर्म' if hi else 'Exam Forms', base + 'exam-forms/'),
-            ('results', 'Results' if hi else 'Results', base + 'exam-results/'),
-            ('admit', 'Admit Card', base + 'admit-cards/')]
+    tabs = [('forms', '📝', 'परीक्षा फॉर्म' if hi else 'Exam Forms',
+             base + 'exam-forms/', len(OPEN_EXAMS)),
+            ('results', '🏆', 'Results', base + 'exam-results/', len(RESULT_ITEMS)),
+            ('admit', '🎫', 'Admit Card', base + 'admit-cards/', len(ADMIT_ITEMS))]
     parts = []
-    for key, label, path in tabs:
+    active_i = 0
+    for i, (key, icon, label, path, count) in enumerate(tabs):
+        inner = ('<span class="seg-ic" aria-hidden="true">%s</span>'
+                 '<span class="seg-lb">%s</span>'
+                 '<span class="seg-badge">%s</span>' % (icon, label, '{:,}'.format(count)))
         if key == active:
-            parts.append('<span class="cur" aria-current="page">%s</span>' % label)
+            active_i = i
+            parts.append('<span class="cur" aria-current="page">%s</span>' % inner)
         else:
-            parts.append('<a href="/%s">%s</a>' % (path, label))
-    return '<nav class="exam-seg" aria-label="%s">%s</nav>' % (
-        'परीक्षा केंद्र के भाग' if hi else 'Exam Centre sections', ''.join(parts))
+            parts.append('<a href="/%s">%s</a>' % (path, inner))
+    return '<nav class="exam-seg" style="--seg-i:%d" aria-label="%s">%s</nav>' % (
+        active_i, 'परीक्षा केंद्र के भाग' if hi else 'Exam Centre sections', ''.join(parts))
 
 
 def _result_row(item, lang):

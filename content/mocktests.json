@@ -9673,5 +9673,144 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 80 questions were written by ConvertFiles on the <b>official pattern</b> (SDM Jalgaon Advertisement No. 01/2026 dated 18 December 2026: objective written test of <b>80 marks, 1 mark per question</b>, at SSC (10th standard) level, covering General Knowledge, Mathematics, Police Patil powers and duties, Intelligence Test, local area information and current affairs; oral test of 20 marks, for which at least <b>36/80 (45%)</b> in the written test is required). These are <b>NOT</b> the board's actual (previous-year) questions. The notice does <b>not state the exam duration or any negative marking</b>, so this practice test runs 90 minutes with no negative marking — check the district exam instructions. The subject-wise split (20/15/15/15/10/5) is our <b>model division</b>; the notice fixes only the combined 80. Questions here are in Marathi, as in the actual exam.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 80 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (SDM Jalgaon Jahirat Kramank 01/2026, 18 December 2026: <b>80 ank</b> ki objective lekhi pariksha, <b>har sawal 1 ank</b>, SSC (dahavi) star par, vishay — Samanya Dnyan, Ganit, Police Patil adhikar va kartavya, Buddhimatta Chachani, sthanik parisarachi mahiti aur chalu ghadamodi; 20 ank ki tondi pariksha, jiske liye lekhi me kam se kam <b>36/80 (45%)</b> zaroori hain). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Notice me <b>pariksha ka samay ya negative marking nahi di gayi</b>, isliye ye practice test 90 minute ka hai aur isme negative marking nahi hai — jile ke pariksha nirdesh zaroor dekhen. Subject-wise bantwara (20/15/15/15/10/5) hamara <b>model bantwara</b> hai; notice sirf kul 80 sawal fix karta hai. Sawal yahan Marathi me hain, jaise asal pariksha me hote hain."
+ },
+ {
+  "slug": "rbi-grade-a-model-3",
+  "exam_slug": "rbi-officers-grade-a-2026",
+  "kind": "model",
+  "title_en": "RBI Grade 'A' 2026 — Model Paper 3 (Paper-I)",
+  "title_hi": "RBI Grade 'A' 2026 — मॉडल Paper 3 (Paper-I)",
+  "crumb_en": "RBI Grade 'A'",
+  "paper_en": "Model paper 3 (sample test) on the official Paper-I pattern · Reasoning 50 · Quantitative Aptitude 50 · English 20 · General Awareness 50 · 170 questions · 135 minutes",
+  "paper_hi": "Official Paper-I pattern par bana model paper 3 (sample test) · Reasoning 50 · Quantitative Aptitude 50 · English 20 · General Awareness 50 · 170 सवाल · 135 मिनट",
+  "minutes": 135,
+  "neg": "1/3",
+  "data": "mock/rbi-grade-a-model-3.json",
+  "sections": [
+   [
+    "Reasoning",
+    50
+   ],
+   [
+    "Quantitative Aptitude",
+    50
+   ],
+   [
+    "English",
+    20
+   ],
+   [
+    "General Awareness",
+    50
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 3 (Sample Test)</b> — these are NOT the board's actual questions. This is a Paper-I (Objective) model only: 170 questions, 170 marks, 135 minutes, with 1/3 negative marking. Paper-II (Descriptive English — essays and precis, 30 marks) and the Personal Interaction stage are not part of this model. In the real exam each section has its own time limit (Reasoning 45 min, Quantitative Aptitude 45 min, English 15 min, General Awareness 30 min).",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — ye board ke asal sawal NAHI hain. Ye sirf Paper-I (Objective) ka model hai: 170 sawal, 170 ank, 135 minute, galat jawab par 1/3 ank katenge. Paper-II (Descriptive English — nibandh aur precis, 30 ank) aur Personal Interaction is model me nahi hain. Asal exam me har section ki apni time limit hoti hai (Reasoning 45, Quantitative Aptitude 45, English 15, General Awareness 30 minute)."
+ },
+ {
+  "slug": "kerala-hc-assistant-model-3",
+  "exam_slug": "kerala-high-court-assistant-2026",
+  "kind": "model",
+  "title_en": "Kerala High Court Assistant — Model Paper 3 (Sample Test)",
+  "title_hi": "केरल उच्च न्यायालय Assistant — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "Kerala HC Assistant",
+  "paper_en": "Model paper 3 (sample test) on the official Objective Test pattern · General English 50 · General Knowledge 40 · Basic Mathematics & Reasoning 10 · 100 questions · 75 minutes",
+  "paper_hi": "Official Objective Test pattern par bana model paper 3 (sample test) · General English 50 · General Knowledge 40 · Basic Mathematics & Reasoning 10 · 100 सवाल · 75 मिनट",
+  "minutes": 75,
+  "neg": "0.25",
+  "data": "mock/kerala-hc-assistant-model-3.json",
+  "sections": [
+   [
+    "General English",
+    50
+   ],
+   [
+    "General Knowledge",
+    40
+   ],
+   [
+    "Basic Mathematics & Reasoning",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 3 (Sample Test)</b> for the <b>Objective Test only</b> — all 100 questions were written by ConvertFiles from the <b>official pattern</b> (Rec. No. 16/2026, Notification No. HCKL/6457/2026-REC1-HC KERALA dated 30 November 2026: General English 50, General Knowledge 40, Basic Mathematics & Reasoning 10; 100 questions, 100 marks, 75 minutes; 1/4 mark deducted per wrong answer). These are <b>NOT</b> the High Court's actual (previous-year) questions. The <b>Descriptive Test (60 marks)</b> and <b>Interview (10 marks)</b> are separate stages and are <b>not</b> covered by this model paper. You need a minimum of <b>40% in the Objective Test</b> to be shortlisted for the Descriptive Test. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper 3 (Sample Test)</b> SIRF <b>Objective Test</b> ke liye hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> (Rec. No. 16/2026, Notification No. HCKL/6457/2026-REC1-HC KERALA dated 30 November 2026: General English 50, General Knowledge 40, Basic Mathematics & Reasoning 10; 100 सवाल, 100 marks, 75 मिनट; galat jawab par 1/4 mark negative) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Descriptive Test (60 marks)</b> aur <b>Interview (10 marks)</b> alag stages hain aur is model paper me <b>nahi</b> hain. Descriptive Test ke liye shortlist hone ke liye Objective Test me kam se kam <b>40%</b> chahiye. Ye test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "ap-police-pc-prelims-model-4",
+  "exam_slug": "ap-police-slprb-recruitment-2026",
+  "kind": "model",
+  "title_en": "AP Police SCT Constable Prelims — Model Paper 4 (Sample Test)",
+  "title_hi": "AP Police SCT Constable Prelims — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "AP Police SCT Constable Prelims",
+  "paper_en": "Model paper 4 (sample test) on the official SCT PC Prelims pattern (Rc.No.91/SLPRB/Rect.2/2026) · English 30 · Arithmetic 30 · Reasoning & Mental Ability 35 · General Science 30 · History 30 · Geography, Polity & Economy 30 · Current Affairs 15 · 200 questions · 180 minutes",
+  "paper_hi": "Official SCT PC Prelims pattern (Rc.No.91/SLPRB/Rect.2/2026) par bana model paper 4 (sample test) · English 30 · Arithmetic 30 · Reasoning & Mental Ability 35 · General Science 30 · History 30 · Geography, Polity & Economy 30 · Current Affairs 15 · 200 सवाल · 180 मिनट",
+  "minutes": 180,
+  "neg": 0,
+  "data": "mock/ap-police-pc-prelims-model-4.json",
+  "sections": [
+   [
+    "English",
+    30
+   ],
+   [
+    "Arithmetic",
+    30
+   ],
+   [
+    "Reasoning and Mental Ability",
+    35
+   ],
+   [
+    "General Science",
+    30
+   ],
+   [
+    "History of India",
+    30
+   ],
+   [
+    "Indian Geography, Polity and Economy",
+    30
+   ],
+   [
+    "Current Affairs",
+    15
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 questions, 200 marks, 3 ghante) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-bantwara notification me fix nahi hai — ye bantwara model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge.",
+  "note_hi": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne AP Police SCT Police Constable ke <b>official Prelims pattern</b> (Rc.No.91/SLPRB/Rect.2/2026, Para 18.A: ek paper, 200 सवाल, 200 अंक, 3 घंटे) ke hisaab se khud banaye hain. Ye test <b>sirf SCT PC Prelims (Rc.No.91 — SCT PC Civil/AR, Firemen, Warders; 1,156 posts)</b> ka hai — SI, PC Communications, Driver/Mechanic, FSL Scientific Assistant aur baaki notifications ke pattern alag hain, woh isme nahi hain. Prelims <b>sirf qualifying</b> hai — iske ank final merit me nahi judte; PMT/PET ke baad Final Written Examination alag hota hai. <b>Notification me negative marking hai hi nahi</b>, isliye is test me galat jawab par koi katauti nahi hai. Subject-wise sawal-बंटवारा notification me fix nahi hai — ye बंटवारा model ka apna hai. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bhel-et-mech-model-3",
+  "exam_slug": "bhel-engineer-executive-trainee-2026",
+  "kind": "model",
+  "title_en": "BHEL Engineer & Executive Trainee (Mechanical) — Model Paper 3 (Sample Test)",
+  "title_hi": "BHEL Engineer & Executive Trainee (Mechanical) — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "BHEL Engineer & Executive Trainee (Mechanical)",
+  "paper_en": "Model paper 3 (sample test) on the official Examination Pattern · Mechanical Engineering (Discipline) 120 · Test of Reasoning 50 · General Knowledge 20 · General English 50 · 240 questions · 240 marks · 150 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Examination Pattern par bana model paper 3 (sample test) · Mechanical Engineering (Discipline) 120 · Reasoning 50 · General Knowledge 20 · General English 50 · 240 सवाल · 240 अंक · 150 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 150,
+  "neg": "0.25",
+  "data": "mock/bhel-et-mech-model-3.json",
+  "sections": [
+   [
+    "Mechanical Engineering (Discipline)",
+    120
+   ],
+   [
+    "Test of Reasoning",
+    50
+   ],
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "General English",
+    50
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Engineer & Executive Trainee (Advt. 02/2026) ke <b>official Examination Pattern</b> notice (careers.bhel.in) ke hisaab se khud banaye hain: Discipline 120, Test of Reasoning 50, General Knowledge 20, General English 50 — kul 240 sawal, 240 ank, 150 minute; galat jawab par −0.25. Dhyaan dein: detailed advertisement me CBE ka pattern diya hi nahi hai — pattern BHEL ke alag Examination Pattern notice se hai aur admit card ki instructions final hongi. <b>Discipline section sirf Mechanical Engineering ka hai</b> (Engineer Trainee ki sabse badi discipline); Electrical/Electronics/Civil/IT-CS/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (Reasoning + GK + English = 120 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

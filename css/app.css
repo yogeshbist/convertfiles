@@ -1236,3 +1236,23 @@ main:has(.mt-wrap){max-width:1180px}
 }
 @keyframes cf-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
 @media(prefers-reduced-motion:reduce){.closing-card,.home-box,.tool-cat,.form-kit-item,.chan-cta .btn{animation:none!important;transition:none!important}.tool-cat::after{display:none}}
+
+/* Hub intro centred (Yogesh 23 Dec 2026: neeche ka content pura left me
+   hai, beech me set karo). Lead + trust chips sit in one centred Liquid
+   Glass block; crumbs, search count and filters centre too so nothing on
+   the hub hugs the left edge. Theme tokens only, no gold. */
+.exam-hub .crumbs{justify-content:center}
+.exam-hub .exam-count{text-align:center}
+.exam-hub .hub-filters{justify-content:center}
+.exam-hub .hub-filters label{text-align:center;align-items:center}
+.hub-intro{max-width:1020px;margin:18px auto 6px;padding:26px clamp(18px,4vw,44px) 22px;text-align:center;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 9%,transparent),color-mix(in srgb,var(--pop) 8%,transparent)),color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(14px);box-shadow:var(--shadow)}
+.exam-hub .hub-intro .lead{max-width:88ch;margin:0 auto;font-size:16px;line-height:1.75;text-wrap:balance}
+.exam-hub .hub-intro .trust-strip{justify-content:center;margin:16px 0 0}
+.exam-hub .hub-intro .trust-strip span{padding:8px 16px;font-size:13.5px;border:1px solid color-mix(in srgb,var(--ok) 35%,transparent);box-shadow:var(--shadow)}
+.exam-hub .mt-note{max-width:1020px;margin:14px auto;text-align:center}
+.exam-hub .how-strip{max-width:1180px;margin-left:auto;margin-right:auto}
+.exam-hub .exam-disc,.exam-hub .seo-more{text-align:center}
+@media (prefers-reduced-motion:no-preference){.hub-intro{animation:cf-rise .7s ease-out both}.exam-hub .hub-intro .trust-strip span{animation:cf-rise .6s ease-out both}.exam-hub .hub-intro .trust-strip span:nth-child(2){animation-delay:.08s}.exam-hub .hub-intro .trust-strip span:nth-child(3){animation-delay:.16s}}
+@media (prefers-reduced-motion:reduce){.hub-intro,.exam-hub .hub-intro .trust-strip span{animation:none!important}}
+@media (max-width:620px){.hub-intro{padding:20px 16px 18px}.exam-hub .hub-intro .lead{font-size:15px}}
+.exam-hub.notice-hub .lead{max-width:88ch;margin-left:auto;margin-right:auto;text-align:center}

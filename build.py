@@ -3455,10 +3455,10 @@ for _lang in ('en', 'hi'):
     _hb = ['<section class="seo hub exam-hub">', _hc,
            _search, _filters,
            exam_tabs('forms', _lang),
-           '<p class="lead">%s</p>' % (
+           '<div class="hub-intro"><p class="lead">%s</p>' % (
                'अभी खुले हुए सभी सरकारी परीक्षा फॉर्म एक ही जगह — हर सरकारी भर्ती के लिए online form की अंतिम तिथि, शुल्क, correction window, सही फोटो-हस्ताक्षर size और आधिकारिक apply link, साथ में apply करने से पहले फाइलें तैयार करने के फ्री टूल। बिना sign-up, बिल्कुल फ्री। किसी भी परीक्षा पर click करो — उसका पूरा पेज खुलेगा।' if _hi else
                'Every sarkari exam form open right now, in one place — the Indian Exam Form Kit: for each sarkari bharti, the online form\u2019s last date, fees, correction window, exact photo-signature size and the official apply link, plus free tools to prepare your files before you apply. No sign-up, nothing to pay. Click any exam for its full page.'),
-           _trust,
+           _trust + '</div>',
            '<p class="mt-note"><b>%s</b> %s <a href="/%smock-tests/">%s</a></p>' % (
                'Naya: ' if _hi else 'New: ',
                'Mock Tests — asal pichle saal ke papers aur official-pattern model papers ke online test, timer aur turant feedback ke saath.' if _hi else

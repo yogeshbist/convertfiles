@@ -9812,5 +9812,104 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne BHEL Engineer & Executive Trainee (Advt. 02/2026) ke <b>official Examination Pattern</b> notice (careers.bhel.in) ke hisaab se khud banaye hain: Discipline 120, Test of Reasoning 50, General Knowledge 20, General English 50 — kul 240 sawal, 240 ank, 150 minute; galat jawab par −0.25. Dhyaan dein: detailed advertisement me CBE ka pattern diya hi nahi hai — pattern BHEL ke alag Examination Pattern notice se hai aur admit card ki instructions final hongi. <b>Discipline section sirf Mechanical Engineering ka hai</b> (Engineer Trainee ki sabse badi discipline); Electrical/Electronics/Civil/IT-CS/HR/Finance ke candidates ke liye Discipline section alag hoga, jabki common sections (Reasoning + GK + English = 120 sawal) sabke liye isi pattern ke hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "tgpsc-technical-model-1",
+  "exam_slug": "tgpsc-technical-posts-2026",
+  "kind": "model",
+  "title_en": "TGPSC Technical Assistant & Technical Posts — Model Paper 1 (Sample Test)",
+  "title_hi": "TGPSC Technical Assistant व Technical Posts — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "TGPSC Technical Posts",
+  "paper_en": "Model paper (sample test) on the official pattern · General Knowledge 75 · Civil (ITI Trade) 75 · 150 questions · 150 marks · 150 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · General Knowledge 75 · Civil (ITI Trade) 75 · 150 सवाल · 150 अंक · 150 मिनट",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/tgpsc-technical-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    75
+   ],
+   [
+    "Civil (ITI Trade)",
+    75
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official pattern</b> (TGPSC Notification No. 08/G/MS/2026 dated 21 December 2026: one objective paper of <b>150 questions, 150 marks, 150 minutes</b> — General Knowledge 75 and ITI Trade 75; qualifying marks OC/EWS 40%, BC 35%, SC/ST/PH 30%). These are <b>NOT</b> TGPSC's actual (previous-year) questions. The trade section here is <b>Civil (ITI Draughtsman)</b>, which covers post codes 1 to 15; Assistant Driller (code 16) candidates get Motor/Diesel Mechanism instead. In the actual exam the General Knowledge section is in English and Telugu and the trade section in English only — this practice paper is in English. The notification does <b>not mention negative marking</b>, so this practice test has none — check the hall-ticket instructions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 150 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (TGPSC Notification No. 08/G/MS/2026, 21 December 2026: <b>150 sawal, 150 ank, 150 minute</b> ka ek objective paper — General Knowledge 75 aur ITI Trade 75; qualifying ank OC/EWS 40%, BC 35%, SC/ST/PH 30%). Ye TGPSC ke asal (previous-year) questions <b>NAHI</b> hain. Trade section yahan <b>Civil (ITI Draughtsman)</b> ka hai, jo post code 1 se 15 ke liye hai; Assistant Driller (code 16) ke candidates ko Motor/Diesel Mechanism aayega. Asal exam me General Knowledge English aur Telugu me aur trade section sirf English me hota hai — ye practice paper English me hai. Notification me <b>negative marking ka ullekh nahi</b> hai, isliye is practice test me negative marking nahi hai — hall-ticket ke nirdesh zaroor dekhen."
+ },
+ {
+  "slug": "ladakh-lssssb-paper1-model-1",
+  "exam_slug": "ladakh-lssssb-graduate-level-2026",
+  "kind": "model",
+  "title_en": "Ladakh LSSSSB Graduate Level Paper-I — Model Paper 1 (Sample Test)",
+  "title_hi": "Ladakh LSSSSB Graduate Level Paper-I — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Ladakh LSSSSB Graduate Level",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I: General Intelligence 25 · General Awareness 25 · Quantitative Aptitude 25 · English Language 25 · 100 questions · 100 marks · 90 minutes · −0.25 negative",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-I: General Intelligence 25 · General Awareness 25 · Quantitative Aptitude 25 · English Language 25 · 100 सवाल · 100 अंक · 90 मिनट · −0.25 negative",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/ladakh-lssssb-paper1-model-1.json",
+  "sections": [
+   [
+    "General Intelligence",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "English Language",
+    25
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (LSSSSB Advertisement No. LSSSSB/2026/01 dated 18 December 2026: Paper-I is a tablet-based, English-medium objective test of <b>100 questions, 100 marks, 90 minutes</b>, with <b>0.25 marks deducted</b> for each wrong answer; General Intelligence, General Awareness, Quantitative Aptitude and English Language carry 25 marks each). These are <b>NOT</b> the Board's actual (previous-year) questions. Paper-I is common to all post codes and is the <b>only</b> merit paper for non-technical posts; technical posts have an additional Paper-II subject test of 100 marks, which is <b>not</b> part of this practice paper. Skill tests, where prescribed, are qualifying only.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (LSSSSB Advertisement No. LSSSSB/2026/01, 18 December 2026: Paper-I tablet-based, English-medium objective test hai — <b>100 sawal, 100 ank, 90 minute</b>, har galat jawab par <b>0.25 ank</b> katega; General Intelligence, General Awareness, Quantitative Aptitude aur English Language ke 25-25 ank hain). Ye Board ke asal (previous-year) questions <b>NAHI</b> hain. Paper-I saare post codes ke liye common hai aur non-technical posts ke liye yahi <b>ekmatra</b> merit paper hai; technical posts ke liye 100 ank ka alag Paper-II subject test bhi hota hai, jo is practice paper me <b>shamil nahi</b> hai. Skill test, jahan lagu ho, sirf qualifying hota hai."
+ },
+ {
+  "slug": "hprca-fireman-model-1",
+  "exam_slug": "hprca-fireman-sub-fire-officer-2026",
+  "kind": "model",
+  "title_en": "HPRCA Fireman — Model Paper 1 (Sample Test)",
+  "title_hi": "HPRCA Fireman — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "HPRCA Fireman",
+  "paper_en": "Model paper (sample test) on the official pattern · 120 questions · 120 marks · 90 minutes · HP GK, Everyday Science, Reasoning, Social Science, English & Hindi",
+  "paper_hi": "Official pattern par bana model paper (sample test) · 120 सवाल · 120 अंक · 90 मिनट · HP GK, Everyday Science, Reasoning, Social Science, English व Hindi",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/hprca-fireman-model-1.json",
+  "sections": [
+   [
+    "General Knowledge (HP GK & Current Affairs)",
+    35
+   ],
+   [
+    "Everyday Science",
+    20
+   ],
+   [
+    "Logical Reasoning",
+    20
+   ],
+   [
+    "Social Science",
+    15
+   ],
+   [
+    "General English",
+    15
+   ],
+   [
+    "General Hindi",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 120 questions were written by ConvertFiles on the <b>official pattern</b> (HPRCA Advertisement No. 17/2026 dated 16 December 2026: CBT/written screening test of <b>120 multiple-choice questions, 1 mark each, 1½ hours</b>, from subjects up to the level of the essential qualification, General Knowledge including Himachal Pradesh GK and current affairs, and everyday science, logical reasoning, social science, General English and General Hindi of matric standard; qualifying marks 45% General, 40% SC/ST/OBC/Wards of Freedom Fighters). These are <b>NOT</b> HPRCA's actual (previous-year) questions. This paper is at the <b>Fireman (10+2) level</b> — Sub Fire Officer candidates face graduate-level subject questions. The advertisement does <b>not give a section-wise split or mention negative marking</b>, so the section split here is our <b>model division</b> and this practice test has no negative marking — check the exam instructions. The physical standard/efficiency test that follows is qualifying.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 120 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (HPRCA Advertisement No. 17/2026, 16 December 2026: <b>120 multiple-choice sawal, har sawal 1 ank, 1½ ghante</b> ka CBT/written screening test — vishay essential qualification ke star tak, General Knowledge (Himachal Pradesh GK aur current affairs samet), aur matric star ke everyday science, logical reasoning, social science, General English aur General Hindi; qualifying ank General 45%, SC/ST/OBC/Wards of Freedom Fighters 40%). Ye HPRCA ke asal (previous-year) questions <b>NAHI</b> hain. Ye paper <b>Fireman (10+2) star</b> ka hai — Sub Fire Officer ke candidates ko graduate star ke subject sawal aayenge. Advertisement me <b>section-wise bantwara ya negative marking nahi di gayi</b>, isliye yahan ka bantwara hamara <b>model bantwara</b> hai aur is practice test me negative marking nahi hai — pariksha nirdesh zaroor dekhen. Uske baad ka physical standard/efficiency test qualifying hota hai."
  }
 ]

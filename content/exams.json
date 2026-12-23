@@ -93850,7 +93850,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "tgpsc-technical-model-1"
  },
  {
   "slug": "ladakh-lssssb-graduate-level-2026",
@@ -94049,7 +94050,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ladakh-lssssb-paper1-model-1"
  },
  {
   "slug": "hprca-fireman-sub-fire-officer-2026",
@@ -94246,7 +94248,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "hprca-fireman-model-1"
  },
  {
   "slug": "nit-jalandhar-faculty-2026",

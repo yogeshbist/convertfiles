@@ -2475,6 +2475,14 @@ def exam_meta(e, lang):
         if posts_bit:
             if last and len(name) + len(' — ' + posts_bit) + len(last) <= 60:
                 title = name + ' — ' + posts_bit + last
+            elif last and today <= d['apply_end']:
+                # GSC Dec 2026: open pages ranking 1-2 got 0 clicks when
+                # the title showed only name+posts (UKSSSC 23 imp/0 click,
+                # BOB Hindi 15/0). The click reason is the deadline, so
+                # when everything cannot fit, Apply Online + last date
+                # outrank the posts count in the title.
+                act = (' — ऑनलाइन आवेदन' if hi else ' — Apply Online') + last
+                title = _title_name(name, 60 - len(act)) + act
             elif len(name) <= 60 and re.search(r'[—–-]\s*[\d,]+\s*(?:Posts|पद)\b', name):
                 title = name  # posts already part of the name
             else:
@@ -2485,7 +2493,16 @@ def exam_meta(e, lang):
         else:
             title = _title_name(name, 60)
     else:
-        core = ' Result Out' if stage == 'result-out' else ' Result'
+        # GSC Dec 2026: result-awaited pages ranking 1-2 with a bare
+        # "Result" title got 0 clicks (BEL Ghaziabad 33 imp/0) — the
+        # result is not out, so the title must answer the real query:
+        # result kab aayega. Result-out keeps the plain label.
+        if stage == 'result-out':
+            core = ' Result Out'
+        elif hi:
+            core = ' Result कब आएगा'
+        else:
+            core = ' Result Kab Aayega'
         suffix = (' — ' + posts_bit) if posts_bit else ''
         if len(name + core + suffix) <= 60:
             title = name + core + suffix

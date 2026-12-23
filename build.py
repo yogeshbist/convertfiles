@@ -979,6 +979,91 @@ for _e in _latest:
                '<span class="lx-meta">%s</span></a>'
                % (_e['slug'], esc(_e['en']['name']), ' \u00b7 '.join(_meta)))
 index = replace_block(index, 'home:latest', ''.join(_lx))
+
+# Homepage sangam (Yogesh, 23 Dec 2026): band hone wale forms ki live
+# strip sabse upar (ascending last date), phir Latest Jobs / Results /
+# Admit Card boxes, saaf tool categories aur channel CTA — ek hi jagah.
+# Shell ek baar insert hota hai, rows home:sangam block se refresh.
+if '<!-- home:sangam -->' not in index:
+    index = index.replace('<!-- home:only -->\n',
+        '<!-- home:only -->\n'
+        '    <section class="home rv" id="home-sangam"><!-- home:sangam -->\n<!-- /home:sangam --></section>\n', 1)
+_closing = [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO][:8]
+_strip = ['<div class="closing-strip"><div class="home-h"><h2>⏰ Band hone wale forms</h2>'
+          '<a class="btn sm" href="/exam-forms/">Saare exam forms</a></div>'
+          '<p class="lead">Sabse pehle band hone wale sarkari form — last date ke kram me.</p>'
+          '<div class="closing-list">']
+for _e in _closing:
+    _strip.append('<a class="closing-card" href="/exam-forms/%s/"><span class="days">%s</span>'
+                  '<b>%s</b><span>%s%s</span></a>' % (
+                      _e['slug'], esc(days_left_text(_e['dates']['apply_end'])),
+                      esc(_e['en']['name']),
+                      ('{:,} posts · '.format(_e['posts'])) if _e.get('posts') else '',
+                      'Last date ' + dstr(_e['dates']['apply_end'])))
+_strip.append('</div></div>')
+def _home_box(title, icon, rows, foot_href, foot_label):
+    return ('<div class="home-box"><h3>%s %s</h3>%s'
+            '<p class="seo-more"><a href="%s">%s →</a></p></div>'
+            % (icon, title, ''.join(rows), foot_href, foot_label))
+_jobs_rows = ['<a class="prow" href="/exam-forms/%s/"><span><span class="nm">%s</span>'
+              '<span class="sub">Last date %s · %s</span></span></a>' % (
+                  _e['slug'], esc(_e['en']['name']), dstr(_e['dates']['apply_end']),
+                  days_left_text(_e['dates']['apply_end']))
+              for _e in _closing[:5]]
+_res_rows = []
+for _it in RESULT_ITEMS[:5]:
+    _e = _it.get('exam')
+    if _e is not None:
+        _out = exam_stage(_e) == 'result-out'
+        _href = _e['links']['result'] if _out and _e['links'].get('result') else '/exam-forms/%s/' % _e['slug']
+        _ext = ' target="_blank" rel="noopener"' if _href.startswith('http') else ''
+        _res_rows.append('<a class="prow" href="%s"%s><span><span class="nm">%s</span>'
+                         '<span class="sub">%s</span></span></a>' % (
+                             _href, _ext, esc(_e['en']['name']),
+                             'Result out' if _out else 'Result awaited'))
+    else:
+        _n = _it['notice']
+        _res_rows.append('<a class="prow" href="%s" target="_blank" rel="noopener"><span>'
+                         '<span class="nm">%s</span><span class="sub">Result out</span></span></a>'
+                         % (_n['official_url'], esc(_n['name'])))
+_adm_rows = []
+for _it in ADMIT_ITEMS[:5]:
+    _e = _it.get('exam')
+    if _e is not None:
+        _a = _e.get('admit') or {}
+        _out = _a.get('status') == 'out'
+        _href = _a['link'] if _out and _a.get('link') else '/exam-forms/%s/' % _e['slug']
+        _ext = ' target="_blank" rel="noopener"' if _href.startswith('http') else ''
+        _adm_rows.append('<a class="prow" href="%s"%s><span><span class="nm">%s</span>'
+                         '<span class="sub">%s</span></span></a>' % (
+                             _href, _ext, esc(_e['en']['name']),
+                             'Admit card out' if _out else 'Admit card expected'))
+    else:
+        _n = _it['notice']
+        _adm_rows.append('<a class="prow" href="%s" target="_blank" rel="noopener"><span>'
+                         '<span class="nm">%s</span><span class="sub">Admit card out</span></span></a>'
+                         % (_n['official_url'], esc(_n['name'])))
+_boxes = ('<div class="home-boxes">'
+          + _home_box('Latest Jobs', '📢', _jobs_rows, '/exam-forms/', 'Saare forms')
+          + _home_box('Results', '🏆', _res_rows, '/exam-results/', 'Saare results')
+          + _home_box('Admit Card', '🎫', _adm_rows, '/admit-cards/', 'Saare admit cards')
+          + '</div>')
+_cats = ('<div class="home-h"><h2>Tool categories</h2><a class="btn sm" href="/tools/">Saare tools</a></div>'
+         '<div class="tool-cats">'
+         '<a class="tool-cat" href="/compress-image/"><h3>🖼️ Photo &amp; Signature</h3><p>Photo/signature exact KB me resize, crop, passport photo — form ke size par set.</p></a>'
+         '<a class="tool-cat" href="/compress-pdf/"><h3>📄 PDF Tools</h3><p>Compress, merge, split, sign, PDF to Word — sab browser me, upload nahi.</p></a>'
+         '<a class="tool-cat" href="/formats/"><h3>🔁 File Converter</h3><p>Image, document, audio, video, font aur 3D — %d conversion pages.</p></a>'
+         '<a class="tool-cat" href="/mock-tests/"><h3>🎯 Mock Tests</h3><p>%d free tests — PYQ aur official-pattern model papers, timer ke saath.</p></a>'
+         '<a class="tool-cat" href="/exam-forms/"><h3>📝 Exam Form Centre</h3><p>%d khule sarkari form — last date, fee, photo size, official apply link.</p></a>'
+         '<a class="tool-cat" href="/blog/"><h3>📚 Blog</h3><p>How-to guides Hindi + English — har article seedha tool par le jata hai.</p></a>'
+         '</div>' % (STATS_PAIRS, len(MOCKTESTS), len(OPEN_EXAMS)))
+_chan = ('<div class="chan-cta"><div><h2>Roz ke exam update phone par pao</h2>'
+         '<p>Naya form, last date, admit card aur result — roz channel par. Free hai, spam nahi.</p></div>'
+         '<div class="chan-btns">'
+         '<a class="btn primary" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">WhatsApp Channel Join Karo</a>'
+         '<a class="btn" href="https://t.me/convertfilesin" target="_blank" rel="noopener">Telegram Channel Join Karo</a>'
+         '</div></div>')
+index = replace_block(index, 'home:sangam', ''.join(_strip) + _boxes + _cats + _chan)
 # Evergreen Govt Portal Kits strip (SEO blueprint, 6 Dec 2026): five
 # dedicated pre-set pages for the portals people use all year — PAN, EPFO,
 # Sarathi DL, Passport Seva and Scholarships. The section shell is inserted
@@ -1068,6 +1153,9 @@ index = index.replace('<a href="/blog/">Blog</a><a href="/hi/blog/"',
 # Form Help", t.me/convertfilesin, created the same day). Same
 # idempotency trick as above: the inserted link displaces the anchor
 # sequence, so re-running the build cannot insert it twice.
+if '/security.html">Security</a>' not in index:
+    index = index.replace('<a href="/privacy.html">Privacy</a>',
+                          '<a href="/security.html">Security</a><a href="/privacy.html">Privacy</a>', 1)
 index = index.replace('>Facebook</a></span>',
                       '>Facebook</a>'
                       '<a href="https://t.me/convertfilesin" '
@@ -1970,6 +2058,57 @@ def exam_share_text(e, lang, bit):
         c['name'], (' (%s posts)' % posts) if posts else '', bit, tool)
 
 
+WA_CHANNEL = 'https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q'
+TG_CHANNEL = 'https://t.me/convertfilesin'
+
+
+def channel_cta(lang, heading=True):
+    """Telegram/WhatsApp channel CTA (23 Dec 2026 sangam): roz update
+    wala audience hi asal kila hai — homepage aur exam page dono par
+    saaf jagah, share buttons se alag (ye join hai, share nahi)."""
+    hi = lang == 'hi'
+    h = ('<h2>%s</h2>' % ('Roz ke exam update phone par pao' if hi else
+                           'Get daily exam updates on your phone')) if heading else ''
+    return ('<div class="chan-cta rv"><div>%s<p>%s</p></div>'
+            '<div class="chan-btns">'
+            '<a class="btn primary" href="%s" target="_blank" rel="noopener">%s %s</a>'
+            '<a class="btn" href="%s" target="_blank" rel="noopener">%s %s</a>'
+            '</div></div>' % (
+                h,
+                'Naya form, last date, admit card aur result — roz subah channel par. Free hai, spam nahi.' if hi else
+                'New forms, last dates, admit cards and results — on the channel every day. Free, no spam.',
+                WA_CHANNEL, WA_SVG, 'WhatsApp Channel Join Karo' if hi else 'Join WhatsApp Channel',
+                TG_CHANNEL, TG_SVG, 'Telegram Channel Join Karo' if hi else 'Join Telegram Channel'))
+
+
+# Hub filter facets (23 Dec 2026): qualification aur state exams.json ke
+# asal text se nikale jate hain — koi naya data invent nahi hota. State
+# sirf tab jab board/naam me rajya ka naam saaf dikhe; warna 'All India'.
+_QUAL_RULES = [
+    ('10th', ('10th', 'matriculation', 'secondary school', 'class x')),
+    ('12th', ('12th', 'intermediate', 'higher secondary', '10+2', 'class xii')),
+    ('diploma-iti', ('diploma', 'iti', 'polytechnic')),
+    ('graduate', ('bachelor', 'graduate', 'b.tech', 'b.e.', 'b.sc', 'b.com', 'b.a.', 'degree')),
+    ('pg', ('master', 'postgraduate', 'post-graduate', 'm.tech', 'm.sc', 'phd', 'ph.d')),
+]
+_STATE_NAMES = ['Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar',
+                'Chhattisgarh', 'Delhi', 'Goa', 'Gujarat', 'Haryana',
+                'Himachal Pradesh', 'Jammu', 'Jharkhand', 'Karnataka',
+                'Kerala', 'Ladakh', 'Madhya Pradesh', 'Maharashtra',
+                'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland', 'Odisha',
+                'Punjab', 'Rajasthan', 'Sikkim', 'Tamil Nadu', 'Telangana',
+                'Tripura', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal']
+
+
+def exam_facets(e):
+    qual = (e['en'].get('qual') or '').lower()
+    quals = [k for k, pats in _QUAL_RULES if any(x in qual for x in pats)]
+    hay = (e['board_en'] + ' ' + e['en']['name']).lower()
+    state = next((st for st in _STATE_NAMES if st.lower() in hay), 'All India')
+    return ' '.join(quals), state
+
+
+
 def exam_card(e, lang, mini=False):
     c = e[lang]
     hi = lang == 'hi'
@@ -2005,12 +2144,13 @@ def exam_card(e, lang, mini=False):
         sbtn = share_btns(exam_share_text(e, lang, _bit),
                           '%s/%s' % (DOMAIN, path), lang, small=True,
                           kind='exam', slug=e['slug'])
-    return ('<article class="ecard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
+    _fq, _fs = exam_facets(e)
+    return ('<article class="ecard" data-search="%s" data-qual="%s" data-state="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
             '<span class="status-chip %s">%s</span></div>'
             '<span class="cat">%s</span><h3><a href="/%s">%s</a></h3>%s'
             '<div class="ecard-grid">%s</div>'
             '<div class="ecard-foot"><a class="btn primary" href="/%s">%s</a>%s%s</div></article>'
-            % (_search_text(e), esc(e['advt']), cls, esc(status), esc(e['board_hi' if hi else 'board_en']),
+            % (_search_text(e), esc(_fq), esc(_fs), esc(e['advt']), cls, esc(status), esc(e['board_hi' if hi else 'board_en']),
                path, esc(c['name']), tag, grid, path,
                '\u092a\u0942\u0930\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u2192' if hi else 'Full details \u2192', gbtn, sbtn))
 
@@ -2836,6 +2976,51 @@ def exam_detail(e, lang):
                     exam_path(e, 'en' if hi else 'hi'),
                     'en' if hi else 'hi', 'en' if hi else 'hi',
                     'Read in English' if hi else 'हिंदी में पढ़ो'))
+    # Unified Form Kit box (Yogesh, 23 Dec 2026 sangam): photo/signature
+    # size + exact-KB tool + mock test + official apply — ek hi jagah,
+    # page ke upar, taaki aspirant ko poora kaam ek box me mile.
+    if _stage == 'open':
+        _kit_items = []
+        _spec_txt = ' '.join(c.get('specs', [])[:2])
+        _pb = preset_tool_btn(e, lang)
+        _kit_items.append('<div class="form-kit-item"><b>%s</b><p>%s</p>%s</div>' % (
+            '📐 Photo & Signature Size' if not hi else '📐 फोटो और हस्ताक्षर Size',
+            esc(_spec_txt) if _spec_txt else ('Exact size official notice me dekho.' if hi else 'Check the exact size in the official notice.'),
+            _pb or '<a class="btn" href="/compress-image/">%s</a>' % ('Photo exact KB me resize karo' if hi else 'Resize photo to exact KB')))
+        _tf2 = 'mock' if (e.get('mock') and e['mock'] in MOCK_BY_SLUG) else \
+            ('model' if (e.get('model') and e['model'] in MOCK_BY_SLUG) else None)
+        if _tf2:
+            _kit_items.append('<div class="form-kit-item"><b>🎯 Mock Test</b><p>%s</p>'
+                              '<a class="btn" href="/mock-tests/%s/">%s</a></div>' % (
+                                  'Isi exam ka free test — timer aur instant result ke saath.' if hi else
+                                  'Free test of this exam — with timer and instant result.',
+                                  e[_tf2], 'Test shuru karo' if hi else 'Start test'))
+        _gsl = e['guide'].get(lang)
+        if _gsl and _gsl in GUIDE_BY_SLUG:
+            _kit_items.append('<div class="form-kit-item"><b>📚 %s</b><p>%s</p>'
+                              '<a class="btn" href="/%s">%s</a></div>' % (
+                                  'Blog Guide' if not hi else 'ब्लॉग Guide',
+                                  esc(GUIDE_BY_SLUG[_gsl]['teaser']),
+                                  ('hi/blog/%s/' if hi else 'blog/%s/') % _gsl,
+                                  'Guide padho' if hi else 'Read the guide'))
+        _kit_items.append('<div class="form-kit-item"><b>✅ %s</b><p>%s</p>'
+                          '<a class="btn primary" href="%s" target="_blank" rel="noopener">%s — %s ↗</a></div>' % (
+                              'Official Apply' if not hi else 'आधिकारिक Apply',
+                              ('Last date %s. Form sirf official portal par submit hota hai.' % dstr(d['apply_end'], 'hi')) if hi else
+                              ('Last date %s. The form is submitted only on the official portal.' % dstr(d['apply_end'])),
+                              e['links']['apply'],
+                              'Apply Online' if not hi else 'ऑनलाइन आवेदन करो', esc(e['portal'])))
+        body.append('<div class="form-kit rv"><h2>%s</h2><p>%s</p>'
+                    '<div class="form-kit-grid">%s</div>'
+                    '<p class="mt-small">%s <a href="/%ssecurity.html">%s</a></p></div>' % (
+                        'Form Kit — sab kuch ek jagah, free' if hi else 'Form Kit — everything in one place, free',
+                        'Photo, signature, mock test aur official apply — is exam ka poora saathi, bina upload, bina sign-up.' if hi else
+                        'Photo, signature, mock test and the official apply link — this exam\u2019s complete companion, no upload, no sign-up.',
+                        ''.join(_kit_items),
+                        'Tumhari file upload hi nahi hoti — sab browser me banta hai.' if hi else
+                        'Your file is never uploaded — everything is made in your browser.',
+                        'hi/' if hi else '',
+                        'Security page dekho' if hi else 'See the security page'))
     if e.get('admit_page') and _admit:
         # Admit-card pages lead with the download block (blueprint 7.1):
         # status badge + official CTA, the exam-hall utility strip and,
@@ -3027,16 +3212,7 @@ def exam_detail(e, lang):
         body.append('<p class="mt-examlink"><a class="btn" href="/stories/%s/">📖 %s</a></p>' % (
             e['slug'], 'Web Story — 5 slides me is exam ki poori jankari' if hi else
             'Web Story — this exam in 5 quick slides'))
-    # Channel join block (Yogesh, 3 Dec): every exam page carries the two
-    # channel buttons near the Form Kit / Apply area, so a one-time visitor
-    # can become a daily follower. Same markup on the mock-test pages.
-    body.append(('<h2>%s</h2><div class="chan-join">'
-                '<a class="btn primary" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">' + WA_SVG + ' WhatsApp Channel Join Karo</a>'
-                '<a class="btn" href="https://t.me/convertfilesin" target="_blank" rel="noopener">' + TG_SVG + ' Telegram Channel Join Karo</a></div>'
-                '<p class="mt-small">%s</p>') % (
-                    'Roz update phone par pao — channel join karo' if hi else 'Get daily updates on your phone — join our channels',
-                    'नए forms, last dates, admit cards और results — रोज़ सीधे तुम्हारे phone पर, बिल्कुल free।' if hi else
-                    'New forms, last dates, admit cards and results — daily, straight to your phone, completely free.'))
+    body.append(channel_cta(lang))
     if _stage == 'open':
         # The Form Kit, mistake list and apply steps only make sense while
         # the form can still be filled; a closed exam's page must not
@@ -3226,8 +3402,22 @@ for _lang in ('en', 'hi'):
                       '<div class="hub-main">%s%s</div></div>' % (_panels, _grid_html, _none))
     else:
         _main_html = _grid_html + _none
+    _states = sorted({exam_facets(_e)[1] for _e in EXAMS_SORTED})
+    _qual_opts = [('all', 'Sab qualification' if _hi else 'All qualifications'),
+                  ('10th', '10th pass'), ('12th', '12th pass'),
+                  ('diploma-iti', 'Diploma / ITI'),
+                  ('graduate', 'Graduate'), ('pg', 'PG / Master')]
+    _filters = ('<div class="hub-filters">'
+                '<label>%s<select id="qualFilter">%s</select></label>'
+                '<label>%s<select id="stateFilter"><option value="all">%s</option>%s</select></label>'
+                '</div>' % (
+                    'योग्यता' if _hi else 'Qualification',
+                    ''.join('<option value="%s">%s</option>' % (v, esc(t)) for v, t in _qual_opts),
+                    'राज्य' if _hi else 'State',
+                    'सभी राज्य / All India' if _hi else 'All states / All India',
+                    ''.join('<option value="%s">%s</option>' % (esc(st), esc(st)) for st in _states)))
     _hb = ['<section class="seo hub exam-hub">', _hc,
-           _search,
+           _search, _filters,
            exam_tabs('forms', _lang),
            '<p class="lead">%s</p>' % (
                'अभी खुले हुए सभी सरकारी परीक्षा फॉर्म एक ही जगह — हर सरकारी भर्ती के लिए online form की अंतिम तिथि, शुल्क, correction window, सही फोटो-हस्ताक्षर size और आधिकारिक apply link, साथ में apply करने से पहले फाइलें तैयार करने के फ्री टूल। बिना sign-up, बिल्कुल फ्री। किसी भी परीक्षा पर click करो — उसका पूरा पेज खुलेगा।' if _hi else
@@ -4236,9 +4426,77 @@ for name in ['about', 'privacy', 'terms', 'contact', 'support']:
     for k, v in {'title': title, 'description': desc, 'path': name + '.html', 'domain': DOMAIN, 'v': VER, 'robots': '',
                  'head': site_head(), 'content': content}.items():
         page = page.replace('{{%s}}' % k, v)
-    for k, v in {'email': SITE.get('contact_email', ''), 'date': TODAY, 'host': HOST}.items():
+    for k, v in {'email': SITE.get('contact_email', ''), 'date': TODAY, 'host': HOST,
+                 'exams': '{:,}'.format(len(EXAMS)), 'tests': '{:,}'.format(len(MOCKTESTS)),
+                 'pairs': '{:,}'.format(STATS_PAIRS),
+                 'articles': '{:,}'.format(len(CONTENT['GUIDES']))}.items():
         page = page.replace('{{%s}}' % k, v)
     write(name + '.html', page)
+
+
+# Security / trust pages (Yogesh, 23 Dec 2026 sangam): "file upload hi
+# nahi hoti" zor se, EN + HI, asli numbers ke saath. Koi jhootha badge
+# nahi — jo sach hai wahi, aur khud check karne ka tareeka bhi.
+for _slang in ('en', 'hi'):
+    _shi = _slang == 'hi'
+    _spath = 'hi/security.html' if _shi else 'security.html'
+    if _shi:
+        _stitle = 'सुरक्षा — आपकी फाइल upload ही नहीं होती'
+        _sdesc = 'ConvertFiles पर कोई फाइल upload नहीं होती। हर conversion आपके browser में होता है — Aadhaar, certificate और photo आपके device से बाहर नहीं जाते। खुद check करने का तरीका भी दिया है।'
+        _sbody = """<h1>सुरक्षा — आपकी फाइल upload ही नहीं होती</h1>
+<p class="upd">आखिरी update {{date}} &middot; {{host}}</p>
+<div class="card"><p><strong>Seedhi baat:</strong> dusri websites aapki file apne server par le jaati hain, wahan convert karti hain aur kuch samay copy rakhti hain. ConvertFiles par file jaati hi nahi — conversion aapke browser ke andar, aapke phone/computer par hota hai. Jo cheez gayi hi nahi, use delete karne ka sawal hi nahi uthta.</p></div>
+<div class="trust-grid">
+<div class="trust-card"><b>0</b><span>files uploaded — kabhi nahi</span></div>
+<div class="trust-card"><b>{{exams}}</b><span>sarkari exams Exam Form Centre me</span></div>
+<div class="trust-card"><b>{{tests}}</b><span>free mock tests</span></div>
+<div class="trust-card"><b>{{pairs}}</b><span>converter pages, har ek ki apni guide</span></div>
+</div>
+<h2>Khud check karo — 1 minute me</h2>
+<ol><li>Browser me developer tools kholo (F12), Network tab par jao.</li>
+<li>Yahan koi file convert karo.</li>
+<li>Dekho: converter ki library pehli baar aayegi, lekin aapki file kahin jaati hui nahi dikhegi — koi request use bahar nahi le jaati.</li></ol>
+<h2>Exam form ke documents ke liye kyun surakshit hai</h2>
+<p>Aadhaar, certificate, photo, signature — ye sabse nazuk documents hain. Yahan ye aapke device se bahar nahi jaate, isliye kisi server par inki copy banti hi nahi. Form hamesha sirf official sarkari portal par submit hota hai; ConvertFiles koi sarkari website nahi hai aur yahan koi form submit nahi hota.</p>
+<h2>Kya collect hota hai</h2>
+<p>Naam, email, account — kuch nahi manga jata. Convert ki hui file ki copy sirf aapke browser me rehti hai (My files tab), "Clear all" se hat jati hai. Poori detail <a href="/privacy.html">Privacy Policy</a> me hai.</p>
+<p><a class="btn primary" href="/exam-forms/">Exam forms dekho</a> <a class="btn" href="/tools/">Saare tools</a> <a class="btn" href="/security.html" hreflang="en" lang="en">Read in English</a></p>"""
+    else:
+        _stitle = 'Security — Your File Is Never Uploaded'
+        _sdesc = 'No file is ever uploaded on ConvertFiles. Every conversion runs inside your browser — your Aadhaar, certificates and photos never leave your device. Includes how to check it yourself.'
+        _sbody = """<h1>Security — your file is never uploaded</h1>
+<p class="upd">Last updated {{date}} &middot; {{host}}</p>
+<div class="card"><p><strong>The short version:</strong> other websites take your file to their server, convert it there and keep a copy for a while. On ConvertFiles the file never goes anywhere — conversion happens inside your browser, on your own phone or computer. What was never sent never needs deleting.</p></div>
+<div class="trust-grid">
+<div class="trust-card"><b>0</b><span>files uploaded — ever</span></div>
+<div class="trust-card"><b>{{exams}}</b><span>sarkari exams in the Exam Form Centre</span></div>
+<div class="trust-card"><b>{{tests}}</b><span>free mock tests</span></div>
+<div class="trust-card"><b>{{pairs}}</b><span>converter pages, each with its own guide</span></div>
+</div>
+<h2>Check it yourself — in one minute</h2>
+<ol><li>Open your browser developer tools (F12) and go to the Network tab.</li>
+<li>Convert any file here.</li>
+<li>Watch: the converter library is fetched the first time, but no request carries your file out.</li></ol>
+<h2>Why this matters for exam documents</h2>
+<p>Aadhaar, certificates, photos and signatures are your most sensitive documents. Here they never leave your device, so no copy of them exists on any server. Forms are always submitted only on the official government portal; ConvertFiles is not a government website and no form is submitted here.</p>
+<h2>What is collected</h2>
+<p>No name, email or account is ever asked for. A copy of each converted file stays only in your browser (the My files tab) and "Clear all" removes it. Full detail is in the <a href="/privacy.html">Privacy Policy</a>.</p>
+<p><a class="btn primary" href="/exam-forms/">See exam forms</a> <a class="btn" href="/tools/">All tools</a> <a class="btn" href="/hi/security.html" hreflang="hi" lang="hi">हिंदी में पढ़ो</a></p>"""
+    _spage = shell
+    _shl = ('<link rel="alternate" hreflang="en" href="%s/security.html">'
+            '<link rel="alternate" hreflang="hi" href="%s/hi/security.html">'
+            '<link rel="alternate" hreflang="x-default" href="%s/security.html">') % (DOMAIN, DOMAIN, DOMAIN)
+    for k, v in {'title': _stitle, 'description': _sdesc, 'path': _spath,
+                 'domain': DOMAIN, 'v': VER, 'robots': '', 'head': site_head() + _shl,
+                 'content': _sbody}.items():
+        _spage = _spage.replace('{{%s}}' % k, v)
+    for k, v in {'email': SITE.get('contact_email', ''), 'date': TODAY, 'host': HOST,
+                 'exams': '{:,}'.format(len(EXAMS)), 'tests': '{:,}'.format(len(MOCKTESTS)),
+                 'pairs': '{:,}'.format(STATS_PAIRS)}.items():
+        _spage = _spage.replace('{{%s}}' % k, v)
+    if _shi:
+        _spage = _spage.replace('<html lang="en">', '<html lang="hi">', 1)
+    write(_spath, _spage)
 
 nf = shell
 for k, v in {'title': 'Page not found', 'description': 'That link does not go anywhere. Head back to Convert Files to convert images, PDF, Word, Excel, audio, video and 3D models for free.', 'path': '404.html', 'domain': DOMAIN, 'v': VER, 'head': site_head(),
@@ -4483,6 +4741,11 @@ LLMS = """# ConvertFiles.in
 - Compress image to 40 KB: https://convertfiles.in/compress-image-to-40kb/
 - Resize image: https://convertfiles.in/resize-image/
 - Remove EXIF data: https://convertfiles.in/remove-exif/
+
+## Trust
+- Security (English): https://convertfiles.in/security.html
+- Security (Hindi): https://convertfiles.in/hi/security.html
+- About: https://convertfiles.in/about.html
 
 ## Notes
 - Everything on ConvertFiles.in is free; no account or sign-up is needed.

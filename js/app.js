@@ -632,6 +632,27 @@
     again.onclick = function () { $('#file').click(); };
     acts.appendChild(dl); acts.appendChild(again);
     body.appendChild(acts);
+    /* Chain buttons (23 Dec 2026): result ke baad agla kadam wahi se —
+       photo bana to signature, PDF bana to compress/merge. Sirf link
+       hain, conversion flow nahi badla. */
+    var chain = el('div', 'done-chain');
+    var imgExt = ['jpg','jpeg','png','webp','avif','heic','bmp','gif','tiff'];
+    var links = [];
+    if (imgExt.indexOf(rec.targetExt) !== -1) {
+      links = [['/compress-image/', 'Photo exact KB me resize karo'],
+               ['/resize-image/', 'Signature size banao'],
+               ['/exam-forms/', 'Exam form dekho']];
+    } else if (rec.targetExt === 'pdf') {
+      links = [['/compress-pdf/', 'PDF compress karo'],
+               ['/merge-pdf/', 'PDF merge karo'],
+               ['/exam-forms/', 'Exam form dekho']];
+    } else {
+      links = [['/tools/', 'Aur tools dekho'], ['/exam-forms/', 'Exam form dekho']];
+    }
+    links.forEach(function (l) {
+      var a = el('a', 'btn sm', l[1]); a.href = l[0]; chain.appendChild(a);
+    });
+    body.appendChild(chain);
 
     var saved = el('div', 'done-saved');
     if (rec.id) {
@@ -1692,11 +1713,20 @@
   var rcount = document.getElementById('examCountR');
   var rnone = document.getElementById('examNoneR');
   var words = [];
+  var qualSel = document.getElementById('qualFilter');
+  var stateSel = document.getElementById('stateFilter');
   function paint(list, countEl, noneEl) {
     var shown = 0;
     for (var i = 0; i < list.length; i++) {
       var hay = list[i].getAttribute('data-search') || '';
       var ok = true;
+      if (qualSel && qualSel.value !== 'all') {
+        var qv = (list[i].getAttribute('data-qual') || '').split(' ');
+        if (qv.indexOf(qualSel.value) === -1) ok = false;
+      }
+      if (ok && stateSel && stateSel.value !== 'all') {
+        if ((list[i].getAttribute('data-state') || '') !== stateSel.value) ok = false;
+      }
       for (var j = 0; j < words.length; j++) {
         if (hay.indexOf(words[j]) === -1) { ok = false; break; }
       }
@@ -1727,11 +1757,15 @@
     if (rcards.length) paint(rcards, rcount, rnone);
   }
   input.addEventListener('input', apply);
+  if (qualSel) qualSel.addEventListener('change', apply);
+  if (stateSel) stateSel.addEventListener('change', apply);
   input.addEventListener('keydown', function (ev) {
     if (ev.key === 'Enter') { ev.preventDefault(); apply(); grid.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   });
   if (clear) clear.addEventListener('click', function () {
     input.value = '';
+    if (qualSel) qualSel.value = 'all';
+    if (stateSel) stateSel.value = 'all';
     apply();
     input.focus();
   });

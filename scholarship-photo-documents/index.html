@@ -131,7 +131,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/css/app.css?v=4118d5ab" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=4118d5ab"></noscript>
+<link rel="preload" href="/css/app.css?v=9eb1a1b0" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=9eb1a1b0"></noscript>
 <!-- site:head -->
 <meta name="p:domain_verify" content="25a2197cf2b38fa34d24fcda0df57851">
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
@@ -292,6 +292,7 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="/tools/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Scholarship photo &amp; document resizer (UP + NSP)</span></nav>
 <p class="lead">Two portals, two different checks. On the UP Scholarship portal (scholarship.up.gov.in) the student’s photograph must be a JPG of at most 20 KB — you upload it after logging in again once the form is filled. On the National Scholarship Portal (scholarships.gov.in), the uploaded documents — marksheet, income and caste certificates, bank passbook — must be PDF or JPEG and readable; the scheme FAQs and manuals put each document at not more than 200 KB. The compressor above is set to 20 KB for the photo; for documents, make each file with the PDF tools linked below and keep it under 200 KB. Nothing is uploaded: the work happens inside your browser, on your own device.</p>
 <p>🔒 <b>100% browser-based, nothing uploaded.</b> This tool runs entirely on your own device — your file is never sent, stored or seen by anyone, and there is no server copy to delete afterwards.</p>
+<figure class="spec-chart"><img src="/assets/spec-charts/scholarship-photo-documents.svg" width="800" height="280" alt="Scholarship Photo &amp; Document Size Chart: UP Scholarship photo — JPG · max 20 KB; NSP documents — PDF / JPEG · max 200 KB each; Upload — UP portal: log out, log in again, then upload" loading="lazy"><figcaption>Scholarship Photo &amp; Document Size Chart</figcaption></figure>
 <h2>How to use it</h2><ol class="howto"><li><b>Add the photo</b> A recent passport-style photo, face straight and clear. JPG, PNG, WebP and HEIC all work.</li><li><b>Compress to 20 KB</b> 20 KB is already filled in — the UP Scholarship limit, and safely inside every NSP photo limit too.</li><li><b>Upload after re-login</b> On the UP portal, log out and log in again, then upload the photo. For NSP documents, prepare each certificate as a readable PDF or JPG under 200 KB.</li></ol>
 <h2>Questions</h2><dl class="faq-list"><dt>What is the photo size for UP Scholarship?</dt><dd>A JPG photograph of at most 20 KB, uploaded on scholarship.up.gov.in after you log out and log in again following the form fill. Keep the face clear and the background plain — the institute verifies this photo.</dd><dt>What is the document size limit on NSP?</dt><dd>Each uploaded document should be a PDF or JPEG that is clearly readable; NSP scheme FAQs and the user manual state not more than 200 KB per document. Some schemes show a higher window on the live form, but a file under 200 KB is accepted everywhere.</dd><dt>Which documents does NSP ask for?</dt><dd>It depends on the scheme, but usually: previous year’s marksheet, income certificate, caste/category certificate if applicable, bank passbook first page, and a bonafide certificate from your institute. Each one is a separate upload with its own size check.</dd><dt>My certificate scan is over 200 KB. What do I do?</dt><dd>If it is a PDF, run it through our Compress PDF tool set to 200 KB. If it is a photo of the certificate, use Images to PDF and then compress — and check the result is still readable before uploading, because NSP rejects unreadable documents.</dd></dl>
 <h2>Related tools</h2><div class="rel"><a href="/epfo-passbook-pdf/">EPFO passbook PDF compressor (under 500 KB)</a><a href="/compress-pdf-to-200kb/">Free PDF compressor to 200 KB</a><a href="/images-to-pdf/">Images to one PDF</a><a href="/compress-image-to-20kb/">Free image compressor to 20 KB</a><a href="/compress-image/">Compress image to a size</a><a href="/pan-card-photo-signature-size/">PAN card photo &amp; signature size maker</a></div>
@@ -379,16 +380,16 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=4118d5ab"></script>
-<script defer src="/js/encoders.js?v=4118d5ab"></script>
-<script defer src="/js/docmodel.js?v=4118d5ab"></script>
-<script defer src="/js/convert.js?v=4118d5ab"></script>
-<script defer src="/js/db.js?v=4118d5ab"></script>
-<script defer src="/js/lang.js?v=4118d5ab"></script>
-<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=4118d5ab"><\/script>')</script>
-<script defer src="/js/app.js?v=4118d5ab"></script>
-<script defer src="/js/theme.js?v=4118d5ab"></script>
-<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=4118d5ab" defer></script><script defer src="/js/imaging.js?v=4118d5ab"></script>
-<script defer src="/js/tools.js?v=4118d5ab"></script>
+<script defer src="/js/formats.js?v=9eb1a1b0"></script>
+<script defer src="/js/encoders.js?v=9eb1a1b0"></script>
+<script defer src="/js/docmodel.js?v=9eb1a1b0"></script>
+<script defer src="/js/convert.js?v=9eb1a1b0"></script>
+<script defer src="/js/db.js?v=9eb1a1b0"></script>
+<script defer src="/js/lang.js?v=9eb1a1b0"></script>
+<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=9eb1a1b0"><\/script>')</script>
+<script defer src="/js/app.js?v=9eb1a1b0"></script>
+<script defer src="/js/theme.js?v=9eb1a1b0"></script>
+<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=9eb1a1b0" defer></script><script defer src="/js/imaging.js?v=9eb1a1b0"></script>
+<script defer src="/js/tools.js?v=9eb1a1b0"></script>
 </body>
 </html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="336" viewBox="0 0 800 336" role="img">
+<rect width="800" height="336" rx="24" fill="#17222F"/>
+<rect width="800" height="6" fill="#38BDF8"/>
+<text x="36" y="52" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#E9F0F7">PAN Card Photo &amp; Signature Size Chart</text>
+<text x="36" y="120" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Photo (UTIITSL)</text>
+<text x="764" y="120" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">213 × 213 px · max 30 KB</text>
+<line x1="36" x2="764" y1="140" y2="140" stroke="#26384C" stroke-width="1"/>
+<text x="36" y="176" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Signature (UTIITSL)</text>
+<text x="764" y="176" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">400 × 200 px · max 60 KB</text>
+<line x1="36" x2="764" y1="196" y2="196" stroke="#26384C" stroke-width="1"/>
+<text x="36" y="232" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Resolution</text>
+<text x="764" y="232" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">300 DPI · JPG</text>
+<line x1="36" x2="764" y1="252" y2="252" stroke="#26384C" stroke-width="1"/>
+<text x="36" y="288" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Protean DSC route</text>
+<text x="764" y="288" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">Photo max 20 KB · Signature max 10 KB</text>
+<text x="36" y="318" font-family="system-ui,sans-serif" font-size="16" fill="#94A9BC">convertfiles.in — free, nothing uploaded</text>
+</svg>

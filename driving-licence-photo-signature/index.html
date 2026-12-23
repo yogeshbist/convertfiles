@@ -131,7 +131,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/css/app.css?v=4118d5ab" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=4118d5ab"></noscript>
+<link rel="preload" href="/css/app.css?v=9eb1a1b0" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=9eb1a1b0"></noscript>
 <!-- site:head -->
 <meta name="p:domain_verify" content="25a2197cf2b38fa34d24fcda0df57851">
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
@@ -292,6 +292,7 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="/tools/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Driving licence photo &amp; signature maker (Sarathi)</span></nav>
 <p class="lead">Sarathi’s own upload guideline — “Photo and Signature Scan &amp; Upload Process” on parivahan.gov.in — asks for a recent colour photo of 35 × 45 mm, at least 420 × 525 pixels, as a JPG between 10 and 20 KB, scanned at 300 DPI on a light background. The signature is 256 × 64 pixels, also 10–20 KB, signed in black ink on white paper. The compressor above is set to 20 KB; crop the photo tall (420 × 525) and the signature wide (256 × 64). Some states take the photo at the RTO instead — if your state does, the portal will not show you an upload step. Nothing is uploaded: the work happens inside your browser, on your own device.</p>
 <p>🔒 <b>100% browser-based, nothing uploaded.</b> This tool runs entirely on your own device — your file is never sent, stored or seen by anyone, and there is no server copy to delete afterwards.</p>
+<figure class="spec-chart"><img src="/assets/spec-charts/driving-licence-photo-signature.svg" width="800" height="280" alt="Sarathi Driving Licence Photo &amp; Signature Size Chart: Photo — 420 × 525 px (35 × 45 mm) · 10–20 KB; Signature — 256 × 64 px · 10–20 KB; Format — JPG · 300 DPI · light background" loading="lazy"><figcaption>Sarathi Driving Licence Photo &amp; Signature Size Chart</figcaption></figure>
 <h2>How to use it</h2><ol class="howto"><li><b>Add the photo</b> A colour photo from the last 6 months, facing the camera, on a light background. JPG, PNG, WebP and HEIC all work.</li><li><b>Crop to the Sarathi frame</b> Crop the photo to 420 × 525 pixels (35 × 45 mm) and keep the target at 20 KB — the result lands inside the 10–20 KB window.</li><li><b>Do the signature too</b> Sign in black ink on plain white paper, photograph it, crop to 256 × 64 pixels and compress to under 20 KB the same way.</li></ol>
 <h2>Questions</h2><dl class="faq-list"><dt>What is the photo size for a driving licence on Sarathi?</dt><dd>35 × 45 mm, at least 420 × 525 pixels, JPG between 10 KB and 20 KB, in colour on a light background, taken within the last 6 months — from Sarathi’s official Photo and Signature Scan &amp; Upload Process guideline.</dd><dt>What is the signature size for Sarathi?</dt><dd>256 × 64 pixels, JPG between 10 KB and 20 KB. Sign with a black pen on plain white paper and scan or photograph it straight, without shadows.</dd><dt>The portal for my state has no photo upload. Why?</dt><dd>In some states the photo and signature are captured at the RTO during your visit, so the online form skips the upload. The application itself is still filed online on Sarathi.</dd><dt>My photo is under 10 KB. Is that a problem?</dt><dd>Sarathi’s window is 10–20 KB, so a file under 10 KB can also be refused. If your result comes out under 10 KB, export it at a higher quality or larger pixel size so it lands inside the window.</dd></dl>
 <h2>Related tools</h2><div class="rel"><a href="/pan-card-photo-signature-size/">PAN card photo &amp; signature size maker</a><a href="/passport-photo-india/">Indian passport photo maker (2 × 2 inch)</a><a href="/passport-photo/">Passport photo maker</a><a href="/compress-image-to-20kb/">Free image compressor to 20 KB</a><a href="/compress-image/">Compress image to a size</a><a href="/resize-image/">Resize image</a></div>
@@ -379,16 +380,16 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=4118d5ab"></script>
-<script defer src="/js/encoders.js?v=4118d5ab"></script>
-<script defer src="/js/docmodel.js?v=4118d5ab"></script>
-<script defer src="/js/convert.js?v=4118d5ab"></script>
-<script defer src="/js/db.js?v=4118d5ab"></script>
-<script defer src="/js/lang.js?v=4118d5ab"></script>
-<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=4118d5ab"><\/script>')</script>
-<script defer src="/js/app.js?v=4118d5ab"></script>
-<script defer src="/js/theme.js?v=4118d5ab"></script>
-<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=4118d5ab" defer></script><script defer src="/js/imaging.js?v=4118d5ab"></script>
-<script defer src="/js/tools.js?v=4118d5ab"></script>
+<script defer src="/js/formats.js?v=9eb1a1b0"></script>
+<script defer src="/js/encoders.js?v=9eb1a1b0"></script>
+<script defer src="/js/docmodel.js?v=9eb1a1b0"></script>
+<script defer src="/js/convert.js?v=9eb1a1b0"></script>
+<script defer src="/js/db.js?v=9eb1a1b0"></script>
+<script defer src="/js/lang.js?v=9eb1a1b0"></script>
+<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=9eb1a1b0"><\/script>')</script>
+<script defer src="/js/app.js?v=9eb1a1b0"></script>
+<script defer src="/js/theme.js?v=9eb1a1b0"></script>
+<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=9eb1a1b0" defer></script><script defer src="/js/imaging.js?v=9eb1a1b0"></script>
+<script defer src="/js/tools.js?v=9eb1a1b0"></script>
 </body>
 </html>

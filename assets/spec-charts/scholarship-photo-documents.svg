@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img">
+<rect width="800" height="280" rx="24" fill="#17222F"/>
+<rect width="800" height="6" fill="#38BDF8"/>
+<text x="36" y="52" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#E9F0F7">Scholarship Photo &amp; Document Size Chart</text>
+<text x="36" y="120" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">UP Scholarship photo</text>
+<text x="764" y="120" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">JPG · max 20 KB</text>
+<line x1="36" x2="764" y1="140" y2="140" stroke="#26384C" stroke-width="1"/>
+<text x="36" y="176" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">NSP documents</text>
+<text x="764" y="176" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">PDF / JPEG · max 200 KB each</text>
+<line x1="36" x2="764" y1="196" y2="196" stroke="#26384C" stroke-width="1"/>
+<text x="36" y="232" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Upload</text>
+<text x="764" y="232" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">UP portal: log out, log in again, then upload</text>
+<text x="36" y="262" font-family="system-ui,sans-serif" font-size="16" fill="#94A9BC">convertfiles.in — free, nothing uploaded</text>
+</svg>

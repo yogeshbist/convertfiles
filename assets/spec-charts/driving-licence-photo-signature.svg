@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img">
+<rect width="800" height="280" rx="24" fill="#17222F"/>
+<rect width="800" height="6" fill="#38BDF8"/>
+<text x="36" y="52" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#E9F0F7">Sarathi Driving Licence Photo &amp; Signature Size Chart</text>
+<text x="36" y="120" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Photo</text>
+<text x="764" y="120" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">420 × 525 px (35 × 45 mm) · 10–20 KB</text>
+<line x1="36" x2="764" y1="140" y2="140" stroke="#26384C" stroke-width="1"/>
+<text x="36" y="176" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Signature</text>
+<text x="764" y="176" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">256 × 64 px · 10–20 KB</text>
+<line x1="36" x2="764" y1="196" y2="196" stroke="#26384C" stroke-width="1"/>
+<text x="36" y="232" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#94A9BC">Format</text>
+<text x="764" y="232" text-anchor="end" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#7DD3FC">JPG · 300 DPI · light background</text>
+<text x="36" y="262" font-family="system-ui,sans-serif" font-size="16" fill="#94A9BC">convertfiles.in — free, nothing uploaded</text>
+</svg>

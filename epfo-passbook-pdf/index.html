@@ -131,7 +131,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/css/app.css?v=4118d5ab" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=4118d5ab"></noscript>
+<link rel="preload" href="/css/app.css?v=9eb1a1b0" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=9eb1a1b0"></noscript>
 <!-- site:head -->
 <meta name="p:domain_verify" content="25a2197cf2b38fa34d24fcda0df57851">
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
@@ -292,6 +292,7 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="/tools/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>EPFO passbook PDF compressor (under 500 KB)</span></nav>
 <p class="lead">For an online claim on the EPFO Unified Member Portal — Form 19 (final settlement), Form 10C (pension withdrawal) or Form 31 (advance) — you upload a scanned copy of your bank passbook’s first page or a cancelled cheque as a PDF of at most 500 KB. The compressor above is already set to 500 KB. Your name, account number and IFSC code must stay readable after compression, because the claim is verified from this file. Nothing is uploaded: the work happens inside your browser, on your own device.</p>
 <p>🔒 <b>100% browser-based, nothing uploaded.</b> This tool runs entirely on your own device — your file is never sent, stored or seen by anyone, and there is no server copy to delete afterwards.</p>
+<figure class="spec-chart"><img src="/assets/spec-charts/epfo-passbook-pdf.svg" width="800" height="280" alt="EPFO Claim Document Size Chart: Passbook / cancelled cheque — PDF · max 500 KB; Claim forms — Form 19 · 10C · 31; Must stay readable — Name · Account number · IFSC" loading="lazy"><figcaption>EPFO Claim Document Size Chart</figcaption></figure>
 <h2>How to use it</h2><ol class="howto"><li><b>Add the PDF</b> The scanned passbook first page or cancelled cheque. If you only have a photo of it, use our Images to PDF tool first, then come back here.</li><li><b>Compress to 500 KB</b> 500 KB is already filled in as the target. The Light mode keeps text sharp while it shrinks the scans inside.</li><li><b>Check, then upload</b> Open the result and zoom into the account number and IFSC — if you can read them, the EPFO verifier can too. Then upload it on the portal.</li></ol>
 <h2>Questions</h2><dl class="faq-list"><dt>What is the EPFO claim document size limit?</dt><dd>The Unified Member Portal asks for the bank passbook or cancelled cheque as a PDF of at most 500 KB for online claims (Form 19, 10C and 31). Some older claim routes and joint-declaration uploads allow up to 1 MB, but 500 KB passes everywhere.</dd><dt>Passbook or cancelled cheque — which should I upload?</dt><dd>Either works: the first page of the bank passbook (with your name, account number and IFSC printed) or a cancelled cheque with the same details printed. A cheque with nothing printed on it is a common reason for claim rejection.</dd><dt>My scan is a JPG, not a PDF. What do I do?</dt><dd>EPFO claim uploads ask for PDF. Convert the photo with our Images to PDF tool, then compress the PDF here to under 500 KB and upload that.</dd><dt>Why was my EPFO claim rejected?</dt><dd>The most common reasons are an unreadable passbook scan, a name that does not match the UAN record, and a file over the size limit. Fix the size here, and check the name spelling against your UAN profile before resubmitting.</dd></dl>
 <h2>Related tools</h2><div class="rel"><a href="/pan-card-photo-signature-size/">PAN card photo &amp; signature size maker</a><a href="/compress-pdf-to-500kb/">Free PDF compressor to 500 KB</a><a href="/images-to-pdf/">Images to one PDF</a><a href="/compress-pdf/">Compress PDF to a size</a><a href="/merge-pdf/">Merge PDF</a><a href="/scholarship-photo-documents/">Scholarship photo &amp; document resizer (UP + NSP)</a></div>
@@ -379,16 +380,16 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=4118d5ab"></script>
-<script defer src="/js/encoders.js?v=4118d5ab"></script>
-<script defer src="/js/docmodel.js?v=4118d5ab"></script>
-<script defer src="/js/convert.js?v=4118d5ab"></script>
-<script defer src="/js/db.js?v=4118d5ab"></script>
-<script defer src="/js/lang.js?v=4118d5ab"></script>
-<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=4118d5ab"><\/script>')</script>
-<script defer src="/js/app.js?v=4118d5ab"></script>
-<script defer src="/js/theme.js?v=4118d5ab"></script>
-<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=4118d5ab" defer></script><script defer src="/js/imaging.js?v=4118d5ab"></script>
-<script defer src="/js/tools.js?v=4118d5ab"></script>
+<script defer src="/js/formats.js?v=9eb1a1b0"></script>
+<script defer src="/js/encoders.js?v=9eb1a1b0"></script>
+<script defer src="/js/docmodel.js?v=9eb1a1b0"></script>
+<script defer src="/js/convert.js?v=9eb1a1b0"></script>
+<script defer src="/js/db.js?v=9eb1a1b0"></script>
+<script defer src="/js/lang.js?v=9eb1a1b0"></script>
+<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=9eb1a1b0"><\/script>')</script>
+<script defer src="/js/app.js?v=9eb1a1b0"></script>
+<script defer src="/js/theme.js?v=9eb1a1b0"></script>
+<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=9eb1a1b0" defer></script><script defer src="/js/imaging.js?v=9eb1a1b0"></script>
+<script defer src="/js/tools.js?v=9eb1a1b0"></script>
 </body>
 </html>

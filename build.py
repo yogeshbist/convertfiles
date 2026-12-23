@@ -789,6 +789,284 @@ def exam_path(e, lang):
     return ('hi/exam-forms/%s/' if lang == 'hi' else 'exam-forms/%s/') % e['slug']
 
 
+# ------------------------------------------------- Phase B (24 Dec 2026)
+# Homepage prime slots (closing strip, exam cards, Latest Exams, Latest
+# Jobs box) carry major exams only: a known vacancy of 100+ posts. A tiny
+# or unknown vacancy still gets its hub card and detail page — it just
+# never leads the homepage. (Before this, the closing strip led with a
+# 13-post form purely because its last date was nearest.)
+PRIME_MIN_POSTS = 100
+
+
+def _is_prime(e):
+    return bool(e.get('posts')) and e['posts'] >= PRIME_MIN_POSTS
+
+
+# Status tags: only what the data itself proves today — a result/admit
+# card actually out, a correction window actually running, or the exam's
+# own note/tagline saying the last date was extended (and still ahead).
+_EXTENDED_RE = re.compile(
+    r'(last date|date|applications?|apply online|registration)'
+    r'[^.;]{0,50}?\bextended\b|\bextended to \d|\(extended\)', re.I)
+
+
+def status_tags(e, lang):
+    hi = lang == 'hi'
+    today = _ist_today().isoformat()
+    d = e['dates']
+    tags = []
+    if exam_stage(e) == 'result-out':
+        tags.append(('result', 'Result आ गया' if hi else 'Result Out'))
+    if (e.get('admit') or {}).get('status') == 'out':
+        tags.append(('admit', 'Admit Card आ गया' if hi else 'Admit Card Out'))
+    if (not e.get('no_correction') and d.get('correction_start')
+            and d.get('correction_end')
+            and d['correction_start'] <= today <= d['correction_end']):
+        tags.append(('corr', 'Correction खुला है' if hi else 'Correction Open'))
+    if d['apply_end'] >= today and _EXTENDED_RE.search(
+            (e.get('note_en') or '') + ' ' + (e['en'].get('tagline') or '')):
+        tags.append(('ext', 'Date बढ़ गई' if hi else 'Date Extended'))
+    return tags
+
+
+def tags_html(e, lang):
+    tags = status_tags(e, lang)
+    if not tags:
+        return ''
+    return '<span class="xtags">%s</span>' % ''.join(
+        '<span class="xtag %s">%s</span>' % (cls, esc(label))
+        for cls, label in tags)
+
+
+# Age & category eligibility: the age limit lives in free-text eligibility
+# lines ("Age 18-33 years as on 1 January 2027"). Parse it when it is
+# stated plainly (post-wise ranges become a picker, never a guess); when
+# no range is stated the calculator is generic — the visitor types the
+# notification's min/max and the cutoff defaults to the last date.
+_AGE_RANGE_RE = re.compile(r'(?<!\d)(\d{1,2})\s*[-–—]\s*(\d{1,2})(?!\d)\s*(?:years|yrs)?\b')
+_AGE_WORD_RE = re.compile(r'\bage\b', re.I)
+_AGE_NOT_RE = re.compile(r'^\s*(%|January|February|March|April|May|June|July|'
+                         r'August|September|October|November|December)\b', re.I)
+_AGE_ASON_RE = re.compile(
+    r'as on\s+(\d{1,2})\s+(January|February|March|April|May|June|July|'
+    r'August|September|October|November|December)\s+(\d{4})', re.I)
+_AGE_ASON_NUM_RE = re.compile(r'as on\s+(\d{1,2})[./-](\d{1,2})[./-](\d{4})', re.I)
+
+
+def _age_limits(e):
+    """(ranges, cutoff_iso or None): distinct (min, max) age ranges from
+    the exam's own eligibility text, plus its stated 'as on' date."""
+    ranges, cutoff = [], None
+    for line in e['en'].get('eligibility', []):
+        if not _AGE_WORD_RE.search(line):
+            continue
+        for m in _AGE_RANGE_RE.finditer(line):
+            if _AGE_NOT_RE.match(line[m.end():]):
+                continue  # marks % or a date range, not an age range
+            mn, mx = int(m.group(1)), int(m.group(2))
+            if 14 <= mn < mx <= 70 and (mn, mx) not in ranges:
+                ranges.append((mn, mx))
+        if cutoff is None:
+            m = _AGE_ASON_RE.search(line)
+            if m:
+                cutoff = '%04d-%02d-%02d' % (
+                    int(m.group(3)), MONTHS_EN.index(m.group(2).title()) + 1,
+                    int(m.group(1)))
+            else:
+                m = _AGE_ASON_NUM_RE.search(line)
+                if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(1)) <= 31:
+                    cutoff = '%04d-%02d-%02d' % (
+                        int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    return ranges, cutoff
+
+
+def age_calc_html(e, lang):
+    """Embedded Age & Category Eligibility Calculator for the exam page
+    (js/age-eligibility.js drives it; DOB never leaves the browser)."""
+    hi = lang == 'hi'
+    ranges, cutoff = _age_limits(e)
+    mn, mx = ranges[0] if ranges else ('', '')
+    cut = cutoff or e['dates']['apply_end']
+    if ranges and cutoff:
+        intro = ('Is exam ki age limit %s saal hai, %s par ginni jayegi — '
+                 'notification se liya gaya hai. Apni date of birth aur '
+                 'category chuno, jawab turant milega.' % (
+                     ' / '.join('%d–%d' % r for r in ranges), dstr(cut, 'hi'))
+                 if hi else
+                 'This exam\u2019s age limit is %s years, counted as on %s '
+                 '— taken from the notification. Pick your date of birth '
+                 'and category for an instant answer.' % (
+                     ' / '.join('%d–%d' % r for r in ranges), dstr(cut)))
+    elif ranges:
+        intro = ('Is exam ki age limit %s saal hai (notification se). '
+                 'Cutoff date last date rakhi hai — notification me '
+                 '\u201cas on\u201d date alag ho to badal do.' % (
+                     ' / '.join('%d–%d' % r for r in ranges))
+                 if hi else
+                 'This exam\u2019s age limit is %s years (from the '
+                 'notification). The cutoff is set to the last date — '
+                 'change it if the notification counts age as on another '
+                 'date.' % (' / '.join('%d–%d' % r for r in ranges)))
+    else:
+        intro = ('Notification ki eligibility me minimum–maximum age aur '
+                 '\u201cas on\u201d date dekho aur yahan bharo — category '
+                 'relaxation apne aap jud jayega. Cutoff abhi last date '
+                 'rakhi hai.'
+                 if hi else
+                 'Copy the minimum–maximum age and the \u201cas on\u201d '
+                 'date from the notification\u2019s eligibility section — '
+                 'category relaxation is added for you. The cutoff is '
+                 'preset to the last date.')
+    range_sel = ''
+    if len(ranges) > 1:
+        range_sel = ('<label>%s<select class="ac-range">%s</select></label>' % (
+            'Post ke hisaab se age limit' if hi else 'Age limit (post-wise)',
+            ''.join('<option value="%d-%d">%d–%d %s</option>' % (
+                a, b, a, b, 'saal' if hi else 'years') for a, b in ranges)))
+    cats = [(0, 'UR — koi relaxation nahi' if hi else 'UR — no relaxation'),
+            (0, 'EWS — koi relaxation nahi' if hi else 'EWS — no relaxation'),
+            (3, 'OBC — +3 saal' if hi else 'OBC — +3 years'),
+            (5, 'SC — +5 saal' if hi else 'SC — +5 years'),
+            (5, 'ST — +5 saal' if hi else 'ST — +5 years'),
+            (10, 'PwBD — +10 saal' if hi else 'PwBD — +10 years')]
+    return (
+        '<div class="agecalc-box rv" data-age-calc data-lang="%s">'
+        '<h2>📅 %s</h2><p>%s</p>'
+        '<div class="agecalc-grid">%s'
+        '<label>%s<input type="date" class="ac-dob"></label>'
+        '<label>%s<input type="date" class="ac-cutoff" value="%s"></label>'
+        '<label>%s<input type="number" class="ac-min" min="0" max="70" '
+        'inputmode="numeric" value="%s" placeholder="18"></label>'
+        '<label>%s<input type="number" class="ac-max" min="0" max="80" '
+        'inputmode="numeric" value="%s" placeholder="27"></label>'
+        '<label>%s<select class="ac-cat">%s</select></label></div>'
+        '<p class="ac-actions"><button type="button" class="btn primary ac-go">%s</button></p>'
+        '<div class="ac-out" aria-live="polite" hidden></div>'
+        '<p class="ac-note">🔒 %s <a href="/age-calculator-for-govt-exams/">%s</a></p>'
+        '</div><script src="/js/age-eligibility.js?v=%s" defer></script>' % (
+            lang,
+            'Umar aur Category Eligibility Calculator' if hi else
+            'Age & Category Eligibility Calculator',
+            esc(intro), range_sel,
+            'Date of birth' if hi else 'Date of birth',
+            'Umar kis date par ginni jayegi (cutoff)' if hi else
+            'Age counted as on (cutoff date)', cut,
+            'Minimum age (saal)' if hi else 'Minimum age (years)', mn,
+            'Maximum age (saal)' if hi else 'Maximum age (years)', mx,
+            'Category' if hi else 'Category',
+            ''.join('<option value="%d">%s</option>' % c for c in cats),
+            'Eligibility check karo' if hi else 'Check eligibility',
+            ('Date of birth browser se bahar nahi jati — kuch upload ya '
+             'save nahi hota. Relaxation standard pattern par hai: OBC +3, '
+             'SC/ST +5, PwBD +10 (sirf maximum age par).' if hi else
+             'Your date of birth never leaves your browser — nothing is '
+             'uploaded or saved. Relaxation follows the standard pattern: '
+             'OBC +3, SC/ST +5, PwBD +10 (maximum age only).'),
+            'Poora Age Calculator kholo →' if hi else 'Open the full Age Calculator →',
+            VER))
+
+
+# Universal instant search: one JSON index per language (exams + tools +
+# blog + portal kits), written at build time and fetched lazily by
+# js/site-search.js only when the visitor touches the search box.
+_SEARCH_INDEX = {}
+
+
+def _search_q(*parts):
+    seen, out = set(), []
+    for w in ' '.join(str(p or '') for p in parts).lower().split():
+        if w not in seen:
+            seen.add(w)
+            out.append(w)
+    return ' '.join(out)[:170]
+
+
+def search_index_url(lang):
+    if lang not in _SEARCH_INDEX:
+        hi = lang == 'hi'
+        entries = []
+        for e in EXAMS:
+            stage = exam_stage(e)
+            bits = []
+            if e.get('posts'):
+                bits.append('{:,} posts'.format(e['posts']))
+            if stage == 'result-out':
+                bits.append('Result आ गया' if hi else 'Result out')
+            elif (e.get('admit') or {}).get('status') == 'out':
+                bits.append('Admit Card आ गया' if hi else 'Admit card out')
+            elif stage == 'open':
+                bits.append(('आखिरी तिथि %s' if hi else 'Last date %s')
+                            % dstr(e['dates']['apply_end'], lang))
+            else:
+                bits.append('Result का इंतज़ार' if hi else 'Result awaited')
+            entries.append({
+                't': e[lang]['name'], 'u': '/' + exam_path(e, lang),
+                'k': 'परीक्षा' if hi else 'Exam', 's': ' · '.join(bits),
+                'p': 6 if _is_prime(e) and stage == 'open' else
+                     4 if stage == 'open' else 2,
+                'q': _search_q(e['en']['name'], e['hi']['name'], e['board_en'],
+                               e['board_hi'], e['advt'], e['slug'].replace('-', ' '),
+                               e['en'].get('qual'), e['portal'])})
+        portal_slugs = {p['slug'] for p in TOOLPAGES.PORTAL_PAGES}
+        for t in TOOLPAGES.all_pages():
+            is_portal = t['slug'] in portal_slugs
+            entries.append({
+                't': t['name'], 'u': '/%s/' % t['slug'],
+                'k': 'Portal Kit' if is_portal else ('टूल' if hi else 'Tool'),
+                's': _clip(t['desc'], 90), 'p': 5 if is_portal else 3,
+                'q': _search_q(t['name'], t['h1'], t['slug'].replace('-', ' '),
+                               t['desc'],
+                               'photo signature resize kb size' if t.get('group') == 'image'
+                               else 'pdf document' if t.get('group') == 'pdf' else '')})
+        entries.append({
+            't': 'Age & Eligibility Calculator for Govt Exams',
+            'u': '/age-calculator-for-govt-exams/',
+            'k': 'टूल' if hi else 'Tool',
+            's': 'Date of birth aur category se umar ki eligibility check karo' if hi
+                 else 'Check age eligibility from your date of birth and category',
+            'p': 4,
+            'q': _search_q('age calculator eligibility date of birth dob '
+                           'category relaxation obc sc st ews umar')})
+        for g in CONTENT['GUIDES']:
+            entries.append({
+                't': g['title'],
+                'u': '/%sblog/%s/' % ('hi/' if g.get('lang') == 'hi' else '',
+                                       g['slug']),
+                'k': 'Blog', 's': _clip(g['teaser'], 90), 'p': 2,
+                'q': _search_q(g['title'], g['cat'], g['slug'].replace('-', ' '),
+                               g['teaser'])})
+        blob = json.dumps(entries, ensure_ascii=False, separators=(',', ':'))
+        path = 'assets/search-index-%s.json' % lang
+        open(path, 'w').write(blob)
+        _SEARCH_INDEX[lang] = '/%s?v=%s' % (
+            path, hashlib.sha1(blob.encode()).hexdigest()[:8])
+    return _SEARCH_INDEX[lang]
+
+
+def uni_search_html(lang):
+    """Homepage universal search box (the hub reuses its existing pill —
+    see the hub builder). Results render in the dropdown below it."""
+    hi = lang == 'hi'
+    return (
+        '<div class="uni-search" data-uni-search data-lang="%s" data-index="%s">'
+        '<div class="uni-pill"><span class="uni-ic" aria-hidden="true">'
+        '<svg><use href="#i-search"/></svg></span>'
+        '<input type="search" id="uniSearch" autocomplete="off" '
+        'placeholder="%s" aria-label="%s" role="combobox" '
+        'aria-expanded="false" aria-controls="uniResults" aria-autocomplete="list">'
+        '</div><div class="uni-results" id="uniResults" role="listbox" hidden></div>'
+        '<p class="uni-hint">%s</p></div>'
+        '<script src="/js/site-search.js?v=%s" defer></script>' % (
+            lang, search_index_url(lang),
+            esc('Exam, tool ya blog khojo — jaise SSC, photo resize, PAN card…' if hi
+                else 'Search exams, tools and blog — try SSC, photo resize, PAN card…'),
+            esc('Exam, tool ya blog khojo' if hi else 'Search exams, tools and blog'),
+            ('Har exam, tool, blog guide aur portal kit — ek hi search me, turant.'
+             if hi else
+             'Every exam, tool, blog guide and portal kit — one instant search.'),
+            VER))
+
+
 # ------------------------------------------------------------ index.html base
 # Real site stats, stamped into the static HTML below so crawlers (and
 # visitors before JS runs) see true numbers instead of the placeholder 0 —
@@ -812,7 +1090,7 @@ home_jsonld = [{
 }, {
     '@context': 'https://schema.org', '@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/',
     'logo': DOMAIN + '/assets/icon-512.png',
-    'sameAs': ['https://www.pinterest.com/convertfilesin/', 'https://www.facebook.com/profile.php?id=61596553749762', 'https://t.me/convertfilesin', 'https://www.youtube.com/@ConvertFilesIn']
+    'sameAs': ['https://www.pinterest.com/convertfilesin/', 'https://www.facebook.com/profile.php?id=61596553749762', 'https://t.me/convertfilesin', 'https://www.youtube.com/@ConvertFilesIn', 'https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q']
 }, {
     '@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Convert Files', 'url': DOMAIN + '/',
     'publisher': {'@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/'}
@@ -924,7 +1202,7 @@ _ec = []
 # is ascending by apply_end, so the most-overdue would otherwise come
 # first. Filtering keeps the nearest upcoming deadlines; the hub listing
 # is untouched.
-for _e in [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO][:4]:
+for _e in [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO and _is_prime(e)][:4]:  # prime slot: 100+ posts only
     _c = _e['en']
     _cls, _status, _ = exam_status(_e)
     _facts = []
@@ -934,10 +1212,10 @@ for _e in [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO][:4]
         _facts.append(esc(_c['qual']))
     _facts.append('Last date %s \u00b7 %s' % (dstr(_e['dates']['apply_end']), days_left_text(_e['dates']['apply_end'])))
     _ec.append('<a class="gcard rv xmini" href="/exam-forms/%s/">'
-               '<span class="hchips"><span class="advt-chip">%s</span><span class="status-chip %s">%s</span></span>'
+               '<span class="hchips"><span class="advt-chip">%s</span><span class="status-chip %s">%s</span>%s</span>'
                '<span class="cat">Exam Form Centre</span>'
                '<h3>%s</h3><p>%s</p><span class="rt">%s</span></a>'
-               % (_e['slug'], esc(_e['advt']), _cls, esc(_status), esc(_c['name']), esc(_c['tagline']), ' \u00b7 '.join(_facts)))
+               % (_e['slug'], esc(_e['advt']), _cls, esc(_status), tags_html(_e, 'en'), esc(_c['name']), esc(_c['tagline']), ' \u00b7 '.join(_facts)))
 index = replace_block(index, 'home:exams', ''.join(_ec))
 # Homepage spotlight strip (SEO blueprint 7.1): the UGC NET admit page
 # pinned directly above the exam cards during the admit-card rush. It is
@@ -980,7 +1258,7 @@ if '<!-- home:latest -->' not in index:
         '    </section>', 1)
 _latest = [e for e in reversed(EXAMS)
            if exam_stage(e) == 'open' and e['dates']['apply_end'] >= _TODAY_ISO
-           and (not e.get('posts') or e['posts'] >= 100)][:10]  # prime slots: major exams only
+           and _is_prime(e)][:10]  # prime slot: known 100+ posts only
 _latest.sort(key=lambda e: e['dates']['apply_end'])
 _lx = []
 for _e in _latest:
@@ -989,28 +1267,34 @@ for _e in _latest:
         _meta.append('{:,} posts'.format(_e['posts']))
     _meta.append('Last date %s' % dstr(_e['dates']['apply_end']))
     _meta.append(days_left_text(_e['dates']['apply_end']))
-    _lx.append('<a class="lx-row" href="/exam-forms/%s/"><span class="lx-name">%s</span>'
+    _lx.append('<a class="lx-row" href="/exam-forms/%s/"><span class="lx-name">%s %s</span>'
                '<span class="lx-meta">%s</span></a>'
-               % (_e['slug'], esc(_e['en']['name']), ' \u00b7 '.join(_meta)))
+               % (_e['slug'], esc(_e['en']['name']), tags_html(_e, 'en'), ' \u00b7 '.join(_meta)))
 index = replace_block(index, 'home:latest', ''.join(_lx))
 
 # Homepage sangam (Yogesh, 23 Dec 2026): band hone wale forms ki live
 # strip sabse upar (ascending last date), phir Latest Jobs / Results /
 # Admit Card boxes, saaf tool categories aur channel CTA — ek hi jagah.
 # Shell ek baar insert hota hai, rows home:sangam block se refresh.
+if '<!-- home:search -->' not in index:
+    index = index.replace('<!-- home:only -->\n',
+        '<!-- home:only -->\n'
+        '    <section class="home rv" id="home-search"><!-- home:search -->\n<!-- /home:search --></section>\n', 1)
+index = replace_block(index, 'home:search', uni_search_html('en'))
 if '<!-- home:sangam -->' not in index:
     index = index.replace('<!-- home:only -->\n',
         '<!-- home:only -->\n'
         '    <section class="home rv" id="home-sangam"><!-- home:sangam -->\n<!-- /home:sangam --></section>\n', 1)
-_closing = [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO][:8]
+_closing = [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO and _is_prime(e)][:8]  # prime slot: 100+ posts only
 _strip = ['<div class="closing-strip"><div class="home-h"><h2>⏰ Band hone wale forms</h2>'
           '<a class="btn sm" href="/exam-forms/">Saare exam forms</a></div>'
-          '<p class="lead">Sabse pehle band hone wale sarkari form — last date ke kram me.</p>'
+          '<p class="lead">Sabse pehle band hone wale bade sarkari form (100+ posts) — last date ke kram me. Saare form Exam Form Centre par hain.</p>'
           '<div class="closing-list">']
 for _e in _closing:
-    _strip.append('<a class="closing-card" href="/exam-forms/%s/"><span class="days">%s</span>'
+    _strip.append('<a class="closing-card" href="/exam-forms/%s/"><span class="days">%s</span>%s'
                   '<b>%s</b><span>%s%s</span></a>' % (
                       _e['slug'], esc(days_left_text(_e['dates']['apply_end'])),
+                      tags_html(_e, 'en'),
                       esc(_e['en']['name']),
                       ('{:,} posts · '.format(_e['posts'])) if _e.get('posts') else '',
                       'Last date ' + dstr(_e['dates']['apply_end'])))
@@ -1020,9 +1304,9 @@ def _home_box(title, icon, rows, foot_href, foot_label):
             '<p class="seo-more"><a href="%s">%s →</a></p></div>'
             % (icon, title, ''.join(rows), foot_href, foot_label))
 _jobs_rows = ['<a class="prow" href="/exam-forms/%s/"><span><span class="nm">%s</span>'
-              '<span class="sub">Last date %s · %s</span></span></a>' % (
+              '<span class="sub">Last date %s · %s</span>%s</span></a>' % (
                   _e['slug'], esc(_e['en']['name']), dstr(_e['dates']['apply_end']),
-                  days_left_text(_e['dates']['apply_end']))
+                  days_left_text(_e['dates']['apply_end']), tags_html(_e, 'en'))
               for _e in _closing[:5]]
 _res_rows = []
 for _it in RESULT_ITEMS[:5]:
@@ -2202,11 +2486,11 @@ def exam_card(e, lang, mini=False):
                           kind='exam', slug=e['slug'])
     _fq, _fs = exam_facets(e)
     return ('<article class="ecard" data-search="%s" data-qual="%s" data-state="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
-            '<span class="status-chip %s">%s</span></div>'
+            '<span class="status-chip %s">%s</span>%s</div>'
             '<span class="cat">%s</span><h3><a href="/%s">%s</a></h3>%s'
             '<div class="ecard-grid">%s</div>'
             '<div class="ecard-foot"><a class="btn primary" href="/%s">%s</a>%s%s</div></article>'
-            % (_search_text(e), esc(_fq), esc(_fs), esc(e['advt']), cls, esc(status), esc(e['board_hi' if hi else 'board_en']),
+            % (_search_text(e), esc(_fq), esc(_fs), esc(e['advt']), cls, esc(status), tags_html(e, lang), esc(e['board_hi' if hi else 'board_en']),
                path, esc(c['name']), tag, grid, path,
                '\u092a\u0942\u0930\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u2192' if hi else 'Full details \u2192', gbtn, sbtn))
 
@@ -2236,11 +2520,11 @@ def result_card(e, lang):
         rbtn = '<a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a>' % (
             e['links']['result'], 'Result देखो ↗' if hi else 'Check Result ↗')
     return ('<article class="ecard rcard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
-            '<span class="status-chip %s">%s</span></div>'
+            '<span class="status-chip %s">%s</span>%s</div>'
             '<span class="cat">%s</span><h3><a href="/%s">%s</a></h3>'
             '<div class="ecard-grid">%s</div>'
             '<div class="ecard-foot"><a class="btn" href="/%s">%s</a>%s</div></article>'
-            % (_search_text(e), esc(e['advt']), cls, esc(status), esc(e['board_hi' if hi else 'board_en']),
+            % (_search_text(e), esc(e['advt']), cls, esc(status), tags_html(e, lang), esc(e['board_hi' if hi else 'board_en']),
                path, esc(c['name']), grid, path,
                'पूरी जानकारी →' if hi else 'Full details →', rbtn))
 
@@ -2397,11 +2681,11 @@ def admit_card(e, lang):
             a['link'], 'Admit Card Download करो ↗' if hi else 'Download Admit Card ↗')
     _spot = SPOTLIGHT_ACTIVE and e['slug'] == SPOTLIGHT_SLUG
     return ('<article class="ecard acard%s" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
-            '<span class="status-chip %s">%s</span></div>%s'
+            '<span class="status-chip %s">%s</span>%s</div>%s'
             '<span class="cat">%s</span><h3><a href="/%s">%s</a></h3>'
             '<div class="ecard-grid">%s</div>'
             '<div class="ecard-foot"><a class="btn" href="/%s">%s</a>%s</div></article>'
-            % (' spot' if _spot else '', _search_text(e), esc(e['advt']), cls, esc(status),
+            % (' spot' if _spot else '', _search_text(e), esc(e['advt']), cls, esc(status), tags_html(e, lang),
                '<p class="spot-tag">📌 Spotlight</p>' if _spot else '',
                esc(e['board_hi' if hi else 'board_en']),
                path, esc(c['name']), grid, path,
@@ -2423,12 +2707,13 @@ def notice_card(n, kind, lang):
     grid = ''.join('<div class="ecell"><span>%s</span><b>%s</b></div>' % (k, v) for k, v in cells)
     btn = 'Result देखो ↗' if hi and is_res else 'Check Result ↗' if is_res else \
           'Admit Card Download करो ↗' if hi else 'Download Admit Card ↗'
+    _ntag = ('Result आ गया' if hi else 'Result Out') if is_res else ('Admit Card आ गया' if hi else 'Admit Card Out')
     return ('<article class="ecard ncard" data-search="%s"><div class="ecard-head"><span class="advt-chip">%s</span>'
-            '<span class="status-chip out">%s</span></div>'
+            '<span class="status-chip out">%s</span><span class="xtags"><span class="xtag %s">%s</span></span></div>'
             '<h3><a href="%s" target="_blank" rel="noopener">%s</a></h3>'
             '<div class="ecard-grid">%s</div>'
             '<div class="ecard-foot"><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></div></article>'
-            % (esc(n['name'].lower()), chip, status, n['official_url'], esc(n['name']),
+            % (esc(n['name'].lower()), chip, status, 'result' if is_res else 'admit', _ntag, n['official_url'], esc(n['name']),
                grid, n['official_url'], btn))
 
 
@@ -3013,7 +3298,7 @@ def exam_detail(e, lang):
     crumb_html, crumb_ld = crumbs([('Home', '/'), (hub_name, '/' + hub_path), (c['name'], None)])
     body = ['<section class="seo exam">', crumb_html]
     body.append('<p class="lead">%s</p>' % esc(c['tagline']))
-    body.append('<p><span class="status-chip %s">%s</span></p>' % (cls, esc(status)))
+    body.append('<p class="status-row"><span class="status-chip %s">%s</span>%s</p>' % (cls, esc(status), tags_html(e, lang)))
     # Quick-answer block (Yogesh, 18 Dec 2026): seedha jawab pehle — exam
     # naam, posts, last date/status, qualification aur official link 3-4
     # line me, taaki AI search (ChatGPT/Perplexity) aur jaldi me aaya
@@ -3253,9 +3538,7 @@ def exam_detail(e, lang):
                 ''.join('<tr><th>%s</th><td>%s</td></tr>' % (esc(k), esc(v)) for k, v in rows)))
     body.append('<h2>%s</h2><ul>%s</ul>' % ('पात्रता और शुल्क' if hi else 'Eligibility & fees',
                 ''.join('<li>%s</li>' % esc(x) for x in c['eligibility'] + c.get('fees', []))))
-    body.append('<p class="mt-examlink"><a class="btn sm" href="/age-calculator-for-govt-exams/">%s</a></p>'
-                % ('📅 अपनी जन्मतिथि से उम्र की पात्रता check करो — Age Calculator' if hi else
-                   '📅 Check your age eligibility from your date of birth — Age Calculator'))
+    body.append(age_calc_html(e, lang))
     body.append('<h2>%s</h2><ul>%s</ul>' % ('फोटो और हस्ताक्षर — क्या चाहिए' if hi else 'Photo & signature — what the form asks',
                 ''.join('<li>%s</li>' % esc(x) for x in c['specs'])))
     if _stage == 'open':
@@ -3481,8 +3764,8 @@ for _lang in ('en', 'hi'):
     _steps3.append('</div>')
     _trows = []
     for _e2 in EXAMS_SORTED:
-        _trows.append('<tr><th><a href="/%s">%s</a></th><td>%s</td><td>%s</td><td>%s</td></tr>' % (
-            exam_path(_e2, _lang), esc(_e2[_lang]['name']), dstr(_e2['dates']['apply_end'], _lang),
+        _trows.append('<tr><th><a href="/%s">%s</a> %s</th><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+            exam_path(_e2, _lang), esc(_e2[_lang]['name']), tags_html(_e2, _lang), dstr(_e2['dates']['apply_end'], _lang),
             dstr(_e2['dates']['fee_end'], _lang), _corr_value(_e2, _lang) or '\u2014'))
     _dates_tbl = ('<h2>%s</h2><table class="dates wide"><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr>%s</table>' % (
         'सभी परीक्षाओं की तारीखें — एक नज़र में' if _hi else 'All exam dates — at a glance',
@@ -3494,19 +3777,23 @@ for _lang in ('en', 'hi'):
     _hfaq_html = ('<h2>%s</h2><dl class="faq-list">%s</dl>' % (
         'आम सवाल' if _hi else 'Questions',
         ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(q), esc(a)) for q, a in _hfaqs)))
-    _search = ('<div class="exam-search">'
+    _search = ('<div class="exam-search uni-wrap" data-uni-search data-lang="%s" data-index="%s">'
                '<div class="exam-search-pill"><span class="exam-search-ic" aria-hidden="true"><svg><use href="#i-search"/></svg></span>'
-               '<input type="search" id="examSearch" autocomplete="off" '
+               '<input type="search" id="examSearch" autocomplete="off" role="combobox" '
+               'aria-expanded="false" aria-controls="uniResultsHub" aria-autocomplete="list" '
                'placeholder="%s" aria-label="%s">'
                '<button type="button" class="exam-search-btn" id="examGo">%s</button></div>'
-               '<p class="exam-count" id="examCount" data-showing="%s">%s</p></div>' % (
-                   esc('Exam खोजें — जैसे NTPC, Police, Bank, Teacher…' if _hi else
-                       'Search exams — try NTPC, Police, Bank, Teacher…'),
+               '<div class="uni-results" id="uniResultsHub" role="listbox" hidden></div>'
+               '<p class="exam-count" id="examCount" data-showing="%s">%s</p></div>'
+               '<script src="/js/site-search.js?v=%s" defer></script>' % (
+                   _lang, search_index_url(_lang),
+                   esc('Exam, tool ya blog khojo — jaise NTPC, Police, photo resize…' if _hi else
+                       'Search exams, tools, blog — try NTPC, Police, photo resize…'),
                    esc('Exam खोजें' if _hi else 'Search exams'),
                    'खोजें' if _hi else 'Search',
                    esc('{n} में से {x} exam दिख रहे हैं' if _hi else 'Showing {x} of {n} exams'),
                    ('%d में से %d exam दिख रहे हैं' % (len(OPEN_EXAMS), len(OPEN_EXAMS))) if _hi else
-                   ('Showing %d of %d exams' % (len(OPEN_EXAMS), len(OPEN_EXAMS)))))
+                   ('Showing %d of %d exams' % (len(OPEN_EXAMS), len(OPEN_EXAMS))), VER))
     _none = ('<div class="exam-none" id="examNone" hidden><p>%s</p>'
              '<button type="button" class="btn" id="examClear">%s</button></div>' % (
                  'आपकी search से कोई exam match नहीं हुआ। Board का नाम try करो — जैसे RRB, SSC, IBPS — या Police, Bank, Teacher जैसा शब्द।' if _hi else
@@ -3602,18 +3889,22 @@ for _kind in ('result', 'admit'):
         _page_name = 'Exam Results' if _is_res else 'Admit Card'
         _cc, _cc_ld = crumbs([('Home', '/'), (_hub_name, '/' + _base + 'exam-forms/'), (_page_name, None)])
         _noun = ('results' if _is_res else 'admit cards')
-        _search_l = ('<div class="exam-search">'
+        _search_l = ('<div class="exam-search uni-wrap" data-uni-search data-lang="%s" data-index="%s">'
                      '<div class="exam-search-pill"><span class="exam-search-ic" aria-hidden="true"><svg><use href="#i-search"/></svg></span>'
-                     '<input type="search" id="examSearch" autocomplete="off" '
+                     '<input type="search" id="examSearch" autocomplete="off" role="combobox" '
+                     'aria-expanded="false" aria-controls="uniResultsHub" aria-autocomplete="list" '
                      'placeholder="%s" aria-label="%s">'
                      '<button type="button" class="exam-search-btn" id="examGo">%s</button></div>'
-                     '<p class="exam-count" id="examCount" data-showing="%s">%s</p></div>' % (
-                         esc('खोजें — जैसे NTPC, Police, Bank…' if _hi else 'Search — try NTPC, Police, Bank…'),
+                     '<div class="uni-results" id="uniResultsHub" role="listbox" hidden></div>'
+                     '<p class="exam-count" id="examCount" data-showing="%s">%s</p></div>'
+                     '<script src="/js/site-search.js?v=%s" defer></script>' % (
+                         _lang, search_index_url(_lang),
+                         esc('Exam, tool ya blog khojo — jaise NTPC, Police, photo resize…' if _hi else 'Search exams, tools, blog — try NTPC, Police, photo resize…'),
                          esc('खोजें' if _hi else 'Search'),
                          'खोजें' if _hi else 'Search',
                          esc(('{n} में से {x} ' + _noun + ' दिख रहे हैं') if _hi else ('Showing {x} of {n} ' + _noun)),
                          (('%d में से %d ' % (len(_items_all), len(_items_all))) + _noun + ' दिख रहे हैं') if _hi else
-                         ('Showing %d of %d %s' % (len(_items_all), len(_items_all), _noun))))
+                         ('Showing %d of %d %s' % (len(_items_all), len(_items_all), _noun)), VER))
         _none_l = ('<div class="exam-none" id="examNone" hidden><p>%s</p>'
                    '<button type="button" class="btn" id="examClear">%s</button></div>' % (
                        'आपकी search से कुछ match नहीं हुआ। Board का नाम try करो — जैसे RRB, SSC, IBPS।' if _hi else
@@ -3690,6 +3981,81 @@ TOOL_JS = ('<script defer src="/js/imaging.js?v=%s"></script>\n'
            '<script defer src="/js/tools.js?v=%s"></script>') % (VER, VER)
 
 
+# Spec-chart images for the top portal kits (24 Dec 2026): a build-time
+# SVG chart of the portal's own sizes (the same numbers the page text
+# states — toolpages.PORTAL_PAGES) with alt text and width/height, so the
+# spec is scannable, shareable and layout-stable. No gold: slate surface,
+# sky/purple accents, theme-independent (an image cannot follow themes).
+SPEC_CHARTS = {
+    'pan-card-photo-signature-size': (
+        'PAN Card Photo & Signature Size Chart',
+        [('Photo (UTIITSL)', '213 × 213 px · max 30 KB'),
+         ('Signature (UTIITSL)', '400 × 200 px · max 60 KB'),
+         ('Resolution', '300 DPI · JPG'),
+         ('Protean DSC route', 'Photo max 20 KB · Signature max 10 KB')]),
+    'epfo-passbook-pdf': (
+        'EPFO Claim Document Size Chart',
+        [('Passbook / cancelled cheque', 'PDF · max 500 KB'),
+         ('Claim forms', 'Form 19 · 10C · 31'),
+         ('Must stay readable', 'Name · Account number · IFSC')]),
+    'driving-licence-photo-signature': (
+        'Sarathi Driving Licence Photo & Signature Size Chart',
+        [('Photo', '420 × 525 px (35 × 45 mm) · 10–20 KB'),
+         ('Signature', '256 × 64 px · 10–20 KB'),
+         ('Format', 'JPG · 300 DPI · light background')]),
+    'passport-photo-india': (
+        'Indian Passport Photo Size Chart',
+        [('Photo size', '2 × 2 inch (51 × 51 mm)'),
+         ('Digital file', '20–100 KB · 350×350 to 1000×1000 px'),
+         ('Resolution', '200–300 DPI'),
+         ('Background', 'Plain white / off-white')]),
+    'scholarship-photo-documents': (
+        'Scholarship Photo & Document Size Chart',
+        [('UP Scholarship photo', 'JPG · max 20 KB'),
+         ('NSP documents', 'PDF / JPEG · max 200 KB each'),
+         ('Upload', 'UP portal: log out, log in again, then upload')]),
+}
+
+
+def spec_chart_html(t):
+    chart = SPEC_CHARTS.get(t['slug'])
+    if not chart:
+        return ''
+    title, rows = chart
+    w, row_h, head_h = 800, 56, 84
+    h = head_h + row_h * len(rows) + 28
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
+             'viewBox="0 0 %d %d" role="img">' % (w, h, w, h),
+             '<rect width="%d" height="%d" rx="24" fill="#17222F"/>' % (w, h),
+             '<rect width="%d" height="6" fill="#38BDF8"/>' % w,
+             '<text x="36" y="52" font-family="system-ui,sans-serif" '
+             'font-size="27" font-weight="700" fill="#E9F0F7">%s</text>'
+             % esc(title)]
+    for i, (label, value) in enumerate(rows):
+        y = head_h + i * row_h
+        if i:
+            parts.append('<line x1="36" x2="%d" y1="%d" y2="%d" '
+                         'stroke="#26384C" stroke-width="1"/>' % (w - 36, y, y))
+        parts.append('<text x="36" y="%d" font-family="system-ui,sans-serif" '
+                     'font-size="20" font-weight="600" fill="#94A9BC">%s</text>'
+                     % (y + 36, esc(label)))
+        parts.append('<text x="%d" y="%d" text-anchor="end" '
+                     'font-family="system-ui,sans-serif" font-size="21" '
+                     'font-weight="700" fill="#7DD3FC">%s</text>'
+                     % (w - 36, y + 36, esc(value)))
+    parts.append('<text x="36" y="%d" font-family="system-ui,sans-serif" '
+                 'font-size="16" fill="#94A9BC">convertfiles.in — free, '
+                 'nothing uploaded</text>' % (h - 18))
+    parts.append('</svg>')
+    os.makedirs('assets/spec-charts', exist_ok=True)
+    path = 'assets/spec-charts/%s.svg' % t['slug']
+    open(path, 'w').write('\n'.join(parts) + '\n')
+    alt = title + ': ' + '; '.join('%s — %s' % r for r in rows)
+    return ('<figure class="spec-chart"><img src="/%s" width="%d" height="%d" '
+            'alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>'
+            % (path, w, h, esc(alt), esc(title)))
+
+
 def related_links(slugs):
     out = []
     for s in slugs:
@@ -3736,6 +4102,9 @@ for t in TOOLPAGES.all_pages():
             '<p class="lead">%s</p>' % esc(t['intro']),
             '<p>🔒 <b>100% browser-based, nothing uploaded.</b> This tool runs entirely on your own device — '
             'your file is never sent, stored or seen by anyone, and there is no server copy to delete afterwards.</p>']
+    _chart = spec_chart_html(t)
+    if _chart:
+        body.append(_chart)
     if t.get('uses'):
         body.append('<h2>%s</h2><dl class="faq-list">%s</dl>' % (
             esc(t.get('uses_h', 'Where you need it')),

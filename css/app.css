@@ -1256,3 +1256,58 @@ main:has(.mt-wrap){max-width:1180px}
 @media (prefers-reduced-motion:reduce){.hub-intro,.exam-hub .hub-intro .trust-strip span{animation:none!important}}
 @media (max-width:620px){.hub-intro{padding:20px 16px 18px}.exam-hub .hub-intro .lead{font-size:15px}}
 .exam-hub.notice-hub .lead{max-width:88ch;margin-left:auto;margin-right:auto;text-align:center}
+
+/* ---- Phase B (24 Dec 2026): universal search, status tags, age
+   eligibility calculator, spec charts. Theme tokens only, no gold,
+   light motion with reduced-motion off-switch. ---- */
+.xtags{display:inline-flex;flex-wrap:wrap;gap:5px;vertical-align:middle}
+.xtag{font-size:10.8px;font-weight:800;letter-spacing:.02em;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.xtag.ext{background:var(--pop-soft);color:var(--pop-d)}
+.xtag.corr{background:var(--accent-soft);color:var(--accent-d)}
+.xtag.result{background:var(--ok-soft);color:var(--ok)}
+.xtag.admit{background:var(--ok-soft);color:var(--ok)}
+.status-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.closing-card .xtags{margin-top:-2px}
+.home-box .prow .xtags{display:flex;margin-top:4px}
+.uni-search,.uni-wrap{position:relative}
+.uni-search{max-width:860px;margin:6px auto 4px}
+.uni-pill{display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:7px 19px;box-shadow:var(--shadow-lg)}
+.uni-pill:focus-within{box-shadow:var(--shadow-lg),0 0 0 4px color-mix(in srgb,var(--accent) 45%,transparent)}
+.uni-ic{color:var(--accent);display:flex;flex:none}
+.uni-ic svg{width:21px;height:21px}
+.uni-pill input{flex:1;min-width:0;background:transparent;border:0;padding:10px 0;font-size:16.5px;color:var(--ink)}
+.uni-pill input::placeholder{color:var(--muted)}
+.uni-pill input:focus{outline:none}
+.uni-hint{text-align:center;color:var(--muted);font-size:13px;font-weight:600;margin:9px 4px 0}
+.uni-results{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:30;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);overflow:hidden;text-align:left}
+.exam-search .uni-results{top:auto;margin-top:8px;position:relative}
+.uni-item{display:flex;gap:12px;align-items:flex-start;padding:11px 16px;text-decoration:none;color:inherit;border-bottom:1px solid var(--line)}
+.uni-item:last-child{border-bottom:0}
+.uni-item.on,.uni-item:hover{background:var(--surface-2)}
+.uni-kind{flex:none;font-size:10.8px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent-d);margin-top:2px}
+.uni-main{min-width:0}
+.uni-main b{display:block;font-size:14.5px;line-height:1.35;color:var(--ink)}
+.uni-main small{display:block;font-size:12.5px;color:var(--muted);line-height:1.4;margin-top:1px}
+.uni-none{margin:0;padding:16px;color:var(--ink-2);font-size:14px;text-align:center}
+@media (max-width:520px){.uni-pill input{font-size:15.5px}.uni-item{padding:10px 12px}}
+.agecalc-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow);margin:14px 0}
+.agecalc-box h2{margin-top:0}
+.agecalc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:12px}
+.agecalc-box label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:13.5px;color:var(--ink-2)}
+.agecalc-box input,.agecalc-box select{background:var(--surface-2);border:1px solid var(--line-2);border-radius:9px;padding:9px 10px;font-weight:600;color:var(--ink);min-width:0}
+.agecalc-box input:focus,.agecalc-box select:focus{border-color:var(--accent);outline:none}
+.ac-actions{margin:14px 0 0}
+.ac-out{margin-top:14px;border-radius:var(--r);padding:12px 14px;font-size:15px;line-height:1.55}
+.ac-out.ok{background:var(--ok-soft);border:1px solid var(--ok)}
+.ac-out.bad{background:var(--err-soft);border:1px solid var(--err)}
+.ac-note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.spec-chart{margin:16px 0}
+.spec-chart img{max-width:100%;height:auto;border-radius:var(--r-lg);border:1px solid var(--line);display:block}
+.spec-chart figcaption{font-size:13px;color:var(--muted);margin-top:7px;font-weight:600}
+@media (prefers-reduced-motion:no-preference){
+ .uni-results{animation:cf-rise .25s ease-out both}
+ .xtag{animation:cf-rise .4s ease-out both}
+}
+@media (prefers-reduced-motion:reduce){
+ .uni-results,.xtag{animation:none!important;transition:none!important}
+}

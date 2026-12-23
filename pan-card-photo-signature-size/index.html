@@ -131,7 +131,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/css/app.css?v=4118d5ab" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=4118d5ab"></noscript>
+<link rel="preload" href="/css/app.css?v=9eb1a1b0" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/css/app.css?v=9eb1a1b0"></noscript>
 <!-- site:head -->
 <meta name="p:domain_verify" content="25a2197cf2b38fa34d24fcda0df57851">
 <script>try{var _t=localStorage.getItem("cf-theme");if(["aurora","neon","liquid","ocean","candy","mono","sunset","forest","cyber","starfield"].indexOf(_t)<0)_t="liquid";document.documentElement.setAttribute("data-theme",_t)}catch(e){document.documentElement.setAttribute("data-theme","liquid")}</script>
@@ -292,6 +292,7 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="/tools/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>PAN card photo &amp; signature size maker</span></nav>
 <p class="lead">Both PAN portals reject files that miss their size checks. On UTIITSL the photo must be 213 × 213 pixels at 300 DPI and at most 30 KB, and the signature 400 × 200 pixels and at most 60 KB. Protean (NSDL) allows up to 50 KB on its e-Sign route, but its DSC route is stricter — photo at most 20 KB, signature at most 10 KB, at 200 DPI. The compressor above is set to 30 KB, which passes UTIITSL and Protean e-Sign; if you apply through Protean with a DSC, type 20 into the target for the photo and 10 for the signature instead. Nothing is uploaded: the work happens inside your browser, on your own device.</p>
 <p>🔒 <b>100% browser-based, nothing uploaded.</b> This tool runs entirely on your own device — your file is never sent, stored or seen by anyone, and there is no server copy to delete afterwards.</p>
+<figure class="spec-chart"><img src="/assets/spec-charts/pan-card-photo-signature-size.svg" width="800" height="336" alt="PAN Card Photo &amp; Signature Size Chart: Photo (UTIITSL) — 213 × 213 px · max 30 KB; Signature (UTIITSL) — 400 × 200 px · max 60 KB; Resolution — 300 DPI · JPG; Protean DSC route — Photo max 20 KB · Signature max 10 KB" loading="lazy"><figcaption>PAN Card Photo &amp; Signature Size Chart</figcaption></figure>
 <h2>How to use it</h2><ol class="howto"><li><b>Add the photo</b> A recent colour photo facing the camera on a white or light background. JPG, PNG, WebP and HEIC all work.</li><li><b>Check the target</b> 30 KB is filled in — right for UTIITSL and Protean e-Sign. For a Protean DSC application, change the target to 20 KB for the photo or 10 KB for the signature.</li><li><b>Crop and save</b> Crop the photo square (213 × 213 px) and download. Then do the signature the same way: black ink on plain white paper, cropped wide (400 × 200 px).</li></ol>
 <h2>Questions</h2><dl class="faq-list"><dt>What is the PAN card photo size for UTIITSL?</dt><dd>213 × 213 pixels at 300 DPI, JPG, at most 30 KB. The signature is 400 × 200 pixels and at most 60 KB. These are the limits in UTIITSL’s published upload guidelines, and its form rejects anything larger.</dd><dt>What is the PAN photo size on Protean (NSDL)?</dt><dd>Protean’s e-Sign guide allows up to 50 KB for both photo and signature (photo 2.5 × 3.5 cm). Its DSC route is stricter: photo at most 20 KB and signature at most 10 KB at 200 DPI. A photo made at 20 KB passes every route, so when in doubt, make it at 20 KB.</dd><dt>Why was my PAN photo rejected?</dt><dd>Usually one of three things: the file is over the portal’s KB limit, the photo is not the pixel size the portal expects (213 × 213 on UTIITSL), or the DPI in the file header is not what the guide states. Make the file on this page, then check its size before uploading.</dd><dt>Can I use a phone photo?</dt><dd>Yes. Take it in daylight against a plain white wall, keep the face straight and centred, and compress it here. Do not use a selfie with a tilted head or a busy background — PAN photos are matched against records later.</dd></dl>
 <h2>Related tools</h2><div class="rel"><a href="/epfo-passbook-pdf/">EPFO passbook PDF compressor (under 500 KB)</a><a href="/driving-licence-photo-signature/">Driving licence photo &amp; signature maker (Sarathi)</a><a href="/passport-photo-india/">Indian passport photo maker (2 × 2 inch)</a><a href="/compress-image/">Compress image to a size</a><a href="/passport-photo/">Passport photo maker</a><a href="/change-dpi/">Change image DPI</a></div>
@@ -379,16 +380,16 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script defer src="/js/formats.js?v=4118d5ab"></script>
-<script defer src="/js/encoders.js?v=4118d5ab"></script>
-<script defer src="/js/docmodel.js?v=4118d5ab"></script>
-<script defer src="/js/convert.js?v=4118d5ab"></script>
-<script defer src="/js/db.js?v=4118d5ab"></script>
-<script defer src="/js/lang.js?v=4118d5ab"></script>
-<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=4118d5ab"><\/script>')</script>
-<script defer src="/js/app.js?v=4118d5ab"></script>
-<script defer src="/js/theme.js?v=4118d5ab"></script>
-<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=4118d5ab" defer></script><script defer src="/js/imaging.js?v=4118d5ab"></script>
-<script defer src="/js/tools.js?v=4118d5ab"></script>
+<script defer src="/js/formats.js?v=9eb1a1b0"></script>
+<script defer src="/js/encoders.js?v=9eb1a1b0"></script>
+<script defer src="/js/docmodel.js?v=9eb1a1b0"></script>
+<script defer src="/js/convert.js?v=9eb1a1b0"></script>
+<script defer src="/js/db.js?v=9eb1a1b0"></script>
+<script defer src="/js/lang.js?v=9eb1a1b0"></script>
+<script>if(/^#guide:/.test(location.hash))document.write('<script src="/js/content.js?v=9eb1a1b0"><\/script>')</script>
+<script defer src="/js/app.js?v=9eb1a1b0"></script>
+<script defer src="/js/theme.js?v=9eb1a1b0"></script>
+<div class="cf-bell-wrap" id="cfBellWrap"><button type="button" class="cf-bell" id="cfBellBtn" aria-label="Turn on exam alerts">🔔<span class="cf-bell-dot" id="cfBellDot" hidden></span></button><span class="cf-bell-txt">Tap the bell for free exam alerts</span><div class="cf-bell-panel" id="cfBellPanel" hidden><p class="cf-bell-msg" id="cfBellMsg">Which alerts do you want?</p><label><input type="checkbox" data-topic="new" checked> New exams</label><label><input type="checkbox" data-topic="lastdate" checked> Last-date reminders</label><label><input type="checkbox" data-topic="results" checked> Results</label><button type="button" class="cf-bell-off" id="cfBellOff">Turn alerts off</button></div></div><script src="/js/push.js?v=9eb1a1b0" defer></script><script defer src="/js/imaging.js?v=9eb1a1b0"></script>
+<script defer src="/js/tools.js?v=9eb1a1b0"></script>
 </body>
 </html>

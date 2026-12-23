@@ -370,15 +370,59 @@ TOOLS = [
               ('Is my document uploaded?', 'No. That is the point of doing it here: the PDF is opened, signed and saved entirely in your browser, so a contract, form or letter never leaves your device, and there is no server copy to worry about afterwards.'),
               ('Can I add the date?', 'Yes — tick the date option and today’s date is written under the signature when you place it. The date becomes part of the saved PDF, positioned with the signature on the page you choose.')],
          related=['merge-pdf', 'compress-pdf', 'organize-pdf']),
+    dict(slug='exam-form-kit', group='image', name='Exam Form Kit ZIP',
+         title='Exam Form Kit — Photo + Signature ZIP at Exact Size, Free',
+         h1='1-click Exam Form Kit: photo + signature in one ZIP',
+         desc='Drop your photo and signature, pick your exam or portal, and download one ZIP with both files resized to the exact KB and pixels the form asks for. Free, nothing uploaded.',
+         intro='Every sarkari form asks for the same two uploads and rejects both when the size is wrong. This kit does them together: choose your exam or portal, drop the photo first and the signature second, and download one ZIP — photo.jpg, signature.jpg and a checklist — each file inside the exact KB limit. ' + NOTHING,
+         steps=[('Pick your exam or portal', 'Big open exams and the year-round portals (SSC, bank, railway, PAN, driving licence, scholarship) are preset. Coming from an exam page, its own sizes are already filled in.'),
+                ('Drop photo, then signature', 'Photo first, signature second — use the arrows if they land the wrong way round. JPG, PNG, WebP and HEIC all work.'),
+                ('Download one ZIP', 'photo.jpg and signature.jpg at the exact size, plus checklist.txt with the sizes and the official-apply reminder.')],
+         faq=[('What is inside the ZIP?', 'Three files: photo.jpg and signature.jpg, each resized and compressed to the size your chosen exam or portal asks for, and checklist.txt listing the target sizes, the actual sizes made, and a reminder to submit only on the official portal.'),
+              ('Which exams and portals are preset?', 'The big open exams of the season plus the evergreen ones — SSC, bank (IBPS pattern), railway, PAN card, driving licence, passport and scholarship. If you arrive from an exam page on this site, that exam\u2019s own photo and signature sizes are filled in automatically; you can also type any KB limit yourself.'),
+              ('My form wants a different size. Can I change it?', 'Yes. The photo and signature KB boxes and pixel boxes are editable — type what your notification says and the kit uses your numbers instead of the preset. Always match the official notice; portals change sizes between cycles.'),
+              ('Will the photo be cropped?', 'Only when the preset has exact pixels (for example 413 × 531). Then the photo is centre-cropped to that shape — keep your face in the middle of the frame. With no pixel size set, only the file size changes and nothing is cut.'),
+              ('Are my photo and signature uploaded?', 'No. Both files are resized, compressed and zipped inside your browser, on your own device. Nothing is uploaded, stored or seen by anyone — which matters, because these are the two files every form uses to identify you.')],
+         related=['compress-image', 'passport-photo', 'resize-image', 'compress-pdf']),
+
+    dict(slug='watermark-pdf', group='pdf', name='Watermark PDF',
+         title='Free PDF Watermark Online — Add Text Watermark, No Upload',
+         h1='Free PDF watermark tool',
+         desc='Add a text watermark — CONFIDENTIAL, DRAFT, your name — diagonally or straight across every page of a PDF. Free, in your browser, nothing uploaded.',
+         intro='Type the words, choose how strong they look, and every page gets the watermark written into the file itself. For notes you share, documents you send for checking, and copies that should not travel further. ' + NOTHING,
+         steps=[('Drop the PDF', 'One file, up to 50 MB — it is handled on your device, so very large files depend on its memory.'),
+                ('Type the watermark', 'CONFIDENTIAL, DRAFT, SAMPLE, your name or your institute. Choose diagonal or straight, size and how faint it sits.'),
+                ('Download', 'A new PDF with the watermark on every page; the original is untouched.')],
+         faq=[('Can the watermark be removed afterwards?', 'It is written into each page as real content, so it does not come off with one click — but no watermark is proof against a determined editor. Treat it as a clear label and a deterrent, not a lock. For a document that must not be copied at all, do not send the file.'),
+              ('Will it cover the text?', 'You choose how faint it is. The default is light enough to read through comfortably while still being impossible to miss. Make it stronger for a SAMPLE or DRAFT stamp, fainter for a name across study notes.'),
+              ('Does it work on a scanned PDF?', 'Yes. The watermark is drawn over each page, scanned or typed, so a photo PDF, a marksheet scan and a typed letter all take it the same way. The pages underneath are not re-rendered, so quality does not change.'),
+              ('Can I watermark only some pages?', 'Type the pages — for example 2, 5-7 — and only those get the watermark. Leave the box empty for every page, which is what most people want.'),
+              ('Is my PDF uploaded?', 'No. The watermark is added inside your browser, on your own device. The document is never uploaded, stored or seen by anyone, and there is no server copy to delete afterwards.')],
+         related=['sign-pdf', 'merge-pdf', 'compress-pdf', 'organize-pdf']),
+
+    dict(slug='add-page-numbers', group='pdf', name='Add page numbers to PDF',
+         title='Add Page Numbers to PDF Online — Free, No Upload',
+         h1='Free tool to add page numbers to a PDF',
+         desc='Number every page of a PDF — bottom centre, corners, Page 1 of 10 or 1/10 — starting from any number. Free, in your browser, nothing uploaded.',
+         intro='Project reports, assignments, scanned notes and application bundles all read better numbered. Choose where the number sits and how it is written; it is stamped into every page of a new PDF. ' + NOTHING,
+         steps=[('Drop the PDF', 'One file, up to 50 MB. Scanned and typed PDFs both work.'),
+                ('Choose position and style', 'Bottom centre is the usual choice. Styles: 1, Page 1, Page 1 of 10, or 1/10. Start from any number and skip the first page if it is a cover.'),
+                ('Download', 'The numbered PDF; your original stays as it was.')],
+         faq=[('Can I start numbering from a number other than 1?', 'Yes — set the starting number and the first numbered page carries it, counting up from there. That is what you want when the PDF is one chapter of a longer document or continues from a printed part.'),
+              ('Can I skip the cover page?', 'Yes. Tick "skip the first page" and the cover stays clean while the next page starts the numbering. Combined with a starting number, you can match almost any report format a college or office asks for.'),
+              ('What does "Page 1 of 10" need?', 'Nothing extra — the tool counts the pages itself and writes the total on every page. If you skip the cover, the total counts the numbered pages, so the last page always matches.'),
+              ('Will the numbers cover my text?', 'They sit in the margin at the position you choose, small and clear of the page content on ordinary documents. If your pages run text right to the edge, pick the corner with the most empty space.'),
+              ('Is my PDF uploaded?', 'No. The numbers are stamped inside your browser, on your own device. The file is never uploaded, stored or seen by anyone.')],
+         related=['merge-pdf', 'organize-pdf', 'watermark-pdf', 'compress-pdf']),
 ]
 
 GROUPS = [('image', 'Image tools'), ('pdf', 'PDF tools'), ('media', 'Audio & video'), ('other', 'Other tools')]
 
 # The home page lists every tool, most used first. Until the counters have
 # something to say, this is the order — by search demand, most to least.
-RAIL_ORDER = ['compress-image', 'compress-pdf', 'mask-aadhaar', 'passport-photo', 'scan-document', 'merge-pdf', 'image-to-text', 'change-dpi', 'resize-image',
+RAIL_ORDER = ['exam-form-kit', 'compress-image', 'compress-pdf', 'mask-aadhaar', 'passport-photo', 'scan-document', 'merge-pdf', 'image-to-text', 'change-dpi', 'resize-image',
               'images-to-pdf', 'split-pdf', 'sign-pdf', 'crop-image', 'qr-code-generator', 'remove-exif', 'trim-video',
-              'mp3-cutter', 'pdf-ocr', 'organize-pdf', 'delete-pdf-pages', 'rotate-pdf', 'unzip', 'ringtone-maker', 'view-metadata']
+              'mp3-cutter', 'pdf-ocr', 'organize-pdf', 'delete-pdf-pages', 'rotate-pdf', 'watermark-pdf', 'add-page-numbers', 'unzip', 'ringtone-maker', 'view-metadata']
 GROUP_FAM = {'image': 'image', 'pdf': 'doc', 'media': 'video', 'other': 'data'}
 # one line under the name in the rail, and the glyph beside it (sprite ids in index.html)
 RAIL_META = {
@@ -406,6 +450,9 @@ RAIL_META = {
     'qr-code-generator': ('Link, UPI, Wi\u2011Fi, vCard', 'qr'),
     'unzip':             ('Open ZIP or TAR, pick files', 'box'),
     'sign-pdf':          ('Draw or type, place, save', 'pen'),
+    'exam-form-kit':     ('Photo + signature ZIP, exact size', 'box'),
+    'watermark-pdf':     ('CONFIDENTIAL across every page', 'pen'),
+    'add-page-numbers':  ('Page 1 of 10, any position', 'grid'),
 }
 
 # /compress-image-to-50kb/ and friends: the same tool, preset, with its own copy

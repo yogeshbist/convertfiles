@@ -1828,5 +1828,157 @@
     "हां। हर पन्ना scan कीजिए, फिर उन scan को Images to PDF या Merge PDF से एक ही PDF में जोड़ दीजिए। अगर तैयार फाइल किसी फॉर्म या पोर्टल के लिए बड़ी हो, तो Compress PDF उसे ठीक मांगे गए साइज़ तक घटा देता है।"
    ]
   ]
+ },
+ {
+  "slug": "watermark-pdf-free",
+  "cat": "PDF",
+  "fam": "doc",
+  "title": "How to add a watermark to a PDF free — without uploading it",
+  "seo_title": "Add a Watermark to a PDF Free Online — No Upload",
+  "teaser": "CONFIDENTIAL, DRAFT or your name across every page, written into the PDF itself — in your browser, so the document never leaves your device.",
+  "alt": "watermark-pdf-hindi",
+  "tryTool": "watermark-pdf",
+  "tryLabel": "Try it: watermark your PDF — free, in your browser, nothing uploaded.",
+  "body": [
+   "p:A watermark does one job: it tells every reader, on every page, whose document this is and how it may be used. Notes you share with a class, a draft you send for checking, a sample paper, a price list — once the file leaves your phone, the watermark is the only label that travels with it.",
+   "h:How to add one here",
+   "ol:Drop the PDF on the watermark tool|Type the words — CONFIDENTIAL, DRAFT, SAMPLE, or your own name|Choose diagonal or straight, and how faint it should sit|Download the new PDF; your original is untouched",
+   "p:The words are written into each page of the file itself, not pasted on as a picture of a page. That matters twice: the text underneath stays selectable and sharp, and the watermark shows in every reader, on every device, and in print.",
+   "h:How strong should it be?",
+   "p:Light enough to read through, clear enough to never miss. The default strength suits study notes and shared documents. For a SAMPLE or DRAFT stamp that must be seen before anything else, raise the strength; for your name across your own notes, keep it faint. Diagonal text is harder to crop out than a line at the top, which is why it is the default.",
+   "h:What a watermark cannot do",
+   "p:Be honest with yourself here: a watermark is a label and a deterrent, not a lock. It does not stop copying, and a determined person with a PDF editor can remove it. If a document must truly not travel — an unreleased question paper, a signed agreement — the protection is not sending the file at all. For everything else, a clear watermark settles most disputes before they start.",
+   "h:Why do it without uploading?",
+   "p:The documents people watermark are exactly the ones that should not sit on a stranger\\u2019s server: contracts, certificates, internal notes, answer keys. Here the PDF is opened, stamped and saved inside your browser. Nothing is uploaded, so there is no copy to delete afterwards — you can watch the Network tab in your browser\\u2019s developer tools while it runs and see no file leave.",
+   "p:Related, and also free on this site: <a href=\"/sign-pdf/\">sign a PDF</a>, <a href=\"/add-page-numbers/\">add page numbers</a>, and <a href=\"/merge-pdf/\">merge PDFs</a> before you stamp the bundle."
+  ],
+  "faq": [
+   [
+    "Can I watermark only some pages?",
+    "Yes — type the pages, for example 2, 5-7, and only those are stamped. Leave the box empty for every page."
+   ],
+   [
+    "Does it work on a scanned PDF?",
+    "Yes. The watermark is drawn over each page, so scans, photo PDFs and typed documents all take it the same way, and the pages underneath are not re-rendered."
+   ],
+   [
+    "Is the watermarked PDF bigger?",
+    "Barely. The words are stored as text once per page, so the file grows by a few kilobytes at most."
+   ]
+  ]
+ },
+ {
+  "slug": "watermark-pdf-hindi",
+  "lang": "hi",
+  "cat": "PDF",
+  "fam": "doc",
+  "title": "PDF पर वॉटरमार्क कैसे लगाएं — फ्री, बिना अपलोड किए",
+  "seo_title": "PDF पर वॉटरमार्क लगाएं फ्री ऑनलाइन — बिना अपलोड",
+  "teaser": "CONFIDENTIAL, DRAFT या अपना नाम हर पन्ने पर, PDF के अंदर लिखा हुआ — आपके ब्राउज़र में, इसलिए दस्तावेज़ आपके डिवाइस से बाहर नहीं जाता।",
+  "alt": "watermark-pdf-free",
+  "tryTool": "watermark-pdf",
+  "tryLabel": "आज़माएं: अपनी PDF पर वॉटरमार्क लगाएं — फ्री, ब्राउज़र में, बिना अपलोड।",
+  "body": [
+   "p:वॉटरमार्क का एक ही काम है: हर पन्ने पर, हर पढ़ने वाले को बताना कि यह दस्तावेज़ किसका है और इसका इस्तेमाल कैसे हो सकता है। क्लास में बांटे नोट्स, जांच के लिए भेजा ड्राफ्ट, सैंपल पेपर — फाइल आपके फोन से निकलते ही वॉटरमार्क ही वह पहचान है जो उसके साथ चलती है।",
+   "h:यहां कैसे लगाएं",
+   "ol:वॉटरमार्क टूल पर PDF डालें|शब्द लिखें — CONFIDENTIAL, DRAFT, SAMPLE या अपना नाम|तिरछा या सीधा चुनें, और कितना हल्का दिखे यह तय करें|नई PDF डाउनलोड करें; आपकी असली फाइल वैसी की वैसी रहेगी",
+   "p:शब्द हर पन्ने के अंदर लिखे जाते हैं, पन्ने की तस्वीर पर नहीं चिपकाए जाते। इससे दो फायदे हैं: नीचे का टेक्स्ट चुनने योग्य और साफ रहता है, और वॉटरमार्क हर रीडर, हर डिवाइस और प्रिंट में दिखता है।",
+   "h:कितना गहरा रखें?",
+   "p:इतना हल्का कि उसके आर-पार पढ़ा जा सके, इतना साफ कि कभी छूटे नहीं। नोट्स और साझा दस्तावेज़ों के लिए सामान्य सेटिंग ठीक है। SAMPLE या DRAFT की मुहर सबसे पहले दिखनी चाहिए तो गहराई बढ़ाएं; अपने नोट्स पर नाम के लिए हल्का ही रखें। तिरछा लिखा शब्द काटकर हटाना मुश्किल होता है, इसलिए वही सामान्य विकल्प है।",
+   "h:वॉटरमार्क क्या नहीं कर सकता",
+   "p:खुद से ईमानदार रहें: वॉटरमार्क पहचान और रोक है, ताला नहीं। यह कॉपी नहीं रोकता, और PDF एडिटर वाला व्यक्ति इसे हटा सकता है। जो दस्तावेज़ सच में बाहर नहीं जाना चाहिए — बिना जारी प्रश्नपत्र, हस्ताक्षरित समझौता — उसकी सुरक्षा फाइल न भेजना ही है। बाकी सब के लिए साफ वॉटरमार्क ज़्यादातर विवाद शुरू होने से पहले खत्म कर देता है।",
+   "h:बिना अपलोड क्यों?",
+   "p:जिन दस्तावेज़ों पर लोग वॉटरमार्क लगाते हैं, वही किसी अनजान सर्वर पर नहीं होने चाहिए: अनुबंध, प्रमाणपत्र, आंतरिक नोट्स, उत्तर कुंजी। यहां PDF आपके ब्राउज़र के अंदर खुलती, मुहर लगती और सेव होती है। कुछ अपलोड नहीं होता, इसलिए बाद में मिटाने के लिए कोई कॉपी भी नहीं है।",
+   "p:साथ में ये भी फ्री हैं: <a href=\"/sign-pdf/\">PDF साइन करें</a>, <a href=\"/add-page-numbers/\">पेज नंबर लगाएं</a>, और मुहर से पहले <a href=\"/merge-pdf/\">PDF जोड़ें</a>।"
+  ],
+  "faq": [
+   [
+    "क्या कुछ पन्नों पर ही वॉटरमार्क लग सकता है?",
+    "हां — पन्ने लिखें, जैसे 2, 5-7, और सिर्फ उन्हीं पर लगेगा। खाली छोड़ने पर हर पन्ने पर लगेगा।"
+   ],
+   [
+    "क्या स्कैन की हुई PDF पर चलेगा?",
+    "हां। वॉटरमार्क हर पन्ने के ऊपर लिखा जाता है, इसलिए स्कैन, फोटो PDF और टाइप किया दस्तावेज़ सब पर एक जैसा लगता है, और नीचे के पन्ने दोबारा नहीं बनाए जाते।"
+   ],
+   [
+    "क्या फाइल बड़ी हो जाएगी?",
+    "लगभग नहीं। शब्द हर पन्ने पर टेक्स्ट के रूप में एक बार रखे जाते हैं, इसलिए फाइल कुछ KB से ज़्यादा नहीं बढ़ती।"
+   ]
+  ]
+ },
+ {
+  "slug": "add-page-numbers-pdf",
+  "cat": "PDF",
+  "fam": "doc",
+  "title": "How to add page numbers to a PDF free — Page 1 of 10, any corner",
+  "seo_title": "Add Page Numbers to a PDF Free Online — No Upload",
+  "teaser": "Number a project report, assignment or scanned bundle in your browser: position, style, starting number and cover-page skip — nothing uploaded.",
+  "alt": "add-page-numbers-hindi",
+  "tryTool": "add-page-numbers",
+  "tryLabel": "Try it: number your PDF pages — free, in your browser, nothing uploaded.",
+  "body": [
+   "p:An unnumbered PDF is fine on screen and a small misery everywhere else: printed pages shuffle, a teacher cannot say \"see page 7\", and a scanned bundle has no order anyone can point to. Page numbers fix all three in one pass.",
+   "h:How to number a PDF here",
+   "ol:Drop the PDF on the page-number tool|Choose the position — bottom centre is the usual one|Pick the style: 1, Page 1, Page 1 of 10, or 1/10|Download the numbered PDF; the original is untouched",
+   "h:Cover pages and starting numbers",
+   "p:Reports rarely start at page 1 on the cover. Tick \"skip the first page\" and the cover stays clean while the next page begins the count. Set the starting number when the PDF continues a printed part or is one chapter of a longer document — the \"of 10\" total follows your numbers, so the last page always agrees with itself.",
+   "h:Scanned notes and application bundles",
+   "p:Scans take numbers exactly like typed pages, because the number is stamped over the page rather than written into its text. For a bundle you are about to submit — certificates, marksheets, ID copies merged into one PDF — numbering after merging gives the receiving office a way to refer to every page, and gives you proof of the order you sent.",
+   "h:Where should the number sit?",
+   "p:Bottom centre suits reports and assignments; bottom right is the office convention; top corners suit documents whose footer already carries something. The number sits in the margin, small and clear of ordinary page content. If your pages run text to the very edge, choose the corner with the most empty space.",
+   "p:Nothing is uploaded while this happens: the PDF is stamped inside your browser, on your own device, so an assignment or a certificate bundle never leaves it. Related free tools: <a href=\"/merge-pdf/\">merge PDFs</a> first, then number; <a href=\"/watermark-pdf/\">add a watermark</a>; <a href=\"/organize-pdf/\">reorder pages</a> before numbering."
+  ],
+  "faq": [
+   [
+    "Can I number a scanned PDF?",
+    "Yes. The number is stamped over each page, so a scan, a photo PDF and a typed document are numbered the same way."
+   ],
+   [
+    "Does \"Page 1 of 10\" count correctly with a skipped cover?",
+    "Yes. The total counts the numbered pages, and if you start from a higher number the total follows it, so the final page always matches."
+   ],
+   [
+    "Will the original PDF change?",
+    "No. You download a new, numbered PDF; the file on your device is never written to."
+   ]
+  ]
+ },
+ {
+  "slug": "add-page-numbers-hindi",
+  "lang": "hi",
+  "cat": "PDF",
+  "fam": "doc",
+  "title": "PDF में पेज नंबर कैसे लगाएं — फ्री, Page 1 of 10, किसी भी कोने में",
+  "seo_title": "PDF में पेज नंबर लगाएं फ्री ऑनलाइन — बिना अपलोड",
+  "teaser": "प्रोजेक्ट रिपोर्ट, असाइनमेंट या स्कैन किए दस्तावेज़ों पर ब्राउज़र में नंबर लगाएं: जगह, स्टाइल, शुरुआती नंबर और कवर पेज छोड़ने का विकल्प — बिना अपलोड।",
+  "alt": "add-page-numbers-pdf",
+  "tryTool": "add-page-numbers",
+  "tryLabel": "आज़माएं: अपनी PDF पर पेज नंबर लगाएं — फ्री, ब्राउज़र में, बिना अपलोड।",
+  "body": [
+   "p:बिना नंबर की PDF स्क्रीन पर ठीक है, बाकी हर जगह छोटी मुसीबत है: प्रिंट किए पन्ने बिखर जाते हैं, शिक्षक \"पेज 7 देखो\" नहीं कह सकते, और स्कैन किए बंडल का कोई क्रम किसी को बताया नहीं जा सकता। पेज नंबर तीनों समस्याएं एक बार में खत्म कर देते हैं।",
+   "h:यहां नंबर कैसे लगाएं",
+   "ol:पेज-नंबर टूल पर PDF डालें|जगह चुनें — नीचे बीच में सबसे आम है|स्टाइल चुनें: 1, Page 1, Page 1 of 10, या 1/10|नंबर वाली PDF डाउनलोड करें; असली फाइल वैसी की वैसी रहेगी",
+   "h:कवर पेज और शुरुआती नंबर",
+   "p:रिपोर्ट शायद ही कवर से पेज 1 शुरू होती है। \"पहला पन्ना छोड़ें\" चुनें तो कवर साफ रहेगा और अगला पन्ना गिनती शुरू करेगा। जब PDF किसी छपे हिस्से को आगे बढ़ाती हो या लंबे दस्तावेज़ का एक अध्याय हो, तो शुरुआती नंबर तय कर दें — \"of 10\" वाला कुल भी आपके नंबरों के साथ चलेगा, इसलिए आखिरी पन्ना हमेशा खुद से मेल खाएगा।",
+   "h:स्कैन किए नोट्स और आवेदन बंडल",
+   "p:स्कैन पर भी नंबर वैसे ही लगते हैं जैसे टाइप किए पन्नों पर, क्योंकि नंबर पन्ने के ऊपर लिखा जाता है, उसके टेक्स्ट के अंदर नहीं। जमा करने वाले बंडल के लिए — प्रमाणपत्र, मार्कशीट, पहचान की कॉपी एक PDF में — जोड़ने के बाद नंबर लगाने से दफ्तर को हर पन्ने का हवाला मिलता है, और आपको भेजे क्रम का सबूत।",
+   "h:नंबर कहां रखें?",
+   "p:रिपोर्ट और असाइनमेंट के लिए नीचे बीच में; दफ्तरी चलन नीचे दाएं है; जिन दस्तावेज़ों के नीचे पहले से कुछ लिखा हो, उनके लिए ऊपर के कोने। नंबर किनारे की खाली जगह में छोटा बैठता है, सामान्य पन्ने की सामग्री से दूर। अगर आपके पन्नों पर टेक्स्ट बिल्कुल किनारे तक जाता है, तो सबसे खाली कोना चुनें।",
+   "p:इस दौरान कुछ अपलोड नहीं होता: PDF आपके ब्राउज़र के अंदर, आपके डिवाइस पर मुहर लगती है, इसलिए असाइनमेंट या प्रमाणपत्र बंडल उससे बाहर नहीं जाता। साथ के फ्री टूल: पहले <a href=\"/merge-pdf/\">PDF जोड़ें</a> फिर नंबर लगाएं; <a href=\"/watermark-pdf/\">वॉटरमार्क लगाएं</a>; नंबर से पहले <a href=\"/organize-pdf/\">पन्नों का क्रम बदलें</a>।"
+  ],
+  "faq": [
+   [
+    "क्या स्कैन की हुई PDF पर नंबर लगेंगे?",
+    "हां। नंबर हर पन्ने के ऊपर लिखा जाता है, इसलिए स्कैन, फोटो PDF और टाइप किया दस्तावेज़ एक जैसे नंबर पाते हैं।"
+   ],
+   [
+    "कवर छोड़ने पर \"Page 1 of 10\" सही गिनेगा?",
+    "हां। कुल नंबर वाले पन्नों को गिनता है, और ऊंचे नंबर से शुरू करने पर कुल भी उसके साथ चलता है, इसलिए आखिरी पन्ना हमेशा मेल खाता है।"
+   ],
+   [
+    "क्या असली PDF बदल जाएगी?",
+    "नहीं। आप नई, नंबर वाली PDF डाउनलोड करते हैं; आपके डिवाइस की फाइल पर कुछ नहीं लिखा जाता।"
+   ]
+  ]
  }
 ]

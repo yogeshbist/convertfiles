@@ -812,7 +812,7 @@ home_jsonld = [{
 }, {
     '@context': 'https://schema.org', '@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/',
     'logo': DOMAIN + '/assets/icon-512.png',
-    'sameAs': ['https://www.pinterest.com/convertfilesin/', 'https://www.facebook.com/profile.php?id=61596553749762', 'https://t.me/convertfilesin']
+    'sameAs': ['https://www.pinterest.com/convertfilesin/', 'https://www.facebook.com/profile.php?id=61596553749762', 'https://t.me/convertfilesin', 'https://www.youtube.com/@ConvertFilesIn']
 }, {
     '@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Convert Files', 'url': DOMAIN + '/',
     'publisher': {'@type': 'Organization', 'name': 'Convert Files', 'url': DOMAIN + '/'}
@@ -1076,6 +1076,7 @@ _chan = ('<div class="chan-cta"><div><h2>Roz ke exam update phone par pao</h2>'
          '<div class="chan-btns">'
          '<a class="btn primary" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">WhatsApp Channel Join Karo</a>'
          '<a class="btn" href="https://t.me/convertfilesin" target="_blank" rel="noopener">Telegram Channel Join Karo</a>'
+         '<a class="btn" href="https://www.youtube.com/@ConvertFilesIn" target="_blank" rel="noopener">YouTube Par Mock Test Dekho</a>'
          '</div></div>')
 index = replace_block(index, 'home:sangam', ''.join(_strip) + _boxes + _cats + _chan)
 # Evergreen Govt Portal Kits strip (SEO blueprint, 6 Dec 2026): five
@@ -2625,6 +2626,52 @@ def preset_tool_btn(e, lang):
     return '<p class="mt-examlink"><a class="btn primary" href="/%s/">📐 %s</a></p>' % (slug, esc(lab))
 
 
+
+def _kit_target(ranges):
+    """ZIP target inside a KB band: the cap for 'under N', the middle of a
+    band (20-50 -> 35) so the result cannot fall below the floor."""
+    if not ranges:
+        return None
+    lo, hi = ranges[0]
+    if not hi:
+        return None
+    return hi if not lo else max(lo, round((lo + hi) / 2))
+
+
+def _kit_dims(line):
+    """Exact pixels from a spec line: '413 x 531 px' as-is, '35 x 45 mm'
+    converted at the DPI the line states (300 when it states none)."""
+    if not line:
+        return None
+    m = re.search(r'(\d+(?:\.\d+)?)\s*[x\u00d7]\s*(\d+(?:\.\d+)?)\s*(px|pixels|mm|cm)', line, re.I)
+    if not m:
+        return None
+    w, h, unit = float(m.group(1)), float(m.group(2)), m.group(3).lower()
+    if unit.startswith('p'):
+        return int(w), int(h)
+    dpi_m = re.search(r'(\d+)\s*DPI', line, re.I)
+    dpi = int(dpi_m.group(1)) if dpi_m else 300
+    f = dpi / 25.4 * (10 if unit == 'cm' else 1)
+    return round(w * f), round(h * f)
+
+
+def form_kit_zip_url(e):
+    """1-click Form Kit ZIP (24 Dec 2026 Build Next): the exam page sends
+    its own photo/signature targets to /exam-form-kit/, so the ZIP is made
+    at this exam's exact sizes. Defaults are the common 50/20 KB pair when
+    the notice prints no numbers — the tool page says to check the notice."""
+    info = exam_spec_info(e)
+    pkb = _kit_target(_kb_ranges_in(info['photo_line'] or '')) or 50
+    skb = _kit_target(_kb_ranges_in(info['sign_line'] or '')) or 20
+    q = [('exam', e['en']['name'][:90]), ('pkb', pkb), ('skb', skb)]
+    pd = _kit_dims(info['photo_line'])
+    sd = _kit_dims(info['sign_line'])
+    if pd:
+        q += [('pw', pd[0]), ('ph', pd[1])]
+    if sd:
+        q += [('sw', sd[0]), ('sh', sd[1])]
+    return '/exam-form-kit/?' + '&'.join('%s=%s' % (k, _urlquote(str(v))) for k, v in q)
+
 _OPEN_BY_DEADLINE = None
 
 
@@ -3050,6 +3097,13 @@ def exam_detail(e, lang):
             '📐 Photo & Signature Size' if not hi else '📐 फोटो और हस्ताक्षर Size',
             esc(_spec_txt) if _spec_txt else ('Exact size official notice me dekho.' if hi else 'Check the exact size in the official notice.'),
             _pb or '<a class="btn" href="/compress-image/">%s</a>' % ('Photo exact KB me resize karo' if hi else 'Resize photo to exact KB')))
+        _kit_items.append('<div class="form-kit-item"><b>%s</b><p>%s</p>'
+                          '<a class="btn primary" href="%s">%s</a></div>' % (
+                              '🧰 1-Click Form Kit ZIP',
+                              'Photo + signature ek saath is exam ke exact size par, ek ZIP me checklist ke saath.' if hi else
+                              'Photo + signature together at this exam\u2019s exact size, one ZIP with a checklist.',
+                              esc(form_kit_zip_url(e)),
+                              'Form Kit ZIP banao — free' if hi else 'Make my Form Kit ZIP — free'))
         _tf2 = 'mock' if (e.get('mock') and e['mock'] in MOCK_BY_SLUG) else \
             ('model' if (e.get('model') and e['model'] in MOCK_BY_SLUG) else None)
         if _tf2:
@@ -4841,6 +4895,9 @@ LLMS = """# ConvertFiles.in
 - Compress image to 40 KB: https://convertfiles.in/compress-image-to-40kb/
 - Resize image: https://convertfiles.in/resize-image/
 - Remove EXIF data: https://convertfiles.in/remove-exif/
+- Exam Form Kit ZIP (photo + signature at exact size, one ZIP): https://convertfiles.in/exam-form-kit/
+- Watermark PDF: https://convertfiles.in/watermark-pdf/
+- Add page numbers to PDF: https://convertfiles.in/add-page-numbers/
 
 ## Trust
 - Security (English): https://convertfiles.in/security.html

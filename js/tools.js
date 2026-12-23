@@ -1392,6 +1392,240 @@
   };
 
 
+  /* ------------------------------------------- exam form kit (one ZIP) */
+  // Photo + signature together, each at the exact size the chosen exam or
+  // portal asks for, zipped with a checklist. Presets are the evergreen
+  // portals plus the big open exams; an exam page links here with its own
+  // sizes in the query string, which win over every preset.
+  var KIT_PRESETS = [
+    { id: 'ssc', label: 'SSC — photo 20–50 KB, signature 10–20 KB', pkb: 50, pw: 413, ph: 531, skb: 20, sw: 472, sh: 236 },
+    { id: 'bank', label: 'Bank (IBPS pattern) — photo 200×230, signature 140×60', pkb: 50, pw: 200, ph: 230, skb: 20, sw: 140, sh: 60 },
+    { id: 'rrb', label: 'Railway (RRB) — photo 20–50 KB, signature 30–49 KB', pkb: 50, pw: 413, ph: 531, skb: 40, sw: 0, sh: 0 },
+    { id: 'pan', label: 'PAN card — photo 213×213 under 30 KB, signature 400×200', pkb: 30, pw: 213, ph: 213, skb: 20, sw: 400, sh: 200 },
+    { id: 'dl', label: 'Driving licence (Sarathi) — photo 420×525, signature 256×64, 10–20 KB', pkb: 20, pw: 420, ph: 525, skb: 20, sw: 256, sh: 64 },
+    { id: 'passport', label: 'Passport 35×45 mm — photo under 100 KB, signature under 20 KB', pkb: 100, pw: 413, ph: 531, skb: 20, sw: 0, sh: 0 },
+    { id: 'scholarship', label: 'Scholarship (UP / NSP) — photo under 20 KB, signature under 20 KB', pkb: 20, pw: 0, ph: 0, skb: 20, sw: 0, sh: 0 },
+    { id: 'up-police', label: 'UP Police Constable 2026 — 2,954 posts (check portal size)', pkb: 50, pw: 413, ph: 531, skb: 20, sw: 0, sh: 0 },
+    { id: 'rrc-eastern', label: 'RRC Eastern Railway Apprentice — 3,304 slots (check portal size)', pkb: 50, pw: 413, ph: 531, skb: 20, sw: 0, sh: 0 },
+    { id: 'uksssc', label: 'UKSSSC Uniformed Constable — 1,694 posts (check portal size)', pkb: 50, pw: 413, ph: 531, skb: 20, sw: 0, sh: 0 },
+    { id: 'asrb', label: 'ASRB ICAR Technical Assistant — photo max 200 KB, signature max 100 KB', pkb: 200, pw: 0, ph: 0, skb: 100, sw: 0, sh: 0 },
+    { id: 'tnpsc', label: 'TNPSC CTSE — photo 20–50 KB, signature 10–20 KB, 200 DPI', pkb: 50, pw: 354, ph: 276, skb: 20, sw: 472, sh: 157 },
+    { id: 'custom', label: 'Custom — type the sizes from your notification', pkb: 50, pw: 0, ph: 0, skb: 20, sw: 0, sh: 0 }
+  ];
+  TOOLS['exam-form-kit'] = {
+    accept: 'image/*,.heic,.heif,.tif,.tiff,.avif,.jxl', kinds: 'image', multiple: true, min: 2, orderable: true,
+    hint: 'Drop your photo first, then your signature', label: 'Make my Form Kit ZIP',
+    setup: function (panel, o) {
+      var q = {};
+      try { new URLSearchParams(location.search).forEach(function (v, k) { q[k] = v; }); } catch (e) {}
+      o.examName = (q.exam || '').slice(0, 90);
+      var start = KIT_PRESETS[0];
+      o.pkb = start.pkb; o.pw = start.pw; o.ph = start.ph; o.skb = start.skb; o.sw = start.sw; o.sh = start.sh;
+      var kitSel = sel(KIT_PRESETS.map(function (p) { return [p.id, p.label]; }), start.id);
+      var pkb = num(o.pkb, 5, 5000, 5, '84px'), pw = num(o.pw, 0, 4000, 1, '84px'), ph = num(o.ph, 0, 4000, 1, '84px');
+      var skb = num(o.skb, 5, 5000, 5, '84px'), sw = num(o.sw, 0, 4000, 1, '84px'), sh = num(o.sh, 0, 4000, 1, '84px');
+      function sync() { o.pkb = +pkb.value || o.pkb; o.pw = +pw.value || 0; o.ph = +ph.value || 0; o.skb = +skb.value || o.skb; o.sw = +sw.value || 0; o.sh = +sh.value || 0; }
+      [pkb, pw, ph, skb, sw, sh].forEach(function (i) { i.oninput = sync; });
+      kitSel.onchange = function () {
+        var p = KIT_PRESETS.filter(function (x) { return x.id === kitSel.value; })[0] || start;
+        o.kitLabel = p.label; pkb.value = p.pkb; pw.value = p.pw; ph.value = p.ph; skb.value = p.skb; sw.value = p.sw; sh.value = p.sh; sync();
+      };
+      o.kitLabel = start.label;
+      panel.appendChild(field('Exam / portal', kitSel));
+      panel.appendChild(field('Photo size', pkb, 'KB max'));
+      panel.appendChild(field('Photo pixels (0 = keep shape)', pw, '×'));
+      panel.appendChild(field('Photo height', ph, 'px'));
+      panel.appendChild(field('Signature size', skb, 'KB max'));
+      panel.appendChild(field('Signature pixels (0 = keep shape)', sw, '×'));
+      panel.appendChild(field('Signature height', sh, 'px'));
+      var note = el('p', 'u t-note', 'Drop the photo first and the signature second — the arrows on each row swap them if needed. Always match the size in your official notification; portals change sizes between cycles.');
+      panel.appendChild(note);
+      // an exam page sends its own exact sizes: they win over the presets
+      if (q.pkb || q.skb || o.examName) {
+        if (q.pkb) pkb.value = clamp(+q.pkb || o.pkb, 5, 5000);
+        if (q.skb) skb.value = clamp(+q.skb || o.skb, 5, 5000);
+        if (q.pw) pw.value = clamp(+q.pw || 0, 0, 4000);
+        if (q.ph) ph.value = clamp(+q.ph || 0, 0, 4000);
+        if (q.sw) sw.value = clamp(+q.sw || 0, 0, 4000);
+        if (q.sh) sh.value = clamp(+q.sh || 0, 0, 4000);
+        sync();
+        o.kitLabel = o.examName || 'Your exam (sizes from its page)';
+        note.textContent = (o.examName ? 'Sizes set for ' + o.examName + ' from its exam page. ' : 'Sizes set from the exam page you came from. ') +
+          'Drop the photo first and the signature second. Check them once against the official notification before you submit.';
+        toast('Form Kit sizes set' + (o.examName ? ' for ' + o.examName : ''), 'check');
+      }
+    },
+    run: function (files, o, prog) {
+      if (files.length < 2) return Promise.reject(new Error('add both files — photo first, signature second'));
+      var jobs = [
+        { f: files[0], name: 'photo.jpg', kb: o.pkb, w: o.pw, h: o.ph, what: 'Photo' },
+        { f: files[1], name: 'signature.jpg', kb: o.skb, w: o.sw, h: o.sh, what: 'Signature' }
+      ];
+      jobs.forEach(function (j) { if (j.f.size > 30 * 1024 * 1024) throw new Error(j.what + ' is over 30 MB — a smaller copy will be quicker and safer on this device'); });
+      var made = [];
+      return jobs.reduce(function (chain, j, idx) {
+        return chain.then(function () {
+          prog(idx / 3, j.what + ' — resizing to ' + j.kb + ' KB');
+          return decode(j.f).then(function (c) {
+            if (j.w && j.h) { // centre-crop to the exact frame, like the presets do
+              var s = Math.max(j.w / c.width, j.h / c.height), cw = j.w / s, ch = j.h / s;
+              var cut = K.canvasOf(j.w, j.h); cut.getContext('2d').drawImage(c, (c.width - cw) / 2, (c.height - ch) / 2, cw, ch, 0, 0, j.w, j.h); c = cut;
+            }
+            return compressToTarget(c, j.kb * 1024, { mime: 'image/jpeg', keepSize: !!(j.w && j.h) }, function (p, m) { prog((idx + p) / 3, m); });
+          }).then(function (r) { made.push({ job: j, blob: r.blob, width: r.width, height: r.height, missed: r.missed }); });
+        });
+      }, Promise.resolve()).then(function () {
+        prog(0.85, 'Zipping your Form Kit');
+        var lines = [
+          'ConvertFiles Exam Form Kit', '===========================', '',
+          'Kit: ' + (o.kitLabel || 'Custom sizes'), '',
+          'Files in this ZIP:'
+        ];
+        made.forEach(function (m) {
+          lines.push('- ' + m.job.name + ' — ' + Math.max(1, Math.round(m.blob.size / 1024)) + ' KB (target at or under ' + m.job.kb + ' KB), ' +
+                     m.width + 'x' + m.height + ' px, JPG' + (m.missed ? ' — NOTE: could not get under the target without going tiny; check before uploading' : ''));
+        });
+        lines.push('', 'Checklist before you submit:',
+          '[ ] Photo is recent, face straight and clear, plain light background',
+          '[ ] Signature is in running hand, same as you sign on paper',
+          '[ ] Sizes match the official notification (portals change them between cycles)',
+          '[ ] Submit only on the official portal — never pay exam fees on any other site',
+          '[ ] Keep this ZIP and your registration number safe until the result', '',
+          'Made free in your browser at convertfiles.in — your files were never uploaded.');
+        var entries = made.map(function (m) { return { name: m.job.name, data: m.blob }; });
+        entries.push({ name: 'checklist.txt', data: new Blob([lines.join('\n')], { type: 'text/plain' }) });
+        return K.entriesToZip(entries);
+      }).then(function (zip) {
+        var slug = (o.examName || 'exam').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'exam';
+        return [{ blob: zip, name: slug + '-form-kit.zip', src: files[0],
+                  note: made.map(function (m) { return m.job.name + ' ' + F.bytes(m.blob.size); }).join(' · ') + ' · checklist.txt · one ZIP' }];
+      });
+    }
+  };
+
+  /* ------------------------------------------------------ watermark PDF */
+  function hexRgb(hex) {
+    var m = /^#?([0-9a-f]{6})$/i.exec(hex || '');
+    if (!m) return { r: 0.55, g: 0.55, b: 0.55 };
+    var n = parseInt(m[1], 16);
+    return { r: ((n >> 16) & 255) / 255, g: ((n >> 8) & 255) / 255, b: (n & 255) / 255 };
+  }
+  TOOLS['watermark-pdf'] = {
+    accept: '.pdf,application/pdf', kinds: 'pdf', multiple: false, hint: 'Drop the PDF to watermark here', label: 'Add watermark & save',
+    setup: function (panel, o) {
+      o.text = 'CONFIDENTIAL'; o.mode = 'diagonal'; o.opacity = 0.18; o.size = 54; o.color = '#8a8a8a'; o.pages = ''; o.repeat = false;
+      var t = el('input'); t.type = 'text'; t.value = o.text; t.maxLength = 60; t.style.width = '260px';
+      t.oninput = function () { o.text = t.value; };
+      panel.appendChild(field('Watermark text', t));
+      panel.appendChild(chips([{ value: 'CONFIDENTIAL', label: 'CONFIDENTIAL' }, { value: 'DRAFT', label: 'DRAFT' },
+                               { value: 'SAMPLE', label: 'SAMPLE' }, { value: 'DO NOT COPY', label: 'DO NOT COPY' }],
+        'CONFIDENTIAL', function (v) { o.text = v; t.value = v; }));
+      var mode = sel([['diagonal', 'Diagonal across the page'], ['straight', 'Straight across the middle']], 'diagonal');
+      mode.onchange = function () { o.mode = mode.value; };
+      panel.appendChild(field('Style', mode));
+      var op = range(18, 5, 60, 1), opv = el('b', null, '18%');
+      op.oninput = function () { o.opacity = +op.value / 100; opv.textContent = op.value + '%'; };
+      var oprow = field('Strength', op); oprow.appendChild(opv); panel.appendChild(oprow);
+      var sz = num(54, 14, 140, 2, '84px'); sz.oninput = function () { o.size = +sz.value || 54; };
+      panel.appendChild(field('Text size', sz, 'pt — it shrinks to fit narrow pages'));
+      var col = el('input'); col.type = 'color'; col.value = o.color; col.setAttribute('aria-label', 'Watermark colour');
+      col.oninput = function () { o.color = col.value; };
+      panel.appendChild(field('Colour', col));
+      var rep = check(false); rep.onchange = function () { o.repeat = rep.checked; };
+      panel.appendChild(field('Repeat it down the page (3 rows)', rep));
+      var r = el('input'); r.type = 'text'; r.placeholder = 'all pages'; r.style.width = '180px'; r.oninput = function () { o.pages = r.value; };
+      panel.appendChild(field('Only pages', r, 'e.g. 2, 5-7 · empty = every page'));
+    },
+    run: function (files, o, prog) {
+      var f = files[0], text = (o.text || '').trim();
+      if (!text) return Promise.reject(new Error('type the watermark text first'));
+      if (f.size > 50 * 1024 * 1024) return Promise.reject(new Error('this PDF is over 50 MB — split it first, or compress it, so this device does not run out of memory'));
+      return pdfLib().then(function (PL) {
+        return f.arrayBuffer().then(function (ab) { return PL.PDFDocument.load(ab, { ignoreEncryption: true }); }).then(function (doc) {
+          return doc.embedFont(PL.StandardFonts.HelveticaBold).then(function (font) {
+            var n = doc.getPageCount(), which = o.pages.trim() ? ranges(o.pages, n) : doc.getPageIndices();
+            if (!which.length) throw new Error('none of those pages exist — the file has ' + n + ' page' + (n === 1 ? '' : 's'));
+            var c = hexRgb(o.color), color = PL.rgb(c.r, c.g, c.b);
+            which.forEach(function (i, k) {
+              prog(k / which.length, 'Page ' + (i + 1) + ' of ' + n);
+              var page = doc.getPage(i), size = page.getSize(), W = size.width, H = size.height;
+              var fs = o.size;
+              var tw = font.widthOfTextAtSize(text, fs);
+              var maxW = (o.mode === 'diagonal' ? Math.sqrt(W * W + H * H) : W) * 0.92;
+              if (tw > maxW) { fs = Math.max(10, fs * maxW / tw); tw = font.widthOfTextAtSize(text, fs); }
+              var rows = o.repeat ? [0.25, 0.5, 0.75] : [0.5];
+              rows.forEach(function (fy) {
+                if (o.mode === 'diagonal') {
+                  var ang = Math.atan2(H, W), cos = Math.cos(ang), sin = Math.sin(ang);
+                  page.drawText(text, { x: W / 2 - (tw / 2) * cos + (fs / 2) * sin, y: H * fy - (tw / 2) * sin - (fs / 2) * cos,
+                                        size: fs, font: font, color: color, opacity: o.opacity, rotate: PL.degrees(ang * 180 / Math.PI) });
+                } else {
+                  page.drawText(text, { x: (W - tw) / 2, y: H * fy - fs / 2, size: fs, font: font, color: color, opacity: o.opacity });
+                }
+              });
+            });
+            return doc.save({ useObjectStreams: true }).then(function (u8) {
+              var b = new Blob([u8], { type: 'application/pdf' });
+              return [{ blob: b, name: base(f.name) + '-watermarked.pdf', src: f,
+                        note: '"' + text + '" on ' + which.length + ' of ' + n + ' pages · ' + F.bytes(b.size) }];
+            });
+          });
+        });
+      });
+    }
+  };
+
+  /* ---------------------------------------------------- add page numbers */
+  TOOLS['add-page-numbers'] = {
+    accept: '.pdf,application/pdf', kinds: 'pdf', multiple: false, hint: 'Drop the PDF to number here', label: 'Add page numbers & save',
+    setup: function (panel, o) {
+      o.pos = 'bottom-center'; o.fmt = 'page-of'; o.start = 1; o.skipFirst = false; o.size = 11;
+      var pos = sel([['bottom-center', 'Bottom centre'], ['bottom-right', 'Bottom right'], ['bottom-left', 'Bottom left'],
+                     ['top-center', 'Top centre'], ['top-right', 'Top right'], ['top-left', 'Top left']], 'bottom-center');
+      pos.onchange = function () { o.pos = pos.value; };
+      panel.appendChild(field('Position', pos));
+      var fmt = sel([['page-of', 'Page 1 of 10'], ['plain', '1'], ['page', 'Page 1'], ['slash', '1/10']], 'page-of');
+      fmt.onchange = function () { o.fmt = fmt.value; };
+      panel.appendChild(field('Style', fmt));
+      var st = num(1, 0, 9999, 1, '84px'); st.oninput = function () { o.start = +st.value || 0; };
+      panel.appendChild(field('Start numbering at', st));
+      var sk = check(false); sk.onchange = function () { o.skipFirst = sk.checked; };
+      panel.appendChild(field('Skip the first page (cover page stays clean)', sk));
+      var sz = num(11, 7, 28, 1, '84px'); sz.oninput = function () { o.size = +sz.value || 11; };
+      panel.appendChild(field('Text size', sz, 'pt'));
+    },
+    run: function (files, o, prog) {
+      var f = files[0];
+      if (f.size > 50 * 1024 * 1024) return Promise.reject(new Error('this PDF is over 50 MB — split it first, or compress it, so this device does not run out of memory'));
+      return pdfLib().then(function (PL) {
+        return f.arrayBuffer().then(function (ab) { return PL.PDFDocument.load(ab, { ignoreEncryption: true }); }).then(function (doc) {
+          return doc.embedFont(PL.StandardFonts.Helvetica).then(function (font) {
+            var n = doc.getPageCount(), first = o.skipFirst ? 1 : 0, total = n - first;
+            if (total < 1) throw new Error('nothing to number — the file has only the cover page');
+            for (var i = first; i < n; i++) {
+              prog(i / n, 'Page ' + (i + 1) + ' of ' + n);
+              var numShown = o.start + (i - first);
+              var label = o.fmt === 'plain' ? String(numShown)
+                        : o.fmt === 'page' ? 'Page ' + numShown
+                        : o.fmt === 'slash' ? numShown + '/' + (o.start + total - 1)
+                        : 'Page ' + numShown + ' of ' + (o.start + total - 1);
+              var page = doc.getPage(i), size = page.getSize(), W = size.width, H = size.height;
+              var tw = font.widthOfTextAtSize(label, o.size), margin = 36;
+              var x = o.pos.indexOf('left') > -1 ? margin : o.pos.indexOf('right') > -1 ? W - margin - tw : (W - tw) / 2;
+              var y = o.pos.indexOf('top') === 0 ? H - margin : margin - o.size / 2;
+              page.drawText(label, { x: x, y: y, size: o.size, font: font, color: PL.rgb(0.25, 0.25, 0.25) });
+            }
+            return doc.save({ useObjectStreams: true }).then(function (u8) {
+              var b = new Blob([u8], { type: 'application/pdf' });
+              return [{ blob: b, name: base(f.name) + '-numbered.pdf', src: f,
+                        note: total + ' pages numbered from ' + o.start + (o.skipFirst ? ' · cover skipped' : '') + ' · ' + F.bytes(b.size) }];
+            });
+          });
+        });
+      });
+    }
+  };
+
   /* ------------------------------------------------- scan a document */
 
   // Four draggable corners over the photograph. Detection puts them on the

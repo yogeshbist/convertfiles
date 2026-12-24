@@ -94997,7 +94997,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "nabard-grade-a-model-1"
  },
  {
   "slug": "nlc-india-graduate-technician-apprentice-2026",
@@ -95393,7 +95394,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "rcf-operator-chemical-model-1"
  },
  {
   "slug": "iit-delhi-non-academic-2026",
@@ -96191,6 +96193,7 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ladakh-lssssb-12th-paper1-model-1"
  }
 ]

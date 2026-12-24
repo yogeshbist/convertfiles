@@ -10072,5 +10072,124 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne JKSSB Junior Engineer (Civil) (Advertisement Notification No. 11 of 2026) ke pattern ke hisaab se khud banaye hain: sirf concerned subject (Civil Engineering) ka ek paper — 120 sawal, 120 ank, 120 minute, English medium, OMR-based; galat jawab par −0.25. Dhyaan dein: <b>is test ka unit-wise bantwara JKSSB ke pichle official JE (Civil) syllabus se liya gaya hai</b> — Advt 11/2026 ke liye syllabus alag se notify hona hai; naya syllabus notify hone par bantwara badal sakta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "nabard-grade-a-model-1",
+  "exam_slug": "nabard-assistant-manager-grade-a-2026",
+  "kind": "model",
+  "title_en": "NABARD Assistant Manager Grade A Phase I — Model Paper 1 (Sample Test)",
+  "title_hi": "NABARD Assistant Manager Grade A Phase I — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "NABARD Grade A",
+  "paper_en": "Model paper (sample test) on the official Phase I pattern · Reasoning 20 · English 30 · Computer 20 · Quant 20 · Decision Making 10 · General Awareness 20 · Economic & Social Issues 40 · Agriculture & Rural Development 40 · 200 questions · 200 marks · 120 minutes · −0.25 negative",
+  "paper_hi": "Official Phase I pattern par bana model paper (sample test) · Reasoning 20 · English 30 · Computer 20 · Quant 20 · Decision Making 10 · General Awareness 20 · Economic & Social Issues 40 · Agriculture & Rural Development 40 · 200 सवाल · 200 अंक · 120 मिनट · −0.25 negative",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/nabard-grade-a-model-1.json",
+  "sections": [
+   [
+    "Test of Reasoning",
+    20
+   ],
+   [
+    "English Language",
+    30
+   ],
+   [
+    "Computer Knowledge",
+    20
+   ],
+   [
+    "Quantitative Aptitude",
+    20
+   ],
+   [
+    "Decision Making",
+    10
+   ],
+   [
+    "General Awareness",
+    20
+   ],
+   [
+    "Economic & Social Issues",
+    40
+   ],
+   [
+    "Agriculture & Rural Development",
+    40
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 200 questions were written by ConvertFiles on the <b>official Phase I (Preliminary) pattern</b> of NABARD Assistant Manager Grade A (Advertisement No. 06/Grade A/2026-27): 200 questions, 200 marks, 120 minutes composite time, with <b>one-fourth (0.25) mark deducted</b> for each wrong answer. Reasoning, English, Computer Knowledge, Quantitative Aptitude and Decision Making are <b>qualifying</b> sections; shortlisting for Phase II is on the <b>merit sections</b> — General Awareness, Economic & Social Issues and Agriculture & Rural Development. These are <b>NOT</b> NABARD's actual (previous-year) questions. This paper follows the RDBS/Rajbhasha Phase I pattern; Protocol & Security Service candidates should check their service-specific pattern in the notification. The test is only for practice; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 200 questions ConvertFiles ne NABARD Assistant Manager Grade A (Advertisement No. 06/Grade A/2026-27) ke <b>official Phase I (Preliminary) pattern</b> par khud banaye hain: 200 sawal, 200 ank, 120 minute composite time, har galat jawab par <b>one-fourth (0.25) ank</b> katega. Reasoning, English, Computer Knowledge, Quantitative Aptitude aur Decision Making <b>qualifying</b> sections hain; Phase II ke liye shortlisting <b>merit sections</b> — General Awareness, Economic & Social Issues aur Agriculture & Rural Development — par hoti hai. Ye NABARD ke asal (previous-year) questions <b>NAHI</b> hain. Ye paper RDBS/Rajbhasha Phase I pattern par hai; Protocol & Security Service ke candidates apna service-specific pattern notification me dekhen. Test sirf practice ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "rcf-operator-chemical-model-1",
+  "exam_slug": "rcf-operator-chemical-trainee-2026",
+  "kind": "model",
+  "title_en": "RCF Operator (Chemical) Trainee — Model Paper 1 (Sample Test)",
+  "title_hi": "RCF Operator (Chemical) Trainee — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "RCF Operator (Chemical)",
+  "paper_en": "Model paper (sample test) on the official pattern · Chemical Engineering (discipline) 80 · English 5 · Quantitative Aptitude 5 · Reasoning 5 · General Knowledge 5 · 100 questions · 200 marks · 90 minutes",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Chemical Engineering (discipline) 80 · English 5 · Quantitative Aptitude 5 · Reasoning 5 · General Knowledge 5 · 100 सवाल · 200 अंक · 90 मिनट",
+  "minutes": 90,
+  "neg": "0.125",
+  "data": "mock/rcf-operator-chemical-model-1.json",
+  "sections": [
+   [
+    "Chemical Engineering",
+    80
+   ],
+   [
+    "English",
+    5
+   ],
+   [
+    "Quantitative Aptitude",
+    5
+   ],
+   [
+    "Reasoning",
+    5
+   ],
+   [
+    "General Knowledge",
+    5
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all questions were written by ConvertFiles from RCF Ltd's <b>official pattern</b> (Advertisement No. 10122026, clause VII(x)): 100 questions in 90 minutes — 80 discipline (Chemical Engineering / Attendant Operator (Chemical Plant), diploma level) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); the 5/5/5/5 split inside the General 20 and the topic-wise split inside the 80 discipline questions are our model's own division, the notification fixes only the totals. These are <b>NOT</b> the board's actual (previous-year) questions. <b>Real marking:</b> +2 marks per question (200 marks total) and the notification says there <b>will be negative marking</b> for wrong answers, but it does <b>not state the amount</b> — this practice test deducts 0.125 per wrong answer (the same one-eighth ratio as RCF's December 2026 Technician advertisement, which specified −0.25 on a 2-mark question); check the exact amount in your admit card / exam instructions. The paper is in English; the real test medium is Marathi, Hindi and English. Final merit is 100% on the online test, followed by a qualifying skill test.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne RCF Ltd ke <b>official pattern</b> (Advertisement No. 10122026, clause VII(x)) par khud banaye hain: 90 minute me 100 sawal — 80 discipline (Chemical Engineering / Attendant Operator (Chemical Plant), diploma level) + 20 General (English / Quantitative Aptitude / Reasoning / General Knowledge); General 20 ke andar 5/5/5/5 aur discipline 80 ke andar topic-bantwara hamare model ka apna hai, notification sirf kul ginati fix karta hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. <b>Asal marking:</b> har sawal +2 ank (kul 200 ank) aur notification kehta hai ki galat jawab par <b>negative marking hogi</b>, lekin <b>amount nahi diya gaya</b> — is practice test me har galat jawab par 0.125 katega (wahi one-eighth anupaat jo RCF ke December 2026 Technician advertisement me tha, jahan 2 ank ke sawal par −0.25 specified tha); asal amount apne admit card / exam instructions me dekhen. Paper English me hai; asal test ka medium Marathi, Hindi aur English hai. Final merit 100% online test par hai, uske baad qualifying skill test hota hai."
+ },
+ {
+  "slug": "ladakh-lssssb-12th-paper1-model-1",
+  "exam_slug": "ladakh-lssssb-12th-level-2026",
+  "kind": "model",
+  "title_en": "Ladakh LSSSSB 10+2 Level Paper-I — Model Paper 1 (Sample Test)",
+  "title_hi": "Ladakh LSSSSB 10+2 Level Paper-I — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Ladakh LSSSSB 10+2 Level",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-I (Common): General Intelligence & Reasoning 25 · General Awareness 25 · Quantitative Aptitude 25 · English Language & Comprehension 25 · 100 questions · 100 marks · 90 minutes · −0.25 negative",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-I (Common): General Intelligence & Reasoning 25 · General Awareness 25 · Quantitative Aptitude 25 · English Language & Comprehension 25 · 100 सवाल · 100 अंक · 90 मिनट · −0.25 negative",
+  "minutes": 90,
+  "neg": "0.25",
+  "data": "mock/ladakh-lssssb-12th-paper1-model-1.json",
+  "sections": [
+   [
+    "General Intelligence & Reasoning",
+    25
+   ],
+   [
+    "General Awareness",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ],
+   [
+    "English Language & Comprehension",
+    25
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (LSSSSB Advertisement No. LSSSSB/2026/02 dated 23 December 2026, para 11: Paper-I (Common) is a tablet-based, English-medium objective test of <b>100 questions, 100 marks, 90 minutes</b>, with <b>0.25 mark deducted</b> for each wrong answer; General Intelligence & Reasoning, General Awareness, Quantitative Aptitude and English Language & Comprehension carry 25 marks each). These are <b>NOT</b> the Board's actual (previous-year) questions. Paper-I is common to all post codes; there is also a <b>Paper-II (Subject Knowledge)</b> of 100 questions / 100 marks / 90 minutes, subject-specific to your post code, which is <b>not</b> part of this practice paper. Questions are set at 10+2 level.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (LSSSSB Advertisement No. LSSSSB/2026/02, 23 December 2026, para 11: Paper-I (Common) tablet-based, English-medium objective test hai — <b>100 sawal, 100 ank, 90 minute</b>, har galat jawab par <b>0.25 ank</b> katega; General Intelligence & Reasoning, General Awareness, Quantitative Aptitude aur English Language & Comprehension ke 25-25 ank hain). Ye Board ke asal (previous-year) questions <b>NAHI</b> hain. Paper-I saare post codes ke liye common hai; iske alawa <b>Paper-II (Subject Knowledge)</b> bhi hota hai — 100 sawal / 100 ank / 90 minute, aapke post code ke subject par — jo is practice paper me <b>shamil nahi</b> hai. Sawal 10+2 star ke hain."
  }
 ]

@@ -1081,6 +1081,11 @@ index = re.sub(r'\?v=[0-9a-f]+', '?v=' + VER, index)
 index = re.sub(r'<b id="m-pairs">[^<]*</b>', '<b id="m-pairs">%d</b>' % STATS_PAIRS, index)
 index = re.sub(r'<b id="m-sources">[^<]*</b>', '<b id="m-sources">%d</b>' % STATS_SOURCES, index)
 index = re.sub(r'<b id="m-targets">[^<]*</b>', '<b id="m-targets">%d</b>' % STATS_TARGETS, index)
+# KPI dynamic stats (24 Dec 2026): stamp real open-form / mock-test counts
+# on #kpis so js/app.js never shows '0 files uploaded' twice.
+index = re.sub(r'<div class="kpis" id="kpis"[^>]*>',
+               '<div class="kpis" id="kpis" data-open-exams="%d" data-mock-tests="%d">'
+               % (len(OPEN_EXAMS), len(MOCKTESTS)), index)
 index = replace_block(index, 'site:head', site_head())
 home_jsonld = [{
     '@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Convert Files', 'url': DOMAIN + '/',
@@ -1183,6 +1188,14 @@ for _g in _EN_GUIDES:
         continue
     _home_guides.append(_g)
 _home_guides = _home_guides[:3]
+# Rotate in the newest EN articles (guides.json is append-ordered, so the
+# tail is newest — e.g. Watermark / Page Numbers, 23 Dec 2026) beside the
+# evergreen three, so fresh posts get a homepage link (24 Dec 2026).
+for _g in reversed(_EN_GUIDES):
+    if len(_home_guides) >= 6:
+        break
+    if _g not in _home_guides:
+        _home_guides.append(_g)
 if len(_home_guides) < 3:
     for _g in _EN_GUIDES:
         if len(_home_guides) >= 3:
@@ -1286,9 +1299,9 @@ if '<!-- home:sangam -->' not in index:
         '<!-- home:only -->\n'
         '    <section class="home rv" id="home-sangam"><!-- home:sangam -->\n<!-- /home:sangam --></section>\n', 1)
 _closing = [e for e in EXAMS_SORTED if e['dates']['apply_end'] >= _TODAY_ISO and _is_prime(e)][:8]  # prime slot: 100+ posts only
-_strip = ['<div class="closing-strip"><div class="home-h"><h2>⏰ Band hone wale forms</h2>'
-          '<a class="btn sm" href="/exam-forms/">Saare exam forms</a></div>'
-          '<p class="lead">Sabse pehle band hone wale bade sarkari form (100+ posts) — last date ke kram me. Saare form Exam Form Centre par hain.</p>'
+_strip = ['<div class="closing-strip"><div class="home-h"><h2>⏰ Forms closing soon</h2>'
+          '<a class="btn sm" href="/exam-forms/">All exam forms</a></div>'
+          '<p class="lead">The biggest sarkari forms (100+ posts) closing first, in last-date order. Every form is in the Exam Form Centre.</p>'
           '<div class="closing-list">']
 for _e in _closing:
     _strip.append('<a class="closing-card" href="/exam-forms/%s/"><span class="days">%s</span>%s'
@@ -1342,25 +1355,25 @@ for _it in ADMIT_ITEMS[:5]:
                          '<span class="nm">%s</span><span class="sub">Admit card out</span></span></a>'
                          % (_n['official_url'], esc(_n['name'])))
 _boxes = ('<div class="home-boxes">'
-          + _home_box('Latest Jobs', '📢', _jobs_rows, '/exam-forms/', 'Saare forms')
-          + _home_box('Results', '🏆', _res_rows, '/exam-results/', 'Saare results')
-          + _home_box('Admit Card', '🎫', _adm_rows, '/admit-cards/', 'Saare admit cards')
+          + _home_box('Latest Jobs', '📢', _jobs_rows, '/exam-forms/', 'All forms')
+          + _home_box('Results', '🏆', _res_rows, '/exam-results/', 'All results')
+          + _home_box('Admit Card', '🎫', _adm_rows, '/admit-cards/', 'All admit cards')
           + '</div>')
-_cats = ('<div class="home-h"><h2>Tool categories</h2><a class="btn sm" href="/tools/">Saare tools</a></div>'
+_cats = ('<div class="home-h"><h2>Tool categories</h2><a class="btn sm" href="/tools/">All tools</a></div>'
          '<div class="tool-cats">'
-         '<a class="tool-cat" href="/compress-image/"><h3>🖼️ Photo &amp; Signature</h3><p>Photo/signature exact KB me resize, crop, passport photo — form ke size par set.</p></a>'
-         '<a class="tool-cat" href="/compress-pdf/"><h3>📄 PDF Tools</h3><p>Compress, merge, split, sign, PDF to Word — sab browser me, upload nahi.</p></a>'
-         '<a class="tool-cat" href="/formats/"><h3>🔁 File Converter</h3><p>Image, document, audio, video, font aur 3D — %d conversion pages.</p></a>'
+         '<a class="tool-cat" href="/compress-image/"><h3>🖼️ Photo &amp; Signature</h3><p>Resize photo and signature to the exact KB, crop, passport photo — set to the form\u2019s size.</p></a>'
+         '<a class="tool-cat" href="/compress-pdf/"><h3>📄 PDF Tools</h3><p>Compress, merge, split, sign, PDF to Word — all in your browser, nothing uploaded.</p></a>'
+         '<a class="tool-cat" href="/formats/"><h3>🔁 File Converter</h3><p>Image, document, audio, video, font and 3D — %d conversion pages.</p></a>'
          '<a class="tool-cat" href="/mock-tests/"><h3>🎯 Mock Tests</h3><p>%d free tests — PYQ and official-pattern model papers, with a timer.</p></a>'
-         '<a class="tool-cat" href="/exam-forms/"><h3>📝 Exam Form Centre</h3><p>%d khule sarkari form — last date, fee, photo size, official apply link.</p></a>'
-         '<a class="tool-cat" href="/blog/"><h3>📚 Blog</h3><p>How-to guides Hindi + English — har article seedha tool par le jata hai.</p></a>'
+         '<a class="tool-cat" href="/exam-forms/"><h3>📝 Exam Form Centre</h3><p>%d open sarkari forms — last date, fee, photo size, official apply link.</p></a>'
+         '<a class="tool-cat" href="/blog/"><h3>📚 Blog</h3><p>How-to guides in Hindi and English — every article takes you straight to the tool.</p></a>'
          '</div>' % (STATS_PAIRS, len(MOCKTESTS), len(OPEN_EXAMS)))
-_chan = ('<div class="chan-cta"><div><h2>Roz ke exam update phone par pao</h2>'
-         '<p>Naya form, last date, admit card aur result — roz channel par. Free hai, spam nahi.</p></div>'
+_chan = ('<div class="chan-cta"><div><h2>Get daily exam updates on your phone</h2>'
+         '<p>New forms, last dates, admit cards and results — on the channel every day. Free, no spam.</p></div>'
          '<div class="chan-btns">'
-         '<a class="btn primary" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">WhatsApp Channel Join Karo</a>'
-         '<a class="btn" href="https://t.me/convertfilesin" target="_blank" rel="noopener">Telegram Channel Join Karo</a>'
-         '<a class="btn" href="https://www.youtube.com/@ConvertFilesIn" target="_blank" rel="noopener">YouTube Par Mock Test Dekho</a>'
+         '<a class="btn primary" href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" target="_blank" rel="noopener">Join WhatsApp Channel</a>'
+         '<a class="btn" href="https://t.me/convertfilesin" target="_blank" rel="noopener">Join Telegram Channel</a>'
+         '<a class="btn" href="https://www.youtube.com/@ConvertFilesIn" target="_blank" rel="noopener">Watch Mock Tests on YouTube</a>'
          '</div></div>')
 index = replace_block(index, 'home:sangam', ''.join(_strip) + _boxes + _cats + _chan)
 # Evergreen Govt Portal Kits strip (SEO blueprint, 6 Dec 2026): five
@@ -1465,6 +1478,12 @@ index = index.replace('<a href="/blog/">Blog</a><a href="/hi/blog/"',
 if '/security.html">Security</a>' not in index:
     index = index.replace('<a href="/privacy.html">Privacy</a>',
                           '<a href="/security.html">Security</a><a href="/privacy.html">Privacy</a>', 1)
+# WhatsApp Channel link in the footer beside YouTube (24 Dec 2026), exact
+# channel URL already live in the homepage strip + Organization sameAs.
+index = index.replace('>YouTube</a></span>',
+                      '>YouTube</a>'
+                      '<a href="https://whatsapp.com/channel/0029Vb9rTow9MF8uLafFiR0Q" '
+                      'target="_blank" rel="noopener">WhatsApp</a></span>', 1)
 index = index.replace('>Facebook</a></span>',
                       '>Facebook</a>'
                       '<a href="https://t.me/convertfilesin" '
@@ -5048,6 +5067,10 @@ REDIRECT_STUBS = {
 }
 # Blog move (23 Dec 2026): every old /guides/ URL redirects to its blog
 # twin so indexed/shared links keep working; stubs stay out of sitemap.
+# Duplicate UP TGT entry removed 24 Dec 2026 (same Advt 07/2026, 17,735
+# posts as up-tgt) — its URLs redirect to the kept page, no 404.
+REDIRECT_STUBS['exam-forms/upessc-tgt-2026'] = '/exam-forms/up-tgt/'
+REDIRECT_STUBS['hi/exam-forms/upessc-tgt-2026'] = '/hi/exam-forms/up-tgt/'
 REDIRECT_STUBS['guides'] = '/blog/'
 REDIRECT_STUBS['hi/guides'] = '/hi/blog/'
 # Retired exam-specific guides (not in guides.json) pointed at the old

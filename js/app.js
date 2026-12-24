@@ -1017,7 +1017,9 @@
     var convTile = globalTotals
       ? [fmtInt(globalTotals.conv), 'files converted', here ? fmtInt(here) + ' of them by you on this device' : 'by everyone using Convert Files']
       : (here > 0 ? [fmtInt(here), 'files converted here', since ? 'on this device since ' + new Date(since).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : 'on this device']
-                  : ['0', 'files uploaded', 'processed locally on your device']);
+                  : (function () { var mt = parseInt(kp.getAttribute('data-mock-tests'), 10) || 0;
+                      return mt > 0 ? [fmtInt(mt), 'free mock tests', 'PYQ and model papers, with a timer']
+                                    : ['0', 'files converted', 'your first conversion will show here']; })());
     var stampedEl = document.getElementById('m-pairs'), stampedN = stampedEl ? parseInt(stampedEl.textContent, 10) : 0;
     [[fmtInt(stampedN > 0 ? stampedN : C.pairCount()), 'conversions available', 'every one free — nothing is uploaded'],
      [(function(){var s=document.getElementById('m-sources'),t=document.getElementById('m-targets'),sn=s?parseInt(s.textContent,10):0,tn=t?parseInt(t.textContent,10):0;return (sn>0?sn:sources.length-1)+' / '+(tn>0?tn:Object.keys(targets).length);})(), 'formats in / out', 'primary formats — plus any file to zip, tar or gz'],

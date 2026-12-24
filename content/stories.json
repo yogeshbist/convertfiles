@@ -1762,5 +1762,47 @@
   "photo_sub": "safed background, colour photo",
   "sign_big": "MAX 20 KB",
   "sign_sub": "kaali syahi, safed background"
+ },
+ {
+  "slug": "rbi-officers-grade-a-2026",
+  "kicker": "RBI GRADE A",
+  "cover_sub": "Officer Grade A bharti — RBI",
+  "badge": "RBISB/DA/03/2026-27",
+  "elig_big": "Graduate 55%+",
+  "elig_sub": "(ya PG pass class)",
+  "fee_big": "Rs 850 / 100",
+  "fee_sub": "(dono par +18% GST)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(portal par size dekho)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(portal par size dekho)"
+ },
+ {
+  "slug": "rims-imphal-senior-resident-2026",
+  "kicker": "RIMS IMPHAL",
+  "cover_sub": "Senior Resident bharti — Imphal",
+  "badge": "11 Dec 2026",
+  "elig_big": "MBBS + MD/MS",
+  "elig_sub": "(specialty me zaroori)",
+  "fee_big": "FEE NAHI LIKHA",
+  "fee_sub": "(advertisement me nahi)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(passport-size photo lagao)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(offline form hai)"
+ },
+ {
+  "slug": "rlbcau-jhansi-teaching-2026",
+  "kicker": "RLBCAU JHANSI",
+  "cover_sub": "Professor + Comptroller bharti",
+  "badge": "RLBCAU/09/2026",
+  "elig_big": "PG / Doctorate",
+  "elig_sub": "(post ke hisaab se)",
+  "fee_big": "Rs 1,000 / 500",
+  "fee_sub": "(mahila muft hai)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(portal par size dekho)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(portal par size dekho)"
  }
 ]

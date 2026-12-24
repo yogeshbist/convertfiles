@@ -1,0 +1,1562 @@
+[
+ {
+  "src": 1,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which pigment gives green leaves their colour and captures sunlight?",
+  "options": [
+   "Chlorophyll",
+   "Haemoglobin",
+   "Melanin",
+   "Keratin"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "The ruins of Hampi stand on the banks of which river?",
+  "options": [
+   "Krishna",
+   "Tungabhadra",
+   "Godavari",
+   "Cauvery"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The Battle of Plassey, which opened Bengal to the East India Company, was fought in",
+  "options": [
+   "1764",
+   "1782",
+   "1757",
+   "1803"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 4,
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "q": "Protection of life and personal liberty is guaranteed by which Article of the Constitution?",
+  "options": [
+   "Article 19",
+   "Article 32",
+   "Article 14",
+   "Article 21"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "Which is the largest ocean on Earth by surface area?",
+  "options": [
+   "Pacific Ocean",
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "What is the chemical symbol for the element sodium?",
+  "options": [
+   "So",
+   "Na",
+   "Sd",
+   "N"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The ancient treatise on statecraft, the Arthashastra, is attributed to",
+  "options": [
+   "Kalidasa",
+   "Panini",
+   "Kautilya",
+   "Charaka"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "General Awareness",
+  "topic": "Literature",
+  "q": "India's national song 'Vande Mataram' was composed by",
+  "options": [
+   "Rabindranath Tagore",
+   "Sarojini Naidu",
+   "Subramania Bharati",
+   "Bankim Chandra Chatterjee"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "General Awareness",
+  "topic": "World",
+  "q": "The won is the currency of which country?",
+  "options": [
+   "South Korea",
+   "Japan",
+   "Thailand",
+   "Vietnam"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "In the human body, insulin is secreted by which organ?",
+  "options": [
+   "Liver",
+   "Pancreas",
+   "Spleen",
+   "Gall bladder"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "q": "Kathakali, with its elaborate make-up and costumes, is a classical dance form of",
+  "options": [
+   "Tamil Nadu",
+   "Odisha",
+   "Kerala",
+   "Manipur"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "The Dead Sea lies on the border between Israel and which other country?",
+  "options": [
+   "Syria",
+   "Lebanon",
+   "Iraq",
+   "Jordan"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "q": "India's First Five Year Plan was launched in which year?",
+  "options": [
+   "1951",
+   "1947",
+   "1956",
+   "1961"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "The SI unit used to measure electric current is the",
+  "options": [
+   "Volt",
+   "Ampere",
+   "Ohm",
+   "Watt"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 15,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Which metal is liquid at ordinary room temperature?",
+  "options": [
+   "Lead",
+   "Tin",
+   "Mercury",
+   "Zinc"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "q": "The Sundarbans delta is formed mainly by the combined flow of the Ganga and the",
+  "options": [
+   "Mahanadi",
+   "Hooghly",
+   "Damodar",
+   "Brahmaputra"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "The book Satyarth Prakash, setting out Arya Samaj principles, was written by",
+  "options": [
+   "Dayananda Saraswati",
+   "Raja Ram Mohan Roy",
+   "Swami Vivekananda",
+   "Annie Besant"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "General Awareness",
+  "topic": "Days",
+  "q": "World Environment Day is observed every year on",
+  "options": [
+   "22 April",
+   "5 June",
+   "16 September",
+   "1 December"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "General Awareness",
+  "topic": "Science",
+  "q": "Astronomers call which planet the Red Planet because of iron-oxide dust on its surface?",
+  "options": [
+   "Venus",
+   "Jupiter",
+   "Mars",
+   "Mercury"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "General Awareness",
+  "topic": "History",
+  "q": "Womesh Chunder Bonnerjee is remembered in Congress history as its",
+  "options": [
+   "First general secretary",
+   "Founder of the Muslim League",
+   "Last president before independence",
+   "First president"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Series",
+  "q": "Find the next number: 4, 9, 19, 39, 79, ?",
+  "options": [
+   "159",
+   "119",
+   "139",
+   "179"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Odd one out",
+  "q": "Three of these numbers are prime; which one is not prime?",
+  "options": [
+   "17",
+   "27",
+   "19",
+   "23"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Coding",
+  "q": "If every letter is shifted one place backward in the alphabet, how is MANGO coded?",
+  "options": [
+   "NBOHP",
+   "LZNGO",
+   "LZMFN",
+   "MAOFN"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 24,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Blood relation",
+  "q": "Sita is Ravi's mother and Ravi is Meena's father. How is Sita related to Meena?",
+  "options": [
+   "Maternal grandmother",
+   "Aunt",
+   "Mother",
+   "Paternal grandmother"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Direction",
+  "q": "A walker faces east, turns left and walks, then turns left again. Which direction is she facing now?",
+  "options": [
+   "West",
+   "North",
+   "South",
+   "East"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Syllogism",
+  "q": "Given 'All pens are pencils' and 'Some pencils are red', which conclusion is certainly true?",
+  "options": [
+   "All pens are red",
+   "Some pencils are pens",
+   "Some pens are red",
+   "No pen is red"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Analogy",
+  "q": "6 : 36 :: 11 : ?",
+  "options": [
+   "66",
+   "111",
+   "121",
+   "132"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Word formation",
+  "q": "Which word CANNOT be formed using only the letters of BRIGHTNESS, each at most as many times as it appears?",
+  "options": [
+   "BRIGHT",
+   "NIGHT",
+   "STRING",
+   "BRIGHTEST"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Series",
+  "q": "What comes next: 0, 7, 26, 63, 124, ?",
+  "options": [
+   "215",
+   "195",
+   "216",
+   "343"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Analogy",
+  "q": "Eye is to see as ear is to",
+  "options": [
+   "Speak",
+   "Hear",
+   "Smell",
+   "Taste"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 31,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Clock",
+  "q": "At 4:20, what is the smaller angle between the hands of a clock?",
+  "options": [
+   "0 degrees",
+   "20 degrees",
+   "10 degrees",
+   "30 degrees"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Ranking",
+  "q": "In a queue, Arun is 18th from the front and 9th from the back. How many people are in the queue?",
+  "options": [
+   "27",
+   "25",
+   "28",
+   "26"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 33,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Odd one out",
+  "q": "Square, rectangle and triangle all have straight sides; which shape does not?",
+  "options": [
+   "Circle",
+   "Pentagon",
+   "Hexagon",
+   "Rhombus"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Dictionary order",
+  "q": "Which of these words comes third in dictionary order: Mango, Magnet, Major, Marble?",
+  "options": [
+   "Magnet",
+   "Mango",
+   "Major",
+   "Marble"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Divisibility",
+  "q": "Which number is divisible by both 7 and 11?",
+  "options": [
+   "132",
+   "176",
+   "154",
+   "198"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Venn diagram",
+  "q": "For the groups Animals, Dogs and Cats, which statement is correct?",
+  "options": [
+   "All animals are dogs",
+   "Cats contain all dogs",
+   "Dogs and cats overlap completely",
+   "Dogs and cats are separate groups, both inside Animals"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Ordering",
+  "q": "P is heavier than Q, Q is heavier than R, and R is heavier than S. Who is the second lightest?",
+  "options": [
+   "R",
+   "Q",
+   "S",
+   "P"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Series",
+  "q": "Complete the series: 3, 5, 8, 13, 21, ?",
+  "options": [
+   "29",
+   "34",
+   "32",
+   "36"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Calendar",
+  "q": "If today is Thursday, what day of the week will it be 25 days from today?",
+  "options": [
+   "Sunday",
+   "Tuesday",
+   "Monday",
+   "Wednesday"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "Mental Ability & Reasoning",
+  "topic": "Analogy",
+  "q": "As an author creates a book, a composer creates a",
+  "options": [
+   "Painting",
+   "Building",
+   "Sculpture",
+   "Symphony"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Simple interest",
+  "q": "What simple interest is earned on Rs. 7,500 at 6% per annum for 3 years?",
+  "options": [
+   "Rs. 1,350",
+   "Rs. 1,200",
+   "Rs. 1,500",
+   "Rs. 900"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Percentage",
+  "q": "What is 18 per cent of 650?",
+  "options": [
+   "108",
+   "117",
+   "126",
+   "115"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Average",
+  "q": "What is the average of 14, 21, 28, 35 and 42?",
+  "options": [
+   "26",
+   "30",
+   "28",
+   "27"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Speed",
+  "q": "A bus travels 90 kilometres in 1.5 hours. What is its average speed?",
+  "options": [
+   "55 km/h",
+   "65 km/h",
+   "75 km/h",
+   "60 km/h"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Ratio",
+  "q": "Rs. 900 is shared between two friends in the ratio 4 : 5. What is the larger share?",
+  "options": [
+   "Rs. 500",
+   "Rs. 400",
+   "Rs. 450",
+   "Rs. 540"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Profit",
+  "q": "A cycle bought for Rs. 1,500 is sold for Rs. 1,800. What is the profit percentage?",
+  "options": [
+   "15%",
+   "20%",
+   "25%",
+   "30%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Square root",
+  "q": "Which number, multiplied by itself, gives 3136?",
+  "options": [
+   "54",
+   "58",
+   "56",
+   "64"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "LCM",
+  "q": "What is the least common multiple of 15, 20 and 25?",
+  "options": [
+   "150",
+   "200",
+   "600",
+   "300"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Fractions",
+  "q": "What is five-eighths of 640?",
+  "options": [
+   "400",
+   "320",
+   "480",
+   "360"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Work",
+  "q": "A can finish a job in 12 days and B in 20 days. Working together, in how many days will they finish it?",
+  "options": [
+   "8 days",
+   "7.5 days",
+   "7 days",
+   "6.5 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data interpretation",
+  "q": "A bakery recorded loaves sold on five days: Monday 240, Tuesday 300, Wednesday 270, Thursday 360, Friday 330. How many loaves were sold in all five days together?",
+  "options": [
+   "1,400",
+   "1,550",
+   "1,500",
+   "1,450"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data interpretation",
+  "q": "A bakery recorded loaves sold on five days: Monday 240, Tuesday 300, Wednesday 270, Thursday 360, Friday 330. On which day did the bakery sell the most loaves?",
+  "options": [
+   "Tuesday",
+   "Friday",
+   "Wednesday",
+   "Thursday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data interpretation",
+  "q": "A bakery recorded loaves sold on five days: Monday 240, Tuesday 300, Wednesday 270, Thursday 360, Friday 330. What was the average number of loaves sold per day?",
+  "options": [
+   "300",
+   "290",
+   "310",
+   "275"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data interpretation",
+  "q": "A bakery recorded loaves sold on five days: Monday 240, Tuesday 300, Wednesday 270, Thursday 360, Friday 330. How many more loaves were sold on Thursday than on Friday?",
+  "options": [
+   "60",
+   "30",
+   "90",
+   "20"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 55,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Data interpretation",
+  "q": "A bakery recorded loaves sold on five days: Monday 240, Tuesday 300, Wednesday 270, Thursday 360, Friday 330. Wednesday's sales were what percentage of Thursday's sales?",
+  "options": [
+   "70%",
+   "80%",
+   "75%",
+   "65%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Computer",
+  "q": "In a web address, URL stands for",
+  "options": [
+   "Universal Reference Link",
+   "Uniform Routing Language",
+   "United Resource Location",
+   "Uniform Resource Locator"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Computer",
+  "q": "How many bytes make up 2 kilobytes (using 1 KB = 1024 bytes)?",
+  "options": [
+   "2048",
+   "2000",
+   "1024",
+   "4096"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Computer",
+  "q": "Which device converts a printed page into a digital image for a computer?",
+  "options": [
+   "Monitor",
+   "Scanner",
+   "Printer",
+   "Speaker"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Computer",
+  "q": "In MS Excel, which built-in function adds up a range of cells?",
+  "options": [
+   "COUNT",
+   "AVERAGE",
+   "SUM",
+   "MAX"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+  "topic": "Computer",
+  "q": "A PDF file's name comes from the words",
+  "options": [
+   "Printed Document File",
+   "Public Data Format",
+   "Portable Data File",
+   "Portable Document Format"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "English Language",
+  "topic": "Synonym",
+  "q": "The word 'Eager' is closest in meaning to",
+  "options": [
+   "Keen",
+   "Reluctant",
+   "Calm",
+   "Tired"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "English Language",
+  "topic": "Antonym",
+  "q": "The word 'Expand' is opposite in meaning to",
+  "options": [
+   "Enlarge",
+   "Contract",
+   "Stretch",
+   "Extend"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "English Language",
+  "topic": "Idiom",
+  "q": "To 'spill the beans' means to",
+  "options": [
+   "Waste food",
+   "Start cooking",
+   "Reveal a secret",
+   "Tell a lie"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "English Language",
+  "topic": "One word",
+  "q": "A person who can speak many languages is called a",
+  "options": [
+   "Monolingual",
+   "Orator",
+   "Calligrapher",
+   "Polyglot"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 65,
+  "subject": "English Language",
+  "topic": "Error spotting",
+  "q": "Spot the error in the sentence: 'The list of items are on the table.'",
+  "options": [
+   "are",
+   "The list",
+   "of items",
+   "on the table"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "English Language",
+  "topic": "Preposition",
+  "q": "Complete the sentence: He is afraid ___ dogs.",
+  "options": [
+   "from",
+   "of",
+   "with",
+   "by"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "English Language",
+  "topic": "Voice",
+  "q": "The sentence 'The chef cooked the meal' in the passive voice becomes",
+  "options": [
+   "The meal is cooked by the chef.",
+   "The meal had cooked the chef.",
+   "The meal was cooked by the chef.",
+   "The chef was cooked by the meal."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "English Language",
+  "topic": "Narration",
+  "q": "Ravi said, 'I have finished my work.' The correctly reported form is",
+  "options": [
+   "Ravi said that he has finished his work.",
+   "Ravi said that I had finished my work.",
+   "Ravi told that he finished his work.",
+   "Ravi said that he had finished his work."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 69,
+  "subject": "English Language",
+  "topic": "Spelling",
+  "q": "Pick the option in which every letter is in its correct place:",
+  "options": [
+   "Occasion",
+   "Occassion",
+   "Ocasion",
+   "Occasoin"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "English Language",
+  "topic": "Synonym",
+  "q": "A synonym for 'Diligent' is",
+  "options": [
+   "Careless",
+   "Hardworking",
+   "Lazy",
+   "Proud"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "English Language",
+  "topic": "Antonym",
+  "q": "An antonym for 'Victory' is",
+  "options": [
+   "Success",
+   "Triumph",
+   "Defeat",
+   "Glory"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "English Language",
+  "topic": "Idiom",
+  "q": "If a person is feeling 'under the weather', she is",
+  "options": [
+   "Out in the rain",
+   "Very happy",
+   "In deep trouble",
+   "Slightly ill"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 73,
+  "subject": "English Language",
+  "topic": "Preposition",
+  "q": "Choose the correct word: 'She is married ___ a doctor.'",
+  "options": [
+   "to",
+   "with",
+   "by",
+   "from"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "English Language",
+  "topic": "One word",
+  "q": "The scientific study of birds is called",
+  "options": [
+   "Entomology",
+   "Ornithology",
+   "Herpetology",
+   "Ichthyology"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "English Language",
+  "topic": "Grammar",
+  "q": "Complete the sentence: If it rains tomorrow, we ___ at home.",
+  "options": [
+   "would stayed",
+   "stays",
+   "will stay",
+   "had stay"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "English Language",
+  "topic": "Error spotting",
+  "q": "Spot the error in the sentence: 'Neither the teacher nor the students was present.'",
+  "options": [
+   "Neither",
+   "the teacher",
+   "nor the students",
+   "was"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "Read the passage and answer the question below it.\n\nA village seed library keeps jars of local seed varieties that farmers have grown for generations. Members borrow a small quantity of seed at sowing time and return twice that quantity after harvest, so the stock keeps growing. Because these varieties suit the local soil and rainfall, they often survive dry spells better than purchased seed. The library also records which variety performed best each season.\n\nWhat is the main purpose of the seed library?",
+  "options": [
+   "To preserve and share local seed varieties",
+   "To sell seed at a profit",
+   "To replace farming with storage",
+   "To import foreign seed varieties"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "Read the passage and answer the question below it.\n\nA village seed library keeps jars of local seed varieties that farmers have grown for generations. Members borrow a small quantity of seed at sowing time and return twice that quantity after harvest, so the stock keeps growing. Because these varieties suit the local soil and rainfall, they often survive dry spells better than purchased seed. The library also records which variety performed best each season.\n\nHow much seed must a member return after harvest?",
+  "options": [
+   "The same quantity borrowed",
+   "Twice the quantity borrowed",
+   "Half the quantity borrowed",
+   "Ten times the quantity borrowed"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "Read the passage and answer the question below it.\n\nA village seed library keeps jars of local seed varieties that farmers have grown for generations. Members borrow a small quantity of seed at sowing time and return twice that quantity after harvest, so the stock keeps growing. Because these varieties suit the local soil and rainfall, they often survive dry spells better than purchased seed. The library also records which variety performed best each season.\n\nWhy do the local varieties often survive dry spells better?",
+  "options": [
+   "They are stored in jars",
+   "They are borrowed free of cost",
+   "They suit the local soil and rainfall",
+   "They grow without water"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "English Language",
+  "topic": "Comprehension",
+  "q": "Read the passage and answer the question below it.\n\nA village seed library keeps jars of local seed varieties that farmers have grown for generations. Members borrow a small quantity of seed at sowing time and return twice that quantity after harvest, so the stock keeps growing. Because these varieties suit the local soil and rainfall, they often survive dry spells better than purchased seed. The library also records which variety performed best each season.\n\nBesides seed, what else does the library keep a record of?",
+  "options": [
+   "Each farmer's income",
+   "The price of purchased seed",
+   "Rainfall in other villages",
+   "Which variety performed best each season"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Concepts",
+  "q": "Preparing accounts on the assumption that the business will continue for the foreseeable future follows which concept?",
+  "options": [
+   "Going concern concept",
+   "Money measurement concept",
+   "Dual aspect concept",
+   "Realisation concept"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Concepts",
+  "q": "Every transaction having two aspects, a debit and a credit, is the basis of which concept?",
+  "options": [
+   "Consistency concept",
+   "Dual aspect concept",
+   "Materiality concept",
+   "Accrual concept"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 83,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Journal",
+  "q": "Goods sold for cash are recorded by which journal entry?",
+  "options": [
+   "Sales A/c Dr. To Cash A/c",
+   "Cash A/c Dr. To Purchases A/c",
+   "Cash A/c Dr. To Sales A/c",
+   "Debtors A/c Dr. To Sales A/c"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Ledger",
+  "q": "The ledger is best described as the book of",
+  "options": [
+   "Original entry",
+   "Rough entry",
+   "Memorandum entry",
+   "Final entry"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Trial balance",
+  "q": "When the two sides of a trial balance do not agree, the difference is temporarily placed in a",
+  "options": [
+   "Suspense account",
+   "Capital account",
+   "Drawings account",
+   "Reserve account"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Depreciation",
+  "q": "A plant costing Rs. 1,20,000 has a scrap value of Rs. 20,000 and a life of 10 years. Its yearly straight-line depreciation is",
+  "options": [
+   "Rs. 12,000",
+   "Rs. 10,000",
+   "Rs. 8,000",
+   "Rs. 14,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Depreciation",
+  "q": "An asset of Rs. 2,00,000 is depreciated at 15% per year by the written-down-value method. Its book value after 2 years is",
+  "options": [
+   "Rs. 1,40,000",
+   "Rs. 1,70,000",
+   "Rs. 1,44,500",
+   "Rs. 1,44,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Ratio analysis",
+  "q": "Current assets are Rs. 3,00,000 including inventory of Rs. 60,000, and current liabilities are Rs. 1,20,000. The quick ratio is",
+  "options": [
+   "2.5 : 1",
+   "1.5 : 1",
+   "3 : 1",
+   "2 : 1"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Ratio analysis",
+  "q": "Gross profit is Rs. 90,000 on sales of Rs. 4,50,000. The gross profit ratio is",
+  "options": [
+   "20%",
+   "25%",
+   "18%",
+   "15%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Ratio analysis",
+  "q": "Cost of goods sold is Rs. 9,00,000 and average inventory is Rs. 1,50,000. The inventory turnover ratio is",
+  "options": [
+   "5 times",
+   "6 times",
+   "7 times",
+   "4 times"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 91,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Expenditure",
+  "q": "Wages paid for installing a new machine in the factory are treated as",
+  "options": [
+   "Revenue expenditure",
+   "Deferred revenue expenditure",
+   "Capital expenditure",
+   "Preliminary expense"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 92,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Final accounts",
+  "q": "Outstanding wages at the year-end are shown in the balance sheet as a",
+  "options": [
+   "Current asset",
+   "Capital reserve",
+   "Contingent liability",
+   "Current liability"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Final accounts",
+  "q": "Insurance premium paid in advance for the next year is shown as a",
+  "options": [
+   "Current asset",
+   "Current liability",
+   "Revenue loss",
+   "Capital asset"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Concepts",
+  "q": "Providing for all expected losses but not for expected profits follows which concept?",
+  "options": [
+   "Matching concept",
+   "Prudence (conservatism) concept",
+   "Consistency concept",
+   "Business entity concept"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 95,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Concepts",
+  "q": "Using the same depreciation method year after year follows which concept?",
+  "options": [
+   "Materiality concept",
+   "Dual aspect concept",
+   "Consistency concept",
+   "Going concern concept"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 96,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost accounting",
+  "q": "Direct material Rs. 2,00,000, direct labour Rs. 1,00,000 and direct expenses Rs. 20,000 give a prime cost of",
+  "options": [
+   "Rs. 3,00,000",
+   "Rs. 3,40,000",
+   "Rs. 2,80,000",
+   "Rs. 3,20,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Cost accounting",
+  "q": "Prime cost is Rs. 3,20,000 and factory overheads are Rs. 80,000. The factory (works) cost is",
+  "options": [
+   "Rs. 4,00,000",
+   "Rs. 3,80,000",
+   "Rs. 4,20,000",
+   "Rs. 2,40,000"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Break-even",
+  "q": "Fixed costs are Rs. 1,20,000, selling price per unit Rs. 80 and variable cost per unit Rs. 50. The break-even point is",
+  "options": [
+   "3,000 units",
+   "4,000 units",
+   "5,000 units",
+   "2,400 units"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Break-even",
+  "q": "Selling price per unit is Rs. 200 and variable cost per unit is Rs. 140. The P/V ratio is",
+  "options": [
+   "40%",
+   "25%",
+   "30%",
+   "70%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Break-even",
+  "q": "Actual sales are Rs. 8,00,000 and break-even sales are Rs. 6,00,000. The margin of safety is",
+  "options": [
+   "Rs. 1,40,000",
+   "Rs. 2,40,000",
+   "Rs. 1,00,000",
+   "Rs. 2,00,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 101,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Inventory",
+  "q": "A store uses 16,000 units a year; placing an order costs Rs. 90 and holding one unit for a year costs Rs. 2. How many units should each order contain at the economic order quantity?",
+  "options": [
+   "1,200 units",
+   "1,000 units",
+   "1,400 units",
+   "800 units"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 102,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Inventory",
+  "q": "Re-order level is 600 units, average usage 100 units per week and average delivery period 3 weeks. The minimum stock level is",
+  "options": [
+   "200 units",
+   "300 units",
+   "400 units",
+   "900 units"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 103,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Standard costing",
+  "q": "Standard price is Rs. 15 per kg, actual price Rs. 14 per kg and 2,000 kg were purchased. The material price variance is",
+  "options": [
+   "Rs. 2,000 adverse",
+   "Rs. 1,000 favourable",
+   "Rs. 2,000 favourable",
+   "Rs. 3,000 adverse"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 104,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Overheads",
+  "q": "Factory overheads are Rs. 2,70,000 and total machine hours are 9,000. The overhead absorption rate per machine hour is",
+  "options": [
+   "Rs. 25",
+   "Rs. 27",
+   "Rs. 33",
+   "Rs. 30"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 105,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Inventory",
+  "q": "Under LIFO, 100 units are received at Rs. 20 and then 100 units at Rs. 25; 120 units are issued. The value of the issue is",
+  "options": [
+   "Rs. 2,900",
+   "Rs. 2,700",
+   "Rs. 2,500",
+   "Rs. 3,000"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 106,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "GST",
+  "q": "GST is best described as a tax based on which principle?",
+  "options": [
+   "Origin-based production tax",
+   "Destination-based consumption tax",
+   "Tax on income at source",
+   "Tax only on imports"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 107,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Income tax",
+  "q": "A Permanent Account Number (PAN) is issued by which authority?",
+  "options": [
+   "Reserve Bank of India",
+   "Registrar of Companies",
+   "Income Tax Department",
+   "State GST Department"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 108,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Income tax",
+  "q": "In taxation, TDS stands for",
+  "options": [
+   "Tax Deposited in State",
+   "Total Deduction of Salary",
+   "Tax Due on Sales",
+   "Tax Deducted at Source"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 109,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Income tax",
+  "q": "Under the Income-tax Act, income earned in the previous year is assessed to tax in",
+  "options": [
+   "The following assessment year",
+   "The same previous year",
+   "The year before it is earned",
+   "Any year the taxpayer chooses"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 110,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Income tax",
+  "q": "Which of the following is NOT a capital asset under the Income-tax Act?",
+  "options": [
+   "Land held as investment",
+   "Stock-in-trade held for sale",
+   "Shares held as investment",
+   "Jewellery held for personal use"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "GST",
+  "q": "The GST composition scheme is meant mainly for",
+  "options": [
+   "Exporters claiming refunds",
+   "Large companies with branches in many states",
+   "Small taxpayers paying tax as a fixed percentage of turnover",
+   "Government departments only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 112,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Taxation",
+  "q": "In a direct tax, the burden of the tax is borne by",
+  "options": [
+   "The final consumer always",
+   "The seller of goods",
+   "A different person from the one taxed",
+   "The same person on whom it is levied"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 113,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "Which audit evidence is generally considered the most reliable?",
+  "options": [
+   "Confirmation received directly from an outside party",
+   "Oral explanation by management",
+   "Internal memorandum prepared by staff",
+   "Photocopy of an internal voucher"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 114,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "The main purpose of an internal audit is to",
+  "options": [
+   "Give a statutory opinion to shareholders",
+   "Evaluate internal controls and operations for management",
+   "Fix the company's tax liability",
+   "Approve the company's dividend"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 115,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "An auditor must remain independent mainly so that the audit opinion is",
+  "options": [
+   "Completed quickly",
+   "Acceptable to management",
+   "Unbiased and trustworthy",
+   "Free of cost to the company"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 116,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "The risk that an auditor's sample does not represent the whole population is called",
+  "options": [
+   "Inherent risk",
+   "Control risk",
+   "Business risk",
+   "Sampling risk"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 117,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Auditing",
+  "q": "A written plan listing the audit procedures to be performed is called an",
+  "options": [
+   "Audit programme",
+   "Audit report",
+   "Audit certificate",
+   "Engagement letter"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 118,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Company accounts",
+  "q": "Debenture holders of a company are, in relation to the company, its",
+  "options": [
+   "Owners",
+   "Creditors",
+   "Directors",
+   "Customers"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Company accounts",
+  "q": "Equity shareholders are described as residual owners because they",
+  "options": [
+   "Are paid interest before creditors",
+   "Cannot vote at general meetings",
+   "Receive what remains after all other claims are met",
+   "Are guaranteed a fixed dividend"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 120,
+  "subject": "Domain Knowledge (Accounts)",
+  "topic": "Banking",
+  "q": "The Cash Reserve Ratio requires banks to keep a portion of their deposits with",
+  "options": [
+   "The State Government",
+   "The Finance Ministry",
+   "Other commercial banks",
+   "The Reserve Bank of India"
+  ],
+  "correct": 4
+ }
+]

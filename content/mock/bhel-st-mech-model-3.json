@@ -1,0 +1,1952 @@
+[
+ {
+  "src": 1,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "In the air-standard Otto cycle, heat is added and rejected respectively at:",
+  "options": [
+   "Constant volume in both cases",
+   "Constant pressure in both cases",
+   "Constant temperature in both cases",
+   "Constant entropy in both cases"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "Heat addition in the air-standard Diesel cycle takes place at:",
+  "options": [
+   "Constant volume",
+   "Constant temperature",
+   "Constant entropy",
+   "Constant pressure"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 3,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "The air-standard cycle used to model a gas turbine plant is the:",
+  "options": [
+   "Otto cycle",
+   "Rankine cycle",
+   "Stirling cycle",
+   "Brayton cycle"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Plant",
+  "q": "A steam power station working with boiler, turbine, condenser and feed pump follows the:",
+  "options": [
+   "Brayton cycle",
+   "Diesel cycle",
+   "Vapour compression cycle",
+   "Rankine cycle"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "For an ideal gas, the difference between specific heats at constant pressure and constant volume (cp - cv), per unit mass, equals:",
+  "options": [
+   "The ratio cp/cv",
+   "Zero",
+   "The internal energy",
+   "The gas constant R"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "In a throttling process through a partly open valve, which property remains approximately constant?",
+  "options": [
+   "Entropy",
+   "Temperature",
+   "Pressure",
+   "Enthalpy"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 7,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "The ratio of specific heats (gamma) for air at ordinary temperatures is about:",
+  "options": [
+   "1.1",
+   "1.67",
+   "2.0",
+   "1.4"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 8,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "A heat engine receives 1200 kJ of heat and rejects 780 kJ to the sink. Its thermal efficiency is:",
+  "options": [
+   "30%",
+   "42%",
+   "35%",
+   "65%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Thermodynamics",
+  "q": "Charles's law states that at constant pressure, the volume of a given mass of gas is directly proportional to its:",
+  "options": [
+   "Pressure",
+   "Density",
+   "Absolute temperature",
+   "Specific heat"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Plant",
+  "q": "Which boiler mounting protects the boiler shell against excessive steam pressure by lifting automatically?",
+  "options": [
+   "Fusible plug",
+   "Safety valve",
+   "Blow-off cock",
+   "Feed check valve"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Plant",
+  "q": "The fusible plug fitted in a boiler crown plate melts and gives warning when:",
+  "options": [
+   "Steam pressure becomes too low",
+   "Feed water becomes too hot",
+   "The water level falls too low",
+   "The chimney draught increases"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Power Plant",
+  "q": "Governing of a steam turbine is primarily meant to:",
+  "options": [
+   "Increase boiler pressure",
+   "Reduce condenser vacuum",
+   "Heat the feed water",
+   "Keep the turbine speed nearly constant under varying load"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "According to the Stefan-Boltzmann law, radiant heat emitted by a surface is proportional to:",
+  "options": [
+   "Its absolute temperature",
+   "The square of its absolute temperature",
+   "The cube of its Celsius temperature",
+   "The fourth power of its absolute temperature"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 14,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "Fins are attached to a hot surface mainly to increase heat transfer by increasing the:",
+  "options": [
+   "Thermal conductivity of the wall",
+   "Surface area exposed to the fluid",
+   "Temperature difference",
+   "Fluid density"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 15,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "In heat exchanger design, LMTD stands for:",
+  "options": [
+   "Least mean thermal drop",
+   "Log mean temperature difference",
+   "Linear mass transfer difference",
+   "Log mean thermal density"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 16,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "The Nusselt number represents the ratio of convective heat transfer to:",
+  "options": [
+   "Conductive heat transfer across a fluid layer",
+   "Radiative heat transfer",
+   "Heat stored in the fluid",
+   "Viscous dissipation"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 17,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "The Prandtl number is the ratio of momentum diffusivity to:",
+  "options": [
+   "Thermal diffusivity",
+   "Mass diffusivity",
+   "Electrical conductivity",
+   "Surface tension"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Heat Transfer",
+  "q": "Which of the following surfaces will have the lowest emissivity?",
+  "options": [
+   "Black painted surface",
+   "Rough brick wall",
+   "Water surface",
+   "Polished aluminium sheet"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The commonly used firing order of a four-cylinder inline petrol engine is:",
+  "options": [
+   "1-2-3-4",
+   "1-4-2-3",
+   "1-3-4-2",
+   "1-3-2-4"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "Valve overlap in a four-stroke engine refers to the period near TDC when:",
+  "options": [
+   "Both valves are fully closed",
+   "Both inlet and exhaust valves remain open together",
+   "Only the exhaust valve opens twice",
+   "The piston remains stationary"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "An engine is called oversquare when its:",
+  "options": [
+   "Stroke is greater than the bore",
+   "Bore equals the connecting rod length",
+   "Compression ratio exceeds 20",
+   "Cylinder bore is greater than the stroke"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 22,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "Scavenging in a two-stroke engine means:",
+  "options": [
+   "Cooling the cylinder with water",
+   "Pushing out burnt gases with the incoming fresh charge",
+   "Filtering lubricating oil",
+   "Increasing exhaust back pressure"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "The chemically correct (stoichiometric) air-fuel ratio for petrol by mass is approximately:",
+  "options": [
+   "14.7 : 1",
+   "8 : 1",
+   "20 : 1",
+   "25 : 1"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "A four-cylinder engine has 80 mm bore and 100 mm stroke. Its total swept volume is approximately:",
+  "options": [
+   "1.51 litres",
+   "2.51 litres",
+   "3.02 litres",
+   "2.01 litres"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "An engine with 90 mm stroke runs at 3000 rpm. Its mean piston speed is:",
+  "options": [
+   "4.5 m/s",
+   "13.5 m/s",
+   "18 m/s",
+   "9 m/s"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 26,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "An engine develops 36 kW brake power while fuel supplies heat at 120 kW. Its brake thermal efficiency is:",
+  "options": [
+   "30%",
+   "24%",
+   "36%",
+   "42%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "Pre-ignition in a spark-ignition engine is ignition of the charge:",
+  "options": [
+   "After the exhaust valve opens",
+   "Before the spark, by a hot spot in the cylinder",
+   "Only during cranking",
+   "By the spark at TDC"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "IC Engines",
+  "q": "In a common-rail diesel injection system, the common rail acts as:",
+  "options": [
+   "An exhaust silencer",
+   "A high-pressure accumulator feeding all injectors",
+   "A coolant header tank",
+   "An air filter housing"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 29,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration",
+  "q": "The correct order of components in a vapour compression refrigeration cycle is:",
+  "options": [
+   "Compressor - condenser - expansion device - evaporator",
+   "Compressor - evaporator - condenser - expansion device",
+   "Condenser - compressor - evaporator - expansion device",
+   "Expansion device - condenser - compressor - evaporator"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration",
+  "q": "The expansion device in a refrigeration plant mainly:",
+  "options": [
+   "Raises refrigerant pressure",
+   "Absorbs heat from the room",
+   "Drops the refrigerant pressure and temperature before the evaporator",
+   "Separates oil from refrigerant"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 31,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration",
+  "q": "Relative humidity of air is the ratio of the actual vapour pressure to the:",
+  "options": [
+   "Atmospheric pressure",
+   "Saturation vapour pressure at the same temperature",
+   "Dry-bulb pressure",
+   "Vapour pressure at 0 °C"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration",
+  "q": "Which refrigerant is widely used in large industrial ice and cold-storage plants despite being toxic and pungent?",
+  "options": [
+   "Carbon dioxide only in domestic fridges",
+   "Ammonia (R-717)",
+   "Helium",
+   "Nitrogen"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration",
+  "q": "A refrigeration plant produces 10.5 kW of cooling while consuming 3 kW of work. Its COP is:",
+  "options": [
+   "3.5",
+   "2.5",
+   "3.0",
+   "4.5"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Refrigeration",
+  "q": "If a machine working as a refrigerator has COP 3.5, the same machine working as a heat pump will have COP:",
+  "options": [
+   "2.5",
+   "3.5",
+   "4.5",
+   "7.0"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 35,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Water flows through a pipe of cross-sectional area 0.04 m² at 5 m/s. The discharge is:",
+  "options": [
+   "0.08 m³/s",
+   "0.45 m³/s",
+   "0.20 m³/s",
+   "1.25 m³/s"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Water issues from a tank orifice under a head of 5 m. By Torricelli's theorem, the jet velocity is approximately (g = 9.81 m/s²):",
+  "options": [
+   "7.0 m/s",
+   "9.9 m/s",
+   "12.5 m/s",
+   "49 m/s"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Archimedes' principle states that the buoyant force on a submerged body equals the:",
+  "options": [
+   "Weight of the body in air",
+   "Volume of the body",
+   "Pressure at the free surface",
+   "Weight of the fluid displaced by the body"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "A floating body is stable when its metacentric height is:",
+  "options": [
+   "Negative",
+   "Exactly zero",
+   "Positive",
+   "Infinite"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 39,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Using Darcy's formula, friction head loss for f = 0.02, pipe length 50 m, diameter 0.25 m and velocity 2 m/s (g = 9.81 m/s²) is about:",
+  "options": [
+   "0.41 m",
+   "0.82 m",
+   "1.63 m",
+   "4.08 m"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "The volute casing of a centrifugal pump mainly converts:",
+  "options": [
+   "Velocity head into pressure head",
+   "Pressure head into velocity head",
+   "Mechanical energy into heat",
+   "Static head into suction head"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 41,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "To avoid cavitation in a pump, the available net positive suction head must be:",
+  "options": [
+   "Less than the required NPSH",
+   "Greater than the required NPSH",
+   "Equal to zero",
+   "Equal to vapour pressure"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 42,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Hydraulics",
+  "q": "A hydraulic accumulator is used in a hydraulic system to:",
+  "options": [
+   "Filter the hydraulic oil",
+   "Cool the hydraulic oil",
+   "Store energy in pressurised fluid for intermittent demand",
+   "Measure flow rate"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Hydraulics",
+  "q": "In a hydraulic press, a 200 N effort acts on a ram whose area is 1/25 of the load ram area. The load lifted (neglecting friction) is:",
+  "options": [
+   "2000 N",
+   "5000 N",
+   "4000 N",
+   "10000 N"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "At the throat of a venturimeter, the fluid velocity is highest and therefore the pressure there is:",
+  "options": [
+   "Highest",
+   "Equal to atmospheric",
+   "Zero always",
+   "Lowest"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "A pitot tube placed facing the flow measures the:",
+  "options": [
+   "Static pressure only",
+   "Vapour pressure",
+   "Surface tension",
+   "Stagnation (total) pressure"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "Water (density 1000 kg/m³, viscosity 0.001 Pa·s) flows at 1.5 m/s in an 80 mm pipe. The Reynolds number is:",
+  "options": [
+   "120000",
+   "12000",
+   "48000",
+   "240000"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Fluid Mechanics",
+  "q": "A liquid has specific gravity 0.8. Taking density of water as 1000 kg/m³, the density of the liquid is:",
+  "options": [
+   "800 kg/m³",
+   "80 kg/m³",
+   "1250 kg/m³",
+   "1800 kg/m³"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 48,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Hydraulics",
+  "q": "A hydraulic ram lifts a small quantity of water to a greater height by using the energy of:",
+  "options": [
+   "Compressed air from a compressor",
+   "A larger quantity of water flowing under a small head, with water-hammer action",
+   "Steam pressure",
+   "An electric motor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "Strain in a loaded bar is defined as the ratio of change in length to:",
+  "options": [
+   "Cross-sectional area, in mm²",
+   "Applied load, in newtons",
+   "Original length, and it has no unit",
+   "Young's modulus, in GPa"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 50,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A tensile load of 18 kN acts on a bar of cross-sectional area 360 mm². The tensile stress is:",
+  "options": [
+   "36 N/mm²",
+   "64.8 N/mm²",
+   "50 N/mm²",
+   "100 N/mm²"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 51,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A steel bar 2 m long, area 500 mm², E = 200 GPa, carries 10 kN tensile load. Its elongation is:",
+  "options": [
+   "0.1 mm",
+   "0.4 mm",
+   "2.0 mm",
+   "0.2 mm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 52,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A fully restrained steel bar (E = 200 GPa, alpha = 12 x 10^-6 /°C) is heated by 50 °C. The thermal stress developed is:",
+  "options": [
+   "60 N/mm²",
+   "100 N/mm²",
+   "240 N/mm²",
+   "120 N/mm²"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "The relation between Young's modulus E, modulus of rigidity G and Poisson's ratio nu is:",
+  "options": [
+   "E = 2G(1 + nu)",
+   "E = G(1 + nu)",
+   "E = 2G(1 - nu)",
+   "E = G/2(1 + nu)"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "The bending equation for a beam is correctly written as:",
+  "options": [
+   "M/y = sigma/I = R/E",
+   "M x I = sigma x y",
+   "M/I = sigma/y = E/R",
+   "sigma = M x I / y"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "Section modulus of a rectangular section 60 mm wide and 120 mm deep, about the axis parallel to the width, is:",
+  "options": [
+   "144000 mm³",
+   "72000 mm³",
+   "288000 mm³",
+   "864000 mm³"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 56,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "Deflection at the free end of a cantilever of length L with end point load P is:",
+  "options": [
+   "PL³/(48EI)",
+   "PL³/(8EI)",
+   "PL³/(3EI)",
+   "PL²/(2EI)"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "Deflection at the centre of a simply supported beam of span L with central point load P is:",
+  "options": [
+   "PL³/(3EI)",
+   "PL³/(192EI)",
+   "5PL³/(384EI)",
+   "PL³/(48EI)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 58,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "Angle of twist of a shaft under torque T, length L, rigidity modulus G and polar moment J is:",
+  "options": [
+   "TJ/(GL)",
+   "GL/(TJ)",
+   "TL/(GJ)",
+   "T/(GJL)"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "The effective length of a column fixed at both ends is:",
+  "options": [
+   "L",
+   "2 L",
+   "0.7 L",
+   "0.5 L"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 60,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "A thin cylinder of diameter 500 mm and wall thickness 10 mm carries internal pressure 2 N/mm². Hoop stress in the wall is:",
+  "options": [
+   "25 N/mm²",
+   "100 N/mm²",
+   "50 N/mm²",
+   "200 N/mm²"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 61,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "For the same thin cylinder (pressure 2 N/mm², diameter 500 mm, thickness 10 mm), longitudinal stress is:",
+  "options": [
+   "50 N/mm²",
+   "12.5 N/mm²",
+   "25 N/mm²",
+   "100 N/mm²"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "Throat thickness of a fillet weld of leg size 10 mm is approximately:",
+  "options": [
+   "5 mm",
+   "7 mm",
+   "10 mm",
+   "14 mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "Stress concentration factor is the ratio of maximum stress at a discontinuity to the:",
+  "options": [
+   "Yield stress of the material",
+   "Average shear stress",
+   "Ultimate stress",
+   "Nominal stress based on the smaller cross-section"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 64,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Strength of Materials",
+  "q": "In a state of pure shear, the two principal stresses are:",
+  "options": [
+   "Equal in magnitude and opposite in sign",
+   "Both tensile and equal",
+   "Both compressive and equal",
+   "Zero and maximum shear stress"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 65,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "Grashof's law for a four-bar linkage requires that the sum of the shortest and longest links be:",
+  "options": [
+   "Less than or equal to the sum of the other two links",
+   "Greater than the sum of the other two links",
+   "Equal to twice the longest link",
+   "Less than the shortest link"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "The standard pressure angle of an involute spur gear tooth is generally:",
+  "options": [
+   "14.5° only in all modern gears",
+   "30°",
+   "45°",
+   "20°"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "A driver gear of 20 teeth rotating at 900 rpm meshes with a driven gear of 60 teeth. Driven gear speed is:",
+  "options": [
+   "150 rpm",
+   "300 rpm",
+   "450 rpm",
+   "2700 rpm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "A flywheel fitted on an engine shaft mainly limits the:",
+  "options": [
+   "Mean speed of the engine",
+   "Fuel consumption",
+   "Fluctuation of speed during each cycle",
+   "Exhaust temperature"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "The Hartnell governor is a type of:",
+  "options": [
+   "Dead-weight governor",
+   "Spring-controlled centrifugal governor",
+   "Inertia governor only",
+   "Pendulum governor without springs"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Theory of Machines",
+  "q": "Critical speed of a rotating shaft is the speed at which:",
+  "options": [
+   "The shaft stops rotating",
+   "Bearing friction becomes zero",
+   "Torque becomes maximum",
+   "The shaft whirls with large deflection due to resonance"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "In a hydrodynamic journal bearing, the shaft is separated from the bearing surface by:",
+  "options": [
+   "Metal-to-metal contact",
+   "A layer of grease only at rest",
+   "Magnetic levitation",
+   "A pressurised film of lubricating oil"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 72,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "A rolling bearing designated 6205 has a bore diameter of:",
+  "options": [
+   "5 mm",
+   "25 mm",
+   "20 mm",
+   "62 mm"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "A sunk parallel key transmits torque between shaft and hub mainly through:",
+  "options": [
+   "Friction on the top face only",
+   "Shear and compressive forces on the sides of the key",
+   "Magnetic attraction",
+   "The keyway depth alone"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 74,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "A power screw is self-locking when the friction angle is:",
+  "options": [
+   "Less than the helix angle",
+   "Equal to zero",
+   "Greater than 90°",
+   "Greater than the helix angle"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 75,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "Two helical springs of stiffness 10 N/mm and 15 N/mm connected in parallel give a combined stiffness of:",
+  "options": [
+   "25 N/mm",
+   "6 N/mm",
+   "12.5 N/mm",
+   "150 N/mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 76,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Machine Design",
+  "q": "Two identical springs each of stiffness 20 N/mm connected in series give a combined stiffness of:",
+  "options": [
+   "10 N/mm",
+   "20 N/mm",
+   "40 N/mm",
+   "5 N/mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 77,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Shrinkage allowance is provided on a casting pattern because the metal:",
+  "options": [
+   "Expands after solidification",
+   "Absorbs moisture from sand",
+   "Contracts on cooling from pouring temperature to room temperature",
+   "Becomes lighter in the mould"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 78,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "The gating system in sand casting is designed to:",
+  "options": [
+   "Remove the casting from the mould",
+   "Heat the moulding sand",
+   "Guide molten metal into the mould cavity in a controlled manner",
+   "Measure casting dimensions"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 79,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "In submerged arc welding, the arc is shielded by a blanket of:",
+  "options": [
+   "Argon gas only",
+   "Carbon dioxide only",
+   "Water spray",
+   "Granular flux"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 80,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Heat generated in resistance spot welding is proportional to:",
+  "options": [
+   "I²Rt (current squared, resistance and time)",
+   "Voltage alone",
+   "Electrode diameter alone",
+   "Sheet thickness alone"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 81,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Forging improves the strength of a component mainly because it produces:",
+  "options": [
+   "A cast dendritic structure",
+   "Favourable grain flow following the shape of the part",
+   "Higher carbon content",
+   "A polished surface finish"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 82,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Hot rolling of steel is carried out at a temperature:",
+  "options": [
+   "Below room temperature",
+   "Above its recrystallisation temperature",
+   "Exactly at melting point",
+   "Below 100 °C"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 83,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Deep drawing is a sheet-metal operation used to produce:",
+  "options": [
+   "Cup-shaped hollow parts from a flat blank",
+   "Flat washers by punching only",
+   "Threads on a rod",
+   "Gear teeth"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 84,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "In CNC programming, the code G01 commands:",
+  "options": [
+   "Rapid traverse",
+   "Linear interpolation at a programmed feed rate",
+   "Spindle stop",
+   "Tool change"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 85,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Taylor's tool life equation is written as:",
+  "options": [
+   "V T^n = C",
+   "V = T^n / C",
+   "T = V C^n",
+   "V + T = C"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Increasing the positive rake angle of a single-point cutting tool generally:",
+  "options": [
+   "Increases cutting force sharply",
+   "Stops chip formation",
+   "Makes the tool edge stronger",
+   "Reduces cutting force and power"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 87,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "In climb (down) milling, the cutter rotation at the point of contact is:",
+  "options": [
+   "Opposite to the workpiece feed",
+   "Perpendicular to the feed",
+   "In the same direction as the workpiece feed",
+   "Stopped during cutting"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Manufacturing",
+  "q": "Hydrostatic extrusion differs from direct extrusion in that the billet is pushed by:",
+  "options": [
+   "A pressurised fluid surrounding it",
+   "A rotating screw",
+   "Gravity alone",
+   "Magnetic force"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "Spheroidal graphite (nodular) cast iron gets better ductility than grey cast iron because its graphite is present as:",
+  "options": [
+   "Cementite networks",
+   "Martensite needles",
+   "Dissolved carbon only",
+   "Rounded nodules instead of flakes"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 90,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "High-speed steel cutting tools owe their hot hardness mainly to alloying with:",
+  "options": [
+   "Zinc and tin",
+   "Lead and bismuth",
+   "Tungsten, chromium and vanadium",
+   "Silicon and sulphur"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "Cementite in the iron-carbon system is the compound:",
+  "options": [
+   "FeO",
+   "Fe3C",
+   "Fe2O3",
+   "FeS"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "Ferrite, the soft and ductile phase in plain carbon steel at room temperature, has which crystal structure?",
+  "options": [
+   "Face-centred cubic (FCC)",
+   "Body-centred cubic (BCC)",
+   "Hexagonal close-packed (HCP)",
+   "Simple cubic"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "The density of aluminium is approximately:",
+  "options": [
+   "7850 kg/m³",
+   "2700 kg/m³",
+   "8900 kg/m³",
+   "11340 kg/m³"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Materials",
+  "q": "Which of these metals has the highest electrical conductivity?",
+  "options": [
+   "Mild steel",
+   "Cast iron",
+   "Lead",
+   "Copper"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Metrology",
+  "q": "A mechanical comparator is used to measure:",
+  "options": [
+   "Absolute length from zero",
+   "Deviation of a dimension from a set standard",
+   "Surface hardness",
+   "Thread angle only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Metrology",
+  "q": "An autocollimator is an optical instrument used to measure small:",
+  "options": [
+   "Temperatures",
+   "Pressures",
+   "Angular deviations",
+   "Weights"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 97,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Drawing",
+  "q": "In third-angle projection, the top view of an object is placed:",
+  "options": [
+   "Below the front view",
+   "Always on the left of the front view",
+   "Above the front view",
+   "Inside the front view"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 98,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Engineering Drawing",
+  "q": "Section lining (hatching) in a drawing indicates the:",
+  "options": [
+   "Hidden edges",
+   "Material cut by the cutting plane",
+   "Centre lines",
+   "Dimension limits"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Metrology",
+  "q": "A shaft dimension is given as 50.05 mm maximum and 49.95 mm minimum. Its tolerance is:",
+  "options": [
+   "0.10 mm",
+   "0.05 mm",
+   "0.01 mm",
+   "1.00 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 100,
+  "subject": "Mechanical Engineering (Discipline)",
+  "topic": "Metrology",
+  "q": "CMM in a quality laboratory stands for:",
+  "options": [
+   "Computerised milling machine",
+   "Central metrology manual",
+   "Coordinate measuring machine",
+   "Calibrated micrometer module"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 101,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next term: 6, 11, 21, 36, 56, ?",
+  "options": [
+   "71",
+   "76",
+   "81",
+   "86"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 102,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next term in the geometric sequence: 5, 15, 45, 135, ?",
+  "options": [
+   "270",
+   "360",
+   "540",
+   "405"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 103,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next term: 100, 96, 88, 72, 40, ?",
+  "options": [
+   "8",
+   "-24",
+   "-8",
+   "24"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 104,
+  "subject": "Test of Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If each letter is shifted three places forward, MANGO is coded as:",
+  "options": [
+   "PDQJR",
+   "NCPIQ",
+   "PDQJS",
+   "OBOHP"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 105,
+  "subject": "Test of Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "In a reverse-alphabet code (A=Z, B=Y, ...), CAT is coded as:",
+  "options": [
+   "XZG",
+   "XZH",
+   "YZG",
+   "XZV"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 106,
+  "subject": "Test of Reasoning",
+  "topic": "Analogy",
+  "q": "Speedometer : Speed :: Odometer : ?",
+  "options": [
+   "Fuel level",
+   "Engine temperature",
+   "Distance travelled",
+   "Tyre pressure"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 107,
+  "subject": "Test of Reasoning",
+  "topic": "Analogy",
+  "q": "Painter : Brush :: Surgeon : ?",
+  "options": [
+   "Scalpel",
+   "Hospital",
+   "Patient",
+   "Medicine"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 108,
+  "subject": "Test of Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: 225, 256, 289, 300",
+  "options": [
+   "300",
+   "225",
+   "256",
+   "289"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 109,
+  "subject": "Test of Reasoning",
+  "topic": "Odd One Out",
+  "q": "Find the odd one out: Neon, Argon, Helium, Oxygen",
+  "options": [
+   "Oxygen",
+   "Neon",
+   "Argon",
+   "Helium"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 110,
+  "subject": "Test of Reasoning",
+  "topic": "Direction Sense",
+  "q": "A person walks 6 km east and then 8 km north. The straight-line distance from the starting point is:",
+  "options": [
+   "12 km",
+   "10 km",
+   "14 km",
+   "7 km"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 111,
+  "subject": "Test of Reasoning",
+  "topic": "Blood Relations",
+  "q": "P is the sister of Q, and Q is the father of R. How is P related to R?",
+  "options": [
+   "Mother",
+   "Paternal aunt",
+   "Grandmother",
+   "Sister"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 112,
+  "subject": "Test of Reasoning",
+  "topic": "Ranking",
+  "q": "In a row of 30 students, Meena is 9th from the front. Her position from the back is:",
+  "options": [
+   "21st",
+   "20th",
+   "22nd",
+   "23rd"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 113,
+  "subject": "Test of Reasoning",
+  "topic": "Alphabet Series",
+  "q": "What comes next: F, H, K, O, T, ?",
+  "options": [
+   "X",
+   "Y",
+   "Z",
+   "W"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 114,
+  "subject": "Test of Reasoning",
+  "topic": "Calendar",
+  "q": "In a leap year, 1 January is a Tuesday. On which day does 31 December of the same year fall?",
+  "options": [
+   "Wednesday",
+   "Tuesday",
+   "Thursday",
+   "Monday"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 115,
+  "subject": "Test of Reasoning",
+  "topic": "Syllogism",
+  "q": "Statements: All roses are flowers. Some flowers are red. Which conclusion definitely follows?",
+  "options": [
+   "No definite conclusion that some roses are red",
+   "Some roses are red",
+   "All roses are red",
+   "No rose is red"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 116,
+  "subject": "Test of Reasoning",
+  "topic": "Seating Arrangement",
+  "q": "A sits to the left of B, and C sits to the right of B, all in one row. Who sits in the middle?",
+  "options": [
+   "B",
+   "A",
+   "C",
+   "Cannot be determined"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 117,
+  "subject": "Test of Reasoning",
+  "topic": "Percentage",
+  "q": "The price of an article is Rs 800. After a 15% increase, the new price is:",
+  "options": [
+   "Rs 880",
+   "Rs 920",
+   "Rs 900",
+   "Rs 960"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 118,
+  "subject": "Test of Reasoning",
+  "topic": "Average Speed",
+  "q": "A car covers equal distances at 40 km/h and 60 km/h. Its average speed for the whole journey is:",
+  "options": [
+   "45 km/h",
+   "50 km/h",
+   "48 km/h",
+   "52 km/h"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 119,
+  "subject": "Test of Reasoning",
+  "topic": "Work and Time",
+  "q": "A alone can finish a job in 12 days and B alone in 18 days. Working together, they finish it in:",
+  "options": [
+   "6 days",
+   "7.2 days",
+   "7.5 days",
+   "9 days"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 120,
+  "subject": "Test of Reasoning",
+  "topic": "Profit and Loss",
+  "q": "An article bought for Rs 750 is sold for Rs 900. The profit percentage is:",
+  "options": [
+   "20%",
+   "15%",
+   "18%",
+   "25%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 121,
+  "subject": "General Knowledge",
+  "topic": "Indian Polity",
+  "q": "The Directive Principles of State Policy in the Indian Constitution were borrowed from the constitution of:",
+  "options": [
+   "Ireland",
+   "USA",
+   "Canada",
+   "Australia"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 122,
+  "subject": "General Knowledge",
+  "topic": "Sports",
+  "q": "At the Beijing 2008 Olympics, Abhinav Bindra won India's first individual Olympic gold medal in which event?",
+  "options": [
+   "Wrestling",
+   "Boxing",
+   "Weightlifting",
+   "10 m air rifle shooting"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 123,
+  "subject": "General Knowledge",
+  "topic": "Geography",
+  "q": "Goa, the smallest Indian state by area, has its capital at:",
+  "options": [
+   "Margao",
+   "Panaji",
+   "Vasco da Gama",
+   "Mapusa"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 124,
+  "subject": "General Knowledge",
+  "topic": "Geography",
+  "q": "The narrow sea passage separating India from Sri Lanka is the:",
+  "options": [
+   "Malacca Strait",
+   "Hormuz Strait",
+   "Palk Strait",
+   "Bering Strait"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 125,
+  "subject": "General Knowledge",
+  "topic": "World Geography",
+  "q": "The currency of Switzerland is the:",
+  "options": [
+   "Euro",
+   "Swiss franc",
+   "Krona",
+   "Pound sterling"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 126,
+  "subject": "General Knowledge",
+  "topic": "International Organisations",
+  "q": "The International Court of Justice has its seat at:",
+  "options": [
+   "The Hague",
+   "Geneva",
+   "New York",
+   "Brussels"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 127,
+  "subject": "General Knowledge",
+  "topic": "Science",
+  "q": "The chemical symbol for the metal tungsten is:",
+  "options": [
+   "Tu",
+   "Tg",
+   "W",
+   "Wn"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 128,
+  "subject": "General Knowledge",
+  "topic": "Science",
+  "q": "Photosynthesis in plant cells takes place in the:",
+  "options": [
+   "Chloroplast",
+   "Mitochondrion",
+   "Nucleus",
+   "Ribosome"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 129,
+  "subject": "General Knowledge",
+  "topic": "Culture",
+  "q": "Bharatanatyam is a classical dance form that originated in:",
+  "options": [
+   "Kerala",
+   "Odisha",
+   "Tamil Nadu",
+   "Assam"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 130,
+  "subject": "General Knowledge",
+  "topic": "Literature",
+  "q": "The poetry collection 'Gitanjali' was written by:",
+  "options": [
+   "Sarojini Naidu",
+   "Subramania Bharati",
+   "Rabindranath Tagore",
+   "Kazi Nazrul Islam"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 131,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'ABUNDANT'.",
+  "options": [
+   "Plentiful",
+   "Scarce",
+   "Costly",
+   "Ordinary"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 132,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'CAUTIOUS'.",
+  "options": [
+   "Careless",
+   "Brave",
+   "Silent",
+   "Careful"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 133,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "In the sentence 'He was generous with his money', the word opposite in meaning to 'generous' is:",
+  "options": [
+   "Kind",
+   "Helpful",
+   "Honest",
+   "Stingy"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 134,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "In the sentence 'Buses are frequent on this route', the word opposite in meaning to 'frequent' is:",
+  "options": [
+   "Regular",
+   "Common",
+   "Repeated",
+   "Rare"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 135,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "If I ___ rich, I would travel around the world.",
+  "options": [
+   "was",
+   "am",
+   "were",
+   "be"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 136,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "She has been working in this office ___ two years.",
+  "options": [
+   "since",
+   "from",
+   "for",
+   "by"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 137,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "He is ___ university student in Delhi.",
+  "options": [
+   "an",
+   "a",
+   "any",
+   "much"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 138,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "You can always depend ___ a true friend in difficult times.",
+  "options": [
+   "on",
+   "at",
+   "with",
+   "from"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 139,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "This bag is ___ than the one I bought yesterday.",
+  "options": [
+   "usefuler",
+   "more useful",
+   "most useful",
+   "usefullest"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 140,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "The plural form of the word 'phenomenon' is:",
+  "options": [
+   "phenomenons",
+   "phenomenas",
+   "phenomenies",
+   "phenomena"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 141,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "She has ___ the letter and posted it.",
+  "options": [
+   "written",
+   "wrote",
+   "write",
+   "writing"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 142,
+  "subject": "General English",
+  "topic": "Voice",
+  "q": "Choose the passive voice of: 'They built this bridge in 1990.'",
+  "options": [
+   "This bridge is built in 1990.",
+   "This bridge was built in 1990.",
+   "This bridge has built in 1990.",
+   "This bridge built in 1990 by them."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 143,
+  "subject": "General English",
+  "topic": "Narration",
+  "q": "Choose the indirect speech of: He said, \"I am busy today.\"",
+  "options": [
+   "He said that I am busy today.",
+   "He said that he is busy today.",
+   "He told that he was busy today.",
+   "He said that he was busy that day."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 144,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "Ravi spilled the beans about the surprise party. This means Ravi:",
+  "options": [
+   "Wasted food",
+   "Worked very hard",
+   "Revealed the secret",
+   "Made a cooking mistake"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 145,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A person who can neither read nor write is called:",
+  "options": [
+   "Illiterate",
+   "Ignorant",
+   "Innocent",
+   "Incapable"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 146,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Which option correctly spells the word for a person who starts and runs a business?",
+  "options": [
+   "Enterpreneur",
+   "Entrepreneur",
+   "Entreprenuer",
+   "Entreprenur"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 147,
+  "subject": "General English",
+  "topic": "Vocabulary",
+  "q": "The word 'inevitable' most nearly means:",
+  "options": [
+   "Unlikely",
+   "Unimportant",
+   "Invisible",
+   "Unavoidable"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 148,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'OBSOLETE'.",
+  "options": [
+   "Modern",
+   "Useful",
+   "Expensive",
+   "Outdated"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 149,
+  "subject": "General English",
+  "topic": "Grammar",
+  "q": "Mathematics ___ my favourite subject at school.",
+  "options": [
+   "are",
+   "were",
+   "is",
+   "have"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 150,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "The little child is afraid ___ dogs.",
+  "options": [
+   "of",
+   "from",
+   "with",
+   "by"
+  ],
+  "correct": 1
+ }
+]

@@ -1255,7 +1255,7 @@ main:has(.mt-wrap){max-width:1180px}
 @media (prefers-reduced-motion:no-preference){.hub-intro{animation:cf-rise .7s ease-out both}.exam-hub .hub-intro .trust-strip span{animation:cf-rise .6s ease-out both}.exam-hub .hub-intro .trust-strip span:nth-child(2){animation-delay:.08s}.exam-hub .hub-intro .trust-strip span:nth-child(3){animation-delay:.16s}}
 @media (prefers-reduced-motion:reduce){.hub-intro,.exam-hub .hub-intro .trust-strip span{animation:none!important}}
 @media (max-width:620px){.hub-intro{padding:20px 16px 18px}.exam-hub .hub-intro .lead{font-size:15px}}
-.exam-hub.notice-hub .lead{max-width:88ch;margin-left:auto;margin-right:auto;text-align:center}
+.exam-hub.notice-hub .lead,.exam-hub>.lead{max-width:88ch;margin-left:auto;margin-right:auto;text-align:center;text-wrap:balance}
 
 /* ---- Phase B (24 Dec 2026): universal search, status tags, age
    eligibility calculator, spec charts. Theme tokens only, no gold,

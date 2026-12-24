@@ -23460,7 +23460,8 @@
   "portal": "nplindia.in",
   "posts": 25,
   "slug": "csir-npl-mts",
-  "model": "csir-npl-mts-model-1"
+  "model": "csir-npl-mts-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Vacancy Nos. CL/09/26 – CL/11/26",
@@ -28950,7 +28951,7 @@
   "dates": {
    "apply_end": "2026-12-23",
    "apply_start": "2026-11-24",
-   "correction_end": null,
+   "correction_end": "2026-12-27",
    "correction_start": null,
    "exam": "26–27 February 2027",
    "exam_hi": "26–27 फ़रवरी 2027",
@@ -51432,7 +51433,8 @@
   },
   "model": "ipa-it-division-model-1",
   "note_en": "VACANCIES INCREASED + LAST DATE EXTENDED: IPA supplementary notice dated 7 December 2026 raises Deputy Director (IT) from 3 to 5 and Senior Assistant Director (IT) from 3 to 6 — total 16 posts (was 11) — and extends the last date from 16 to 23 December 2026.",
-  "note_hi": "VACANCY BADHI + LAST DATE BADHI: IPA supplementary notice 7 December 2026 ke mutabiq Deputy Director (IT) 3 se 5 aur Senior Assistant Director (IT) 3 se 6 ho gaye hain — kul 16 posts (pehle 11) — aur last date 16 se badhkar 23 December 2026 ho gayi hai."
+  "note_hi": "VACANCY BADHI + LAST DATE BADHI: IPA supplementary notice 7 December 2026 ke mutabiq Deputy Director (IT) 3 se 5 aur Senior Assistant Director (IT) 3 se 6 ho gaye hain — kul 16 posts (pehle 11) — aur last date 16 se badhkar 23 December 2026 ho gayi hai.",
+  "stage": "result-awaited"
  },
  {
   "slug": "dibd-bhashini-young-professional-2026",
@@ -72915,7 +72917,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "csir-cmeri-project-positions-2026",
@@ -74277,7 +74280,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "sihfw-rajasthan-me-npm-2026",
@@ -79179,7 +79183,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ofk-khamaria-tenure-dbw-2026",

@@ -1,0 +1,522 @@
+[
+ {
+  "correct": 2,
+  "options": [
+   "Left anterior descending artery",
+   "Right coronary artery",
+   "Left circumflex artery",
+   "Left main coronary artery"
+  ],
+  "q": "A 55-year-old man presents with 45 minutes of crushing central chest pain. ECG shows ST elevation in leads II, III and aVF. Which coronary artery is most likely occluded?",
+  "src": 1,
+  "subject": "Medicine",
+  "topic": "Cardiology - STEMI"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "High anion gap metabolic acidosis",
+   "Normal anion gap metabolic acidosis",
+   "Respiratory alkalosis with raised bicarbonate",
+   "Metabolic alkalosis with hypochloraemia"
+  ],
+  "q": "In diabetic ketoacidosis, which finding is most characteristic on arterial blood gas analysis?",
+  "src": 2,
+  "subject": "Medicine",
+  "topic": "Endocrinology - DKA"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Alpha-1 antitrypsin deficiency",
+   "Occupational silica exposure",
+   "Childhood asthma",
+   "Tobacco smoking"
+  ],
+  "q": "Which is the most common cause of chronic obstructive pulmonary disease worldwide?",
+  "src": 3,
+  "subject": "Medicine",
+  "topic": "Respiratory - COPD"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Oral aspirin loading only",
+   "Therapeutic heparin infusion",
+   "Intravenous thrombolysis with alteplase/tenecteplase",
+   "High-dose corticosteroids"
+  ],
+  "q": "A patient with acute ischaemic stroke and no contraindication presents 2 hours after onset. Which treatment is indicated to restore cerebral blood flow?",
+  "src": 4,
+  "subject": "Medicine",
+  "topic": "Neurology - Stroke"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Prominent U waves",
+   "Prolonged QT interval",
+   "Tall peaked T waves",
+   "ST segment depression"
+  ],
+  "q": "Which ECG change is classically seen earliest in hyperkalaemia?",
+  "src": 5,
+  "subject": "Medicine",
+  "topic": "Nephrology - Hyperkalaemia"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "2 months HRZE followed by 7 months HR",
+   "6 months of streptomycin alone",
+   "2 months HRZE followed by 4 months HRE",
+   "12 months of isoniazid alone"
+  ],
+  "q": "Under India's National TB Elimination Programme, the standard regimen for drug-sensitive pulmonary TB in a new patient is best described as:",
+  "src": 6,
+  "subject": "Medicine",
+  "topic": "Infectious Disease - Tuberculosis"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Hepatic encephalopathy",
+   "Wernicke encephalopathy",
+   "Uraemic encephalopathy",
+   "Hypoglycaemic coma"
+  ],
+  "q": "A patient with cirrhosis develops confusion, asterixis and raised blood ammonia. The most likely diagnosis is:",
+  "src": 7,
+  "subject": "Medicine",
+  "topic": "Gastroenterology - Cirrhosis"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Murphy sign",
+   "Psoas sign",
+   "Obturator sign",
+   "Rovsing sign"
+  ],
+  "q": "Which sign describes pain in the right iliac fossa on palpation of the left iliac fossa in acute appendicitis?",
+  "src": 8,
+  "subject": "Surgery",
+  "topic": "General Surgery - Appendicitis"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Airway with cervical spine protection",
+   "Circulation and haemorrhage control",
+   "Disability by Glasgow Coma Scale",
+   "Exposure and environmental control"
+  ],
+  "q": "In the primary survey of a trauma patient, the first priority is to assess and secure the:",
+  "src": 9,
+  "subject": "Surgery",
+  "topic": "Trauma - ATLS"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Inguinal hernia",
+   "Obturator hernia",
+   "Femoral hernia",
+   "Spigelian hernia"
+  ],
+  "q": "A groin hernia that lies medial to the pubic tubercle is most likely a:",
+  "src": 10,
+  "subject": "Surgery",
+  "topic": "GI Surgery - Hernia"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "Plain X-ray KUB",
+   "Non-contrast CT of kidneys, ureters and bladder",
+   "Intravenous urogram",
+   "MRI pelvis"
+  ],
+  "q": "The investigation of choice for suspected ureteric calculus in an adult is:",
+  "src": 11,
+  "subject": "Surgery",
+  "topic": "Urology - Renal Colic"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Lactiferous ducts",
+   "Axillary veins",
+   "Mammary arteries",
+   "Dermal lymphatics"
+  ],
+  "q": "Peau d'orange appearance of the breast in carcinoma is due to obstruction of:",
+  "src": 12,
+  "subject": "Surgery",
+  "topic": "Breast - Carcinoma"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "CHA2DS2-VASc score",
+   "Glasgow Coma Scale",
+   "APGAR score",
+   "Wells score"
+  ],
+  "q": "Which clinical prediction score is commonly used to estimate the probability of deep vein thrombosis?",
+  "src": 13,
+  "subject": "Surgery",
+  "topic": "Vascular - DVT"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "Oral methyldopa alone",
+   "Delivery of the fetus and placenta",
+   "Bed rest until 40 weeks",
+   "Diuretic therapy"
+  ],
+  "q": "Severe preeclampsia is best treated definitively by:",
+  "src": 14,
+  "subject": "Obstetrics & Gynaecology",
+  "topic": "Obstetrics - Preeclampsia"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Genital tract trauma",
+   "Retained placental tissue",
+   "Uterine atony",
+   "Coagulopathy"
+  ],
+  "q": "The most common cause of primary postpartum haemorrhage is:",
+  "src": 15,
+  "subject": "Obstetrics & Gynaecology",
+  "topic": "Obstetrics - Postpartum Haemorrhage"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Raised LH relative to FSH",
+   "Markedly raised prolactin in all cases",
+   "Low androgens with high oestrogen",
+   "Raised TSH as the defining feature"
+  ],
+  "q": "Which hormonal pattern is most typical of polycystic ovary syndrome?",
+  "src": 16,
+  "subject": "Obstetrics & Gynaecology",
+  "topic": "Gynaecology - PCOS"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "Ovary",
+   "Ampulla of the fallopian tube",
+   "Cervix",
+   "Abdominal cavity"
+  ],
+  "q": "The most common site of ectopic pregnancy is the:",
+  "src": 17,
+  "subject": "Obstetrics & Gynaecology",
+  "topic": "Obstetrics - Ectopic Pregnancy"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Ovary",
+   "Endometrium",
+   "Vulva",
+   "Cervix"
+  ],
+  "q": "The Pap smear is primarily a screening test for cancer of the:",
+  "src": 18,
+  "subject": "Obstetrics & Gynaecology",
+  "topic": "Gynaecology - Cervical Cancer Screening"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Visible chest rise with improving heart rate",
+   "Colour of the extremities alone",
+   "Presence of meconium",
+   "Maternal pulse rate"
+  ],
+  "q": "In neonatal resuscitation, effective positive pressure ventilation is best judged by:",
+  "src": 19,
+  "subject": "Paediatrics",
+  "topic": "Neonatology - Resuscitation"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Intramuscular",
+   "Subcutaneous",
+   "Intradermal",
+   "Oral"
+  ],
+  "q": "BCG vaccine is given by which route?",
+  "src": 20,
+  "subject": "Paediatrics",
+  "topic": "Immunisation"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "A",
+   "C",
+   "D",
+   "B12"
+  ],
+  "q": "Bitot spots on the conjunctiva are a sign of deficiency of vitamin:",
+  "src": 21,
+  "subject": "Paediatrics",
+  "topic": "Nutrition - Vitamin Deficiency"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Measles",
+   "Rubella",
+   "Chickenpox",
+   "Scarlet fever"
+  ],
+  "q": "Koplik spots are characteristically seen in:",
+  "src": 22,
+  "subject": "Paediatrics",
+  "topic": "Infectious Disease - Measles"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Cohort study",
+   "Randomised controlled trial",
+   "Cross-sectional study",
+   "Case-control study"
+  ],
+  "q": "Which study design is best suited to investigate a rare disease?",
+  "src": 23,
+  "subject": "Community Medicine (PSM)",
+  "topic": "Epidemiology - Study Design"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "Normally distributed",
+   "Highly skewed",
+   "Categorical",
+   "Measured on a nominal scale"
+  ],
+  "q": "The median is preferred over the mean as a measure of central tendency when data are:",
+  "src": 24,
+  "subject": "Community Medicine (PSM)",
+  "topic": "Biostatistics"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Institutional delivery",
+   "Male sterilisation",
+   "Adolescent iron supplementation",
+   "Tuberculosis case finding"
+  ],
+  "q": "Janani Suraksha Yojana primarily aims to promote:",
+  "src": 25,
+  "subject": "Community Medicine (PSM)",
+  "topic": "National Health Programme"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "5 mg/L",
+   "0.2 mg/L",
+   "2 mg/L",
+   "10 mg/L"
+  ],
+  "q": "The residual chlorine level recommended in drinking water at the consumer end is about:",
+  "src": 26,
+  "subject": "Community Medicine (PSM)",
+  "topic": "Environment - Water"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Nicotinic receptors at the neuromuscular junction",
+   "Alpha-adrenergic receptors",
+   "Beta-adrenergic receptors",
+   "Muscarinic receptors"
+  ],
+  "q": "Atropine is used in organophosphate poisoning primarily because it blocks:",
+  "src": 27,
+  "subject": "Pharmacology",
+  "topic": "Autonomic Pharmacology"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Isoniazid",
+   "Rifampicin",
+   "Pyrazinamide",
+   "Ethambutol"
+  ],
+  "q": "Which antitubercular drug is most associated with optic neuritis?",
+  "src": 28,
+  "subject": "Pharmacology",
+  "topic": "Antimicrobials"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Heparin",
+   "Warfarin",
+   "Dabigatran",
+   "Aspirin"
+  ],
+  "q": "Which drug is a direct thrombin inhibitor?",
+  "src": 29,
+  "subject": "Pharmacology",
+  "topic": "Cardiovascular Pharmacology"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "Neutrophil",
+   "Epithelioid macrophage",
+   "Eosinophil",
+   "Plasma cell"
+  ],
+  "q": "The hallmark cell of chronic granulomatous inflammation is the:",
+  "src": 30,
+  "subject": "Pathology",
+  "topic": "General Pathology - Inflammation"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "Iron",
+   "Folate or vitamin B12",
+   "Vitamin C",
+   "Copper"
+  ],
+  "q": "Hypersegmented neutrophils on peripheral smear suggest deficiency of:",
+  "src": 31,
+  "subject": "Pathology",
+  "topic": "Haematology - Anaemia"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Blue fluorescence",
+   "Orange-red birefringence",
+   "Apple-green birefringence",
+   "Black pigment deposition"
+  ],
+  "q": "Amyloid deposits show which characteristic appearance under polarised light after Congo red staining?",
+  "src": 32,
+  "subject": "Pathology",
+  "topic": "Systemic Pathology - Amyloidosis"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Klebsiella pneumoniae",
+   "Staphylococcus aureus",
+   "Streptococcus pneumoniae",
+   "Pseudomonas aeruginosa"
+  ],
+  "q": "Which organism is the most common cause of community-acquired bacterial pneumonia in adults?",
+  "src": 33,
+  "subject": "Microbiology",
+  "topic": "Bacteriology"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Poliovirus",
+   "Herpes simplex virus",
+   "Measles virus",
+   "Rabies virus"
+  ],
+  "q": "Negri bodies are intracytoplasmic inclusions characteristically seen in infection with:",
+  "src": 34,
+  "subject": "Microbiology",
+  "topic": "Virology"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "Merozoite",
+   "Sporozoite",
+   "Gametocyte",
+   "Trophozoite"
+  ],
+  "q": "The infective stage of Plasmodium transmitted to humans by the female Anopheles mosquito is the:",
+  "src": 35,
+  "subject": "Microbiology",
+  "topic": "Parasitology"
+ },
+ {
+  "correct": 3,
+  "options": [
+   "Glossopharyngeal nerve (IX)",
+   "Vagus nerve (X)",
+   "Facial nerve (VII)",
+   "Trigeminal nerve (V)"
+  ],
+  "q": "Which cranial nerve carries taste sensation from the anterior two-thirds of the tongue?",
+  "src": 36,
+  "subject": "Anatomy",
+  "topic": "Neuroanatomy"
+ },
+ {
+  "correct": 2,
+  "options": [
+   "2.5 L/min",
+   "5 L/min",
+   "10 L/min",
+   "15 L/min"
+  ],
+  "q": "The normal resting cardiac output in an average adult is approximately:",
+  "src": 37,
+  "subject": "Physiology",
+  "topic": "Cardiovascular Physiology"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Carbon dioxide",
+   "Oxygen",
+   "Nitrogen",
+   "Bicarbonate in urine"
+  ],
+  "q": "The primary chemical stimulus for ventilation under normal conditions is the arterial level of:",
+  "src": 38,
+  "subject": "Physiology",
+  "topic": "Respiratory Physiology"
+ },
+ {
+  "correct": 1,
+  "options": [
+   "Phenylalanine hydroxylase",
+   "Tyrosinase",
+   "Homogentisate oxidase",
+   "Branched-chain alpha-keto acid dehydrogenase"
+  ],
+  "q": "Which enzyme is deficient in classic phenylketonuria?",
+  "src": 39,
+  "subject": "Biochemistry",
+  "topic": "Metabolism"
+ },
+ {
+  "correct": 4,
+  "options": [
+   "Median nerve",
+   "Ulnar nerve",
+   "Axillary nerve",
+   "Radial nerve"
+  ],
+  "q": "Wrist drop results from injury to which nerve?",
+  "src": 40,
+  "subject": "Anatomy",
+  "topic": "Upper Limb"
+ }
+]

@@ -10315,5 +10315,112 @@
   ],
   "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (Tahsil Office Kalamnuri advertisement dated 16 December 2026, clause 9.1 under the Revenue and Forest Department GR dated 17 May 2023: objective multiple-choice written examination of 100 marks on 17 January 2027, covering General Knowledge, Arithmetic and Marathi; merit on written marks out of 100, then document verification). These are <b>NOT</b> the board's actual (previous-year) questions. The Maharashtra Kotwal pattern under this GR is <b>50 questions of 2 marks each</b>; the notice itself does <b>not state the question count, exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject-wise split (20/15/15) is our <b>model division</b>. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question. The post is a temporary honorarium post, not a regular government cadre.",
   "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Tahsil Office Kalamnuri advertisement 16 December 2026, clause 9.1, Revenue and Forest Department GR 17 May 2023 ke tahat: 17 January 2027 ko 100 ank ka objective multiple-choice written exam, General Knowledge, Arithmetic aur Marathi; merit written ke 100 ankon par, phir document verification). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Is GR ke tahat Maharashtra Kotwal pattern <b>50 sawal × 2 ank</b> ka hai; notice me <b>sawal-ginati, exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. Subject-wise bantwara (20/15/15) hamara <b>model division</b> hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega. Ye asthayi honorarium post hai, regular sarkari cadre nahi."
+ },
+ {
+  "slug": "aiims-rajkot-jr-model-1",
+  "exam_slug": "aiims-rajkot-junior-resident-2026",
+  "kind": "model",
+  "title_en": "AIIMS Rajkot Junior Resident — Model Paper 1 (Sample Test)",
+  "title_hi": "AIIMS Rajkot Junior Resident — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "AIIMS Rajkot JR",
+  "paper_en": "Model paper (sample test) on the official written-test pattern · 40 MCQs · 80 marks (2 per question) · 40 minutes · −0.50 per wrong answer · Medical (MBBS) stream",
+  "paper_hi": "Official written-test pattern par bana model paper (sample test) · 40 MCQ · 80 ank (2 ank/sawal) · 40 minute · galat jawab par −0.50 · Medical (MBBS) stream",
+  "minutes": 40,
+  "neg": "0.25",
+  "data": "mock/aiims-rajkot-jr-model-1.json",
+  "sections": [
+   [
+    "Medicine",
+    7
+   ],
+   [
+    "Surgery",
+    6
+   ],
+   [
+    "Obstetrics & Gynaecology",
+    5
+   ],
+   [
+    "Paediatrics",
+    4
+   ],
+   [
+    "Community Medicine (PSM)",
+    4
+   ],
+   [
+    "Pharmacology",
+    3
+   ],
+   [
+    "Pathology",
+    3
+   ],
+   [
+    "Microbiology",
+    3
+   ],
+   [
+    "Anatomy",
+    2
+   ],
+   [
+    "Physiology",
+    2
+   ],
+   [
+    "Biochemistry",
+    1
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 40 questions were written by ConvertFiles on the <b>official written-test pattern</b> of AIIMS Rajkot Junior Resident (Advertisement No. AIIMS/Rajkot/Acad./2026/4648): 40 MCQs, 2 marks per question (80 marks), 40 minutes, <b>0.50 mark deducted</b> for each wrong answer; final merit is written test : interview = 80 : 20. In this practice test each question counts 1 mark with −0.25 — the same negative ratio. The notice does <b>not</b> publish a subject-wise syllabus or breakup, so the subject split here is our <b>model division</b>. This paper is for the <b>Medical (MBBS)</b> stream (32 of 34 posts); Dental (BDS) candidates should check their stream's notice. These are <b>NOT</b> AIIMS Rajkot's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 40 questions ConvertFiles ne AIIMS Rajkot Junior Resident (Advertisement No. AIIMS/Rajkot/Acad./2026/4648) ke <b>official written-test pattern</b> par khud banaye hain: 40 MCQ, har sawal 2 ank (kul 80 ank), 40 minute, har galat jawab par <b>0.50 ank</b> katega; final merit written test : interview = 80 : 20 hai. Is practice test me har sawal 1 ank ka hai aur −0.25 katega — wahi negative anupaat. Notice me subject-wise syllabus ya bantwara <b>nahi</b> diya gaya hai, isliye yahan ka subject bantwara hamara <b>model division</b> hai. Ye paper <b>Medical (MBBS)</b> stream ke liye hai (34 me se 32 posts); Dental (BDS) candidates apni stream ka notice dekhen. Ye AIIMS Rajkot ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "bpsc-art-culture-model-1",
+  "exam_slug": "bpsc-district-art-culture-officer-2026",
+  "kind": "model",
+  "title_en": "BPSC District Art & Culture Officer Prelims — Model Paper 1 (Sample Test)",
+  "title_hi": "BPSC District Art & Culture Officer Prelims — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "BPSC Art & Culture Officer",
+  "paper_en": "Model paper (sample test) on the official Prelims pattern · General Studies · 150 questions · 150 marks · 120 minutes · screening only",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · General Studies · 150 sawal · 150 ank · 120 minute · sirf screening",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/bpsc-art-culture-model-1.json",
+  "sections": [
+   [
+    "General Studies",
+    150
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official Preliminary pattern</b> of BPSC District Art & Culture Officer (Advertisement No. 26/2026): General Studies, 150 marks, 2 hours, at the level of the BPSC Combined Competitive Examination; the Prelims is <b>screening only</b> and its marks do not count for the Mains. The advertisement states 150 marks without separately stating the question count — this paper follows the 1-mark-per-question structure (150 questions). In the actual exam every question has <b>five options (A–E)</b>: choose E if you do not want to answer, and leaving all five blank deducts <b>1/3 mark</b>; the advertisement does not state a deduction for a wrong A–D choice, so in this practice test −1/3 on a wrong answer is only an approximation of that rule — read the admit-card instructions. The detailed syllabus is on the BPSC website, not in the advertisement, so the topic split here is our <b>model division</b> with extra weight on Bihar and art & culture. These are <b>NOT</b> BPSC's actual (previous-year) questions. The Mains (descriptive) is separate and not covered here.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 150 questions ConvertFiles ne BPSC District Art & Culture Officer (Advertisement No. 26/2026) ke <b>official Preliminary pattern</b> par khud banaye hain: General Studies, 150 ank, 2 ghante, BPSC Combined Competitive Examination ke star par; Prelims <b>sirf screening</b> hai aur iske ank Mains me nahi judte. Advertisement me 150 ank likhe hain, sawal-ginati alag se nahi di gayi — ye paper 1 ank/sawal ki sanrachna (150 sawal) par hai. Asal exam me har sawal ke <b>paanch vikalp (A–E)</b> hote hain: jawab na dena ho to E chunen, aur paanchon khaali chhodne par <b>1/3 ank</b> kat-ta hai; galat A–D chunav par katauti advertisement me nahi likhi hai, isliye is practice test me galat jawab par −1/3 usi niyam ka sirf anumaan hai — admit-card instructions zaroor padhen. Vistrit syllabus BPSC website par hai, advertisement me nahi, isliye yahan ka topic bantwara hamara <b>model division</b> hai jisme Bihar aur kala-sanskriti ko zyada weightage diya hai. Ye BPSC ke asal (previous-year) questions <b>NAHI</b> hain. Mains (descriptive) alag hai, isme shamil nahi."
+ },
+ {
+  "slug": "bpsc-exploration-model-1",
+  "exam_slug": "bpsc-exploration-excavation-officer-2026",
+  "kind": "model",
+  "title_en": "BPSC Exploration & Excavation Officer — Model Paper 1 (Sample Test)",
+  "title_hi": "BPSC Exploration & Excavation Officer — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "BPSC Exploration Officer",
+  "paper_en": "Model paper (sample test) on the official written pattern · Paper-I Ancient Indian History 45 · Paper-II Iconography/Epigraphy/Numismatics/Museology/Archaeology 45 · 90 questions · 90 marks · 120 minutes",
+  "paper_hi": "Official written pattern par bana model paper (sample test) · Paper-I Prachin Bharatiya Itihas 45 · Paper-II Murti Vigyan/Abhilekh/Sikka/Sangrahalaya/Puratatva 45 · 90 sawal · 90 ank · 120 minute",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/bpsc-exploration-model-1.json",
+  "sections": [
+   [
+    "Paper-I: Ancient Indian History (to 1206 CE)",
+    45
+   ],
+   [
+    "Paper-II: Iconography, Epigraphy, Numismatics, Museology & Archaeology",
+    45
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 90 questions were written by ConvertFiles on the <b>official written pattern</b> of BPSC Exploration & Excavation Officer (Advertisement No. 27/2026): Paper-I Ancient Indian Political & Cultural History (up to 1206 CE) 45 questions/45 marks/60 minutes and Paper-II Iconography, Epigraphy, Numismatics, Museology & Archaeology 45 questions/45 marks/60 minutes, followed by a 10-mark interview. The two papers are combined into one 120-minute practice test here. In the actual exam every question has <b>five options (A–E)</b>: choose E if you do not want to answer, and leaving all five blank deducts <b>1/3 mark</b>; the advertisement does not separately state a deduction for a wrong A–D choice, so −1/3 on a wrong answer here is only an approximation — read the admit-card instructions. Paper-II's internal topic split is our <b>model division</b>. These are <b>NOT</b> BPSC's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 90 questions ConvertFiles ne BPSC Exploration & Excavation Officer (Advertisement No. 27/2026) ke <b>official written pattern</b> par khud banaye hain: Paper-I Prachin Bharatiya Rajnaitik evam Sanskritik Itihas (1206 CE tak) 45 sawal/45 ank/60 minute aur Paper-II Murti Vigyan, Abhilekh, Sikka, Sangrahalaya evam Puratatva Vigyan 45 sawal/45 ank/60 minute, phir 10 ank ka interview. Dono papers yahan ek 120-minute practice test me jode gaye hain. Asal exam me har sawal ke <b>paanch vikalp (A–E)</b> hote hain: jawab na dena ho to E chunen, aur paanchon khaali chhodne par <b>1/3 ank</b> kat-ta hai; galat A–D chunav par katauti advertisement me alag se nahi likhi hai, isliye yahan galat jawab par −1/3 sirf anumaan hai — admit-card instructions zaroor padhen. Paper-II ke andar ka topic bantwara hamara <b>model division</b> hai. Ye BPSC ke asal (previous-year) questions <b>NAHI</b> hain."
  }
 ]

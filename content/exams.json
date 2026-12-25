@@ -97201,7 +97201,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "aiims-rajkot-jr-model-1"
  },
  {
   "slug": "nmdc-cmdc-contractual-2026",
@@ -97599,7 +97600,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "sbi-sco-rajbhasha-model-1"
  },
  {
   "slug": "cmrl-finance-accounts-2026",
@@ -98387,7 +98389,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "bpsc-art-culture-model-1"
  },
  {
   "slug": "bpsc-exploration-excavation-officer-2026",
@@ -98584,6 +98587,7 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "bpsc-exploration-model-1"
  }
 ]

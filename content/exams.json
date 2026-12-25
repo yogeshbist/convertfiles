@@ -43468,7 +43468,8 @@
   "photo_kind": "upload",
   "portal": "thdc.co.in",
   "posts": 13,
-  "slug": "thdcil-field-engineer-officer-2026"
+  "slug": "thdcil-field-engineer-officer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 01/2026",
@@ -54360,7 +54361,7 @@
     }
    ]
   },
-  "stage": null
+  "stage": "result-awaited"
  },
  {
   "slug": "upsc-cds-1-2027",
@@ -54592,7 +54593,7 @@
     }
    ]
   },
-  "stage": null
+  "stage": "result-awaited"
  },
  {
   "slug": "sbi-sco-rajbhasha-adhikari-2026",
@@ -63932,7 +63933,8 @@
     }
    ]
   },
-  "model": "rbi-grade-a-model-1"
+  "model": "rbi-grade-a-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "up-police-sub-inspector-2026",
@@ -75289,7 +75291,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ramgarh-civil-court-peon-sweeper-2026",
@@ -86881,7 +86884,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "raichur-university-guest-lecturer-2026",

@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Ohm's Law",
+  "q": "In an ITI practical, a wireman connects a small DC test lamp circuit in which 18 V is applied across a 6 Ω heating coil. Neglecting lead resistance, what current will the series ammeter show?",
+  "options": [
+   "3 A",
+   "0.33 A",
+   "12 A",
+   "108 A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Voltage Divider",
+  "q": "A 60 V DC supply feeds a 10 Ω resistor and a 20 Ω resistor joined in series for a control-circuit test. What voltage appears across the 20 Ω resistor?",
+  "options": [
+   "40 V",
+   "20 V",
+   "30 V",
+   "60 V"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 3,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Parallel Circuit",
+  "q": "Two indicating lamps of 4 Ω and 6 Ω hot resistance are connected in parallel across a 12 V battery in a training panel. What total current does the battery supply?",
+  "options": [
+   "1 A",
+   "2.4 A",
+   "5 A",
+   "10 A"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 4,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Electric Power",
+  "q": "A soldering-iron element of 8 Ω carries a steady current of 2.5 A during a repair job. How much heat power is developed in the element?",
+  "options": [
+   "20 W",
+   "31.25 W",
+   "125 W",
+   "50 W"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Electrical Energy",
+  "q": "A 750 W water pump at a farmhouse runs for 3 hours every day for 20 days in a month. How many units (kWh) does it consume in that period?",
+  "options": [
+   "22.5 units",
+   "4.5 units",
+   "90 units",
+   "45 units"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Energy Cost",
+  "q": "A 2.5 kW air-conditioner runs for 6 hours on a hot afternoon, and the tariff charged is ₹6.5 per unit. What is the cost of the energy used in those 6 hours?",
+  "options": [
+   "₹39",
+   "₹97.50",
+   "₹65",
+   "₹15"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Resistivity",
+  "q": "A lineman estimates the resistance of a 50 m copper service wire of 1.5 sq mm cross-section, taking the resistivity of copper as 1.7 × 10⁻⁸ Ω·m. What resistance should he expect, approximately?",
+  "options": [
+   "0.085 Ω",
+   "5.7 Ω",
+   "0.57 Ω",
+   "0.17 Ω"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Temperature Effect",
+  "q": "During a load test, a copper motor winding that measured a certain resistance when cold is measured again immediately after running hot for an hour. What change is expected in its resistance?",
+  "options": [
+   "It decreases",
+   "It becomes zero",
+   "It increases",
+   "It stays exactly the same"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Kirchhoff's Current Law",
+  "q": "At a junction box, currents of 7 A and 3 A enter through two branches while 4 A leaves through a third branch. How much current must leave through the fourth branch to satisfy Kirchhoff's current law?",
+  "options": [
+   "14 A",
+   "2 A",
+   "10 A",
+   "6 A"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 10,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Capacitance",
+  "q": "A 200 µF capacitor in a motor-starting unit is charged to 50 V. How much charge is stored on its plates?",
+  "options": [
+   "0.004 coulomb",
+   "4 coulomb",
+   "0.01 coulomb",
+   "0.25 coulomb"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Capacitors in Series",
+  "q": "A technician joins a 6 µF capacitor and a 3 µF capacitor in series to get a smaller value for a test circuit. What is the combined capacitance?",
+  "options": [
+   "2 µF",
+   "9 µF",
+   "4.5 µF",
+   "18 µF"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 12,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Inductance",
+  "q": "An inductor of 0.4 H in a DC control circuit carries 5 A just before the switch is opened. How much energy is stored in its magnetic field?",
+  "options": [
+   "1 joule",
+   "2.5 joules",
+   "5 joules",
+   "10 joules"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 13,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Inductive Reactance",
+  "q": "A choke coil of inductance 80 mH, with negligible resistance, is connected to a 50 Hz supply. What is its inductive reactance, approximately?",
+  "options": [
+   "2.513 Ω",
+   "251.3 Ω",
+   "25.13 Ω",
+   "0.4 Ω"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Capacitive Reactance",
+  "q": "A 50 µF capacitor used for power-factor correction is connected across a 50 Hz supply. What is its capacitive reactance, approximately?",
+  "options": [
+   "6.366 Ω",
+   "31.83 Ω",
+   "63.66 Ω",
+   "127.3 Ω"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 15,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Impedance",
+  "q": "A series circuit for a workshop demonstration has 30 Ω resistance and 40 Ω inductive reactance. What is the total impedance of the circuit?",
+  "options": [
+   "70 Ω",
+   "10 Ω",
+   "1200 Ω",
+   "50 Ω"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Power Factor",
+  "q": "In the same demonstration circuit, the resistance is 30 Ω and the impedance is 50 Ω, with the current lagging the voltage. What is the power factor?",
+  "options": [
+   "0.8 lagging",
+   "0.6 lagging",
+   "1.67 lagging",
+   "0.6 leading"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "AC Frequency",
+  "q": "On an oscilloscope, one complete cycle of a test waveform is measured to take 25 milliseconds. What is the frequency of this waveform?",
+  "options": [
+   "25 Hz",
+   "50 Hz",
+   "400 Hz",
+   "40 Hz"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "RMS Value",
+  "q": "A small inverter produces a sinusoidal output whose peak voltage is measured as 170 V on a peak-reading meter. What is the approximate RMS value of this output?",
+  "options": [
+   "85 V",
+   "240.4 V",
+   "108 V",
+   "120.2 V"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 19,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Three-Phase Power",
+  "q": "A balanced three-phase motor load on a 415 V line supply draws 20 A line current at a power factor of 0.85. Approximately how much power does it consume?",
+  "options": [
+   "12.22 kW",
+   "7.06 kW",
+   "14.38 kW",
+   "4.07 kW"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Star Connection",
+  "q": "A star-connected load is supplied from a 415 V three-phase line. What voltage appears across each phase winding of the load, approximately?",
+  "options": [
+   "415 V",
+   "239.6 V",
+   "718.8 V",
+   "207.5 V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Delta Connection",
+  "q": "In a delta-connected motor, the line current measured with a clamp meter is 34.64 A. What is the current in each phase winding, approximately?",
+  "options": [
+   "34.64 A",
+   "20 A",
+   "60 A",
+   "11.55 A"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Transformer Turns Ratio",
+  "q": "A distribution transformer steps down from 11,000 V to 415 V. What is its approximate voltage (turns) ratio, primary to secondary?",
+  "options": [
+   "1 : 26.5",
+   "11 : 1",
+   "26.5 : 1",
+   "415 : 1"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Transformer Rating",
+  "q": "A 50 kVA three-phase transformer supplies a 415 V LT bus. Approximately what full-load line current can it deliver on the LT side?",
+  "options": [
+   "120.5 A",
+   "69.6 A",
+   "40.2 A",
+   "208.7 A"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Transformer Efficiency",
+  "q": "During a load test, a transformer delivers 9.5 kW to the load while its total losses at that load are 0.5 kW. What is its efficiency at this load?",
+  "options": [
+   "90%",
+   "95%",
+   "105%",
+   "47.5%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Motor Slip",
+  "q": "An 8-pole induction motor on 50 Hz has a synchronous speed of 750 rpm and its rotor is measured running at 720 rpm under load. What is the percentage slip?",
+  "options": [
+   "4%",
+   "0.4%",
+   "30%",
+   "96%"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Rotor Frequency",
+  "q": "An induction motor running with 4% slip is supplied at 50 Hz. What is the frequency of the EMF induced in its rotor?",
+  "options": [
+   "50 Hz",
+   "2 Hz",
+   "48 Hz",
+   "12.5 Hz"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Horse Power",
+  "q": "A tubewell motor nameplate is marked 10 HP. Taking 1 HP as 746 W, how much mechanical power does this rating represent?",
+  "options": [
+   "1000 W",
+   "746 W",
+   "10,000 W",
+   "7460 W"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Battery Capacity",
+  "q": "A fully charged 100 Ah battery supplies a steady 5 A load to emergency lights. For roughly how many hours can it supply this load, ideally?",
+  "options": [
+   "20 hours",
+   "5 hours",
+   "500 hours",
+   "0.05 hour"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 29,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Batteries in Series",
+  "q": "A UPS battery bank is made by joining eight 12 V batteries in series. What is the total voltage of the bank?",
+  "options": [
+   "12 V",
+   "96 V",
+   "20 V",
+   "1.5 V"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Batteries in Parallel",
+  "q": "Two identical 12 V, 60 Ah batteries are connected in parallel (+ to +, − to −) for a solar lighting system. What is the combined capacity at 12 V?",
+  "options": [
+   "60 Ah",
+   "30 Ah",
+   "120 Ah",
+   "24 V, 60 Ah"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 31,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Lead-Acid Battery",
+  "q": "A substation technician checks a vented lead-acid cell with a hydrometer and wants to confirm it is fully charged. About what specific gravity of the electrolyte indicates full charge?",
+  "options": [
+   "1.28",
+   "1.00",
+   "0.85",
+   "2.10"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Earthing",
+  "q": "At a small substation, two separate earth electrodes are provided and bonded to the equipment frames instead of relying on a single earth pit. What is the main reason for this double earthing?",
+  "options": [
+   "To increase the supply voltage",
+   "Safety if one earth connection fails or its resistance rises",
+   "To reduce the load current",
+   "To avoid using a neutral wire"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "RCCB Selection",
+  "q": "For a warehouse distribution board, the engineer wants earth-leakage protection mainly against fire risk from leakage currents rather than direct personal shock protection. Which RCCB sensitivity is commonly chosen for this purpose?",
+  "options": [
+   "300 mA",
+   "30 mA",
+   "3 mA",
+   "30 A"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "MCB Type",
+  "q": "A motor with high starting inrush keeps nuisance-tripping a Type-B MCB, so the electrician replaces it with a type that tolerates higher inrush currents. Which MCB type is normally preferred for motor circuits?",
+  "options": [
+   "Type B only",
+   "Type C (or D for very high inrush)",
+   "Type A",
+   "No MCB can be used for motors"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Voltage Drop",
+  "q": "A long service cable feeding a house has a total loop resistance of 0.8 Ω and carries a load current of 10 A. How much voltage is dropped in the cable?",
+  "options": [
+   "0.08 V",
+   "12.5 V",
+   "8 V",
+   "80 V"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Conductor Resistance",
+  "q": "A wire is replaced by another wire of the same material that is twice as long and has half the cross-sectional area. How does its resistance change?",
+  "options": [
+   "It becomes four times",
+   "It becomes double",
+   "It becomes half",
+   "It remains the same"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 37,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Insulation Testing",
+  "q": "Before energising a newly wired 230 V house installation, the wireman tests insulation resistance with a megger. Which test voltage is normally used for such a low-voltage installation?",
+  "options": [
+   "12 V DC",
+   "5000 V AC",
+   "500 V DC",
+   "230 V AC mains directly"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 38,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Polarity Test",
+  "q": "During inspection of a house wiring, the tester checks that every single-pole switch is connected in a particular conductor so that the lamp holder is dead when switched off. In which conductor must the switch be placed?",
+  "options": [
+   "Phase (live) conductor",
+   "Neutral conductor",
+   "Earth conductor",
+   "Any conductor, it does not matter"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Phase Sequence",
+  "q": "A three-phase pump motor is found rotating in the wrong direction after maintenance. What is the correct way to reverse its direction?",
+  "options": [
+   "Interchange all three phases in rotation",
+   "Reverse the earth and neutral",
+   "Reduce the supply voltage",
+   "Interchange any two of the three supply phases"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Motor Starter",
+  "q": "In a DOL starter panel, the overload relay is set by the electrician before commissioning a motor. To what value should its setting normally correspond?",
+  "options": [
+   "Twice the fuse rating",
+   "The motor's full-load current",
+   "The starting current of the motor",
+   "The cable's short-circuit current"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 41,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Star-Delta Starter",
+  "q": "A motor designed to run in delta on 415 V is started in star through a star-delta starter. What voltage does each winding receive during starting, approximately?",
+  "options": [
+   "415 V",
+   "718.8 V",
+   "110 V",
+   "239.6 V"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Rotor Resistance Starter",
+  "q": "A crane hoist needs high starting torque with controlled starting current, so a slip-ring induction motor with external rotor resistance is chosen. Adding rotor resistance at starting mainly achieves what?",
+  "options": [
+   "Higher starting torque with lower starting current",
+   "Lower torque and higher current",
+   "Higher running speed above synchronous speed",
+   "Elimination of the need for a stator supply"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "DC Motor Speed Control",
+  "q": "The speed of a DC shunt motor driving a lathe has to be raised above its rated speed. The operator adjusts the field rheostat to weaken the field. What happens to the motor speed?",
+  "options": [
+   "It decreases",
+   "It becomes zero",
+   "It increases",
+   "It reverses direction"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "DC Series Motor",
+  "q": "A DC series motor is used in a traction application because, before magnetic saturation, its torque rises very sharply with armature current. This is because torque is proportional to what?",
+  "options": [
+   "Speed only",
+   "Supply frequency",
+   "Armature resistance",
+   "Flux × armature current, and flux itself rises with current"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "DC Generator",
+  "q": "A DC generator running at constant field excitation is driven at double its earlier speed by its prime mover. What happens to the generated EMF, approximately?",
+  "options": [
+   "It halves",
+   "It roughly doubles",
+   "It becomes zero",
+   "It remains exactly the same"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Brushes",
+  "q": "The brushes of a DC machine that ride on the commutator are made of carbon rather than solid copper mainly because carbon offers what advantage?",
+  "options": [
+   "Self-lubrication and less sparking/wear of the commutator",
+   "Higher electrical conductivity than copper",
+   "Magnetic properties",
+   "It never needs replacement"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 47,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Alternator Excitation",
+  "q": "In a large alternator at a power station, the rotating field winding must be supplied with a particular kind of current to create the main magnetic flux. Which supply is used for excitation?",
+  "options": [
+   "Three-phase AC",
+   "Single-phase AC at 50 Hz",
+   "Direct current (DC)",
+   "No supply is needed"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Synchronous Motor Starting",
+  "q": "A synchronous motor is not self-starting, so many designs include a damper (squirrel-cage) winding in the pole faces. What is this winding used for?",
+  "options": [
+   "Starting the motor as an induction motor up to near synchronous speed",
+   "Generating DC for the field",
+   "Cooling the rotor",
+   "Reducing the supply voltage"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 49,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Induction Motor at Standstill",
+  "q": "At the instant an induction motor is switched on, the rotor is stationary while the stator field rotates at synchronous speed. What is the slip at this instant?",
+  "options": [
+   "0",
+   "0.04",
+   "Infinite",
+   "1 (100%)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Single-Phase Motor",
+  "q": "In a capacitor-start single-phase motor driving a compressor, a centrifugal switch operates as the motor approaches about 75% of full speed. What does this switch do?",
+  "options": [
+   "Connects the earth wire",
+   "Disconnects the starting winding (and starting capacitor)",
+   "Reverses the motor",
+   "Short-circuits the supply"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Shaded-Pole Motor",
+  "q": "A small table fan / exhaust fan of very low power uses a simple motor with a copper shading ring on part of each pole and no capacitor or centrifugal switch. Which motor is this?",
+  "options": [
+   "Universal motor",
+   "Synchronous motor",
+   "DC series motor",
+   "Shaded-pole motor"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 52,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "LED Lighting",
+  "q": "An LED street-light fitting is supplied through an electronic driver instead of being connected directly to 230 V AC. What does the driver mainly provide to the LED module?",
+  "options": [
+   "High-voltage AC",
+   "50 Hz alternating current to the LEDs",
+   "Mechanical cooling only",
+   "Regulated constant current"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Luminous Flux",
+  "q": "A bulb packet is printed with a value in lumens, such as 1200 lm. What quantity does the lumen measure?",
+  "options": [
+   "Total luminous flux (light output) of the lamp",
+   "Electrical power consumed",
+   "Voltage rating",
+   "Colour temperature"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Illumination",
+  "q": "A classroom of 15 sq m floor area receives a total of 3000 lumens uniformly from its fittings. What is the average illumination on the floor?",
+  "options": [
+   "45,000 lux",
+   "20 lux",
+   "200 lux",
+   "0.005 lux"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Stroboscopic Effect",
+  "q": "In a machine shop with fluorescent lighting, a rotating shaft sometimes appears stationary or moving slowly, creating a safety hazard. This phenomenon is known as what?",
+  "options": [
+   "Skin effect",
+   "Corona effect",
+   "Ferranti effect",
+   "Stroboscopic effect"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 56,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Conduit Wiring",
+  "q": "While bending a PVC conduit for a surface wiring run, the wireman avoids sharp bends and uses proper bends/elbows. What is the main reason for avoiding sharp bends?",
+  "options": [
+   "Sharp bends increase the voltage",
+   "Sharp bends attract lightning",
+   "Wires cannot be pulled through easily and insulation may be damaged",
+   "Conduit colour fades at sharp bends"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Loop-in Wiring",
+  "q": "In the loop-in system of house wiring, the phase wire is looped from one ceiling rose / switch point to the next. What is a chief advantage of this system?",
+  "options": [
+   "It needs no switches",
+   "Fewer joints, and each point can be controlled independently",
+   "It works without a neutral",
+   "It doubles the supply voltage"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 58,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Ring Main",
+  "q": "In a ring main (ring circuit) used for socket outlets, the cable starts at the distribution board, loops through the sockets, and returns to the same board. What benefit does this give?",
+  "options": [
+   "It eliminates the need for earthing",
+   "Load current is shared by two paths, reducing voltage drop and allowing a smaller cable",
+   "It converts AC to DC",
+   "Sockets work even during a total power failure"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Distribution Board",
+  "q": "A three-phase distribution board feeding single-phase lighting circuits in a building is marked 'TPN'. What does TPN stand for?",
+  "options": [
+   "Two Phase Neutral",
+   "Total Power Network",
+   "Three Pin Neutral",
+   "Triple Pole and Neutral"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 60,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Disc Insulators",
+  "q": "On a high-voltage transmission line, the conductor is suspended from a string of several disc insulators instead of a single pin insulator. Why is a string used?",
+  "options": [
+   "Each disc withstands only a limited voltage, so discs are added in series for higher voltages",
+   "To make the line look decorative",
+   "To increase the conductor's current capacity",
+   "To reduce the height of the tower"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 61,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "ACSR Conductor",
+  "q": "An ACSR conductor on an 11 kV line has aluminium strands around a steel core. What is the main role of the steel core?",
+  "options": [
+   "To carry most of the current",
+   "To act as insulation",
+   "To provide tensile (mechanical) strength",
+   "To prevent corona completely"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Stay Wire",
+  "q": "A stay (guy) wire supporting a pole is fitted with a stay insulator a few metres above the ground. What is its purpose?",
+  "options": [
+   "To increase the pole height",
+   "To carry the neutral current",
+   "To prevent the lower part of the stay becoming live if the upper part touches a live conductor",
+   "To anchor the pole without a stay rod"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 63,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Anti-Climbing Device",
+  "q": "Barbed wire is wound around an HT pole at a certain height above the ground in a village area. What is this arrangement meant to do?",
+  "options": [
+   "Support the conductor",
+   "Act as an earth electrode",
+   "Prevent unauthorised persons from climbing the pole",
+   "Reduce line sag"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Drop-Out Fuse",
+  "q": "On an 11 kV line, the transformer is protected by a fuse unit whose carrier falls down and hangs open after the fuse blows. What is this device called?",
+  "options": [
+   "Horn-gap switch only",
+   "Lightning arrester",
+   "Drop-out (expulsion) fuse",
+   "Buchholz relay"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Cable Jointing",
+  "q": "While jointing two aluminium cables, the wireman uses a ferrule and a crimping tool instead of simply twisting the strands together. Why is crimping preferred?",
+  "options": [
+   "It increases the cable's insulation",
+   "It gives a firm, low-resistance joint that does not loosen or overheat",
+   "Twisting is illegal for copper only",
+   "Crimping changes AC to DC"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 66,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Tools",
+  "q": "A wireman has to cut a length of GI conduit pipe and also cut a slot in a screw head during installation work. Which tool is used for cutting the conduit pipe?",
+  "options": [
+   "Combination pliers",
+   "Wire stripper",
+   "Crimping tool",
+   "Hacksaw"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Safety - Gloves",
+  "q": "Before working on an LT panel, a lineman puts on rubber insulating gloves of the correct voltage class and checks them for punctures. What is the main purpose of these gloves?",
+  "options": [
+   "To insulate the hands against electric shock",
+   "To keep the hands warm",
+   "To improve grip on oily tools only",
+   "To protect against cuts from sharp edges only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 68,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Fire Extinguisher",
+  "q": "An electrical fire breaks out in a distribution board and the supply cannot be switched off immediately. Which type of extinguisher is suitable for use on live electrical equipment?",
+  "options": [
+   "CO₂ or dry-powder extinguisher",
+   "Water extinguisher",
+   "Foam extinguisher",
+   "Wet sand mixed with water"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 69,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "First Aid",
+  "q": "A worker who received a shock has been separated from the supply and is found unconscious but breathing. After calling for medical help, what should the rescuer do while waiting?",
+  "options": [
+   "Keep the airway clear, place him in the recovery position and monitor breathing",
+   "Give him water to drink immediately",
+   "Bury him in earth to remove current",
+   "Slap him repeatedly to wake him"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "Trade (Wireman / Electrician, ITI level)",
+  "topic": "Cable Insulation",
+  "q": "XLPE insulated cables are preferred over PVC cables for higher load currents in many installations. What property of XLPE allows this?",
+  "options": [
+   "XLPE is a conductor",
+   "XLPE needs no earthing",
+   "XLPE cables are always cheaper",
+   "Higher permissible operating temperature (about 90°C vs 70°C for PVC)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 71,
+  "subject": "Punjabi Grammar",
+  "topic": "ਸਰਵਨਾਂਮ",
+  "q": "ਵਾਕ ‘ਉਹ ਹਰ ਰੋਜ਼ ਸਕੂਲ ਜਾਂਦਾ ਹੈ।’ ਵਿੱਚ ‘ਉਹ’ ਸ਼ਬਦ ਕਿਹੜਾ ਵਿਆਕਰਨਿਕ ਰੂਪ ਹੈ?",
+  "options": [
+   "ਨਾਂਵ",
+   "ਸਰਵਨਾਂਮ",
+   "ਵਿਸ਼ੇਸ਼ਣ",
+   "ਕਿਰਿਆ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 72,
+  "subject": "Punjabi Grammar",
+  "topic": "ਕਿਰਿਆ",
+  "q": "ਵਾਕ ‘ਬੱਚੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੇ ਹਨ।’ ਵਿੱਚ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?",
+  "options": [
+   "ਬੱਚੇ",
+   "ਮੈਦਾਨ",
+   "ਖੇਡ ਰਹੇ ਹਨ",
+   "ਵਿੱਚ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "Punjabi Grammar",
+  "topic": "ਵਿਸ਼ੇਸ਼ਣ",
+  "q": "ਵਾਕ ‘ਬਾਗ ਵਿੱਚ ਲਾਲ ਗੁਲਾਬ ਖਿੜਿਆ ਹੈ।’ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?",
+  "options": [
+   "ਲਾਲ",
+   "ਬਾਗ",
+   "ਗੁਲਾਬ",
+   "ਖਿੜਿਆ"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Punjabi Grammar",
+  "topic": "ਸਮਾਨਾਰਥੀ ਸ਼ਬਦ",
+  "q": "‘ਅੱਗ’ ਦਾ ਸਮਾਨਾਰਥੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?",
+  "options": [
+   "ਅਗਨੀ",
+   "ਪਾਣੀ",
+   "ਹਵਾ",
+   "ਮਿੱਟੀ"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "Punjabi Grammar",
+  "topic": "ਵਿਰੋਧੀ ਸ਼ਬਦ",
+  "q": "‘ਅੰਦਰ’ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ਕੀ ਹੈ?",
+  "options": [
+   "ਉੱਪਰ",
+   "ਨੇੜੇ",
+   "ਬਾਹਰ",
+   "ਪਿੱਛੇ"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "Punjabi Grammar",
+  "topic": "ਮੁਹਾਵਰਾ",
+  "q": "‘ਹੱਥ ਪੈਰ ਮਾਰਨਾ’ ਮੁਹਾਵਰੇ ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+  "options": [
+   "ਲੜਾਈ ਕਰਨਾ",
+   "ਦੌੜ ਲਗਾਉਣਾ",
+   "ਨਾਚ ਕਰਨਾ",
+   "ਕੋਸ਼ਿਸ਼ ਕਰਨਾ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "Punjabi Grammar",
+  "topic": "ਲਿੰਗ",
+  "q": "‘ਭਰਾ’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ਕੀ ਹੈ?",
+  "options": [
+   "ਭਰਜਾਈ",
+   "ਮਾਂ",
+   "ਧੀ",
+   "ਭੈਣ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "Punjabi Grammar",
+  "topic": "ਵਚਨ",
+  "q": "‘ਅੱਖ’ ਦਾ ਬਹੁਵਚਨ ਕੀ ਹੈ?",
+  "options": [
+   "ਅੱਖੀ",
+   "ਅੱਖੋ",
+   "ਅੱਖੂ",
+   "ਅੱਖਾਂ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "Punjabi Grammar",
+  "topic": "ਸਮਾਸ",
+  "q": "‘ਚੌਰਾਹਾ’ (ਚਾਰ ਰਾਹਾਂ ਦਾ ਸੰਗਮ) ਵਿੱਚ ਕਿਹੜਾ ਸਮਾਸ ਹੈ?",
+  "options": [
+   "ਦਵੰਦ ਸਮਾਸ",
+   "ਦਵਿਗੁ ਸਮਾਸ",
+   "ਤਤਪੁਰਸ਼ ਸਮਾਸ",
+   "ਬਹੁਬ੍ਰੀਹੀ ਸਮਾਸ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "Punjabi Grammar",
+  "topic": "ਸੰਧੀ",
+  "q": "‘ਪਰਮ + ਆਤਮਾ’ ਦਾ ਸੰਧੀ-ਰੂਪ ਕੀ ਹੈ?",
+  "options": [
+   "ਪਰਮਤਮਾ",
+   "ਪਰਮਾਤਮਾ",
+   "ਪਰਾਮਤਮਾ",
+   "ਪਰਮੇਤਮਾ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "General Knowledge",
+  "topic": "Punjab - Districts",
+  "q": "How many districts does the state of Punjab have at present?",
+  "options": [
+   "20",
+   "22",
+   "31",
+   "23"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 82,
+  "subject": "General Knowledge",
+  "topic": "Punjab - Assembly",
+  "q": "How many elected seats are there in the Punjab Legislative Assembly (Vidhan Sabha)?",
+  "options": [
+   "90",
+   "140",
+   "60",
+   "117"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "General Knowledge",
+  "topic": "Punjab - Rajya Sabha",
+  "q": "How many Rajya Sabha seats are allotted to Punjab?",
+  "options": [
+   "5",
+   "7",
+   "10",
+   "13"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 84,
+  "subject": "General Knowledge",
+  "topic": "Sikh History",
+  "q": "The town of Anandpur Sahib in Punjab was founded by which Sikh Guru?",
+  "options": [
+   "Guru Tegh Bahadur",
+   "Guru Nanak Dev",
+   "Guru Gobind Singh",
+   "Guru Arjan Dev"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "General Knowledge",
+  "topic": "Freedom Struggle",
+  "q": "The Jallianwala Bagh massacre at Amritsar, a turning point in India's freedom struggle, took place on which date?",
+  "options": [
+   "15 August 1947",
+   "13 April 1919",
+   "26 January 1950",
+   "10 May 1857"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 86,
+  "subject": "General Knowledge",
+  "topic": "Punjab - Dams",
+  "q": "The Ranjit Sagar Dam (Thein Dam) in Punjab is built on which river?",
+  "options": [
+   "Sutlej",
+   "Ravi",
+   "Beas",
+   "Chenab"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "General Knowledge",
+  "topic": "Punjab - Education",
+  "q": "Punjab Agricultural University, a leading agricultural university of India, is located in which city?",
+  "options": [
+   "Ludhiana",
+   "Patiala",
+   "Amritsar",
+   "Bathinda"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "General Knowledge",
+  "topic": "Punjab - Border",
+  "q": "The Attari–Wagah border ceremony between India and Pakistan is held near which Punjab city?",
+  "options": [
+   "Amritsar",
+   "Ferozepur",
+   "Pathankot",
+   "Gurdaspur"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "General Knowledge",
+  "topic": "Punjab - First CM",
+  "q": "Who was the first Chief Minister of (East) Punjab after India's independence in 1947?",
+  "options": [
+   "Gopi Chand Bhargava",
+   "Partap Singh Kairon",
+   "Lachhman Singh Gill",
+   "Parkash Singh Badal"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "General Knowledge",
+  "topic": "India - Constitution",
+  "q": "The Constitution of India came into force, making India a republic, on which date?",
+  "options": [
+   "15 August 1947",
+   "26 November 1949",
+   "26 January 1950",
+   "2 October 1950"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Number Series",
+  "q": "In a lineman's practice test, the series 3, 7, 13, 21, 31, ? continues with which number?",
+  "options": [
+   "43",
+   "41",
+   "45",
+   "39"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Odd One Out",
+  "q": "In a maths class, the teacher writes four numbers on the board — 8, 27, 64 and 100 — and says three of them are perfect cubes. Which number is not a perfect cube?",
+  "options": [
+   "8",
+   "27",
+   "100",
+   "64"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Coding",
+  "q": "In a code, each letter is replaced by the letter opposite to it in the alphabet (A↔Z, B↔Y, C↔X, and so on). How is CAT written in this code?",
+  "options": [
+   "DBU",
+   "XZG",
+   "ZGX",
+   "XGT"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 94,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Simple Interest",
+  "q": "A lineman deposits ₹15,000 from his savings in a cooperative society scheme that pays simple interest at 5% per annum. If he leaves the money untouched for 4 years, how much interest will he earn?",
+  "options": [
+   "₹750",
+   "₹3,750",
+   "₹3,000",
+   "₹18,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 95,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Average",
+  "q": "Five meter readings are 18, 26, 34, 42 and 50 units. What is their average?",
+  "options": [
+   "30",
+   "32",
+   "36",
+   "34"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 96,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Direction Sense",
+  "q": "From her home in a Punjab village, Simran first cycles 5 km towards the East to reach the main road, then turns left and cycles another 5 km towards the North to her school. In which direction is the school from her home?",
+  "options": [
+   "South-East",
+   "North-East",
+   "North-West",
+   "East"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Ratio",
+  "q": "₹1,600 is divided between two brothers in the ratio 3 : 5. How much does the brother with the smaller share receive?",
+  "options": [
+   "₹1,000",
+   "₹600",
+   "₹480",
+   "₹800"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 98,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Blood Relation",
+  "q": "Harpreet says, pointing to a woman, 'She is the wife of my father's only son.' How is the woman related to Harpreet (assuming Harpreet is male and has no brother)?",
+  "options": [
+   "Mother",
+   "Sister",
+   "Daughter",
+   "Wife"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 99,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Time and Distance",
+  "q": "A bus travels 180 km at a steady speed of 45 km/h. How long does the journey take?",
+  "options": [
+   "3 hours",
+   "5 hours",
+   "2.5 hours",
+   "4 hours"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 100,
+  "subject": "Reasoning & Arithmetic",
+  "topic": "Percentage",
+  "q": "The price of a ceiling fan rises from ₹500 to ₹560. What is the percentage increase in price?",
+  "options": [
+   "10%",
+   "60%",
+   "12%",
+   "11.1%"
+  ],
+  "correct": 3
+ }
+]

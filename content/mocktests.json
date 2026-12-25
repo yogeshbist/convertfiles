@@ -10191,5 +10191,129 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (LSSSSB Advertisement No. LSSSSB/2026/02 dated 23 December 2026, para 11: Paper-I (Common) is a tablet-based, English-medium objective test of <b>100 questions, 100 marks, 90 minutes</b>, with <b>0.25 mark deducted</b> for each wrong answer; General Intelligence & Reasoning, General Awareness, Quantitative Aptitude and English Language & Comprehension carry 25 marks each). These are <b>NOT</b> the Board's actual (previous-year) questions. Paper-I is common to all post codes; there is also a <b>Paper-II (Subject Knowledge)</b> of 100 questions / 100 marks / 90 minutes, subject-specific to your post code, which is <b>not</b> part of this practice paper. Questions are set at 10+2 level.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (LSSSSB Advertisement No. LSSSSB/2026/02, 23 December 2026, para 11: Paper-I (Common) tablet-based, English-medium objective test hai — <b>100 sawal, 100 ank, 90 minute</b>, har galat jawab par <b>0.25 ank</b> katega; General Intelligence & Reasoning, General Awareness, Quantitative Aptitude aur English Language & Comprehension ke 25-25 ank hain). Ye Board ke asal (previous-year) questions <b>NAHI</b> hain. Paper-I saare post codes ke liye common hai; iske alawa <b>Paper-II (Subject Knowledge)</b> bhi hota hai — 100 sawal / 100 ank / 90 minute, aapke post code ke subject par — jo is practice paper me <b>shamil nahi</b> hai. Sawal 10+2 star ke hain."
+ },
+ {
+  "slug": "pspcl-lineman-model-3",
+  "exam_slug": "pspcl-lineman-apprentice-2026",
+  "kind": "model",
+  "title_en": "PSPCL Lineman Apprentice — Model Paper 3 (Sample Test)",
+  "title_hi": "PSPCL लाइनमैन अप्रेंटिस — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "PSPCL Lineman Apprentice",
+  "paper_en": "Model paper 3 (sample test) on the official pattern · Trade (Wireman/Electrician) 70 · Punjabi Grammar 10 · General Knowledge 10 · Reasoning & Arithmetic 10 · 100 questions · 120 minutes · no negative marking",
+  "paper_hi": "Official pattern par bana model paper 3 (sample test) · Trade (Wireman/Electrician) 70 · Punjabi Grammar 10 · General Knowledge 10 · Reasoning & Arithmetic 10 · 100 सवाल · 120 मिनट · कोई negative marking नहीं",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/pspcl-lineman-model-3.json",
+  "sections": [
+   [
+    "Trade (Wireman / Electrician, ITI level)",
+    70
+   ],
+   [
+    "Punjabi Grammar",
+    10
+   ],
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "Reasoning & Arithmetic",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 3 (Sample Test)</b> — all questions were written by ConvertFiles from PSPCL's <b>official pattern</b> (Notification No. 01/Apprenticelineman/2026-27 dated 30 November 2026: 100 objective questions, 1 mark each, 120 minutes — Trade (Wireman/Electrician) 70, Punjabi Grammar 10, General Knowledge 10, Reasoning & Arithmetic 10; <b>no negative marking</b>; minimum qualifying marks <b>20%</b> for all categories; normalisation across shifts; the paper is bilingual English/Punjabi except Punjabi Grammar, which is in Punjabi only). These are <b>NOT</b> the board's actual (previous-year) questions. <b>This is a 1-year apprenticeship under the Apprentices Act, 1961 — NOT a permanent job:</b> the notification states it 'does not assure and [is not] considered as any kind of Job/appointment under PSPCL/PSTCL'; stipend is ₹10,560 per month. This test is only for practice / preparation; we do not claim these questions will appear in the actual exam.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne PSPCL ke <b>official pattern</b> (Notification No. 01/Apprenticelineman/2026-27, 30 November 2026: 100 objective sawal, har sawal 1 ank, 120 minute — Trade (Wireman/Electrician) 70, Punjabi Grammar 10, General Knowledge 10, Reasoning & Arithmetic 10; <b>koi negative marking nahi</b>; minimum qualifying marks sab categories ke liye <b>20%</b>; alag shifts me normalisation; paper bilingual English/Punjabi hai, Punjabi Grammar sirf Punjabi me hoti hai) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Ye Apprentices Act, 1961 ke tehat 1 saal ki apprenticeship hai — permanent naukri NAHI:</b> notification saaf kehta hai ki ye 'does not assure and [is not] considered as any kind of Job/appointment under PSPCL/PSTCL'; stipend ₹10,560 prati mahina hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi sawal asal exam me aayenge."
+ },
+ {
+  "slug": "uksssc-uniformed-constable-model-3",
+  "exam_slug": "uksssc-uniformed-constable-2026",
+  "kind": "model",
+  "title_en": "UKSSSC Uniformed Constable — Model Paper 3 (Sample Test)",
+  "title_hi": "UKSSSC Uniformed Constable — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "UKSSSC Uniformed Constable",
+  "paper_en": "Model paper 3 (sample test) on the official written-test pattern · General Hindi 20 · General Knowledge and General Studies 40 · Uttarakhand Related Knowledge 40 · 100 questions · 100 marks · 120 minutes · −0.25",
+  "paper_hi": "Official written-test pattern par bana model paper 3 (sample test) · General Hindi 20 · General Knowledge and General Studies 40 · Uttarakhand Related Knowledge 40 · 100 सवाल · 100 अंक · 120 मिनट · −0.25",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/uksssc-uniformed-constable-model-3.json",
+  "sections": [
+   [
+    "General Hindi",
+    20
+   ],
+   [
+    "General Knowledge and General Studies",
+    40
+   ],
+   [
+    "Uttarakhand Related Knowledge",
+    40
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKSSSC Uniformed Constable (Advt No. 84/UKSSSC/2026) ke <b>official pattern</b> (General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; qualifying Gen/OBC 45%, SC/ST 35%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> ye written test Advt 84/2026 ke saare uniformed posts ke liye common pattern par bana hai; physical standards/efficiency test post-wise alag hain — unke liye MCQ paper lagu nahi. Model me General Hindi section Hindi me hai, baaki sections English me; asal paper Hindi/English dono medium me aata hai.",
+  "note_hi": "Note: Ye ek <b>Model Paper (Sample Test)</b> hai — iske saare questions ConvertFiles ne UKSSSC Uniformed Constable (Advt No. 84/UKSSSC/2026) ke <b>official pattern</b> (General Hindi 20, General Knowledge & General Studies 40, Uttarakhand Related Knowledge 40; kul 100 sawal, 100 ank, 120 minute; galat jawab par −0.25; qualifying Gen/OBC 45%, SC/ST 35%) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> ye written test Advt 84/2026 ke saare uniformed posts ke liye common pattern par bana hai; physical standards/efficiency test post-wise alag hain — unke liye MCQ paper lagu nahi. Model me General Hindi section Hindi me hai, baaki sections English me; asal paper Hindi/English dono medium me aata hai."
+ },
+ {
+  "slug": "ambajogai-kaij-kotwal-model-2",
+  "exam_slug": "ambajogai-kaij-kotwal-revenue-servant-2026",
+  "kind": "model",
+  "title_en": "Ambajogai–Kaij Kotwal (Revenue Servant) — Model Paper 2 (Sample Test)",
+  "title_hi": "अंबाजोगाई–केज कोतवाल (महसूल सेवक) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Ambajogai–Kaij Kotwal",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · Marathi 12 · Arithmetic 12 · General Knowledge & Current Affairs 14 · Beed District 12 · 50 questions · 100 marks · 60 minutes practice",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · Marathi 12 · Arithmetic 12 · General Knowledge & Current Affairs 14 · Beed District 12 · 50 सवाल · 100 अंक · 60 मिनट practice",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/ambajogai-kaij-kotwal-model-2.json",
+  "sections": [
+   [
+    "Marathi",
+    12
+   ],
+   [
+    "Arithmetic",
+    12
+   ],
+   [
+    "General Knowledge & Current Affairs",
+    14
+   ],
+   [
+    "Beed District",
+    12
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (SDO Ambajogai Advertisement No. 02/2026 dated 21 December 2026: objective written examination on 17 January 2027, 50 questions of 2 marks each = 100 marks, up to 4th-standard level, covering Marathi, General Knowledge, Arithmetic, district geography and current affairs; selection on written marks, then document verification). These are <b>NOT</b> the board's actual (previous-year) questions. The advertisement does <b>not state the exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject-wise split (12/12/14/12) is our <b>model division</b>; the notice fixes only the combined 50. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (SDO Ambajogai Advertisement No. 02/2026, 21 December 2026: 17 January 2027 ko objective written exam, 50 sawal × 2 ank = 100 ank, 4th-standard level tak, Marathi, General Knowledge, Arithmetic, jile ki geography aur current affairs; selection written marks par, phir document verification). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Advertisement me <b>exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. Subject-wise bantwara (12/12/14/12) hamara <b>model division</b> hai; notice sirf kul 50 sawal pakka karta hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega."
+ },
+ {
+  "slug": "kalamnuri-kotwal-model-2",
+  "exam_slug": "kalamnuri-kotwal-revenue-sevak-2026",
+  "kind": "model",
+  "title_en": "Kalamnuri Kotwal (Revenue Sevak) — Model Paper 2 (Sample Test)",
+  "title_hi": "कळमनुरी कोतवाल (महसूल सेवक) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Kalamnuri Kotwal",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · General Knowledge 20 · Arithmetic 15 · Marathi 15 · 50 questions · 100 marks · 60 minutes practice",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · General Knowledge 20 · Arithmetic 15 · Marathi 15 · 50 सवाल · 100 अंक · 60 मिनट practice",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/kalamnuri-kotwal-model-2.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "Arithmetic",
+    15
+   ],
+   [
+    "Marathi",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (Tahsil Office Kalamnuri advertisement dated 16 December 2026, clause 9.1 under the Revenue and Forest Department GR dated 17 May 2023: objective multiple-choice written examination of 100 marks on 17 January 2027, covering General Knowledge, Arithmetic and Marathi; merit on written marks out of 100, then document verification). These are <b>NOT</b> the board's actual (previous-year) questions. The Maharashtra Kotwal pattern under this GR is <b>50 questions of 2 marks each</b>; the notice itself does <b>not state the question count, exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject-wise split (20/15/15) is our <b>model division</b>. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question. The post is a temporary honorarium post, not a regular government cadre.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Tahsil Office Kalamnuri advertisement 16 December 2026, clause 9.1, Revenue and Forest Department GR 17 May 2023 ke tahat: 17 January 2027 ko 100 ank ka objective multiple-choice written exam, General Knowledge, Arithmetic aur Marathi; merit written ke 100 ankon par, phir document verification). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Is GR ke tahat Maharashtra Kotwal pattern <b>50 sawal × 2 ank</b> ka hai; notice me <b>sawal-ginati, exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. Subject-wise bantwara (20/15/15) hamara <b>model division</b> hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega. Ye asthayi honorarium post hai, regular sarkari cadre nahi."
  }
 ]

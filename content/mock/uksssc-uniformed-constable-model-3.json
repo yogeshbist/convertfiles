@@ -1,0 +1,1302 @@
+[
+  {
+    "src": 1,
+    "subject": "General Hindi",
+    "topic": "Sahitya",
+    "q": "विद्यालय की भक्ति-काव्य प्रदर्शनी में 'सूरसागर' के कृष्ण-लीला पदों के नीचे रचयिता का नाम लिखना था। सही नाम कौन-सा है?",
+    "options": [
+      "सूरदास",
+      "तुलसीदास",
+      "कबीरदास",
+      "रैदास"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 2,
+    "subject": "General Hindi",
+    "topic": "Paryayvachi",
+    "q": "रसोई में गैस की लौ देखकर दादी ने कहा कि अग्नि के बिना भोजन नहीं बनता। यहाँ 'अग्नि' का पर्यायवाची कौन-सा है?",
+    "options": [
+      "समीर",
+      "पावक",
+      "सलिल",
+      "अंबर"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 3,
+    "subject": "General Hindi",
+    "topic": "Vilom Shabd",
+    "q": "प्रयोगशाला में बनाए गए कृत्रिम रेशम की तुलना प्राकृतिक रेशम से की गई। 'कृत्रिम' का विलोम शब्द है —",
+    "options": [
+      "नकली",
+      "बनावटी",
+      "प्राकृतिक",
+      "यांत्रिक"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 4,
+    "subject": "General Hindi",
+    "topic": "Sandhi",
+    "q": "पाठशाला के द्वार पर लिखे 'विद्यालय' शब्द का विच्छेद 'विद्या + आलय' है। इसमें कौन-सी संधि है?",
+    "options": [
+      "गुण संधि",
+      "वृद्धि संधि",
+      "यण संधि",
+      "दीर्घ संधि"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 5,
+    "subject": "General Hindi",
+    "topic": "Samas",
+    "q": "कहानी में राजा के पुत्र को 'राजपुत्र' कहा गया, जिसका विग्रह 'राजा का पुत्र' है। इसमें कौन-सा समास है?",
+    "options": [
+      "तत्पुरुष समास",
+      "द्वंद्व समास",
+      "बहुव्रीहि समास",
+      "अव्ययीभाव समास"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 6,
+    "subject": "General Hindi",
+    "topic": "Muhavare",
+    "q": "अपने इकलौते पोते को दादी हमेशा 'आँखों का तारा' कहती थीं। इस मुहावरे का अर्थ है —",
+    "options": [
+      "आँख की बीमारी",
+      "बहुत प्रिय व्यक्ति",
+      "दूर का व्यक्ति",
+      "चमकता हुआ तारा"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 7,
+    "subject": "General Hindi",
+    "topic": "Tatsam-Tadbhav",
+    "q": "ग्वाले ने बाल्टी में ताज़ा दूध भरा। 'दूध' शब्द का तत्सम रूप कौन-सा है?",
+    "options": [
+      "दधि",
+      "दुग्धा",
+      "दुग्ध",
+      "धेनु"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 8,
+    "subject": "General Hindi",
+    "topic": "Vachya",
+    "q": "डाकघर से भेजे गए पत्र के बारे में वाक्य है — 'मोहन द्वारा पत्र लिखा गया।' यह किस वाच्य का उदाहरण है?",
+    "options": [
+      "कर्तृवाच्य",
+      "भाववाच्य",
+      "क्रिया-विशेषण वाच्य",
+      "कर्मवाच्य"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 9,
+    "subject": "General Hindi",
+    "topic": "Kaal",
+    "q": "छुट्टी के बाद अध्यापिका ने कहा — 'वह कल विद्यालय जाएगा।' इस वाक्य में कौन-सा काल है?",
+    "options": [
+      "भविष्य काल",
+      "वर्तमान काल",
+      "भूत काल",
+      "आज्ञार्थक काल"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 10,
+    "subject": "General Hindi",
+    "topic": "Shabd Shuddhi",
+    "q": "कविता-पाठ के प्रमाणपत्र पर महिला कवि के लिए सही वर्तनी छापनी थी। शुद्ध शब्द कौन-सा है?",
+    "options": [
+      "कवियित्री",
+      "कवयित्री",
+      "कवियत्री",
+      "कवयत्री"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 11,
+    "subject": "General Hindi",
+    "topic": "Vakya Shuddhi",
+    "q": "भोजन के बाद अपने अनुभव को लिखते समय कौन-सा वाक्य व्याकरण की दृष्टि से शुद्ध है?",
+    "options": [
+      "मैं खाना खाया हूँ कल।",
+      "मेरे को खाना खाया।",
+      "मैंने खाना खाया।",
+      "मैंने खाना खाई थी कल ही।"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 12,
+    "subject": "General Hindi",
+    "topic": "Ras",
+    "q": "वियोग और शोक से भरे प्रसंग को पढ़कर मन में करुण रस उत्पन्न हुआ। करुण रस का स्थायी भाव है —",
+    "options": [
+      "उत्साह",
+      "क्रोध",
+      "हास",
+      "शोक"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 13,
+    "subject": "General Hindi",
+    "topic": "Chhand",
+    "q": "हिंदी कक्षा में दोहा सुनाते समय बताया गया कि इसके विषम चरणों में 13 और सम चरणों में 11 मात्राएँ होती हैं। यह किस छंद की पहचान है?",
+    "options": [
+      "दोहा",
+      "चौपाई",
+      "सोरठा",
+      "रोला"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 14,
+    "subject": "General Hindi",
+    "topic": "Alankar",
+    "q": "पंक्ति है — 'हनुमान की पूँछ में लग न पाई आग, लंका सिगरी जल गई गए निशाचर भाग।' इसमें कौन-सा अलंकार प्रमुख है?",
+    "options": [
+      "उपमा अलंकार",
+      "अतिशयोक्ति अलंकार",
+      "यमक अलंकार",
+      "श्लेष अलंकार"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 15,
+    "subject": "General Hindi",
+    "topic": "Sarvanam",
+    "q": "मैदान में खड़े लड़के की ओर इशारा करके शिक्षक ने कहा — 'वह हमारा कप्तान है।' यहाँ 'वह' शब्द है —",
+    "options": [
+      "संज्ञा",
+      "विशेषण",
+      "सर्वनाम",
+      "क्रिया"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 16,
+    "subject": "General Hindi",
+    "topic": "Pratyay",
+    "q": "बचपन की यादों पर लिखे निबंध में 'बचपन' शब्द आया। इसमें प्रत्यय कौन-सा है?",
+    "options": [
+      "बच",
+      "चपन",
+      "अन",
+      "पन"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 17,
+    "subject": "General Hindi",
+    "topic": "Vakya Bhed",
+    "q": "परीक्षा भवन में निरीक्षक ने पूछा — 'क्या तुमने उत्तर-पुस्तिका पर अनुक्रमांक लिखा है?' यह किस प्रकार का वाक्य है?",
+    "options": [
+      "प्रश्नवाचक वाक्य",
+      "विधानवाचक वाक्य",
+      "आज्ञावाचक वाक्य",
+      "विस्मयवाचक वाक्य"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 18,
+    "subject": "General Hindi",
+    "topic": "Ling",
+    "q": "सुबह की सभा में वाक्य बोला गया — 'सूरज पूर्व दिशा से उगता है।' यहाँ 'सूरज' शब्द किस लिंग में प्रयुक्त है?",
+    "options": [
+      "स्त्रीलिंग",
+      "पुल्लिंग",
+      "उभयलिंग",
+      "नपुंसकलिंग"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 19,
+    "subject": "General Hindi",
+    "topic": "Lokukti",
+    "q": "गुप्त योजना की जानकारी अपने ही साथी ने विरोधियों को दे दी, तब बुज़ुर्ग बोले — 'घर का भेदी लंका ढाए।' इसका अर्थ है —",
+    "options": [
+      "घर की दीवार कमज़ोर होती है",
+      "लंका हमेशा घर से हारती है",
+      "अपना ही व्यक्ति रहस्य खोलकर हानि पहुँचाता है",
+      "भेदी को घर में रखना चाहिए"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 20,
+    "subject": "General Hindi",
+    "topic": "Lipi",
+    "q": "हिंदी की पुस्तक के मुखपृष्ठ पर छपे अक्षरों की लिपि पहचाननी थी। हिंदी सामान्यतः किस लिपि में लिखी जाती है?",
+    "options": [
+      "रोमन",
+      "गुरुमुखी",
+      "बांग्ला",
+      "देवनागरी"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 21,
+    "subject": "General Knowledge and General Studies",
+    "topic": "History",
+    "q": "In a museum timeline of the East India Company's expansion, the Battle of Plassey, which paved the way for British power in Bengal, is placed in which year?",
+    "options": [
+      "1757",
+      "1764",
+      "1772",
+      "1782"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 22,
+    "subject": "General Knowledge and General Studies",
+    "topic": "History",
+    "q": "During an exhibition on the freedom movement, a poster with Gandhi's call of 'Do or Die' was displayed. The Quit India Movement was launched in which year?",
+    "options": [
+      "1930",
+      "1942",
+      "1935",
+      "1946"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 23,
+    "subject": "General Knowledge and General Studies",
+    "topic": "History",
+    "q": "A Gupta-period coin gallery described the emperor praised in the Allahabad pillar inscription of Harishena. Who was that emperor?",
+    "options": [
+      "Chandragupta I",
+      "Skandagupta",
+      "Samudragupta",
+      "Kumaragupta I"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 24,
+    "subject": "General Knowledge and General Studies",
+    "topic": "History",
+    "q": "On a heritage tour of the Brihadishvara Temple, the guide said the city was the capital of the imperial Cholas. Which city was it?",
+    "options": [
+      "Madurai",
+      "Kanchipuram",
+      "Uraiyur",
+      "Thanjavur"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 25,
+    "subject": "General Knowledge and General Studies",
+    "topic": "History",
+    "q": "Students reading about the boycott slogan 'Simon Go Back' asked when the all-British Simon Commission arrived in India. It arrived in:",
+    "options": [
+      "1928",
+      "1919",
+      "1921",
+      "1932"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 26,
+    "subject": "General Knowledge and General Studies",
+    "topic": "History",
+    "q": "At Jallianwala Bagh memorial, visitors are told about the firing on an unarmed gathering during Baisakhi. In which year did it happen?",
+    "options": [
+      "1905",
+      "1919",
+      "1922",
+      "1931"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 27,
+    "subject": "General Knowledge and General Studies",
+    "topic": "History",
+    "q": "An archaeology class traced the ancient university ruins near Rajgir in Bihar, famous for scholars from many countries. Which university was it?",
+    "options": [
+      "Taxila",
+      "Vikramashila",
+      "Nalanda",
+      "Valabhi"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 28,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Polity",
+    "q": "A citizen whose fundamental right is violated wants to move the Supreme Court directly for a writ. Which Article empowers the Court to issue such writs?",
+    "options": [
+      "Article 21",
+      "Article 226",
+      "Article 370",
+      "Article 32"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 29,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Polity",
+    "q": "In a civics chart comparing the two Houses of Parliament, the maximum sanctioned strength of the Rajya Sabha is shown as:",
+    "options": [
+      "250",
+      "238",
+      "245",
+      "260"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 30,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Polity",
+    "q": "Before a general election, a notice cites the constitutional provision for the Election Commission of India. That provision is:",
+    "options": [
+      "Article 312",
+      "Article 324",
+      "Article 338",
+      "Article 356"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 31,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Polity",
+    "q": "At a swearing-in ceremony in a state capital, the Governor takes office after appointment by:",
+    "options": [
+      "The Chief Minister",
+      "The Prime Minister alone",
+      "The President of India",
+      "The Chief Justice of India"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 32,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Polity",
+    "q": "A school wall chart lists Fundamental Duties of citizens under a separate part of the Constitution. That part is:",
+    "options": [
+      "Part III",
+      "Part IV",
+      "Part V",
+      "Part IV-A"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 33,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Polity",
+    "q": "In the Lok Sabha, a bill dealing only with taxation and government expenditure is introduced as a Money Bill. A Money Bill can be introduced only in:",
+    "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Either House",
+      "A joint sitting"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 34,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Polity",
+    "q": "When votes in the Lok Sabha are equally divided on a motion, the presiding officer may use a casting vote. Who is that officer?",
+    "options": [
+      "The Prime Minister",
+      "The Speaker",
+      "The Leader of Opposition",
+      "The Secretary-General"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 35,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Geography",
+    "q": "Trekkers in the Western Ghats of Kerala planned to climb Anamudi. Anamudi is notable as the highest peak of:",
+    "options": [
+      "The Eastern Ghats",
+      "The Aravalli Range",
+      "The Western Ghats",
+      "The Satpura Range"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 36,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Geography",
+    "q": "On a map of Tibet, the upper course of the Brahmaputra is labelled with its Tibetan name. That name is:",
+    "options": [
+      "Siang",
+      "Jamuna",
+      "Dibang",
+      "Tsangpo"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 37,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Geography",
+    "q": "A farmer in Maharashtra's Deccan plateau chose cotton for the deep black soil of his field. Black soil is especially suitable for:",
+    "options": [
+      "Cotton",
+      "Tea",
+      "Coffee",
+      "Jute"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 38,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Geography",
+    "q": "Geologists describe the Himalayas as young fold mountains formed by the collision of tectonic plates. They are mainly composed of:",
+    "options": [
+      "Volcanic lava only",
+      "Sedimentary rocks",
+      "Coral limestone only",
+      "Granite shields only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 39,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Geography",
+    "q": "Houseboat operators in Kerala's backwaters explained that these lagoons lie parallel to which coast?",
+    "options": [
+      "Coromandel Coast",
+      "Konkan Coast of Goa only",
+      "Malabar Coast",
+      "Odisha Coast"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 40,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Geography",
+    "q": "Engineers visiting Hirakud, one of the longest earthen dams in the world, noted it is built across which river in Odisha?",
+    "options": [
+      "Godavari",
+      "Krishna",
+      "Brahmani",
+      "Mahanadi"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 41,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Geography",
+    "q": "A weather bulletin in June said moisture-laden winds from the Arabian Sea had reached Kerala. These are the:",
+    "options": [
+      "Southwest monsoon winds",
+      "Northeast monsoon winds",
+      "Western disturbances",
+      "Trade winds from the Sahara"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 42,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Economy",
+    "q": "In an economics class, the total market value of all final goods and services produced within a country in a year was defined as:",
+    "options": [
+      "Fiscal Deficit",
+      "Gross Domestic Product",
+      "Balance of Trade",
+      "Net National Income only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 43,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Economy",
+    "q": "When inflation rises, the Reserve Bank of India may raise the rate at which it lends to commercial banks against securities. That rate is the:",
+    "options": [
+      "Reverse repo rate",
+      "Cash reserve ratio",
+      "Repo rate",
+      "Statutory liquidity ratio"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 44,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Economy",
+    "q": "A budget document showed government expenditure exceeding its total receipts excluding borrowings. This gap is called:",
+    "options": [
+      "Revenue surplus",
+      "Trade deficit",
+      "Current account surplus",
+      "Fiscal deficit"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 45,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Economy",
+    "q": "Shopkeepers recall that India's Goods and Services Tax (GST) replaced many indirect taxes and was launched on:",
+    "options": [
+      "1 July 2017",
+      "15 August 2016",
+      "1 April 2018",
+      "26 January 2017"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 46,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Economy",
+    "q": "A policy think tank formed in 2015 replaced the Planning Commission and works with states on cooperative federalism. It is:",
+    "options": [
+      "Finance Commission",
+      "NITI Aayog",
+      "GST Council",
+      "National Development Council"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 47,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Science",
+    "q": "In a school laboratory, a solution that turned neither red nor blue litmus was tested with a pH meter. A neutral solution at room temperature has pH:",
+    "options": [
+      "0",
+      "1",
+      "7",
+      "14"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 48,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Science",
+    "q": "Biology students built a model of DNA showing two strands twisted around each other. This structure is called a:",
+    "options": [
+      "Single ring",
+      "Triple sheet",
+      "Branched chain",
+      "Double helix"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 49,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Science",
+    "q": "Under a microscope, students identified the cell organelle that releases energy from food and is called the powerhouse of the cell. It is the:",
+    "options": [
+      "Mitochondrion",
+      "Ribosome",
+      "Golgi body",
+      "Vacuole"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 50,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Science",
+    "q": "An astronomy quiz asked for the approximate speed of light in vacuum. It is about:",
+    "options": [
+      "3 thousand km per second",
+      "3 lakh km per second",
+      "30 lakh km per second",
+      "1.5 lakh km per second"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 51,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Science",
+    "q": "An apple falling in an orchard is pulled towards the Earth by the same force that keeps the Moon in orbit. This force is:",
+    "options": [
+      "Magnetism",
+      "Friction",
+      "Gravitation",
+      "Electrostatic repulsion"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 52,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Science",
+    "q": "A chemistry chart lists elements by atomic number; the gas essential for respiration, symbol O, has atomic number:",
+    "options": [
+      "6",
+      "7",
+      "16",
+      "8"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 53,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Science",
+    "q": "A magnifying glass used by a watchmaker forms an enlarged image because it is a:",
+    "options": [
+      "Convex lens",
+      "Concave lens",
+      "Plane mirror",
+      "Prism"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 54,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Environment",
+    "q": "Birdwatchers at a wetland listed under an international convention for wetlands of international importance referred to it as a:",
+    "options": [
+      "Biosphere reserve",
+      "Ramsar site",
+      "Sacred grove",
+      "Tiger corridor"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 55,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Environment",
+    "q": "Old refrigerators were phased out because their chlorofluorocarbons damaged which protective layer of the atmosphere?",
+    "options": [
+      "Ionosphere",
+      "Troposphere",
+      "Ozone layer",
+      "Magnetosphere"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 56,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Environment",
+    "q": "A climate poster named the chief gas released by burning coal and petrol that traps heat in the atmosphere. It is:",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Argon",
+      "Carbon dioxide"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 57,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Environment",
+    "q": "Forest guards celebrated fifty years of India's flagship tiger conservation programme launched in 1973. The programme is:",
+    "options": [
+      "Project Tiger",
+      "Project Elephant",
+      "Project Rhino",
+      "Project Snow Leopard"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 58,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Current Affairs",
+    "q": "Space enthusiasts recalled Chandrayaan-3's Vikram lander touching down near the Moon's south polar region. This landing took place in:",
+    "options": [
+      "July 2019",
+      "August 2023",
+      "September 2022",
+      "January 2024"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 59,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Current Affairs",
+    "q": "Delegates from the world's major economies gathered in New Delhi for the G20 Leaders' Summit hosted by India in:",
+    "options": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 60,
+    "subject": "General Knowledge and General Studies",
+    "topic": "Current Affairs",
+    "q": "Cricket fans celebrated India winning the ICC Men's T20 World Cup by defeating South Africa in the final held in:",
+    "options": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 61,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "Historians tracing the Katyuri kingdom, an early medieval power of Uttarakhand, name its capital in the Baijnath region as:",
+    "options": [
+      "Kartikeyapura",
+      "Almora",
+      "Srinagar",
+      "Tehri"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 62,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "In Kumaon, the Chand dynasty later shifted its capital to the ridge town founded in the 16th century. That town is:",
+    "options": [
+      "Nainital",
+      "Almora",
+      "Pithoragarh",
+      "Bageshwar"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 63,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "Garhwal's Parmar rulers governed for centuries from their capital on the Alaknanda, before shifting towards Tehri. That earlier capital was:",
+    "options": [
+      "Pauri",
+      "Kotdwar",
+      "Srinagar (Garhwal)",
+      "Rudraprayag"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 64,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "After Independence, the princely state of Tehri Garhwal merged with India, ending monarchy there. The merger took place in:",
+    "options": [
+      "1947",
+      "1950",
+      "1952",
+      "1949"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 65,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "Freedom fighters in Kumaon formed an organisation in 1916 to raise political awareness in the hills. It was the:",
+    "options": [
+      "Kumaon Parishad",
+      "Uttarakhand Kranti Dal",
+      "Praja Mandal of Tehri only",
+      "Garhwal Sabha of Delhi"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 66,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "In 1921 at Bageshwar, hill people protested the forced unpaid labour and porterage demanded by officials. This was the:",
+    "options": [
+      "Chipko movement",
+      "Coolie Begar movement",
+      "Dola Palki movement",
+      "Salt Satyagraha"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 67,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "Dalit communities in Garhwal asserted their right to carry brides in palanquins in a social reform struggle known as the:",
+    "options": [
+      "Kandali festival",
+      "Bagwal festival",
+      "Dola Palki movement",
+      "Jagar movement"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 68,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "Statehood activists remember the police firing at Khatima during the Uttarakhand movement. It occurred on:",
+    "options": [
+      "2 October 1994",
+      "9 November 2000",
+      "15 August 1994",
+      "1 September 1994"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 69,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "On the night of 1-2 October 1994, Uttarakhand statehood marchers were fired upon at Rampur Tiraha near:",
+    "options": [
+      "Muzaffarnagar",
+      "Dehradun",
+      "Haridwar",
+      "Meerut city"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 70,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "History",
+    "q": "The regional party that gave organisational shape to the separate-state demand was founded in 1979 as:",
+    "options": [
+      "Uttarakhand Jan Morcha",
+      "Uttarakhand Kranti Dal",
+      "Parvatiya Rajya Parishad",
+      "Kumaon Lok Dal"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 71,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Survey teams comparing district areas note that Uttarakhand's largest district by area is:",
+    "options": [
+      "Uttarkashi",
+      "Pithoragarh",
+      "Chamoli",
+      "Pauri Garhwal"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 72,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Mountaineers quote Nanda Devi's height while planning expeditions in the Garhwal Himalaya. Its height is about:",
+    "options": [
+      "7,434 metres",
+      "7,066 metres",
+      "6,904 metres",
+      "7,816 metres"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 73,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Pilgrims at Badrinath see the snow peak Chaukhamba rising in which district of Uttarakhand?",
+    "options": [
+      "Chamoli",
+      "Uttarkashi",
+      "Rudraprayag",
+      "Tehri Garhwal"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 74,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Trekkers walking from Song village towards the Pindari Glacier enter which district?",
+    "options": [
+      "Champawat",
+      "Bageshwar",
+      "Almora",
+      "Pithoragarh"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 75,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "The Milam Glacier, source region of the Gori Ganga, lies in which district?",
+    "options": [
+      "Chamoli",
+      "Uttarkashi",
+      "Pithoragarh",
+      "Bageshwar"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 76,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Satopanth Lake, a triangular glacial lake near Badrinath visited by pilgrims, is in which district?",
+    "options": [
+      "Rudraprayag",
+      "Uttarkashi",
+      "Pauri Garhwal",
+      "Chamoli"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 77,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Tourists near Mussoorie visit Kempty Falls for a shower under the cascade. Kempty Falls is in which district?",
+    "options": [
+      "Dehradun",
+      "Tehri Garhwal",
+      "Uttarkashi",
+      "Haridwar"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 78,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Sahastradhara, the sulphur springs and caves near Dehradun, is famous for water containing:",
+    "options": [
+      "Iron ore",
+      "Sulphur",
+      "Salt",
+      "Copper"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 79,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Geography",
+    "q": "Deoria Tal, a small lake reflecting Chaukhamba on clear mornings, is located in which district?",
+    "options": [
+      "Chamoli",
+      "Tehri Garhwal",
+      "Rudraprayag",
+      "Pauri Garhwal"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 80,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Dams",
+    "q": "The Dhauliganga hydroelectric project near Dharchula is built in which district?",
+    "options": [
+      "Champawat",
+      "Bageshwar",
+      "Almora",
+      "Pithoragarh"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 81,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Dams",
+    "q": "Tanakpur Barrage on the Sharda (Kali) river, near the Nepal border, is in which district?",
+    "options": [
+      "Champawat",
+      "Udham Singh Nagar",
+      "Nainital",
+      "Pithoragarh"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 82,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "In Garhwal and Kumaon, the night-long ritual singing that invokes local deities through a medium is called:",
+    "options": [
+      "Thadya",
+      "Jagar",
+      "Hurkiya Bol",
+      "Chholiya"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 83,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "Women in Garhwal perform the slow, graceful Thadya dance mainly during which season's gatherings?",
+    "options": [
+      "Monsoon sowing only",
+      "Winter snowfall only",
+      "Spring (Basanti) gatherings",
+      "Harvest of paddy only"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 84,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "Langvir Nritya, in which a performer balances atop a tall bamboo pole, belongs to which region?",
+    "options": [
+      "Jaunsar",
+      "Kumaon Terai",
+      "Bhotiya valleys",
+      "Garhwal"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 85,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "Barada Nati is a traditional group dance of which tribal region of Dehradun district?",
+    "options": [
+      "Jaunsar-Bawar",
+      "Tharu belt",
+      "Buxa belt",
+      "Rawain valley"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 86,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "In Kumaon, Hurkiya Bol is sung to the beat of the hurka drum mainly to accompany:",
+    "options": [
+      "Wedding processions only",
+      "Paddy transplantation work",
+      "Funeral rites",
+      "Temple aarti"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 87,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "Ghughuti festival, when children offer flour sweets to crows, is celebrated in Kumaon around:",
+    "options": [
+      "Holi",
+      "Diwali",
+      "Makar Sankranti (January)",
+      "Raksha Bandhan"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 88,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "The Kandali festival of the Rung community in Pithoragarh, linked to flowering of the kandali plant, is held once in about:",
+    "options": [
+      "3 years",
+      "5 years",
+      "7 years",
+      "12 years"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 89,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Culture",
+    "q": "Syalde Bikhauti fair, a major spring fair of Kumaon, is held at Dwarahat in which district?",
+    "options": [
+      "Almora",
+      "Bageshwar",
+      "Champawat",
+      "Nainital"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 90,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Persons",
+    "q": "Pandit Govind Ballabh Pant, freedom fighter and later Union Home Minister, was born at Khoont village in which present district?",
+    "options": [
+      "Nainital",
+      "Almora",
+      "Pithoragarh",
+      "Champawat"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 91,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Persons",
+    "q": "Hindi poet Sumitranandan Pant, known for nature poetry, was born at Kausani in which district?",
+    "options": [
+      "Almora",
+      "Chamoli",
+      "Bageshwar",
+      "Pithoragarh"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 92,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Persons",
+    "q": "Cricketer Manish Pandey, the first Indian to score a century in the IPL, was born in which Uttarakhand city?",
+    "options": [
+      "Dehradun",
+      "Haridwar",
+      "Haldwani",
+      "Nainital"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 93,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Persons",
+    "q": "Left-arm spinner Ekta Bisht, who represented India in women's cricket, hails from which district?",
+    "options": [
+      "Almora",
+      "Udham Singh Nagar",
+      "Tehri Garhwal",
+      "Uttarkashi"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 94,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Schemes",
+    "q": "Under Uttarakhand's Nanda Gaura Yojana, financial assistance is provided mainly for:",
+    "options": [
+      "Widow pensioners",
+      "Girl children of eligible families",
+      "Ex-servicemen",
+      "Street vendors"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 95,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Schemes",
+    "q": "The Atal Ayushman Uttarakhand Yojana aims to provide residents with:",
+    "options": [
+      "Free electricity",
+      "Housing plots",
+      "Cashless health treatment cover",
+      "Crop insurance"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 96,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Schemes",
+    "q": "Uttarakhand's 'House of Himalayas' initiative is a state brand to promote:",
+    "options": [
+      "Hotel chains",
+      "Mining leases",
+      "Film studios",
+      "Local hill products of farmers and artisans"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 97,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "Schemes",
+    "q": "The Deen Dayal Upadhyay Griha Awas (Homestay) Yojana of Uttarakhand supports villagers to:",
+    "options": [
+      "Develop homestays for tourists",
+      "Build shopping malls",
+      "Buy tractors",
+      "Open private schools"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 98,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "National Parks",
+    "q": "Binsar Wildlife Sanctuary, known for oak forests and Himalayan views, is located in which district?",
+    "options": [
+      "Nainital",
+      "Almora",
+      "Bageshwar",
+      "Champawat"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 99,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "National Parks",
+    "q": "Nandhaur Wildlife Sanctuary, a tiger habitat in the Terai arc between the Gola and Sharda rivers, was notified as a sanctuary in which year?",
+    "options": [
+      "2005",
+      "2008",
+      "2012",
+      "2016"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 100,
+    "subject": "Uttarakhand Related Knowledge",
+    "topic": "National Parks",
+    "q": "Jhilmil Jheel Conservation Reserve, a wetland habitat of swamp deer, is in which district?",
+    "options": [
+      "Dehradun",
+      "Udham Singh Nagar",
+      "Nainital",
+      "Haridwar"
+    ],
+    "correct": 4
+  }
+]

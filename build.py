@@ -817,6 +817,8 @@ def status_tags(e, lang):
     tags = []
     if exam_stage(e) == 'result-out':
         tags.append(('result', 'Result आ गया' if hi else 'Result Out'))
+    if (e.get('answer_key') or {}).get('status') == 'out' and exam_stage(e) != 'result-out':
+        tags.append(('result', 'Answer Key आ गई' if hi else 'Answer Key Out'))
     if (e.get('admit') or {}).get('status') == 'out':
         tags.append(('admit', 'Admit Card आ गया' if hi else 'Admit Card Out'))
     if (not e.get('no_correction') and d.get('correction_start')
@@ -3171,7 +3173,11 @@ def exam_meta(e, lang):
     # Admit-card precedence mirrors the old template (speed rule: the
     # admit label leads the title as soon as the card is out).
     label = None
-    if e.get('admit_page'):
+    if (e.get('answer_key') or {}).get('status') == 'out' and stage != 'result-out':
+        # Answer-key stage outranks the (already over) admit-card stage:
+        # the live query is the key + objection deadline (UP TGT, 26 Dec).
+        label = 'Answer Key'
+    elif e.get('admit_page'):
         label = next((w for w in ('Admit Card', 'Hall Ticket', 'Call Letter')
                       if w in c['name']), 'Admit Card')
     elif (e.get('admit') or {}).get('status') == 'out' and stage != 'result-out':
@@ -3245,7 +3251,9 @@ def exam_meta(e, lang):
         head = ('%s — %s आ गया है।' % (posts_bit, label)) if (posts_bit and hi) else \
                ('%s — %s is out.' % (posts_bit, label)) if posts_bit else \
                ('%s आ गया है।' % label) if hi else ('%s is out.' % label)
-        tail = (' Official download link, exam date aur checklist — bilkul free।' if hi else
+        tail = (' Official answer-key aur objection link — bilkul free।' if hi else
+                ' Official answer-key and objection link — free.') if label == 'Answer Key' else \
+               (' Official download link, exam date aur checklist — bilkul free।' if hi else
                 ' Official download link, exam date and checklist — free.')
     elif stage == 'open' and today <= d['apply_end']:
         head = ('%s — ऑनलाइन फॉर्म की अंतिम तिथि %s।' % (posts_bit, _short_date(d['apply_end'], lang))) if (posts_bit and hi) else \
@@ -3307,7 +3315,10 @@ def exam_detail(e, lang):
     elif _stage == 'result-out':
         cls, status = 'out', ('Result आ गया' if hi else 'Result out')
     _admit = e.get('admit') or {}
-    if _admit.get('status') == 'out':
+    _akey = e.get('answer_key') or {}
+    if _akey.get('status') == 'out' and _stage != 'result-out':
+        cls, status = 'out', ('Answer Key आ गई' if hi else 'Answer key out')
+    elif _admit.get('status') == 'out':
         cls, status = 'out', ('Admit Card आ गया' if hi else 'Admit card out')
     elif _admit.get('status') == 'expected':
         cls = 'soon'
@@ -3323,7 +3334,16 @@ def exam_detail(e, lang):
     # line me, taaki AI search (ChatGPT/Perplexity) aur jaldi me aaya
     # aspirant dono turant sahi jawab utha saken. Facts sirf exams.json se.
     _posts_txt = ('{:,}'.format(e['posts'])) if e.get('posts') else None
-    if _admit.get('status') == 'out' and _admit.get('link'):
+    if _akey.get('status') == 'out' and _akey.get('link') and _stage != 'result-out':
+        _qa = ('<b>Seedha jawab:</b> %s ki provisional Answer Key aa gayi hai%s. Qualification: %s. '
+               'Objection sirf official portal par: <a href="%s" target="_blank" rel="noopener">official answer-key / objection link</a>.' % (
+                   esc(c['name']), (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), _akey['link'])) if hi else \
+              ('<b>Quick answer:</b> The %s provisional Answer Key is out%s. Qualification: %s. '
+               'Raise objections only on the official portal: <a href="%s" target="_blank" rel="noopener">official answer-key / objection link</a>.' % (
+                   esc(c['name']), (' — %s posts' % _posts_txt) if _posts_txt else '',
+                   esc(c['qual']), _akey['link']))
+    elif _admit.get('status') == 'out' and _admit.get('link'):
         _qa = ('<b>Seedha jawab:</b> %s ka Admit Card aa gaya hai%s. Qualification: %s. '
                'Admit card sirf official site se download karo: <a href="%s" target="_blank" rel="noopener">official download link</a>.' % (
                    esc(c['name']), (' — %s posts' % _posts_txt) if _posts_txt else '',
@@ -3367,7 +3387,9 @@ def exam_detail(e, lang):
     # WhatsApp share (Yogesh, 18 Dec 2026): aspirant apne group me bhejta
     # hai — wahi sabse tez viral raasta hai. Text pehle se bhara: exam
     # naam + posts + last date/status + is page ka URL.
-    if _admit.get('status') == 'out':
+    if _akey.get('status') == 'out' and _stage != 'result-out':
+        _share_bit = 'Answer Key aa gayi hai' if hi else 'Answer Key is out'
+    elif _admit.get('status') == 'out':
         _share_bit = 'Admit Card aa gaya hai' if hi else 'Admit Card is out'
     elif _stage == 'result-out':
         _share_bit = 'Result aa gaya hai' if hi else 'Result is out'
@@ -3495,6 +3517,25 @@ def exam_detail(e, lang):
                 'Admit Card + ID Proof को एक PDF मे Merge करो' if hi else 'Merge Admit Card + ID Proof into 1 PDF',
                 'कई centres दोनों साथ मांगते हैं — एक ही PDF तैयार रखो, free, browser मे ही बनता है।' if hi else
                 'Many centres ask for both together — keep one ready PDF, free, made in your browser.'))
+    if _akey.get('status') == 'out' and _stage != 'result-out':
+        _kp = ['<b>%s</b>' % ('Provisional Answer Key आ गई' if hi else 'Provisional answer key out')]
+        _k_note = _akey.get('note_hi' if hi else 'note_en')
+        if _k_note:
+            _kp.append('<p>%s</p>' % esc(_k_note))
+        if _akey.get('date'):
+            _kp.append('<p><b>%s:</b> %s</p>' % ('जारी' if hi else 'Released',
+                                                 dstr(_akey['date'], lang)))
+        if _akey.get('objection_end'):
+            _kp.append('<p><b>%s:</b> %s</p>' % ('Objection की अंतिम तिथि' if hi else 'Objection last date',
+                                                 esc(_akey['objection_end'])))
+        if _akey.get('link'):
+            _kp.append('<p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p>' % (
+                _akey['link'], 'Answer Key देखो / Objection करो (आधिकारिक) ↗' if hi else
+                'Check Answer Key / Raise Objection (official) ↗'))
+        if _akey.get('notice'):
+            _kp.append('<p><a href="%s" target="_blank" rel="noopener">%s</a></p>' % (
+                _akey['notice'], 'आधिकारिक notice (PDF) →' if hi else 'Official notice (PDF) →'))
+        body.append('<div class="result-panel out">%s</div>' % ''.join(_kp))
     if _stage == 'result-awaited':
         _rp = ['<b>%s</b>' % ('Result का इंतज़ार' if hi else 'Result awaited')]
         _rp.append('<p>%s</p>' % (
@@ -3518,10 +3559,20 @@ def exam_detail(e, lang):
             'When the result lands, turn the scorecard screenshot into a PDF and keep it safe — free, in your browser.'))
         body.append(result_pdf_search_html(e, lang))
     elif _stage == 'result-out':
-        body.append('<div class="result-panel out"><b>%s</b><p>%s</p><p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p></div>' % (
+        # result_note_en/hi carries the shortlist counts, cut-offs and the
+        # extra list PDFs (List-2/3/4) — it was stored but never rendered
+        # (found 26 Dec 2026, SSC GD Lists I/III/IV invisible). Render it
+        # with its plain-text URLs linkified.
+        _rnote = e.get('result_note_hi' if hi else 'result_note_en') or ''
+        _rnote_html = ('<p>%s</p>' % re.sub(
+            r'https?://[^\s)]+',
+            lambda m: '<a href="%s" target="_blank" rel="noopener">%s</a>' % (m.group(0), m.group(0)),
+            esc(_rnote))) if _rnote else ''
+        body.append('<div class="result-panel out"><b>%s</b><p>%s</p>%s<p><a class="btn primary" href="%s" target="_blank" rel="noopener">%s</a></p></div>' % (
             'Result घोषित हो गया' if hi else 'Result declared',
             (('Result %s को घोषित हुआ।' % dstr(d['result'], 'hi')) if d.get('result') else 'Result घोषित हो गया है।') if hi else
             (('The result was declared on %s.' % dstr(d['result'])) if d.get('result') else 'The result has been declared.'),
+            _rnote_html,
             e['links']['result'], 'Result देखो (आधिकारिक)' if hi else 'Check Result (official)'))
         body.append('<p>📄 <a href="/images-to-pdf/">%s</a> — %s</p>' % (
             'Scorecard का Screenshot PDF बनाओ' if hi else 'Convert Scorecard Screenshot to PDF',

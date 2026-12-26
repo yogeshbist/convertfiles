@@ -1,5 +1,197 @@
 [
  {
+  "slug": "ssc-gd-constable-2026-pet-pst-result",
+  "advt": "Constable (GD) in CAPFs and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026",
+  "board_en": "Staff Selection Commission (SSC)",
+  "board_hi": "कर्मचारी चयन आयोग (SSC)",
+  "portal": "ssc.gov.in",
+  "posts": 25487,
+  "stage": "result-out",
+  "dates": {
+   "apply_start": "2025-12-01",
+   "apply_end": "2025-12-31",
+   "fee_end": "2026-01-01",
+   "correction_start": "2026-01-08",
+   "correction_end": "2026-01-10",
+   "exam": "CBE result: 12 October 2026 (1,97,412 shortlisted for PET/PST) · PET/PST by CRPF: 27 October – 12 December 2026 · PET/PST result: 24 December 2026 (OUT — 47,295 shortlisted for DME/DV: List-I women 3,638 + List-II men 43,657) · Next: DME/DV schedule, venue and call letters by CRPF on rect.crpf.gov.in (no date in the SSC write-up)",
+   "exam_hi": "CBE result: 12 October 2026 (PET/PST ke liye 1,97,412 shortlist) · PET/PST CRPF dwara: 27 October – 12 December 2026 · PET/PST result: 24 December 2026 (AA GAYA — DME/DV ke liye 47,295 shortlist: List-I mahila 3,638 + List-II purush 43,657) · Aage: DME/DV ka schedule, venue aur call letter CRPF rect.crpf.gov.in par dega (SSC write-up me koi date nahi hai)",
+   "result": "2026-12-24"
+  },
+  "guide": {
+   "en": null,
+   "hi": null
+  },
+  "papers": [],
+  "links": {
+   "apply": "https://ssc.gov.in/",
+   "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_ctgd2026_24122026.pdf",
+   "site": "https://ssc.gov.in/",
+   "result": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list2_24122026.pdf"
+  },
+  "photo_kind": "live",
+  "model": null,
+  "result_url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list2_24122026.pdf",
+  "result_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list2_24122026.pdf",
+  "result_note_en": "PET/PST result declared 24 December 2026 (SSC write-up No. HQ-C-3/2/2026-C-3): of the 1,97,412 candidates shortlisted after the CBE result of 12 October 2026, 66,899 qualified in PET/PST (women 5,542 + men 61,357). For Detailed Medical Examination (DME) and Document Verification (DV), 47,295 are provisionally shortlisted — List-I women 3,638 (https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list1_24122026.pdf) and List-II men 43,657 (search box on this page). Withheld: List-III women 52 (https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list3_24122026.pdf) and List-IV men 1,254 (https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list4_24122026.pdf); 5 temporarily-unfit women are excluded from List-I. Shortlisting is on normalised CBE scores (with provisional NCC bonus marks where applicable) subject to PET/PST qualification, State/UT-wise. Next: CRPF will inform the DME/DV schedule and venue and upload call letters on rect.crpf.gov.in, with email/SMS to registered candidates — the SSC write-up gives no DME/DV date. This is not the final result.",
+  "result_note_hi": "PET/PST result 24 December 2026 ko ghoshit (SSC write-up No. HQ-C-3/2/2026-C-3): 12 October 2026 ke CBE result ke baad shortlist hue 1,97,412 ummeedwaron me se 66,899 PET/PST qualify hue (mahila 5,542 + purush 61,357). Detailed Medical Examination (DME) aur Document Verification (DV) ke liye 47,295 provisionally shortlist hain — List-I mahila 3,638 (https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list1_24122026.pdf) aur List-II purush 43,657 (is page ka search box). Withheld: List-III mahila 52 (https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list3_24122026.pdf) aur List-IV purush 1,254 (https://ssc.gov.in/api/attachment/uploads/masterData/Results/ctgd2026_list4_24122026.pdf); 5 temporarily-unfit mahilaen List-I se bahar hain. Shortlisting normalised CBE score (jahan lagu ho provisional NCC bonus marks samet) aur PET/PST qualify karne par, State/UT-wise hui hai. Aage: CRPF DME/DV ka schedule aur venue batayega aur call letter rect.crpf.gov.in par upload karega, registered ummeedwaron ko email/SMS bhi jayega — SSC write-up me DME/DV ki koi date nahi hai. Ye final result nahi hai.",
+  "en": {
+   "name": "SSC GD Constable 2026 PET/PST",
+   "tagline": "SSC GD Constable 2026 PET/PST result is OUT — declared 24 December 2026 on ssc.gov.in (write-up HQ-C-3/2/2026-C-3). A total of 47,295 candidates (List-I women 3,638 + List-II men 43,657) are provisionally shortlisted for DME/DV. Search your roll number in the official List-II PDF on this page; women check List-I. CRPF will announce the DME/DV schedule and call letters on rect.crpf.gov.in.",
+   "qual": "Class 10 (Matriculation) pass from a recognised board",
+   "eligibility": [
+    "Posts: 25,487 tentative vacancies in the original notice (men 23,467 + women 2,020) — CISF 14,595, CRPF 5,490, SSB 1,764, Assam Rifles 1,706, ITBP 1,293, BSF 616, SSF 23; the 24 December result write-up does not restate the total.",
+    "CBE result was declared on 12 October 2026; 1,97,412 candidates were shortlisted for PET/PST, conducted by CRPF from 27 October to 12 December 2026.",
+    "66,899 candidates qualified in PET/PST; 47,295 of them are provisionally shortlisted for DME/DV on normalised CBE scores (with provisional NCC bonus marks where applicable), State/UT-wise.",
+    "Selection: CBE → PET/PST → DME/DV by the CAPFs (CRPF is the nodal force) → final result. This PET/PST result is not the final selection."
+   ],
+   "fees": [
+    "Application fee was ₹100 (no fee for women, SC, ST and ex-servicemen candidates), as per the official notice. Checking the result is free."
+   ],
+   "fees_short": "₹100 · Women/SC/ST/ESM free",
+   "specs": [
+    "The result is in roll-number PDFs on ssc.gov.in — List-I (women, 3,638) and List-II (men, 43,657) for DME/DV; search your full roll number, or use the search box on this page for List-II.",
+    "Withheld results: List-III (women, 52) and List-IV (men, 1,254) — both PDFs are linked in the result note on this page.",
+    "DME/DV call letters will be uploaded by CRPF on rect.crpf.gov.in; keep your registered email and mobile active for the intimation."
+   ],
+   "steps": [
+    "Open the official List-II PDF (men) from the Check Result button on this page; women open List-I from the result note.",
+    "Search your full roll number in the PDF (or use the PDF search box on this page).",
+    "If your roll number is missing, also check the withheld List-III/List-IV linked in the result note.",
+    "Read the official result write-up PDF for the shortlisting basis and next steps.",
+    "Save the result PDF and watch rect.crpf.gov.in for the DME/DV schedule and call letter."
+   ],
+   "kit": [
+    {
+     "title": "Roll number ready",
+     "text": "The lists are in roll-number order — keep the roll number from your admit card ready before you search."
+    },
+    {
+     "title": "Result PDF save karo",
+     "text": "Download and save the official list PDF and the result write-up the same day; links can move later."
+    }
+   ],
+   "checklist": [
+    "Roll number checked in the official List-I/List-II PDF",
+    "Withheld List-III/List-IV also checked if not shortlisted",
+    "Result write-up PDF read for the next steps",
+    "Original documents and admit card kept ready for DME/DV"
+   ],
+   "documents": [
+    "Admit card (for the roll number)",
+    "Class 10 certificate and marksheet",
+    "Caste / EWS / ex-servicemen / NCC certificate, if claimed",
+    "Domicile certificate (vacancies are State/UT-wise)",
+    "Photo ID proof"
+   ],
+   "dos": [
+    "Check the result only in the official SSC PDFs linked here.",
+    "Read the result write-up fully — withheld and DME/DV instructions are inside it.",
+    "Save the list PDF and write-up the same day."
+   ],
+   "donts": [
+    "Do not trust result PDFs forwarded on social media — verify on ssc.gov.in.",
+    "Do not pay anyone for the result or for DME/DV — checking is free.",
+    "PET/PST qualify karna hi DME/DV shortlist nahi hai — apna naam List-I/List-II me zaroor check karo."
+   ],
+   "extra_faq": [
+    {
+     "q": "Is the SSC GD Constable 2026 PET/PST result out?",
+     "a": "Yes — SSC declared it on 24 December 2026 (write-up No. HQ-C-3/2/2026-C-3). Of 66,899 PET/PST-qualified candidates, 47,295 are provisionally shortlisted for DME/DV: 3,638 women in List-I and 43,657 men in List-II."
+    },
+    {
+     "q": "I qualified in PET/PST but my roll number is not in List-I/List-II. Why?",
+     "a": "DME/DV shortlisting is not on PET/PST alone — it is on normalised CBE scores (with provisional NCC bonus marks where applicable), State/UT-wise, among PET/PST-qualified candidates. Also check the withheld lists: List-III (52 women) and List-IV (1,254 men)."
+    },
+    {
+     "q": "When is the DME/DV and where will the call letter come?",
+     "a": "The SSC write-up gives no DME/DV date. CRPF, the nodal CAPF, will inform the schedule and venue and upload call letters on rect.crpf.gov.in; candidates will also be informed on their registered email/SMS."
+    },
+    {
+     "q": "Is this the final result?",
+     "a": "No. This is the PET/PST-stage shortlist for Detailed Medical Examination and Document Verification. The final result comes after DME/DV."
+    }
+   ]
+  },
+  "hi": {
+   "name": "SSC GD Constable 2026 PET/PST",
+   "tagline": "SSC GD Constable 2026 ka PET/PST result AA GAYA hai — 24 December 2026 ko ssc.gov.in par ghoshit (write-up HQ-C-3/2/2026-C-3). Kul 47,295 ummeedwar (List-I mahila 3,638 + List-II purush 43,657) DME/DV ke liye provisionally shortlist hain. Is page par official List-II PDF me apna roll number khojo; mahilaen List-I dekho. DME/DV ka schedule aur call letter CRPF rect.crpf.gov.in par dega.",
+   "qual": "Class 10 (Matriculation) pass, kisi manyata-prapt board se",
+   "eligibility": [
+    "Posts: asal notice me 25,487 tentative vacancies (purush 23,467 + mahila 2,020) — CISF 14,595, CRPF 5,490, SSB 1,764, Assam Rifles 1,706, ITBP 1,293, BSF 616, SSF 23; 24 December ke result write-up me kul sankhya dobara nahi di gayi hai.",
+    "CBE result 12 October 2026 ko aaya tha; PET/PST ke liye 1,97,412 ummeedwar shortlist hue, PET/PST CRPF ne 27 October se 12 December 2026 tak karaya.",
+    "66,899 ummeedwar PET/PST qualify hue; unme se 47,295 normalised CBE score (jahan lagu ho provisional NCC bonus marks samet) par, State/UT-wise, DME/DV ke liye provisionally shortlist hain.",
+    "Chayan: CBE → PET/PST → CAPFs dwara DME/DV (CRPF nodal force hai) → final result. Ye PET/PST result final selection nahi hai."
+   ],
+   "fees": [
+    "Application fee ₹100 thi (mahila, SC, ST aur ex-servicemen ummeedwaron ke liye koi fee nahi), official notice ke hisaab se. Result check karna muft hai."
+   ],
+   "fees_short": "₹100 · Women/SC/ST/ESM free",
+   "specs": [
+    "Result ssc.gov.in par roll-number PDFs me hai — DME/DV ke liye List-I (mahila, 3,638) aur List-II (purush, 43,657); apna poora roll number khojo, ya List-II ke liye is page ka search box istemal karo.",
+    "Withheld results: List-III (mahila, 52) aur List-IV (purush, 1,254) — dono PDFs is page ke result note me link hain.",
+    "DME/DV call letter CRPF rect.crpf.gov.in par upload karega; jaankari ke liye apna registered email aur mobile chalu rakho."
+   ],
+   "steps": [
+    "Is page ke Check Result button se official List-II PDF (purush) kholo; mahilaen result note se List-I kholo.",
+    "PDF me apna poora roll number khojo (ya is page ka PDF search box istemal karo).",
+    "Agar roll number nahi mile to result note me diye withheld List-III/List-IV bhi check karo.",
+    "Shortlisting ka aadhaar aur agle steps ke liye official result write-up PDF padho.",
+    "Result PDF save karo aur DME/DV schedule aur call letter ke liye rect.crpf.gov.in dekhte raho."
+   ],
+   "kit": [
+    {
+     "title": "Roll number taiyaar rakho",
+     "text": "Lists roll-number order me hain — khojne se pehle admit card wala roll number taiyaar rakho."
+    },
+    {
+     "title": "Result PDF save karo",
+     "text": "Official list PDF aur result write-up usi din download karke save karo; links baad me badal sakte hain."
+    }
+   ],
+   "checklist": [
+    "Official List-I/List-II PDF me roll number check kiya",
+    "Shortlist na ho to withheld List-III/List-IV bhi check ki",
+    "Agle steps ke liye result write-up PDF padha",
+    "DME/DV ke liye original documents aur admit card taiyaar"
+   ],
+   "documents": [
+    "Admit card (roll number ke liye)",
+    "Class 10 certificate aur marksheet",
+    "Jaati / EWS / ex-servicemen / NCC certificate, agar claim kiya tha",
+    "Niwas praman patra (vacancies State/UT-wise hain)",
+    "Photo ID proof"
+   ],
+   "dos": [
+    "Result sirf yahan diye official SSC PDFs me hi check karo.",
+    "Result write-up poora padho — withheld aur DME/DV ki hidayatein usi me hain.",
+    "List PDF aur write-up usi din save karo."
+   ],
+   "donts": [
+    "Social media par ghum rahe result PDFs par bharosa mat karo — ssc.gov.in par verify karo.",
+    "Result ya DME/DV ke liye kisi ko paise mat do — check muft hai.",
+    "PET/PST qualify karna hi DME/DV shortlist nahi hai — apna naam List-I/List-II me zaroor check karo."
+   ],
+   "extra_faq": [
+    {
+     "q": "Kya SSC GD Constable 2026 ka PET/PST result aa gaya hai?",
+     "a": "Haan — SSC ne 24 December 2026 ko ghoshit kiya (write-up No. HQ-C-3/2/2026-C-3). PET/PST qualify hue 66,899 ummeedwaron me se 47,295 DME/DV ke liye provisionally shortlist hain: List-I me 3,638 mahilaen aur List-II me 43,657 purush."
+    },
+    {
+     "q": "Main PET/PST qualify hua lekin mera roll number List-I/List-II me nahi hai. Kyun?",
+     "a": "DME/DV shortlisting sirf PET/PST par nahi hai — ye PET/PST qualify ummeedwaron me normalised CBE score (jahan lagu ho provisional NCC bonus marks samet) par, State/UT-wise hui hai. Withheld lists bhi check karo: List-III (52 mahilaen) aur List-IV (1,254 purush)."
+    },
+    {
+     "q": "DME/DV kab hoga aur call letter kahan aayega?",
+     "a": "SSC write-up me DME/DV ki koi date nahi hai. CRPF, jo nodal CAPF hai, schedule aur venue batayega aur call letter rect.crpf.gov.in par upload karega; ummeedwaron ko registered email/SMS par bhi jaankari jayegi."
+    },
+    {
+     "q": "Kya ye final result hai?",
+     "a": "Nahi. Ye Detailed Medical Examination aur Document Verification ke liye PET/PST-stage ki shortlist hai. Final result DME/DV ke baad aayega."
+    }
+   ]
+  }
+ },
+ {
   "admit": {
    "status": "out",
    "date": "2026-12-19",
@@ -483,8 +675,8 @@
    "apply_start": "2026-10-24",
    "correction_end": "2026-11-30",
    "correction_start": null,
-   "exam": "23–24 December 2026 · Admit card: OUT 20 December 2026 (official portal apply.upessc.org) · City slip: 12 December 2026",
-   "exam_hi": "23–24 दिसंबर 2026 · Admit card: 20 दिसंबर 2026 को आ गया (आधिकारिक portal apply.upessc.org) · City slip: 12 दिसंबर 2026",
+   "exam": "23–24 December 2026 · Provisional answer key: OUT 25 December 2026, 2:00 PM (notice 4088) · Objections online till 1 January 2027, 11:59 PM, ₹100/question · Admit card was out 20 December 2026",
+   "exam_hi": "23–24 December 2026 · Provisional answer key: 25 December 2026, dopahar 2:00 baje AA GAYI (notice 4088) · Objection online 1 January 2027, raat 11:59 baje tak, ₹100/sawal · Admit card 20 December 2026 ko aaya tha",
    "fee_end": "2026-11-28"
   },
   "en": {
@@ -520,6 +712,10 @@
     "Age 21-62 years as on 1 July 2026, with relaxations as per the rules."
    ],
    "extra_faq": [
+    {
+     "q": "Is the UP TGT answer key out? How do I raise an objection?",
+     "a": "Yes — UPESSC released the provisional answer key on 25 December 2026 at 2:00 PM (notice No. 4088). Log in on the official objection portal linked on this page with your 10-digit roll number and date of birth (DDMMYYYY). Objections are online only till 1 January 2027, 11:59 PM, at ₹100 per question (non-refundable), each with a valid supporting reference. The key follows the master set — match questions by content, not number."
+    },
     {
      "a": "Yes. UPESSC forms start with a One Time Registration (OTR) on apply.upessc.org. Register once with your basic details, then log in and fill the TGT application — the form does not open before OTR.",
      "q": "What is OTR and do I need it before the form?"
@@ -578,7 +774,7 @@
     "Pay the fee online — last date 23 November 2026",
     "Submit and print the application copy"
    ],
-   "tagline": "UP TGT Admit Card is OUT since 20 December 2026 for 17,735 Trained Graduate Teacher posts (Advt 07/2026) — download it from the official portal apply.upessc.org; exam 23–24 December 2026."
+   "tagline": "UP TGT provisional answer key is OUT since 25 December 2026, 2:00 PM for 17,735 Trained Graduate Teacher posts (Advt 07/2026) — log in on the official UPESSC objection portal with roll number + date of birth; objections online till 1 January 2027, 11:59 PM at ₹100 per question. Exam was held 23–24 December 2026."
   },
   "guide": {
    "en": "up-tgt-photo-signature-size",
@@ -617,6 +813,10 @@
     "उम्र 1 जुलाई 2026 को 21-62 वर्ष, नियमों के अनुसार छूट सहित।"
    ],
    "extra_faq": [
+    {
+     "q": "Kya UP TGT answer key aa gayi hai? Objection kaise karun?",
+     "a": "Haan — UPESSC ne provisional answer key 25 December 2026, dopahar 2:00 baje jaari ki (notice No. 4088). Is page par diye official objection portal par apne 10-digit roll number aur date of birth (DDMMYYYY) se login karo. Objection sirf online, 1 January 2027, raat 11:59 baje tak, ₹100 prati sawal (non-refundable), har objection ke saath valid supporting reference lazmi hai. Key master set ke hisaab se hai — sawal content se milao, number se nahi."
+    },
     {
      "a": "हाँ। UPESSC के फॉर्म One Time Registration (OTR) से शुरू होते हैं, जो apply.upessc.org पर होता है। एक बार अपनी बुनियादी जानकारी से register करो, फिर login करके TGT का आवेदन भरो — OTR के बिना फॉर्म नहीं खुलता।",
      "q": "OTR क्या है और क्या फॉर्म से पहले ज़रूरी है?"
@@ -675,7 +875,7 @@
     "शुल्क online भरो — अंतिम तिथि 23 नवंबर 2026",
     "Submit करो और application की copy print कर लो"
    ],
-   "tagline": "UP TGT Admit Card 20 दिसंबर 2026 से आ गया है — 17,735 प्रशिक्षित स्नातक शिक्षक (TGT) पद (विज्ञापन 07/2026) के लिए आधिकारिक portal apply.upessc.org से download करो; परीक्षा 23–24 दिसंबर 2026।"
+   "tagline": "UP TGT provisional answer key 25 December 2026, dopahar 2:00 baje se AA GAYI hai — 17,735 प्रशिक्षित स्नातक शिक्षक (TGT) पद (विज्ञापन 07/2026) के लिए official UPESSC objection portal par roll number + date of birth se login karo; objection online 1 January 2027, raat 11:59 baje tak, ₹100 prati sawal. परीक्षा 23–24 दिसंबर 2026 ko hui thi."
   },
   "links": {
    "apply": "https://apply.upessc.org/",
@@ -687,7 +887,16 @@
   "posts": 17735,
   "slug": "up-tgt",
   "stage": "result-awaited",
-  "model": "upessc-tgt-model-1"
+  "model": "upessc-tgt-model-1",
+  "answer_key": {
+   "status": "out",
+   "date": "2026-12-25",
+   "link": "https://www.upessc.net/upesscdec2026tgtqc/login.aspx",
+   "notice": "https://www.upessc.up.gov.in/Notice/637e-c292-4689-79b9-f811.pdf",
+   "objection_end": "1 January 2027, 11:59 PM",
+   "note_en": "The provisional answer key is OUT since 25 December 2026, 2:00 PM (UPESSC notice No. 4088, Advt 07/2026). Log in on the official objection portal with your 10-digit roll number and date of birth (DDMMYYYY, as on the admit card) to see your question paper, recorded responses and the provisional key. The key follows the master question-paper set, so match questions by content, not by number alone. Objections are online only, ₹100 per question (non-refundable), with a valid supporting reference for every objection, till 1 January 2027, 11:59 PM. After Final Submit you cannot add or change objections — and the fee must be paid for them to count. No final-key or result date is announced yet.",
+   "note_hi": "Provisional answer key 25 December 2026, dopahar 2:00 baje se AA GAYI hai (UPESSC notice No. 4088, Advt 07/2026). Official objection portal par apne 10-digit roll number aur date of birth (DDMMYYYY, admit card jaisi) se login karke apna question paper, recorded responses aur provisional key dekho. Key master question-paper set ke hisaab se hai, isliye sawal number se nahi, content se milao. Objection sirf online hoga, ₹100 prati sawal (non-refundable), har objection ke saath valid supporting reference lazmi hai, aakhri samay 1 January 2027, raat 11:59 baje. Final Submit ke baad objection jod ya badal nahi sakte — aur fee bharna lazmi hai tabhi objection gina jayega. Final key ya result ki date abhi ghoshit nahi hai."
+  }
  },
  {
   "slug": "up-pgt",

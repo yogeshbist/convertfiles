@@ -1,0 +1,3902 @@
+[
+  {
+    "src": 1,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka history",
+    "q": "Manyakheta, near present-day Malkhed in Kalaburagi district, served as the imperial capital of which dynasty that also patronised the Ellora Kailasa temple?",
+    "options": [
+      "Kadambas",
+      "Rashtrakutas",
+      "Hoysalas",
+      "Western Gangas"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 2,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka history",
+    "q": "The Chalukya king Vikramaditya VI, who ruled from Kalyana for about fifty years, is remembered for starting a new era in 1076 CE named after himself. That era is the:",
+    "options": [
+      "Saka era",
+      "Kollam era",
+      "Chalukya-Vikrama era",
+      "Harsha era"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 3,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka history",
+    "q": "Dwarasamudra, the Hoysala capital whose tank and temples survive at present-day Halebeedu, was sacked in the early fourteenth century by armies of which Delhi Sultan?",
+    "options": [
+      "Alauddin Khalji",
+      "Qutbuddin Aibak",
+      "Muhammad bin Tughlaq",
+      "Ibrahim Lodi"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 4,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka history",
+    "q": "Bengaluru's old Pete area, with its four watch towers marking the city's imagined limits, is traditionally credited to the sixteenth-century founder:",
+    "options": [
+      "Hyder Ali",
+      "Kempegowda I",
+      "Chikkadevaraja Wodeyar",
+      "Tipu Sultan"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 5,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka history",
+    "q": "When the enlarged Kannada-speaking state was formed on 1 November 1956, who had been the first Chief Minister of the earlier Mysore state after Independence in 1947?",
+    "options": [
+      "K. C. Reddy",
+      "Kengal Hanumanthaiah",
+      "S. Nijalingappa",
+      "Kadidal Manjappa"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 6,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka polity",
+    "q": "The Vidhana Soudha in Bengaluru, built in the Dravidian style with granite, was completed in 1956 during the chief ministership of:",
+    "options": [
+      "Devaraj Urs",
+      "Ramakrishna Hegde",
+      "Kengal Hanumanthaiah",
+      "Veerendra Patil"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 7,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "By geographical area, which is the largest district of Karnataka, bordering Maharashtra and Goa in the north-west?",
+    "options": [
+      "Belagavi",
+      "Kalaburagi",
+      "Vijayapura",
+      "Tumakuru"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 8,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "The Arkavati river, which supplies water to Bengaluru's Thippagondanahalli reservoir, finally joins which larger river near Kanakapura?",
+    "options": [
+      "Pennar",
+      "Palar",
+      "Hemavati",
+      "Kaveri"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 9,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "Kaiga, in the forested Uttara Kannada district on the Kali river, is known in Karnataka's power map for which installation?",
+    "options": [
+      "A nuclear power station",
+      "A coal-based thermal plant",
+      "A wind farm",
+      "A solar park"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 10,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "Shivanasamudra, where the Kaveri splits around an island before the Gaganachukki and Bharachukki falls, is famous in power history for:",
+    "options": [
+      "India's first nuclear reactor",
+      "Karnataka's first oil refinery",
+      "India's deepest gold mine",
+      "One of Asia's earliest hydroelectric stations (1902)"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 11,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "The Bhima, flowing through Kalaburagi and Vijayapura districts before entering Telangana, is a major tributary of which river?",
+    "options": [
+      "Godavari",
+      "Krishna",
+      "Tungabhadra",
+      "Malaprabha"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 12,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "Kokkare Bellur in Mandya district draws birdwatchers every season mainly because spot-billed pelicans and painted storks do what there?",
+    "options": [
+      "Nest in trees within the village",
+      "Migrate across the Himalayas",
+      "Feed only on paddy snails",
+      "Roost on reservoir islands"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 13,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "Ranebennur in Haveri district protects a grassland sanctuary created chiefly for which swift antelope of the open plains?",
+    "options": [
+      "Chinkara",
+      "Nilgai",
+      "Four-horned antelope",
+      "Blackbuck"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 14,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "The port of Karwar, at the mouth of the Kali river, lies in which Karnataka district?",
+    "options": [
+      "Dakshina Kannada",
+      "Udupi",
+      "Belagavi",
+      "Uttara Kannada"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 15,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka culture",
+    "q": "Togalu Gombeyata, performed at night with a lamp behind a white screen, is Karnataka's traditional form of:",
+    "options": [
+      "Buffalo racing",
+      "Drum dance",
+      "Masked theatre",
+      "Leather shadow puppetry"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 16,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka culture",
+    "q": "Pili Vesha or Huli Vesha, in which young men painted as tigers dance to drumbeats during Dasara and Krishna Janmashtami, belongs mainly to which region?",
+    "options": [
+      "Tulu Nadu coast",
+      "Hyderabad-Karnataka",
+      "Malenadu",
+      "Bayaluseeme"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 17,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka culture",
+    "q": "The Bengaluru Karaga festival, centred on the Dharmaraya Swamy temple, honours which Mahabharata figure as goddess?",
+    "options": [
+      "Kunti",
+      "Subhadra",
+      "Draupadi",
+      "Gandhari"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 18,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka culture",
+    "q": "Puthari, the Kodava harvest festival when the first sheaf of paddy is cut and carried home with reverence, is celebrated in which district?",
+    "options": [
+      "Shivamogga",
+      "Hassan",
+      "Kodagu",
+      "Chikkamagaluru"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 19,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka heritage",
+    "q": "The Keshava temple at Somanathapura, a star-shaped Hoysala monument on the Kaveri, was built around 1268 CE by Somanatha, a commander of which Hoysala king?",
+    "options": [
+      "Vishnuvardhana",
+      "Ballala II",
+      "Veera Ballala III",
+      "Narasimha III"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 20,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka heritage",
+    "q": "The Saavira Kambada Basadi at Moodabidri, famed for its thousand pillars, is a monument of which faith?",
+    "options": [
+      "Buddhism",
+      "Shaivism",
+      "Vaishnavism",
+      "Jainism"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 21,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka heritage",
+    "q": "Lakkundi in Gadag district, with its ornate Kasivisvesvara temple and stepped wells, flourished as a mint and religious centre under which dynasty?",
+    "options": [
+      "Rashtrakutas",
+      "Adil Shahis",
+      "Western Chalukyas",
+      "Bahmanis"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 22,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka institutions",
+    "q": "The Central Food Technological Research Institute (CFTRI), working on food processing and preservation, is located in which Karnataka city?",
+    "options": [
+      "Mysuru",
+      "Bengaluru",
+      "Dharwad",
+      "Mangaluru"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 23,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka institutions",
+    "q": "NIMHANS in Bengaluru is a national institute devoted mainly to which field?",
+    "options": [
+      "Space research",
+      "Agricultural marketing",
+      "Mental health and neurosciences",
+      "Textile technology"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 24,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka institutions",
+    "q": "The University of Agricultural Sciences, Bengaluru, is headquartered at its GKVK campus. GKVK stands for:",
+    "options": [
+      "Gandhi Krishi Vignana Kendra",
+      "Ganga Kaveri Vignana Kendra",
+      "Government Krishi Vidya Kendra",
+      "Gandhi Krishi Vidyalaya Kendra"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 25,
+    "subject": "Paper-1: General Paper",
+    "topic": "Karnataka geography",
+    "q": "Sandur in Ballari district and the Donimalai range are associated in Karnataka's mining map chiefly with deposits of:",
+    "options": [
+      "Gold",
+      "Iron ore",
+      "Bauxite",
+      "Copper"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 26,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "The Great Bath, a brick tank waterproofed with bitumen and approached by steps on two sides, is the most famous public structure of which Indus Valley city?",
+    "options": [
+      "Mohenjo-daro",
+      "Harappa",
+      "Lothal",
+      "Kalibangan"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 27,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "Of the four Vedas, the collection of hymns to deities like Indra and Agni that is regarded as the oldest is the:",
+    "options": [
+      "Rigveda",
+      "Samaveda",
+      "Yajurveda",
+      "Atharvaveda"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 28,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "Chandragupta II of the Gupta dynasty, remembered in tradition as Vikramaditya, is credited with defeating which western Indian power and annexing Gujarat?",
+    "options": [
+      "Kushanas",
+      "Hunas",
+      "Satavahanas",
+      "Western Kshatrapas (Shakas)"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 29,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "Rajendra Chola I marched to the Ganga, brought its water to his new capital, and gave that capital a name meaning 'the city of the Chola who conquered the Ganga'. The capital was:",
+    "options": [
+      "Gangaikonda Cholapuram",
+      "Thanjavur",
+      "Kanchipuram",
+      "Madurai"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 30,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "Alauddin Khalji's market-control measures in Delhi, with fixed prices and appointed inspectors, were aimed chiefly at:",
+    "options": [
+      "Keeping prices low so a large army could be maintained cheaply",
+      "Encouraging foreign trade",
+      "Abolishing land revenue",
+      "Promoting paper currency"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 31,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "The Khalsa Panth, with its five symbols and the surnames Singh and Kaur, was founded by Guru Gobind Singh in 1699 at:",
+    "options": [
+      "Amritsar",
+      "Patna",
+      "Anandpur Sahib",
+      "Nanded"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 32,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "At Plassey in 1757, Robert Clive's forces defeated the Nawab of Bengal, whose betrayal by Mir Jafar sealed the result. That Nawab was:",
+    "options": [
+      "Siraj-ud-Daulah",
+      "Mir Qasim",
+      "Shuja-ud-Daulah",
+      "Alivardi Khan"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 33,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "The subsidiary alliance system, under which Indian rulers accepted a British resident and troops in return for protection, was introduced by Governor-General:",
+    "options": [
+      "Lord Dalhousie",
+      "Lord Wellesley",
+      "Lord Curzon",
+      "Warren Hastings"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 34,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "The Indian National Congress held its first session in Bombay in December 1885 under the presidentship of:",
+    "options": [
+      "Dadabhai Naoroji",
+      "A. O. Hume",
+      "Surendranath Banerjee",
+      "Womesh Chandra Bonnerjee"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 35,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "On 13 April 1919, troops under Brigadier-General Dyer fired on an unarmed crowd gathered in an enclosed ground at Amritsar. That ground was:",
+    "options": [
+      "Chauri Chaura",
+      "Gowalia Tank",
+      "Jallianwala Bagh",
+      "Azad Maidan"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 36,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "Subhas Chandra Bose reorganised the Indian National Army in South-East Asia in 1943 and gave it the battle cry:",
+    "options": [
+      "Jai Jawan Jai Kisan",
+      "Inquilab Zindabad",
+      "Vande Mataram",
+      "Delhi Chalo"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 37,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian history",
+    "q": "The Cabinet Mission of 1946, which proposed a federal Union of India with grouped provinces, was sent to India by which British Prime Minister?",
+    "options": [
+      "Winston Churchill",
+      "Lord Mountbatten",
+      "Clement Attlee",
+      "Stanley Baldwin"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 38,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "The Ganga emerges from the Gangotri glacier at Gaumukh and becomes known by that name after the Bhagirathi meets the Alaknanda at:",
+    "options": [
+      "Rudraprayag",
+      "Karnaprayag",
+      "Devprayag",
+      "Haridwar"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 39,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "The Narmada and the Tapi are unusual among peninsular rivers because they flow westward through rift valleys into which water body?",
+    "options": [
+      "Bay of Bengal",
+      "Gulf of Mannar",
+      "Rann of Kutch",
+      "Arabian Sea"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 40,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "Hirakud Dam, one of the longest earthen dams in the world, impounds the Mahanadi near Sambalpur in which state?",
+    "options": [
+      "Chhattisgarh",
+      "Jharkhand",
+      "Odisha",
+      "Andhra Pradesh"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 41,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "Anamudi, at about 2,695 metres the highest peak of peninsular India, lies in the Western Ghats of which state?",
+    "options": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Kerala"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 42,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "The capital of the Andaman and Nicobar Islands, on South Andaman island, was renamed Sri Vijaya Puram in 2024. Its earlier name was:",
+    "options": [
+      "Kavaratti",
+      "Port Blair",
+      "Diu",
+      "Puducherry"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 43,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "Kavaratti, with its lagoon and coral reefs, serves as the administrative capital of which Union Territory?",
+    "options": [
+      "Lakshadweep",
+      "Andaman and Nicobar Islands",
+      "Puducherry",
+      "Dadra and Nagar Haveli and Daman and Diu"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 44,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "The south-west monsoon normally first strikes the Indian mainland in early June over which state, an event tracked as the monsoon onset?",
+    "options": [
+      "Gujarat",
+      "West Bengal",
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 45,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "El Nino, which often weakens the Indian monsoon, is a periodic warming of surface waters in which ocean region?",
+    "options": [
+      "North Atlantic",
+      "Central and eastern equatorial Pacific",
+      "Southern Ocean",
+      "Arabian Sea"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 46,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "Black cotton soil (regur), which swells when wet and cracks when dry, is especially suited to which rainfed crop of the Deccan?",
+    "options": [
+      "Tea",
+      "Coffee",
+      "Jute",
+      "Cotton"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 47,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "The alluvial plains of the Ganga are renewed every year by silt brought down by Himalayan rivers, making them ideal for:",
+    "options": [
+      "Plantation of rubber",
+      "Shifting cultivation only",
+      "Salt manufacture",
+      "Intensive cultivation of rice and wheat"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 48,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "The Eastern Ghats are a discontinuous range cut through by east-flowing rivers; their highest peak, Mahendragiri, lies in which state?",
+    "options": [
+      "Odisha",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Telangana"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 49,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian geography",
+    "q": "The Thar desert's shifting sand dunes are called dhrian, and its only significant river that fails to reach the sea is the:",
+    "options": [
+      "Luni",
+      "Mahi",
+      "Sabarmati",
+      "Banas"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 50,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "Article 14 of the Constitution guarantees to every person within India:",
+    "options": [
+      "Freedom of speech",
+      "Equality before the law and equal protection of the laws",
+      "Right to property",
+      "Freedom of religion"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 51,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "Article 17 abolishes which social practice and forbids its practice in any form?",
+    "options": [
+      "Untouchability",
+      "Child labour",
+      "Dowry",
+      "Bonded labour"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 52,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "A person arrested and detained in custody must, under Article 22, be produced before the nearest magistrate within what period, excluding journey time?",
+    "options": [
+      "48 hours",
+      "24 hours",
+      "72 hours",
+      "7 days"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 53,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "Article 23 prohibits traffic in human beings and which form of forced labour?",
+    "options": [
+      "Contract labour",
+      "Apprenticeship",
+      "Voluntary service",
+      "Begar"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 54,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "Dr B. R. Ambedkar called which Article, allowing citizens to move the Supreme Court directly for enforcement of fundamental rights, the heart and soul of the Constitution?",
+    "options": [
+      "Article 21",
+      "Article 368",
+      "Article 370",
+      "Article 32"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 55,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "The quorum to constitute a sitting of either House of Parliament is fixed by Article 100 at what fraction of the total number of members?",
+    "options": [
+      "One-third",
+      "One-fourth",
+      "One-tenth",
+      "One-half"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 56,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "The Annual Financial Statement, commonly called the Union Budget, is laid before Parliament under which Article?",
+    "options": [
+      "Article 110",
+      "Article 266",
+      "Article 112",
+      "Article 280"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 57,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "Under Article 72, the President may grant pardons and reprieves, including in cases where the sentence is one of:",
+    "options": [
+      "Imprisonment for life only",
+      "Fine only",
+      "Dismissal from service",
+      "Death"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 58,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "The Supreme Court's advisory jurisdiction, under which the President may refer a question of law or fact of public importance, is provided by:",
+    "options": [
+      "Article 143",
+      "Article 131",
+      "Article 136",
+      "Article 32"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 59,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "The Advocate General, the chief law officer of a state government, is appointed by the Governor under which Article?",
+    "options": [
+      "Article 76",
+      "Article 148",
+      "Article 165",
+      "Article 217"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 60,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "When a state government cannot be carried on in accordance with the Constitution, President's Rule may be imposed under:",
+    "options": [
+      "Article 356",
+      "Article 352",
+      "Article 360",
+      "Article 365"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 61,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "The special status of Jammu and Kashmir under Article 370 was rendered inoperative, and the state reorganised into two Union Territories, in which year?",
+    "options": [
+      "2014",
+      "2016",
+      "2021",
+      "2019"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 62,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian Constitution",
+    "q": "Article 300A provides that no person shall be deprived of his property save by:",
+    "options": [
+      "Executive order alone",
+      "Authority of law",
+      "Village panchayat resolution",
+      "Presidential ordinance only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 63,
+    "subject": "Paper-1: General Paper",
+    "topic": "Rural development",
+    "q": "Under Pradhan Mantri Awas Yojana-Gramin, assistance is given to eligible rural households primarily for:",
+    "options": [
+      "Buying a tractor",
+      "Constructing a pucca house",
+      "Digging a borewell",
+      "Starting a shop"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 64,
+    "subject": "Paper-1: General Paper",
+    "topic": "Rural development",
+    "q": "The Jal Jeevan Mission aims to provide every rural household with:",
+    "options": [
+      "Free electricity",
+      "A toilet in every school only",
+      "Broadband internet",
+      "A functional household tap connection for drinking water"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 65,
+    "subject": "Paper-1: General Paper",
+    "topic": "Rural development",
+    "q": "PM-KISAN provides income support to eligible landholding farmer families at what rate per year, paid in three instalments?",
+    "options": [
+      "Rs. 6,000",
+      "Rs. 12,000",
+      "Rs. 3,000",
+      "Rs. 18,000"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 66,
+    "subject": "Paper-1: General Paper",
+    "topic": "Rural development",
+    "q": "Pradhan Mantri Fasal Bima Yojana protects farmers mainly against:",
+    "options": [
+      "Falling market prices alone",
+      "Theft of harvested grain",
+      "Loan interest rates",
+      "Crop loss from natural calamities, pests and diseases"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 67,
+    "subject": "Paper-1: General Paper",
+    "topic": "Public administration",
+    "q": "A Citizens' Charter displayed in a government office is primarily meant to inform citizens about:",
+    "options": [
+      "Officers' salaries",
+      "Services offered, standards and time limits, and grievance redressal",
+      "Election results",
+      "Court judgments"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 68,
+    "subject": "Paper-1: General Paper",
+    "topic": "Public administration",
+    "q": "Mission Karmayogi, launched for civil services capacity building, is formally known as the National Programme for:",
+    "options": [
+      "Digital Land Records",
+      "Urban Housing",
+      "Civil Services Capacity Building",
+      "Skill India"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 69,
+    "subject": "Paper-1: General Paper",
+    "topic": "Public administration",
+    "q": "In Indian administration, an All India Service officer such as an IAS officer is recruited by the Centre but ordinarily serves:",
+    "options": [
+      "Only in Delhi ministries",
+      "Only in the officer's home district",
+      "In public sector banks",
+      "In a state cadre allotted to the officer"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 70,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "Gross National Product differs from Gross Domestic Product by adding:",
+    "options": [
+      "Depreciation",
+      "Indirect taxes",
+      "Net factor income from abroad",
+      "Subsidies"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 71,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "When economists subtract depreciation (consumption of fixed capital) from Gross National Product, they obtain:",
+    "options": [
+      "National income at factor cost",
+      "Net National Product",
+      "Personal income",
+      "Disposable income"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 72,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "The Statutory Liquidity Ratio requires banks to maintain a specified proportion of their deposits in:",
+    "options": [
+      "Loans to farmers only",
+      "Foreign currency",
+      "Liquid assets such as cash, gold and approved securities",
+      "Shares of private companies"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 73,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "The rate at which the RBI borrows overnight funds from banks, absorbing excess liquidity, is the:",
+    "options": [
+      "Reverse repo rate",
+      "Repo rate",
+      "Bank rate",
+      "Marginal standing facility rate"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 74,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "India's Human Development Index ranking is published in the Human Development Report of which UN body?",
+    "options": [
+      "United Nations Development Programme",
+      "World Bank",
+      "International Monetary Fund",
+      "World Trade Organization"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 75,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "The Sensex, India's oldest stock market index, tracks the prices of how many constituent stocks on the BSE?",
+    "options": [
+      "50",
+      "100",
+      "500",
+      "30"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 76,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "Insurance companies in India, both life and general, are regulated by:",
+    "options": [
+      "SEBI",
+      "IRDAI",
+      "RBI",
+      "PFRDA"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 77,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "SIDBI, headquartered in Lucknow, was set up primarily to promote and finance which sector?",
+    "options": [
+      "Large steel plants",
+      "Ports and shipping",
+      "Micro, small and medium enterprises",
+      "Civil aviation"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 78,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "Regional Rural Banks, combining local reach with commercial banking, were first established in India in:",
+    "options": [
+      "1969",
+      "1975",
+      "1982",
+      "1991"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 79,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "The National Food Security Act of 2013 legally entitles about what share of India's population to subsidised foodgrains?",
+    "options": [
+      "One-third",
+      "One-half",
+      "One-fourth",
+      "Two-thirds"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 80,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "Operation Flood, which turned India into the world's largest milk producer, is also called the:",
+    "options": [
+      "Blue Revolution",
+      "White Revolution",
+      "Yellow Revolution",
+      "Golden Revolution"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 81,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "A direct tax, unlike GST, is one whose burden cannot be shifted to another person; the best example is:",
+    "options": [
+      "Customs duty",
+      "Excise duty",
+      "Income tax",
+      "Stamp duty on goods"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 82,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "Revenue deficit arises when the government's revenue expenditure exceeds its:",
+    "options": [
+      "Capital receipts",
+      "Total expenditure",
+      "Revenue receipts",
+      "Tax revenue alone"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 83,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "When a country's imports of goods and services plus income payments exceed its exports and income receipts, the current account shows a:",
+    "options": [
+      "Surplus",
+      "Deficit",
+      "Fiscal surplus",
+      "Capital surplus"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 84,
+    "subject": "Paper-1: General Paper",
+    "topic": "Indian economy",
+    "q": "The Phillips curve, in its simplest textbook form, depicts an inverse relationship between inflation and:",
+    "options": [
+      "Unemployment",
+      "GDP growth",
+      "Interest rates",
+      "Exchange rate"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 85,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "A pressure cooker cooks rice faster at high altitude mainly because the sealed steam raises the pressure inside, which:",
+    "options": [
+      "Lowers the boiling point of water",
+      "Removes oxygen from the vessel",
+      "Raises the boiling point of water",
+      "Increases the specific heat of rice"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 86,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "The blue colour of a clear daytime sky is chiefly due to air molecules scattering which part of sunlight most strongly?",
+    "options": [
+      "Long-wavelength red light",
+      "Infrared radiation",
+      "Short-wavelength blue light",
+      "Ultraviolet radiation only"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 87,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "A pendulum clock taken from Bengaluru to a high Himalayan station, where gravity is slightly weaker, will tend to:",
+    "options": [
+      "Run fast",
+      "Stop altogether",
+      "Run slow because the pendulum swings more slowly",
+      "Keep exactly the same time"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 88,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "Baking powder makes a cake rise because, on wetting and heating, its sodium hydrogen carbonate reacts with a mild acid to release:",
+    "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen",
+      "Carbon dioxide"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 89,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "Stainless steel used for kitchen sinks resists rust mainly because chromium in the alloy forms:",
+    "options": [
+      "A thin protective oxide layer on the surface",
+      "A coating of zinc",
+      "Magnetic domains",
+      "A layer of graphite"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 90,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "In a human cell, the jelly-like substance in which organelles are suspended and many metabolic reactions occur is the:",
+    "options": [
+      "Nucleolus",
+      "Cell wall",
+      "Cytoplasm",
+      "Vacuole sap"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 91,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "A person with blood group AB is called a universal recipient for red cells because AB plasma contains:",
+    "options": [
+      "Both anti-A and anti-B antibodies",
+      "Only anti-A antibodies",
+      "Only anti-B antibodies",
+      "Neither anti-A nor anti-B antibodies"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 92,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "The hormone that regulates the body's sleep-wake cycle and is secreted by the pineal gland mainly at night is:",
+    "options": [
+      "Insulin",
+      "Adrenaline",
+      "Melatonin",
+      "Thyroxine"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 93,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "When ice at 0 degrees Celsius melts into water at the same temperature, the heat absorbed without a temperature rise is called:",
+    "options": [
+      "Specific heat",
+      "Latent heat of vaporisation",
+      "Latent heat of fusion",
+      "Radiant heat"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 94,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "A convex lens used as a magnifying glass forms an enlarged erect image when the object is placed:",
+    "options": [
+      "At twice the focal length",
+      "Beyond twice the focal length",
+      "Between the lens and its principal focus",
+      "At infinity"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 95,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "The chemical symbol for sodium is Na, derived from its Latin name:",
+    "options": [
+      "Sodium carbonate",
+      "Nitre",
+      "Stannum",
+      "Natrium"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 96,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "Photosynthesis stores light energy as chemical energy, whereas the breakdown of glucose in mitochondria to release energy is:",
+    "options": [
+      "Cellular respiration",
+      "Fermentation in yeast only",
+      "Transpiration",
+      "Photolysis"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 97,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "An electric fuse wire is made of an alloy with a low melting point so that, when current exceeds the safe limit, it:",
+    "options": [
+      "Increases the voltage",
+      "Stores charge",
+      "Cools the appliance",
+      "Melts and breaks the circuit"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 98,
+    "subject": "Paper-1: General Paper",
+    "topic": "General science",
+    "q": "The SI unit of force, named after the physicist who formulated the laws of motion, is the:",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 99,
+    "subject": "Paper-1: General Paper",
+    "topic": "Science and technology",
+    "q": "India's first dedicated astronomy satellite, launched in 2015 to study X-ray sources in the universe, was:",
+    "options": [
+      "AstroSat",
+      "Mangalyaan",
+      "Cartosat-1",
+      "INSAT-3D"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 100,
+    "subject": "Paper-1: General Paper",
+    "topic": "Science and technology",
+    "q": "The Prithvi and Agni series developed by DRDO are examples of which kind of weapon system?",
+    "options": [
+      "Submarines",
+      "Fighter aircraft",
+      "Anti-tank guns",
+      "Ballistic missiles"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 101,
+    "subject": "Paper-1: General Paper",
+    "topic": "Science and technology",
+    "q": "A smartphone's fingerprint unlock works by matching the ridge pattern of a finger against a stored template, a technology grouped under:",
+    "options": [
+      "Cryptography",
+      "Robotics",
+      "Biometrics",
+      "Nanotechnology"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 102,
+    "subject": "Paper-1: General Paper",
+    "topic": "Science and technology",
+    "q": "In computing, one kilobyte in the traditional binary sense equals how many bytes?",
+    "options": [
+      "1,024",
+      "1,000",
+      "512",
+      "2,048"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 103,
+    "subject": "Paper-1: General Paper",
+    "topic": "Science and technology",
+    "q": "The 'https' at the start of a banking website address indicates that the connection is:",
+    "options": [
+      "Encrypted using TLS/SSL",
+      "Free of charge",
+      "Hosted in India",
+      "Updated every hour"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 104,
+    "subject": "Paper-1: General Paper",
+    "topic": "Science and technology",
+    "q": "CRISPR-Cas9, widely discussed for editing genes in crops and medicine, was adapted from a defence system found in:",
+    "options": [
+      "Viruses",
+      "Bacteria",
+      "Fungi",
+      "Algae"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 105,
+    "subject": "Paper-1: General Paper",
+    "topic": "Science and technology",
+    "q": "A solar cell converts sunlight directly into electricity through which effect in a semiconductor?",
+    "options": [
+      "Photoelectric emission in vacuum",
+      "Thermoelectric effect",
+      "Piezoelectric effect",
+      "Photovoltaic effect"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 106,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "The Kyoto Protocol of 1997 was the first international agreement to set binding emission-reduction targets for which gases?",
+    "options": [
+      "Ozone-depleting substances only",
+      "Acid rain precursors only",
+      "Radioactive gases",
+      "Greenhouse gases"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 107,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "Great Indian bustards, among the heaviest flying birds, survive mainly in the grasslands of which state, around Desert National Park?",
+    "options": [
+      "Rajasthan",
+      "Kerala",
+      "Assam",
+      "Odisha"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 108,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "Acid rain is formed chiefly when sulphur dioxide and nitrogen oxides from burning fossil fuels combine in the atmosphere with:",
+    "options": [
+      "Carbon dioxide to form carbonic acid only",
+      "Water vapour to form dilute acids",
+      "Ozone",
+      "Methane"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 109,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "A species found naturally only in one particular region, such as the lion-tailed macaque in the Western Ghats, is described as:",
+    "options": [
+      "Exotic",
+      "Endemic",
+      "Migratory",
+      "Cosmopolitan"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 110,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "The Basel Convention regulates the transboundary movement and disposal of:",
+    "options": [
+      "Hazardous wastes",
+      "Endangered species",
+      "Genetically modified seeds",
+      "Nuclear weapons"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 111,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "In a food chain of grass, grasshopper, frog and snake, the frog occupies which trophic level?",
+    "options": [
+      "First (producer)",
+      "Second (primary consumer)",
+      "Third (secondary consumer)",
+      "Fourth (tertiary consumer)"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 112,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "Biogas plants in villages produce a fuel gas from cattle dung mainly through the action of which microbes in the absence of air?",
+    "options": [
+      "Yeast",
+      "Anaerobic bacteria",
+      "Algae",
+      "Protozoa"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 113,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "The '3R' principle for reducing waste stands for reduce, reuse and:",
+    "options": [
+      "Recycle",
+      "Remove",
+      "Replace",
+      "Restore"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 114,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "Coral bleaching occurs when corals under heat stress expel the symbiotic algae living in their tissues, losing both colour and:",
+    "options": [
+      "Their calcium carbonate skeleton at once",
+      "A major source of food",
+      "Their ability to reproduce sexually",
+      "All associated fish"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 115,
+    "subject": "Paper-1: General Paper",
+    "topic": "Environment",
+    "q": "Project Elephant, launched in 1992, was started by the Government of India mainly to protect elephants and:",
+    "options": [
+      "Only captive temple elephants",
+      "Their habitats and corridors",
+      "Ivory trade",
+      "Elephant rides in zoos"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 116,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "The 2024 Nobel Prize in Chemistry honoured David Baker, Demis Hassabis and John Jumper for work on predicting and designing the structure of:",
+    "options": [
+      "DNA sequences",
+      "Antibiotics",
+      "Proteins",
+      "Superconductors"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 117,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "Han Kang, who won the 2024 Nobel Prize in Literature for prose confronting historical traumas, writes in which language?",
+    "options": [
+      "Japanese",
+      "Korean",
+      "Mandarin",
+      "Vietnamese"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 118,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "The 2024 Nobel Prize in Economics went to Daron Acemoglu, Simon Johnson and James Robinson for studies of how which factor shapes prosperity between nations?",
+    "options": [
+      "Climate",
+      "Population density",
+      "Natural resources alone",
+      "Institutions"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 119,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "At the 2024 World Chess Championship in Singapore, D. Gukesh defeated Ding Liren to become, at 18, the youngest undisputed world champion in:",
+    "options": [
+      "Rapid chess only",
+      "Blitz chess only",
+      "Classical chess",
+      "Correspondence chess"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 120,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "Spain won the UEFA Euro 2024 football championship in Germany by defeating which team 2-1 in the final?",
+    "options": [
+      "France",
+      "England",
+      "Netherlands",
+      "Italy"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 121,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "At the Paris 2024 Paralympics, Avani Lekhara retained her Paralympic title by winning gold in which event?",
+    "options": [
+      "Women's 10m air rifle standing SH1",
+      "Women's javelin throw",
+      "Women's 100m sprint",
+      "Women's powerlifting"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 122,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "The 58th Jnanpith Award for 2023 was shared by the Urdu poet Gulzar and which Sanskrit scholar?",
+    "options": [
+      "Jagadguru Rambhadracharya",
+      "Sitakant Mahapatra",
+      "Krishna Sobti",
+      "Amitav Ghosh"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 123,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "At the Paris 2024 Olympic Games, Manu Bhaker became the first athlete from independent India to win two medals at a single Olympic Games. Both her medals came in which sport?",
+    "options": [
+      "Wrestling",
+      "Boxing",
+      "Weightlifting",
+      "Shooting"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 124,
+    "subject": "Paper-1: General Paper",
+    "topic": "Current affairs",
+    "q": "Carlos Alcaraz won the men's singles title at Wimbledon in 2024 by defeating which seven-time champion in the final?",
+    "options": [
+      "Jannik Sinner",
+      "Novak Djokovic",
+      "Daniil Medvedev",
+      "Alexander Zverev"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 125,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "A sequence runs 5, 11, 19, 29, 41, with the gaps increasing by two each time. What is the next term?",
+    "options": [
+      "51",
+      "55",
+      "53",
+      "57"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 126,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "If letters are valued by their position in the alphabet (A=1, B=2 and so on), what is the sum of the values of the letters in FARM?",
+    "options": [
+      "36",
+      "40",
+      "38",
+      "42"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 127,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "Among 51, 57, 91 and 97, three are composite numbers. Which one is prime?",
+    "options": [
+      "51",
+      "97",
+      "57",
+      "91"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 128,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "A town's population of 25,000 grows by 10 percent in a year. What is the population at the end of the year?",
+    "options": [
+      "27,000",
+      "25,250",
+      "28,500",
+      "27,500"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 129,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "Maximum temperatures recorded over five days were 28, 30, 32, 31 and 29 degrees Celsius. The average maximum temperature was:",
+    "options": [
+      "29 degrees Celsius",
+      "31 degrees Celsius",
+      "30.5 degrees Celsius",
+      "30 degrees Celsius"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 130,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "Rs. 9,600 is divided between two brothers in the ratio 5 : 7. How much does the brother with the smaller share receive?",
+    "options": [
+      "Rs. 5,600",
+      "Rs. 3,600",
+      "Rs. 4,000",
+      "Rs. 4,800"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 131,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "One mason can build a wall in 15 days and another in 10 days. Working together at the same rates, they will finish in:",
+    "options": [
+      "5 days",
+      "7.5 days",
+      "12.5 days",
+      "6 days"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 132,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "A car travels 240 kilometres in 4 hours, including a half-hour halt. Its average speed over the whole journey is:",
+    "options": [
+      "60 km per hour",
+      "68.6 km per hour",
+      "80 km per hour",
+      "50 km per hour"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 133,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "What simple interest is earned on Rs. 20,000 at 6 percent per annum for two and a half years?",
+    "options": [
+      "Rs. 2,400",
+      "Rs. 3,600",
+      "Rs. 3,000",
+      "Rs. 1,200"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 134,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "A jacket priced at Rs. 1,000 is sold with successive discounts of 10 percent and then 10 percent. The final price is:",
+    "options": [
+      "Rs. 810",
+      "Rs. 800",
+      "Rs. 820",
+      "Rs. 900"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 135,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "Three irrigation pumps at a research farm run in cycles of 18, 24 and 30 minutes respectively and all start together at dawn. After how many minutes will they next all start a cycle together?",
+    "options": [
+      "240 minutes",
+      "300 minutes",
+      "360 minutes",
+      "420 minutes"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 136,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "At exactly 4 o'clock, by how many degrees are a clock's hour and minute hands separated, taking the smaller angle?",
+    "options": [
+      "90 degrees",
+      "120 degrees",
+      "100 degrees",
+      "150 degrees"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 137,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "Two fair dice are thrown together once. What is the probability that the sum of the numbers shown is 7?",
+    "options": [
+      "1/12",
+      "5/36",
+      "7/36",
+      "1/6"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 138,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "1 January 2025 fell on a Wednesday, and 2025 was not a leap year. On which day of the week did 31 December 2025 fall?",
+    "options": [
+      "Wednesday",
+      "Tuesday",
+      "Thursday",
+      "Friday"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 139,
+    "subject": "Paper-1: General Paper",
+    "topic": "Mental ability",
+    "q": "A rectangular plot has a perimeter of 60 metres and a length of 18 metres. Its area is:",
+    "options": [
+      "192 square metres",
+      "240 square metres",
+      "324 square metres",
+      "216 square metres"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 140,
+    "subject": "Paper-1: General Paper",
+    "topic": "Logical reasoning",
+    "q": "A farmer walks north to his field, turns right towards the well, then turns left towards the shed. In which direction is he finally walking?",
+    "options": [
+      "East",
+      "South",
+      "West",
+      "North"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 141,
+    "subject": "Paper-1: General Paper",
+    "topic": "Logical reasoning",
+    "q": "Kiran's father is the brother of Leela's mother. How is Kiran related to Leela?",
+    "options": [
+      "Her cousin",
+      "Her brother",
+      "Her uncle",
+      "Her nephew"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 142,
+    "subject": "Paper-1: General Paper",
+    "topic": "Logical reasoning",
+    "q": "Five students sit in a row. Asha is at the left end, Bina sits immediately to Asha's right, Charan is in the middle, and Deepa sits immediately to Charan's right. Who sits at the right end?",
+    "options": [
+      "Esha",
+      "Deepa",
+      "Bina",
+      "Charan"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 143,
+    "subject": "Paper-1: General Paper",
+    "topic": "Logical reasoning",
+    "q": "All roses are flowers, and some flowers fade quickly. Which conclusion necessarily follows?",
+    "options": [
+      "All roses fade quickly",
+      "No roses fade quickly",
+      "Some roses fade quickly",
+      "No definite conclusion about roses fading quickly follows"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 144,
+    "subject": "Paper-1: General Paper",
+    "topic": "Logical reasoning",
+    "q": "Plough is to field as pen is to which of the following, by the surface worked upon?",
+    "options": [
+      "Ink",
+      "Writer",
+      "Paper",
+      "Book"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 145,
+    "subject": "Paper-1: General Paper",
+    "topic": "English",
+    "q": "In the sentence 'The diligent officer verified every record before signing,' the word 'diligent' is closest in meaning to:",
+    "options": [
+      "Careless",
+      "Hard-working and careful",
+      "Proud",
+      "Slow"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 146,
+    "subject": "Paper-1: General Paper",
+    "topic": "English",
+    "q": "A KEA office note offers four versions of one sentence about a committee and its report. Which version is grammatically correct?",
+    "options": [
+      "The committee have submit its report.",
+      "The committee has submitted its report.",
+      "The committee has submitted their reports yesterday.",
+      "The committee are submit its report."
+    ],
+    "correct": 2
+  },
+  {
+    "src": 147,
+    "subject": "Paper-1: General Paper",
+    "topic": "English",
+    "q": "A manager who says a proposal is 'a blessing in disguise' means it is:",
+    "options": [
+      "Something that seemed bad but turned out beneficial",
+      "A religious ceremony",
+      "A complete failure",
+      "An obvious advantage from the start"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 148,
+    "subject": "Paper-1: General Paper",
+    "topic": "International relations",
+    "q": "The headquarters of UNESCO, the UN agency for education, science and culture, is located in:",
+    "options": [
+      "Geneva",
+      "New York",
+      "Paris",
+      "Vienna"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 149,
+    "subject": "Paper-1: General Paper",
+    "topic": "International relations",
+    "q": "The International Court of Justice, the principal judicial organ of the United Nations, sits at:",
+    "options": [
+      "New York",
+      "Geneva",
+      "Brussels",
+      "The Hague"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 150,
+    "subject": "Paper-1: General Paper",
+    "topic": "International relations",
+    "q": "The Charter of the United Nations was signed in June 1945 at a conference held in:",
+    "options": [
+      "London",
+      "San Francisco",
+      "Paris",
+      "New York"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 151,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: little millet",
+    "q": "Same (little millet), a hardy minor millet of Karnataka's dry tracts that matures in about 75-90 days, has the botanical name:",
+    "options": [
+      "Setaria italica",
+      "Eleusine coracana",
+      "Paspalum scrobiculatum",
+      "Panicum sumatrense"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 152,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: plant population (numerical)",
+    "q": "Sunflower is dibbled at 60 cm between rows and 30 cm between plants. At full stand, the plant population per hectare is about:",
+    "options": [
+      "44,444 plants",
+      "66,667 plants",
+      "83,333 plants",
+      "55,556 plants"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 153,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: plant population (numerical)",
+    "q": "Transplanted ragi hills are spaced 20 cm row-to-row and 10 cm hill-to-hill. The number of hills per hectare is:",
+    "options": [
+      "5,00,000 hills",
+      "2,50,000 hills",
+      "1,00,000 hills",
+      "50,000 hills"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 154,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: fertilizer calculation (numerical)",
+    "q": "A vegetable crop is to receive 42 kg nitrogen per hectare entirely through ammonium sulphate containing 21% N. The quantity required is:",
+    "options": [
+      "150 kg per hectare",
+      "250 kg per hectare",
+      "200 kg per hectare",
+      "100 kg per hectare"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 155,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: sorghum HCN",
+    "q": "Young sorghum (jowar) fodder, especially drought-stressed regrowth, is dangerous to cattle because it can contain toxic levels of:",
+    "options": [
+      "Oxalic acid",
+      "Nitrate only",
+      "Hydrocyanic acid (prussic acid)",
+      "Gossypol"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 156,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: groundnut gypsum",
+    "q": "Gypsum is applied to groundnut at early flowering, around the pegging zone, mainly to supply which nutrient directly to the developing pods?",
+    "options": [
+      "Calcium",
+      "Nitrogen",
+      "Potassium",
+      "Zinc"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 157,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: chickpea nipping",
+    "q": "Nipping the terminal shoots of chickpea at about 30-40 days after sowing is practised to:",
+    "options": [
+      "Hasten maturity by a month",
+      "Control pod borer",
+      "Increase plant height",
+      "Encourage branching and more pods per plant"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 158,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: jute retting",
+    "q": "After harvest, jute stems are submerged in slow-moving water for 15-20 days so microbes loosen the fibre from the stem. This process is:",
+    "options": [
+      "Curing",
+      "Retting",
+      "Scutching",
+      "Ginning"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 159,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: sugarcane ratoon",
+    "q": "A ratoon crop of sugarcane, raised from the stubble left after harvesting the plant crop, generally:",
+    "options": [
+      "Matures earlier and saves seed-cane and land-preparation cost",
+      "Needs fresh setts every season",
+      "Yields more than the plant crop indefinitely",
+      "Cannot be irrigated"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 160,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: stale seedbed",
+    "q": "In the stale seedbed technique for vegetables, the prepared bed is irrigated and left for a week before sowing so that:",
+    "options": [
+      "Soil moisture is completely lost",
+      "Fertiliser dissolves away",
+      "Earthworms leave the bed",
+      "Weed seeds germinate and are killed shallowly before the crop is sown"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 161,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: dapog nursery",
+    "q": "The dapog method of raising rice seedlings, in which seedlings are grown densely on a banana leaf or plastic sheet without soil, is valued because seedlings are ready in about:",
+    "options": [
+      "25-30 days",
+      "40-45 days",
+      "5-6 days",
+      "11-14 days"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 162,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: neem-coated urea",
+    "q": "Neem-coated urea is promoted for paddy and other crops mainly because the neem coating:",
+    "options": [
+      "Adds phosphorus to the soil",
+      "Kills all soil microbes",
+      "Makes urea insoluble in water",
+      "Slows nitrification, keeping nitrogen available longer and reducing losses"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 163,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: catch crop",
+    "q": "A short-duration crop like cowpea grown between two main crops mainly to use the vacant period and add fodder or green manure is called a:",
+    "options": [
+      "Trap crop",
+      "Border crop",
+      "Catch crop",
+      "Relay crop"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 164,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: trap crop",
+    "q": "Marigold planted around a tomato field to divert fruit-borer moths away from the main crop is functioning as a:",
+    "options": [
+      "Cover crop",
+      "Trap crop",
+      "Catch crop",
+      "Nurse crop"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 165,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: summer ploughing",
+    "q": "Deep summer ploughing of a fallow field in April-May, exposing the soil to harsh sun, helps chiefly by:",
+    "options": [
+      "Increasing soil salinity",
+      "Killing hibernating insect pests, weed seeds and some pathogens",
+      "Destroying all organic matter usefully",
+      "Cooling the soil"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 166,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: earthing up",
+    "q": "Earthing up soil around the base of potato plants about a month after planting is done mainly to:",
+    "options": [
+      "Increase plant height",
+      "Control late blight completely",
+      "Reduce irrigation need to zero",
+      "Cover developing tubers and prevent greening by sunlight"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 167,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: barley salinity",
+    "q": "Among cereals, barley is often recommended for moderately saline soils because it is:",
+    "options": [
+      "A legume that fixes nitrogen",
+      "More salt-tolerant than wheat and rice",
+      "Deep-rooted like sugarcane",
+      "Harvested before salts rise"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 168,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agronomy: seed treatment order",
+    "q": "When a pulse seed lot needs fungicide, insecticide and Rhizobium culture, the recommended order of treatment is:",
+    "options": [
+      "Rhizobium first, then fungicide",
+      "All three mixed together at once",
+      "Insecticide only, culture is unnecessary",
+      "Fungicide first, then insecticide, and Rhizobium culture last"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 169,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: soil horizons",
+    "q": "In a soil profile, the dark surface layer rich in organic matter where most roots grow is designated the:",
+    "options": [
+      "B horizon",
+      "C horizon",
+      "A horizon",
+      "R horizon"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 170,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: illuviation",
+    "q": "Clay, iron and humus washed down from upper layers accumulate in the B horizon by a process called:",
+    "options": [
+      "Eluviation",
+      "Illuviation",
+      "Leaching of bases only",
+      "Weathering"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 171,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: Munsell colour",
+    "q": "Soil colour in the field is described objectively with the Munsell chart in terms of hue, value and:",
+    "options": [
+      "Chroma",
+      "Texture",
+      "Structure",
+      "Consistence"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 172,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: Entisols",
+    "q": "Young alluvial soils of river floodplains, with little profile development beyond a surface layer, are classified in Soil Taxonomy as:",
+    "options": [
+      "Vertisols",
+      "Oxisols",
+      "Histosols",
+      "Entisols"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 173,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: Histosols",
+    "q": "Organic soils formed from accumulated peat and muck in waterlogged depressions, with very high organic matter, belong to the order:",
+    "options": [
+      "Aridisols",
+      "Histosols",
+      "Mollisols",
+      "Ultisols"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 174,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: soil forming factors",
+    "q": "Jenny's equation of soil formation lists climate, organisms, relief, parent material and:",
+    "options": [
+      "Tillage",
+      "Fertiliser",
+      "Time",
+      "Irrigation"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 175,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: magnesium deficiency",
+    "q": "Interveinal chlorosis appearing first on older leaves of cotton, the veins staying green while tissue between them yellows, typically indicates deficiency of the mobile element:",
+    "options": [
+      "Iron",
+      "Zinc",
+      "Boron",
+      "Magnesium"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 176,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: sulphur deficiency",
+    "q": "Uniform pale yellowing of young leaves of mustard, resembling nitrogen hunger but starting at the top, points to deficiency of:",
+    "options": [
+      "Sulphur",
+      "Potassium",
+      "Calcium",
+      "Copper"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 177,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: manganese deficiency",
+    "q": "'Grey speck' of oats, with greyish necrotic spots on leaves, is a classic deficiency symptom of:",
+    "options": [
+      "Molybdenum",
+      "Boron",
+      "Iron",
+      "Manganese"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 178,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: bulk density (numerical)",
+    "q": "An oven-dry soil core of volume 120 cubic centimetres weighs 156 grams. Its bulk density is:",
+    "options": [
+      "1.56 g/cc",
+      "1.30 g/cc",
+      "0.77 g/cc",
+      "2.65 g/cc"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 179,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: porosity (numerical)",
+    "q": "On a tractor-compacted headland, laboratory cores give a dry bulk density of 1.40 g/cc while the mineral particles themselves average 2.65 g/cc. What share of the soil volume is pore space?",
+    "options": [
+      "52.8%",
+      "37.7%",
+      "47.2%",
+      "65.0%"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 180,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: volumetric moisture (numerical)",
+    "q": "A soil at 20% gravimetric moisture has a bulk density of 1.30 g/cc. Its volumetric moisture content is:",
+    "options": [
+      "15.4%",
+      "20%",
+      "33%",
+      "26%"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 181,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: available water capacity (numerical)",
+    "q": "A loam holds 25% water at field capacity and 10% at permanent wilting point on a volume basis. The plant-available water in the top 60 cm of soil is:",
+    "options": [
+      "15 cm",
+      "6 cm",
+      "9 cm",
+      "3.6 cm"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 182,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: fertilizer calculation (numerical)",
+    "q": "A water-soluble complex fertiliser graded 19:19:19 is applied at 100 kg per hectare through drip. It supplies:",
+    "options": [
+      "19 kg N only",
+      "19 kg each of N, P2O5 and K2O per hectare",
+      "57 kg nitrogen per hectare",
+      "9.5 kg each of N, P2O5 and K2O per hectare"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 183,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: rock phosphate",
+    "q": "Direct application of rock phosphate is most effective on which soils, where acidity slowly dissolves it?",
+    "options": [
+      "Strongly acidic soils",
+      "Calcareous alkaline soils",
+      "Saline soils",
+      "Sandy soils at pH 8.5"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 184,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Soil: compaction",
+    "q": "Repeated tractor traffic on wet soil increases bulk density and reduces macropores; the immediate effect on roots is:",
+    "options": [
+      "Faster root growth",
+      "Restricted root penetration and poorer aeration",
+      "Higher nitrogen fixation",
+      "Complete loss of soil colour"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 185,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: monohybrid ratio (numerical)",
+    "q": "In a monohybrid cross Aa x Aa with complete dominance, 400 F2 plants are raised. About how many are expected to show the recessive phenotype?",
+    "options": [
+      "200",
+      "100",
+      "300",
+      "50"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 186,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: incomplete dominance",
+    "q": "In snapdragon, crossing red (RR) with white (rr) gives pink F1 flowers, and the F2 segregates 1 red : 2 pink : 1 white. This is:",
+    "options": [
+      "Incomplete dominance",
+      "Codominance",
+      "Epistasis",
+      "Pleiotropy"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 187,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: pleiotropy",
+    "q": "A single gene that influences several seemingly unrelated traits, such as flower colour and seed-coat colour together, shows:",
+    "options": [
+      "Linkage",
+      "Epistasis",
+      "Pleiotropy",
+      "Polyploidy"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 188,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: bulk method",
+    "q": "In the bulk method of breeding self-pollinated crops, segregating generations are grown as a bulk population and selection is postponed until:",
+    "options": [
+      "The F1 generation",
+      "About F6 or later, when lines are nearly homozygous",
+      "The F2 generation only",
+      "Before making the cross"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 189,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: single seed descent",
+    "q": "Advancing segregating generations rapidly by taking one seed from each F2 plant and repeating the process, often in off-season nurseries, is the:",
+    "options": [
+      "Mass selection",
+      "Backcross method",
+      "Single seed descent method",
+      "Recurrent selection"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 190,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: CMS three lines",
+    "q": "In three-line hybrid seed production using cytoplasmic male sterility, the B line (maintainer) is used to:",
+    "options": [
+      "Restore fertility in the hybrid",
+      "Multiply the male-sterile A line",
+      "Produce the hybrid directly",
+      "Replace the restorer line"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 191,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: combining ability",
+    "q": "A maize inbred that performs well on average in crosses with many different testers is said to have high:",
+    "options": [
+      "General combining ability",
+      "Specific combining ability only",
+      "Heritability",
+      "Heterobeltiosis"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 192,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: transgressive segregation",
+    "q": "When F2 progeny of a cross exceed both parents in yield because favourable genes from both parents recombine, the phenomenon is:",
+    "options": [
+      "Inbreeding depression",
+      "Transgressive segregation",
+      "Genetic drift",
+      "Apomixis"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 193,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: centre of origin",
+    "q": "Vavilov proposed that crop plants originated in certain geographic centres rich in diversity; sorghum and pearl millet are associated with which centre?",
+    "options": [
+      "Ethiopian (Abyssinian) centre",
+      "Chinese centre",
+      "Mediterranean centre",
+      "South American centre"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 194,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: marker assisted selection",
+    "q": "Selecting plants in a breeding programme using DNA markers tightly linked to a resistance gene, instead of waiting for disease screening, is:",
+    "options": [
+      "Mass selection",
+      "Pure line selection",
+      "Marker-assisted selection",
+      "Clonal selection"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 195,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: anther culture",
+    "q": "Haploid plants, useful for producing doubled haploid lines quickly, are commonly obtained in rice and wheat breeding through:",
+    "options": [
+      "Embryo rescue",
+      "Anther or microspore culture",
+      "Protoplast fusion",
+      "Meristem culture"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 196,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: meristem culture",
+    "q": "Virus-free planting material of banana and potato is produced commercially by culturing which growing tip tissue?",
+    "options": [
+      "Root cap",
+      "Shoot apical meristem",
+      "Leaf margin",
+      "Seed coat"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 197,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: golden rice",
+    "q": "Golden Rice was engineered to produce beta-carotene in the grain to help combat deficiency of:",
+    "options": [
+      "Iron",
+      "Zinc",
+      "Vitamin D",
+      "Vitamin A"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 198,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Breeding: quantitative traits",
+    "q": "Grain yield, governed by many genes of small effect and strongly influenced by environment, is an example of a:",
+    "options": [
+      "Qualitative trait",
+      "Mendelian single-gene trait",
+      "Cytoplasmic trait",
+      "Quantitative (polygenic) trait"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 199,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Seed: nucleus seed",
+    "q": "The original, purest seed stock maintained by the breeder, from which breeder seed is produced, is called:",
+    "options": [
+      "Foundation seed",
+      "Certified seed",
+      "Nucleus seed",
+      "Truthfully labelled seed"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 200,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Seed: physical purity",
+    "q": "In a physical purity analysis, a seed sample is separated into pure seed, other crop seed, weed seed and:",
+    "options": [
+      "Live seed",
+      "Dormant seed",
+      "Hard seed",
+      "Inert matter"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 201,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Seed: seed priming",
+    "q": "Soaking seed in water or a salt solution and drying it back before sowing, so germination starts faster and more uniformly, is:",
+    "options": [
+      "Seed pelleting",
+      "Seed coating",
+      "Scarification",
+      "Seed priming"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 202,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Seed: hard seed dormancy",
+    "q": "Hard-coated seeds of some legumes fail to imbibe water because of an impermeable seed coat; this dormancy is broken by:",
+    "options": [
+      "Stratification in cold",
+      "Exposure to light",
+      "Scarification",
+      "Gibberellin spray on soil"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 203,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Seed: seed replacement rate (numerical)",
+    "q": "A district needs 1,000 quintals of ragi seed for sowing, of which 250 quintals is quality certified seed. The seed replacement rate is:",
+    "options": [
+      "25%",
+      "40%",
+      "75%",
+      "2.5%"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 204,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Seed: accelerated ageing",
+    "q": "In the accelerated ageing vigour test, seeds are held at high temperature and high humidity for a few days and then germinated to predict:",
+    "options": [
+      "Genetic purity",
+      "Storability and field emergence under stress",
+      "Seed moisture only",
+      "Disease incidence in the field"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 205,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: mango hopper",
+    "q": "At mango flowering in Kolar orchards, small wedge-shaped insects cluster on panicles, suck sap and excrete honeydew that turns black with sooty mould. The pest is the:",
+    "options": [
+      "Mango fruit fly",
+      "Mango hopper (Amritodus atkinsoni)",
+      "Mango stem borer",
+      "Mango mealy bug"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 206,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: citrus psylla",
+    "q": "The Asian citrus psyllid (Diaphorina citri) is feared in acid lime orchards chiefly because it transmits the bacterium causing:",
+    "options": [
+      "Citrus greening (huanglongbing)",
+      "Citrus canker",
+      "Citrus tristeza",
+      "Gummosis"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 207,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: sugarcane early shoot borer",
+    "q": "In young sugarcane, the central shoot dries into a 'dead heart' that pulls out easily with a foul smell, caused by the early shoot borer:",
+    "options": [
+      "Chilo infuscatellus",
+      "Scirpophaga excerptalis",
+      "Pyrilla perpusilla",
+      "Holotrichia serrata"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 208,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: rice leaf folder",
+    "q": "Rice leaves folded longitudinally with white scraped streaks inside, where a green caterpillar feeds protected, indicate:",
+    "options": [
+      "Rice hispa",
+      "Rice caseworm",
+      "Brown planthopper",
+      "Rice leaf folder (Cnaphalocrocis medinalis)"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 209,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: mustard aphid",
+    "q": "Mustard shoots and pods in a rabi field are covered with colonies of small greenish aphids sucking sap and curling leaves. The pest is:",
+    "options": [
+      "Bemisia tabaci",
+      "Amrasca biguttula",
+      "Lipaphis erysimi",
+      "Thrips tabaci"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 210,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: tur pod fly",
+    "q": "Tur pods that look externally sound are found with shrivelled, partially eaten grains and a small exit hole, damage typical of the:",
+    "options": [
+      "Helicoverpa armigera",
+      "Tur pod fly (Melanagromyza obtusa)",
+      "Maruca vitrata",
+      "Callosobruchus chinensis"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 211,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: coconut eriophyid mite",
+    "q": "Triangular brown patches and longitudinal fissures on tender coconut nuts in coastal Karnataka, reducing copra outturn, are caused by the:",
+    "options": [
+      "Rhinoceros beetle",
+      "Eriophyid mite (Aceria guerreronis)",
+      "Red palm weevil",
+      "Black-headed caterpillar"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 212,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: coffee white stem borer",
+    "q": "Arabica coffee bushes in Chikkamagaluru wilt as grubs tunnel and ring-bark the main stem, a damage caused by the white stem borer:",
+    "options": [
+      "Hypothenemus hampei",
+      "Helopeltis antonii",
+      "Zeuzera coffeae",
+      "Xylotrechus quadripes"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 213,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: banana rhizome weevil",
+    "q": "Banana plants that topple and show tunnels with grub feeding in the rhizome are attacked by:",
+    "options": [
+      "Odoiporus longicollis",
+      "Pentalonia nigronervosa",
+      "Erionota thrax",
+      "Cosmopolites sordidus"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 214,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: Trichogramma",
+    "q": "Minute wasps released in sugarcane and cotton fields that lay their eggs inside the eggs of borer moths, killing them before hatching, belong to the genus:",
+    "options": [
+      "Chrysoperla",
+      "Coccinella",
+      "Trichogramma",
+      "Apis"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 215,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: Bt cotton refuge",
+    "q": "Farmers growing Bt cotton are advised to plant a border of non-Bt cotton (refuge) mainly to:",
+    "options": [
+      "Attract pollinators",
+      "Increase lint length",
+      "Delay development of resistance in bollworms",
+      "Reduce irrigation need"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 216,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: neem insecticide",
+    "q": "The insecticidal principle in neem seed kernel extract that deters feeding and disrupts moulting of caterpillars is:",
+    "options": [
+      "Pyrethrin",
+      "Azadirachtin",
+      "Rotenone",
+      "Nicotine"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 217,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Entomology: honey bee pollination",
+    "q": "Keeping honey bee colonies in a sunflower or mustard field during flowering improves seed set because bees act as:",
+    "options": [
+      "Predators of aphids",
+      "Pollinators transferring pollen between flowers",
+      "Parasitoids of borers",
+      "Soil aerators"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 218,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: rice brown spot",
+    "q": "Circular brown spots with grey centres on rice leaves and discoloured grains, a disease historically linked with the Bengal famine of 1943, are caused by:",
+    "options": [
+      "Magnaporthe oryzae",
+      "Rhizoctonia solani",
+      "Bipolaris oryzae",
+      "Xanthomonas oryzae"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 219,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: wheat stem rust",
+    "q": "Reddish-brown elongated pustules bursting through the stem and leaf sheaths of wheat, weakening the straw, indicate stem (black) rust caused by:",
+    "options": [
+      "Puccinia triticina",
+      "Tilletia indica",
+      "Ustilago tritici",
+      "Puccinia graminis f. sp. tritici"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 220,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: pearl millet ergot",
+    "q": "Honeydew-like sticky droplets oozing from bajra earheads, later hardening into dark sclerotia poisonous to livestock, are the sign of ergot caused by:",
+    "options": [
+      "Sclerospora graminicola",
+      "Ustilago crameri",
+      "Claviceps fusiformis",
+      "Puccinia substriata"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 221,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: groundnut collar rot",
+    "q": "Groundnut seedlings rot at the collar with black fungal growth and sclerotia, especially in hot sandy soils. Collar rot is caused by:",
+    "options": [
+      "Sclerotium rolfsii",
+      "Fusarium oxysporum",
+      "Puccinia arachidis",
+      "Aspergillus niger"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 222,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: tur sterility mosaic",
+    "q": "Tur plants that remain bushy and green without flowering, with mosaic mottling of leaves, suffer sterility mosaic disease transmitted by:",
+    "options": [
+      "Whitefly",
+      "Aphids",
+      "An eriophyid mite",
+      "Leafhoppers"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 223,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: mustard white rust",
+    "q": "White blister-like pustules on the underside of mustard leaves, with malformed inflorescences, indicate white rust caused by:",
+    "options": [
+      "Erysiphe cruciferarum",
+      "Alternaria brassicae",
+      "Albugo candida",
+      "Sclerotinia sclerotiorum"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 224,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: sugarcane red rot",
+    "q": "Splitting a sugarcane stalk lengthwise shows reddened internal tissue with white cross-bands and a sour alcoholic smell. Red rot is caused by:",
+    "options": [
+      "Ustilago scitaminea",
+      "Xanthomonas albilineans",
+      "Fusarium moniliforme",
+      "Colletotrichum falcatum"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 225,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: banana Panama wilt",
+    "q": "Banana leaves yellow from the margins, collapse around the pseudostem, and the vascular strands turn reddish-brown in Panama wilt caused by:",
+    "options": [
+      "Pseudocercospora fijiensis",
+      "Ralstonia solanacearum",
+      "Erwinia carotovora",
+      "Fusarium oxysporum f. sp. cubense"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 226,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: potato late blight",
+    "q": "Water-soaked lesions with white mildew on the underside of potato leaves in cool wet weather, the disease behind the Irish famine, are caused by:",
+    "options": [
+      "Alternaria solani",
+      "Phytophthora infestans",
+      "Rhizoctonia solani",
+      "Streptomyces scabies"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 227,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: tomato bacterial wilt",
+    "q": "Tomato plants wilt suddenly while leaves stay green, and a cut stem suspended in water exudes milky bacterial ooze. Bacterial wilt is caused by:",
+    "options": [
+      "Ralstonia solanacearum",
+      "Xanthomonas vesicatoria",
+      "Clavibacter michiganensis",
+      "Pseudomonas syringae"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 228,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: grape downy mildew",
+    "q": "Yellow oily spots on the upper surface of grape leaves with white downy growth beneath, in humid weather, indicate downy mildew caused by:",
+    "options": [
+      "Erysiphe necator",
+      "Colletotrichum gloeosporioides",
+      "Botrytis cinerea",
+      "Plasmopara viticola"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 229,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: onion purple blotch",
+    "q": "Onion leaves develop purple-centred elliptical lesions with yellow margins that girdle and break the leaf. Purple blotch is caused by:",
+    "options": [
+      "Peronospora destructor",
+      "Colletotrichum gloeosporioides",
+      "Alternaria porri",
+      "Stemphylium vesicarium"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 230,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Pathology: cardamom katte",
+    "q": "Cardamom clumps in Malnad show mosaic streaks on leaves and stunted, non-bearing tillers in 'katte' disease, transmitted by:",
+    "options": [
+      "Whitefly",
+      "Thrips",
+      "Eriophyid mite",
+      "Banana aphid (Pentalonia nigronervosa)"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 231,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: guava population (numerical)",
+    "q": "Guava trees in a meadow-orchard block are planted at 6 m x 6 m spacing. The number of trees per hectare is about:",
+    "options": [
+      "400 trees",
+      "156 trees",
+      "177 trees",
+      "278 trees"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 232,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: sapota population (numerical)",
+    "q": "Sapota (chikoo) is planted at 8 m x 8 m spacing in a square system. The tree population per hectare is about:",
+    "options": [
+      "156 trees",
+      "278 trees",
+      "100 trees",
+      "400 trees"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 233,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: pomegranate population (numerical)",
+    "q": "Pomegranate bushes are spaced 4.5 m between rows and 3 m within the row. The plant population per hectare is about:",
+    "options": [
+      "741 plants",
+      "555 plants",
+      "1,111 plants",
+      "400 plants"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 234,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: mango veneer grafting",
+    "q": "Commercial mango nurseries in Karnataka multiply Alphonso and Banganapalli mainly by which grafting method on seedling rootstocks?",
+    "options": [
+      "Air layering",
+      "T-budding",
+      "Veneer grafting",
+      "Stooling"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 235,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: guava air layering",
+    "q": "Guava plants true to type are commonly propagated by air layering (gootee), in which roots are induced on a ringed branch while it is:",
+    "options": [
+      "Still attached to the mother plant",
+      "Detached and kept in water",
+      "Buried completely in soil",
+      "Grafted onto a rootstock"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 236,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: grape rootstock",
+    "q": "Dogridge rootstock is used for grafting grapevines in peninsular India mainly because it tolerates:",
+    "options": [
+      "Frost",
+      "Waterlogging",
+      "Acid soils only",
+      "Salinity and drought in the soil"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 237,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: Coorg mandarin",
+    "q": "The Coorg mandarin, a GI-tagged loose-skinned orange of Karnataka, is grown mainly in the districts of:",
+    "options": [
+      "Kodagu, Hassan and Chikkamagaluru",
+      "Ballari and Raichur",
+      "Belagavi and Dharwad",
+      "Mysuru and Mandya"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 238,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: drumstick variety",
+    "q": "PKM-1, a popular annual drumstick (moringa) variety propagated by seed, was released from the Horticultural College at:",
+    "options": [
+      "GKVK Bengaluru",
+      "Periyakulam in Tamil Nadu",
+      "IIHR Bengaluru",
+      "Coimbatore"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 239,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: cabbage diamondback moth",
+    "q": "Small green caterpillars that wriggle backward when disturbed and riddle cabbage leaves with holes are larvae of the:",
+    "options": [
+      "Cabbage butterfly",
+      "Helicoverpa armigera",
+      "Diamondback moth (Plutella xylostella)",
+      "Spodoptera litura"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 240,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: rose pruning",
+    "q": "Garden roses in Bengaluru are pruned hard once a year, typically in October-November, mainly to:",
+    "options": [
+      "Remove old wood and induce vigorous flowering shoots",
+      "Prevent all flowering",
+      "Increase plant height",
+      "Control black spot completely"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 241,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: gladiolus propagation",
+    "q": "Gladiolus, grown for cut spikes around Bengaluru, is propagated commercially through underground structures called:",
+    "options": [
+      "Bulbs",
+      "Rhizomes",
+      "Corms",
+      "Runners"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 242,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: precooling",
+    "q": "Removing field heat from harvested vegetables quickly, by forced air or hydro-cooling before transport, is called:",
+    "options": [
+      "Precooling",
+      "Curing",
+      "Degreening",
+      "Waxing"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 243,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: jelly pectin",
+    "q": "Guava jelly sets into a firm gel on cooling mainly because the fruit extract contains sufficient:",
+    "options": [
+      "Starch",
+      "Gelatin",
+      "Agar",
+      "Pectin"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 244,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: banana bunch covering",
+    "q": "Covering developing banana bunches with perforated blue polythene sleeves in commercial plantations mainly protects fruits from:",
+    "options": [
+      "Root diseases",
+      "Sunscorch, dust and insect damage, improving appearance",
+      "Wind lodging",
+      "Nutrient deficiency"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 245,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Horticulture: cardamom queen of spices",
+    "q": "Small cardamom, grown under shade in the evergreen forests of Kodagu and Hassan, is prized in trade as the:",
+    "options": [
+      "Queen of spices",
+      "King of spices",
+      "Golden spice",
+      "Black gold"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 246,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: B:C ratio (numerical)",
+    "q": "A chilli crop returns Rs 1,80,000 per hectare against a total cost of Rs 1,20,000 per hectare. The benefit-cost ratio is:",
+    "options": [
+      "0.67",
+      "2.50",
+      "1.20",
+      "1.50"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 247,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: net return (numerical)",
+    "q": "A groundnut farmer receives Rs 95,000 per hectare from pods and haulms and spends Rs 58,000 per hectare. His net return is:",
+    "options": [
+      "Rs 37,000 per hectare",
+      "Rs 42,000 per hectare",
+      "Rs 1,53,000 per hectare",
+      "Rs 27,000 per hectare"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 248,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: depreciation (numerical)",
+    "q": "A tractor bought for Rs 9,00,000 has a salvage value of Rs 1,00,000 after a useful life of 10 years. By the straight-line method, annual depreciation is:",
+    "options": [
+      "Rs 80,000",
+      "Rs 90,000",
+      "Rs 1,00,000",
+      "Rs 8,00,000"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 249,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: interest (numerical)",
+    "q": "A farmer borrows Rs 50,000 for one season of six months at 12 percent simple interest per annum. The interest payable is:",
+    "options": [
+      "Rs 3,000",
+      "Rs 6,000",
+      "Rs 1,500",
+      "Rs 12,000"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 250,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: law of demand",
+    "q": "Other things remaining the same, when the price of tomatoes rises in the market, the quantity demanded ordinarily:",
+    "options": [
+      "Rises",
+      "Remains exactly the same",
+      "Falls",
+      "First rises then falls"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 251,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: perfect competition",
+    "q": "In a perfectly competitive market for a farm commodity, an individual farmer is a price taker because:",
+    "options": [
+      "The government fixes his price",
+      "No single seller can influence the market price",
+      "Buyers are few",
+      "His produce is branded"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 252,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: farm budgeting",
+    "q": "A complete farm budget, unlike a partial budget, is prepared to estimate costs and returns of:",
+    "options": [
+      "The whole farm plan for a year",
+      "One small change in the plan",
+      "A single enterprise only",
+      "A loan application only"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 253,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Economics: crop insurance premium",
+    "q": "Under PMFBY, the maximum premium payable by farmers for kharif food and oilseed crops is capped at what share of the sum insured?",
+    "options": [
+      "5 percent",
+      "1.5 percent",
+      "10 percent",
+      "2 percent"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 254,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Extension: result demonstration",
+    "q": "A result demonstration on a farmer's field, comparing a new ragi variety with the local one side by side, mainly aims to show:",
+    "options": [
+      "How to perform a skill step by step",
+      "Government schemes",
+      "The superiority of the new practice in yield and income",
+      "Weather forecasts"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 255,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Extension: audio-visual aids",
+    "q": "Charts, models, specimens and projected slides used by an extension worker during a training session are classified as:",
+    "options": [
+      "Mass media",
+      "Audio-visual aids",
+      "Individual methods",
+      "Printed literature only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 256,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Extension: group discussion",
+    "q": "A small group of 15-20 farmers meeting to discuss a common problem like whitefly in cotton, guided by an extension worker, is an example of:",
+    "options": [
+      "Group contact method",
+      "Mass contact method",
+      "Individual contact method",
+      "Farm publication"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 257,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Extension: diffusion",
+    "q": "The spread of a new practice like drip irrigation through a farming community over time, from first awareness to widespread use, is called:",
+    "options": [
+      "Adoption by one farmer",
+      "Diffusion of innovation",
+      "Extension evaluation",
+      "Programme planning"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 258,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Extension: laggards",
+    "q": "In Rogers' adopter categories, the last and most tradition-bound group to adopt a new practice is the:",
+    "options": [
+      "Late majority",
+      "Early majority",
+      "Innovators",
+      "Laggards"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 259,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Extension: feedback",
+    "q": "When farmers tell the extension worker that a recommended seed variety failed on their shallow soils, this information flowing back to the research system is:",
+    "options": [
+      "Feedforward",
+      "Feedback",
+      "Noise",
+      "Encoding"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 260,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Engineering: disc plough",
+    "q": "A disc plough is preferred over a mouldboard plough in hard, dry and trashy soils mainly because its discs:",
+    "options": [
+      "Invert soil more completely",
+      "Need no tractor power",
+      "Roll over obstructions and cut through residue without clogging",
+      "Work only in puddled fields"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 261,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Engineering: drip discharge (numerical)",
+    "q": "A drip lateral has 800 emitters discharging 2 litres per hour each. Running the system for 3 hours delivers:",
+    "options": [
+      "1,600 litres",
+      "4,800 litres",
+      "2,400 litres",
+      "9,600 litres"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 262,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Engineering: sprayer calibration (numerical)",
+    "q": "A knapsack sprayer with a 16-litre tank covers 400 square metres per tank. To spray one hectare, the number of tankfuls needed is:",
+    "options": [
+      "16",
+      "25",
+      "40",
+      "10"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 263,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Engineering: power tiller",
+    "q": "A power tiller, popular with small farmers in Karnataka's paddy tracts, is essentially a:",
+    "options": [
+      "Self-propelled combine",
+      "Stationary thresher",
+      "Bullock-drawn plough",
+      "Walking-type tractor guided by handles"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 264,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Engineering: solar dryer",
+    "q": "A solar tunnel dryer for chillies and turmeric improves over open sun drying mainly by:",
+    "options": [
+      "Using electricity",
+      "Keeping out dust, insects and rain while raising drying temperature",
+      "Freezing the produce",
+      "Adding preservatives"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 265,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Animal husbandry: Deoni cattle",
+    "q": "Deoni, a dual-purpose cattle breed with spotted coat found in Bidar district and adjoining Maharashtra, is valued for:",
+    "options": [
+      "Wool production",
+      "Racing",
+      "Both milk and draught work",
+      "Only beef"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 266,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Animal husbandry: brucellosis",
+    "q": "Brucellosis in cattle, causing abortions in late pregnancy and retained placenta, is caused by bacteria of the genus:",
+    "options": [
+      "Pasteurella",
+      "Brucella",
+      "Bacillus",
+      "Clostridium"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 267,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Animal husbandry: milk fat (numerical)",
+    "q": "A farmer sells 20 litres of milk testing 4.5 percent fat. The quantity of fat in the milk is about:",
+    "options": [
+      "0.9 kg",
+      "4.5 kg",
+      "0.45 kg",
+      "9 kg"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 268,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Animal husbandry: layer feed (numerical)",
+    "q": "A layer hen eats about 110 grams of feed a day. A flock of 500 layers needs roughly how much feed per day?",
+    "options": [
+      "11 kg",
+      "55 kg",
+      "110 kg",
+      "5.5 kg"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 269,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Animal husbandry: deworming",
+    "q": "Regular deworming of calves and adult cattle, especially before and after the monsoon, is practised to control:",
+    "options": [
+      "Ticks only",
+      "Mastitis",
+      "Internal parasites such as roundworms and flukes",
+      "Foot-and-mouth disease"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 270,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Animal husbandry: colostrum",
+    "q": "A newborn calf should receive colostrum within the first hours of birth mainly because it provides:",
+    "options": [
+      "Only water",
+      "Roughage for the rumen",
+      "Antibodies that protect against infections",
+      "Vitamin D alone"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 271,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Microbiology: PSB and KSB",
+    "q": "Potash-mobilising bacteria (KMB) used as biofertilisers help crops by releasing potassium from:",
+    "options": [
+      "The atmosphere",
+      "Insoluble mineral forms in the soil",
+      "Irrigation water",
+      "Crop residues only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 272,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Microbiology: compost microbes",
+    "q": "During composting of farm waste, the heap heats up to 55-65 degrees Celsius in the early stage mainly due to:",
+    "options": [
+      "Sunlight alone",
+      "Chemical fertilisers",
+      "Rapid microbial decomposition releasing heat",
+      "Earthworm activity"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 273,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Microbiology: nitrogen cycle nitrification",
+    "q": "In the soil nitrogen cycle, Nitrosomonas and Nitrobacter convert ammonium first to nitrite and then to:",
+    "options": [
+      "Nitrate",
+      "Ammonia",
+      "Nitrogen gas",
+      "Urea"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 274,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Microbiology: denitrification",
+    "q": "In waterlogged paddy soil, nitrate fertiliser can be lost as nitrogen gas through the microbial process of:",
+    "options": [
+      "Denitrification",
+      "Nitrification",
+      "Ammonification",
+      "Nitrogen fixation"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 275,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Microbiology: biofertiliser quality",
+    "q": "A packet of Rhizobium culture for tur seed should not be mixed directly with chemical fertiliser or pesticide because these:",
+    "options": [
+      "Make the culture multiply faster",
+      "Kill the living bacterial cells in the culture",
+      "Change the seed colour",
+      "Increase seed size"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 276,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Physiology: ethylene fruit ripening",
+    "q": "The gaseous plant hormone that triggers ripening of mango and banana and is used commercially in ripening chambers is:",
+    "options": [
+      "Auxin",
+      "Ethylene",
+      "Gibberellin",
+      "Cytokinin"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 277,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Physiology: vernalisation",
+    "q": "Winter wheat sown in spring fails to flower unless seedlings first experience a period of low temperature. This requirement is called:",
+    "options": [
+      "Photoperiodism",
+      "Dormancy",
+      "Vernalisation",
+      "Senescence"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 278,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Physiology: photoperiodism",
+    "q": "Soybean varieties flower when days become shorter than a critical length, so soybean is classified as a:",
+    "options": [
+      "Short-day plant",
+      "Long-day plant",
+      "Day-neutral plant",
+      "CAM plant"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 279,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Physiology: transpiration ratio",
+    "q": "The transpiration ratio of a crop expresses the quantity of water transpired to produce:",
+    "options": [
+      "One unit of dry matter",
+      "One kilogram of seed only",
+      "One litre of sap",
+      "One unit of leaf area"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 280,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Physiology: chlorophyll fluorescence",
+    "q": "A leaf's chlorophyll absorbs mainly blue and red light and reflects green light, which is why most leaves appear:",
+    "options": [
+      "Red",
+      "Green",
+      "Blue",
+      "Yellow"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 281,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Weed science: Eichhornia",
+    "q": "Water hyacinth (Eichhornia crassipes) chokes tanks and canals mainly because it:",
+    "options": [
+      "Multiplies rapidly by offsets and forms dense floating mats",
+      "Has deep tap roots",
+      "Produces toxic seeds eaten by fish",
+      "Grows only in saline water"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 282,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Weed science: herbicide calculation (numerical)",
+    "q": "Glyphosate is to be applied at 1.0 kg active ingredient per hectare using a 41 percent soluble liquid formulation. The product required per hectare is about:",
+    "options": [
+      "0.41 kg",
+      "4.1 kg",
+      "1.41 kg",
+      "2.44 kg (about 2.4 litres)"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 283,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Weed science: selective herbicide",
+    "q": "2,4-D sprayed on a wheat field kills broad-leaved weeds like Chenopodium but spares the wheat, so it is a:",
+    "options": [
+      "Non-selective herbicide",
+      "Selective herbicide",
+      "Soil sterilant",
+      "Fumigant"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 284,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Weed science: weed seed bank",
+    "q": "Even after a field is kept weed-free for a season, new weeds emerge next year mainly from:",
+    "options": [
+      "Seeds produced by the crop",
+      "Dormant weed seeds stored in the soil seed bank",
+      "Fertiliser bags",
+      "Irrigation water only"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 285,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Weed science: allelopathy",
+    "q": "Eucalyptus leaf litter and sorghum residues suppress germination of some weeds beneath them through release of growth-inhibiting chemicals, a phenomenon called:",
+    "options": [
+      "Parasitism",
+      "Competition for light only",
+      "Allelopathy",
+      "Symbiosis"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 286,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Irrigation: depth-volume (numerical)",
+    "q": "A farmer applies 6 cm depth of irrigation over a 1.5 hectare maize field. The volume of water applied is:",
+    "options": [
+      "900 cubic metres",
+      "600 cubic metres",
+      "1,500 cubic metres",
+      "90 cubic metres"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 287,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Irrigation: border strip",
+    "q": "Border-strip irrigation, with long parallel strips separated by low bunds, is best suited to:",
+    "options": [
+      "Widely spaced orchards",
+      "Paddy in level basins",
+      "Close-growing crops like wheat and fodder on gentle slopes",
+      "Vegetables on steep hills"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 288,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Irrigation: furrow irrigation",
+    "q": "In furrow irrigation of sugarcane and cotton, water flows in small channels between ridges, which mainly helps by:",
+    "options": [
+      "Flooding the whole surface",
+      "Increasing salinity",
+      "Reducing evaporation and keeping the ridge top dry",
+      "Wetting the foliage"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 289,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Irrigation: conjunctive use",
+    "q": "Using canal water and groundwater together in a planned way in a command area is called:",
+    "options": [
+      "Conjunctive use of water",
+      "Fertigation",
+      "Water harvesting",
+      "Drainage"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 290,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Irrigation: sprinkler uniformity",
+    "q": "A sprinkler system is judged efficient when the water collected in catch cans across the field is:",
+    "options": [
+      "Maximum near the sprinkler",
+      "Zero at the edges",
+      "Nearly uniform in depth",
+      "Applied only at noon"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 291,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Organic farming: jeevamrit",
+    "q": "Jeevamrit, prepared from cow dung, cow urine, jaggery and pulse flour, is used in natural farming mainly as a:",
+    "options": [
+      "Chemical pesticide",
+      "Microbial culture to enrich soil biology",
+      "Herbicide",
+      "Seed dressing fungicide"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 292,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Organic farming: crop rotation",
+    "q": "Rotating ragi with tur or groundnut instead of growing ragi continuously helps organic farmers chiefly by:",
+    "options": [
+      "Increasing weed seed bank",
+      "Depleting soil nitrogen",
+      "Breaking pest and disease cycles and restoring soil fertility",
+      "Raising soil salinity"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 293,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Organic farming: buffer zone",
+    "q": "An organic farm maintains a buffer strip of trees or a fallow border next to a conventionally sprayed field mainly to:",
+    "options": [
+      "Prevent spray drift and contamination of organic produce",
+      "Attract more pests",
+      "Increase wind speed",
+      "Shade the whole crop"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 294,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Marketing: MSP",
+    "q": "The Minimum Support Price announced by the government for paddy and wheat assures farmers:",
+    "options": [
+      "A fixed retail price in shops",
+      "Free transport to mandis",
+      "Guaranteed export",
+      "A floor price at which government agencies will procure the produce"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 295,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Marketing: cold storage",
+    "q": "Potato and onion cold storages help farmers and traders mainly by:",
+    "options": [
+      "Ripening the produce faster",
+      "Increasing sugar content",
+      "Removing all moisture",
+      "Extending storage life so produce can be sold when prices improve"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 296,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Marketing: price spread",
+    "q": "The difference between the price paid by the consumer and the price received by the farmer for the same produce is called the:",
+    "options": [
+      "Marketable surplus",
+      "Price elasticity",
+      "Price spread",
+      "Break-even price"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 297,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Statistics: mean (numerical)",
+    "q": "Grain yields of five ragi plots are 30, 34, 38, 42 and 36 quintals per hectare. The mean yield is:",
+    "options": [
+      "34 q/ha",
+      "36 q/ha",
+      "38 q/ha",
+      "40 q/ha"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 298,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Statistics: median (numerical)",
+    "q": "Plant heights in a trial, arranged in order, are 110, 115, 120, 125 and 160 cm. The median height is:",
+    "options": [
+      "120 cm",
+      "126 cm",
+      "115 cm",
+      "125 cm"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 299,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Agroforestry: home garden",
+    "q": "A multi-storeyed home garden around a house in coastal Karnataka, with coconut above, banana and pepper in the middle and vegetables below, is an example of:",
+    "options": [
+      "Agrisilviculture with vertical stratification",
+      "Monoculture",
+      "Shifting cultivation",
+      "Pasture management"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 300,
+    "subject": "Paper-2: Specific Paper (Agriculture)",
+    "topic": "Environment: soil erosion",
+    "q": "Soil washed away from sloping fields during heavy rain, silting up tanks downstream, is a loss chiefly of:",
+    "options": [
+      "Subsoil rock",
+      "Fertile topsoil rich in nutrients and organic matter",
+      "Groundwater",
+      "Crop residue only"
+    ],
+    "correct": 2
+  }
+]

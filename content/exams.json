@@ -99012,7 +99012,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "uiic-assistant-model-1"
  },
  {
   "slug": "mancherial-anganwadi-teacher-helper-2026",
@@ -99806,7 +99807,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "du-non-teaching-model-1"
  },
  {
   "slug": "orissa-high-court-law-reporter-2026",

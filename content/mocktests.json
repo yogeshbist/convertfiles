@@ -10552,5 +10552,67 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 90 questions were written by ConvertFiles on the <b>official written pattern</b> of BPSC Exploration & Excavation Officer (Advertisement No. 27/2026): Paper-I Ancient Indian Political & Cultural History (up to 1206 CE) 45 questions/45 marks/60 minutes and Paper-II Iconography, Epigraphy, Numismatics, Museology & Archaeology 45 questions/45 marks/60 minutes, followed by a 10-mark interview. The two papers are combined into one 120-minute practice test here. In the actual exam every question has <b>five options (A–E)</b>: choose E if you do not want to answer, and leaving all five blank deducts <b>1/3 mark</b>; the advertisement does not separately state a deduction for a wrong A–D choice, so −1/3 on a wrong answer here is only an approximation — read the admit-card instructions. Paper-II's internal topic split is our <b>model division</b>. These are <b>NOT</b> BPSC's actual (previous-year) questions.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 90 questions ConvertFiles ne BPSC Exploration & Excavation Officer (Advertisement No. 27/2026) ke <b>official written pattern</b> par khud banaye hain: Paper-I Prachin Bharatiya Rajnaitik evam Sanskritik Itihas (1206 CE tak) 45 sawal/45 ank/60 minute aur Paper-II Murti Vigyan, Abhilekh, Sikka, Sangrahalaya evam Puratatva Vigyan 45 sawal/45 ank/60 minute, phir 10 ank ka interview. Dono papers yahan ek 120-minute practice test me jode gaye hain. Asal exam me har sawal ke <b>paanch vikalp (A–E)</b> hote hain: jawab na dena ho to E chunen, aur paanchon khaali chhodne par <b>1/3 ank</b> kat-ta hai; galat A–D chunav par katauti advertisement me alag se nahi likhi hai, isliye yahan galat jawab par −1/3 sirf anumaan hai — admit-card instructions zaroor padhen. Paper-II ke andar ka topic bantwara hamara <b>model division</b> hai. Ye BPSC ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "uiic-assistant-model-1",
+  "exam_slug": "uiic-assistant-2026",
+  "kind": "model",
+  "title_en": "UIIC Assistant Tier-I Prelims — Model Paper 1 (Sample Test)",
+  "title_hi": "UIIC Assistant Tier-I Prelims — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "UIIC Assistant Prelims",
+  "paper_en": "Model paper (sample test) on the official Tier-I Preliminary pattern · English Language 30 · Numerical Ability 35 · Reasoning Ability 35 · 100 questions · 100 marks · 60 minutes",
+  "paper_hi": "Official Tier-I Preliminary pattern par bana model paper (sample test) · English Language 30 · Numerical Ability 35 · Reasoning Ability 35 · 100 sawal · 100 ank · 60 minute",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/uiic-assistant-model-1.json",
+  "sections": [
+   [
+    "English Language",
+    30
+   ],
+   [
+    "Numerical Ability",
+    35
+   ],
+   [
+    "Reasoning Ability",
+    35
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Tier-I Preliminary pattern</b> of UIIC Assistant (Ref. No. HO:HRM:REC:ASST:1:2026 dated 24/12/2026): English Language 30, Numerical Ability 35 and Reasoning Ability 35 questions, 100 marks in 60 minutes, with one-fourth of a question's marks deducted for a wrong answer and no penalty for leaving a question blank. In the actual exam each section has a separate 20-minute timer and the Prelims is qualifying only — its marks do not count in the final merit; this practice test runs on one 60-minute timer. These are <b>NOT</b> UIIC's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne UIIC Assistant (Ref. No. HO:HRM:REC:ASST:1:2026 dated 24/12/2026) ke <b>official Tier-I Preliminary pattern</b> par khud banaye hain: English Language 30, Numerical Ability 35 aur Reasoning Ability 35 sawal, 60 minute me 100 ank, galat jawab par us sawal ke ankon ka ek-chauthai katauti aur khaali chhodne par koi katauti nahi. Asal exam me har section ka alag 20-minute timer hota hai aur Prelims sirf qualifying hai — uske ank final merit me nahi judte; ye practice test ek 60-minute timer par chalta hai. Ye UIIC ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "du-non-teaching-model-1",
+  "exam_slug": "delhi-university-non-teaching-2026",
+  "kind": "model",
+  "title_en": "Delhi University Non-Teaching Preliminary Test — Model Paper 1 (Sample Test)",
+  "title_hi": "Delhi University Non-Teaching Preliminary Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "DU Non-Teaching Prelims",
+  "paper_en": "Model paper (sample test) on the official Preliminary pattern · Domain Knowledge 45 · Reasoning Ability 35 · Mathematical Ability 35 · Administration of Higher Educational Institutions 35 · 150 questions · 180 minutes",
+  "paper_hi": "Official Preliminary pattern par bana model paper (sample test) · Domain Knowledge 45 · Reasoning Ability 35 · Mathematical Ability 35 · Administration of Higher Educational Institutions 35 · 150 sawal · 180 minute",
+  "minutes": 180,
+  "neg": "0.25",
+  "data": "mock/du-non-teaching-model-1.json",
+  "sections": [
+   [
+    "Domain Knowledge (General Laboratory Science)",
+    45
+   ],
+   [
+    "Reasoning Ability",
+    35
+   ],
+   [
+    "Mathematical Ability",
+    35
+   ],
+   [
+    "Administration of Higher Educational Institutions",
+    35
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official Preliminary pattern</b> of Delhi University Non-Teaching (Advt. No. R&P/328/2026): Domain Knowledge 45, Reasoning Ability 35, Mathematical Ability 35 and Administration of Higher Educational Institutions 35 questions in 3 hours, for shortlisting only. In the actual exam every question carries <b>2 marks (300 total)</b> and <b>0.5 mark</b> is deducted for a wrong answer; this practice test uses 1 mark per question with −0.25, the same one-fourth penalty ratio. <b>Domain caveat:</b> in the actual exam Domain Knowledge follows the qualifying-degree syllabus of your post and department — this model's Domain section is on <b>General Laboratory Science</b> (common to the 79 non-computer posts); the 33 Computers posts will have a different domain, while the other 105 questions are common for everyone. These are <b>NOT</b> the University's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 150 questions ConvertFiles ne Delhi University Non-Teaching (Advt. No. R&P/328/2026) ke <b>official Preliminary pattern</b> par khud banaye hain: Domain Knowledge 45, Reasoning Ability 35, Mathematical Ability 35 aur Administration of Higher Educational Institutions 35 sawal, 3 ghante me, sirf shortlisting ke liye. Asal exam me har sawal <b>2 ank (kul 300)</b> ka hota hai aur galat jawab par <b>0.5 ank</b> kat-ta hai; is practice test me har sawal 1 ank ka hai aur −0.25 katauti hai, wahi ek-chauthai anupaat. <b>Domain caveat:</b> asal exam me Domain Knowledge aapki post aur department ke qualifying-degree syllabus par hota hai — is model ka Domain section <b>General Laboratory Science</b> par hai (79 non-computer posts ke liye common); 33 Computers posts ka domain alag hoga, baaki 105 sawal sabke liye common hain. Ye University ke asal (previous-year) questions <b>NAHI</b> hain."
  }
 ]

@@ -28949,13 +28949,13 @@
   "board_en": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
   "board_hi": "उत्तर प्रदेश शिक्षा सेवा चयन आयोग (UPESSC)",
   "dates": {
-   "apply_end": "2026-12-23",
+   "apply_end": "2026-12-30",
    "apply_start": "2026-11-24",
-   "correction_end": "2026-12-27",
+   "correction_end": "2027-01-03",
    "correction_start": null,
    "exam": "26–27 February 2027",
    "exam_hi": "26–27 फ़रवरी 2027",
-   "fee_end": "2026-12-23"
+   "fee_end": "2026-12-30"
   },
   "en": {
    "checklist": [
@@ -28977,14 +28977,14 @@
     "Do not try to apply before 24 November 2026 — the UPTET window opens on that day.",
     "Do not pay any fee on any site other than the UPESSC OTR portal.",
     "Do not treat UPTET as a job — it is an eligibility test; teacher vacancies are advertised separately.",
-    "Do not wait for the last day — the portal closes on 23 December 2026."
+    "Do not wait for the last day — the portal closes on 30 December 2026 (extended)."
    ],
    "dos": [
     "Read the detailed advertisement (Advt No. 10/2026) on upessc.up.gov.in on 24 November 2026 before applying.",
     "Complete your One Time Registration (OTR) on apply.upessc.org first — the form cannot be filled without it.",
-    "Apply only on the UPESSC OTR portal (apply.upessc.org) between 24 November and 23 December 2026.",
+    "Apply only on the UPESSC OTR portal (apply.upessc.org) between 24 November and 30 December 2026 (extended).",
     "Keep your degree, D.El.Ed/BTC or B.Ed certificates and a recent photo ready before the form opens.",
-    "Use the correction window (till 27 December 2026) to fix any mistake — after that no change is allowed."
+    "Use the correction window (till 3 January 2027) to fix any mistake — after that no change is allowed."
    ],
    "eligibility": [
     "Primary Level (Classes I–V): Bachelor's degree in any stream + 2-year D.El.Ed (BTC) / D.Ed / Special D.El.Ed (BTC) / D.El.Ed (Urdu) / B.El.Ed, or Bachelor's degree + Diploma in Teaching from AMU, Aligarh. Final-year appearing candidates can also apply.",
@@ -28998,7 +28998,7 @@
      "q": "UPTET February 2027 me kitni vacancies hain?"
     },
     {
-     "a": "Online आवेदन 24 नवंबर से 23 दिसंबर 2026 तक। Fee ₹1,000 (General/OBC/EWS), ₹500 (SC/ST) aur ₹300 (PH/दिव्यांग) है। Correction 27 दिसंबर 2026 तक (fee ₹200)।",
+     "a": "Online आवेदन 24 नवंबर से 30 दिसंबर 2026 तक (last date बढ़ाई गई)। Fee ₹1,000 (General/OBC/EWS), ₹500 (SC/ST) aur ₹300 (PH/दिव्यांग) है। Correction 3 जनवरी 2027 तक (fee ₹200)।",
      "q": "UPTET February 2027 ki last date aur fee kya hai?"
     },
     {
@@ -29011,9 +29011,9 @@
     }
    ],
    "fees": [
-    "₹1,000 for General/OBC/EWS candidates — pay online by 23 December 2026.",
+    "₹1,000 for General/OBC/EWS candidates — pay online by 30 December 2026 (extended).",
     "₹500 for SC/ST candidates; ₹300 for PH (Divyang) candidates.",
-    "Correction of the application is allowed till 27 December 2026 (correction fee ₹200)."
+    "Correction of the application is allowed till 3 January 2027 (correction fee ₹200)."
    ],
    "fees_short": "₹1,000",
    "kit": [
@@ -29032,17 +29032,17 @@
     "OTR kiye bina form bharne ki koshish karna",
     "UPTET ko naukri samajh lena (ye eligibility test hai)",
     "24 नवंबर से पहले apply karne ki koshish karna (portal 24 नवंबर ko khulta hai)",
-    "Correction window (27 दिसंबर tak) miss karna"
+    "Correction window (3 जनवरी 2027 tak) miss karna"
    ],
    "name": "UPTET February 2027 (UP Teacher Eligibility Test)",
    "qual": "Bachelor's degree + 2-year D.El.Ed/BTC (Primary); Bachelor's/Master's + B.Ed or equivalent (Junior)",
    "specs": [
     "UPTET February 2027 is an eligibility test, not a vacancy recruitment — there is no post count. Passing it makes you eligible to apply for teacher posts in Uttar Pradesh.",
-    "Online applications 24 November–23 December 2026 on the UPESSC One Time Registration (OTR) portal, apply.upessc.org. Complete OTR first — without OTR you cannot fill the form.",
+    "Online applications 24 November–30 December 2026 (extended) on the UPESSC One Time Registration (OTR) portal, apply.upessc.org. Complete OTR first — without OTR you cannot fill the form.",
     "Exam on 26–27 February 2027 (Primary Level and Junior Level, in Hindi, English, Urdu and Sanskrit mediums). The detailed advertisement (Advt No. 10/2026) is published on upessc.up.gov.in on 24 November 2026.",
     "Primary Level (Classes I–V): Bachelor's degree in any stream with a 2-year D.El.Ed (BTC) / D.Ed / Special D.El.Ed (BTC) / D.El.Ed (Urdu) / B.El.Ed, or Bachelor's degree with a Diploma in Teaching from AMU, Aligarh (final-year appearing candidates also eligible).",
     "Junior Level (Classes VI–VIII): Bachelor's degree with a 2-year D.El.Ed (BTC); or Bachelor's/Master's degree with 50% marks + B.Ed / B.Ed (Special); or 10+2 with 50% marks + 4-year B.El.Ed / B.Sc Ed; or Bachelor's with 45% marks / Master's degree + B.Ed as per NCTE norms (final-year appearing candidates also eligible).",
-    "Correction window: till 27 December 2026 (fee ₹200).",
+    "Correction window: till 3 January 2027 (fee ₹200).",
     "All facts above are taken from the UPESSC short notice for UPTET Advt No. 10/2026, dated 18 November 2026 (Letter No. 3585/42(2026)/Adhiyachan (Vigyapan)/2026-27)."
    ],
    "steps": [
@@ -29050,10 +29050,10 @@
     "apply.upessc.org par One Time Registration (OTR) पूरा करें — mobile number aur OTP se।",
     "OTR login se UPTET February 2027 ka form भरें — Primary ya Junior level चुनें।",
     "Photo, signature aur documents upload करें।",
-    "₹1,000 (Gen/OBC/EWS), ₹500 (SC/ST) ya ₹300 (PH) fee online भरें — 23 दिसंबर 2026 तक।",
-    "Form submit करें aur confirmation save करें। Correction 27 दिसंबर 2026 tak kar sakte hain।"
+    "₹1,000 (Gen/OBC/EWS), ₹500 (SC/ST) ya ₹300 (PH) fee online भरें — 30 दिसंबर 2026 तक।",
+    "Form submit करें aur confirmation save करें। Correction 3 जनवरी 2027 tak kar sakte hain।"
    ],
-   "tagline": "UP Teacher Eligibility Test for Primary (I–V) and Junior (VI–VIII) levels — exam on 26–27 February 2027; apply 24 November–23 December 2026."
+   "tagline": "UP Teacher Eligibility Test for Primary (I–V) and Junior (VI–VIII) levels — exam on 26–27 February 2027; apply 24 November–30 December 2026 (extended)."
   },
   "guide": {
    "en": null,
@@ -29079,14 +29079,14 @@
     "24 नवंबर 2026 से पहले apply करने की कोशिश न करें — UPTET window उसी दिन खुलती है।",
     "UPESSC OTR portal के अलावा किसी और site पर fee न भरें।",
     "UPTET को नौकरी न समझें — ये eligibility test है; शिक्षक की vacancy अलग से निकलती है।",
-    "आखिरी दिन का इंतज़ार न करें — portal 23 दिसंबर 2026 को बंद हो जाता है।"
+    "आखिरी दिन का इंतज़ार न करें — portal 30 दिसंबर 2026 को बंद हो जाता है।"
    ],
    "dos": [
     "Apply करने से पहले 24 नवंबर 2026 को upessc.up.gov.in पर विस्तृत विज्ञापन (Advt No. 10/2026) पढ़ें।",
     "पहले apply.upessc.org पर One Time Registration (OTR) पूरा करें — इसके बिना form नहीं भरेगा।",
-    "सिर्फ UPESSC OTR portal (apply.upessc.org) पर 24 नवंबर से 23 दिसंबर 2026 के बीच apply करें।",
+    "सिर्फ UPESSC OTR portal (apply.upessc.org) पर 24 नवंबर से 30 दिसंबर 2026 के बीच apply करें।",
     "Form खुलने से पहले degree, D.El.Ed/BTC या B.Ed certificates और हाल की photo तैयार रखें।",
-    "Correction window (27 दिसंबर 2026 तक) में कोई गलती ठीक कर लें — उसके बाद बदलाव नहीं होगा।"
+    "Correction window (3 जनवरी 2027 तक) में कोई गलती ठीक कर लें — उसके बाद बदलाव नहीं होगा।"
    ],
    "eligibility": [
     "प्राथमिक स्तर (कक्षा I–V): किसी भी stream में स्नातक + 2 वर्षीय D.El.Ed (BTC) / D.Ed / Special D.El.Ed (BTC) / D.El.Ed (उर्दू) / B.El.Ed, या स्नातक + AMU, अलीगढ़ से Diploma in Teaching। Final-year appearing उम्मीदवार भी apply कर सकते हैं।",
@@ -29100,7 +29100,7 @@
      "q": "UPTET February 2027 me kitni vacancies hain?"
     },
     {
-     "a": "Online आवेदन 24 नवंबर से 23 दिसंबर 2026 तक। Fee ₹1,000 (General/OBC/EWS), ₹500 (SC/ST) aur ₹300 (PH/दिव्यांग) है। Correction 27 दिसंबर 2026 तक (fee ₹200)।",
+     "a": "Online आवेदन 24 नवंबर से 30 दिसंबर 2026 तक (last date बढ़ाई गई)। Fee ₹1,000 (General/OBC/EWS), ₹500 (SC/ST) aur ₹300 (PH/दिव्यांग) है। Correction 3 जनवरी 2027 तक (fee ₹200)।",
      "q": "UPTET February 2027 ki last date aur fee kya hai?"
     },
     {
@@ -29113,9 +29113,9 @@
     }
    ],
    "fees": [
-    "₹1,000 General/OBC/EWS उम्मीदवारों के लिए — 23 दिसंबर 2026 तक online भरें।",
+    "₹1,000 General/OBC/EWS उम्मीदवारों के लिए — 30 दिसंबर 2026 तक online भरें।",
     "₹500 SC/ST उम्मीदवारों के लिए; ₹300 PH (दिव्यांग) उम्मीदवारों के लिए।",
-    "आवेदन में सुधार 27 दिसंबर 2026 तक कर सकते हैं (correction fee ₹200)।"
+    "आवेदन में सुधार 3 जनवरी 2027 तक कर सकते हैं (correction fee ₹200)।"
    ],
    "fees_short": "₹1,000",
    "kit": [
@@ -29134,17 +29134,17 @@
     "OTR kiye bina form bharne ki koshish karna",
     "UPTET ko naukri samajh lena (ye eligibility test hai)",
     "24 नवंबर से पहले apply karne ki koshish karna (portal 24 नवंबर ko khulta hai)",
-    "Correction window (27 दिसंबर tak) miss karna"
+    "Correction window (3 जनवरी 2027 tak) miss karna"
    ],
    "name": "UPTET फ़रवरी 2027 (UP शिक्षक पात्रता परीक्षा)",
    "qual": "स्नातक + 2 वर्षीय D.El.Ed/BTC (प्राथमिक); स्नातक/स्नातकोत्तर + B.Ed या समकक्ष (जूनियर)",
    "specs": [
     "UPTET फ़रवरी 2027 एक पात्रता परीक्षा (eligibility test) है, vacancy वाली भर्ती नहीं — इसमें कोई पद संख्या नहीं होती। इसे पास करने पर आप UP में शिक्षक पदों के लिए पात्र हो जाते हैं।",
-    "Online आवेदन 24 नवंबर–23 दिसंबर 2026, UPESSC One Time Registration (OTR) portal apply.upessc.org पर। पहले OTR पूरा करें — OTR के बिना form नहीं भर सकते।",
+    "Online आवेदन 24 नवंबर–30 दिसंबर 2026 (बढ़ाया गया), UPESSC One Time Registration (OTR) portal apply.upessc.org पर। पहले OTR पूरा करें — OTR के बिना form नहीं भर सकते।",
     "परीक्षा 26–27 फ़रवरी 2027 को (प्राथमिक स्तर और जूनियर स्तर, हिंदी, अंग्रेज़ी, उर्दू और संस्कृत माध्यम में)। विस्तृत विज्ञापन (Advt No. 10/2026) 24 नवंबर 2026 को upessc.up.gov.in पर आएगा।",
     "प्राथमिक स्तर (कक्षा I–V): किसी भी stream में स्नातक + 2 वर्षीय D.El.Ed (BTC) / D.Ed / Special D.El.Ed (BTC) / D.El.Ed (उर्दू) / B.El.Ed, या स्नातक + AMU, अलीगढ़ से Diploma in Teaching (final-year appearing भी पात्र)।",
     "जूनियर स्तर (कक्षा VI–VIII): स्नातक + 2 वर्षीय D.El.Ed (BTC); या 50% अंकों के साथ स्नातक/स्नातकोत्तर + B.Ed / B.Ed (Special); या 10+2 में 50% अंक + 4 वर्षीय B.El.Ed / B.Sc Ed; या 45% अंकों के साथ स्नातक / स्नातकोत्तर + B.Ed (NCTE norms के अनुसार; final-year appearing भी पात्र)।",
-    "Correction window: 27 दिसंबर 2026 तक (fee ₹200)।",
+    "Correction window: 3 जनवरी 2027 तक (fee ₹200)।",
     "ऊपर के सभी तथ्य UPESSC के UPTET Advt No. 10/2026 के short notice, दिनांक 18 नवंबर 2026 (Letter No. 3585/42(2026)/Adhiyachan (Vigyapan)/2026-27) से लिए गए हैं।"
    ],
    "steps": [
@@ -29152,10 +29152,10 @@
     "apply.upessc.org par One Time Registration (OTR) पूरा करें — mobile number aur OTP se।",
     "OTR login se UPTET February 2027 ka form भरें — Primary ya Junior level चुनें।",
     "Photo, signature aur documents upload करें।",
-    "₹1,000 (Gen/OBC/EWS), ₹500 (SC/ST) ya ₹300 (PH) fee online भरें — 23 दिसंबर 2026 तक।",
-    "Form submit करें aur confirmation save करें। Correction 27 दिसंबर 2026 tak kar sakte hain।"
+    "₹1,000 (Gen/OBC/EWS), ₹500 (SC/ST) ya ₹300 (PH) fee online भरें — 30 दिसंबर 2026 तक।",
+    "Form submit करें aur confirmation save करें। Correction 3 जनवरी 2027 tak kar sakte hain।"
    ],
-   "tagline": "प्राथमिक (I–V) और जूनियर (VI–VIII) स्तर के लिए UP शिक्षक पात्रता परीक्षा — परीक्षा 26–27 फ़रवरी 2027; आवेदन 24 नवंबर–23 दिसंबर 2026।"
+   "tagline": "प्राथमिक (I–V) और जूनियर (VI–VIII) स्तर के लिए UP शिक्षक पात्रता परीक्षा — परीक्षा 26–27 फ़रवरी 2027; आवेदन 24 नवंबर–30 दिसंबर 2026 (बढ़ाया गया)।"
   },
   "links": {
    "apply": "https://apply.upessc.org/",
@@ -56454,7 +56454,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "icar-nbss-lup-walk-in-2026",
@@ -58475,7 +58476,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "dvc-executive-trainee-gate-2025",
@@ -66226,7 +66228,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "cmat-2027",
@@ -75925,7 +75928,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "ucms-senior-resident-2026",
@@ -76959,7 +76963,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "gail-vijaipur-medical-consultants-2026",
@@ -88834,7 +88839,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "kgmu-junior-resident-non-pg-2026",

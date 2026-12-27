@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "Find the next number in the series: 6, 11, 20, 37, 66, ?",
+  "options": [
+   "101",
+   "105",
+   "111",
+   "121"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 2,
+  "subject": "Test of Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "In a code, each letter is replaced by the letter opposite it in the alphabet (A with Z, B with Y, and so on). How is LOAN written in this code?",
+  "options": [
+   "OLZN",
+   "OLZM",
+   "PKZM",
+   "OLAM"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "Test of Reasoning",
+  "topic": "Blood Relations",
+  "q": "Meena is the sister of Rohit, and Rohit is the father of Kavita. How is Meena related to Kavita?",
+  "options": [
+   "Maternal aunt",
+   "Mother",
+   "Sister",
+   "Paternal aunt"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "Test of Reasoning",
+  "topic": "Direction Sense",
+  "q": "A man walks 9 km towards the South, then turns right and walks 12 km. What is the straight-line distance between his starting point and his final point?",
+  "options": [
+   "15 km",
+   "21 km",
+   "12 km",
+   "18 km"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 5,
+  "subject": "Test of Reasoning",
+  "topic": "Seating Arrangement",
+  "q": "Six trainees Meera, Arun, Kavita, Rohit, Sana and Vikram sit in a row facing North. Meera is at the extreme left end, Kavita is third from the left, Arun sits immediately to the left of Kavita, Vikram is at the extreme right end and Sana sits immediately to the left of Vikram. Who sits fourth from the left?",
+  "options": [
+   "Arun",
+   "Sana",
+   "Rohit",
+   "Kavita"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "Test of Reasoning",
+  "topic": "Inequalities",
+  "q": "Four quantities satisfy A > B, B >= C and D < C. Which comparison is definitely true?",
+  "options": [
+   "A = D",
+   "A > D",
+   "D > B",
+   "C > A"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "Test of Reasoning",
+  "topic": "Syllogism",
+  "q": "All savings accounts in this bank earn interest. Account number 4521 is a savings account in this bank. Which conclusion definitely follows?",
+  "options": [
+   "Account 4521 earns no interest",
+   "All accounts earn interest",
+   "Some savings accounts earn no interest",
+   "Account 4521 earns interest"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 8,
+  "subject": "Test of Reasoning",
+  "topic": "Odd One Out",
+  "q": "Four of the numbers 23, 29, 31, 37 and 39 are prime numbers. Which one is not prime?",
+  "options": [
+   "39",
+   "23",
+   "31",
+   "37"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 9,
+  "subject": "Test of Reasoning",
+  "topic": "Analogy",
+  "q": "Author : Book :: Sculptor : ?",
+  "options": [
+   "Stone",
+   "Museum",
+   "Statue",
+   "Exhibition"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 10,
+  "subject": "Test of Reasoning",
+  "topic": "Alphabet Test",
+  "q": "Which letter is the fifth letter to the right of M in the English alphabet?",
+  "options": [
+   "R",
+   "Q",
+   "S",
+   "P"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 11,
+  "subject": "Test of Reasoning",
+  "topic": "Ranking",
+  "q": "In a list of 60 candidates, Asha is 12th from the top and Bina is 9 places below Asha. What is Bina's rank from the bottom?",
+  "options": [
+   "39th",
+   "40th",
+   "41st",
+   "38th"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 12,
+  "subject": "Test of Reasoning",
+  "topic": "Order and Ranking",
+  "q": "Five students scored different marks. Neha scored more than Om, Priya scored more than Neha, Rahul scored less than Om, and Sara scored more than Priya. Who scored the middle (third-highest) marks?",
+  "options": [
+   "Priya",
+   "Om",
+   "Sara",
+   "Neha"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "Test of Reasoning",
+  "topic": "Letter Series",
+  "q": "Find the next pair in the series: BD, FH, JL, NP, ?",
+  "options": [
+   "RT",
+   "RS",
+   "QT",
+   "RU"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "Test of Reasoning",
+  "topic": "Analogy",
+  "q": "7 : 11 :: 13 : ? (the second number is the next prime number after the first)",
+  "options": [
+   "15",
+   "19",
+   "21",
+   "17"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "Test of Reasoning",
+  "topic": "Coding-Decoding",
+  "q": "If DELHI is written in reverse order of its letters as IHLED, how will SATARA be written by the same rule?",
+  "options": [
+   "ARATSA",
+   "SATARA",
+   "ARATAS",
+   "ARASTA"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "Test of Reasoning",
+  "topic": "Clock",
+  "q": "During the evening shift, a desk clock shows 7:20. What is the smaller angle between its hour hand and minute hand?",
+  "options": [
+   "90 degrees",
+   "100 degrees",
+   "110 degrees",
+   "120 degrees"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "Test of Reasoning",
+  "topic": "Mathematical Operations",
+  "q": "If '#' means addition, '@' means subtraction and '$' means multiplication, what is the value of 18 # 6 $ 2 @ 5?",
+  "options": [
+   "43",
+   "19",
+   "25",
+   "31"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 18,
+  "subject": "Test of Reasoning",
+  "topic": "Word Formation",
+  "q": "From the letters D, E, P, O, S, I, T (each usable once), three of these words can be spelled and one cannot. Which one cannot be spelled?",
+  "options": [
+   "POST",
+   "ROPE",
+   "SIDE",
+   "EDIT"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "Test of Reasoning",
+  "topic": "Number Series",
+  "q": "The sequence 3, 7, 13, 21, 31 follows a pattern of growing gaps. Which number comes next?",
+  "options": [
+   "43",
+   "41",
+   "45",
+   "39"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "Test of Reasoning",
+  "topic": "Calendar",
+  "q": "In a particular year, 15 August falls on a Monday. On which day of the week will 15 September of the same year fall?",
+  "options": [
+   "Wednesday",
+   "Friday",
+   "Tuesday",
+   "Thursday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "In the sentence 'She gave a candid reply to the manager', the word CANDID is closest in meaning to _____.",
+  "options": [
+   "rude",
+   "vague",
+   "frank",
+   "proud"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 22,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "The shopkeeper was GENEROUS with the poor customers. The opposite of GENEROUS here is _____.",
+  "options": [
+   "kind",
+   "wealthy",
+   "honest",
+   "stingy"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 23,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Find the part with an error: Neither of the boys (a) / were present (b) / in the class (c) / yesterday (d).",
+  "options": [
+   "(a) Neither of the boys",
+   "(b) were present",
+   "(c) in the class",
+   "(d) yesterday"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 24,
+  "subject": "General English",
+  "topic": "Fill in the Blank",
+  "q": "My younger sister is very good _____ mathematics.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "for"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 25,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "Visiting that remote village happens only 'once in a blue moon'. This idiom means it happens _____.",
+  "options": [
+   "very rarely",
+   "every month",
+   "at night",
+   "without planning"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "General English",
+  "topic": "One Word Substitution",
+  "q": "A scientist who studies rocks and the structure of the earth is called a _____.",
+  "options": [
+   "botanist",
+   "zoologist",
+   "geologist",
+   "astronomer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 27,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Which spelling correctly writes the word meaning 'an incident or event'?",
+  "options": [
+   "occurence",
+   "occurrence",
+   "ocurrence",
+   "occurrance"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Which of these sentences about Meera is grammatically correct?",
+  "options": [
+   "Meera have been working here since 2020.",
+   "Meera has been work here since 2020.",
+   "Meera is been working here since 2020.",
+   "Meera has been working here since 2020."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "General English",
+  "topic": "Active and Passive Voice",
+  "q": "Change into passive voice: 'They are building a new bridge over the river.'",
+  "options": [
+   "A new bridge was built over the river by them.",
+   "A new bridge is being built over the river by them.",
+   "A new bridge is built over the river by them.",
+   "A new bridge has been built over the river by them."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "General English",
+  "topic": "Direct and Indirect Speech",
+  "q": "Choose the correct indirect speech of: She said, \"What a beautiful garden this is!\"",
+  "options": [
+   "She asked what a beautiful garden this is.",
+   "She said that what a beautiful garden this was.",
+   "She exclaimed that it was a very beautiful garden.",
+   "She exclaimed that is it a beautiful garden."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 31,
+  "subject": "General English",
+  "topic": "Plurals",
+  "q": "What is the plural of 'analysis'?",
+  "options": [
+   "analyses",
+   "analysises",
+   "analysies",
+   "analysis"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 32,
+  "subject": "General English",
+  "topic": "Homophones",
+  "q": "Please buy some pens and paper from the _____ shop near the school.",
+  "options": [
+   "stationary",
+   "stationery's",
+   "stations",
+   "stationery"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 33,
+  "subject": "General English",
+  "topic": "Articles",
+  "q": "The pilgrims crossed _____ Ganga by boat early in the morning.",
+  "options": [
+   "a",
+   "the",
+   "an",
+   "no article"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 34,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "The teacher was angry _____ the student for coming late every day.",
+  "options": [
+   "with",
+   "on",
+   "at",
+   "upon"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Ravi is a DILIGENT worker who finishes every task carefully and on time. Here DILIGENT is closest in meaning to _____.",
+  "options": [
+   "careless",
+   "clever",
+   "hardworking",
+   "quiet"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "The BRAVE soldier faced the danger without fear. The opposite of BRAVE here is _____.",
+  "options": [
+   "strong",
+   "fearless",
+   "careful",
+   "cowardly"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "General English",
+  "topic": "Tenses",
+  "q": "By this time next year, she _____ her degree course.",
+  "options": [
+   "will completes",
+   "has complete",
+   "will have completed",
+   "complete"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 38,
+  "subject": "General English",
+  "topic": "Vocabulary",
+  "q": "Handle this glass vase carefully because it is FRAGILE. The word FRAGILE means _____.",
+  "options": [
+   "easily broken",
+   "very costly",
+   "brightly coloured",
+   "heavy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "Find the part with an error: He (a) / doesn't knows (b) / the way (c) / to the station (d).",
+  "options": [
+   "(a) He",
+   "(b) doesn't knows",
+   "(c) the way",
+   "(d) to the station"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 40,
+  "subject": "General English",
+  "topic": "Idioms",
+  "q": "The entrance test turned out to be 'a piece of cake' for Meena. This idiom means the test was _____.",
+  "options": [
+   "very tasty",
+   "too long",
+   "full of surprises",
+   "very easy"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "Numerical Ability",
+  "topic": "Percentage",
+  "q": "The population of a village is 24,000. If it increases by 15% in a year, what will the population be after one year?",
+  "options": [
+   "27,600",
+   "27,200",
+   "28,000",
+   "26,600"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Numerical Ability",
+  "topic": "Simple Interest",
+  "q": "A sum of Rs. 8,000 earns simple interest of Rs. 1,440 in 2 years. What is the rate of simple interest per annum?",
+  "options": [
+   "8%",
+   "10%",
+   "9%",
+   "12%"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 43,
+  "subject": "Numerical Ability",
+  "topic": "Compound Interest",
+  "q": "Rs. 10,000 is invested at 10% per annum compound interest, compounded half-yearly. How much interest is earned in one year?",
+  "options": [
+   "Rs. 1,000",
+   "Rs. 1,050",
+   "Rs. 1,100",
+   "Rs. 1,025"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 44,
+  "subject": "Numerical Ability",
+  "topic": "Ratio and Proportion",
+  "q": "Rs. 9,600 is divided among three persons in the ratio 3 : 4 : 5. What is the smallest share?",
+  "options": [
+   "Rs. 3,200",
+   "Rs. 2,400",
+   "Rs. 4,000",
+   "Rs. 1,800"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 45,
+  "subject": "Numerical Ability",
+  "topic": "Average",
+  "q": "The average of five numbers is 32. Four of the numbers are 28, 35, 30 and 37. What is the fifth number?",
+  "options": [
+   "32",
+   "28",
+   "30",
+   "34"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 46,
+  "subject": "Numerical Ability",
+  "topic": "Speed and Distance",
+  "q": "Two trains start from stations 300 km apart and move towards each other at 60 km/h and 40 km/h. In how many hours will they meet?",
+  "options": [
+   "2.5 hours",
+   "4 hours",
+   "5 hours",
+   "3 hours"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Numerical Ability",
+  "topic": "Time and Work",
+  "q": "Pipe A can fill a tank in 6 hours and pipe B can fill it in 4 hours. Working together, in how much time will both pipes fill the tank?",
+  "options": [
+   "2 hours 24 minutes",
+   "2 hours",
+   "2 hours 30 minutes",
+   "3 hours"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 48,
+  "subject": "Numerical Ability",
+  "topic": "Profit and Loss",
+  "q": "A trader sells a cycle for Rs. 1,710 at a loss of 10%. What was the cost price of the cycle?",
+  "options": [
+   "Rs. 1,800",
+   "Rs. 1,900",
+   "Rs. 1,880",
+   "Rs. 2,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 49,
+  "subject": "Numerical Ability",
+  "topic": "Mixtures",
+  "q": "An alloy of 45 kg contains copper and zinc in the ratio 7 : 2. How many kilograms of copper does the alloy contain?",
+  "options": [
+   "28 kg",
+   "30 kg",
+   "36 kg",
+   "35 kg"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 50,
+  "subject": "Numerical Ability",
+  "topic": "Ages",
+  "q": "Ramesh is five times as old as his son. After 6 years, Ramesh will be three times as old as his son. What is the son's present age?",
+  "options": [
+   "4 years",
+   "6 years",
+   "8 years",
+   "10 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "Numerical Ability",
+  "topic": "Boats and Streams",
+  "q": "A boat travels downstream at 16 km/h and upstream at 10 km/h. What is the speed of the stream?",
+  "options": [
+   "3 km/h",
+   "6 km/h",
+   "13 km/h",
+   "2 km/h"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 52,
+  "subject": "Numerical Ability",
+  "topic": "HCF and LCM",
+  "q": "What is the smallest number that is exactly divisible by 18, 24 and 30?",
+  "options": [
+   "180",
+   "240",
+   "360",
+   "720"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "Numerical Ability",
+  "topic": "Simplification",
+  "q": "Evaluate the expression 15 x 15 - 12 x 10 + 25.",
+  "options": [
+   "120",
+   "130",
+   "140",
+   "150"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 54,
+  "subject": "Numerical Ability",
+  "topic": "Mensuration",
+  "q": "A triangular plot has a base of 14 metres and a height of 9 metres. What is the area of the plot?",
+  "options": [
+   "63 square metres",
+   "126 square metres",
+   "56 square metres",
+   "72 square metres"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 55,
+  "subject": "Numerical Ability",
+  "topic": "Discount",
+  "q": "After a discount of 25%, a jacket is sold for Rs. 1,500. What was its marked price?",
+  "options": [
+   "Rs. 1,875",
+   "Rs. 1,800",
+   "Rs. 2,250",
+   "Rs. 2,000"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 56,
+  "subject": "Numerical Ability",
+  "topic": "Fractions",
+  "q": "A fruit seller had 480 mangoes and sold 0.75 of them in one day. How many mangoes did he sell?",
+  "options": [
+   "320",
+   "380",
+   "360",
+   "400"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Numerical Ability",
+  "topic": "Partnership",
+  "q": "A invests Rs. 30,000 for 12 months and B invests Rs. 45,000 for 8 months in a business. If the year's profit is Rs. 36,000, what is B's share?",
+  "options": [
+   "Rs. 16,000",
+   "Rs. 20,000",
+   "Rs. 18,000",
+   "Rs. 24,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 58,
+  "subject": "Numerical Ability",
+  "topic": "Speed and Distance",
+  "q": "A train 180 metres long is running at 54 km/h. In how many seconds will it cross a man standing near the track?",
+  "options": [
+   "10 seconds",
+   "15 seconds",
+   "18 seconds",
+   "12 seconds"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 59,
+  "subject": "Numerical Ability",
+  "topic": "Numbers",
+  "q": "Three consecutive even numbers add up to 72. What is the largest of the three numbers?",
+  "options": [
+   "26",
+   "24",
+   "28",
+   "30"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 60,
+  "subject": "Numerical Ability",
+  "topic": "Data Interpretation",
+  "q": "A branch opened 240 new accounts in January and 300 new accounts in February. What is the percentage increase in the number of new accounts from January to February?",
+  "options": [
+   "20%",
+   "25%",
+   "30%",
+   "60%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "Computer Awareness",
+  "topic": "Hardware",
+  "q": "In a computer processor, ALU stands for _____.",
+  "options": [
+   "Advanced Logic Unit",
+   "Arithmetic Link Unit",
+   "Arithmetic Logic Unit",
+   "Automatic Logic Utility"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 62,
+  "subject": "Computer Awareness",
+  "topic": "Input Devices",
+  "q": "Which of the following is an input device used to convert a printed photograph into a digital image?",
+  "options": [
+   "Printer",
+   "Monitor",
+   "Speaker",
+   "Scanner"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 63,
+  "subject": "Computer Awareness",
+  "topic": "Output Devices",
+  "q": "Which device is used to draw large engineering drawings and maps on paper?",
+  "options": [
+   "Plotter",
+   "Scanner",
+   "Keyboard",
+   "Mouse"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "Computer Awareness",
+  "topic": "Operating Systems",
+  "q": "The pictures and icons on a computer screen that a user clicks with a mouse form part of the _____.",
+  "options": [
+   "Command Line Interface",
+   "Graphical User Interface (GUI)",
+   "BIOS",
+   "Compiler"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 65,
+  "subject": "Computer Awareness",
+  "topic": "File Extensions",
+  "q": "A presentation file created in MS PowerPoint usually has which file extension?",
+  "options": [
+   ".pptx",
+   ".docx",
+   ".xlsx",
+   ".mp3"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Computer Awareness",
+  "topic": "Keyboard Shortcuts",
+  "q": "Which keyboard shortcut is used to undo the last action in most applications?",
+  "options": [
+   "Ctrl + Y",
+   "Ctrl + P",
+   "Ctrl + U",
+   "Ctrl + Z"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "Computer Awareness",
+  "topic": "Internet Basics",
+  "q": "In a website address beginning with http, HTTP stands for _____.",
+  "options": [
+   "HyperText Transmission Program",
+   "HyperText Transfer Protocol",
+   "High Transfer Text Protocol",
+   "HyperText Transfer Process"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "Computer Awareness",
+  "topic": "E-mail",
+  "q": "In e-mail, 'BCC' is used when the sender wants to _____.",
+  "options": [
+   "send the mail twice",
+   "block the recipient",
+   "send a copy without other recipients seeing that address",
+   "attach a large file"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Computer Awareness",
+  "topic": "Cyber Security",
+  "q": "Malicious software that locks a user's files and demands money to unlock them is called _____.",
+  "options": [
+   "ransomware",
+   "freeware",
+   "shareware",
+   "firmware"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "Computer Awareness",
+  "topic": "MS Word",
+  "q": "In MS Word, text that repeats automatically at the bottom of every page is placed in the _____.",
+  "options": [
+   "header",
+   "footnote",
+   "footer",
+   "caption"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 71,
+  "subject": "Computer Awareness",
+  "topic": "MS Excel",
+  "q": "In a spreadsheet, the intersection of a row and a column is called a _____.",
+  "options": [
+   "table",
+   "field",
+   "record",
+   "cell"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 72,
+  "subject": "Computer Awareness",
+  "topic": "Databases",
+  "q": "Which language is commonly used to query and manage data stored in a relational database?",
+  "options": [
+   "HTML",
+   "SQL",
+   "CSS",
+   "HTTP"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "Computer Awareness",
+  "topic": "Programming",
+  "q": "A program that translates the whole source code into machine code before the program is run is called a _____.",
+  "options": [
+   "compiler",
+   "interpreter",
+   "debugger",
+   "browser"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Computer Awareness",
+  "topic": "Number Systems",
+  "q": "What is the sum of the binary numbers 101 and 011?",
+  "options": [
+   "111",
+   "1000",
+   "1010",
+   "1001"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Computer Awareness",
+  "topic": "Units of Storage",
+  "q": "In binary storage measurement, one kilobyte (KB) equals how many bytes?",
+  "options": [
+   "100",
+   "512",
+   "1000",
+   "1024"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 76,
+  "subject": "Computer Awareness",
+  "topic": "Hardware",
+  "q": "Which of the following is a removable storage medium that uses a laser to read data?",
+  "options": [
+   "RAM",
+   "Cache memory",
+   "CD",
+   "Register"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 77,
+  "subject": "Computer Awareness",
+  "topic": "Hardware",
+  "q": "USB, used to connect pen drives and other devices to a computer, stands for _____.",
+  "options": [
+   "Universal Serial Bus",
+   "United System Bus",
+   "Universal Software Bridge",
+   "Unified Storage Base"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Computer Awareness",
+  "topic": "Hardware",
+  "q": "The smallest unit of a picture on a computer screen is called a _____.",
+  "options": [
+   "byte",
+   "cursor",
+   "pixel",
+   "icon"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 79,
+  "subject": "Computer Awareness",
+  "topic": "Networking",
+  "q": "Which device forwards data packets between different networks, for example between a home network and the internet?",
+  "options": [
+   "Printer",
+   "Monitor",
+   "Scanner",
+   "Router"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 80,
+  "subject": "Computer Awareness",
+  "topic": "Banking Technology",
+  "q": "At a shop, a customer pays by tapping her card on the machine without inserting it. This contactless payment works using _____.",
+  "options": [
+   "GPS",
+   "NFC (Near Field Communication)",
+   "Bluetooth pairing only",
+   "Infrared printing"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "The head office of the Reserve Bank of India is located in which city?",
+  "options": [
+   "New Delhi",
+   "Kolkata",
+   "Mumbai",
+   "Chennai"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 82,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "Currency notes in India, other than the one-rupee note, are issued by _____.",
+  "options": [
+   "the State Bank of India",
+   "the Reserve Bank of India",
+   "the Finance Commission",
+   "SEBI"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 83,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "A bank included in the Second Schedule of the Reserve Bank of India Act, 1934 is called a _____.",
+  "options": [
+   "co-operative bank",
+   "foreign bank",
+   "payments bank",
+   "scheduled bank"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 84,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "The Banking Regulation Act, which governs banking companies in India, was enacted in which year?",
+  "options": [
+   "1949",
+   "1934",
+   "1955",
+   "1969"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Financial Awareness",
+  "q": "SIDBI (Small Industries Development Bank of India) mainly supports which sector?",
+  "options": [
+   "Agriculture only",
+   "Housing only",
+   "Foreign trade only",
+   "Micro, small and medium enterprises (MSMEs)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 86,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Financial Awareness",
+  "q": "EXIM Bank of India was set up mainly to finance and promote India's _____.",
+  "options": [
+   "housing loans",
+   "crop loans",
+   "foreign trade (exports and imports)",
+   "student loans"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "When the Reserve Bank of India buys or sells government securities in the market to control money supply, this is called _____.",
+  "options": [
+   "open market operations",
+   "priority sector lending",
+   "credit rationing",
+   "margin requirement"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "The rate at which the RBI lends to banks against government securities under the Liquidity Adjustment Facility, above the repo rate, is the _____.",
+  "options": [
+   "bank rate",
+   "Marginal Standing Facility (MSF) rate",
+   "reverse repo rate",
+   "Cash Reserve Ratio"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 89,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "On a cheque, the person who writes and signs the cheque is called the _____.",
+  "options": [
+   "drawee",
+   "drawer",
+   "payee",
+   "endorsee"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 90,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "RuPay, India's domestic card payment network, was launched by _____.",
+  "options": [
+   "RBI",
+   "SEBI",
+   "NPCI (National Payments Corporation of India)",
+   "IRDAI"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "The Prevention of Money Laundering Act (PMLA) in India was enacted in which year?",
+  "options": [
+   "2002",
+   "1999",
+   "2005",
+   "2010"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "Under Basel norms, the minimum Capital to Risk-weighted Assets Ratio (CRAR) prescribed by the RBI for Indian banks is _____.",
+  "options": [
+   "8%",
+   "10%",
+   "12%",
+   "9%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Financial Awareness",
+  "q": "SEBI is the regulatory body in India for which market?",
+  "options": [
+   "Securities market",
+   "Insurance",
+   "Pension funds",
+   "Banking"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Financial Awareness",
+  "q": "PFRDA regulates which of the following in India?",
+  "options": [
+   "Insurance companies",
+   "Stock exchanges",
+   "Pension funds",
+   "Co-operative banks"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 95,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Financial Awareness",
+  "q": "The Sensex, the benchmark index of the Bombay Stock Exchange, is made up of how many stocks?",
+  "options": [
+   "50",
+   "100",
+   "25",
+   "30"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 96,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Financial Awareness",
+  "q": "In mutual funds, the price of one unit on a given day is known as its _____.",
+  "options": [
+   "face value",
+   "Net Asset Value (NAV)",
+   "coupon rate",
+   "dividend yield"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Financial Awareness",
+  "q": "A fixed amount invested every month in a mutual fund scheme is known as a _____.",
+  "options": [
+   "Systematic Investment Plan (SIP)",
+   "Systematic Transfer of Shares",
+   "Special Interest Payment",
+   "Single Instalment Policy"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Co-operative Banking",
+  "q": "In a co-operative society, voting by members follows the principle of _____.",
+  "options": [
+   "one share, one vote",
+   "votes in proportion to deposits",
+   "one member, one vote",
+   "votes only for office bearers"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "Which type of bank account is generally opened by businesses for frequent transactions and usually earns no interest?",
+  "options": [
+   "Savings account",
+   "Recurring deposit account",
+   "Fixed deposit account",
+   "Current account"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 100,
+  "subject": "General Awareness (Banking & Financial)",
+  "topic": "Banking Awareness",
+  "q": "EMI, the fixed monthly amount paid by a borrower to repay a loan, stands for _____.",
+  "options": [
+   "Equal Money Instalment",
+   "Equated Monthly Instalment",
+   "Estimated Monthly Interest",
+   "Equated Monthly Interest"
+  ],
+  "correct": 2
+ }
+]

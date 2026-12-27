@@ -61861,8 +61861,8 @@
    "fee_end": "2026-10-31",
    "correction_start": "2026-11-02",
    "correction_end": "2026-11-04",
-   "exam": "CBT: 14–18 & 21 December 2026 · City slip: 25 November 2026 · Admit card: 8 December 2026 (OUT — all exam days)",
-   "exam_hi": "CBT: 14–18 aur 21 December 2026 · City slip: 25 November 2026 · Admit card: 8 December 2026 (AA GAYA — saare exam days)"
+   "exam": "CBT: 14–18 & 21 December 2026 · Provisional answer key + recorded responses: OUT 27 December 2026 · Challenges online till 29 December 2026, 11:50 PM, ₹200/question · Admit card was out 8 December 2026",
+   "exam_hi": "CBT: 14–18 aur 21 December 2026 · Provisional answer key + recorded responses: 27 December 2026 ko AA GAYE · Challenge online 29 December 2026, raat 11:50 baje tak, ₹200/sawal · Admit card 8 December 2026 ko aaya tha"
   },
   "guide": {
    "en": null,
@@ -61889,7 +61889,7 @@
   },
   "en": {
    "name": "UGC NET December 2026",
-   "tagline": "UGC NET December 2026 admit card is OUT since 8 December 2026 — the city intimation slip is already out (25 November) and the exam runs on 14–18 and 21 December in 87 subjects. Download your hall ticket from the official NTA login linked here.",
+   "tagline": "UGC NET December 2026 provisional answer key is OUT since 27 December 2026 — log in on the official NTA Answer Key Challenge portal with your application number and password to see your recorded responses; challenges online till 29 December 2026, 11:50 PM, ₹200 per question.",
    "qual": "Master's degree with 55% marks (50% for OBC-NCL / EWS / SC / ST / PwD)",
    "eligibility": [
     "UGC NET decides eligibility for Junior Research Fellowship (JRF), appointment as Assistant Professor, and admission to Ph.D. programmes — it is an eligibility test, not a job recruitment, so there are no 'posts'.",
@@ -61941,6 +61941,10 @@
    ],
    "extra_faq": [
     {
+     "q": "Is the UGC NET December 2026 answer key out? How do I challenge it?",
+     "a": "Yes — the provisional answer key, question papers and recorded responses are out since 27 December 2026 on ugcnet.nta.nic.in (Candidate Activity → UGC-NET December 2026 – Answer Key Challenge). Log in with your application number, password and captcha. Challenges are online only, ₹200 per question (non-refundable), till 29 December 2026, 11:50 PM, with fee payment by the same time. The final answer key comes before the result; no result date is announced yet."
+    },
+    {
      "q": "When will the UGC NET December 2026 admit card come?",
      "a": "On 7 December 2026, as scheduled in the official Information Bulletin. It will download from ugcnet.nta.nic.in with your application number and password."
     },
@@ -61970,7 +61974,7 @@
   },
   "hi": {
    "name": "UGC NET December 2026",
-   "tagline": "UGC NET December 2026 ka admit card 8 December 2026 se AA GAYA hai — city intimation slip aa chuki hai (25 November) aur exam 14–18 aur 21 December ko 87 subjects me hoga. Apna hall ticket yahan diye official NTA login se download karo.",
+   "tagline": "UGC NET December 2026 provisional answer key 27 December 2026 se AA GAYI hai — official NTA Answer Key Challenge portal par application number aur password se login karke apne recorded responses dekho; challenge online 29 December 2026, raat 11:50 baje tak, ₹200 prati sawal.",
    "qual": "Master's degree me 55% ank (OBC-NCL / EWS / SC / ST / PwD ke liye 50%)",
    "eligibility": [
     "UGC NET se Junior Research Fellowship (JRF), Assistant Professor ki niyukti, aur Ph.D. me pravesh ki yogyata tay hoti hai — ye ek eligibility test hai, koi naukri bharti nahi, isliye isme 'posts' nahi hote।",
@@ -62022,6 +62026,10 @@
    ],
    "extra_faq": [
     {
+     "q": "Kya UGC NET December 2026 answer key aa gayi hai? Challenge kaise karun?",
+     "a": "Haan — provisional answer key, question paper aur recorded responses 27 December 2026 se ugcnet.nta.nic.in par aa gaye hain (Candidate Activity → UGC-NET December 2026 – Answer Key Challenge). Application number, password aur captcha se login karo. Challenge sirf online hoga, ₹200 prati sawal (non-refundable), 29 December 2026 raat 11:50 baje tak, fee bhi usi samay tak. Final answer key result se pehle aayegi; result ki date abhi ghoshit nahi hai."
+    },
+    {
      "q": "UGC NET December 2026 ka admit card kab aayega?",
      "a": "7 December 2026 ko, official Information Bulletin ke schedule ke hisaab se. Ye ugcnet.nta.nic.in se application number aur password ke saath download hoga।"
     },
@@ -62050,7 +62058,16 @@
    ]
   },
   "admit_page": true,
-  "model": "ugc-net-paper1-model-1"
+  "model": "ugc-net-paper1-model-1",
+  "answer_key": {
+   "status": "out",
+   "date": "2026-12-27",
+   "link": "https://examinationservices.nic.in/examsys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v",
+   "notice": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf",
+   "objection_end": "29 December 2026, 11:50 PM",
+   "note_en": "The provisional answer key, question papers and recorded responses are OUT since 27 December 2026 (NTA public notice dated 27.12.2026). Log in on the official Answer Key Challenge portal with your application number, password and captcha to see your responses and the provisional key. Challenges are online only, ₹200 per question (non-refundable), till 29 December 2026, 11:50 PM — fee payment by the same time. The final answer key will be published before the result; no result date is announced yet.",
+   "note_hi": "Provisional answer key, question paper aur recorded responses 27 December 2026 se AA GAYE hain (NTA public notice 27.12.2026). Official Answer Key Challenge portal par application number, password aur captcha se login karke apne responses aur provisional key dekho. Challenge sirf online hoga, ₹200 prati sawal (non-refundable), aakhri samay 29 December 2026, raat 11:50 baje — fee bhi usi samay tak bharni hai. Final answer key result se pehle aayegi; result ki date abhi ghoshit nahi hai."
+  }
  },
  {
   "slug": "csir-ugc-net-december-2026",
@@ -62066,8 +62083,8 @@
    "fee_end": "2026-11-05",
    "correction_start": "2026-11-10",
    "correction_end": "2026-11-12",
-   "exam": "CBT: 19, 22 & 27 December 2026 · Admit card: 11 December 2026 (OUT)",
-   "exam_hi": "CBT: 19, 22 aur 27 December 2026 · Admit card: 11 December 2026 (AA GAYA)"
+   "exam": "CBT: 19, 22 & 27 December 2026 · 27 Dec Shift 2 Srinagar/Baramulla: candidates who could not report due to bad weather get a re-exam on a later date (NTA update 27 Dec; new date to be announced on csirnet.nta.nic.in) — those who appeared, their scores count · Admit card: 11 December 2026 (OUT)",
+   "exam_hi": "CBT: 19, 22 aur 27 December 2026 · 27 Dec Shift 2 Srinagar/Baramulla: kharab mausam se jo candidates centre nahi pahunch paaye, unka re-exam baad ki date par hoga (NTA update 27 Dec; nayi date csirnet.nta.nic.in par aayegi) — jo exam de aaye, unke score gine jayenge · Admit card: 11 December 2026 (AA GAYA)"
   },
   "guide": {
    "en": null,
@@ -62095,7 +62112,7 @@
   "admit_page": true,
   "en": {
    "name": "CSIR UGC NET December 2026",
-   "tagline": "Joint CSIR-UGC NET December 2026 admit card is OUT since 11 December 2026 — the exam runs on 19, 22 and 27 December in 5 science subjects. Download your hall ticket from the official NTA login linked here.",
+   "tagline": "Joint CSIR-UGC NET December 2026: the 27 December Shift 2 paper at Srinagar and Baramulla centres was held for candidates who could report — their scores count. Candidates who could not reach their centre due to bad weather will get a re-exam on a later date; NTA will announce it on csirnet.nta.nic.in.",
    "qual": "Master's degree / equivalent with 55% marks (50% for OBC-NCL / SC / ST / PwD / Third Gender)",
    "eligibility": [
     "Joint CSIR-UGC NET decides eligibility for Junior Research Fellowship (JRF), appointment as Assistant Professor, and admission to Ph.D. programmes — it is an eligibility test, not a job recruitment, so there are no 'posts'.",
@@ -62167,7 +62184,7 @@
   },
   "hi": {
    "name": "CSIR UGC NET December 2026",
-   "tagline": "Joint CSIR-UGC NET December 2026 ka admit card 11 December 2026 se AA GAYA hai — exam 19, 22 aur 27 December ko 5 science subjects me hoga. Apna hall ticket yahan diye official NTA login se download karo.",
+   "tagline": "Joint CSIR-UGC NET December 2026: 27 December Shift 2 ka paper Srinagar aur Baramulla centres par un candidates ke liye hua jo pahunch paaye — unke score gine jayenge. Kharab mausam se jo centre nahi pahunch paaye, unka re-exam baad ki date par hoga; NTA date csirnet.nta.nic.in par batayega.",
    "qual": "Master's degree / barabar yogyata me 55% ank (OBC-NCL / SC / ST / PwD / Third Gender ke liye 50%)",
    "eligibility": [
     "Joint CSIR-UGC NET se Junior Research Fellowship (JRF), Assistant Professor ki niyukti, aur Ph.D. me pravesh ki yogyata tay hoti hai — ye ek eligibility test hai, koi naukri bharti nahi, isliye isme 'posts' nahi hote।",

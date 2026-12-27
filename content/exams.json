@@ -100435,7 +100435,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "mppsc-state-prelims-gs-model-1"
  },
  {
   "slug": "mppsc-state-forest-service-2027",
@@ -100646,7 +100647,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "mppsc-state-prelims-gs-model-1"
  },
  {
   "slug": "hprca-assistant-forest-guard-2026",
@@ -100857,7 +100859,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "hprca-assistant-forest-guard-model-1"
  },
  {
   "slug": "hprca-clerk-ldr-2026",
@@ -101066,7 +101069,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "hprca-clerk-ldr-model-1"
  },
  {
   "slug": "ncs-young-professional-2026",
@@ -101484,7 +101488,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "naval-dockyard-apprentice-model-1"
  },
  {
   "slug": "echs-karwar-2026",

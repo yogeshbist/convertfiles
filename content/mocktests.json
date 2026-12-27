@@ -10734,5 +10734,181 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official Preliminary pattern</b> of Delhi University Non-Teaching (Advt. No. R&P/328/2026): Domain Knowledge 45, Reasoning Ability 35, Mathematical Ability 35 and Administration of Higher Educational Institutions 35 questions in 3 hours, for shortlisting only. In the actual exam every question carries <b>2 marks (300 total)</b> and <b>0.5 mark</b> is deducted for a wrong answer; this practice test uses 1 mark per question with −0.25, the same one-fourth penalty ratio. <b>Domain caveat:</b> in the actual exam Domain Knowledge follows the qualifying-degree syllabus of your post and department — this model's Domain section is on <b>General Laboratory Science</b> (common to the 79 non-computer posts); the 33 Computers posts will have a different domain, while the other 105 questions are common for everyone. These are <b>NOT</b> the University's actual (previous-year) questions.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 150 questions ConvertFiles ne Delhi University Non-Teaching (Advt. No. R&P/328/2026) ke <b>official Preliminary pattern</b> par khud banaye hain: Domain Knowledge 45, Reasoning Ability 35, Mathematical Ability 35 aur Administration of Higher Educational Institutions 35 sawal, 3 ghante me, sirf shortlisting ke liye. Asal exam me har sawal <b>2 ank (kul 300)</b> ka hota hai aur galat jawab par <b>0.5 ank</b> kat-ta hai; is practice test me har sawal 1 ank ka hai aur −0.25 katauti hai, wahi ek-chauthai anupaat. <b>Domain caveat:</b> asal exam me Domain Knowledge aapki post aur department ke qualifying-degree syllabus par hota hai — is model ka Domain section <b>General Laboratory Science</b> par hai (79 non-computer posts ke liye common); 33 Computers posts ka domain alag hoga, baaki 105 sawal sabke liye common hain. Ye University ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "mppsc-state-prelims-gs-model-1",
+  "exam_slug": "mppsc-state-service-2027",
+  "kind": "model",
+  "title_en": "MPPSC State Service Prelims Paper-I (General Studies) — Model Paper 1 (Sample Test)",
+  "title_hi": "MPPSC State Service Prelims Paper-I (General Studies) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "MPPSC Prelims GS",
+  "paper_en": "Model paper (sample test) on the official Prelims Paper-I pattern · General Studies 100 questions · 120 minutes · Shared with State Forest Service 2027 (joint Prelims)",
+  "paper_hi": "Official Prelims Paper-I pattern par bana model paper (sample test) · General Studies 100 sawal · 120 minute · State Forest Service 2027 ke saath shared (sanyukt Prelims)",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/mppsc-state-prelims-gs-model-1.json",
+  "sections": [
+   [
+    "Indian History & Culture",
+    15
+   ],
+   [
+    "Geography (India/World/MP)",
+    15
+   ],
+   [
+    "Indian Polity & Governance",
+    15
+   ],
+   [
+    "Indian Economy",
+    12
+   ],
+   [
+    "General Science & Technology",
+    13
+   ],
+   [
+    "Environment & Ecology",
+    10
+   ],
+   [
+    "Madhya Pradesh Special",
+    12
+   ],
+   [
+    "Current Affairs",
+    8
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Prelims Paper-I (General Studies) pattern</b> of MPPSC State Service Examination 2027 (Advt. No. 15/2026) and State Forest Service Examination 2027 (Advt. No. 16/2026), whose Prelims is held jointly on 7 February 2027: Paper-I General Studies 100 questions/300 marks and Paper-II General Aptitude 100 questions/300 marks, each 2 hours, objective, <b>+3 for a correct answer and −1 for a wrong answer</b>. This model covers <b>Paper-I only</b>; Paper-II is not included. In this practice test every question carries 1 mark with −1/3 for a wrong answer, the same penalty ratio. The subject-wise split inside Paper-I is our <b>model division</b> — the advertisement does not publish one. The actual paper is bilingual; this model is in English. These are <b>NOT</b> MPPSC's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne MPPSC State Service Examination 2027 (Advt. No. 15/2026) aur State Forest Service Examination 2027 (Advt. No. 16/2026) ke <b>official Prelims Paper-I (General Studies) pattern</b> par khud banaye hain; dono ka Prelims 7 February 2027 ko sanyukt hota hai: Paper-I General Studies 100 sawal/300 ank aur Paper-II General Aptitude 100 sawal/300 ank, har paper 2 ghante, objective, <b>sahi jawab par +3 aur galat par −1</b>. Ye model <b>sirf Paper-I</b> ka hai; Paper-II shamil nahi hai. Is practice test me har sawal 1 ank ka hai aur galat par −1/3 hai, wahi katauti anupaat. Paper-I ke andar ka subject-bantwara hamara <b>model bantwara</b> hai — advertisement me bantwara diya nahi gaya. Asal paper bilingual hota hai; ye model English me hai. Ye MPPSC ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "hprca-assistant-forest-guard-model-1",
+  "exam_slug": "hprca-assistant-forest-guard-2026",
+  "kind": "model",
+  "title_en": "HPRCA Assistant Forest Guard Screening Test — Model Paper 1 (Sample Test)",
+  "title_hi": "HPRCA Assistant Forest Guard Screening Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "HPRCA Asst Forest Guard",
+  "paper_en": "Model paper (sample test) on the official screening-test pattern · 120 questions · 120 marks · 90 minutes",
+  "paper_hi": "Official screening-test pattern par bana model paper (sample test) · 120 sawal · 120 ank · 90 minute",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/hprca-assistant-forest-guard-model-1.json",
+  "sections": [
+   [
+    "Himachal Pradesh GK",
+    25
+   ],
+   [
+    "General Knowledge & Current Affairs",
+    20
+   ],
+   [
+    "Environment & Forestry",
+    15
+   ],
+   [
+    "Everyday Science",
+    15
+   ],
+   [
+    "Social Science",
+    15
+   ],
+   [
+    "Logical Reasoning",
+    10
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "General Hindi",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 120 questions were written by ConvertFiles on the <b>official pattern</b> of the HPRCA Assistant Forest Guard screening test (Advertisement No. 20/2026, Post Code 26084): <b>120 multiple-choice questions of 1 mark each in 1½ hours</b> (marks converted to a 100-point scale for merit), from subjects up to the 10+2 level, General Knowledge including Himachal Pradesh GK and current affairs, and everyday science, logical reasoning, social science, General English and General Hindi of matric standard; qualifying marks 45% General and 40% SC/ST/OBC/Wards of Freedom Fighters. The advertisement does <b>not give a section-wise split or mention negative marking</b>, so the section split here is our <b>model division</b> and this practice test has no negative marking — check the exam instructions. The physical test before it is qualifying (Van Mitras are exempt). These are <b>NOT</b> HPRCA's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 120 questions ConvertFiles ne HPRCA Assistant Forest Guard screening test (Advertisement No. 20/2026, Post Code 26084) ke <b>official pattern</b> par khud banaye hain: <b>120 multiple-choice sawal, har sawal 1 ank, 1½ ghante</b> (ank merit ke liye 100-point scale me badle jaate hain) — vishay 10+2 star tak, General Knowledge (Himachal Pradesh GK aur current affairs samet), aur matric star ke everyday science, logical reasoning, social science, General English aur General Hindi; qualifying ank General 45% aur SC/ST/OBC/Wards of Freedom Fighters 40%. Advertisement me <b>section-wise bantwara ya negative marking nahi di gayi</b>, isliye yahan ka bantwara hamara <b>model bantwara</b> hai aur is practice test me negative marking nahi hai — pariksha nirdesh zaroor dekhen. Usse pehle ka physical test qualifying hota hai (Van Mitra usse mukt hain). Ye HPRCA ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "hprca-clerk-ldr-model-1",
+  "exam_slug": "hprca-clerk-ldr-2026",
+  "kind": "model",
+  "title_en": "HPRCA Clerk (LDR) Screening Test — Model Paper 1 (Sample Test)",
+  "title_hi": "HPRCA Clerk (LDR) Screening Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "HPRCA Clerk (LDR)",
+  "paper_en": "Model paper (sample test) on the official screening-test pattern · 120 questions · 120 marks · 90 minutes",
+  "paper_hi": "Official screening-test pattern par bana model paper (sample test) · 120 sawal · 120 ank · 90 minute",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/hprca-clerk-ldr-model-1.json",
+  "sections": [
+   [
+    "Computer & Word Processing",
+    25
+   ],
+   [
+    "Himachal Pradesh GK",
+    20
+   ],
+   [
+    "General Knowledge & Current Affairs",
+    15
+   ],
+   [
+    "Office Procedure & Secretariat Working",
+    15
+   ],
+   [
+    "Everyday Science",
+    10
+   ],
+   [
+    "Logical Reasoning",
+    15
+   ],
+   [
+    "General English",
+    10
+   ],
+   [
+    "General Hindi",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 120 questions were written by ConvertFiles on the <b>official pattern</b> of the HPRCA Clerk (Limited Direct Recruitment) screening test (Advertisement No. 16/2026, Post Code 26062): <b>120 multiple-choice questions of 1 mark each in 1½ hours</b>, from subjects up to the level of the essential qualification (graduation and word processing on a computer), General Knowledge including Himachal Pradesh GK and current affairs, and everyday science, logical reasoning, social science, General English and General Hindi of matric standard; qualifying marks 45% General and 40% SC/ST/OBC/Wards of Freedom Fighters, followed by a qualifying typing test. The advertisement does <b>not give a section-wise split or mention negative marking</b>, so the section split here is our <b>model division</b> and this practice test has no negative marking — check the exam instructions. These are <b>NOT</b> HPRCA's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 120 questions ConvertFiles ne HPRCA Clerk (Limited Direct Recruitment) screening test (Advertisement No. 16/2026, Post Code 26062) ke <b>official pattern</b> par khud banaye hain: <b>120 multiple-choice sawal, har sawal 1 ank, 1½ ghante</b> — vishay essential qualification ke star tak (graduation aur computer par word processing), General Knowledge (Himachal Pradesh GK aur current affairs samet), aur matric star ke everyday science, logical reasoning, social science, General English aur General Hindi; qualifying ank General 45% aur SC/ST/OBC/Wards of Freedom Fighters 40%, uske baad qualifying typing test hota hai. Advertisement me <b>section-wise bantwara ya negative marking nahi di gayi</b>, isliye yahan ka bantwara hamara <b>model bantwara</b> hai aur is practice test me negative marking nahi hai — pariksha nirdesh zaroor dekhen. Ye HPRCA ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "naval-dockyard-apprentice-model-1",
+  "exam_slug": "naval-dockyard-visakhapatnam-apprentice-2026",
+  "kind": "model",
+  "title_en": "Naval Dockyard Visakhapatnam Apprentice Written Test — Model Paper 1 (Sample Test)",
+  "title_hi": "Naval Dockyard Visakhapatnam Apprentice Written Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Naval Dockyard Apprentice",
+  "paper_en": "Model paper (sample test) on the official written-test pattern · Mathematics 35 · General Science 35 · General Knowledge 30 · 100 questions · 120 minutes · No negative marking",
+  "paper_hi": "Official written-test pattern par bana model paper (sample test) · Mathematics 35 · General Science 35 · General Knowledge 30 · 100 sawal · 120 minute · Koi negative marking nahi",
+  "minutes": 120,
+  "neg": "0",
+  "data": "mock/naval-dockyard-apprentice-model-1.json",
+  "sections": [
+   [
+    "Mathematics",
+    35
+   ],
+   [
+    "General Science",
+    35
+   ],
+   [
+    "General Knowledge",
+    30
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official written-test pattern</b> of Naval Dockyard Visakhapatnam Apprentice (Advt. No. DAS(V)/01/26): an OMR-based objective paper in English of <b>100 questions/100 marks in 2 hours — Mathematics 35, General Science 35 and General Knowledge 30 — with no negative marking</b>, held after shortlisting on Class 10 and ITI marks. These are <b>NOT</b> the Naval Dockyard's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne Naval Dockyard Visakhapatnam Apprentice (Advt. No. DAS(V)/01/26) ke <b>official written-test pattern</b> par khud banaye hain: English me OMR-based objective paper, <b>100 sawal/100 ank, 2 ghante — Mathematics 35, General Science 35 aur General Knowledge 30 — koi negative marking nahi</b>; ye test Class 10 aur ITI ankon par shortlisting ke baad hota hai. Ye Naval Dockyard ke asal (previous-year) questions <b>NAHI</b> hain."
  }
 ]

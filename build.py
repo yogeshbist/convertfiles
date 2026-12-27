@@ -1350,7 +1350,8 @@ for _it in ADMIT_ITEMS[:5]:
         _adm_rows.append('<a class="prow" href="%s"%s><span><span class="nm">%s</span>'
                          '<span class="sub">%s</span></span></a>' % (
                              _href, _ext, esc(_e['en']['name']),
-                             'Admit card out' if _out else 'Admit card expected'))
+                             ((_a.get('chip_en') or 'Admit card out')
+                              if _out else 'Admit card expected')))
     else:
         _n = _it['notice']
         _adm_rows.append('<a class="prow" href="%s" target="_blank" rel="noopener"><span>'

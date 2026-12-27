@@ -442,9 +442,9 @@
    "apply_start": "2026-10-15",
    "correction_end": "2026-11-25",
    "correction_start": "2026-11-16",
-   "exam": "Application status live 13 December 2026 on rrbapply.gov.in (RRB notice 12 December 2026) · CBT-1 tentatively 2, 4, 5, 6, 7, 8, 9 & 11 January 2027; city slip about 10 days before your exam date",
+   "exam": "City intimation slip OUT 25 December 2026 (phased, about 10 days before your exam date) · CBT-1 tentatively 2, 4, 5, 6, 7, 8, 9 & 11 January 2027 · e-call letter about 4 days before your exam date",
    "fee_end": "2026-11-15",
-   "exam_hi": "Application status 13 December 2026 se rrbapply.gov.in par live (RRB notice 12 December 2026) · CBT-1 sambhavtah 2, 4, 5, 6, 7, 8, 9 aur 11 January 2027; city slip tumhari exam date se lagbhag 10 din pehle"
+   "exam_hi": "City intimation slip 25 December 2026 ko AA GAYA (charanon me, tumhari exam date se lagbhag 10 din pehle) · CBT-1 sambhavtah 2, 4, 5, 6, 7, 8, 9 aur 11 January 2027 · e-call letter tumhari exam date se lagbhag 4 din pehle"
   },
   "en": {
    "checklist": [
@@ -647,12 +647,15 @@
    "rrb-ntpc-undergraduate-2025-result"
   ],
   "admit": {
-   "status": "expected",
-   "date": "2026-12-23",
-   "chip_en": "City slip first",
-   "chip_hi": "पहले city slip",
-   "note_en": "Application status is LIVE since 13 December 2026 — log in on rrbapply.gov.in to see provisionally accepted / accepted with conditions / rejected with reasons (SMS/email also sent). This is not the admit card. City slip about 10 days before CBT-1 (2, 4, 5, 6, 7, 8, 9 & 11 January 2027, tentative) · e-call letter about 4 days before your exam date",
-   "note_hi": "Application status 13 December 2026 se LIVE hai — rrbapply.gov.in par login karke dekho: provisionally accepted / conditions ke saath accepted / rejected (wajah ke saath); SMS/email bhi bheja gaya hai. Ye admit card NAHI hai. City slip CBT-1 se lagbhag 10 din pehle (2, 4, 5, 6, 7, 8, 9 aur 11 January 2027, sambhavit) · e-call letter tumhari exam date se lagbhag 4 din pehle"
+   "status": "out",
+   "date": "2026-12-25",
+   "link": "https://rrb.digialm.com/EForms/configuredHtml/33026/101122/login.html",
+   "chip_en": "City slip out",
+   "chip_hi": "City slip आ गया",
+   "note_en": "The CBT-1 city intimation slip is OUT from 25 December 2026 (official RRB CEN 07/2026 listing, entry dated 25-12-2026) — log in on the official DigiALM portal linked here to see your exam city and date. It opens in phases, about 10 days before your exam date (CBT-1 tentatively 2, 4, 5, 6, 7, 8, 9 & 11 January 2027), so if nothing shows for your account yet, check again closer to your date. City slip is not the admit card — the e-call letter opens about 4 days before your exam date (from 29 December 2026 for the 2 January exam).",
+   "note_hi": "CBT-1 city intimation slip 25 December 2026 se AA GAYA hai (official RRB CEN 07/2026 listing, 25-12-2026 wali entry) — yahan diye official DigiALM portal par login karke apna exam city aur date dekho. Ye charanon me khulta hai, tumhari exam date se lagbhag 10 din pehle (CBT-1 sambhavtah 2, 4, 5, 6, 7, 8, 9 aur 11 January 2027), isliye abhi kuch na dikhe to apni date ke paas dobara check karo. City slip admit card NAHI hai — e-call letter tumhari exam date se lagbhag 4 din pehle khulega (2 January exam ke liye 29 December 2026 se).",
+   "hero_en": "City Slip OUT (25 Dec) — CBT-1 from 2 Jan",
+   "hero_hi": "City Slip आ गया (25 Dec) — CBT-1 2 Jan se"
   }
  },
  {
@@ -45925,7 +45928,8 @@
   "photo_kind": "upload",
   "portal": "intranet.nhpc.in",
   "posts": 205,
-  "slug": "nhpc-trainee-engineer-2026"
+  "slug": "nhpc-trainee-engineer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. NH/Talent Acquisition/08/2026",
@@ -46160,7 +46164,8 @@
   "photo_kind": "upload",
   "portal": "intranet.nhpc.in",
   "posts": 44,
-  "slug": "nhpc-trainee-officer-2026"
+  "slug": "nhpc-trainee-officer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. NH/Talent Acquisition/09/2026",
@@ -46403,7 +46408,8 @@
   "photo_kind": "upload",
   "portal": "intranet.nhpc.in",
   "posts": 47,
-  "slug": "nhpc-trainee-engineer-officer-2026"
+  "slug": "nhpc-trainee-engineer-officer-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 2026-27/11/PK/TE/006",
@@ -54118,6 +54124,7 @@
  },
  {
   "slug": "ap-police-slprb-recruitment-2026",
+  "stage": "result-awaited",
   "advt": "Notification Nos. 81–83, 91–94/SLPRB/Rect.1 & Rect.2/2026",
   "board_en": "State Level Police Recruitment Board, Andhra Pradesh (SLPRB, AP)",
   "board_hi": "राज्य स्तरीय पुलिस भर्ती बोर्ड, आंध्र प्रदेश (SLPRB, AP)",
@@ -64379,6 +64386,7 @@
  },
  {
   "slug": "kerala-high-court-assistant-2026",
+  "stage": "result-awaited",
   "advt": "Rec. No. 16/2026",
   "board_en": "High Court of Kerala",
   "board_hi": "केरल उच्च न्यायालय",
@@ -68432,6 +68440,7 @@
  },
  {
   "slug": "jk-bank-apprentice-2026",
+  "stage": "result-awaited",
   "advt": "Advt. No. JKB/HR/Rectt/2026-523 dated 02 December 2026",
   "board_en": "Jammu & Kashmir Bank (J&K Bank)",
   "board_hi": "जम्मू और कश्मीर बैंक (J&K Bank)",
@@ -85128,6 +85137,7 @@
  },
  {
   "slug": "salem-dhs-nhm-contract-2026",
+  "stage": "result-awaited",
   "advt": "District Health Society Salem notice dated 17 December 2026",
   "board_en": "District Health Society, Salem (NHM), Tamil Nadu",
   "board_hi": "जिला स्वास्थ्य समिति, Salem (NHM), Tamil Nadu",
@@ -86500,6 +86510,7 @@
  },
  {
   "slug": "grse-apprentice-hr-trainee-2026",
+  "stage": "result-awaited",
   "advt": "GRSE Notification No. APP:01/26",
   "board_en": "Garden Reach Shipbuilders & Engineers Ltd. (GRSE), Kolkata",
   "board_hi": "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लि. (GRSE), Kolkata",
@@ -89053,6 +89064,7 @@
  },
  {
   "slug": "kgmu-junior-resident-non-pg-2026",
+  "stage": "result-awaited",
   "advt": "Ref. No. 37124/JR/2026 dated 19 December 2026",
   "board_en": "King George's Medical University (KGMU), Lucknow",
   "board_hi": "किंग जॉर्ज चिकित्सा विश्वविद्यालय (KGMU), Lucknow",

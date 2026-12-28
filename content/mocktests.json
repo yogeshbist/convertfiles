@@ -10910,5 +10910,144 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official written-test pattern</b> of Naval Dockyard Visakhapatnam Apprentice (Advt. No. DAS(V)/01/26): an OMR-based objective paper in English of <b>100 questions/100 marks in 2 hours — Mathematics 35, General Science 35 and General Knowledge 30 — with no negative marking</b>, held after shortlisting on Class 10 and ITI marks. These are <b>NOT</b> the Naval Dockyard's actual (previous-year) questions.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne Naval Dockyard Visakhapatnam Apprentice (Advt. No. DAS(V)/01/26) ke <b>official written-test pattern</b> par khud banaye hain: English me OMR-based objective paper, <b>100 sawal/100 ank, 2 ghante — Mathematics 35, General Science 35 aur General Knowledge 30 — koi negative marking nahi</b>; ye test Class 10 aur ITI ankon par shortlisting ke baad hota hai. Ye Naval Dockyard ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "du-non-teaching-model-2",
+  "exam_slug": "delhi-university-non-teaching-2026",
+  "kind": "model",
+  "title_en": "Delhi University Non-Teaching Preliminary Test — Model Paper 2 (Sample Test)",
+  "title_hi": "Delhi University Non-Teaching Preliminary Test — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "DU Non-Teaching Prelims",
+  "paper_en": "Model paper 2 (sample test) on the official Preliminary pattern · Domain Knowledge 45 · Reasoning Ability 35 · Mathematical Ability 35 · Administration of Higher Educational Institutions 35 · 150 questions · 180 minutes",
+  "paper_hi": "Official Preliminary pattern par bana model paper 2 (sample test) · Domain Knowledge 45 · Reasoning Ability 35 · Mathematical Ability 35 · Administration of Higher Educational Institutions 35 · 150 sawal · 180 minute",
+  "minutes": 180,
+  "neg": "0.25",
+  "data": "mock/du-non-teaching-model-2.json",
+  "sections": [
+   [
+    "Domain Knowledge (General Laboratory Science)",
+    45
+   ],
+   [
+    "Reasoning Ability",
+    35
+   ],
+   [
+    "Mathematical Ability",
+    35
+   ],
+   [
+    "Administration of Higher Educational Institutions",
+    35
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official Preliminary pattern</b> of Delhi University Non-Teaching (Advt. No. R&P/328/2026): Domain Knowledge 45, Reasoning Ability 35, Mathematical Ability 35 and Administration of Higher Educational Institutions 35 questions in 3 hours, for shortlisting only. In the actual exam every question carries <b>2 marks (300 total)</b> and <b>0.5 mark</b> is deducted for a wrong answer; this practice test uses 1 mark per question with −0.25, the same one-fourth penalty ratio. <b>Domain caveat:</b> in the actual exam Domain Knowledge follows the qualifying-degree syllabus of your post and department — this model's Domain section is on <b>General Laboratory Science</b> (common to the 79 non-computer posts); the 33 Computers posts will have a different domain, while the other 105 questions are common for everyone. These are <b>NOT</b> the University's actual (previous-year) questions.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 150 questions ConvertFiles ne Delhi University Non-Teaching (Advt. No. R&P/328/2026) ke <b>official Preliminary pattern</b> par khud banaye hain: Domain Knowledge 45, Reasoning Ability 35, Mathematical Ability 35 aur Administration of Higher Educational Institutions 35 sawal, 3 ghante me, sirf shortlisting ke liye. Asal exam me har sawal <b>2 ank (kul 300)</b> ka hota hai aur galat jawab par <b>0.5 ank</b> kat-ta hai; is practice test me har sawal 1 ank ka hai aur −0.25 katauti hai, wahi ek-chauthai anupaat. <b>Domain caveat:</b> asal exam me Domain Knowledge aapki post aur department ke qualifying-degree syllabus par hota hai — is model ka Domain section <b>General Laboratory Science</b> par hai (79 non-computer posts ke liye common); 33 Computers posts ka domain alag hoga, baaki 105 sawal sabke liye common hain. Ye University ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "icg-assistant-commandant-model-2",
+  "exam_slug": "icg-assistant-commandant-2028",
+  "kind": "model",
+  "title_en": "Indian Coast Guard Assistant Commandant (CGCAT) — Model Paper 2 (Sample Test)",
+  "title_hi": "Indian Coast Guard Assistant Commandant (CGCAT) — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "ICG Assistant Commandant",
+  "paper_en": "Model paper 2 (sample test) on the official Stage-I CGCAT pattern · English 25 · Reasoning & Numerical Ability 25 · General Science & Mathematical Aptitude 25 · General Knowledge 25 · 100 questions · 400 marks · 120 minutes",
+  "paper_hi": "Official Stage-I CGCAT pattern par bana model paper 2 (sample test) · English 25 · Reasoning & Numerical Ability 25 · General Science & Mathematical Aptitude 25 · General Knowledge 25 · 100 सवाल · 400 अंक · 120 मिनट",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/icg-assistant-commandant-model-2.json",
+  "sections": [
+   [
+    "English",
+    25
+   ],
+   [
+    "Reasoning & Numerical Ability",
+    25
+   ],
+   [
+    "General Science & Mathematical Aptitude",
+    25
+   ],
+   [
+    "General Knowledge",
+    25
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official pattern</b> (Indian Coast Guard Assistant Commandant 2028 advertisement, Para 6.1: Stage-I Coast Guard Common Admission Test (CGCAT), common for all branches, 100 MCQs — English 25, Reasoning & Numerical Ability 25, General Science & Mathematical Aptitude 25, General Knowledge 25 — <b>+4 marks</b> for a correct answer, <b>−1</b> for a wrong answer, 400 marks in total, <b>2 hours</b>, English medium). These are <b>NOT</b> the Coast Guard's actual (previous-year) questions. The advertisement does <b>not give a topic-wise syllabus</b>, so topics are kept at the usual CGCAT level. NCC bonus marks and shift normalisation apply in the actual exam, not in this practice score. In this practice test each question carries 1 mark with −0.25 for a wrong answer — the same negative ratio as the actual +4/−1 scheme.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 100 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Indian Coast Guard Assistant Commandant 2028 advertisement, Para 6.1: Stage-I Coast Guard Common Admission Test (CGCAT), sabhi branches ke liye common, 100 MCQ — English 25, Reasoning & Numerical Ability 25, General Science & Mathematical Aptitude 25, General Knowledge 25 — sahi jawab par <b>+4 ank</b>, galat par <b>−1</b>, kul 400 ank, <b>2 ghante</b>, English medium). Ye Coast Guard ke asal (previous-year) questions <b>NAHI</b> hain. Advertisement me <b>topic-wise syllabus nahi diya gaya</b>, isliye topics aam CGCAT star par rakhe hain. NCC bonus ank aur shift normalisation asal exam me lagu hote hain, is practice score me nahi. Is practice test me har sawal 1 ank ka hai aur galat par −0.25 katega — asal +4/−1 scheme ka wahi negative anupaat."
+ },
+ {
+  "slug": "jalgaon-police-patil-model-2",
+  "exam_slug": "jalgaon-police-patil-2026",
+  "kind": "model",
+  "title_en": "Jalgaon Police Patil — Model Paper 2 (Sample Test)",
+  "title_hi": "जळगाव पोलीस पाटील — मॉडल Paper 2 (Sample Test)",
+  "crumb_en": "Jalgaon Police Patil",
+  "paper_en": "Model paper 2 (sample test) on the official pattern · General Knowledge 20 · Mathematics 15 · Police Patil Powers & Duties 15 · Intelligence Test 15 · Local Area (Jalgaon) 10 · Current Affairs 5 · 80 questions · 80 marks · 90 minutes practice",
+  "paper_hi": "Official pattern par bana model paper 2 (sample test) · सामान्य ज्ञान 20 · गणित 15 · पोलीस पाटील अधिकार व कर्तव्ये 15 · बुद्धिमत्ता चाचणी 15 · स्थानिक परिसर (जळगाव) 10 · चालू घडामोडी 5 · 80 सवाल · 80 अंक · 90 मिनट practice",
+  "minutes": 90,
+  "neg": "0",
+  "data": "mock/jalgaon-police-patil-model-2.json",
+  "sections": [
+   [
+    "सामान्य ज्ञान",
+    20
+   ],
+   [
+    "गणित",
+    15
+   ],
+   [
+    "पोलीस पाटील अधिकार व कर्तव्ये",
+    15
+   ],
+   [
+    "बुद्धिमत्ता चाचणी",
+    15
+   ],
+   [
+    "स्थानिक परिसराची माहिती",
+    10
+   ],
+   [
+    "चालू घडामोडी",
+    5
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 80 questions were written by ConvertFiles on the <b>official pattern</b> (SDM Jalgaon Advertisement No. 01/2026 dated 18 December 2026: objective written test of <b>80 marks, 1 mark per question</b>, at SSC (10th standard) level, covering General Knowledge, Mathematics, Police Patil powers and duties, Intelligence Test, local area information and current affairs; oral test of 20 marks, for which at least <b>36/80 (45%)</b> in the written test is required). These are <b>NOT</b> the board's actual (previous-year) questions. The notice does <b>not state the exam duration or any negative marking</b>, so this practice test runs 90 minutes with no negative marking — check the district exam instructions. The subject-wise split (20/15/15/15/10/5) is our <b>model division</b>; the notice fixes only the combined 80. Questions here are in Marathi, as in the actual exam.",
+  "note_hi": "Note: Ye <b>Model Paper 2 (Sample Test)</b> hai — iske saare 80 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (SDM Jalgaon Jahirat Kramank 01/2026, 18 December 2026: <b>80 ank</b> ki objective lekhi pariksha, <b>har sawal 1 ank</b>, SSC (dahavi) star par, vishay — Samanya Dnyan, Ganit, Police Patil adhikar va kartavya, Buddhimatta Chachani, sthanik parisarachi mahiti aur chalu ghadamodi; 20 ank ki tondi pariksha, jiske liye lekhi me kam se kam <b>36/80 (45%)</b> zaroori hain). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Notice me <b>pariksha ka samay ya negative marking nahi di gayi</b>, isliye ye practice test 90 minute ka hai aur isme negative marking nahi hai — jile ke pariksha nirdesh zaroor dekhen. Subject-wise bantwara (20/15/15/15/10/5) hamara <b>model bantwara</b> hai; notice sirf kul 80 sawal fix karta hai. Sawal yahan Marathi me hain, jaise asal pariksha me hote hain."
+ },
+ {
+  "slug": "goa-ssc-group-c-model-3",
+  "exam_slug": "goa-ssc-group-c-2026",
+  "kind": "model",
+  "title_en": "Goa SSC Group C — CBT-I Model Paper 3 (Sample Test)",
+  "title_hi": "Goa SSC Group C — CBT-I मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "Goa SSC Group C CBT-I",
+  "paper_en": "Model paper 3 (sample test) on the official CBT-I (screening) pattern · Konkani Language 10 · English & Comprehension 20 · Numerical Ability 10 · Reasoning 20 · 60 questions · 60 marks · 75 minutes · no negative marking",
+  "paper_hi": "Official CBT-I (screening) pattern par bana model paper 3 (sample test) · Konkani 10 · English 20 · Numerical Ability 10 · Reasoning 20 · 60 सवाल · 60 अंक · 75 मिनट · कोई negative marking नहीं",
+  "minutes": 75,
+  "neg": "0",
+  "data": "mock/goa-ssc-group-c-model-3.json",
+  "sections": [
+   [
+    "Konkani Language",
+    10
+   ],
+   [
+    "English & Comprehension",
+    20
+   ],
+   [
+    "Numerical Ability",
+    10
+   ],
+   [
+    "Reasoning",
+    20
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Goa Staff Selection Commission Advertisement No. 5 of Year 2026 ke <b>official CBT-I (screening) pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal), English & Comprehension 20, Numerical Ability 10, Reasoning 20 — kul 60 sawal, 60 marks, 75 minute, <b>koi negative marking nahi</b>. Konkani me 10 me se kam se kam 4 marks anivarya hain, warna merit me vichar nahi hoga. Model me Konkani shabd Roman script me hain; asal CBT me Konkani sawal Devanagari me aa sakte hain. Final merit CBT-II se banti hai (60 marks, post-wise subject ke saath), uske baad Skill/PET aur Computer Proficiency Test qualifying hain — ye paper sirf CBT-I ki practice ke liye hai. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain."
  }
 ]

@@ -2042,5 +2042,33 @@
   "photo_sub": "(size notice me nahi hai)",
   "sign_big": "NOT STATED",
   "sign_sub": "(size notice me nahi hai)"
+ },
+ {
+  "slug": "npc-technical-assistant-2026",
+  "kicker": "NPC TECH ASSISTANT",
+  "cover_sub": "Technical Assistant bharti — Group B",
+  "badge": "NPC/TA/1/2026",
+  "elig_big": "Degree + 5 saal exp",
+  "elig_sub": "(degree ke baad 5 saal anubhav)",
+  "fee_big": "Rs 1,000/2,000",
+  "fee_sub": "(mahila/SC/ST/PwBD muft)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(size notice me nahi hai)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(size notice me nahi hai)"
+ },
+ {
+  "slug": "bob-professionals-contractual-2026-21",
+  "kicker": "BOB PROFESSIONALS",
+  "cover_sub": "Professional posts bharti — contract par",
+  "badge": "Advt 2026/21",
+  "elig_big": "Post-wise",
+  "elig_sub": "(har post ki alag yogyata + anubhav)",
+  "fee_big": "FEE NAHI LIKHA",
+  "fee_sub": "(advertisement me nahi)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(portal par size dekho)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(portal par size dekho)"
  }
 ]

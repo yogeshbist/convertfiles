@@ -11049,5 +11049,103 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Goa Staff Selection Commission Advertisement No. 5 of Year 2026 ke <b>official CBT-I (screening) pattern</b> ke hisaab se khud banaye hain: Konkani Language 10 (pehle 10 sawal), English & Comprehension 20, Numerical Ability 10, Reasoning 20 — kul 60 sawal, 60 marks, 75 minute, <b>koi negative marking nahi</b>. Konkani me 10 me se kam se kam 4 marks anivarya hain, warna merit me vichar nahi hoga. Model me Konkani shabd Roman script me hain; asal CBT me Konkani sawal Devanagari me aa sakte hain. Final merit CBT-II se banti hai (60 marks, post-wise subject ke saath), uske baad Skill/PET aur Computer Proficiency Test qualifying hain — ye paper sirf CBT-I ki practice ke liye hai. Ye Commission ke asal (previous-year) questions <b>NAHI</b> hain."
+ },
+ {
+  "slug": "kea-pu-lecturer-commerce-model-1",
+  "exam_slug": "kea-pu-lecturer-rpc-2026",
+  "kind": "model",
+  "title_en": "KEA PU Lecturer Commerce Specific Paper-1 — Model Paper 1 (Sample Test)",
+  "title_hi": "KEA PU Lecturer Commerce Specific Paper-1 — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "KEA PU Lecturer Commerce",
+  "paper_en": "Model paper 1 (sample test) on the official Specific Paper-1 pattern · Commerce Units 1-10, 15 questions each · 150 questions · 150 marks · 180 minutes",
+  "paper_hi": "Official Specific Paper-1 pattern par bana model paper 1 (sample test) · Commerce Units 1-10, har unit 15 sawal · 150 sawal · 150 ank · 180 minute",
+  "minutes": 180,
+  "neg": "0.25",
+  "data": "mock/kea-pu-lecturer-commerce-model-1.json",
+  "sections": [
+   [
+    "Business Environment & Corporate Ethics",
+    15
+   ],
+   [
+    "Accounting Theory",
+    15
+   ],
+   [
+    "Principles of Management",
+    15
+   ],
+   [
+    "Marketing Management",
+    15
+   ],
+   [
+    "Human Resource Management",
+    15
+   ],
+   [
+    "Financial Management",
+    15
+   ],
+   [
+    "Business Mathematics & Statistics",
+    15
+   ],
+   [
+    "Banking & Insurance",
+    15
+   ],
+   [
+    "Auditing",
+    15
+   ],
+   [
+    "Computer Application in Business",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official Specific Paper-1 pattern</b> of KEA PU Lecturer Recruitment 2026 (Advt. No. ED/KEA/49/Ne.Vi./2026, RPC cadre): one subject paper of <b>150 MCQs, 150 marks, 3 hours</b>, offline OMR, with <b>0.25 mark deducted</b> for each wrong answer. These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> this model covers only <b>Commerce</b> (the largest subject, 146 of 778 posts) and only <b>Specific Paper-1</b> (syllabus Units 1-10, 15 questions per unit — the unit-wise split is our model division; KEA does not publish a unit weightage). Specific Paper-2 (Units 11-15) and the compulsory qualifying Kannada Language Test (150 marks, minimum 50) are separate papers and are not included; merit is on Paper-1 + Paper-2 together. Other subjects have their own papers.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare 150 sawal ConvertFiles ne KEA PU Lecturer Recruitment 2026 (Advt. No. ED/KEA/49/Ne.Vi./2026, RPC cadre) ke <b>official Specific Paper-1 pattern</b> par khud banaye hain: ek subject paper, <b>150 MCQ, 150 ank, 3 ghante</b>, offline OMR, har galat jawab par <b>0.25 ank</b> katega. Ye KEA ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Caveats:</b> ye model sirf <b>Commerce</b> (sabse bada subject, 778 me se 146 posts) aur sirf <b>Specific Paper-1</b> (syllabus Units 1-10, har unit 15 sawal — unit-wise bantwara hamara model hai; KEA unit weightage publish nahi karta) ka hai. Specific Paper-2 (Units 11-15) aur compulsory qualifying Kannada Language Test (150 ank, kam se kam 50) alag papers hain, isme shamil nahi; merit Paper-1 + Paper-2 dono par banti hai. Baaki subjects ke papers alag hote hain."
+ },
+ {
+  "slug": "madras-hc-junior-transcriptor-model-1",
+  "exam_slug": "madras-high-court-212-2026",
+  "kind": "model",
+  "title_en": "Madras High Court Junior Transcriptor Common Written — Model Paper 1 (Sample Test)",
+  "title_hi": "Madras High Court Junior Transcriptor Common Written — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Madras HC Junior Transcriptor",
+  "paper_en": "Model paper 1 (sample test) on the official Common Written pattern · Part-A General Tamil 50 · Part-B GK & Aptitude 75 · 125 questions · 125 marks · 150 minutes",
+  "paper_hi": "Official Common Written pattern par bana model paper 1 (sample test) · Part-A General Tamil 50 · Part-B GK & Aptitude 75 · 125 sawal · 125 ank · 150 minute",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/madras-hc-junior-transcriptor-model-1.json",
+  "sections": [
+   [
+    "Part-A: General Tamil",
+    50
+   ],
+   [
+    "Part-B: General Knowledge",
+    20
+   ],
+   [
+    "Part-B: Numerical & Mental Ability",
+    20
+   ],
+   [
+    "Part-B: Analytical & Reasoning Skills",
+    15
+   ],
+   [
+    "Part-B: General Intelligence",
+    10
+   ],
+   [
+    "Part-B: Basic Computers",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 125 questions were written by ConvertFiles on the <b>official Common Written Examination pattern</b> of Madras High Court Notification No. 212/2026 for Junior Transcriptor (113 posts) and Photocopier Operator: <b>Part-A Tamil Eligibility Test 50 MCQs</b> (General Tamil up to SSLC standard, minimum qualifying 20) and <b>Part-B General Knowledge and Aptitude 75 MCQs</b> (minimum qualifying 30), <b>125 marks in 150 minutes</b>. These are <b>NOT</b> the High Court's actual (previous-year) questions. <b>Caveats:</b> the Part-B split (GK 20, Numerical & Mental Ability 20, Analytical & Reasoning 15, General Intelligence 10, Basic Computers 10) is our model division of the notified syllabus topics. In the actual exam Part-A questions are in Tamil and Part-B is bilingual (English and Tamil) — in this model Part-A is in Tamil and Part-B is in English. The notification does <b>not mention negative marking</b>, so this practice test has none; check the exam instructions. Part-B is evaluated only if you secure 20 in Part-A, and shortlisting for the skill test is on Part-B marks. Transport Assistant and Bearer have separate written papers.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — saare 125 sawal ConvertFiles ne Madras High Court Notification No. 212/2026 ke Junior Transcriptor (113 posts) aur Photocopier Operator ke <b>official Common Written Examination pattern</b> par khud banaye hain: <b>Part-A Tamil Eligibility Test 50 MCQ</b> (General Tamil, SSLC standard tak, qualifying kam se kam 20) aur <b>Part-B General Knowledge and Aptitude 75 MCQ</b> (qualifying kam se kam 30), <b>125 ank, 150 minute</b>. Ye High Court ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Caveats:</b> Part-B ka bantwara (GK 20, Numerical & Mental Ability 20, Analytical & Reasoning 15, General Intelligence 10, Basic Computers 10) notified syllabus topics par hamara model bantwara hai. Asal exam me Part-A ke sawal Tamil me aur Part-B bilingual (English aur Tamil) hota hai — is model me Part-A Tamil me aur Part-B English me hai. Notification me <b>negative marking ka ullekh nahi hai</b>, isliye is practice test me negative nahi hai; exam instructions zaroor dekhen. Part-B tabhi check hoga jab Part-A me 20 ank aayen, aur skill test ki shortlist Part-B ke ankon par banti hai. Transport Assistant aur Bearer ke written papers alag hain."
  }
 ]

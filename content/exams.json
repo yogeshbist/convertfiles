@@ -102340,7 +102340,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "kea-pu-lecturer-commerce-model-1"
  },
  {
   "slug": "ksfes-fire-fighter-rpc-2026",
@@ -102754,7 +102755,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "madras-hc-junior-transcriptor-model-1"
  },
  {
   "slug": "enforcement-directorate-legal-consultant-2026",

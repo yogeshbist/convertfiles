@@ -1,0 +1,1562 @@
+[
+  {
+    "src": 1,
+    "subject": "Surveying",
+    "topic": "Tape Correction",
+    "q": "A 30 m steel tape standardised at 20 degrees C (alpha = 12 x 10^-6 per degree C) is used at 35 degrees C to measure a line as 240.000 m. The corrected length is approximately:",
+    "options": [
+      "239.957 m",
+      "240.014 m",
+      "240.432 m",
+      "240.043 m"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 2,
+    "subject": "Surveying",
+    "topic": "Slope Correction",
+    "q": "A distance of 85.00 m is measured along ground sloping at 6 degrees to the horizontal. The horizontal distance is approximately:",
+    "options": [
+      "84.53 m",
+      "84.07 m",
+      "85.47 m",
+      "83.62 m"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 3,
+    "subject": "Surveying",
+    "topic": "Levelling",
+    "q": "A bench mark has RL 412.36 m. The back sight on it is 1.42 m and the fore sight on a plinth corner is 2.07 m. The RL of the plinth corner is:",
+    "options": [
+      "413.01 m",
+      "411.29 m",
+      "414.43 m",
+      "411.71 m"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 4,
+    "subject": "Surveying",
+    "topic": "Bearings",
+    "q": "A boundary line has a quadrantal bearing of S 38 degrees W. Its whole circle bearing is:",
+    "options": [
+      "142 degrees",
+      "322 degrees",
+      "218 degrees",
+      "38 degrees"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 5,
+    "subject": "Surveying",
+    "topic": "Traverse Closure",
+    "q": "A closed traverse of perimeter 1000 m has latitude sum +0.30 m and departure sum -0.40 m. Its relative precision of closure is about:",
+    "options": [
+      "1 in 2000",
+      "1 in 1429",
+      "1 in 2500",
+      "1 in 1000"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 6,
+    "subject": "Surveying",
+    "topic": "Contouring",
+    "q": "On a site plan, the 102 m and 104 m contours are 25 m apart horizontally at a proposed ramp. The ground slope there is:",
+    "options": [
+      "4 percent",
+      "12.5 percent",
+      "2 percent",
+      "8 percent"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 7,
+    "subject": "Surveying",
+    "topic": "Tacheometry",
+    "q": "A tacheometer with multiplying constant 100 and additive constant 0.30 m reads a staff intercept of 1.35 m on a horizontal sight. The distance to the staff is:",
+    "options": [
+      "134.70 m",
+      "103.50 m",
+      "135.30 m",
+      "165.30 m"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 8,
+    "subject": "Surveying",
+    "topic": "Theodolite Surveying",
+    "q": "A surveyor averages face-left and face-right theodolite readings at a station mainly to eliminate:",
+    "options": [
+      "centring error over the station peg",
+      "horizontal collimation error",
+      "staff graduation error",
+      "atmospheric refraction"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 9,
+    "subject": "Surveying",
+    "topic": "Plane Table Surveying",
+    "q": "To plot an inaccessible point across a gorge from two already plotted plane-table stations, the suitable method is:",
+    "options": [
+      "radiation from one station only",
+      "traversing around the gorge",
+      "intersection",
+      "resection at the inaccessible point"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 10,
+    "subject": "Surveying",
+    "topic": "GNSS Surveying",
+    "q": "A differential GNSS base station set over a known point near a road project mainly helps by:",
+    "options": [
+      "removing every local multipath reflection at the rover",
+      "making the rover antenna height unnecessary",
+      "correcting errors common to base and rover, such as satellite clock and atmospheric delays",
+      "converting magnetic bearings to true bearings"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 11,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Shear Force",
+    "q": "A simply supported beam of 8 m span carries a UDL of 6 kN/m over the whole span and a 40 kN point load 3 m from the left support. The shear force just to the right of the point load is:",
+    "options": [
+      "-9 kN",
+      "+9 kN",
+      "-31 kN",
+      "+31 kN"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 12,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Deflection",
+    "q": "A cantilever of length 3 m (EI = 20,000 kN-m^2) carries a 10 kN tip load plus a UDL of 5 kN/m over its full length. Its tip deflection is approximately:",
+    "options": [
+      "4.50 mm",
+      "2.53 mm",
+      "7.03 mm",
+      "11.25 mm"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 13,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Thermal Expansion",
+    "q": "A 12 m steel rail (alpha = 12 x 10^-6 per degree C) is laid at 15 degrees C and later reaches 45 degrees C. If free to expand, its increase in length is:",
+    "options": [
+      "1.44 mm",
+      "3.60 mm",
+      "7.20 mm",
+      "4.32 mm"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 14,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Torsion",
+    "q": "A hollow shaft 1.5 m long (G = 80 GPa, J = 2.0 x 10^6 mm^4) carries a torque of 2.0 kN-m. Its angle of twist is approximately:",
+    "options": [
+      "1.07 degrees",
+      "0.54 degrees",
+      "2.15 degrees",
+      "0.19 degrees"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 15,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Principal Stresses",
+    "q": "At a point in a bracket, sigma-x = 60 MPa, sigma-y = -20 MPa and shear stress = 30 MPa. The principal stresses are:",
+    "options": [
+      "70 MPa and -30 MPa",
+      "80 MPa and -40 MPa",
+      "50 MPa and -10 MPa",
+      "90 MPa and -50 MPa"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 16,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Mohr's Circle",
+    "q": "For the stress state sigma-x = 60 MPa, sigma-y = -20 MPa and shear stress = 30 MPa, the in-plane maximum shear stress is:",
+    "options": [
+      "50 MPa",
+      "40 MPa",
+      "30 MPa",
+      "70 MPa"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 17,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Columns",
+    "q": "A hinged steel column 4 m long has E = 200 GPa and least moment of inertia 8.0 x 10^6 mm^4. Its Euler buckling load is approximately:",
+    "options": [
+      "494 kN",
+      "1974 kN",
+      "247 kN",
+      "987 kN"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 18,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Shear Stress",
+    "q": "In a rectangular beam the average shear stress is 3.2 MPa. At a level one-quarter of the depth from the neutral axis, the horizontal shear stress is:",
+    "options": [
+      "3.6 MPa",
+      "4.8 MPa",
+      "3.2 MPa",
+      "2.4 MPa"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 19,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Fixed Beams",
+    "q": "A fixed beam of 6 m span carries a UDL of 12 kN/m over the whole span. The fixed-end moment at each support is:",
+    "options": [
+      "54 kN-m",
+      "36 kN-m",
+      "27 kN-m",
+      "72 kN-m"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 20,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Trusses",
+    "q": "In a Pratt truss, a diagonal inclined towards mid-span has sin(theta) = 0.80 and must balance a panel shear of 40 kN. The force in the diagonal is approximately:",
+    "options": [
+      "32 kN tensile",
+      "50 kN tensile",
+      "50 kN compressive",
+      "40 kN tensile"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 21,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Influence Lines",
+    "q": "For a simply supported beam of 10 m span, the influence-line ordinate for the left reaction when a unit load is 2.5 m from the right support is:",
+    "options": [
+      "0.75",
+      "0.25",
+      "0.50",
+      "1.00"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 22,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Strain Energy",
+    "q": "A steel tie is stressed uniformly to 100 MPa (E = 200 GPa). The strain energy stored per unit volume is:",
+    "options": [
+      "50 kJ per cu m",
+      "25 kJ per cu m",
+      "12.5 kJ per cu m",
+      "100 kJ per cu m"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 23,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Composite Bars",
+    "q": "Steel (A = 1000 sq mm, E = 200 GPa) and copper (A = 2000 sq mm, E = 100 GPa) bars of equal length act in parallel under a total axial load of 120 kN. The load carried by the steel bar is:",
+    "options": [
+      "40 kN",
+      "80 kN",
+      "60 kN",
+      "90 kN"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 24,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Bending Moment",
+    "q": "A simply supported beam of 9 m span carries a 63 kN load 3 m from the left support. The bending moment under the load is:",
+    "options": [
+      "189 kN-m",
+      "126 kN-m",
+      "94.5 kN-m",
+      "252 kN-m"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 25,
+    "subject": "Mechanics and Structural Analysis",
+    "topic": "Moment Distribution",
+    "q": "At a rigid joint, member AB has relative stiffness 2 units and member AC has 1 unit, with no other members. The distribution factor for AB is:",
+    "options": [
+      "0.33",
+      "0.50",
+      "0.67",
+      "2.00"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 26,
+    "subject": "RCC Structures",
+    "topic": "Design Strength of Steel",
+    "q": "For Fe500 reinforcement, the design yield strength 0.87fy used in limit state design is:",
+    "options": [
+      "435 N/sq mm",
+      "500 N/sq mm",
+      "415 N/sq mm",
+      "361 N/sq mm"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 27,
+    "subject": "RCC Structures",
+    "topic": "Design Strength of Concrete",
+    "q": "The maximum design compressive stress in concrete, 0.446fck, for M30 concrete is approximately:",
+    "options": [
+      "13.4 N/sq mm",
+      "30.0 N/sq mm",
+      "20.1 N/sq mm",
+      "10.0 N/sq mm"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 28,
+    "subject": "RCC Structures",
+    "topic": "Neutral Axis",
+    "q": "A beam 300 mm wide has Ast = 1473 sq mm of Fe415 steel in M25 concrete. The neutral axis depth xu = 0.87fyAst/(0.36fckb) is approximately:",
+    "options": [
+      "148 mm",
+      "197 mm",
+      "262 mm",
+      "331 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 29,
+    "subject": "RCC Structures",
+    "topic": "Limiting Moment",
+    "q": "For an Fe500 singly reinforced section, Mu,lim = 0.133fckbd^2. With M25 concrete, b = 300 mm and d = 500 mm, Mu,lim is approximately:",
+    "options": [
+      "187 kN-m",
+      "332 kN-m",
+      "498 kN-m",
+      "249 kN-m"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 30,
+    "subject": "RCC Structures",
+    "topic": "Shear Reinforcement",
+    "q": "Two-legged 8 mm stirrups (Asv = 100.5 sq mm) of Fe415 steel are used in a beam with d = 500 mm. For shear carried by stirrups Vus = 100 kN, the required spacing 0.87fyAsvd/Vus is approximately:",
+    "options": [
+      "121 mm",
+      "241 mm",
+      "181 mm",
+      "362 mm"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 31,
+    "subject": "RCC Structures",
+    "topic": "Development Length",
+    "q": "A 20 mm Fe415 bar in M30 concrete has design bond stress 1.5 N/sq mm, increased 60 percent for deformed bars. Its development length is approximately:",
+    "options": [
+      "940 mm",
+      "602 mm",
+      "451 mm",
+      "752 mm"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 32,
+    "subject": "RCC Structures",
+    "topic": "Columns",
+    "q": "A short RCC column has net concrete area 133200 sq mm, Asc = 1800 sq mm, M25 concrete and Fe415 steel. Using Pu = 0.4fckAc + 0.67fyAsc, its axial capacity is approximately:",
+    "options": [
+      "1332 kN",
+      "500 kN",
+      "2332 kN",
+      "1832 kN"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 33,
+    "subject": "RCC Structures",
+    "topic": "Slabs",
+    "q": "A one-way slab has clear span 3.60 m, effective depth 120 mm and support centres 3.90 m apart. Its effective span as per IS 456 is:",
+    "options": [
+      "3.72 m",
+      "3.60 m",
+      "3.90 m",
+      "3.84 m"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 34,
+    "subject": "RCC Structures",
+    "topic": "Slab Reinforcement",
+    "q": "As per IS 456, the minimum reinforcement in an RCC slab using Fe250 mild steel, as a percentage of gross cross-sectional area, is:",
+    "options": [
+      "0.12 percent",
+      "0.20 percent",
+      "0.30 percent",
+      "0.15 percent"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 35,
+    "subject": "RCC Structures",
+    "topic": "Footings",
+    "q": "For one-way (beam) shear in an RCC footing, the critical section is taken at a distance from the column face equal to:",
+    "options": [
+      "d/2",
+      "the effective depth d",
+      "1.5d",
+      "the clear cover"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 36,
+    "subject": "RCC Structures",
+    "topic": "Torsion",
+    "q": "A beam section 300 mm wide carries factored shear Vu = 180 kN and torsion Tu = 45 kN-m. The equivalent shear Ve = Vu + 1.6Tu/b is:",
+    "options": [
+      "240 kN",
+      "360 kN",
+      "540 kN",
+      "420 kN"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 37,
+    "subject": "RCC Structures",
+    "topic": "Deflection Control",
+    "q": "As per IS 456, the basic span to effective depth ratio for a cantilever RCC member, for deflection control, is:",
+    "options": [
+      "20",
+      "26",
+      "10",
+      "7"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 38,
+    "subject": "RCC Structures",
+    "topic": "Lap Splices",
+    "q": "A 20 mm bar in compression has a development length of 560 mm. Its lap length should be at least the greater of the development length and 24phi, i.e.:",
+    "options": [
+      "480 mm",
+      "560 mm",
+      "640 mm",
+      "400 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 39,
+    "subject": "RCC Structures",
+    "topic": "Curtailment",
+    "q": "A curtailed tension bar (phi = 20 mm) in a beam of effective depth 450 mm must extend beyond its theoretical cut-off point by at least max(d, 12phi), i.e.:",
+    "options": [
+      "240 mm",
+      "450 mm",
+      "690 mm",
+      "300 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 40,
+    "subject": "RCC Structures",
+    "topic": "Side Face Reinforcement",
+    "q": "A beam 300 mm wide and 900 mm deep needs side face reinforcement of 0.1 percent of the web area. The total side face steel required is:",
+    "options": [
+      "135 sq mm",
+      "270 sq mm",
+      "540 sq mm",
+      "90 sq mm"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 41,
+    "subject": "Soil Mechanics",
+    "topic": "Phase Relations",
+    "q": "A saturated soil has G = 2.65 and e = 0.75. Taking unit weight of water as 9.81 kN/cu m, its saturated unit weight is approximately:",
+    "options": [
+      "16.5 kN/cu m",
+      "21.3 kN/cu m",
+      "19.1 kN/cu m",
+      "14.9 kN/cu m"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 42,
+    "subject": "Soil Mechanics",
+    "topic": "Relative Density",
+    "q": "A sand deposit has emax = 0.90, emin = 0.50 and in-situ e = 0.62. Its relative density is:",
+    "options": [
+      "30 percent",
+      "70 percent",
+      "55 percent",
+      "85 percent"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 43,
+    "subject": "Soil Mechanics",
+    "topic": "Permeability",
+    "q": "In a falling-head test, standpipe area a = 1 sq cm, specimen length L = 10 cm, specimen area A = 50 sq cm, head falls from 80 cm to 40 cm in 100 s. Using k = (aL/At) ln(h1/h2), k is approximately:",
+    "options": [
+      "2.00 x 10^-3 cm/s",
+      "1.39 x 10^-3 cm/s",
+      "6.93 x 10^-4 cm/s",
+      "1.39 x 10^-2 cm/s"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 44,
+    "subject": "Soil Mechanics",
+    "topic": "Consolidation Settlement",
+    "q": "A 4 m clay layer has mv = 0.00025 sq m/kN and receives a stress increase of 80 kN/sq m. Its consolidation settlement is:",
+    "options": [
+      "80 mm",
+      "40 mm",
+      "160 mm",
+      "20 mm"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 45,
+    "subject": "Soil Mechanics",
+    "topic": "Shear Strength",
+    "q": "In a direct shear test on dry sand (c = 0), failure occurs at shear stress 50 kN/sq m under normal stress 100 kN/sq m. The angle of internal friction is approximately:",
+    "options": [
+      "30.0 degrees",
+      "45.0 degrees",
+      "26.6 degrees",
+      "18.4 degrees"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 46,
+    "subject": "Soil Mechanics",
+    "topic": "Earth Pressure",
+    "q": "A vertical wall retains dry soil of unit weight 18 kN/cu m with phi = 30 degrees (Kp = 3). The passive earth pressure intensity at 4 m depth is:",
+    "options": [
+      "216 kN/sq m",
+      "72 kN/sq m",
+      "24 kN/sq m",
+      "288 kN/sq m"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 47,
+    "subject": "Soil Mechanics",
+    "topic": "Bearing Capacity",
+    "q": "A strip footing on clay (c = 20 kN/sq m, phi = 0, Nc = 5.7) is founded 1 m deep in soil of unit weight 18 kN/cu m (Nq = 1). Its ultimate bearing capacity qu = cNc + gammaDNq is:",
+    "options": [
+      "114 kN/sq m",
+      "150 kN/sq m",
+      "96 kN/sq m",
+      "132 kN/sq m"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 48,
+    "subject": "Soil Mechanics",
+    "topic": "Piles",
+    "q": "A bored pile of 600 mm diameter has an ultimate base resistance intensity of 3000 kN/sq m. Its ultimate end-bearing load is approximately:",
+    "options": [
+      "848 kN",
+      "565 kN",
+      "1131 kN",
+      "424 kN"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 49,
+    "subject": "Soil Mechanics",
+    "topic": "Seepage",
+    "q": "A flow net under a weir has Nf = 5 flow channels and Nd = 15 equipotential drops, with head loss 6 m and soil permeability 2 x 10^-5 m/s. Seepage per metre length, q = k h Nf/Nd, is:",
+    "options": [
+      "1.2 x 10^-4 cu m/s",
+      "4.0 x 10^-5 cu m/s",
+      "1.33 x 10^-5 cu m/s",
+      "6.0 x 10^-5 cu m/s"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 50,
+    "subject": "Soil Mechanics",
+    "topic": "Atterberg Limits",
+    "q": "A clay has liquid limit 46 percent, plastic limit 18 percent and natural water content 32 percent. Its liquidity index is:",
+    "options": [
+      "0.25",
+      "0.50",
+      "0.75",
+      "1.00"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 51,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Hydrostatic Force",
+    "q": "A vertical rectangular gate 2 m wide and 3 m high has its top edge 1 m below the water surface. The hydrostatic force on the gate (unit weight of water 9.81 kN/cu m) is approximately:",
+    "options": [
+      "88 kN",
+      "206 kN",
+      "59 kN",
+      "147 kN"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 52,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Centre of Pressure",
+    "q": "For the same gate (2 m wide, 3 m high, centroid 2.5 m below the surface, Ixx about centroidal axis = 4.5 m^4), the centre of pressure depth yp = yc + Ixx/(ycA) is:",
+    "options": [
+      "2.50 m",
+      "2.80 m",
+      "3.10 m",
+      "2.65 m"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 53,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Buoyancy",
+    "q": "A uniform timber block 0.50 m thick and density 800 kg/cu m floats in fresh water. Its draft (submerged depth) is:",
+    "options": [
+      "0.10 m",
+      "0.40 m",
+      "0.25 m",
+      "0.45 m"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 54,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Bernoulli Equation",
+    "q": "Water flows from a 300 mm pipe at 2 m/s into a 150 mm pipe at the same elevation. Neglecting losses, the pressure drop between the two sections is approximately:",
+    "options": [
+      "30 kPa",
+      "7.5 kPa",
+      "60 kPa",
+      "15 kPa"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 55,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Orifice Flow",
+    "q": "A 100 mm diameter orifice (Cd = 0.62) discharges under a head of 4 m. Its discharge is approximately:",
+    "options": [
+      "0.069 cu m/s",
+      "0.027 cu m/s",
+      "0.043 cu m/s",
+      "0.086 cu m/s"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 56,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Pipe Friction",
+    "q": "A 250 mm pipe, 800 m long, carries water at 1.6 m/s with Darcy friction factor f = 0.018. The friction head loss is approximately:",
+    "options": [
+      "7.5 m",
+      "3.8 m",
+      "15.0 m",
+      "1.9 m"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 57,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Minor Losses",
+    "q": "A bend and valve assembly in a pipeline has a combined loss coefficient K = 2.5. At a velocity of 3 m/s, the minor head loss is approximately:",
+    "options": [
+      "0.46 m",
+      "1.15 m",
+      "2.29 m",
+      "3.44 m"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 58,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Open Channel Flow",
+    "q": "A rectangular channel 3 m wide flows 1.2 m deep (n = 0.015, slope 0.0004). By Manning's formula its discharge is approximately:",
+    "options": [
+      "1.83 cu m/s",
+      "5.50 cu m/s",
+      "2.45 cu m/s",
+      "3.67 cu m/s"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 59,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Critical Flow",
+    "q": "A rectangular channel carries q = 3.0 sq m/s per unit width. Its critical depth is approximately:",
+    "options": [
+      "0.97 m",
+      "0.65 m",
+      "1.46 m",
+      "1.20 m"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 60,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Hydraulic Jump",
+    "q": "A hydraulic jump forms with initial depth 0.40 m and Froude number 3.0. The sequent depth is approximately:",
+    "options": [
+      "1.20 m",
+      "1.51 m",
+      "0.85 m",
+      "2.10 m"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 61,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Weirs",
+    "q": "A rectangular weir 2 m long (Cd = 0.62) has 0.50 m head over the crest. Using Q = (2/3)CdL sqrt(2g) H^1.5, the discharge is approximately:",
+    "options": [
+      "1.30 cu m/s",
+      "0.65 cu m/s",
+      "1.95 cu m/s",
+      "2.60 cu m/s"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 62,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Pumps",
+    "q": "A pump runs at 1450 rpm, delivers 0.09 cu m/s against 36 m head. Its specific speed Ns = N sqrt(Q)/H^0.75 is approximately:",
+    "options": [
+      "59.2",
+      "29.6",
+      "14.8",
+      "88.8"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 63,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Turbines",
+    "q": "A turbine receives 12 cu m/s under 60 m net head at 88 percent overall efficiency (unit weight of water 9.81 kN/cu m). The power developed is approximately:",
+    "options": [
+      "7063 kW",
+      "5308 kW",
+      "3532 kW",
+      "6215 kW"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 64,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Reynolds Number",
+    "q": "Oil of kinematic viscosity 50 x 10^-6 sq m/s flows at 0.8 m/s in a 200 mm pipe. The Reynolds number is:",
+    "options": [
+      "320, laminar",
+      "3200, in the transitional range",
+      "32000, turbulent",
+      "1600, laminar"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 65,
+    "subject": "Fluid Mechanics and Hydraulics",
+    "topic": "Jet Force",
+    "q": "A 50 mm diameter water jet strikes a fixed flat plate normally at 20 m/s. The force on the plate is approximately:",
+    "options": [
+      "393 N",
+      "1571 N",
+      "785 N",
+      "196 N"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 66,
+    "subject": "Irrigation Engineering",
+    "topic": "Duty and Delta",
+    "q": "A crop has a base period of 120 days and a duty of 1500 hectares per cumec. Its delta (8.64B/D) is approximately:",
+    "options": [
+      "104 cm",
+      "52 cm",
+      "69 cm",
+      "86 cm"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 67,
+    "subject": "Irrigation Engineering",
+    "topic": "Canal Discharge",
+    "q": "A canal commands 8000 ha culturable area with 60 percent intensity of irrigation and a duty of 1200 ha/cumec. The required canal discharge is:",
+    "options": [
+      "6.7 cumec",
+      "2.4 cumec",
+      "5.3 cumec",
+      "4.0 cumec"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 68,
+    "subject": "Irrigation Engineering",
+    "topic": "Crop Water Requirement",
+    "q": "A crop needs 520 mm consumptive use, receives 140 mm effective rainfall, and irrigation efficiency is 65 percent. The gross irrigation requirement is approximately:",
+    "options": [
+      "380 mm",
+      "585 mm",
+      "247 mm",
+      "800 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 69,
+    "subject": "Irrigation Engineering",
+    "topic": "Reservoir Storage",
+    "q": "In one month a reservoir receives 18 million cu m inflow, releases 12 million cu m and loses 1 million cu m to evaporation. The change in storage is:",
+    "options": [
+      "increase of 6 million cu m",
+      "decrease of 5 million cu m",
+      "increase of 5 million cu m",
+      "increase of 7 million cu m"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 70,
+    "subject": "Irrigation Engineering",
+    "topic": "Cross Drainage Works",
+    "q": "At a crossing, the drain's high flood level is above the canal bed level, so the canal must pass under the drain under pressure. The suitable work is a:",
+    "options": [
+      "aqueduct",
+      "level crossing",
+      "syphon aqueduct",
+      "super passage"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 71,
+    "subject": "Irrigation Engineering",
+    "topic": "Weir Design",
+    "q": "By Khosla's theory the exit gradient is GE = H/(pi d sqrt(lambda)). For H = 4 m, downstream cut-off depth d = 2 m and lambda = 4, GE is approximately:",
+    "options": [
+      "0.159, i.e. about 1 in 6.28",
+      "0.637, i.e. about 1 in 1.57",
+      "0.318, i.e. about 1 in 3.14",
+      "0.106, i.e. about 1 in 9.42"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 72,
+    "subject": "Irrigation Engineering",
+    "topic": "Lacey's Theory",
+    "q": "In Lacey's regime theory the silt factor is f = 1.76 sqrt(d), with d in mm. For bed material of 0.36 mm, f is approximately:",
+    "options": [
+      "0.63",
+      "1.76",
+      "0.53",
+      "1.06"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 73,
+    "subject": "Irrigation Engineering",
+    "topic": "Kennedy's Theory",
+    "q": "In a Kennedy regime channel, the actual mean velocity is found to be greater than the critical velocity V0. The channel will tend to:",
+    "options": [
+      "silt up its bed",
+      "scour its bed",
+      "remain exactly in regime",
+      "deposit silt only on its banks"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 74,
+    "subject": "Irrigation Engineering",
+    "topic": "Drip Irrigation",
+    "q": "Drip emitters discharge 4 litres/hour each and serve a 0.4 m x 0.5 m area per emitter. The application rate is:",
+    "options": [
+      "8 mm/hour",
+      "10 mm/hour",
+      "40 mm/hour",
+      "20 mm/hour"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 75,
+    "subject": "Irrigation Engineering",
+    "topic": "Methods of Irrigation",
+    "q": "For level clayey fields growing paddy, where water must stand uniformly over the plot, the most suitable surface method is:",
+    "options": [
+      "check basin (kyari) irrigation",
+      "furrow irrigation",
+      "sprinkler irrigation",
+      "border strip on a steep slope"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 76,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Population Forecasting",
+    "q": "A town's population is 80,000. Decadal increases in the last three decades were 8,000, 10,000 and 12,000. By the arithmetic increase method, the population after two more decades is:",
+    "options": [
+      "90,000",
+      "1,10,000",
+      "96,000",
+      "1,00,000"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 77,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Water Demand",
+    "q": "A town's average daily demand is 10 MLD. Maximum daily demand is 1.8 times average, and peak hourly demand is 1.5 times maximum daily. The peak hourly demand rate is equivalent to:",
+    "options": [
+      "27 MLD",
+      "18 MLD",
+      "15 MLD",
+      "30 MLD"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 78,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Sedimentation",
+    "q": "A treatment plant treats 12 MLD (500 cu m/hour). For a surface overflow rate of 1.0 m/hour, the required clarifier surface area is:",
+    "options": [
+      "500 sq m",
+      "250 sq m",
+      "1000 sq m",
+      "125 sq m"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 79,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Coagulation",
+    "q": "Alum is dosed at 25 mg/L for a flow of 20 MLD. The daily alum consumption is:",
+    "options": [
+      "250 kg",
+      "1000 kg",
+      "500 kg",
+      "125 kg"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 80,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Filtration",
+    "q": "A rapid sand filter plant treats 24 MLD (1000 cu m/hour) at a filtration rate of 5 m/hour. The working filter area required is:",
+    "options": [
+      "100 sq m",
+      "400 sq m",
+      "200 sq m",
+      "50 sq m"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 81,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Chlorination",
+    "q": "Chlorine demand is 1.8 mg/L and a residual of 0.2 mg/L is required for a flow of 15 MLD. The daily chlorine requirement is:",
+    "options": [
+      "27 kg",
+      "30 kg",
+      "3 kg",
+      "60 kg"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 82,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Sewer Hydraulics",
+    "q": "A 600 mm sewer flows full with n = 0.013 and slope 1 in 500. By Manning's formula its velocity is approximately:",
+    "options": [
+      "0.48 m/s",
+      "0.97 m/s",
+      "1.94 m/s",
+      "1.45 m/s"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 83,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "BOD",
+    "q": "Sewage has ultimate BOD 180 mg/L and deoxygenation constant K = 0.10 per day (base 10). Its 5-day BOD is approximately:",
+    "options": [
+      "123 mg/L",
+      "90 mg/L",
+      "57 mg/L",
+      "162 mg/L"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 84,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Activated Sludge",
+    "q": "An aeration tank of 1000 cu m holds MLSS at 2500 mg/L and receives 5000 cu m/day of sewage with BOD 200 mg/L. The food-to-microorganism (F/M) ratio is:",
+    "options": [
+      "0.20 per day",
+      "0.80 per day",
+      "0.40 per day",
+      "2.50 per day"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 85,
+    "subject": "Water Supply and Waste Water Engineering",
+    "topic": "Sludge Volume Index",
+    "q": "Mixed liquor with MLSS 3000 mg/L settles to 300 mL/L in 30 minutes. Its sludge volume index is:",
+    "options": [
+      "10 mL/g",
+      "300 mL/g",
+      "100 mL/g",
+      "30 mL/g"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 86,
+    "subject": "Highway Engineering",
+    "topic": "Stopping Sight Distance",
+    "q": "For design speed 70 kmph, reaction time 2.5 s and friction coefficient 0.35, the stopping sight distance 0.278Vt + V^2/(254f) is approximately:",
+    "options": [
+      "49 m",
+      "55 m",
+      "130 m",
+      "104 m"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 87,
+    "subject": "Highway Engineering",
+    "topic": "Intersection Capacity",
+    "q": "A signalised lane has saturation flow 1800 veh/hour, green time 40 s and cycle time 90 s. Its capacity is:",
+    "options": [
+      "800 veh/hour",
+      "1800 veh/hour",
+      "1200 veh/hour",
+      "400 veh/hour"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 88,
+    "subject": "Highway Engineering",
+    "topic": "Super-elevation",
+    "q": "For mixed traffic at 80 kmph on a 250 m radius curve, e = V^2/(225R) works out to 0.114. As per IRC practice, the super-elevation actually provided is limited to:",
+    "options": [
+      "0.07, the excess being taken by lateral friction",
+      "0.114, as calculated",
+      "0.10",
+      "0.04"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 89,
+    "subject": "Highway Engineering",
+    "topic": "Extra Widening",
+    "q": "On a two-lane curve of radius 300 m, wheel base 6 m and design speed 60 kmph, extra widening = nl^2/(2R) + V/(9.5 sqrt(R)) is approximately:",
+    "options": [
+      "0.49 m",
+      "0.12 m",
+      "0.37 m",
+      "0.98 m"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 90,
+    "subject": "Highway Engineering",
+    "topic": "Transition Curves",
+    "q": "The length of transition curve by rate of change of centrifugal acceleration, L = V^3/(46.5RC), for V = 80 kmph, R = 300 m and C = 0.6 m/s^3, is approximately:",
+    "options": [
+      "31 m",
+      "92 m",
+      "61 m",
+      "122 m"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 91,
+    "subject": "Highway Engineering",
+    "topic": "Aggregate Testing",
+    "q": "In an aggregate impact test, a 350 g sample produces 52 g of fines passing 2.36 mm. The aggregate impact value is approximately:",
+    "options": [
+      "14.9 percent",
+      "7.4 percent",
+      "29.7 percent",
+      "52.0 percent"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 92,
+    "subject": "Highway Engineering",
+    "topic": "Bitumen Testing",
+    "q": "A bitumen sample is heated in a ring with a steel ball on top, and the temperature at which the ball drops 25 mm is noted. This test determines the bitumen's:",
+    "options": [
+      "penetration value",
+      "softening point",
+      "flash point",
+      "ductility"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 93,
+    "subject": "Highway Engineering",
+    "topic": "Traffic Volume",
+    "q": "In one hour a road carries 200 cars (PCU 1.0), 50 trucks (PCU 3.0), 20 buses (PCU 3.0) and 300 two-wheelers (PCU 0.5). The traffic volume is:",
+    "options": [
+      "570 PCU/hour",
+      "410 PCU/hour",
+      "560 PCU/hour",
+      "860 PCU/hour"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 94,
+    "subject": "Highway Engineering",
+    "topic": "Grade Compensation",
+    "q": "On a horizontal curve of radius 75 m, grade compensation (30+R)/R percent, subject to a maximum of 75/R percent, works out to:",
+    "options": [
+      "1.4 percent",
+      "0.4 percent",
+      "2.0 percent",
+      "1.0 percent"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 95,
+    "subject": "Highway Engineering",
+    "topic": "Vertical Curves",
+    "q": "A summit curve has deviation angle N = 0.04 and required sight distance S = 120 m (eye height 1.2 m, object height 0.15 m). Using L = NS^2/[2(sqrt(h1)+sqrt(h2))^2], the curve length is approximately:",
+    "options": [
+      "65 m",
+      "262 m",
+      "96 m",
+      "131 m"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 96,
+    "subject": "Railway Engineering",
+    "topic": "Cant",
+    "q": "For Broad Gauge (1676 mm) on an 800 m radius curve at 90 kmph, equilibrium cant e = GV^2/(127R) is approximately:",
+    "options": [
+      "67 mm",
+      "201 mm",
+      "94 mm",
+      "134 mm"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 97,
+    "subject": "Railway Engineering",
+    "topic": "Cant Deficiency",
+    "q": "A Broad Gauge curve of 700 m radius has cant 110 mm and permissible cant deficiency 75 mm. The maximum permissible speed, from V = sqrt(127R(e+deficiency)/G), is approximately:",
+    "options": [
+      "72 kmph",
+      "120 kmph",
+      "85 kmph",
+      "99 kmph"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 98,
+    "subject": "Railway Engineering",
+    "topic": "Sleeper Density",
+    "q": "A Broad Gauge track has sleeper density M + 7 with 13 m rails, i.e. 20 sleepers per rail length. The number of sleepers per kilometre of track is approximately:",
+    "options": [
+      "1300",
+      "2000",
+      "1538",
+      "769"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 99,
+    "subject": "Railway Engineering",
+    "topic": "Crossings",
+    "q": "A turnout crossing is numbered 1 in 8.5. The crossing angle, tan^-1(1/8.5), is approximately:",
+    "options": [
+      "8.5 degrees",
+      "6.7 degrees",
+      "3.4 degrees",
+      "11.8 degrees"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 100,
+    "subject": "Railway Engineering",
+    "topic": "Gradient Compensation",
+    "q": "For Broad Gauge, grade compensation on a curve is 0.04 percent per degree of curve. On a 3-degree curve it is:",
+    "options": [
+      "0.04 percent",
+      "0.36 percent",
+      "0.12 percent",
+      "1.20 percent"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 101,
+    "subject": "Railway Engineering",
+    "topic": "Tractive Effort",
+    "q": "A locomotive has adhesive weight 80 tonnes and coefficient of adhesion 0.20. Its maximum tractive effort is approximately:",
+    "options": [
+      "78 kN",
+      "314 kN",
+      "157 kN",
+      "16 kN"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 102,
+    "subject": "Railway Engineering",
+    "topic": "Creep",
+    "q": "Anti-creepers (creep anchors) are fitted to rails mainly to:",
+    "options": [
+      "prevent lateral buckling of track",
+      "resist longitudinal movement of rails",
+      "reduce wheel flange wear",
+      "hold fish plates in position"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 103,
+    "subject": "Railway Engineering",
+    "topic": "Braking Distance",
+    "q": "A train travelling at 90 kmph brakes at a steady deceleration of 0.8 m/s^2. Its braking distance is approximately:",
+    "options": [
+      "195 m",
+      "782 m",
+      "391 m",
+      "313 m"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 104,
+    "subject": "Railway Engineering",
+    "topic": "Yards",
+    "q": "A scissors crossover between two parallel tracks is provided to:",
+    "options": [
+      "turn a locomotive end-to-end",
+      "weigh wagons in motion",
+      "allow trains to cross from either track to the other in both directions",
+      "stable spare coaches clear of the main line"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 105,
+    "subject": "Railway Engineering",
+    "topic": "Rail Fastenings",
+    "q": "Elastic rail clips (such as Pandrol clips) fasten rails to sleepers mainly by:",
+    "options": [
+      "welding the rail to the sleeper",
+      "bolting through the rail web",
+      "resting the rail loosely without restraint",
+      "maintaining a steady elastic clamping (toe) load on the rail foot"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 106,
+    "subject": "Construction Planning and Management",
+    "topic": "Network Analysis",
+    "q": "An activity starts at day 12 at the earliest, takes 5 days, and must finish by day 22 at the latest. Its total float is:",
+    "options": [
+      "10 days",
+      "0 days",
+      "17 days",
+      "5 days"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 107,
+    "subject": "Construction Planning and Management",
+    "topic": "PERT",
+    "q": "A project has expected duration 40 days with standard deviation 3 days. The probability of finishing within 46 days (z = 2.0) is approximately:",
+    "options": [
+      "84.1 percent",
+      "95.0 percent",
+      "97.7 percent",
+      "99.9 percent"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 108,
+    "subject": "Construction Planning and Management",
+    "topic": "Crashing",
+    "q": "An activity takes 10 days at normal cost Rs 1,00,000 and can be crashed to 7 days at Rs 1,60,000. Its cost slope is:",
+    "options": [
+      "Rs 60,000 per day",
+      "Rs 10,000 per day",
+      "Rs 30,000 per day",
+      "Rs 20,000 per day"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 109,
+    "subject": "Construction Planning and Management",
+    "topic": "Earned Value",
+    "q": "A project has EV = 90, PV = 100 and AC = 110 (same units). Its status is:",
+    "options": [
+      "behind schedule and over budget (SPI 0.90, CPI 0.82)",
+      "ahead of schedule and under budget",
+      "behind schedule but under budget",
+      "ahead of schedule but over budget"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 110,
+    "subject": "Construction Planning and Management",
+    "topic": "Inventory",
+    "q": "Annual demand is 2400 units, ordering cost Rs 800 per order and holding cost Rs 60 per unit per year. The economic order quantity is approximately:",
+    "options": [
+      "179 units",
+      "253 units",
+      "358 units",
+      "126 units"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 111,
+    "subject": "Construction Planning and Management",
+    "topic": "Depreciation",
+    "q": "A machine costing Rs 10,00,000 depreciates by the reducing-balance method at 20 percent per year. Its book value after 3 years is:",
+    "options": [
+      "Rs 4,00,000",
+      "Rs 6,40,000",
+      "Rs 2,00,000",
+      "Rs 5,12,000"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 112,
+    "subject": "Construction Planning and Management",
+    "topic": "Estimation",
+    "q": "For 10 cu m of M20 concrete (1:1.5:3) with dry-volume factor 1.54, the cement required (1 bag = 0.0347 cu m) is approximately:",
+    "options": [
+      "81 bags",
+      "40 bags",
+      "122 bags",
+      "54 bags"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 113,
+    "subject": "Construction Planning and Management",
+    "topic": "Estimation",
+    "q": "Bricks of size 19 cm x 9 cm x 9 cm including mortar joints occupy 0.001539 cu m each. The number of bricks in 1 cu m of brickwork is approximately:",
+    "options": [
+      "650",
+      "500",
+      "800",
+      "1000"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 114,
+    "subject": "Construction Planning and Management",
+    "topic": "Formwork",
+    "q": "As per IS 456, vertical props under beams spanning up to 4.5 m should not be removed before:",
+    "options": [
+      "7 days",
+      "21 days",
+      "14 days",
+      "3 days"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 115,
+    "subject": "Construction Planning and Management",
+    "topic": "Reinforcement",
+    "q": "A 16 mm diameter bar is lap-spliced in tension where the specified lap is 50 times the bar diameter. The lap length is:",
+    "options": [
+      "480 mm",
+      "640 mm",
+      "1600 mm",
+      "800 mm"
+    ],
+    "correct": 4
+  },
+  {
+    "src": 116,
+    "subject": "Construction Planning and Management",
+    "topic": "Resource Management",
+    "q": "Resource levelling delays a non-critical activity within its total float mainly to:",
+    "options": [
+      "shorten the critical path",
+      "smooth the resource demand peak without extending project duration",
+      "increase the project cost slope",
+      "convert the activity into a dummy activity"
+    ],
+    "correct": 2
+  },
+  {
+    "src": 117,
+    "subject": "Construction Planning and Management",
+    "topic": "Contracts",
+    "q": "A price-escalation formula weights labour 40 percent (index up 20 percent), materials 40 percent (up 10 percent) and fuel 20 percent (unchanged). A bill of Rs 10,00,000 becomes:",
+    "options": [
+      "Rs 11,20,000",
+      "Rs 11,00,000",
+      "Rs 13,00,000",
+      "Rs 10,60,000"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 118,
+    "subject": "Construction Planning and Management",
+    "topic": "Construction Equipment",
+    "q": "A dozer carries 3 cu m per cycle, completes a cycle in 2 minutes and works effectively 50 minutes per hour. Its hourly output is:",
+    "options": [
+      "90 cu m/hour",
+      "45 cu m/hour",
+      "75 cu m/hour",
+      "150 cu m/hour"
+    ],
+    "correct": 3
+  },
+  {
+    "src": 119,
+    "subject": "Construction Planning and Management",
+    "topic": "Quality Control",
+    "q": "For M25 concrete with standard deviation 4 N/sq mm, IS 456 acceptance requires the mean of a group of 4 results to be at least the greater of fck + 3 and fck + 0.825 x SD, i.e.:",
+    "options": [
+      "28.3 N/sq mm",
+      "25.0 N/sq mm",
+      "28.0 N/sq mm",
+      "32.0 N/sq mm"
+    ],
+    "correct": 1
+  },
+  {
+    "src": 120,
+    "subject": "Construction Planning and Management",
+    "topic": "Site Safety",
+    "q": "A 4 m deep excavation in loose soil is to be entered by workers for laying a sewer. Before entry, the essential safety measure is:",
+    "options": [
+      "allow entry only in the morning",
+      "wet the soil to make it stand steeper",
+      "stack excavated soil at the edge for counterweight",
+      "provide shoring, shielding or benching of the excavation sides"
+    ],
+    "correct": 4
+  }
+]

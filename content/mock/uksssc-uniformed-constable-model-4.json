@@ -1,0 +1,1302 @@
+[
+ {
+  "src": 1,
+  "subject": "General Hindi",
+  "topic": "Sahitya",
+  "q": "विद्यालय की पुस्तक-प्रदर्शनी में 'गोदान' उपन्यास के नीचे लेखक का नाम लिखना था। 'गोदान' के लेखक कौन हैं?",
+  "options": [
+   "मुंशी प्रेमचंद",
+   "जयशंकर प्रसाद",
+   "महादेवी वर्मा",
+   "रामधारी सिंह दिनकर"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 2,
+  "subject": "General Hindi",
+  "topic": "Paryayvachi",
+  "q": "बगीचे की डाल पर बैठे पक्षी को देखकर अध्यापिका ने 'पक्षी' का पर्यायवाची पूछा। सही पर्यायवाची है —",
+  "options": [
+   "मृग",
+   "खग",
+   "तरु",
+   "सरिता"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 3,
+  "subject": "General Hindi",
+  "topic": "Vilom Shabd",
+  "q": "मछलीघर में तैरती मछलियों को देखकर चर्चा हुई कि जीवित प्राणी को 'सजीव' कहते हैं। 'सजीव' का विलोम शब्द है —",
+  "options": [
+   "सचेत",
+   "प्राणवान",
+   "निर्जीव",
+   "जीवंत"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 4,
+  "subject": "General Hindi",
+  "topic": "Sandhi",
+  "q": "'देवेन्द्र' शब्द का विच्छेद 'देव + इन्द्र' है, जहाँ अ और इ मिलकर ए बने हैं। इसमें कौन-सी संधि है?",
+  "options": [
+   "दीर्घ संधि",
+   "वृद्धि संधि",
+   "यण संधि",
+   "गुण संधि"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 5,
+  "subject": "General Hindi",
+  "topic": "Samas",
+  "q": "चौराहे पर खड़े यातायात पुलिसकर्मी की ओर इशारा करके शिक्षक ने कहा कि 'चौराहा' अर्थात चार राहों का समूह। इसमें कौन-सा समास है?",
+  "options": [
+   "द्विगु समास",
+   "द्वंद्व समास",
+   "कर्मधारय समास",
+   "अव्ययीभाव समास"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 6,
+  "subject": "General Hindi",
+  "topic": "Muhavare",
+  "q": "बुढ़ापे में इकलौता बेटा ही माता-पिता के लिए 'अंधे की लाठी' बन गया। इस मुहावरे का अर्थ है —",
+  "options": [
+   "बहुत कमज़ोर व्यक्ति",
+   "एकमात्र सहारा",
+   "अंधे व्यक्ति की छड़ी",
+   "बिना सोचे किया गया काम"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "General Hindi",
+  "topic": "Tatsam-Tadbhav",
+  "q": "खेत की मेड़ पर साँप देखकर किसान रुक गया। 'साँप' शब्द का तत्सम रूप कौन-सा है?",
+  "options": [
+   "साँपिन",
+   "नागिन",
+   "सर्प",
+   "भुजंगिनी"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 8,
+  "subject": "General Hindi",
+  "topic": "Karak",
+  "q": "हिंदी कक्षा में वाक्य दिया गया — 'शिकारी ने हिरण को तीर से मारा।' इस वाक्य में 'तीर से' किस कारक का उदाहरण है?",
+  "options": [
+   "अपादान कारक",
+   "संप्रदान कारक",
+   "अधिकरण कारक",
+   "करण कारक"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 9,
+  "subject": "General Hindi",
+  "topic": "Ling",
+  "q": "सुनार की दुकान पर रखी चाँदी की पायल चमक रही थी। 'चाँदी' शब्द किस लिंग का है?",
+  "options": [
+   "स्त्रीलिंग",
+   "पुल्लिंग",
+   "उभयलिंग",
+   "नपुंसकलिंग"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 10,
+  "subject": "General Hindi",
+  "topic": "Vachan",
+  "q": "कक्षा में एक माता के आने की सूचना के बाद कई अभिभावक आए। 'माता' शब्द का बहुवचन रूप है —",
+  "options": [
+   "माताओं ने",
+   "माताएँ",
+   "माताजी",
+   "मातृगण ही"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "General Hindi",
+  "topic": "Upsarg",
+  "q": "युद्ध में हार के बाद सेनापति ने 'पराजय' स्वीकार कर ली। 'पराजय' शब्द में उपसर्ग है —",
+  "options": [
+   "पर",
+   "जय",
+   "परा",
+   "अजय"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "General Hindi",
+  "topic": "Pratyay",
+  "q": "गुड़ की मिठास चखकर बच्चे मुस्करा दिए। 'मिठास' शब्द में प्रत्यय है —",
+  "options": [
+   "मिठा",
+   "ठास",
+   "स",
+   "आस"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 13,
+  "subject": "General Hindi",
+  "topic": "Visheshan",
+  "q": "शिक्षक ने मेज़ पर रखी पुस्तक की ओर इशारा करके कहा — 'यह पुस्तक मेरी है।' यहाँ 'यह' शब्द है —",
+  "options": [
+   "सार्वनामिक विशेषण",
+   "संख्यावाचक विशेषण",
+   "परिमाणवाचक विशेषण",
+   "गुणवाचक विशेषण"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 14,
+  "subject": "General Hindi",
+  "topic": "Kriya Visheshan",
+  "q": "वर्षा के बाद नदी का जल बहुत बढ़ गया। वाक्य 'जल बहुत बढ़ गया' में 'बहुत' है —",
+  "options": [
+   "कालवाचक क्रिया-विशेषण",
+   "परिमाणवाचक क्रिया-विशेषण",
+   "स्थानवाचक क्रिया-विशेषण",
+   "रीतिवाचक क्रिया-विशेषण"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 15,
+  "subject": "General Hindi",
+  "topic": "Vakya Shuddhi",
+  "q": "निम्नलिखित में से व्याकरण की दृष्टि से शुद्ध वाक्य कौन-सा है?",
+  "options": [
+   "मेरे को एक गिलास पानी चाहिए।",
+   "मुझे एक गिलास पानी चाहिये हैं।",
+   "मुझे एक गिलास पानी चाहिए।",
+   "मैं एक गिलास पानी को चाहिए।"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "General Hindi",
+  "topic": "Paryayvachi",
+  "q": "नाविक ने विशाल समुद्र की ओर देखते हुए कहा कि यह जलराशि अथाह है। 'समुद्र' का पर्यायवाची शब्द है —",
+  "options": [
+   "सरिता",
+   "तड़ाग",
+   "निर्झर",
+   "सागर"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 17,
+  "subject": "General Hindi",
+  "topic": "Alankar",
+  "q": "पंक्ति है — 'चारु चंद्र की चंचल किरणें खेल रही थीं जल-थल में।' इसमें 'च' वर्ण की आवृत्ति के कारण कौन-सा अलंकार है?",
+  "options": [
+   "अनुप्रास अलंकार",
+   "यमक अलंकार",
+   "श्लेष अलंकार",
+   "उत्प्रेक्षा अलंकार"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 18,
+  "subject": "General Hindi",
+  "topic": "Ras",
+  "q": "प्रेम-प्रसंगों से भरी कविता पढ़ते समय कक्षा में चर्चा हुई कि शृंगार रस का स्थायी भाव क्या है?",
+  "options": [
+   "शोक",
+   "रति",
+   "क्रोध",
+   "उत्साह"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "General Hindi",
+  "topic": "Rajbhasha",
+  "q": "संविधान की पुस्तक में राजभाषा संबंधी प्रावधान पढ़ते समय विद्यार्थी ने पूछा कि देवनागरी लिपि में हिंदी को संघ की राजभाषा किस अनुच्छेद में घोषित किया गया है?",
+  "options": [
+   "अनुच्छेद 370",
+   "अनुच्छेद 356",
+   "अनुच्छेद 343",
+   "अनुच्छेद 51"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "General Hindi",
+  "topic": "Varnamala",
+  "q": "वर्ण-परिचय की कक्षा में अध्यापिका ने बताया कि 'क्ष' दो व्यंजनों के मेल से बना है। 'क्ष' किस प्रकार का वर्ण है?",
+  "options": [
+   "स्वर",
+   "अनुस्वार",
+   "विसर्ग",
+   "संयुक्त व्यंजन"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "A librarian stacks returned books in piles of 7, 14, 28 and 56. Following the same doubling pattern, how many books will be in the next pile?",
+  "options": [
+   "112",
+   "84",
+   "98",
+   "70"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 22,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "In a coding game, CAT is written as DBU by shifting each letter one step forward. How will DOG be written in the same code?",
+  "options": [
+   "FQI",
+   "EPH",
+   "CNG",
+   "EPI"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "A trekker walks 5 km north, then turns right and walks 3 km. In which direction is the starting point from his final position, roughly speaking?",
+  "options": [
+   "North-east",
+   "South-east",
+   "South-west",
+   "North-west"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 24,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "In a family photograph caption, Ravi is the father of Seema, and Seema is the mother of little Kabir. How is Ravi related to Kabir?",
+  "options": [
+   "Paternal grandfather",
+   "Uncle",
+   "Father",
+   "Maternal grandfather"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 25,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "Find the odd one out among 121, 144, 169 and 190:",
+  "options": [
+   "190",
+   "121",
+   "144",
+   "169"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "A clock shows 3:15. Through what angle has the minute hand moved from the 12 mark?",
+  "options": [
+   "45 degrees",
+   "90 degrees",
+   "60 degrees",
+   "120 degrees"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "If in a certain code, TRAIN is written as 20-18-1-9-14 using alphabet positions, which letter does the number 14 stand for?",
+  "options": [
+   "M",
+   "O",
+   "N",
+   "L"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 28,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Reasoning",
+  "q": "In a queue of 30 people, Ravi is 12th from the front. What is his position from the back?",
+  "options": [
+   "18th",
+   "20th",
+   "17th",
+   "19th"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "General Knowledge and General Studies",
+  "topic": "History",
+  "q": "At the Red Fort museum, a panel describes the trial of INA officers in 1945. The Indian National Army was revived under the leadership of:",
+  "options": [
+   "Subhas Chandra Bose",
+   "Sardar Vallabhbhai Patel",
+   "Lal Bahadur Shastri",
+   "C. Rajagopalachari"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 30,
+  "subject": "General Knowledge and General Studies",
+  "topic": "History",
+  "q": "Students visiting the Sanchi Stupa in Madhya Pradesh were told it was originally commissioned by which emperor?",
+  "options": [
+   "Chandragupta Maurya",
+   "Ashoka",
+   "Harshavardhana",
+   "Kanishka"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 31,
+  "subject": "General Knowledge and General Studies",
+  "topic": "History",
+  "q": "A coin collector showed a gold coin of the Gupta age and named the emperor called the 'Napoleon of India' for his conquests. He was:",
+  "options": [
+   "Chandragupta I",
+   "Skandagupta",
+   "Samudragupta",
+   "Kumaragupta"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 32,
+  "subject": "General Knowledge and General Studies",
+  "topic": "History",
+  "q": "On a visit to the Golconda Fort near Hyderabad, the guide said it was the capital of which Deccan sultanate before Hyderabad was founded?",
+  "options": [
+   "Bahmani",
+   "Adil Shahi",
+   "Nizam Shahi",
+   "Qutb Shahi"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 33,
+  "subject": "General Knowledge and General Studies",
+  "topic": "History",
+  "q": "A freedom-struggle timeline marked 16 October 1905, when Bengal was partitioned by the British. The Viceroy responsible was:",
+  "options": [
+   "Lord Curzon",
+   "Lord Mountbatten",
+   "Lord Ripon",
+   "Lord Dalhousie"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "General Knowledge and General Studies",
+  "topic": "History",
+  "q": "In a lesson on the Bhakti movement, the teacher named the 15th-century saint-poet of Varanasi who preached devotion beyond caste barriers. He was:",
+  "options": [
+   "Tulsidas",
+   "Kabir",
+   "Surdas",
+   "Mirabai"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 35,
+  "subject": "General Knowledge and General Studies",
+  "topic": "History",
+  "q": "Archaeologists at Lothal in Gujarat found remains of an ancient dockyard. Lothal belonged to which civilisation?",
+  "options": [
+   "Vedic civilisation",
+   "Mauryan empire",
+   "Indus Valley Civilisation",
+   "Gupta empire"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Polity",
+  "q": "A newly elected sarpanch asked which schedule of the Constitution lists the subjects for Panchayats. It is the:",
+  "options": [
+   "Seventh Schedule",
+   "Ninth Schedule",
+   "Twelfth Schedule",
+   "Eleventh Schedule"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 37,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Polity",
+  "q": "During a mock Parliament, a student playing the Vice-President took the chair of the Rajya Sabha, because the Vice-President is its:",
+  "options": [
+   "Ex-officio Chairman",
+   "Leader of the House",
+   "Secretary General",
+   "Deputy Chairman"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 38,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Polity",
+  "q": "A voter asked why the minimum voting age in India is 18 years. This age was lowered from 21 by which constitutional amendment?",
+  "options": [
+   "42nd Amendment",
+   "61st Amendment",
+   "73rd Amendment",
+   "86th Amendment"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Polity",
+  "q": "In a civics class, the teacher explained that the Council of Ministers is collectively responsible to the:",
+  "options": [
+   "Rajya Sabha",
+   "President",
+   "Lok Sabha",
+   "Supreme Court"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 40,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Polity",
+  "q": "A state government official noted that the Advocate General is the chief legal adviser to the:",
+  "options": [
+   "High Court",
+   "Governor's Secretariat only",
+   "Legislative Assembly Speaker",
+   "State Government"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Polity",
+  "q": "At a Constitution Day quiz, participants were asked in which year the Constitution of India was adopted by the Constituent Assembly. It was:",
+  "options": [
+   "1949",
+   "1950",
+   "1947",
+   "1952"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Polity",
+  "q": "A district officer explained that the District Collector in India is traditionally the head of which administration?",
+  "options": [
+   "District judiciary",
+   "District administration (revenue and general)",
+   "District police only",
+   "Municipal corporation"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Geography",
+  "q": "Farmers in Punjab's canal colonies irrigate fields with water from a river system fed by the Beas and Sutlej. The Bhakra reservoir is formed on the:",
+  "options": [
+   "Beas",
+   "Ravi",
+   "Sutlej",
+   "Chenab"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Geography",
+  "q": "A ship sailing from Kolkata to Port Blair crosses which water body to reach the Andaman Islands?",
+  "options": [
+   "Arabian Sea",
+   "Indian Ocean only",
+   "Laccadive Sea",
+   "Bay of Bengal"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Geography",
+  "q": "Mountaineers preparing for Kanchenjunga, India's highest peak, plan their expedition in which state?",
+  "options": [
+   "Sikkim",
+   "Arunachal Pradesh",
+   "Uttarakhand",
+   "Himachal Pradesh"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 46,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Geography",
+  "q": "Tea garden workers in Assam's Brahmaputra valley work in a region famous for tea because of its:",
+  "options": [
+   "Dry desert climate",
+   "Heavy rainfall and acidic soil",
+   "Snowfall throughout the year",
+   "Saline coastal soil"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 47,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Geography",
+  "q": "On a relief map, students shaded the Aravalli range, one of the oldest fold mountain ranges, running mainly through:",
+  "options": [
+   "Kerala",
+   "Odisha",
+   "Rajasthan",
+   "Assam"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Geography",
+  "q": "A train journey from Mumbai to Goa passes through tunnels in the coastal range that runs parallel to the Arabian Sea. This range is the:",
+  "options": [
+   "Eastern Ghats",
+   "Satpura range",
+   "Vindhya range",
+   "Western Ghats"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 49,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Science",
+  "q": "In a kitchen experiment, baking soda mixed with vinegar fizzes and releases a gas that extinguishes a candle. The gas is:",
+  "options": [
+   "Carbon dioxide",
+   "Oxygen",
+   "Hydrogen",
+   "Nitrogen"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 50,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Science",
+  "q": "A doctor explained that the red colour of blood is due to a pigment in red blood cells called:",
+  "options": [
+   "Chlorophyll",
+   "Haemoglobin",
+   "Melanin",
+   "Keratin"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 51,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Science",
+  "q": "Electricians warn that a fuse wire melts when current is excessive because it is made of a material with a:",
+  "options": [
+   "High melting point",
+   "Very high resistance only",
+   "Low melting point",
+   "Magnetic property"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 52,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Science",
+  "q": "In a physics class, a pendulum's to-and-fro motion was timed. The time taken for one complete oscillation is called its:",
+  "options": [
+   "Frequency",
+   "Amplitude",
+   "Wavelength",
+   "Time period"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Science",
+  "q": "A gardener noticed that a plant kept in a dark cupboard turned pale, showing that chlorophyll formation needs:",
+  "options": [
+   "Sunlight",
+   "Excess fertiliser",
+   "Cold air",
+   "Salty water"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Science",
+  "q": "Chemists store sodium metal under kerosene because sodium reacts vigorously with:",
+  "options": [
+   "Kerosene",
+   "Air and moisture",
+   "Glass",
+   "Plastic"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 55,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Science",
+  "q": "A nurse measured a patient's pulse at the wrist, which corresponds to the beating of the:",
+  "options": [
+   "Lungs",
+   "Liver",
+   "Heart",
+   "Kidneys"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 56,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Economy",
+  "q": "At a village bank camp, officials explained that a 'Jan Dhan' account is primarily meant to promote:",
+  "options": [
+   "Share trading",
+   "Foreign exchange",
+   "Gold loans only",
+   "Financial inclusion"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 57,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Economy",
+  "q": "A shopkeeper accepting UPI payments was told that UPI was developed by which organisation?",
+  "options": [
+   "National Payments Corporation of India (NPCI)",
+   "Reserve Bank of India",
+   "SEBI",
+   "NITI Aayog"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 58,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Computers",
+  "q": "A computer teacher explained that RAM is volatile memory, which means its contents are lost when:",
+  "options": [
+   "A file is saved",
+   "Power is switched off",
+   "The monitor is cleaned",
+   "A printer is connected"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 59,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Awards and Organisations",
+  "q": "Students preparing a chart on gallantry awards noted that India's highest wartime gallantry award is the:",
+  "options": [
+   "Ashoka Chakra",
+   "Kirti Chakra",
+   "Param Vir Chakra",
+   "Shaurya Chakra"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "General Knowledge and General Studies",
+  "topic": "Environment",
+  "q": "Forest staff in Madhya Pradesh's Kanha reserve protect the hard-ground barasingha, which is the state animal of:",
+  "options": [
+   "Uttar Pradesh",
+   "Chhattisgarh",
+   "Maharashtra",
+   "Madhya Pradesh"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 61,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Institutions",
+  "q": "Trainee officers at the Lal Bahadur Shastri National Academy of Administration receive their foundation training at which hill town?",
+  "options": [
+   "Mussoorie",
+   "Nainital",
+   "Almora",
+   "Ranikhet"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 62,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Institutions",
+  "q": "Scientists studying forest ecology at the Forest Research Institute, established in 1906, work in which city of Uttarakhand?",
+  "options": [
+   "Haridwar",
+   "Dehradun",
+   "Haldwani",
+   "Roorkee"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 63,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Institutions",
+  "q": "Cadets marching on the Chetwode Hall parade ground of the Indian Military Academy are training in which city?",
+  "options": [
+   "Lansdowne",
+   "Pithoragarh",
+   "Dehradun",
+   "Chakrata"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 64,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Districts",
+  "q": "Rudrapur, an industrial town in the Terai, serves as the headquarters of which district?",
+  "options": [
+   "Nainital",
+   "Haridwar",
+   "Champawat",
+   "Udham Singh Nagar"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 65,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Districts",
+  "q": "The district of Champawat was created in 1997 by separating it from which older district?",
+  "options": [
+   "Pithoragarh",
+   "Almora",
+   "Nainital",
+   "Bageshwar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Districts",
+  "q": "Bageshwar district, formed in 1997, was carved out mainly from which district?",
+  "options": [
+   "Chamoli",
+   "Almora",
+   "Pithoragarh",
+   "Pauri Garhwal"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 67,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "History",
+  "q": "After the Anglo-Gorkha War, the Treaty of Sugauli (1815) led to British control over Kumaon. The treaty was signed between the British and:",
+  "options": [
+   "Tehri Garhwal",
+   "Punjab",
+   "Nepal (the Gorkhas)",
+   "Awadh"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "History",
+  "q": "Veer Chandra Singh Garhwali is remembered for refusing to fire on unarmed protesters during which 1930 incident?",
+  "options": [
+   "Chauri Chaura incident",
+   "Jallianwala Bagh firing",
+   "Kakori incident",
+   "Peshawar incident"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 69,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "History",
+  "q": "Sridev Suman, who died in 1944 after a hunger strike in Tehri jail, was a freedom fighter of which princely state?",
+  "options": [
+   "Tehri Garhwal",
+   "Rampur",
+   "Sirmour",
+   "Jaunsar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 70,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "History",
+  "q": "Indramani Badoni, often called the 'Gandhi of Uttarakhand', was a leading figure of which movement?",
+  "options": [
+   "Chipko movement",
+   "Uttarakhand statehood movement",
+   "Narmada Bachao movement",
+   "Bhoodan movement"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 71,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "History",
+  "q": "Kalu Mahara of Kumaon is associated with resistance against the British during which revolt?",
+  "options": [
+   "Quit India Movement",
+   "Non-Cooperation Movement",
+   "Revolt of 1857",
+   "Civil Disobedience Movement"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Geography",
+  "q": "Sattal, a cluster of interconnected lakes surrounded by oak forest, is located in which district?",
+  "options": [
+   "Almora",
+   "Champawat",
+   "Udham Singh Nagar",
+   "Nainital"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 73,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Geography",
+  "q": "Dayara Bugyal, a vast high-altitude meadow used by shepherds in summer, lies in which district?",
+  "options": [
+   "Uttarkashi",
+   "Chamoli",
+   "Rudraprayag",
+   "Tehri Garhwal"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Geography",
+  "q": "Kempty Falls aside, the sulphur-spring town of Sahastradhara lies near Dehradun; another famous cave near the city, Robber's Cave, is locally called:",
+  "options": [
+   "Tapkeshwar",
+   "Guchhupani",
+   "Lachhiwala",
+   "Maldevta"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 75,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Geography",
+  "q": "Auli, known for its ski slopes and views of Nanda Devi, is located in which district?",
+  "options": [
+   "Uttarkashi",
+   "Pauri Garhwal",
+   "Chamoli",
+   "Almora"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Geography",
+  "q": "Chaukori, a hill station offering views of the Panchachuli peaks, is located in which district?",
+  "options": [
+   "Bageshwar",
+   "Champawat",
+   "Almora",
+   "Pithoragarh"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Rivers",
+  "q": "The Bhilangna river joins the Bhagirathi at the site of which old town, now submerged under the Tehri reservoir?",
+  "options": [
+   "Old Tehri town",
+   "Devprayag",
+   "Srinagar",
+   "Uttarkashi"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 78,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Rivers",
+  "q": "The Mandakini river originates from which glacier near Kedarnath?",
+  "options": [
+   "Gangotri Glacier",
+   "Chorabari Glacier",
+   "Pindari Glacier",
+   "Satopanth Glacier"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 79,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Rivers",
+  "q": "The Pushpawati river flows through which famous high-altitude valley of Chamoli district?",
+  "options": [
+   "Har Ki Dun valley",
+   "Nelong valley",
+   "Valley of Flowers",
+   "Johar valley"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 80,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Rivers",
+  "q": "The Asan river, flowing near Dehradun and forming the Asan Barrage wetland, is a tributary of which river?",
+  "options": [
+   "Ganga",
+   "Ramganga",
+   "Sharda",
+   "Yamuna"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 81,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Rivers",
+  "q": "The Nayar river of Pauri Garhwal joins the Ganga at which place?",
+  "options": [
+   "Vyasghat",
+   "Devprayag",
+   "Rishikesh",
+   "Karnaprayag"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Rivers",
+  "q": "In its upper course along the Nepal border, the Sharda river is known in Uttarakhand as the:",
+  "options": [
+   "Gori Ganga",
+   "Kali river",
+   "Dhauli Ganga",
+   "Saryu"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 83,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Temples and Pilgrimage",
+  "q": "Tungnath, regarded as the highest of the Panch Kedar temples, is located in which district?",
+  "options": [
+   "Chamoli",
+   "Uttarkashi",
+   "Rudraprayag",
+   "Tehri Garhwal"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 84,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Temples and Pilgrimage",
+  "q": "Ukhimath, where the idol of Kedarnath is worshipped during winter, is located in which district?",
+  "options": [
+   "Pauri Garhwal",
+   "Chamoli",
+   "Almora",
+   "Rudraprayag"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 85,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Temples and Pilgrimage",
+  "q": "Triyuginarayan, believed to be the place of Shiva and Parvati's wedding, is a temple village in which district?",
+  "options": [
+   "Rudraprayag",
+   "Bageshwar",
+   "Pithoragarh",
+   "Uttarkashi"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 86,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Temples and Pilgrimage",
+  "q": "Purnagiri temple, a Shakti shrine near Tanakpur visited during Navratri, is located in which district?",
+  "options": [
+   "Udham Singh Nagar",
+   "Champawat",
+   "Nainital",
+   "Pithoragarh"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 87,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Temples and Pilgrimage",
+  "q": "The Daksha Mahadev temple at Kankhal, linked to the legend of Sati, is located in which city?",
+  "options": [
+   "Rishikesh",
+   "Dehradun",
+   "Haridwar",
+   "Roorkee"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 88,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Temples and Pilgrimage",
+  "q": "Joshimath in Chamoli district is the seat of which of the four maths established by Adi Shankaracharya?",
+  "options": [
+   "Govardhan Math",
+   "Sharada Math",
+   "Kanchi Math",
+   "Jyotir Math"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 89,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Culture",
+  "q": "Bal Mithai, a chocolate-like sweet coated with sugar balls, is famously associated with which Kumaon town?",
+  "options": [
+   "Almora",
+   "Haldwani",
+   "Kashipur",
+   "Tanakpur"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 90,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Culture",
+  "q": "Chainsoo, a protein-rich Garhwali dish, is traditionally prepared from which pulse?",
+  "options": [
+   "Red lentil",
+   "Black gram (urad)",
+   "Chickpea",
+   "Soybean"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 91,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Culture",
+  "q": "Women in Kumaon traditionally wear a red-and-yellow odhni with dotted patterns called:",
+  "options": [
+   "Bandhej",
+   "Phulkari",
+   "Pichora",
+   "Leheriya"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 92,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Culture",
+  "q": "The mashakbeen, a bagpipe-like instrument, is traditionally played in which region of Uttarakhand?",
+  "options": [
+   "Jaunsar",
+   "Terai",
+   "Bhabar",
+   "Kumaon"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 93,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Culture",
+  "q": "Bhitauli, when gifts are sent to married daughters and sisters, is a spring festival of which state?",
+  "options": [
+   "Uttarakhand",
+   "Himachal Pradesh",
+   "Punjab",
+   "Haryana"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Culture",
+  "q": "Jhumelo is a traditional folk dance performed mainly in which region of Uttarakhand?",
+  "options": [
+   "Kumaon",
+   "Garhwal",
+   "Terai",
+   "Jaunsar-Bawar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 95,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Persons",
+  "q": "General Bipin Rawat, India's first Chief of Defence Staff, was born in Sainj village of which district?",
+  "options": [
+   "Tehri Garhwal",
+   "Chamoli",
+   "Pauri Garhwal",
+   "Almora"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 96,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Persons",
+  "q": "Chandi Prasad Bhatt founded the Dasholi Gram Swarajya Mandal at Gopeshwar, in which district?",
+  "options": [
+   "Rudraprayag",
+   "Pauri Garhwal",
+   "Uttarkashi",
+   "Chamoli"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 97,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Persons",
+  "q": "Folk singer Narendra Singh Negi, whose songs popularised Garhwali music, hails from which region?",
+  "options": [
+   "Garhwal",
+   "Kumaon",
+   "Jaunsar",
+   "Terai"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "National Parks",
+  "q": "Kedarnath Musk Deer Sanctuary, created to protect the musk deer, spans mainly which district?",
+  "options": [
+   "Pithoragarh",
+   "Rudraprayag",
+   "Uttarkashi",
+   "Nainital"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "National Parks",
+  "q": "Sonanadi Wildlife Sanctuary, a buffer habitat adjoining Corbett Tiger Reserve, lies in which district?",
+  "options": [
+   "Nainital",
+   "Haridwar",
+   "Pauri Garhwal",
+   "Almora"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 100,
+  "subject": "Uttarakhand Related Knowledge",
+  "topic": "Geography",
+  "q": "Lansdowne, a quiet cantonment town of the Garhwal Rifles, is located in which district?",
+  "options": [
+   "Tehri Garhwal",
+   "Dehradun",
+   "Chamoli",
+   "Pauri Garhwal"
+  ],
+  "correct": 4
+ }
+]

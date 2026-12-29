@@ -104178,7 +104178,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "gujarat-hc-translator-model-1"
  },
  {
   "slug": "gujarat-high-court-english-stenographer-2026",
@@ -104385,7 +104386,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "gujarat-hc-english-stenographer-model-1"
  },
  {
   "slug": "gujarat-district-court-english-stenographer-2026",
@@ -104592,7 +104594,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "gujarat-district-english-stenographer-model-1"
  },
  {
   "slug": "gujarat-district-court-gujarati-stenographer-2026",
@@ -104799,7 +104802,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "gujarat-district-gujarati-stenographer-model-1"
  },
  {
   "slug": "iocl-gujarat-refinery-apprentice-2026",

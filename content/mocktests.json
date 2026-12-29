@@ -11322,5 +11322,181 @@
   ],
   "note_en": "Note: This is a <b>Model Paper 2 (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official Specific Paper-1 pattern</b> of KEA PU Lecturer Recruitment 2026 (Advt. No. ED/KEA/49/Ne.Vi./2026, RPC cadre): one subject paper of <b>150 MCQs, 150 marks, 3 hours</b>, offline OMR, with <b>0.25 mark deducted</b> for each wrong answer. These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> this model covers only <b>Commerce</b> (the largest subject, 146 of 778 posts) and only <b>Specific Paper-1</b> (syllabus Units 1-10, 15 questions per unit — the unit-wise split is our model division; KEA does not publish a unit weightage). Specific Paper-2 (Units 11-15) and the compulsory qualifying Kannada Language Test (150 marks, minimum 50) are separate papers and are not included; merit is on Paper-1 + Paper-2 together. Other subjects have their own papers.",
   "note_hi": "Note: Ye ek <b>Model Paper 2 (Sample Test)</b> hai — saare 150 sawal ConvertFiles ne KEA PU Lecturer Recruitment 2026 (Advt. No. ED/KEA/49/Ne.Vi./2026, RPC cadre) ke <b>official Specific Paper-1 pattern</b> par khud banaye hain: ek subject paper, <b>150 MCQ, 150 ank, 3 ghante</b>, offline OMR, har galat jawab par <b>0.25 ank</b> katega. Ye KEA ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Caveats:</b> ye model sirf <b>Commerce</b> (sabse bada subject, 778 me se 146 posts) aur sirf <b>Specific Paper-1</b> (syllabus Units 1-10, har unit 15 sawal — unit-wise bantwara hamara model hai; KEA unit weightage publish nahi karta) ka hai. Specific Paper-2 (Units 11-15) aur compulsory qualifying Kannada Language Test (150 ank, kam se kam 50) alag papers hain, isme shamil nahi; merit Paper-1 + Paper-2 dono par banti hai. Baaki subjects ke papers alag hote hain."
+ },
+ {
+  "slug": "gujarat-hc-translator-model-1",
+  "exam_slug": "gujarat-high-court-translator-2026",
+  "kind": "model",
+  "title_en": "Gujarat High Court Translator Elimination Test — Model Paper 1 (Sample Test)",
+  "title_hi": "Gujarat High Court Translator Elimination Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Gujarat HC Translator",
+  "paper_en": "Model paper 1 (sample test) on the official Elimination Test pattern · the 10 notified syllabus areas, 10 questions each · 100 questions · 100 marks · 120 minutes · −0.33 per wrong answer",
+  "paper_hi": "Official Elimination Test pattern par bana model paper 1 (sample test) · 10 notified syllabus areas, har area 10 sawal · 100 sawal · 100 ank · 120 minute · galat jawab par −0.33",
+  "minutes": 120,
+  "neg": "0.33",
+  "data": "mock/gujarat-hc-translator-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    10
+   ],
+   [
+    "Indian History & Geography",
+    10
+   ],
+   [
+    "Sports",
+    10
+   ],
+   [
+    "Current Affairs",
+    10
+   ],
+   [
+    "Arithmetic/Mathematics",
+    10
+   ],
+   [
+    "Analytical Reasoning",
+    10
+   ],
+   [
+    "Mental Ability",
+    10
+   ],
+   [
+    "Computer Knowledge",
+    10
+   ],
+   [
+    "English Language",
+    10
+   ],
+   [
+    "Gujarati Language",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Elimination Test pattern</b> of Gujarat High Court Translator Recruitment 2026 (Advt. No. RC/1304/2026 (TR), 6 Translator posts): <b>100 MCQs, 100 marks, 120 minutes</b>, with <b>0.33 mark deducted</b> for each wrong or multiple answer. These are <b>NOT</b> the High Court's actual (previous-year) questions. <b>Caveats:</b> The section-wise split (10 each) is our model division — the High Court lists the 10 syllabus areas but does not publish a weightage. The actual paper is in English except Gujarati questions; in this model the Gujarati section is in Gujarati script and the rest in English. The Translation Test (100 marks) and Viva-voce (50 marks) are separate stages and are not included; Elimination Test marks do not count in the final merit list.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 100 sawal ConvertFiles ne Gujarat High Court Translator Recruitment 2026 (Advt. No. RC/1304/2026 (TR)) ke <b>official Elimination Test pattern</b> par khud banaye hain: <b>100 MCQ, 100 ank, 120 minute</b>, har galat jawab par <b>0.33 ank</b> katega. Ye High Court ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Section-wise bantwara (10-10) hamara model hai — High Court 10 syllabus areas deta hai par weightage publish nahi karta. Asal paper English me hota hai, sirf Gujarati sawal Gujarati me; is model me Gujarati section Gujarati script me aur baaki English me hai. Translation Test (100 ank) aur Viva-voce (50 ank) alag stages hain, isme shamil nahi; Elimination Test ke ank final merit me nahi judte."
+ },
+ {
+  "slug": "gujarat-hc-english-stenographer-model-1",
+  "exam_slug": "gujarat-high-court-english-stenographer-2026",
+  "kind": "model",
+  "title_en": "Gujarat High Court English Stenographer Elimination Test — Model Paper 1 (Sample Test)",
+  "title_hi": "Gujarat High Court English Stenographer Elimination Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Gujarat HC English Stenographer",
+  "paper_en": "Model paper 1 (sample test) on the official Elimination Test pattern · GK 20 · English 20 · Current Affairs 20 · Numerical & Mental Ability 20 · Computer 20 · 100 questions · 100 marks · 120 minutes · −0.33 per wrong answer",
+  "paper_hi": "Official Elimination Test pattern par bana model paper 1 (sample test) · GK 20 · English 20 · Current Affairs 20 · Numerical & Mental Ability 20 · Computer 20 · 100 sawal · 100 ank · 120 minute · galat jawab par −0.33",
+  "minutes": 120,
+  "neg": "0.33",
+  "data": "mock/gujarat-hc-english-stenographer-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "English Language & Grammar",
+    20
+   ],
+   [
+    "Current Affairs",
+    20
+   ],
+   [
+    "Numerical & Mental Ability",
+    20
+   ],
+   [
+    "Computer Fundamentals/Operation",
+    20
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Elimination Test pattern</b> of Gujarat High Court English Stenographer Recruitment 2026 (Advt. No. RC/1304/2026 (ES2), 99 English Stenographer Grade-II (Group-C) posts): <b>100 MCQs, 100 marks, 120 minutes</b>, with <b>0.33 mark deducted</b> for each wrong or multiple answer. These are <b>NOT</b> the High Court's actual (previous-year) questions. <b>Caveats:</b> The section-wise split (20 each) is our model division of the notified syllabus topics — the High Court does not publish a weightage. The Stenography/Skill Test (70 marks, 100 w.p.m.) and Viva-voce (30 marks) are separate stages and are not included; Elimination Test marks do not count in the final merit list.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 100 sawal ConvertFiles ne Gujarat High Court English Stenographer Recruitment 2026 (Advt. No. RC/1304/2026 (ES2)) ke <b>official Elimination Test pattern</b> par khud banaye hain: <b>100 MCQ, 100 ank, 120 minute</b>, har galat jawab par <b>0.33 ank</b> katega. Ye High Court ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Section-wise bantwara (20-20) notified syllabus topics par hamara model hai — High Court weightage publish nahi karta. Stenography/Skill Test (70 ank, 100 w.p.m.) aur Viva-voce (30 ank) alag stages hain, isme shamil nahi; Elimination Test ke ank final merit me nahi judte."
+ },
+ {
+  "slug": "gujarat-district-english-stenographer-model-1",
+  "exam_slug": "gujarat-district-court-english-stenographer-2026",
+  "kind": "model",
+  "title_en": "Gujarat District Court English Stenographer Elimination Test — Model Paper 1 (Sample Test)",
+  "title_hi": "Gujarat District Court English Stenographer Elimination Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Gujarat District English Stenographer",
+  "paper_en": "Model paper 1 (sample test) on the official Elimination Test pattern · GK 20 · English 20 · Gujarati 15 · Current Affairs 15 · Numerical & Mental Ability 15 · Computer 15 · 100 questions · 100 marks · 120 minutes · −0.33 per wrong answer",
+  "paper_hi": "Official Elimination Test pattern par bana model paper 1 (sample test) · GK 20 · English 20 · Gujarati 15 · Current Affairs 15 · Numerical & Mental Ability 15 · Computer 15 · 100 sawal · 100 ank · 120 minute · galat jawab par −0.33",
+  "minutes": 120,
+  "neg": "0.33",
+  "data": "mock/gujarat-district-english-stenographer-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "English Language & Grammar",
+    20
+   ],
+   [
+    "Gujarati Language & Grammar",
+    15
+   ],
+   [
+    "Current Affairs",
+    15
+   ],
+   [
+    "Numerical & Mental Ability",
+    15
+   ],
+   [
+    "Computer Fundamentals/Operation",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Elimination Test pattern</b> of Gujarat District Court English Stenographer Recruitment 2026 (Advt. No. RC/1434/2026 (ES2), 74 English Stenographer Grade-II (Group-B) posts): <b>100 MCQs, 100 marks, 120 minutes</b>, with <b>0.33 mark deducted</b> for each wrong or multiple answer. These are <b>NOT</b> the High Court's actual (previous-year) questions. <b>Caveats:</b> The section-wise split is our model division of the notified syllabus topics — the High Court does not publish a weightage. The actual paper is in English except Gujarati questions; in this model the Gujarati section is in Gujarati script and the rest in English. The Stenography/Skill Test (70 marks, 120 w.p.m.) and Viva-voce (30 marks) are separate stages and are not included; Elimination Test marks do not count in the final merit list.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 100 sawal ConvertFiles ne Gujarat District Court English Stenographer Recruitment 2026 (Advt. No. RC/1434/2026 (ES2)) ke <b>official Elimination Test pattern</b> par khud banaye hain: <b>100 MCQ, 100 ank, 120 minute</b>, har galat jawab par <b>0.33 ank</b> katega. Ye High Court ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Section-wise bantwara notified syllabus topics par hamara model hai — High Court weightage publish nahi karta. Asal paper English me hota hai, sirf Gujarati sawal Gujarati me; is model me Gujarati section Gujarati script me aur baaki English me hai. Stenography/Skill Test (70 ank, 120 w.p.m.) aur Viva-voce (30 ank) alag stages hain, isme shamil nahi; Elimination Test ke ank final merit me nahi judte."
+ },
+ {
+  "slug": "gujarat-district-gujarati-stenographer-model-1",
+  "exam_slug": "gujarat-district-court-gujarati-stenographer-2026",
+  "kind": "model",
+  "title_en": "Gujarat District Court Gujarati Stenographer Elimination Test — Model Paper 1 (Sample Test)",
+  "title_hi": "Gujarat District Court Gujarati Stenographer Elimination Test — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "Gujarat District Gujarati Stenographer",
+  "paper_en": "Model paper 1 (sample test) on the official Elimination Test pattern · GK 20 · English 20 · Gujarati 15 · Current Affairs 15 · Numerical & Mental Ability 15 · Computer 15 · 100 questions · 100 marks · 120 minutes · −0.33 per wrong answer",
+  "paper_hi": "Official Elimination Test pattern par bana model paper 1 (sample test) · GK 20 · English 20 · Gujarati 15 · Current Affairs 15 · Numerical & Mental Ability 15 · Computer 15 · 100 sawal · 100 ank · 120 minute · galat jawab par −0.33",
+  "minutes": 120,
+  "neg": "0.33",
+  "data": "mock/gujarat-district-gujarati-stenographer-model-1.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "English Language & Grammar",
+    20
+   ],
+   [
+    "Gujarati Language & Grammar",
+    15
+   ],
+   [
+    "Current Affairs",
+    15
+   ],
+   [
+    "Numerical & Mental Ability",
+    15
+   ],
+   [
+    "Computer Fundamentals/Operation",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Elimination Test pattern</b> of Gujarat District Court Gujarati Stenographer Recruitment 2026 (Advt. No. RC/1434/2026 (GS2), 58 Gujarati Stenographer Grade-II (Group-B) posts): <b>100 MCQs, 100 marks, 120 minutes</b>, with <b>0.33 mark deducted</b> for each wrong or multiple answer. These are <b>NOT</b> the High Court's actual (previous-year) questions. <b>Caveats:</b> The section-wise split is our model division of the notified syllabus topics — the High Court does not publish a weightage. The actual paper is in Gujarati except English questions; in this model the English section is in English and all other sections are in Gujarati script. The Stenography/Skill Test (70 marks, 90 w.p.m.) and Viva-voce (30 marks) are separate stages and are not included; Elimination Test marks do not count in the final merit list.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 100 sawal ConvertFiles ne Gujarat District Court Gujarati Stenographer Recruitment 2026 (Advt. No. RC/1434/2026 (GS2)) ke <b>official Elimination Test pattern</b> par khud banaye hain: <b>100 MCQ, 100 ank, 120 minute</b>, har galat jawab par <b>0.33 ank</b> katega. Ye High Court ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Section-wise bantwara notified syllabus topics par hamara model hai — High Court weightage publish nahi karta. Asal paper Gujarati me hota hai, sirf English sawal English me; is model me English section English me aur baaki saare sections Gujarati script me hain. Stenography/Skill Test (70 ank, 90 w.p.m.) aur Viva-voce (30 ank) alag stages hain, isme shamil nahi; Elimination Test ke ank final merit me nahi judte."
  }
 ]

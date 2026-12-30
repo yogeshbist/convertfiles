@@ -11498,5 +11498,136 @@
   ],
   "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Elimination Test pattern</b> of Gujarat District Court Gujarati Stenographer Recruitment 2026 (Advt. No. RC/1434/2026 (GS2), 58 Gujarati Stenographer Grade-II (Group-B) posts): <b>100 MCQs, 100 marks, 120 minutes</b>, with <b>0.33 mark deducted</b> for each wrong or multiple answer. These are <b>NOT</b> the High Court's actual (previous-year) questions. <b>Caveats:</b> The section-wise split is our model division of the notified syllabus topics — the High Court does not publish a weightage. The actual paper is in Gujarati except English questions; in this model the English section is in English and all other sections are in Gujarati script. The Stenography/Skill Test (70 marks, 90 w.p.m.) and Viva-voce (30 marks) are separate stages and are not included; Elimination Test marks do not count in the final merit list.",
   "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 100 sawal ConvertFiles ne Gujarat District Court Gujarati Stenographer Recruitment 2026 (Advt. No. RC/1434/2026 (GS2)) ke <b>official Elimination Test pattern</b> par khud banaye hain: <b>100 MCQ, 100 ank, 120 minute</b>, har galat jawab par <b>0.33 ank</b> katega. Ye High Court ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Section-wise bantwara notified syllabus topics par hamara model hai — High Court weightage publish nahi karta. Asal paper Gujarati me hota hai, sirf English sawal English me; is model me English section English me aur baaki saare sections Gujarati script me hain. Stenography/Skill Test (70 ank, 90 w.p.m.) aur Viva-voce (30 ank) alag stages hain, isme shamil nahi; Elimination Test ke ank final merit me nahi judte."
+ },
+ {
+  "slug": "uptet-paper-1-model-4",
+  "exam_slug": "uptet-february-2027",
+  "kind": "model",
+  "title_en": "UPTET Paper-I (Primary) — Model Paper 4 (Sample Test)",
+  "title_hi": "UPTET Paper-I (Primary) — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "UPTET Paper-I (Primary)",
+  "paper_en": "Model paper 4 (sample test) on the official Paper-I (Primary, Classes I–V) pattern · Child Development and Pedagogy 30 · Language I (Hindi) 30 · Language II (English) 30 · Mathematics 30 · Environmental Studies 30 · 150 questions · 150 minutes · No negative marking",
+  "paper_hi": "Official Paper-I (Primary, Classes I–V) pattern par bana model paper 4 (sample test) · Child Development and Pedagogy 30 · Language I (Hindi) 30 · Language II (English) 30 · Mathematics 30 · Environmental Studies 30 · 150 सवाल · 150 मिनट · कोई negative marking नहीं",
+  "minutes": 150,
+  "neg": "0",
+  "data": "mock/uptet-paper-1-model-4.json",
+  "sections": [
+   [
+    "Child Development and Pedagogy",
+    30
+   ],
+   [
+    "Language I (Hindi)",
+    30
+   ],
+   [
+    "Language II (English)",
+    30
+   ],
+   [
+    "Mathematics",
+    30
+   ],
+   [
+    "Environmental Studies",
+    30
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi.",
+  "note_hi": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne UPTET (UPESSC Advt No. 10/2026) Paper-I ke <b>official pattern</b> (5 sections × 30 sawal; kul 150 sawal, 150 ank, 150 minute; <b>koi negative marking nahi</b>) ke hisaab se khud banaye hain. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge. <b>Dhyaan dein:</b> (1) Ye model <b>SIRF Paper-I (Primary, Classes I–V)</b> ka hai — <b>Paper-II (Junior, Classes VI–VIII) ka pattern alag hai</b> (60-ank wala subject section) aur wo is paper me shaamil NAHI hai. (2) Language-II me is model me <b>English</b> chuna gaya hai; asal exam me candidate English/Urdu/Sanskrit me se ek chunta hai. (3) UPTET ek eligibility test hai, vacancy bharti nahi."
+ },
+ {
+  "slug": "ambajogai-kaij-kotwal-model-4",
+  "exam_slug": "ambajogai-kaij-kotwal-revenue-servant-2026",
+  "kind": "model",
+  "title_en": "Ambajogai–Kaij Kotwal (Revenue Servant) — Model Paper 4 (Sample Test)",
+  "title_hi": "अंबाजोगाई–केज कोतवाल (महसूल सेवक) — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "Ambajogai–Kaij Kotwal",
+  "paper_en": "Model paper 4 (sample test) on the official pattern · Marathi 12 · Arithmetic 12 · General Knowledge & Current Affairs 14 · Beed District 12 · 50 questions · 100 marks · 60 minutes practice",
+  "paper_hi": "Official pattern par bana model paper 4 (sample test) · Marathi 12 · Arithmetic 12 · General Knowledge & Current Affairs 14 · Beed District 12 · 50 सवाल · 100 अंक · 60 मिनट practice",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/ambajogai-kaij-kotwal-model-4.json",
+  "sections": [
+   [
+    "Marathi",
+    12
+   ],
+   [
+    "Arithmetic",
+    12
+   ],
+   [
+    "General Knowledge & Current Affairs",
+    14
+   ],
+   [
+    "Beed District",
+    12
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 4 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (SDO Ambajogai Advertisement No. 02/2026 dated 21 December 2026: objective written examination on 17 January 2027, 50 questions of 2 marks each = 100 marks, up to 4th-standard level, covering Marathi, General Knowledge, Arithmetic, district geography and current affairs; selection on written marks, then document verification). These are <b>NOT</b> the board's actual (previous-year) questions. The advertisement does <b>not state the exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject-wise split (12/12/14/12) is our <b>model division</b>; the notice fixes only the combined 50. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question.",
+  "note_hi": "Note: Ye <b>Model Paper 4 (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (SDO Ambajogai Advertisement No. 02/2026, 21 December 2026: 17 January 2027 ko objective written exam, 50 sawal × 2 ank = 100 ank, 4th-standard level tak, Marathi, General Knowledge, Arithmetic, jile ki geography aur current affairs; selection written marks par, phir document verification). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Advertisement me <b>exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. Subject-wise bantwara (12/12/14/12) hamara <b>model division</b> hai; notice sirf kul 50 sawal pakka karta hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega."
+ },
+ {
+  "slug": "kalamnuri-kotwal-model-4",
+  "exam_slug": "kalamnuri-kotwal-revenue-sevak-2026",
+  "kind": "model",
+  "title_en": "Kalamnuri Kotwal (Revenue Sevak) — Model Paper 4 (Sample Test)",
+  "title_hi": "कळमनुरी कोतवाल (महसूल सेवक) — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "Kalamnuri Kotwal",
+  "paper_en": "Model paper 4 (sample test) on the official pattern · General Knowledge 20 · Arithmetic 15 · Marathi 15 · 50 questions · 100 marks · 60 minutes practice",
+  "paper_hi": "Official pattern par bana model paper 4 (sample test) · General Knowledge 20 · Arithmetic 15 · Marathi 15 · 50 सवाल · 100 अंक · 60 मिनट practice",
+  "minutes": 60,
+  "neg": "0",
+  "data": "mock/kalamnuri-kotwal-model-4.json",
+  "sections": [
+   [
+    "General Knowledge",
+    20
+   ],
+   [
+    "Arithmetic",
+    15
+   ],
+   [
+    "Marathi",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 4 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official pattern</b> (Tahsil Office Kalamnuri advertisement dated 16 December 2026, clause 9.1 under the Revenue and Forest Department GR dated 17 May 2023: objective multiple-choice written examination of 100 marks on 17 January 2027, covering General Knowledge, Arithmetic and Marathi; merit on written marks out of 100, then document verification). These are <b>NOT</b> the board's actual (previous-year) questions. The Maharashtra Kotwal pattern under this GR is <b>50 questions of 2 marks each</b>; the notice itself does <b>not state the question count, exam duration or any negative marking</b>, so this practice test runs 60 minutes with no negative marking — check the district website's later exam instructions. The subject-wise split (20/15/15) is our <b>model division</b>. Questions here are in Marathi, as in the actual exam. Each question carries <b>2 marks</b> in the actual exam; this practice test scores 1 mark per question. The post is a temporary honorarium post, not a regular government cadre.",
+  "note_hi": "Note: Ye <b>Model Paper 4 (Sample Test)</b> hai — iske saare 50 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (Tahsil Office Kalamnuri advertisement 16 December 2026, clause 9.1, Revenue and Forest Department GR 17 May 2023 ke tahat: 17 January 2027 ko 100 ank ka objective multiple-choice written exam, General Knowledge, Arithmetic aur Marathi; merit written ke 100 ankon par, phir document verification). Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Is GR ke tahat Maharashtra Kotwal pattern <b>50 sawal × 2 ank</b> ka hai; notice me <b>sawal-ginati, exam duration ya negative marking nahi diya gaya</b>, isliye ye practice test 60 minute ka hai aur isme negative marking nahi hai — district website ki baad wali exam instructions zaroor dekhen. Subject-wise bantwara (20/15/15) hamara <b>model division</b> hai. Sawal yahan Marathi me hain, asal exam ki tarah. Asal exam me har sawal <b>2 ank</b> ka hai; is practice test me har sawal 1 ank ka gina jayega. Ye asthayi honorarium post hai, regular sarkari cadre nahi."
+ },
+ {
+  "slug": "asrb-technical-assistant-model-4",
+  "exam_slug": "asrb-icar-technical-assistant",
+  "kind": "model",
+  "title_en": "ASRB ICAR Technical Assistant (T-3/T-4) Prelims — Model Paper 4 (Sample Test)",
+  "title_hi": "ASRB ICAR Technical Assistant (T-3/T-4) Prelims — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "ASRB Technical Assistant Prelims",
+  "paper_en": "Model paper 4 (sample test) on the official Prelims pattern · General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 · 100 questions · 60 minutes",
+  "paper_hi": "Official Prelims pattern par bana model paper 4 (sample test) · General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 · 100 सवाल · 60 मिनट",
+  "minutes": 60,
+  "neg": 0.25,
+  "data": "mock/asrb-technical-assistant-model-4.json",
+  "sections": [
+   [
+    "General Knowledge",
+    25
+   ],
+   [
+    "General English",
+    25
+   ],
+   [
+    "General Agriculture",
+    25
+   ],
+   [
+    "Quantitative Aptitude",
+    25
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne ASRB ICAR Technical Assistant (T-3/T-4) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 — kul 100 questions, 100 marks, 60 minute, galat jawab par 0.25 negative. Ye model <b>sirf Prelims</b> ka hai, jo qualifying hota hai; Mains (Paper-II) har functional group ka alag subject paper hota hai, isliye uska ek common model nahi banaya gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
  }
 ]

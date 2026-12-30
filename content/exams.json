@@ -27349,7 +27349,8 @@
   "portal": "jkssb.nic.in",
   "posts": 458,
   "slug": "jkssb-je-civil-2026",
-  "model": "jkssb-je-civil-model-1"
+  "model": "jkssb-je-civil-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Notification No. 10 of 2026",
@@ -29562,8 +29563,8 @@
    "apply_start": "2026-11-18",
    "correction_end": "2026-11-29",
    "correction_start": "2026-11-28",
-   "exam": "Admit card OUT 19 December 2026 · Level III (PGT) 26 December 2026, 3:00–5:30 PM · Level II (TGT) 27 December 2026, 10:00 AM–12:30 PM · Level I (PRT) 27 December 2026, 3:00–5:30 PM",
-   "exam_hi": "Admit card 19 December 2026 ko AA GAYA · Level III (PGT) 26 December 2026, 3:00–5:30 PM · Level II (TGT) 27 December 2026, 10:00 AM–12:30 PM · Level I (PRT) 27 December 2026, 3:00–5:30 PM",
+   "exam": "Level III (PGT) 26 December 2026 · Level II (TGT) + Level I (PRT) 27 December 2026 · Draft answer key: OUT 27 December 2026 evening · Objections online till 30 December 2026, 5:00 PM, Rs 1,000/question · Admit card was out 19 December 2026",
+   "exam_hi": "Level III (PGT) 26 December 2026 · Level II (TGT) + Level I (PRT) 27 December 2026 · Draft answer key: 27 December 2026 shaam ko AA GAYI · Objection online 30 December 2026, shaam 5:00 baje tak, Rs 1,000/sawal · Admit card 19 December 2026 ko aaya tha",
    "fee_end": "2026-11-27"
   },
   "en": {
@@ -29662,7 +29663,7 @@
     "Fee online भरें — single paper ₹1,200 (Gen/OBC) ya ₹700 (SC/PH) — 27 नवंबर 2026 तक।",
     "Form submit करें aur confirmation save करें। Correction 28–29 नवंबर 2026 tak kar sakte hain।"
    ],
-   "tagline": "HTET December 2026 admit card is OUT from 19 December 2026 — download it from htet2026.org. Haryana TET for Level I (PRT), Level II (TGT) and Level III (PGT); exam on 26–27 December 2026."
+   "tagline": "HTET December 2026 draft answer key is OUT since 27 December 2026 evening on bseh.org.in for Level I (PRT), Level II (TGT) and Level III (PGT) — objections online only till 30 December 2026, 5:00 PM at Rs 1,000 per question on the official BSEH objection portal. Exam was held 26–27 December 2026; result date not announced."
   },
   "guide": {
    "en": null,
@@ -29764,7 +29765,7 @@
     "Fee online भरें — single paper ₹1,200 (Gen/OBC) ya ₹700 (SC/PH) — 27 नवंबर 2026 तक।",
     "Form submit करें aur confirmation save करें। Correction 28–29 नवंबर 2026 tak kar sakte hain।"
    ],
-   "tagline": "HTET December 2026 ka admit card 19 December 2026 se AA GAYA hai — htet2026.org se download karo. Level I (PRT), Level II (TGT) aur Level III (PGT) ke liye Haryana TET; परीक्षा 26–27 दिसंबर 2026।"
+   "tagline": "HTET December 2026 ki draft answer key 27 December 2026 shaam se bseh.org.in par AA GAYI hai — Level I (PRT), Level II (TGT) aur Level III (PGT) ke liye. Objection sirf online, 30 December 2026 shaam 5:00 baje tak, Rs 1,000 per sawal, official BSEH objection portal par. Pariksha 26–27 December 2026 ko hui thi; result ki date ghoshit nahi hai."
   },
   "links": {
    "apply": "https://htet2026.org/",
@@ -29787,6 +29788,15 @@
    "note_hi": "HTET December 2026 ka admit card 19 December 2026 se AA GAYA hai (BSEH Circular No. 29, 18 December 2026) — official htet2026.org admit-card page se registered mobile number / application number / email ID + date of birth daal kar download karo. Exam: Level III (PGT) 26 December 3:00–5:30 PM; Level II (TGT) 27 December 10:00 AM–12:30 PM; Level I (PRT) 27 December 3:00–5:30 PM. Do colour printout le jao (centre copy + candidate copy, registration wali photo lagi aur self-attested), centre par paper se 2 ghante 10 minute pehle pahuncho — main gate start se 1 ghanta pehle band ho jata hai.",
    "hero_en": "Admit Card OUT (19 Dec) — Exam 26–27 Dec",
    "hero_hi": "Admit Card आ गया (19 Dec) — Exam 26–27 Dec"
+  },
+  "answer_key": {
+   "status": "out",
+   "date": "2026-12-27",
+   "link": "https://bseh.org.in/levelanswerkey26",
+   "notice": "https://bseh.org.in/uploads/files/e704dda9f1901af44a713b3f79af9800.pdf",
+   "objection_end": "30 December 2026, 5:00 PM",
+   "note_en": "The HTET December 2026 draft (provisional) answer keys are OUT since 27 December 2026 evening on the official BSEH website bseh.org.in — Level I (PRT), Level II (TGT) and Level III (PGT), subject/set-wise. Open the official draft-answer-key hub linked on this page and pick your level. Objections are online only on the official BSEH objection portal https://www.bsehexamreview.com/ from 28 to 30 December 2026, till 5:00 PM, at Rs 1,000 per question with supporting documents — today, 30 December, is the last day. The result will follow after the final answer key; BSEH has not announced a result date.",
+   "note_hi": "HTET December 2026 ki draft (provisional) answer keys 27 December 2026 shaam se official BSEH website bseh.org.in par AA GAYI hain — Level I (PRT), Level II (TGT) aur Level III (PGT), subject/set-wise. Is page par diye official draft-answer-key hub ko kholo aur apna level chuno. Objection sirf online, official BSEH objection portal https://www.bsehexamreview.com/ par, 28 se 30 December 2026 shaam 5:00 baje tak, Rs 1,000 per sawal, supporting documents ke saath — aaj 30 December aakhri din hai. Result final answer key ke baad aayega; BSEH ne result ki date ghoshit nahi ki hai."
   }
  },
  {
@@ -59691,15 +59701,16 @@
   "board_hi": "रेलवे भर्ती बोर्ड (RRB)",
   "portal": "rrb.indianrailways.gov.in",
   "posts": 14627,
-  "stage": "result-awaited",
+  "stage": "result-out",
   "dates": {
    "apply_start": "2026-05-15",
    "apply_end": "2026-06-14",
    "fee_end": "2026-06-16",
    "correction_start": "2026-06-17",
    "correction_end": "2026-06-26",
-   "exam": "CBT-1: 3–5 November 2026 · Answer key: 12 November 2026",
-   "exam_hi": "CBT-1: 3–5 November 2026 · Answer key: 12 November 2026"
+   "exam": "CBT-1: 3–5 November 2026 · Answer key: 12 November 2026 · CBT-1 result: OUT 29 December 2026 (RRB-wise) · Scorecard: from 30 December 2026, 15 days · CBT-2: tentatively 2–3 February 2027",
+   "exam_hi": "CBT-1: 3–5 November 2026 · Answer key: 12 November 2026 · CBT-1 result: 29 December 2026 ko AA GAYA (RRB-wise) · Scorecard: 30 December 2026 se, 15 din · CBT-2: sambhavtah 2–3 February 2027",
+   "result": "2026-12-29"
   },
   "guide": {
    "en": null,
@@ -59710,15 +59721,11 @@
    "apply": "https://rrb.indianrailways.gov.in/",
    "notice": null,
    "site": "https://rrb.indianrailways.gov.in/",
-   "result": "https://rrb.indianrailways.gov.in/"
-  },
-  "result_expected": {
-   "en": "December 2026 (expected — no official date announced)",
-   "hi": "December 2026 (expected — koi official date ghoshit nahi hai)"
+   "result": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments"
   },
   "en": {
    "name": "RRB ALP CBT-1 2026",
-   "tagline": "RRB ALP CBT-1 result is awaited — the exam was held on 3–5 November 2026 for 14,627 Assistant Loco Pilot posts, and the answer key came on 12 November. See the expected window, the official RRB link, and search your roll number here when the region PDF is out.",
+   "tagline": "RRB ALP CBT-1 result is OUT — declared RRB-wise from 29 December 2026 for 14,627 Assistant Loco Pilot posts (CEN 01/2026). Search your roll number in the official RRB Ajmer result PDF here, check your own RRB list, and download your scorecard from 30 December 2026 (15 days only). CBT-2 is tentatively on 2–3 February 2027.",
    "qual": "10th + ITI / Act Apprenticeship / Diploma or Degree in a relevant engineering discipline",
    "eligibility": [
     "Posts: 14,627 Assistant Loco Pilot (ALP) posts across 21 RRBs — raised from 11,127 by Corrigendum No. 1 during the cycle.",
@@ -59790,7 +59797,7 @@
   },
   "hi": {
    "name": "RRB ALP CBT-1 2026",
-   "tagline": "RRB ALP CBT-1 result ka intezaar hai — exam 3–5 November 2026 ko hua tha, 14,627 Assistant Loco Pilot posts ke liye, aur answer key 12 November ko aa gayi thi. Expected window, RRB ka official link dekho, aur region ki PDF aate hi apna roll number yahin khoj lo.",
+   "tagline": "RRB ALP CBT-1 result AA GAYA hai — 29 December 2026 se RRB-wise jaari, 14,627 Assistant Loco Pilot posts (CEN 01/2026) ke liye. Official RRB Ajmer result PDF me yahin roll number khojo, apne RRB ki list dekho, aur scorecard 30 December 2026 se download karo (sirf 15 din). CBT-2 sambhavtah 2–3 February 2027 ko hai.",
    "qual": "10th + ITI / Act Apprenticeship / sambandhit engineering me Diploma ya Degree",
    "eligibility": [
     "Posts: 14,627 Assistant Loco Pilot (ALP) posts, 21 RRBs me — cycle ke dauraan Corrigendum No. 1 se 11,127 se badhaye gaye।",
@@ -59861,7 +59868,11 @@
    ]
   },
   "photo_kind": "upload",
-  "model": "rrb-alp-cbt1-model-1"
+  "model": "rrb-alp-cbt1-model-1",
+  "result_url": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
+  "result_pdf": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
+  "result_note_en": "CBT-1 result declared RRB-wise from 29 December 2026 (CEN 01/2026, 14,627 Assistant Loco Pilot posts) — verified on the official RRB site on 30 December: at least RRB Ajmer, Bilaspur, Guwahati, Gorakhpur, Muzaffarpur and Thiruvananthapuram had published their CBT-2 shortlist PDFs dated 29-12-2026; the remaining RRBs publish their own lists on their pages, so check your own RRB. The button / search box on this page opens the official RRB Ajmer result + cut-off PDF as a sample — search your 14-digit roll number in your own RRB list. Individual scorecard: log in on the RRB portal with registration number + date of birth from 30 December 2026, for 15 days only. CBT-2 is tentatively on 2–3 February 2027 (as stated in the Ajmer result PDF); city intimation and e-call letter will follow on the RRB sites.",
+  "result_note_hi": "CBT-1 result 29 December 2026 se RRB-wise jaari ho raha hai (CEN 01/2026, 14,627 Assistant Loco Pilot posts) — 30 December ko official RRB site par verify kiya: kam se kam RRB Ajmer, Bilaspur, Guwahati, Gorakhpur, Muzaffarpur aur Thiruvananthapuram ne 29-12-2026 dated CBT-2 shortlist PDF laga di thi; baaki RRB apni list apne page par lagayenge, isliye apna RRB check karo. Is page ka button / search box sample ke taur par official RRB Ajmer result + cut-off PDF kholta hai — apna 14-digit roll number apne RRB ki list me khojo. Scorecard: RRB portal par registration number + janm tithi se login, 30 December 2026 se sirf 15 din ke liye. CBT-2 sambhavtah 2–3 February 2027 ko hai (Ajmer result PDF ke hisaab se); city intimation aur e-call letter baad me RRB sites par aayenge."
  },
  {
   "slug": "rrb-technician-result",
@@ -67339,7 +67350,8 @@
     }
    ]
   },
-  "model": "pspcl-lineman-model-1"
+  "model": "pspcl-lineman-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "tnrd-village-panchayat-secretary-2026",
@@ -69501,7 +69513,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "uksssc-sub-inspector-2026",
@@ -79597,7 +79610,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "uksssc-graduate-level-2026",
@@ -103765,7 +103779,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "apcrda-planner-2026",

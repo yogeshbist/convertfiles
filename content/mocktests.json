@@ -11629,5 +11629,108 @@
    ]
   ],
   "note_en": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne ASRB ICAR Technical Assistant (T-3/T-4) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: General Knowledge 25 · General English 25 · Quantitative Aptitude 25 · General Agriculture 25 — kul 100 questions, 100 marks, 60 minute, galat jawab par 0.25 negative. Ye model <b>sirf Prelims</b> ka hai, jo qualifying hota hai; Mains (Paper-II) har functional group ka alag subject paper hota hai, isliye uska ek common model nahi banaya gaya hai. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "oicl-ao-model-1",
+  "exam_slug": "oicl-administrative-officer-2026",
+  "kind": "model",
+  "title_en": "OICL Administrative Officer Prelims — Model Paper 1 (Sample Test)",
+  "title_hi": "OICL Administrative Officer Prelims — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "OICL AO Prelims",
+  "paper_en": "Model paper 1 (sample test) on the official Phase-I Preliminary pattern · English Language 30 · Reasoning Ability 35 · Quantitative Aptitude 35 · 100 questions · 100 marks · 60 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official Phase-I Preliminary pattern par bana model paper 1 (sample test) · English Language 30 · Reasoning Ability 35 · Quantitative Aptitude 35 · 100 sawal · 100 ank · 60 minute · galat jawab par −0.25",
+  "minutes": 60,
+  "neg": "0.25",
+  "data": "mock/oicl-ao-model-1.json",
+  "sections": [
+   [
+    "English Language",
+    30
+   ],
+   [
+    "Reasoning Ability",
+    35
+   ],
+   [
+    "Quantitative Aptitude",
+    35
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 100 questions were written by ConvertFiles on the <b>official Phase-I Preliminary pattern</b> of OICL Administrative Officer (Scale-I) Recruitment 2026 (Ref. No. OICL/RECRT/DR-AO 2026, 596 posts): <b>100 MCQs, 100 marks, 60 minutes</b>, with <b>one-fourth of the marks deducted</b> for each wrong answer and no penalty for blank answers. These are <b>NOT</b> OICL's actual (previous-year) questions. <b>Caveats:</b> The Prelims is common to Generalist and Specialist streams, and this model covers only that stage; Phase-II Mains differs by stream (with a descriptive paper) and is not included. In the real exam each section is separately timed (20 minutes each); this practice test runs as one 60-minute test.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 100 sawal ConvertFiles ne OICL Administrative Officer (Scale-I) Recruitment 2026 (Ref. No. OICL/RECRT/DR-AO 2026, 596 posts) ke <b>official Phase-I Preliminary pattern</b> par khud banaye hain: <b>100 MCQ, 100 ank, 60 minute</b>, har galat jawab par <b>us sawal ke ank ka ek-chauthai (0.25)</b> katega, khaali sawal par koi katauti nahi. Ye OICL ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Prelims Generalist aur Specialist dono streams ke liye common hai, aur ye model sirf usi stage ka hai; Phase-II Mains stream-wise alag hai (descriptive paper sahit) aur isme shaamil nahi hai. Asal exam me har section ka alag 20-minute timer hota hai; ye practice test ek 60-minute test ke roop me chalta hai."
+ },
+ {
+  "slug": "pspcl-clerk-model-1",
+  "exam_slug": "pspcl-clerk-2026",
+  "kind": "model",
+  "title_en": "PSPCL Clerk — Model Paper 1 (Sample Test)",
+  "title_hi": "PSPCL Clerk — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "PSPCL Clerk",
+  "paper_en": "Model paper 1 (sample test) on the official scheme · Part-I Punjabi Language (qualifying) 50 + Part-II 100 (Logical Reasoning 20 · Punjabi Language Knowledge 20 · Basic Computer Knowledge 20 · General Knowledge 20 · General English 10 · Quantitative Aptitude 10) · 150 questions · 180 minutes · −0.25 per wrong answer in Part-II",
+  "paper_hi": "Official scheme par bana model paper 1 (sample test) · Part-I Punjabi Language (qualifying) 50 + Part-II 100 (Logical Reasoning 20 · Punjabi Language Knowledge 20 · Basic Computer Knowledge 20 · General Knowledge 20 · General English 10 · Quantitative Aptitude 10) · 150 sawal · 180 minute · Part-II me galat jawab par −0.25",
+  "minutes": 180,
+  "neg": "0.25",
+  "data": "mock/pspcl-clerk-model-1.json",
+  "sections": [
+   [
+    "Part-I: Punjabi Language (Qualifying)",
+    50
+   ],
+   [
+    "Part-II: Logical Reasoning",
+    20
+   ],
+   [
+    "Part-II: Punjabi Language Knowledge",
+    20
+   ],
+   [
+    "Part-II: Basic Computer Knowledge",
+    20
+   ],
+   [
+    "Part-II: General Knowledge",
+    20
+   ],
+   [
+    "Part-II: General English",
+    10
+   ],
+   [
+    "Part-II: Quantitative Aptitude",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official scheme of examination</b> of PSPCL Clerk Recruitment 2026 (CRA 319/2026, 450 posts): <b>Part-I Punjabi Language 50 MCQs (mandatory qualifying, 50% needed) + Part-II 100 MCQs, 180 minutes</b>. These are <b>NOT</b> PSPCL's actual (previous-year) questions. <b>Caveats:</b> In the real exam Part-I has <b>no negative marking</b> and is qualifying only — merit is based on Part-II marks alone, where <b>0.25 mark is deducted</b> per wrong answer. This practice engine applies one flat rate, so it deducts 0.25 on Part-I questions too, unlike the real exam. Punjabi sections here are in Gurmukhi script; the real Part-II is bilingual (English/Punjabi). The English/Punjabi typing test required during probation is not included.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 150 sawal ConvertFiles ne PSPCL Clerk Recruitment 2026 (CRA 319/2026, 450 posts) ki <b>official scheme of examination</b> par khud banaye hain: <b>Part-I Punjabi Language 50 MCQ (mandatory qualifying, 50% zaroori) + Part-II 100 MCQ, 180 minute</b>. Ye PSPCL ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Asal exam me Part-I par <b>koi negative marking nahi</b> hai aur wo sirf qualifying hai — merit sirf Part-II ke ankon par banti hai, jahan har galat jawab par <b>0.25 ank</b> katega. Ye practice engine ek hi flat rate lagata hai, isliye Part-I ke sawalon par bhi 0.25 katega, asal exam se alag. Yahan Punjabi sections Gurmukhi script me hain; asal Part-II bilingual (English/Punjabi) hota hai. Probation ke dauraan zaroori English/Punjabi typing test isme shaamil nahi hai."
+ },
+ {
+  "slug": "npcil-maps-model-1",
+  "exam_slug": "npcil-maps-kalpakkam-2026",
+  "kind": "model",
+  "title_en": "NPCIL MAPS Stipendiary Trainee Preliminary — Model Paper 1 (Sample Test)",
+  "title_hi": "NPCIL MAPS Stipendiary Trainee Preliminary — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "NPCIL MAPS Preliminary",
+  "paper_en": "Model paper 1 (sample test) on the official Stage-1 Preliminary pattern · Mathematics 20 · Science 20 · General Awareness 10 · 50 questions · 60 minutes · +3 per correct answer, −1 per wrong answer",
+  "paper_hi": "Official Stage-1 Preliminary pattern par bana model paper 1 (sample test) · Mathematics 20 · Science 20 · General Awareness 10 · 50 sawal · 60 minute · sahi jawab par +3, galat par −1",
+  "minutes": 60,
+  "neg": "1/3",
+  "data": "mock/npcil-maps-model-1.json",
+  "sections": [
+   [
+    "Mathematics",
+    20
+   ],
+   [
+    "Science",
+    20
+   ],
+   [
+    "General Awareness",
+    10
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official Stage-1 Preliminary Test pattern</b> of NPCIL MAPS Kalpakkam Recruitment 2026 (Advt. NPCIL/MAPS/HRM/2026/01, 68 posts): <b>50 MCQs, 60 minutes, 3 marks per correct answer and 1 mark deducted per wrong answer</b> (in this practice test each question carries 1 mark with −1/3, the same ratio). These are <b>NOT</b> NPCIL's actual (previous-year) questions. <b>Caveats:</b> This paper models the Preliminary Test of the largest group — Stipendiary Trainee/Technician Category-II (52 of 68 posts; Nurse/A has the same Preliminary pattern). It does not cover the Category-I ST/SA test, the Assistant Grade-1 (F&amp;A) Preliminary, or any group's Stage-2 Advanced Test, on which merit is based. The real paper is in Tamil, Hindi and English; this model is in English.",
+  "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 50 sawal ConvertFiles ne NPCIL MAPS Kalpakkam Recruitment 2026 (Advt. NPCIL/MAPS/HRM/2026/01, 68 posts) ke <b>official Stage-1 Preliminary Test pattern</b> par khud banaye hain: <b>50 MCQ, 60 minute, sahi jawab par 3 ank aur galat jawab par 1 ank katauti</b> (is practice test me har sawal 1 ank ka hai aur −1/3 katega, wahi anupaat). Ye NPCIL ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Ye paper sabse bade group — Stipendiary Trainee/Technician Category-II (68 me se 52 posts; Nurse/A ka Preliminary pattern bhi yahi hai) — ka hai. Category-I ST/SA test, Assistant Grade-1 (F&amp;A) Preliminary, aur kisi bhi group ka Stage-2 Advanced Test (jispar merit banti hai) isme shaamil nahi hai. Asal paper Tamil, Hindi aur English me hota hai; ye model English me hai."
  }
 ]

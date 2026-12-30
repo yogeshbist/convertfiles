@@ -106264,7 +106264,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "oicl-ao-model-1"
  },
  {
   "slug": "pspcl-clerk-2026",
@@ -106473,7 +106474,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "pspcl-clerk-model-1"
  },
  {
   "slug": "npcil-maps-kalpakkam-2026",
@@ -106684,7 +106686,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "npcil-maps-model-1"
  },
  {
   "slug": "ntpc-assistant-officer-corporate-communication-2026",

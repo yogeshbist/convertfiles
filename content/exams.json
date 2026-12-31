@@ -108702,7 +108702,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ukpsc-ae-compulsory-model-1"
  },
  {
   "slug": "ukpsc-junior-engineer-2026",
@@ -108907,7 +108908,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "ukpsc-je-gat-model-1"
  },
  {
   "slug": "rrc-ser-act-apprentice-2026",
@@ -109538,7 +109540,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "model": "kea-mvi-model-1"
  },
  {
   "slug": "esic-varanasi-teaching-faculty-2026",

@@ -1,0 +1,2602 @@
+[
+ {
+  "src": 1,
+  "subject": "General Hindi",
+  "topic": "संधि",
+  "q": "‘परोपकार’ शब्द में कौन-सी संधि है?",
+  "options": [
+   "दीर्घ संधि",
+   "वृद्धि संधि",
+   "गुण संधि",
+   "यण संधि"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 2,
+  "subject": "General Hindi",
+  "topic": "संधि",
+  "q": "‘गायक’ शब्द का सही संधि-विच्छेद है —",
+  "options": [
+   "गै + अक",
+   "गा + यक",
+   "गै + यक",
+   "गाय + क"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 3,
+  "subject": "General Hindi",
+  "topic": "संधि",
+  "q": "‘उल्लास’ शब्द में कौन-सी संधि है?",
+  "options": [
+   "विसर्ग संधि",
+   "गुण संधि",
+   "दीर्घ संधि",
+   "व्यंजन संधि"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 4,
+  "subject": "General Hindi",
+  "topic": "संधि",
+  "q": "‘मनोहर’ शब्द का सही संधि-विच्छेद है —",
+  "options": [
+   "मनो + हर",
+   "मनः + हर",
+   "मन + ओहर",
+   "मनः + आहर"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 5,
+  "subject": "General Hindi",
+  "topic": "संधि",
+  "q": "‘कपीश’ शब्द में कौन-सी संधि है?",
+  "options": [
+   "गुण संधि",
+   "वृद्धि संधि",
+   "यण संधि",
+   "दीर्घ संधि"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 6,
+  "subject": "General Hindi",
+  "topic": "समास",
+  "q": "‘लंबोदर’ शब्द में कौन-सा समास है?",
+  "options": [
+   "द्विगु समास",
+   "द्वंद्व समास",
+   "बहुव्रीहि समास",
+   "अव्ययीभाव समास"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 7,
+  "subject": "General Hindi",
+  "topic": "समास",
+  "q": "‘भरपेट’ शब्द में कौन-सा समास है?",
+  "options": [
+   "अव्ययीभाव समास",
+   "तत्पुरुष समास",
+   "कर्मधारय समास",
+   "द्वंद्व समास"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "General Hindi",
+  "topic": "समास",
+  "q": "‘चरणकमल’ शब्द में कौन-सा समास है?",
+  "options": [
+   "बहुव्रीहि समास",
+   "द्विगु समास",
+   "कर्मधारय समास",
+   "अव्ययीभाव समास"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "General Hindi",
+  "topic": "समास",
+  "q": "‘शरणागत’ शब्द में कौन-सा समास है?",
+  "options": [
+   "द्वंद्व समास",
+   "द्विगु समास",
+   "बहुव्रीहि समास",
+   "तत्पुरुष समास"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 10,
+  "subject": "General Hindi",
+  "topic": "समास",
+  "q": "‘सप्तर्षि’ शब्द में कौन-सा समास है?",
+  "options": [
+   "कर्मधारय समास",
+   "अव्ययीभाव समास",
+   "द्विगु समास",
+   "द्वंद्व समास"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 11,
+  "subject": "General Hindi",
+  "topic": "मुहावरा",
+  "q": "‘हाथ-पाँव फूलना’ मुहावरे का अर्थ है —",
+  "options": [
+   "अत्यंत प्रसन्न होना",
+   "घबरा जाना",
+   "गहरी नींद सोना",
+   "शीघ्र दौड़ पड़ना"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 12,
+  "subject": "General Hindi",
+  "topic": "मुहावरा",
+  "q": "‘आँखें बिछाना’ मुहावरे का अर्थ है —",
+  "options": [
+   "स्नेहपूर्वक स्वागत के लिए तैयार रहना",
+   "आँखें बंद कर लेना",
+   "किसी की उपेक्षा करना",
+   "क्रोध से देखना"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 13,
+  "subject": "General Hindi",
+  "topic": "मुहावरा",
+  "q": "‘बाग-बाग होना’ मुहावरे का अर्थ है —",
+  "options": [
+   "बहुत क्रोधित होना",
+   "थककर चूर होना",
+   "अत्यंत प्रसन्न होना",
+   "भयभीत हो जाना"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "General Hindi",
+  "topic": "मुहावरा",
+  "q": "‘पानी-पानी होना’ मुहावरे का अर्थ है —",
+  "options": [
+   "लज्जित होना",
+   "प्रसन्न होना",
+   "क्रोधित होना",
+   "आश्चर्यचकित होना"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 15,
+  "subject": "General Hindi",
+  "topic": "लोकोक्ति",
+  "q": "‘बूँद-बूँद से घड़ा भरता है’ लोकोक्ति का अर्थ है —",
+  "options": [
+   "छोटी वस्तु सदैव व्यर्थ होती है",
+   "अधिक खर्च से धन बढ़ता है",
+   "थोड़ा-थोड़ा संचय करने से बड़ी मात्रा बन जाती है",
+   "बिना परिश्रम सफलता मिलती है"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 16,
+  "subject": "General Hindi",
+  "topic": "लोकोक्ति",
+  "q": "‘अकेला चना भाड़ नहीं फोड़ सकता’ लोकोक्ति का अर्थ है —",
+  "options": [
+   "अकेला व्यक्ति सबसे शक्तिशाली होता है",
+   "अकेला व्यक्ति बड़ा कार्य नहीं कर सकता",
+   "छोटा कार्य भी असंभव होता है",
+   "समूह में कार्य बिगड़ जाता है"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 17,
+  "subject": "General Hindi",
+  "topic": "पर्यायवाची शब्द",
+  "q": "‘मेघ’ का पर्यायवाची शब्द है —",
+  "options": [
+   "दिनकर",
+   "सुधाकर",
+   "प्रभाकर",
+   "जलधर"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "General Hindi",
+  "topic": "पर्यायवाची शब्द",
+  "q": "‘सिंह’ का पर्यायवाची शब्द है —",
+  "options": [
+   "शशक",
+   "केसरी",
+   "तुरंग",
+   "मृग"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 19,
+  "subject": "General Hindi",
+  "topic": "पर्यायवाची शब्द",
+  "q": "‘हृदय’ का पर्यायवाची शब्द है —",
+  "options": [
+   "कर",
+   "चरण",
+   "उर",
+   "नयन"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 20,
+  "subject": "General Hindi",
+  "topic": "पर्यायवाची शब्द",
+  "q": "‘सोना’ का पर्यायवाची शब्द है —",
+  "options": [
+   "रजत",
+   "ताम्र",
+   "लौह",
+   "कनक"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 21,
+  "subject": "General Hindi",
+  "topic": "विलोम शब्द",
+  "q": "‘आयात’ का विलोम शब्द है —",
+  "options": [
+   "आगमन",
+   "निर्यात",
+   "प्रवेश",
+   "प्राप्ति"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "General Hindi",
+  "topic": "विलोम शब्द",
+  "q": "‘स्थावर’ का विलोम शब्द है —",
+  "options": [
+   "अचल",
+   "स्थिर",
+   "जंगम",
+   "अटल"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 23,
+  "subject": "General Hindi",
+  "topic": "विलोम शब्द",
+  "q": "‘सगुण’ का विलोम शब्द है —",
+  "options": [
+   "निर्गुण",
+   "बहुगुण",
+   "सद्गुण",
+   "दुर्गुण"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "General Hindi",
+  "topic": "विलोम शब्द",
+  "q": "‘यश’ का विलोम शब्द है —",
+  "options": [
+   "कीर्ति",
+   "अपयश",
+   "प्रसिद्धि",
+   "सम्मान"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "General Hindi",
+  "topic": "वर्तनी शुद्धि",
+  "q": "‘चाँदनी’ के अर्थ में प्रयुक्त शब्द की शुद्ध वर्तनी है —",
+  "options": [
+   "ज्योत्सना",
+   "जोत्स्ना",
+   "ज्योत्स्ना",
+   "ज्योतिष्ना"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 26,
+  "subject": "General Hindi",
+  "topic": "वर्तनी शुद्धि",
+  "q": "‘बुद्धि से संपन्न व्यक्ति’ के लिए शुद्ध वर्तनी वाला शब्द है —",
+  "options": [
+   "बुद्धिमान",
+   "बुद्धीमान",
+   "बुधिमान",
+   "बुद्धिमाण"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 27,
+  "subject": "General Hindi",
+  "topic": "वर्तनी शुद्धि",
+  "q": "‘गृहस्वामिनी’ के अर्थ में प्रयुक्त शब्द की शुद्ध वर्तनी है —",
+  "options": [
+   "ग्रहिणी",
+   "गृहणी",
+   "ग्रहणी",
+   "गृहिणी"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 28,
+  "subject": "General Hindi",
+  "topic": "वर्तनी शुद्धि",
+  "q": "‘आत्मा से संबंधित’ के अर्थ में प्रयुक्त शब्द की शुद्ध वर्तनी है —",
+  "options": [
+   "अध्यात्मिक",
+   "आध्यात्मिक",
+   "आध्यातमिक",
+   "अध्यात्मीक"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 29,
+  "subject": "General Hindi",
+  "topic": "संज्ञा",
+  "q": "‘बुढ़ापा’ शब्द किस प्रकार की संज्ञा है?",
+  "options": [
+   "व्यक्तिवाचक संज्ञा",
+   "भाववाचक संज्ञा",
+   "जातिवाचक संज्ञा",
+   "समूहवाचक संज्ञा"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 30,
+  "subject": "General Hindi",
+  "topic": "संज्ञा",
+  "q": "‘लोहा’ शब्द किस प्रकार की संज्ञा है?",
+  "options": [
+   "द्रव्यवाचक संज्ञा",
+   "भाववाचक संज्ञा",
+   "व्यक्तिवाचक संज्ञा",
+   "समूहवाचक संज्ञा"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 31,
+  "subject": "General Hindi",
+  "topic": "सर्वनाम",
+  "q": "‘वह आप ही वहाँ पहुँच गया।’ — इस वाक्य में ‘आप’ कौन-सा सर्वनाम है?",
+  "options": [
+   "प्रश्नवाचक सर्वनाम",
+   "निजवाचक सर्वनाम",
+   "संबंधवाचक सर्वनाम",
+   "अनिश्चयवाचक सर्वनाम"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 32,
+  "subject": "General Hindi",
+  "topic": "विशेषण",
+  "q": "‘ऊँचा पहाड़ दूर से दिखाई देता है।’ — इस वाक्य में ‘ऊँचा’ कौन-सा विशेषण है?",
+  "options": [
+   "संख्यावाचक विशेषण",
+   "गुणवाचक विशेषण",
+   "परिमाणवाचक विशेषण",
+   "सार्वनामिक विशेषण"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "General Hindi",
+  "topic": "क्रिया",
+  "q": "‘माली पौधों को पानी दे रहा है।’ — इस वाक्य में कर्म की दृष्टि से ‘दे रहा है’ कौन-सी क्रिया है?",
+  "options": [
+   "सकर्मक क्रिया",
+   "अकर्मक क्रिया",
+   "प्रेरणार्थक क्रिया",
+   "संयुक्त क्रिया"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 34,
+  "subject": "General Hindi",
+  "topic": "सर्वनाम",
+  "q": "‘यह घड़ी किसकी है?’ — इस वाक्य में ‘किसकी’ कौन-सा सर्वनाम है?",
+  "options": [
+   "निजवाचक सर्वनाम",
+   "पुरुषवाचक सर्वनाम",
+   "निश्चयवाचक सर्वनाम",
+   "प्रश्नवाचक सर्वनाम"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 35,
+  "subject": "General Hindi",
+  "topic": "कारक",
+  "q": "‘वह बस से विद्यालय गया।’ — इस वाक्य में ‘बस से’ में कौन-सा कारक है?",
+  "options": [
+   "करण कारक",
+   "कर्ता कारक",
+   "कर्म कारक",
+   "अधिकरण कारक"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 36,
+  "subject": "General Hindi",
+  "topic": "कारक",
+  "q": "‘माँ ने बच्चे के लिए खिलौना खरीदा।’ — इस वाक्य में ‘बच्चे के लिए’ में कौन-सा कारक है?",
+  "options": [
+   "करण कारक",
+   "संप्रदान कारक",
+   "अपादान कारक",
+   "संबंध कारक"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 37,
+  "subject": "General Hindi",
+  "topic": "कारक",
+  "q": "‘छत से गेंद नीचे गिरी।’ — इस वाक्य में ‘छत से’ में कौन-सा कारक है?",
+  "options": [
+   "करण कारक",
+   "अधिकरण कारक",
+   "संप्रदान कारक",
+   "अपादान कारक"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 38,
+  "subject": "General Hindi",
+  "topic": "लिंग",
+  "q": "‘सम्राट’ शब्द का स्त्रीलिंग रूप है —",
+  "options": [
+   "सम्राज्ञी",
+   "सम्राटी",
+   "सम्राज्ञा",
+   "सम्राटिनी"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 39,
+  "subject": "General Hindi",
+  "topic": "लिंग",
+  "q": "‘युवक’ शब्द का स्त्रीलिंग रूप है —",
+  "options": [
+   "युवका",
+   "युवतिनी",
+   "युविका",
+   "युवती"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "General Hindi",
+  "topic": "वचन",
+  "q": "‘कुर्सी’ शब्द का बहुवचन रूप है —",
+  "options": [
+   "कुर्सीयाँ",
+   "कुर्सीएँ",
+   "कुर्सियाँ",
+   "कुर्सीया"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 41,
+  "subject": "General Hindi",
+  "topic": "वचन",
+  "q": "‘टोपी’ शब्द का बहुवचन रूप है —",
+  "options": [
+   "टोपीयाँ",
+   "टोपीएँ",
+   "टोपीया",
+   "टोपियाँ"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 42,
+  "subject": "General Hindi",
+  "topic": "उपसर्ग",
+  "q": "‘अपमान’ शब्द में प्रयुक्त उपसर्ग है —",
+  "options": [
+   "अप",
+   "अ",
+   "प",
+   "परि"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 43,
+  "subject": "General Hindi",
+  "topic": "उपसर्ग",
+  "q": "‘दुराचार’ शब्द में प्रयुक्त उपसर्ग है —",
+  "options": [
+   "दु",
+   "दुरा",
+   "दुर्",
+   "चार"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 44,
+  "subject": "General Hindi",
+  "topic": "प्रत्यय",
+  "q": "‘लड़कपन’ शब्द में प्रयुक्त प्रत्यय है —",
+  "options": [
+   "क",
+   "कपन",
+   "लड़",
+   "पन"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 45,
+  "subject": "General Hindi",
+  "topic": "प्रत्यय",
+  "q": "‘आर्थिक’ शब्द में प्रयुक्त प्रत्यय है —",
+  "options": [
+   "थिक",
+   "इक",
+   "क",
+   "आर्थ"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 46,
+  "subject": "General Hindi",
+  "topic": "वाक्य शुद्धि",
+  "q": "लिंग-संबंधी शुद्धि की दृष्टि से सही वाक्य है —",
+  "options": [
+   "मेरा बहन विद्यालय गया।",
+   "मेरी बहन विद्यालय गया।",
+   "मेरा बहन विद्यालय गई।",
+   "मेरी बहन विद्यालय गई।"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "General Hindi",
+  "topic": "वाक्य शुद्धि",
+  "q": "वचन-संबंधी शुद्धि की दृष्टि से सही वाक्य है —",
+  "options": [
+   "छात्राएँ कक्षा में पढ़ रहा है।",
+   "छात्राएँ कक्षा में पढ़ रही है।",
+   "छात्राएँ कक्षा में पढ़ रही हैं।",
+   "छात्राएँ कक्षा में पढ़ रहे हैं।"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 48,
+  "subject": "General Hindi",
+  "topic": "वाक्य शुद्धि",
+  "q": "कारक-चिह्न की दृष्टि से शुद्ध वाक्य है —",
+  "options": [
+   "मैंने उसे पुस्तक दी।",
+   "मुझने उसे पुस्तक दी।",
+   "मैंने उसे पुस्तक दिए।",
+   "मैंने उसे पुस्तक दिया।"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 49,
+  "subject": "General Hindi",
+  "topic": "रस",
+  "q": "रौद्र रस का स्थायी भाव है —",
+  "options": [
+   "उत्साह",
+   "क्रोध",
+   "शोक",
+   "भय"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 50,
+  "subject": "General Hindi",
+  "topic": "अलंकार",
+  "q": "जहाँ उपमेय में उपमान का आरोप किया जाए, वहाँ कौन-सा अलंकार होता है?",
+  "options": [
+   "रूपक अलंकार",
+   "उपमा अलंकार",
+   "उत्प्रेक्षा अलंकार",
+   "अनुप्रास अलंकार"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'TENACIOUS'.",
+  "options": [
+   "careless",
+   "persistent",
+   "temporary",
+   "forgetful"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 52,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "Fill in the blank with the correct preposition: Rohan is afraid ___ heights and avoids going to the terrace.",
+  "options": [
+   "from",
+   "with",
+   "by",
+   "of"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 53,
+  "subject": "General English",
+  "topic": "Idioms and Phrases",
+  "q": "Choose the correct meaning of the idiom 'the best of both worlds'.",
+  "options": [
+   "the advantages of two different situations",
+   "a journey to two different countries",
+   "a victory in two competitions",
+   "ownership of two houses"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "General English",
+  "topic": "Articles",
+  "q": "Fill in the blank with the correct article: Our school invited ___ MP from a neighbouring district, whom none of us had met before, to speak at the annual day function.",
+  "options": [
+   "a",
+   "the",
+   "an",
+   "no article"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 55,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word for: the art or practice of drawing maps.",
+  "options": [
+   "calligraphy",
+   "cartography",
+   "geography",
+   "topography"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "General English",
+  "topic": "Tenses",
+  "q": "Fill in the blank with the correct form of the verb: By next June, Kavita ___ her degree course.",
+  "options": [
+   "will have completed",
+   "will completes",
+   "complete",
+   "completing"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 57,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'RECKLESS'.",
+  "options": [
+   "careless",
+   "daring",
+   "hasty",
+   "prudent"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 58,
+  "subject": "General English",
+  "topic": "Subject-Verb Agreement",
+  "q": "Fill in the blank with the correct verb: The bouquet of roses ___ kept in a vase near the window.",
+  "options": [
+   "are",
+   "were",
+   "is",
+   "have"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "General English",
+  "topic": "Active and Passive Voice",
+  "q": "Choose the correct passive form of: 'The postman delivers letters in our lane every afternoon.'",
+  "options": [
+   "Letters were delivered in our lane by the postman every afternoon.",
+   "Letters deliver in our lane by the postman every afternoon.",
+   "Letters are delivered in our lane by the postman every afternoon.",
+   "Letters have been delivered in our lane by the postman yesterday."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 60,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "The sentence is divided into four parts. Choose the part that contains an error: 'They was playing / cricket in the park / when it started / to rain heavily.'",
+  "options": [
+   "cricket in the park",
+   "They was playing",
+   "when it started",
+   "to rain heavily"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 61,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'FEEBLE'.",
+  "options": [
+   "strong",
+   "bright",
+   "rapid",
+   "weak"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "Fill in the blank with the correct preposition: Meera is proud ___ her younger sister for winning the district chess title.",
+  "options": [
+   "of",
+   "on",
+   "with",
+   "from"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 63,
+  "subject": "General English",
+  "topic": "Idioms and Phrases",
+  "q": "Choose the correct meaning of the idiom 'to miss the boat'.",
+  "options": [
+   "to travel by ship",
+   "to miss an opportunity",
+   "to arrive very early",
+   "to win a competition"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 64,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word for: a large cage or building in which birds are kept.",
+  "options": [
+   "apiary",
+   "aquarium",
+   "aviary",
+   "orchard"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "General English",
+  "topic": "Articles",
+  "q": "Fill in the blank with the correct article: Arjun plays ___ harmonium in the school orchestra.",
+  "options": [
+   "the",
+   "a",
+   "an",
+   "no article"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 66,
+  "subject": "General English",
+  "topic": "Tenses",
+  "q": "Fill in the blank with the correct form of the verb: When we reached the hall, the programme had already ___.",
+  "options": [
+   "begin",
+   "began",
+   "beginning",
+   "begun"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 67,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'CHEERFUL'.",
+  "options": [
+   "joyful",
+   "gloomy",
+   "lively",
+   "pleasant"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 68,
+  "subject": "General English",
+  "topic": "Direct and Indirect Speech",
+  "q": "Choose the correct indirect form of: Nisha said, 'I have finished my project today.'",
+  "options": [
+   "Nisha said that she has finished her project today.",
+   "Nisha said that I had finished my project that day.",
+   "Nisha said that she had finished her project that day.",
+   "Nisha told that she had finished her project that day."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word for the day of the week that comes after Tuesday.",
+  "options": [
+   "Wendsday",
+   "Wednessday",
+   "Wednsday",
+   "Wednesday"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 70,
+  "subject": "General English",
+  "topic": "Phrasal Verbs",
+  "q": "Choose the correct meaning of the phrasal verb in: 'Mrs Rao brought up her three children in a small town.'",
+  "options": [
+   "raised",
+   "carried to a higher floor",
+   "punished",
+   "sent away"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 71,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'TRIVIAL'.",
+  "options": [
+   "serious",
+   "valuable",
+   "unimportant",
+   "difficult"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "Fill in the blank with the correct preposition: Our picnic plans depend ___ the weather on Sunday.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 73,
+  "subject": "General English",
+  "topic": "Idioms and Phrases",
+  "q": "Choose the correct meaning of the idiom 'a drop in the ocean'.",
+  "options": [
+   "a very small amount compared with what is needed",
+   "a huge quantity",
+   "the final effort",
+   "a sudden shower of rain"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word for: a person who eats human flesh.",
+  "options": [
+   "vegetarian",
+   "herbivore",
+   "omnivore",
+   "cannibal"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 75,
+  "subject": "General English",
+  "topic": "Articles",
+  "q": "Fill in the blank with the correct article: ___ European traveller, whom we had never seen before, visited our school last week.",
+  "options": [
+   "An",
+   "The",
+   "A",
+   "No article"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "General English",
+  "topic": "Tenses",
+  "q": "Fill in the blank with the correct form of the verb: I ___ Mrs Das since 2019, when she moved into our building.",
+  "options": [
+   "know",
+   "have known",
+   "am knowing",
+   "knew"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 77,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'DEFICIENT'.",
+  "options": [
+   "lacking",
+   "scarce",
+   "incomplete",
+   "sufficient"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "General English",
+  "topic": "Subject-Verb Agreement",
+  "q": "Fill in the blank with the correct verb: The quality of the mangoes ___ good this year.",
+  "options": [
+   "is",
+   "are",
+   "were",
+   "have"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 79,
+  "subject": "General English",
+  "topic": "Active and Passive Voice",
+  "q": "Choose the correct active form of: 'The notice will be pinned on the board by the class teacher tomorrow.'",
+  "options": [
+   "The class teacher pinned the notice on the board tomorrow.",
+   "The class teacher will pin the notice on the board tomorrow.",
+   "The class teacher will pinned the notice on the board tomorrow.",
+   "The class teacher pins the notice on the board yesterday."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 80,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "The sentence is divided into four parts. Choose the part that contains an error: 'Each of the girls / have completed / her project / before noon.'",
+  "options": [
+   "Each of the girls",
+   "her project",
+   "have completed",
+   "before noon"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 81,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'PROMINENT'.",
+  "options": [
+   "well-known",
+   "hidden",
+   "ordinary",
+   "doubtful"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 82,
+  "subject": "General English",
+  "topic": "Prepositions",
+  "q": "Fill in the blank with the correct preposition: Sameer is interested ___ astronomy and reads about planets every week.",
+  "options": [
+   "on",
+   "at",
+   "for",
+   "in"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "General English",
+  "topic": "Idioms and Phrases",
+  "q": "Choose the correct meaning of the idiom 'through thick and thin'.",
+  "options": [
+   "through narrow roads",
+   "in good times and in bad times",
+   "in complete secrecy",
+   "without any help"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 84,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word for: the study of human society and social behaviour.",
+  "options": [
+   "psychology",
+   "geology",
+   "sociology",
+   "economics"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 85,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'SORROWFUL'.",
+  "options": [
+   "tearful",
+   "gloomy",
+   "miserable",
+   "joyful"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 86,
+  "subject": "General English",
+  "topic": "Direct and Indirect Speech",
+  "q": "Choose the correct indirect form of: The teacher said to Meera, 'Did you finish your homework yesterday?'",
+  "options": [
+   "The teacher asked Meera if she had finished her homework the previous day.",
+   "The teacher asked Meera if she finishes her homework yesterday.",
+   "The teacher asked Meera that she had finished her homework the previous day.",
+   "The teacher asked Meera if did she finish her homework yesterday."
+  ],
+  "correct": 1
+ },
+ {
+  "src": 87,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word for a place where the dead are buried.",
+  "options": [
+   "cemetry",
+   "cemetery",
+   "cemetrey",
+   "cemetary"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 88,
+  "subject": "General English",
+  "topic": "Phrasal Verbs",
+  "q": "Choose the correct meaning of the phrasal verb in: 'While cleaning the drawer, Sana came across an old photograph of her grandparents.'",
+  "options": [
+   "found by chance",
+   "crossed the road",
+   "argued with",
+   "looked after"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 89,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Choose the correctly improved sentence: 'Priya runs more faster than anyone else in her class.'",
+  "options": [
+   "Priya runs most fastest than anyone else in her class.",
+   "Priya runs more fast than anyone else in her class.",
+   "Priya runs faster than anyone else in her class.",
+   "Priya runs fastest than anyone else in her class."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 90,
+  "subject": "General English",
+  "topic": "Synonyms",
+  "q": "Choose the word closest in meaning to 'JUBILANT'.",
+  "options": [
+   "sorrowful",
+   "silent",
+   "tired",
+   "joyful"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 91,
+  "subject": "General English",
+  "topic": "Antonyms",
+  "q": "Choose the word opposite in meaning to 'UNWILLING'.",
+  "options": [
+   "reluctant",
+   "willing",
+   "hesitant",
+   "opposed"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 92,
+  "subject": "General English",
+  "topic": "One-Word Substitution",
+  "q": "Choose the one word for: government by one person with absolute power.",
+  "options": [
+   "democracy",
+   "oligarchy",
+   "autocracy",
+   "theocracy"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 93,
+  "subject": "General English",
+  "topic": "Tenses",
+  "q": "Fill in the blank with the correct form of the verb: At this moment, the workers ___ the bridge near the river.",
+  "options": [
+   "are repairing",
+   "is repairing",
+   "repairs",
+   "repaired"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "General English",
+  "topic": "Subject-Verb Agreement",
+  "q": "Fill in the blank with the correct verb: One of the classroom windows ___ cracked.",
+  "options": [
+   "are",
+   "were",
+   "have",
+   "is"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "General English",
+  "topic": "Active and Passive Voice",
+  "q": "Choose the correct passive form of: 'Our school planted fifty saplings along the boundary wall last month.'",
+  "options": [
+   "Fifty saplings are planted along the boundary wall by our school last month.",
+   "Fifty saplings planted along the boundary wall by our school last month.",
+   "Fifty saplings were planted along the boundary wall by our school last month.",
+   "Fifty saplings have been plant along the boundary wall by our school last month."
+  ],
+  "correct": 3
+ },
+ {
+  "src": 96,
+  "subject": "General English",
+  "topic": "Direct and Indirect Speech",
+  "q": "Choose the correct indirect form of: 'Please switch off the fan,' Mother said to Arun.",
+  "options": [
+   "Mother requested Arun switch off the fan.",
+   "Mother requested Arun to switch off the fan.",
+   "Mother told to Arun to switch off the fan.",
+   "Mother asked Arun that switch off the fan."
+  ],
+  "correct": 2
+ },
+ {
+  "src": 97,
+  "subject": "General English",
+  "topic": "Error Spotting",
+  "q": "The sentence is divided into four parts. Choose the part that contains an error: 'I have saw / that film / twice / this year.'",
+  "options": [
+   "I have saw",
+   "that film",
+   "twice",
+   "this year"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 98,
+  "subject": "General English",
+  "topic": "Spelling",
+  "q": "Choose the correctly spelt word meaning 'in a sincere manner', as used at the end of a formal letter.",
+  "options": [
+   "sincerly",
+   "sincereley",
+   "sincerely",
+   "sinserely"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 99,
+  "subject": "General English",
+  "topic": "Phrasal Verbs",
+  "q": "Choose the correct meaning of the phrasal verb in: 'He turned down the job offer because the salary was too low.'",
+  "options": [
+   "accepted",
+   "refused",
+   "applied for",
+   "enquired about"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "General English",
+  "topic": "Sentence Improvement",
+  "q": "Choose the correctly improved sentence: 'Rahul did not knew the answer to the last question.'",
+  "options": [
+   "Rahul does not knew the answer to the last question.",
+   "Rahul did not knows the answer to the last question.",
+   "Rahul not knew the answer to the last question.",
+   "Rahul did not know the answer to the last question."
+  ],
+  "correct": 4
+ },
+ {
+  "src": 101,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Physics — Buoyancy",
+  "q": "A wooden block released under water rises to the surface. The upward force exerted by the water on the block is called:",
+  "options": [
+   "Frictional force",
+   "Buoyant force (upthrust)",
+   "Magnetic force",
+   "Gravitational pull of the Moon"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 102,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Chemistry — Rusting of iron",
+  "q": "An iron gate kept outdoors rusts fastest when its surface is exposed to:",
+  "options": [
+   "Dry nitrogen alone",
+   "Pure distilled water with no air",
+   "Sunlight in a sealed vacuum",
+   "Both air (oxygen) and moisture"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 103,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Biology — Stomata",
+  "q": "The opening and closing of stomata on a leaf surface is controlled by:",
+  "options": [
+   "Root hair cells",
+   "Guard cells",
+   "Xylem vessels",
+   "Phloem sieve tubes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 104,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Physics — Dispersion of light",
+  "q": "A rainbow forms in the sky mainly because raindrops split sunlight by:",
+  "options": [
+   "Magnetisation",
+   "Dispersion",
+   "Electrification",
+   "Sound reflection"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 105,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Chemistry — Acids and bases in daily life",
+  "q": "An antacid tablet relieves acidity in the stomach mainly because it:",
+  "options": [
+   "Increases stomach acid",
+   "Cools the stomach to freezing point",
+   "Stops digestion completely",
+   "Neutralises excess stomach acid"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 106,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Biology — Transport in plants",
+  "q": "Water absorbed by roots reaches the leaves of a tall tree mainly through the:",
+  "options": [
+   "Phloem",
+   "Xylem",
+   "Cambium only",
+   "Stomata"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 107,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Physics — Reflection and mirrors",
+  "q": "A simple periscope used to see over an obstacle works on the principle of:",
+  "options": [
+   "Refraction through a prism",
+   "Total absorption of light",
+   "Reflection of light from plane mirrors",
+   "Scattering by dust particles"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 108,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Chemistry — Dry ice",
+  "q": "The white fog seen around a block of dry ice at an ice-cream cart forms because dry ice:",
+  "options": [
+   "Sublimes directly from solid to gas",
+   "Melts into liquid water first",
+   "Burns in air",
+   "Dissolves in nitrogen"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 109,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Biology — Blood components",
+  "q": "When a small cut stops bleeding after a clot forms, which blood component plays the key role in clotting?",
+  "options": [
+   "Platelets",
+   "Red blood cells",
+   "White blood cells",
+   "Plasma proteins only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 110,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Everyday Technology — One-time passwords",
+  "q": "A bank sends a six-digit code that works for only a few minutes to confirm a login. Such a code is called a:",
+  "options": [
+   "Permanent password",
+   "PIN of the ATM card",
+   "One-time password (OTP)",
+   "Captcha image"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 111,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Physics — Electric fuse",
+  "q": "In a household circuit, a fuse wire protects appliances mainly by:",
+  "options": [
+   "Increasing the voltage supply",
+   "Storing electric charge",
+   "Converting AC to DC",
+   "Melting and breaking the circuit when current is excessive"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 112,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Chemistry — Allotropes of carbon",
+  "q": "Pencil 'lead' and the electrodes in some cells both use graphite, an allotrope of carbon that:",
+  "options": [
+   "Is a good insulator in all forms",
+   "Contains lead metal",
+   "Conducts electricity",
+   "Dissolves readily in water"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 113,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Biology — Human brain",
+  "q": "Breathing rate and heartbeat are largely controlled by which part of the brain?",
+  "options": [
+   "Cerebellum",
+   "Frontal lobe of cerebrum",
+   "Corpus callosum",
+   "Medulla oblongata"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 114,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Physics — Absorption of heat radiation",
+  "q": "The inner surface of a solar cooker box is painted black mainly because a black surface:",
+  "options": [
+   "Reflects all sunlight",
+   "Absorbs heat radiation well",
+   "Conducts electricity",
+   "Prevents evaporation"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 115,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Chemistry — Natural indicators",
+  "q": "Turmeric paste on a cloth turns reddish-brown when a soap solution falls on it. This shows the soap solution is:",
+  "options": [
+   "Basic (alkaline)",
+   "Strongly acidic",
+   "Neutral like pure water",
+   "A salt solution with pH 7"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 116,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Biology — Breathing mechanism",
+  "q": "When we breathe in, the sheet-like muscle below the lungs contracts and moves downward, expanding the chest cavity. This muscle is the:",
+  "options": [
+   "Diaphragm",
+   "Biceps",
+   "Trapezius",
+   "Abdominal rectus only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 117,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Everyday Technology — Wireless communication",
+  "q": "Wireless earbuds connect to a nearby phone over a short distance using which technology?",
+  "options": [
+   "FM radio broadcast",
+   "GPS satellite signals",
+   "Bluetooth",
+   "Optical fibre"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 118,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Physics — Echo and sonar",
+  "q": "Ships measure the depth of the sea by sending ultrasonic pulses downward and timing their return. This technique is called:",
+  "options": [
+   "RADAR",
+   "LIDAR for weather only",
+   "Seismography",
+   "SONAR"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 119,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Chemistry — Hard water",
+  "q": "Soap forms a sticky scum and lathers poorly in hard water mainly because hard water contains dissolved salts of:",
+  "options": [
+   "Sodium and potassium only",
+   "Iron and copper only",
+   "Calcium and magnesium",
+   "Zinc and aluminium only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 120,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Science & Technology — Biology — Root hairs",
+  "q": "Root hairs help a plant absorb more water from the soil mainly by:",
+  "options": [
+   "Increasing the surface area of roots",
+   "Making roots green",
+   "Producing seeds underground",
+   "Releasing oxygen into soil"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 121,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Ecology — Wetlands as natural filters",
+  "q": "Reeds and other plants in a marsh slow down dirty water flowing toward a river and trap sediment. This shows wetlands act as:",
+  "options": [
+   "Sources of acid rain",
+   "Natural water filters",
+   "Barriers that stop all rainfall",
+   "Stores of fossil fuel"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 122,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Atmosphere — Ozone depletion",
+  "q": "Chlorofluorocarbons (CFCs) once used in old refrigerators are harmful mainly because they:",
+  "options": [
+   "Increase soil fertility",
+   "Make rainwater alkaline",
+   "Strengthen the ozone layer",
+   "Deplete the ozone layer"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 123,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Biodiversity — Endemic species",
+  "q": "A flowering plant grows wild only on a single island in the Andaman Sea and is found nowhere else on Earth. Biologists would call such a plant:",
+  "options": [
+   "Endemic to that island",
+   "An invasive alien",
+   "A migratory species",
+   "A domesticated crop"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 124,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Disaster Management — NDMA",
+  "q": "In India, the apex national authority chaired by the Prime Minister that lays down policies and guidelines for disaster management is the:",
+  "options": [
+   "National Disaster Response Force (NDRF)",
+   "National Disaster Management Authority (NDMA)",
+   "India Meteorological Department (IMD)",
+   "Central Water Commission (CWC)"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 125,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Disaster Safety — Earthquakes",
+  "q": "During earthquake shaking inside a building, the safest immediate action taught in drills is to:",
+  "options": [
+   "Run into a lift",
+   "Stand near glass windows",
+   "Light a candle to see better",
+   "Drop, cover under sturdy furniture and hold on"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 126,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Waste Management — Composting",
+  "q": "Kitchen vegetable scraps buried in a pit with dry leaves slowly turn into dark manure. This process is called:",
+  "options": [
+   "Composting",
+   "Incineration",
+   "Landfilling of plastic",
+   "Eutrophication"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 127,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Ecology — Keystone species",
+  "q": "A species whose removal causes a large change in an entire ecosystem, far beyond its numbers, is called a:",
+  "options": [
+   "Producer species",
+   "Endemic species only",
+   "Keystone species",
+   "Decomposer species"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 128,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Water Conservation — Rainwater harvesting",
+  "q": "Collecting rooftop rainwater and directing it into a recharge pit mainly helps to:",
+  "options": [
+   "Replenish groundwater",
+   "Increase surface runoff to drains",
+   "Make groundwater salty",
+   "Stop the monsoon"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 129,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Air Pollution — Acid rain",
+  "q": "Acid rain is formed mainly when rainwater mixes with oxides of:",
+  "options": [
+   "Carbon and hydrogen only",
+   "Calcium and magnesium",
+   "Sulphur and nitrogen",
+   "Iron and zinc"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 130,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Biodiversity — Invasive species",
+  "q": "Water hyacinth spreading rapidly over a lake and choking native plants is an example of:",
+  "options": [
+   "A keystone species",
+   "An endemic species",
+   "An invasive alien species",
+   "A decomposer"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 131,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Climate — Carbon sinks",
+  "q": "A growing forest is called a carbon sink because trees:",
+  "options": [
+   "Release stored carbon dioxide only",
+   "Convert oxygen into carbon",
+   "Stop photosynthesis at night permanently",
+   "Absorb and store carbon dioxide"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 132,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Disaster Management — Early warning",
+  "q": "Cyclone warnings sent by radio, SMS and sirens a day before landfall mainly help people to:",
+  "options": [
+   "Stop the cyclone from forming",
+   "Evacuate to safer places in time",
+   "Increase the wind speed",
+   "Avoid the need for shelters"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 133,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Marine Ecology — Coral bleaching",
+  "q": "Corals turn white and may die when sea water stays unusually warm. This phenomenon is known as:",
+  "options": [
+   "Coral bleaching",
+   "Eutrophication",
+   "Biomagnification",
+   "Ocean acidification only"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 134,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Waste — Plastic persistence",
+  "q": "Discarded single-use plastic bottles are a long-term environmental problem mainly because plastic:",
+  "options": [
+   "Dissolves in rain within a week",
+   "Takes hundreds of years to decompose",
+   "Turns into manure quickly",
+   "Is eaten by all soil microbes"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 135,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Forestry — Afforestation",
+  "q": "Planting trees on land that has not been a forest for a long time is called:",
+  "options": [
+   "Deforestation",
+   "Afforestation",
+   "Reforestation of a recently cleared forest",
+   "Shifting cultivation"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 136,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Natural Hazards — Landslides",
+  "q": "The risk of landslides on a steep hill slope increases greatly after:",
+  "options": [
+   "Heavy rain on a deforested slope",
+   "A dry summer week",
+   "Planting deep-rooted trees",
+   "Building terraces on the slope"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 137,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Waste Management — Hazardous waste",
+  "q": "Used batteries should not be thrown with household wet waste mainly because they contain:",
+  "options": [
+   "Only biodegradable paper",
+   "Drinking water",
+   "Toxic heavy metals",
+   "Fertiliser nutrients only"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 138,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Ecology — Biomagnification",
+  "q": "The concentration of a pesticide like DDT becomes higher at each successive trophic level in a food chain. This is called:",
+  "options": [
+   "Eutrophication",
+   "Photosynthesis",
+   "Biomagnification",
+   "Nitrogen fixation"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 139,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Climate Adaptation — Urban heat island",
+  "q": "Planting shade trees and using light-coloured roofs in a city mainly helps to reduce:",
+  "options": [
+   "The urban heat island effect",
+   "Rainfall in winter only",
+   "Groundwater recharge",
+   "Soil erosion on hills"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 140,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Environment/Ecology/Disaster Management — Disaster Risk — Floodplains",
+  "q": "Building houses by filling up a river's floodplain increases flood damage mainly because it:",
+  "options": [
+   "Makes the river deeper everywhere",
+   "Leaves less space for the river to spread during high flow",
+   "Stops rain upstream",
+   "Increases groundwater storage"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 141,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Percentage",
+  "q": "A warehouse stores 850 cartons of notebooks, and 14% of them are found damaged during inspection. How many cartons are damaged?",
+  "options": [
+   "119",
+   "105",
+   "126",
+   "98"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 142,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Ratio — Mixtures",
+  "q": "Blue and white paint are mixed in the ratio 7 : 11 to make 90 litres of paint. How many litres of white paint are used?",
+  "options": [
+   "35 litres",
+   "45 litres",
+   "66 litres",
+   "55 litres"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 143,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Average — Rainfall",
+  "q": "Rainfall recorded over four days was 14 mm, 22 mm, 9 mm and 27 mm. What was the average rainfall per day?",
+  "options": [
+   "18 mm",
+   "16 mm",
+   "20 mm",
+   "17 mm"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 144,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Speed, Time and Distance",
+  "q": "A delivery van drives 315 km between two depots in 5 hours without varying its pace. At what speed, in kilometres per hour, is the van travelling?",
+  "options": [
+   "58 km/h",
+   "63 km/h",
+   "65 km/h",
+   "71 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 145,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Simple Interest",
+  "q": "A cooperative society lends ₹23,000 to a farmer at a simple interest rate of 6% per annum for 4 years. What total interest will the farmer pay over the loan period?",
+  "options": [
+   "₹1,380",
+   "₹4,600",
+   "₹5,520",
+   "₹6,900"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 146,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Compound Interest",
+  "q": "A post-office savings certificate worth ₹10,000 earns compound interest at 12% per annum, compounded annually. What will its maturity value be after 2 years?",
+  "options": [
+   "₹12,400",
+   "₹11,200",
+   "₹12,000",
+   "₹12,544"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 147,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Profit and Loss",
+  "q": "A second-hand furniture dealer purchases a teak table for ₹3,750 and later sells it to a hotel for ₹4,425. What percentage profit does the dealer make on the cost price?",
+  "options": [
+   "15%",
+   "18%",
+   "20%",
+   "12%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 148,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Number Series",
+  "q": "In the sequence 8, 17, 35, 71, 143, each term follows the same rule. Which number should come next?",
+  "options": [
+   "285",
+   "289",
+   "287",
+   "283"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 149,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Coding-Decoding",
+  "q": "For a puzzle hunt, every letter of a clue word is shifted three places forward in the alphabet, so A becomes D. Using that rule, how would the word PLANET be written?",
+  "options": [
+   "SODQHW",
+   "SODQGV",
+   "RODQHW",
+   "SNEQHW"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 150,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Direction and Distance",
+  "q": "From a forest rest house, a guide first heads 15 km due south along a trail and then 20 km due west to a watchtower. How far is the watchtower from the rest house in a straight line?",
+  "options": [
+   "35 km",
+   "20 km",
+   "30 km",
+   "25 km"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 151,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Blood Relations",
+  "q": "Meera's brother Arjun has a daughter named Sana. How is Meera related to Sana?",
+  "options": [
+   "Mother",
+   "Maternal grandmother",
+   "Paternal aunt",
+   "Sister"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 152,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Percentage Decrease",
+  "q": "Enrolment in a course falls from 640 students to 576 students in a year. What is the percentage decrease?",
+  "options": [
+   "8%",
+   "12%",
+   "16%",
+   "10%"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 153,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Time and Work",
+  "q": "Nine painters can paint a building in 14 days. Working at the same rate, in how many days can seven painters paint the same building?",
+  "options": [
+   "16 days",
+   "21 days",
+   "18 days",
+   "12 days"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 154,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Speed Conversion",
+  "q": "A conveyor belt moves parcels at 12.5 metres per second. Express this speed in kilometres per hour.",
+  "options": [
+   "40 km/h",
+   "45 km/h",
+   "50 km/h",
+   "36 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 155,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Average — Marks",
+  "q": "A student scores a total of 412 marks in 5 subjects. What is the average mark per subject?",
+  "options": [
+   "80.4",
+   "84.2",
+   "82",
+   "82.4"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 156,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Discount",
+  "q": "During a sale, a pair of trekking shoes with a price tag of ₹3,150 is offered at 20% off. What amount does a customer actually pay for the shoes?",
+  "options": [
+   "₹2,520",
+   "₹630",
+   "₹2,650",
+   "₹2,350"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 157,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Number Series",
+  "q": "Consider the pattern 2, 7, 17, 37, 77, where the same rule links each term to the next. What is the following term?",
+  "options": [
+   "147",
+   "157",
+   "167",
+   "154"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 158,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — HCF",
+  "q": "Two ropes measure 78 cm and 117 cm. What is the greatest length, in centimetres, into which both ropes can be cut exactly without any waste?",
+  "options": [
+   "26 cm",
+   "13 cm",
+   "52 cm",
+   "39 cm"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 159,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Probability",
+  "q": "A jar on a counter holds 9 black marbles and 6 white marbles, all of the same size. If one marble is picked without looking, what is the chance that it is white?",
+  "options": [
+   "1/3",
+   "3/5",
+   "2/5",
+   "1/6"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 160,
+  "subject": "General Studies & General Aptitude",
+  "topic": "General Aptitude — Geometry — Perimeter",
+  "q": "Fencing around a rectangular courtyard measures 68 metres in total, and the courtyard is 14 metres wide. How long is the courtyard?",
+  "options": [
+   "34 metres",
+   "18 metres",
+   "24 metres",
+   "20 metres"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 161,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — History",
+  "q": "Maharaja Narendra Shah shifted the capital of the Tehri Garhwal state to which town founded by him?",
+  "options": [
+   "Srinagar",
+   "Devprayag",
+   "Narendranagar",
+   "Uttarkashi"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 162,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Peaks",
+  "q": "After Nanda Devi, the second-highest peak in Uttarakhand is:",
+  "options": [
+   "Kamet",
+   "Trishul",
+   "Chaukhamba",
+   "Bandarpunch"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 163,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Cuisine",
+  "q": "Kafuli, the thick green curry of Garhwal, is mainly prepared from:",
+  "options": [
+   "Mustard leaves and bajra flour",
+   "Black gram and rice",
+   "Potato and curd",
+   "Spinach and fenugreek leaves"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 164,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Polity — Parliament",
+  "q": "The Almora Lok Sabha constituency of Uttarakhand is reserved for candidates belonging to:",
+  "options": [
+   "Scheduled Tribes",
+   "Scheduled Castes",
+   "Other Backward Classes",
+   "Women"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 165,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Economy — Institutions",
+  "q": "The headquarters of the Oil and Natural Gas Corporation (ONGC) is located in which city of Uttarakhand?",
+  "options": [
+   "Dehradun",
+   "Roorkee",
+   "Nainital",
+   "Haridwar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 166,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Physical Features",
+  "q": "In the Bhabar belt lying south of the Shivalik hills in Uttarakhand, hill streams typically:",
+  "options": [
+   "Form wide deltas",
+   "Freeze during winter",
+   "Disappear underground into porous gravel deposits",
+   "Turn saline on reaching the plains"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 167,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Folk Music",
+  "q": "The Kumaoni folk song 'Bedu Pako Baro Masa' was popularised by which folk musician?",
+  "options": [
+   "Mohan Upreti",
+   "Narendra Singh Negi",
+   "Girish Chandra Tiwari",
+   "Mola Ram"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 168,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Char Dham",
+  "q": "During winter, Goddess Ganga of Gangotri is worshipped at her winter seat located at:",
+  "options": [
+   "Kharsali",
+   "Ukhimath",
+   "Joshimath",
+   "Mukhba"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 169,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — History",
+  "q": "Manabendra Shah was the last ruler of which princely state of present-day Uttarakhand?",
+  "options": [
+   "Almora",
+   "Tehri Garhwal",
+   "Sirmur",
+   "Jaunsar"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 170,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Rivers",
+  "q": "Which river flows through the Kathgodam–Haldwani area of Kumaon?",
+  "options": [
+   "Kosi",
+   "Saryu",
+   "Gola",
+   "Ramganga"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 171,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Economy — Agriculture",
+  "q": "'Baranaja', the traditional mixed-cropping practice of the Uttarakhand hills, involves growing how many types of grains together?",
+  "options": [
+   "7",
+   "12",
+   "10",
+   "9"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 172,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — National Parks",
+  "q": "Rajaji National Park in Uttarakhand is named after:",
+  "options": [
+   "C. Rajagopalachari",
+   "Sardar Vallabhbhai Patel",
+   "Govind Ballabh Pant",
+   "Lal Bahadur Shastri"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 173,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Cuisine",
+  "q": "Jakhiya seeds are traditionally used in Kumaoni cooking mainly for:",
+  "options": [
+   "Sweetening dishes",
+   "Tempering (tadka) of vegetables and dals",
+   "Fermenting rice beer",
+   "Colouring sweets"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 174,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Valleys",
+  "q": "The Darma valley, known for views of the Panchachuli peaks, lies in which district?",
+  "options": [
+   "Chamoli",
+   "Uttarkashi",
+   "Bageshwar",
+   "Pithoragarh"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 175,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — History",
+  "q": "The book 'Kumaon ka Itihas', a well-known history of the Kumaon region, was written by:",
+  "options": [
+   "Sumitranandan Pant",
+   "Mohan Upreti",
+   "Badri Dutt Pandey",
+   "Hargovind Pant"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 176,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Polity — State Legislature",
+  "q": "How many seats in the Uttarakhand Legislative Assembly are reserved for Scheduled Castes?",
+  "options": [
+   "13",
+   "11",
+   "15",
+   "9"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 177,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Fairs",
+  "q": "The Jhanda Mela held every year in Dehradun is associated with the Darbar of:",
+  "options": [
+   "Guru Gobind Singh",
+   "Guru Nanak",
+   "Baba Farid",
+   "Guru Ram Rai"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 178,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Peaks",
+  "q": "Bandarpunch peak, near the source region of the Yamuna, is located in which district?",
+  "options": [
+   "Chamoli",
+   "Uttarkashi",
+   "Rudraprayag",
+   "Tehri Garhwal"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 179,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Economy — Industries",
+  "q": "The BHEL plant at Haridwar is mainly engaged in manufacturing:",
+  "options": [
+   "Cotton textiles",
+   "Paper and pulp",
+   "Heavy electrical equipment",
+   "Sugar"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 180,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Temples",
+  "q": "The Dhari Devi temple near Srinagar in Garhwal stands on the bank of which river?",
+  "options": [
+   "Bhagirathi",
+   "Mandakini",
+   "Yamuna",
+   "Alaknanda"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 181,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Literature",
+  "q": "'Girda', the celebrated Kumaoni folk poet and singer, was the pen name of:",
+  "options": [
+   "Girish Chandra Tiwari",
+   "Mohan Upreti",
+   "Narendra Singh Negi",
+   "Sumitranandan Pant"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 182,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Passes",
+  "q": "Mana Pass, a high Himalayan pass near Mana village on the route towards Tibet, lies in which district?",
+  "options": [
+   "Uttarkashi",
+   "Pithoragarh",
+   "Chamoli",
+   "Bageshwar"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 183,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — History — Art",
+  "q": "Mola Ram of Srinagar (Garhwal) is regarded as a pioneer of which school of painting?",
+  "options": [
+   "Kangra miniature painting",
+   "Madhubani painting",
+   "Aipan folk art",
+   "Garhwal painting"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 184,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Economy — Handicrafts",
+  "q": "The Tamta community of Almora is traditionally known for which craft?",
+  "options": [
+   "Woollen carpet weaving",
+   "Making copper utensils",
+   "Wood carving",
+   "Stone sculpture"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 185,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — National Parks",
+  "q": "Which river flows through Jim Corbett National Park and is central to its ecosystem?",
+  "options": [
+   "Ramganga",
+   "Gola",
+   "Kosi",
+   "Kali"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 186,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Cuisine",
+  "q": "Bhang ki chutney, a popular Pahadi accompaniment, is prepared from the roasted seeds of:",
+  "options": [
+   "Mustard",
+   "Sesame",
+   "Flax",
+   "Hemp"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 187,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Rivers",
+  "q": "The town of Harsil in Uttarkashi district is situated on the bank of which river?",
+  "options": [
+   "Yamuna",
+   "Alaknanda",
+   "Bhagirathi",
+   "Tons"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 188,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Char Dham",
+  "q": "Kharsali village is the winter seat of which Char Dham shrine's deity?",
+  "options": [
+   "Gangotri",
+   "Yamunotri",
+   "Kedarnath",
+   "Badrinath"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 189,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Polity — Parliament",
+  "q": "Haldwani town forms part of which Lok Sabha constituency of Uttarakhand?",
+  "options": [
+   "Almora",
+   "Haridwar",
+   "Tehri Garhwal",
+   "Nainital–Udham Singh Nagar"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 190,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Temples",
+  "q": "Nanakmatta, a Sikh pilgrimage centre associated with Guru Nanak's visit, is located in which district?",
+  "options": [
+   "Udham Singh Nagar",
+   "Nainital",
+   "Champawat",
+   "Haridwar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 191,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Peaks",
+  "q": "Trishul, a group of three Himalayan peaks named after Shiva's trident, is located in which district?",
+  "options": [
+   "Pithoragarh",
+   "Almora",
+   "Chamoli",
+   "Uttarkashi"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 192,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Economy — Dams",
+  "q": "The height of the Tehri Dam, among the tallest dams in India, is approximately:",
+  "options": [
+   "180.5 metres",
+   "220.5 metres",
+   "300.5 metres",
+   "260.5 metres"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 193,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Temples",
+  "q": "Kainchi Dham near Bhowali in Nainital district is associated with which saint?",
+  "options": [
+   "Swami Vivekananda",
+   "Neem Karoli Baba",
+   "Adi Shankaracharya",
+   "Guru Ram Rai"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 194,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — Rivers",
+  "q": "The Goriganga river meets the Kali river at which place in Pithoragarh district?",
+  "options": [
+   "Jauljibi",
+   "Dharchula",
+   "Tanakpur",
+   "Pancheshwar"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 195,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Geography — National Parks",
+  "q": "Nanda Devi National Park was inscribed as a UNESCO World Heritage Site together with which other national park?",
+  "options": [
+   "Rajaji National Park",
+   "Jim Corbett National Park",
+   "Gangotri National Park",
+   "Valley of Flowers National Park"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 196,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Temples",
+  "q": "The Surkanda Devi temple, a Shakti shrine near Dhanaulti, is located in which district?",
+  "options": [
+   "Pauri Garhwal",
+   "Chamoli",
+   "Tehri Garhwal",
+   "Uttarkashi"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 197,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Economy — Forest Produce",
+  "q": "'Ringal', widely used in the Uttarakhand hills for making baskets and mats, is a type of:",
+  "options": [
+   "Wild fruit",
+   "Dwarf bamboo",
+   "Medicinal herb",
+   "Pine resin"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 198,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Literature",
+  "q": "Writer Ruskin Bond has long been associated with Landour, a cantonment town near which hill station?",
+  "options": [
+   "Mussoorie",
+   "Nainital",
+   "Almora",
+   "Ranikhet"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 199,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Economy — Irrigation",
+  "q": "The Upper Ganga Canal takes off from the Ganga at which place in Uttarakhand?",
+  "options": [
+   "Rishikesh",
+   "Roorkee",
+   "Dehradun",
+   "Haridwar"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 200,
+  "subject": "General Studies & General Aptitude",
+  "topic": "Uttarakhand Studies — Culture — Cantonments",
+  "q": "Ranikhet in Almora district is the regimental centre of which regiment of the Indian Army?",
+  "options": [
+   "Garhwal Rifles",
+   "Gorkha Regiment",
+   "Kumaon Regiment",
+   "Dogra Regiment"
+  ],
+  "correct": 3
+ }
+]

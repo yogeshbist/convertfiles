@@ -11894,5 +11894,89 @@
   ],
   "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 300 questions were written by ConvertFiles on the <b>official pattern</b> (KEA revised notifications dated 17 December 2026: Paper-1 General Paper 300 marks / 2 hours and Paper-2 Specific Paper 300 marks / 2 hours, offline OMR, −0.75 mark per wrong answer and also for an unattempted question whose fifth option is not shaded, minimum 35% to qualify; Paper-2 syllabus as per KEA Annexure-1 for the 85% B.Sc. (Agriculture) posts). These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> Paper-2 here is for the <b>85% B.Sc. (Agriculture)</b> posts — the 15% allied-degree posts have a different Paper-2 syllabus (Annexure-2); Paper-1 is common to all. The notification fixes marks and duration but does not print the question count; this model follows the 150 questions per paper (2 marks each) structure of the KEA syllabus cycle, and the subject split inside each paper is our <b>model division</b>. Each question carries <b>2 marks</b> in the actual exam with −0.75 per wrong answer; this practice test scores 1 mark per question with the same negative ratio (−0.375). Questions here are in English. The Compulsory Kannada Language Test (150 marks, minimum 50, qualifying only) is separate and not in this model. Paper-1 and Paper-2 are on 24 January 2027 (RPC) in separate sittings; this practice test combines both.",
   "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 300 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (KEA revised notifications 17 December 2026: Paper-1 General Paper 300 ank / 2 ghante aur Paper-2 Specific Paper 300 ank / 2 ghante, offline OMR, galat jawab par −0.75 ank aur bina jawab chhode sawal par bhi −0.75 agar paanchva option shade na kiya ho, minimum 35% zaroori; Paper-2 syllabus KEA Annexure-1 ke hisaab se 85% B.Sc. (Agriculture) posts ke liye). Ye KEA ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> Paper-2 yahan <b>85% B.Sc. (Agriculture)</b> posts ke liye hai — 15% allied-degree posts ka Paper-2 syllabus alag hai (Annexure-2); Paper-1 sabke liye common hai. Notification ank aur samay pakka karta hai lekin sawal ginati chhapi nahi hai; ye model KEA syllabus cycle ke 150 sawal prati paper (2 ank prati sawal) structure par hai, aur har paper ke andar ka subject bantwara hamara <b>model division</b> hai. Asal exam me har sawal <b>2 ank</b> ka hai, galat par −0.75; is practice test me har sawal 1 ank ka hai aur wahi negative anupaat (−0.375) rakha hai. Sawal yahan English me hain. Compulsory Kannada Language Test (150 ank, minimum 50, sirf qualifying) alag hai aur is model me nahi hai. Paper-1 aur Paper-2 24 January 2027 (RPC) ko alag sittings me hain; ye practice test dono ko ek saath deta hai."
+ },
+ {
+  "slug": "kea-mvi-model-1",
+  "exam_slug": "kea-motor-vehicle-inspector-rpc-2026",
+  "kind": "model",
+  "title_en": "KEA Motor Vehicle Inspector (RPC) — Model Paper 1 (Sample Test)",
+  "title_hi": "KEA Motor Vehicle Inspector (RPC) — मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "KEA Motor Vehicle Inspector",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-1: General Knowledge 100 · Paper-2: Specific Paper (Mechanical & Automobile Engineering) 100 · 200 questions · 200 marks · 240 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-1: General Knowledge 100 · Paper-2: Specific Paper (Mechanical & Automobile Engineering) 100 · 200 सवाल · 200 अंक · 240 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/kea-mvi-model-1.json",
+  "sections": [
+   [
+    "Paper-1: General Knowledge",
+    100
+   ],
+   [
+    "Paper-2: Specific Paper (Mechanical & Automobile Engineering)",
+    100
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 200 questions were written by ConvertFiles on the <b>official pattern</b> of the KEA Motor Vehicle Inspector (RPC) notification dated 29 December 2026: Paper-1 General Knowledge (100 questions, 100 marks, 2 hours) and Paper-2 Specific Paper (100 questions, 100 marks, 2 hours), offline OMR, −0.25 mark per wrong answer (and for a question left blank without shading the fifth option), minimum 35% in the competitive examination. Paper-2 here follows the Mechanical &amp; Automobile Engineering (diploma level) syllabus for the post. The compulsory Kannada language test (150 marks, minimum 50, qualifying only) is separate and is <b>not</b> part of this model. In the actual exam the two papers are held in separate sittings; this practice test gives both together. These are <b>NOT</b> KEA's actual (previous-year) questions. The subject split inside each paper is our <b>model division</b>."
+ },
+ {
+  "slug": "ukpsc-je-gat-model-1",
+  "exam_slug": "ukpsc-junior-engineer-2026",
+  "kind": "model",
+  "title_en": "UKPSC Junior Engineer — Compulsory General Ability Test Model Paper 1 (Sample Test)",
+  "title_hi": "UKPSC Junior Engineer — Compulsory General Ability Test मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "UKPSC Junior Engineer",
+  "paper_en": "Model paper (sample test) on the official compulsory pattern · General Hindi 50 · General English 50 · General Studies & General Aptitude 100 · 200 questions · 200 marks · 240 minutes · −1/4 of the question's marks per wrong answer · Compulsory part only",
+  "paper_hi": "Official compulsory pattern par bana model paper (sample test) · General Hindi 50 · General English 50 · General Studies & General Aptitude 100 · 200 सवाल · 200 अंक · 240 मिनट · −1/4 प्रति गलत उत्तर · सिर्फ़ compulsory हिस्सा",
+  "minutes": 240,
+  "neg": "0.25",
+  "data": "mock/ukpsc-je-gat-model-1.json",
+  "sections": [
+   [
+    "General Hindi",
+    50
+   ],
+   [
+    "General English",
+    50
+   ],
+   [
+    "General Studies & General Aptitude",
+    100
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 200 questions were written by ConvertFiles on the <b>official compulsory pattern</b> in Appendix-2 of UKPSC Advertisement No. A-1/E-4/DR/JE/2025-26 (Uttarakhand Combined State Junior Engineer Services Examination-2026): General Hindi &amp; General English (50 + 50 questions, 100 marks, 2 hours) and General Studies &amp; General Aptitude (100 questions, 100 marks, 2 hours — Science &amp; Technology 20, Environment/Ecology/Disaster Management 20, General Aptitude 20, Uttarakhand Studies 40); one-fourth of a question's marks is deducted for a wrong or multiple answer. <b>Caveat:</b> this model covers <b>only the compulsory General Ability Test (200 of 920 marks)</b> — the two optional engineering papers (Paper I and Paper II of your chosen branch, 180 questions / 360 marks each) are <b>not</b> included, and there is no interview in this scheme. In the actual exam the two compulsory papers are separate sittings; this practice test gives both together. These are <b>NOT</b> UKPSC's actual (previous-year) questions."
+ },
+ {
+  "slug": "ukpsc-ae-compulsory-model-1",
+  "exam_slug": "ukpsc-assistant-engineer-2026",
+  "kind": "model",
+  "title_en": "UKPSC Assistant Engineer — Compulsory Papers Model Paper 1 (Sample Test)",
+  "title_hi": "UKPSC Assistant Engineer — Compulsory Papers मॉडल Paper 1 (Sample Test)",
+  "crumb_en": "UKPSC Assistant Engineer",
+  "paper_en": "Model paper (sample test) on the official compulsory pattern · General Hindi 50 · General English 50 · General Studies & General Aptitude 100 · Uttarakhand Studies 100 · 300 questions · 300 marks · 360 minutes · −1/4 of the question's marks per wrong answer · Compulsory part only",
+  "paper_hi": "Official compulsory pattern par bana model paper (sample test) · General Hindi 50 · General English 50 · General Studies & General Aptitude 100 · Uttarakhand Studies 100 · 300 सवाल · 300 अंक · 360 मिनट · −1/4 प्रति गलत उत्तर · सिर्फ़ compulsory हिस्सा",
+  "minutes": 360,
+  "neg": "0.25",
+  "data": "mock/ukpsc-ae-compulsory-model-1.json",
+  "sections": [
+   [
+    "General Hindi",
+    50
+   ],
+   [
+    "General English",
+    50
+   ],
+   [
+    "General Studies & General Aptitude",
+    100
+   ],
+   [
+    "Uttarakhand Studies",
+    100
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 300 questions were written by ConvertFiles on the <b>official compulsory pattern</b> in Appendix-2 of UKPSC Advertisement No. A-2/E-4/A.E./2025-26 (Uttarakhand Combined State Engineering Services Examination-2026): General Hindi &amp; General English (50 + 50, 100 marks, 2 hours), General Studies &amp; General Aptitude (100 questions, 100 marks, 2 hours — Science &amp; Technology 40, Environment/Ecology/Disaster Management 40, General Aptitude 20) and Uttarakhand Studies (100 questions, 100 marks, 2 hours); one-fourth of a question's marks is deducted for a wrong or multiple answer. <b>Caveat:</b> this model covers <b>only the three compulsory papers (300 of 1,020 written marks)</b> — the two optional engineering papers (180 questions / 360 marks each in your chosen branch) and the Personality Test (140 marks) are <b>not</b> included. In the actual exam the compulsory papers are separate sittings; this practice test gives all three together. These are <b>NOT</b> UKPSC's actual (previous-year) questions."
  }
 ]

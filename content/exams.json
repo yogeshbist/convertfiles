@@ -44184,7 +44184,8 @@
   "portal": "ossc.gov.in",
   "posts": 132,
   "slug": "ossc-chsl-2026",
-  "model": "ossc-chsl-prelims-model-1"
+  "model": "ossc-chsl-prelims-model-1",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 09/2026",
@@ -45968,7 +45969,8 @@
   "photo_kind": "upload",
   "portal": "upanganwadibharti.in",
   "posts": 1750,
-  "slug": "up-anganwadi-helper-2026"
+  "slug": "up-anganwadi-helper-2026",
+  "stage": "result-awaited"
  },
  {
   "advt": "Advt. No. 16/2026",
@@ -66052,7 +66054,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "nlc-paramedical-2026",
@@ -70716,7 +70719,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "esic-imo-grade-ii-2026",
@@ -72417,7 +72421,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "nsktu-teaching-2026",
@@ -83503,7 +83508,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "mazagon-dock-apprentice-2026",
@@ -85905,7 +85911,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "salem-dhs-nhm-contract-2026",
@@ -86668,7 +86675,8 @@
      "tool": "compress-pdf"
     }
    ]
-  }
+  },
+  "stage": "result-awaited"
  },
  {
   "slug": "kea-agriculture-officer-assistant-2026",
@@ -98600,7 +98608,8 @@
     }
    ]
   },
-  "model": "sbi-sco-rajbhasha-model-1"
+  "model": "sbi-sco-rajbhasha-model-1",
+  "stage": "result-awaited"
  },
  {
   "slug": "cmrl-finance-accounts-2026",

@@ -62829,8 +62829,8 @@
    "fee_end": "2026-11-05",
    "correction_start": "2026-11-10",
    "correction_end": "2026-11-12",
-   "exam": "CBT: 19, 22 & 27 December 2026 · 27 Dec Shift 2 Srinagar/Baramulla: candidates who could not report due to bad weather get a re-exam on a later date (NTA update 27 Dec; new date to be announced on csirnet.nta.nic.in) — those who appeared, their scores count · Admit card: 11 December 2026 (OUT)",
-   "exam_hi": "CBT: 19, 22 aur 27 December 2026 · 27 Dec Shift 2 Srinagar/Baramulla: kharab mausam se jo candidates centre nahi pahunch paaye, unka re-exam baad ki date par hoga (NTA update 27 Dec; nayi date csirnet.nta.nic.in par aayegi) — jo exam de aaye, unke score gine jayenge · Admit card: 11 December 2026 (AA GAYA)"
+   "exam": "CBT: 19, 22 & 27 December 2026 · Provisional answer key + recorded responses: OUT 31 December 2026 · Challenges online till 3 January 2027, 11:50 PM, ₹200/question · 27 Dec Shift 2 Srinagar/Baramulla: candidates who could not report due to bad weather get a re-exam on a later date (NTA update 27 Dec; new date to be announced on csirnet.nta.nic.in) — those who appeared, their scores count · Admit card was out 11 December 2026",
+   "exam_hi": "CBT: 19, 22 aur 27 December 2026 · Provisional answer key + recorded responses: 31 December 2026 ko AA GAYE · Challenge online 3 January 2027, raat 11:50 baje tak, ₹200/sawal · 27 Dec Shift 2 Srinagar/Baramulla: kharab mausam se jo candidates centre nahi pahunch paaye, unka re-exam baad ki date par hoga (NTA update 27 Dec; nayi date csirnet.nta.nic.in par aayegi) — jo exam de aaye, unke score gine jayenge · Admit card 11 December 2026 ko aaya tha"
   },
   "guide": {
    "en": null,
@@ -62858,7 +62858,7 @@
   "admit_page": true,
   "en": {
    "name": "CSIR UGC NET December 2026",
-   "tagline": "Joint CSIR-UGC NET December 2026: the 27 December Shift 2 paper at Srinagar and Baramulla centres was held for candidates who could report — their scores count. Candidates who could not reach their centre due to bad weather will get a re-exam on a later date; NTA will announce it on csirnet.nta.nic.in.",
+   "tagline": "Joint CSIR-UGC NET December 2026 provisional answer key is OUT since 31 December 2026 — log in on the official NTA Answer Key Challenge portal with your application number and password to see your recorded responses; challenges online till 3 January 2027, 11:50 PM, ₹200 per question. The Srinagar/Baramulla re-exam date is still to be announced.",
    "qual": "Master's degree / equivalent with 55% marks (50% for OBC-NCL / SC / ST / PwD / Third Gender)",
    "eligibility": [
     "Joint CSIR-UGC NET decides eligibility for Junior Research Fellowship (JRF), appointment as Assistant Professor, and admission to Ph.D. programmes — it is an eligibility test, not a job recruitment, so there are no 'posts'.",
@@ -62930,7 +62930,7 @@
   },
   "hi": {
    "name": "CSIR UGC NET December 2026",
-   "tagline": "Joint CSIR-UGC NET December 2026: 27 December Shift 2 ka paper Srinagar aur Baramulla centres par un candidates ke liye hua jo pahunch paaye — unke score gine jayenge. Kharab mausam se jo centre nahi pahunch paaye, unka re-exam baad ki date par hoga; NTA date csirnet.nta.nic.in par batayega.",
+   "tagline": "Joint CSIR-UGC NET December 2026 provisional answer key 31 December 2026 se AA GAYI hai — official NTA Answer Key Challenge portal par application number aur password se login karke apne recorded responses dekho; challenge online 3 January 2027, raat 11:50 baje tak, ₹200 prati sawal. Srinagar/Baramulla re-exam ki date abhi aani baaki hai.",
    "qual": "Master's degree / barabar yogyata me 55% ank (OBC-NCL / SC / ST / PwD / Third Gender ke liye 50%)",
    "eligibility": [
     "Joint CSIR-UGC NET se Junior Research Fellowship (JRF), Assistant Professor ki niyukti, aur Ph.D. me pravesh ki yogyata tay hoti hai — ye ek eligibility test hai, koi naukri bharti nahi, isliye isme 'posts' nahi hote।",
@@ -63000,7 +63000,16 @@
     "2 passport-size photographs — application form me upload kiye hue hi"
    ]
   },
-  "model": "csir-ugc-net-part-a-model-1"
+  "model": "csir-ugc-net-part-a-model-1",
+  "answer_key": {
+   "status": "out",
+   "date": "2026-12-31",
+   "link": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261231465639625.pdf",
+   "objection_end": "3 January 2027, 11:50 PM",
+   "note_en": "The provisional answer key, question papers and recorded responses are OUT since 31 December 2026 (NTA public notice dated 31.12.2026). Log in on the official Answer Key Challenge portal with your application number, password and captcha to see your responses and the provisional key. Challenges are online only, ₹200 per question (non-refundable processing fee), from 31 December 2026 to 3 January 2027, 11:50 PM — fee payment by the same time. Challenges will be verified by subject experts and the result prepared on the revised final answer key; no result date is announced yet. Separately, the 27 December Shift 2 Srinagar/Baramulla re-exam date for candidates who could not report due to bad weather is still to be announced on csirnet.nta.nic.in.",
+   "note_hi": "Provisional answer key, question paper aur recorded responses 31 December 2026 se AA GAYE hain (NTA public notice 31.12.2026). Official Answer Key Challenge portal par application number, password aur captcha se login karke apne responses aur provisional key dekho. Challenge sirf online hoga, ₹200 prati sawal (non-refundable processing fee), 31 December 2026 se 3 January 2027, raat 11:50 baje tak — fee bhi usi samay tak bharni hai. Challenges subject experts verify karenge aur result revised final answer key par banege; result ki date abhi ghoshit nahi hai. Alag se, 27 December Shift 2 Srinagar/Baramulla ke un candidates ka re-exam, jo kharab mausam se centre nahi pahunch paaye the, uski date abhi csirnet.nta.nic.in par aani baaki hai."
+  }
  },
  {
   "slug": "ssc-chsl-2026",

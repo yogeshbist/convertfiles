@@ -1,0 +1,1952 @@
+[
+ {
+  "src": 1,
+  "subject": "English Language",
+  "topic": "Error Spotting",
+  "q": "In the Nagpur regional office circular draft, identify the part with an error: 'Neither of the two cashiers on duty at the currency chest were authorised to open the vault alone.'",
+  "options": [
+   "Neither of the two cashiers",
+   "on duty at the currency chest",
+   "were authorised to open the vault alone",
+   "No error in the sentence"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 2,
+  "subject": "English Language",
+  "topic": "Vocabulary in Context",
+  "q": "In the sentence 'The warehouse stock was already encumbered by an earlier charge in favour of another lender', 'encumbered' most nearly means:",
+  "options": [
+   "insured against fire and theft",
+   "stored in a bonded warehouse",
+   "burdened with a legal claim or liability",
+   "valued at market price"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 3,
+  "subject": "English Language",
+  "topic": "Sentence Improvement",
+  "q": "Choose the best replacement for the underlined part in the inspection report sentence: 'No sooner did the auditor open the loan file when the missing valuation report was noticed.'",
+  "options": [
+   "then the missing valuation report was noticed",
+   "than the missing valuation report was noticed",
+   "when the missing valuation report had noticed",
+   "No improvement needed"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 4,
+  "subject": "English Language",
+  "topic": "Reading Inference",
+  "q": "Passage: 'When micro-ATMs were placed in weekly markets around Wardha, small withdrawals rose sharply, but visits to the base branch for passbook printing barely changed. Traders said they valued the market-day machine for cash, yet still travelled to the branch when they needed a stamped statement for a loan application.' What can be inferred from the passage?",
+  "options": [
+   "Micro-ATMs made branch visits unnecessary for all purposes",
+   "Traders stopped applying for loans after micro-ATMs arrived",
+   "Customers chose the channel according to the nature of the service they needed",
+   "Passbook printing was the most used micro-ATM service"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 5,
+  "subject": "English Language",
+  "topic": "Synonym",
+  "q": "Choose the word closest in meaning to 'FRUGAL' as used in 'a frugal branch-expansion plan that avoided costly premises':",
+  "options": [
+   "hurried and poorly planned",
+   "generous in granting loans",
+   "careful in spending and avoiding waste",
+   "dependent on borrowed funds"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 6,
+  "subject": "English Language",
+  "topic": "Antonym",
+  "q": "Choose the antonym of 'SCARCE' in 'trained credit analysts were scarce in the smaller circles':",
+  "options": [
+   "skilled",
+   "abundant",
+   "willing",
+   "experienced"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 7,
+  "subject": "English Language",
+  "topic": "Cloze",
+  "q": "Fill the blank in the vigilance manual extract: 'It is essential that every payment voucher ___ countersigned by an officer other than the maker before release.'",
+  "options": [
+   "be",
+   "is being",
+   "was been",
+   "has being"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 8,
+  "subject": "English Language",
+  "topic": "Para Jumble",
+  "q": "Arrange the sentences about a digital gold-loan journey in logical order: (P) The pledged ornaments were weighed and assayed at the branch. (Q) The customer applied on the mobile app and chose a branch visit slot. (R) The sanctioned amount was credited to her savings account. (S) The officer verified her KYC documents against the originals.",
+  "options": [
+   "S-Q-R-P",
+   "P-Q-S-R",
+   "Q-S-P-R",
+   "Q-P-R-S"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 9,
+  "subject": "English Language",
+  "topic": "Idiom",
+  "q": "A zonal head who tells a struggling branch team 'we must go back to the drawing board' on its recovery plan means they should:",
+  "options": [
+   "draw a chart of defaulters on a board",
+   "send the plan to the head office drawing section",
+   "abandon recovery efforts altogether",
+   "start planning again from the beginning"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 10,
+  "subject": "English Language",
+  "topic": "Error Spotting",
+  "q": "In the Nashik cluster's recruitment note, identify the error: 'Each of the applicants for the clerk posts have submitted a domicile certificate.'",
+  "options": [
+   "'for the clerk posts' — should be 'of the clerk posts'",
+   "'have submitted' — 'each' is singular, so 'has submitted' is required",
+   "'a domicile certificate' — should be 'the domicile certificates'",
+   "No error in the sentence"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 11,
+  "subject": "English Language",
+  "topic": "Vocabulary in Context",
+  "q": "'After two years of failed recovery, the bank decided to write off the small unsecured loan.' Here 'write off' means:",
+  "options": [
+   "send a written notice to the borrower",
+   "transfer it to another branch",
+   "remove it from the books as a loss",
+   "convert it into a deposit"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 12,
+  "subject": "English Language",
+  "topic": "Sentence Improvement",
+  "q": "Choose the correct improvement, if any, for the appraisal remark: 'This is the most unique proposal the committee has examined this year.'",
+  "options": [
+   "This is the more unique proposal the committee has examined this year",
+   "This is a unique proposal the committee has examined this year",
+   "This is the uniquest proposal the committee has examined this year",
+   "No improvement needed"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 13,
+  "subject": "English Language",
+  "topic": "One Word Substitution",
+  "q": "A person who undertakes to repay a borrower's loan if the borrower defaults is called a:",
+  "options": [
+   "nominee",
+   "assignee",
+   "guarantor",
+   "executor"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 14,
+  "subject": "English Language",
+  "topic": "Cloze",
+  "q": "Fill the blank in the customer notice: 'Your debit card will not be dispatched ___ the address proof submitted by you is verified.'",
+  "options": [
+   "unless not",
+   "despite",
+   "since not",
+   "until"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 15,
+  "subject": "English Language",
+  "topic": "Reading Inference",
+  "q": "Passage: 'The bank's low-cost deposit share improved after salary accounts of two municipal bodies were onboarded, even though term-deposit rates were unchanged. Officers noted that these account holders kept modest balances but transacted frequently, lifting fee income from remittances.' The passage suggests the improvement in low-cost deposits was driven mainly by:",
+  "options": [
+   "a sharp rise in term-deposit interest rates",
+   "large balances kept by municipal bodies",
+   "a fall in remittance fee income",
+   "new transactional salary accounts rather than higher deposit rates"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 16,
+  "subject": "English Language",
+  "topic": "Synonym",
+  "q": "Closest meaning of 'DILIGENT' in 'a diligent follow-up of overdue crop loans before the harvest season':",
+  "options": [
+   "hard-working and careful",
+   "lenient and forgiving",
+   "occasional and irregular",
+   "strictly legal"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 17,
+  "subject": "English Language",
+  "topic": "Error Spotting",
+  "q": "Identify the error in the branch notice draft: 'Walking into the branch, the alarm system was tested by the security guard.'",
+  "options": [
+   "'Walking into the branch' — should be 'Walked into the branch'",
+   "'was tested by the security guard' — should be 'tested the security guard'",
+   "No error in the sentence",
+   "'the alarm system' — the opening phrase wrongly attaches to it instead of the guard"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 18,
+  "subject": "English Language",
+  "topic": "Sentence Completion",
+  "q": "Complete logically: 'The cooperative bank postponed its core-banking migration because ___.'",
+  "options": [
+   "customers demanded longer banking hours",
+   "the migration was already complete",
+   "its data-centre vendor had not completed disaster-recovery testing",
+   "deposits had grown during the quarter"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 19,
+  "subject": "English Language",
+  "topic": "Antonym",
+  "q": "Antonym of 'VOLATILE' in 'volatile bond yields unsettled the treasury desk':",
+  "options": [
+   "stable",
+   "rising",
+   "liquid",
+   "taxable"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 20,
+  "subject": "English Language",
+  "topic": "Idiom",
+  "q": "An officer who 'cut corners' while verifying a housing-loan property title:",
+  "options": [
+   "reduced the loan amount at the corners of the plot",
+   "skipped required checks to save time or effort",
+   "measured the plot diagonally",
+   "shared the verification with another officer"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 21,
+  "subject": "Quantitative Aptitude",
+  "topic": "Compound Interest",
+  "q": "A customer places Rs 60,000 in a term deposit earning compound interest at 8% per annum, compounded annually. What amount will she receive at the end of 2 years?",
+  "options": [
+   "Rs 69,600",
+   "Rs 69,984",
+   "Rs 70,368",
+   "Rs 68,904"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 22,
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "q": "A district cooperative bank's advances rose from Rs 650 crore to Rs 767 crore in one financial year. What was the percentage increase in advances?",
+  "options": [
+   "16%",
+   "18%",
+   "20%",
+   "15%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 23,
+  "subject": "Quantitative Aptitude",
+  "topic": "Ratio & Proportion",
+  "q": "Two promoters share the profit of a cold-storage venture in the ratio 7:5. If the total distributable profit is Rs 1,44,000, what is the smaller promoter's share?",
+  "options": [
+   "Rs 60,000",
+   "Rs 84,000",
+   "Rs 57,600",
+   "Rs 72,000"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 24,
+  "subject": "Quantitative Aptitude",
+  "topic": "Average",
+  "q": "A rural branch sanctioned 23, 31, 27, 35 and 29 Kisan Credit Card renewals on five successive working days. What was the average number of renewals per day?",
+  "options": [
+   "28",
+   "29",
+   "30",
+   "27.5"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 25,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time & Work",
+  "q": "Clerk A can reconcile a suspense-account ledger in 15 days and Clerk B can do the same work in 10 days. Working together at their usual rates, in how many days will they finish the reconciliation?",
+  "options": [
+   "6 days",
+   "5 days",
+   "7.5 days",
+   "12.5 days"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 26,
+  "subject": "Quantitative Aptitude",
+  "topic": "Speed & Distance",
+  "q": "A mobile banking van travels for 2 hours at 54 km/h and then for 3 hours at 64 km/h on a financial-literacy tour. What is its average speed for the entire 5-hour journey?",
+  "options": [
+   "59 km/h",
+   "60 km/h",
+   "61 km/h",
+   "58 km/h"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 27,
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit & Loss",
+  "q": "A trader bought a consignment of solar pumps for Rs 7,350 and sold the entire consignment for Rs 6,615. What was his loss percentage on cost price?",
+  "options": [
+   "9%",
+   "10%",
+   "11%",
+   "12%"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 28,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "q": "What is the value of 18% of 450 plus 12% of 650?",
+  "options": [
+   "149",
+   "169",
+   "141",
+   "159"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 29,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mixtures",
+  "q": "A 60-litre mixture of milk and water contains milk and water in the ratio 7:5. How many litres of water must be added so that the ratio becomes 7:8?",
+  "options": [
+   "10 litres",
+   "20 litres",
+   "12 litres",
+   "15 litres"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 30,
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple Interest",
+  "q": "What simple interest will Rs 85,000 earn in 3 years at 7.5% per annum?",
+  "options": [
+   "Rs 18,375",
+   "Rs 20,400",
+   "Rs 17,850",
+   "Rs 19,125"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 31,
+  "subject": "Quantitative Aptitude",
+  "topic": "Probability",
+  "q": "Two fair dice are rolled together at a probability workshop. What is the probability that the sum of the numbers shown is exactly 9?",
+  "options": [
+   "1/6",
+   "5/36",
+   "1/12",
+   "1/9"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 32,
+  "subject": "Quantitative Aptitude",
+  "topic": "Ages",
+  "q": "The present ages of a father and his daughter are in the ratio 11:4. After 8 years, the father's age will be 52 years. What is the daughter's present age?",
+  "options": [
+   "18 years",
+   "16 years",
+   "14 years",
+   "20 years"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 33,
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "q": "Four branches of a region reported deposits (in Rs crore) as follows: Kolhapur 420, Sangli 365, Satara 510 and Solapur 445. What is the difference between the average deposits of the four branches and the deposits of Sangli branch?",
+  "options": [
+   "Rs 65 crore",
+   "Rs 75 crore",
+   "Rs 60 crore",
+   "Rs 70 crore"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 34,
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "q": "For the equation x^2 - 13x + 40 = 0, what is the larger root?",
+  "options": [
+   "8",
+   "5",
+   "10",
+   "13"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 35,
+  "subject": "Quantitative Aptitude",
+  "topic": "Partnership",
+  "q": "Meera invests Rs 80,000 for the full year in a partnership, while Rohan invests Rs 60,000 but joins after 4 months, so his money stays for 8 months. If the year-end profit is Rs 54,000, what is Rohan's share?",
+  "options": [
+   "Rs 21,600",
+   "Rs 16,200",
+   "Rs 18,000",
+   "Rs 27,000"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 36,
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "q": "A circular water tank at a branch premises has a radius of 14 metres. Taking pi = 22/7, what is the area of its circular base?",
+  "options": [
+   "616 square metres",
+   "308 square metres",
+   "1,232 square metres",
+   "154 square metres"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 37,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "q": "What is the remainder when 7^53 is divided by 6?",
+  "options": [
+   "5",
+   "1",
+   "3",
+   "0"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 38,
+  "subject": "Quantitative Aptitude",
+  "topic": "Discount",
+  "q": "A laptop priced at Rs 50,000 is offered with successive discounts of 20% and then 10% during a festive sale. What is the final selling price?",
+  "options": [
+   "Rs 35,000",
+   "Rs 36,000",
+   "Rs 37,500",
+   "Rs 34,000"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 39,
+  "subject": "Quantitative Aptitude",
+  "topic": "Time & Work",
+  "q": "Pipe X can fill an overhead tank in 9 hours, while pipe Y can empty the same tank in 18 hours. If both pipes are opened together on an empty tank, how long will it take to fill the tank completely?",
+  "options": [
+   "12 hours",
+   "27 hours",
+   "9 hours",
+   "18 hours"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 40,
+  "subject": "Quantitative Aptitude",
+  "topic": "Number Series",
+  "q": "A data-entry clerk notices the daily voucher counts follow the pattern 4, 9, 19, 39, 79, ___ . What is the next count in this pattern?",
+  "options": [
+   "158",
+   "160",
+   "149",
+   "159"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 41,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "In a certain code used for branch stationery indents, the word LEDGER is written as OHGJHU by shifting each letter forward by a fixed number of places in the alphabet. Using the same code, how will VAULT be written?",
+  "options": [
+   "YDXOW",
+   "ZEYPX",
+   "YDXPV",
+   "XDXOW"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 42,
+  "subject": "Reasoning Ability",
+  "topic": "Blood Relation",
+  "q": "Pointing to a photograph, Sana said, 'She is the daughter of my grandfather's only son.' How is the person in the photograph related to Sana, assuming Sana's grandfather has exactly one son who is Sana's father?",
+  "options": [
+   "Cousin",
+   "Sister",
+   "Aunt",
+   "Mother"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 43,
+  "subject": "Reasoning Ability",
+  "topic": "Direction Sense",
+  "q": "A field officer walks 12 km towards the east from the branch, then turns left and walks 5 km, then turns left again and walks 12 km. How far is she from her starting point, and in which direction?",
+  "options": [
+   "5 km to the south",
+   "5 km to the north",
+   "12 km to the north",
+   "17 km to the north-east"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 44,
+  "subject": "Reasoning Ability",
+  "topic": "Inequality",
+  "q": "In a circle-office ranking exercise, four branch scores satisfy P > Q, Q = R and R < S. Which conclusion about these scores is definitely true?",
+  "options": [
+   "P > S",
+   "S > P",
+   "P > R",
+   "Q > S"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 45,
+  "subject": "Reasoning Ability",
+  "topic": "Syllogism",
+  "q": "Statements: All auditors are graduates. Some graduates are chartered accountants. Conclusions: I. Some auditors are chartered accountants. II. No auditor is a chartered accountant. Which conclusion(s) follow(s) logically?",
+  "options": [
+   "Only I follows",
+   "Only II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 46,
+  "subject": "Reasoning Ability",
+  "topic": "Seating Arrangement",
+  "q": "Five officers — Asha, Bina, Cyrus, Dev and Esha — sit in a row facing north for a credit committee photograph. Cyrus sits at one end. Asha sits immediately to the right of Bina. Dev sits between Esha and Bina. Esha sits at the other end from Cyrus. Who sits in the exact middle of the row?",
+  "options": [
+   "Dev",
+   "Asha",
+   "Esha",
+   "Bina"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 47,
+  "subject": "Reasoning Ability",
+  "topic": "Alphabet Series",
+  "q": "Find the next term in the letter series: B, E, I, N, T, ___",
+  "options": [
+   "A",
+   "Z",
+   "Y",
+   "B"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 48,
+  "subject": "Reasoning Ability",
+  "topic": "Odd One Out",
+  "q": "In the credit-appraisal aptitude drill, which number is the odd one out in the set 16, 25, 36, 49, 64, 81, 100, 120?",
+  "options": [
+   "25, because it is the only odd multiple of 5",
+   "49, because it is the only square of a prime",
+   "120, because it is the only number that is not a perfect square",
+   "100, because it is the only three-digit number"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 49,
+  "subject": "Reasoning Ability",
+  "topic": "Ranking",
+  "q": "In the final merit list of 56 probationary officers at the staff training college, Imran stands 17th from the top. What is his rank counting from the bottom of the same list?",
+  "options": [
+   "39th",
+   "40th",
+   "41st",
+   "38th"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 50,
+  "subject": "Reasoning Ability",
+  "topic": "Statement & Assumption",
+  "q": "Statement: 'To reduce queues, the bank will open two additional counters during the pension-disbursement week,' announced the branch head. Which assumption is implicit in this announcement?",
+  "options": [
+   "Additional counters can help handle the expected rush of pensioners",
+   "Pensioners prefer to visit the branch in the morning",
+   "All pensioners will shift to digital channels",
+   "The branch has surplus staff throughout the year"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 51,
+  "subject": "Reasoning Ability",
+  "topic": "Data Sufficiency",
+  "q": "Question: What is the present age of Officer Nikhil? Statement I: Nikhil is 6 years older than his sister. Statement II: His sister was 24 years old 4 years ago. Which statement(s) is/are sufficient to answer the question?",
+  "options": [
+   "Statement I alone is sufficient",
+   "Both statements together are sufficient",
+   "Statement II alone is sufficient",
+   "Neither statement, even together, is sufficient"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 52,
+  "subject": "Reasoning Ability",
+  "topic": "Puzzle",
+  "q": "Five files labelled A, B, C, D and E are stacked one above another on a credit officer's desk. File C is immediately above file A. File E is at the very bottom. File B is immediately below file D. File D is not at the top. Which file is at the very top of the stack?",
+  "options": [
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 53,
+  "subject": "Reasoning Ability",
+  "topic": "Series",
+  "q": "Find the next term in the alphanumeric series: C3, F6, I9, L12, O15, ___",
+  "options": [
+   "R18",
+   "Q17",
+   "R17",
+   "S18"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 54,
+  "subject": "Reasoning Ability",
+  "topic": "Analogy",
+  "q": "Branch is to Bank as Chapter is to:",
+  "options": [
+   "Author",
+   "Library",
+   "Page",
+   "Book"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 55,
+  "subject": "Reasoning Ability",
+  "topic": "Clock",
+  "q": "What is the smaller angle between the hour hand and the minute hand of a clock at 4:40?",
+  "options": [
+   "80 degrees",
+   "100 degrees",
+   "110 degrees",
+   "90 degrees"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 56,
+  "subject": "Reasoning Ability",
+  "topic": "Logical Deduction",
+  "q": "Four statements are given: (1) If a loan is secured, it carries a lower interest rate. (2) This loan does not carry a lower interest rate. (3) All housing loans of this bank are secured. (4) This loan is a housing loan of this bank. Which statement about these four statements is correct?",
+  "options": [
+   "Statements (1) and (3) alone contradict each other",
+   "Statements (2) and (4) alone contradict each other",
+   "Statements (1), (2), (3) and (4) together are inconsistent",
+   "No contradiction arises from any combination"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 57,
+  "subject": "Reasoning Ability",
+  "topic": "Coding-Decoding",
+  "q": "In a code for locker numbers, 246 means 'silver vault key', 248 means 'silver vault lock' and 368 means 'gold lock chain'. What does the digit 8 stand for in this code?",
+  "options": [
+   "silver",
+   "vault",
+   "chain",
+   "lock"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 58,
+  "subject": "Reasoning Ability",
+  "topic": "Blood Relation",
+  "q": "Rohan is the brother of Meena. Meena is the mother of Arjun. Arjun is the father of Tara. How is Rohan related to Tara?",
+  "options": [
+   "Paternal grandfather",
+   "Maternal grandfather",
+   "Maternal great-uncle (mother's mother's brother)",
+   "Father's brother"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 59,
+  "subject": "Reasoning Ability",
+  "topic": "Inequality",
+  "q": "In a coded ranking, 'A @ B' means A is taller than B, 'A # B' means A is shorter than B, and 'A $ B' means A is as tall as B. If X @ Y, Y $ Z and Z # W, which conclusion is definitely true?",
+  "options": [
+   "X is taller than W",
+   "X is as tall as W",
+   "Y is taller than W",
+   "X is taller than Z"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 60,
+  "subject": "Reasoning Ability",
+  "topic": "Calendar",
+  "q": "If today is Wednesday, what day of the week will it be exactly 100 days from today?",
+  "options": [
+   "Thursday",
+   "Saturday",
+   "Friday",
+   "Monday"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 61,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "RBI & Monetary Policy",
+  "q": "When a solvent bank faces a temporary liquidity shortage and cannot borrow from the market, the RBI's role as lender of last resort means it can:",
+  "options": [
+   "take over the bank's management permanently",
+   "guarantee all deposits of the bank",
+   "waive the bank's capital requirements",
+   "provide liquidity against acceptable collateral to prevent contagion"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 62,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "RBI & Monetary Policy",
+  "q": "The Monetary Policy Committee of the RBI is primarily responsible for deciding:",
+  "options": [
+   "the annual budget of the Government of India",
+   "interest rates on small savings schemes",
+   "the policy repo rate to achieve the inflation target",
+   "the exchange rate of the rupee each day"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 63,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "RBI & Monetary Policy",
+  "q": "Cash Reserve Ratio (CRR) refers to the portion of a bank's net demand and time liabilities that must be kept as:",
+  "options": [
+   "cash balances with the RBI",
+   "government securities in the bank's own vault",
+   "gold reserves with the bank",
+   "balances with other commercial banks"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 64,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "RBI & Monetary Policy",
+  "q": "Statutory Liquidity Ratio (SLR) assets held by a bank typically consist mainly of:",
+  "options": [
+   "loans to priority-sector borrowers",
+   "shares of listed companies",
+   "unencumbered approved securities such as government securities",
+   "foreign currency notes"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 65,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "RBI & Monetary Policy",
+  "q": "Under the Liquidity Adjustment Facility, the repo rate is the rate at which:",
+  "options": [
+   "the RBI borrows from banks",
+   "banks lend to each other in the call market",
+   "banks borrow overnight funds from the RBI against collateral",
+   "the government borrows from the public"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 66,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "RBI & Monetary Policy",
+  "q": "When the RBI sells government securities through open market operations, the usual immediate effect is to:",
+  "options": [
+   "absorb liquidity from the banking system",
+   "inject liquidity into the banking system",
+   "reduce the cash reserve ratio",
+   "increase bank deposits directly"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 67,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "RBI & Monetary Policy",
+  "q": "The Marginal Standing Facility allows banks to borrow overnight from the RBI:",
+  "options": [
+   "without any collateral",
+   "only for lending to agriculture",
+   "against SLR securities, as a last-resort window",
+   "for a minimum period of one year"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 68,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Priority Sector",
+  "q": "Which of the following is a recognised category of priority-sector lending for banks in India?",
+  "options": [
+   "Speculative trading in derivatives",
+   "Loans for purchase of luxury cars by corporates",
+   "Agriculture, including farm credit and allied activities",
+   "Margin funding for share trading"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 69,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Priority Sector",
+  "q": "Priority Sector Lending Certificates (PSLCs) allow a bank that has exceeded its priority-sector target to:",
+  "options": [
+   "transfer its NPAs to the RBI",
+   "sell the excess achievement to another bank that has a shortfall, without transferring the underlying loans",
+   "convert priority loans into equity",
+   "avoid reporting priority-sector data"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 70,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "NPA & Recovery",
+  "q": "A loan account is generally classified as a non-performing asset when interest or principal instalment remains overdue for more than:",
+  "options": [
+   "30 days",
+   "180 days",
+   "90 days",
+   "365 days"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 71,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "NPA & Recovery",
+  "q": "The Special Mention Account (SMA) classification is used by banks to:",
+  "options": [
+   "identify accounts eligible for higher interest",
+   "list accounts with excess deposits",
+   "flag accounts showing early signs of stress before they become NPAs",
+   "record accounts closed during the year"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 72,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "NPA & Recovery",
+  "q": "Provisioning against NPAs in a bank's books primarily serves to:",
+  "options": [
+   "increase the bank's reported profit",
+   "reduce the bank's tax liability to zero",
+   "recognise expected losses and present a true picture of asset quality",
+   "convert bad loans into performing assets"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 73,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "NPA & Recovery",
+  "q": "Under the SARFAESI Act, a secured creditor bank can enforce its security interest, after following due process, mainly:",
+  "options": [
+   "without first obtaining a court decree for sale of the secured asset",
+   "only after the borrower declares bankruptcy",
+   "only through the village panchayat",
+   "only if the loan is unsecured"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 74,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "NPA & Recovery",
+  "q": "Debt Recovery Tribunals were set up primarily to:",
+  "options": [
+   "provide a specialised forum for expeditious recovery of debts due to banks and financial institutions",
+   "fix interest rates on bank loans",
+   "regulate stock exchanges",
+   "issue currency notes"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 75,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "NPA & Recovery",
+  "q": "Under the Insolvency and Bankruptcy Code, a corporate insolvency resolution plan is approved mainly by:",
+  "options": [
+   "the defaulting promoter alone",
+   "the district collector",
+   "the committee of creditors by the prescribed voting share",
+   "the bank's board of directors alone"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 76,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "NPA & Recovery",
+  "q": "An Asset Reconstruction Company helps banks deal with stressed assets by:",
+  "options": [
+   "issuing new currency",
+   "insuring bank deposits",
+   "fixing the repo rate",
+   "acquiring NPAs from banks and attempting their resolution or recovery"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 77,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Basel & Capital",
+  "q": "Under Basel III, Common Equity Tier 1 (CET1) capital is valued because it is:",
+  "options": [
+   "repayable on demand to depositors",
+   "backed by government guarantee",
+   "available only for one year",
+   "the highest-quality, most loss-absorbing form of capital"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 78,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Basel & Capital",
+  "q": "A bank's Capital to Risk-Weighted Assets Ratio (CRAR) is computed as eligible capital divided by:",
+  "options": [
+   "total deposits",
+   "total advances only",
+   "net profit",
+   "risk-weighted assets"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 79,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Risk Management",
+  "q": "The Liquidity Coverage Ratio requires a bank to hold high-quality liquid assets sufficient to cover net cash outflows over a stress period of:",
+  "options": [
+   "30 days",
+   "7 days",
+   "90 days",
+   "one year"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 80,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Risk Management",
+  "q": "Operational risk in banking arises mainly from:",
+  "options": [
+   "movements in interest rates only",
+   "inadequate or failed internal processes, people, systems or external events",
+   "borrowers failing to repay",
+   "changes in exchange rates only"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 81,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Risk Management",
+  "q": "Collateral and third-party guarantees in a loan primarily act as:",
+  "options": [
+   "substitutes for assessing the borrower's repayment capacity in all cases",
+   "a way to increase the loan's interest rate",
+   "credit risk mitigants that reduce loss if the borrower defaults",
+   "proof that the loan can never become an NPA"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 82,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Risk Management",
+  "q": "Asset-liability management in a bank focuses on managing mismatches between:",
+  "options": [
+   "branch staff and customers",
+   "deposits and the bank's share price",
+   "loans and government expenditure",
+   "the maturity and repricing profiles of assets and liabilities"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 83,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "KYC & AML",
+  "q": "Identifying the beneficial owner during KYC is important because the beneficial owner is:",
+  "options": [
+   "the bank officer who opens the account",
+   "the natural person who ultimately owns or controls the customer entity",
+   "the nominee named in the account",
+   "the auditor of the company"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 84,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "KYC & AML",
+  "q": "In money laundering, 'layering' refers to the stage where:",
+  "options": [
+   "funds are moved through complex transactions to obscure their origin",
+   "illicit cash first enters the financial system",
+   "cleaned funds are spent on luxury assets",
+   "a bank files its annual return"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 85,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "KYC & AML",
+  "q": "Suspicious Transaction Reports by banks in India are filed with:",
+  "options": [
+   "the local police station only",
+   "the stock exchange",
+   "the borrower's chartered accountant",
+   "FIU-IND (Financial Intelligence Unit – India)"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 86,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "KYC & AML",
+  "q": "The Central KYC Records Registry (CKYCR) helps the financial system by:",
+  "options": [
+   "fixing deposit interest rates",
+   "approving loans for all banks",
+   "storing KYC records centrally so customers need not repeat full KYC at every institution",
+   "issuing debit cards"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 87,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Payments",
+  "q": "Unified Payments Interface (UPI) is operated by:",
+  "options": [
+   "National Payments Corporation of India (NPCI)",
+   "the Reserve Bank of India directly",
+   "State Bank of India alone",
+   "the Ministry of Finance"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 88,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Payments",
+  "q": "In the NEFT system, fund transfers are settled:",
+  "options": [
+   "instantly, one by one, in real time",
+   "only once a week",
+   "in batches at periodic intervals through the day",
+   "only through physical cheques"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 89,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Payments",
+  "q": "RTGS differs from NEFT mainly because RTGS settles transactions:",
+  "options": [
+   "in half-hourly batches",
+   "only below a small value limit",
+   "through post offices",
+   "individually and in real time on a gross basis"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 90,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Payments",
+  "q": "IMPS enables fund transfers that are:",
+  "options": [
+   "possible only during branch hours",
+   "settled after three working days",
+   "available round the clock, including holidays, with immediate credit",
+   "limited to cheque deposits"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 91,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Payments",
+  "q": "Under Cheque Truncation System (CTS), banks exchange:",
+  "options": [
+   "electronic images of cheques instead of moving the physical instruments",
+   "only the cheque leaves by courier",
+   "cash equal to cheque amounts",
+   "customer signatures on paper"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 92,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Payments",
+  "q": "A NACH mandate given by a customer authorises:",
+  "options": [
+   "the bank to sell the customer's property",
+   "recurring debits or credits such as EMI or dividend payments through the clearing system",
+   "unlimited cash withdrawals by any person",
+   "conversion of deposits into shares"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 93,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Digital Banking",
+  "q": "Bharat Bill Payment System (BBPS) primarily enables customers to:",
+  "options": [
+   "pay utility and other bills through multiple channels with assured confirmation",
+   "trade in government securities",
+   "apply for a passport",
+   "book railway tickets"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 94,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Digital Banking",
+  "q": "Aadhaar Enabled Payment System (AePS) allows banking transactions at a business correspondent point using:",
+  "options": [
+   "only a cheque book",
+   "a credit card PIN alone",
+   "the customer's PAN card",
+   "the customer's Aadhaar number and biometric authentication"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 95,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Banking Operations",
+  "q": "The key difference between a debit card and a credit card is that a debit card:",
+  "options": [
+   "always carries an interest-free credit period",
+   "draws on funds already available in the customer's account",
+   "is issued only to companies",
+   "cannot be used at ATMs"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 96,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Deposits",
+  "q": "Deposit insurance in India, which protects depositors if a bank fails, is provided by:",
+  "options": [
+   "DICGC, a wholly owned subsidiary of the RBI",
+   "the Ministry of Finance directly",
+   "each bank's own staff fund",
+   "the stock exchange"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 97,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Financial Inclusion",
+  "q": "Pradhan Mantri Jan Dhan Yojana accounts are primarily aimed at:",
+  "options": [
+   "financing large industrial projects",
+   "promoting stock-market investment",
+   "funding foreign travel",
+   "bringing unbanked households into the formal banking system with a basic savings account"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 98,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "MSME Lending",
+  "q": "The Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) supports MSME lending mainly by:",
+  "options": [
+   "giving free machinery to enterprises",
+   "providing guarantee cover that enables collateral-free loans to micro and small enterprises",
+   "fixing product prices for MSMEs",
+   "issuing trade licences"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 99,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Agriculture Credit",
+  "q": "A Kisan Credit Card is designed primarily to provide farmers with:",
+  "options": [
+   "a permanent overdraft for luxury purchases",
+   "timely short-term credit for crop production and allied needs",
+   "free crop insurance without any premium",
+   "ownership of agricultural land"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 100,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Agriculture Credit",
+  "q": "Under the SHG–Bank Linkage Programme, banks lend to self-help groups mainly on the strength of:",
+  "options": [
+   "large land collateral from each member",
+   "a government guarantee for every loan",
+   "the group's savings record, internal lending discipline and peer responsibility",
+   "the group's stock-market investments"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 101,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Agriculture Credit",
+  "q": "Warehouse receipt financing allows a farmer to obtain a loan by pledging:",
+  "options": [
+   "future rainfall",
+   "stored produce evidenced by a warehouse receipt",
+   "the village common land",
+   "a neighbour's tractor"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 102,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Credit & Advances",
+  "q": "In a housing loan, the bank's security is generally created through:",
+  "options": [
+   "hypothecation of household furniture",
+   "a mortgage of the house property financed",
+   "pledge of gold ornaments",
+   "assignment of a life insurance policy alone in all cases"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 103,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Credit & Advances",
+  "q": "Hypothecation as a mode of charge is typically used for:",
+  "options": [
+   "immovable land transferred to the bank",
+   "gold kept in the bank's vault",
+   "movable assets such as vehicles or stock that remain in the borrower's possession",
+   "fixed deposits held by the bank"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 104,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Credit & Advances",
+  "q": "A moratorium period in an education loan means:",
+  "options": [
+   "the loan need never be repaid",
+   "interest is charged at double rate",
+   "repayment of principal begins after the course period plus a specified grace period",
+   "the student must repay during examinations"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 105,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Credit Appraisal",
+  "q": "A borrower's credit score from a credit information company mainly reflects:",
+  "options": [
+   "past credit behaviour such as repayment discipline and outstanding obligations",
+   "the borrower's caste and religion",
+   "the bank's own profitability",
+   "future salary guaranteed by the employer"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 106,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Credit Appraisal",
+  "q": "In the '5 Cs' of credit appraisal, 'character' refers to the borrower's:",
+  "options": [
+   "physical appearance",
+   "political connections",
+   "family size",
+   "willingness and integrity in meeting repayment obligations"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 107,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Accounting & Ratios",
+  "q": "Debt Service Coverage Ratio (DSCR) measures a project's ability to:",
+  "options": [
+   "meet debt obligations from operating cash flows",
+   "pay dividends to shareholders",
+   "increase its market share",
+   "reduce employee costs"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 108,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Accounting & Ratios",
+  "q": "A current ratio below 1 generally indicates that a firm's:",
+  "options": [
+   "profits are very high",
+   "long-term debt is zero",
+   "inventory is excessive",
+   "current liabilities exceed current assets, signalling possible liquidity strain"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 109,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Credit Appraisal",
+  "q": "Working capital of a trading firm is locked up mainly in:",
+  "options": [
+   "land and buildings only",
+   "share capital",
+   "inventory and receivables, partly funded by payables",
+   "long-term loans given to others"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 110,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Credit & Advances",
+  "q": "Drawing power in a cash-credit account is generally computed from:",
+  "options": [
+   "the value of paid stocks and book debts after applying the prescribed margin",
+   "the borrower's total annual sales",
+   "the market value of the promoter's house alone",
+   "the bank's total deposits"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 111,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Trade Finance",
+  "q": "A letter of credit issued by a bank is essentially:",
+  "options": [
+   "the issuing bank's undertaking to pay the beneficiary against stipulated documents",
+   "a loan given without any documents",
+   "a guarantee of the buyer's character",
+   "an insurance policy for goods in transit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 112,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Trade Finance",
+  "q": "A performance bank guarantee protects the beneficiary if the contractor:",
+  "options": [
+   "fails to perform the contract as agreed",
+   "earns excess profit",
+   "completes work early",
+   "hires additional workers"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 113,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Trade Finance",
+  "q": "Factoring differs from bill discounting mainly because in factoring:",
+  "options": [
+   "the bank always lends against land",
+   "no documents are required",
+   "the seller must be a government department",
+   "receivables are assigned to the factor, who may also handle collection and ledger services"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 114,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Forex & FEMA",
+  "q": "Under FEMA, transactions are broadly classified into:",
+  "options": [
+   "current account and capital account transactions",
+   "savings and current account transactions",
+   "domestic and village transactions",
+   "cash and cheque transactions"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 115,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Forex & FEMA",
+  "q": "An NRE account differs from an NRO account mainly in that NRE balances are:",
+  "options": [
+   "never repatriable under any circumstances",
+   "held only in foreign currency notes",
+   "available only to resident Indians",
+   "freely repatriable abroad, while NRO is mainly for income earned in India with limited repatriation"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 116,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Forex & FEMA",
+  "q": "A Nostro account is:",
+  "options": [
+   "a foreign bank's account held with an Indian bank",
+   "a bank's account held with a foreign bank in foreign currency",
+   "a customer's savings account",
+   "an account for staff salaries"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 117,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Forex & FEMA",
+  "q": "A remittance officer explaining cross-border payments to a new joinee says SWIFT is best described as:",
+  "options": [
+   "a global central bank",
+   "a currency issued by the IMF",
+   "an insurance scheme for exporters",
+   "a secure messaging network for payment instructions, not a settlement system itself"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 118,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Treasury",
+  "q": "Treasury bills issued by the Government of India are:",
+  "options": [
+   "long-term bonds paying monthly interest",
+   "short-term zero-coupon instruments issued at a discount and redeemed at face value",
+   "shares in public sector banks",
+   "foreign currency deposits"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 119,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Treasury",
+  "q": "Commercial paper is best described as:",
+  "options": [
+   "a secured long-term bond",
+   "an unsecured short-term money-market instrument issued by corporates",
+   "a government savings certificate",
+   "a type of cheque"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 120,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Treasury",
+  "q": "When market interest rates rise, the price of an existing fixed-coupon bond generally:",
+  "options": [
+   "rises",
+   "falls",
+   "remains exactly unchanged",
+   "becomes equal to its face value"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 121,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Financial Management",
+  "q": "Diversification of a loan or investment portfolio mainly reduces:",
+  "options": [
+   "unsystematic (specific) risk",
+   "all risk including market-wide risk",
+   "the need for capital",
+   "interest income to zero"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 122,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Management Principles",
+  "q": "Fayol's principle of unity of command states that an employee should:",
+  "options": [
+   "obey all managers equally",
+   "work without supervision",
+   "receive orders from only one superior",
+   "report to the board directly"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 123,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Management Principles",
+  "q": "Taylor's scientific management emphasised:",
+  "options": [
+   "standardised work methods and time-and-motion study to improve efficiency",
+   "employee self-actualisation above all",
+   "informal groups at the workplace",
+   "decentralised decision-making"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 124,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Motivation",
+  "q": "In Maslow's hierarchy, esteem needs come immediately after:",
+  "options": [
+   "physiological needs",
+   "social (belongingness) needs",
+   "safety needs",
+   "self-actualisation needs"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 125,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Motivation",
+  "q": "In Herzberg's two-factor theory, salary and working conditions are classified as:",
+  "options": [
+   "hygiene factors whose absence causes dissatisfaction",
+   "motivators that guarantee satisfaction",
+   "self-actualisation factors",
+   "expectancy factors"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 126,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Motivation",
+  "q": "A branch head who trusts her team to plan recovery visits without daily supervision is acting on McGregor's Theory Y assumption that employees:",
+  "options": [
+   "inherently dislike work and must be coerced",
+   "work only for money",
+   "avoid all responsibility",
+   "can be self-directed and seek responsibility under proper conditions"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 127,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Motivation",
+  "q": "Vroom's expectancy theory says motivation depends on expectancy, instrumentality and:",
+  "options": [
+   "seniority of the employee",
+   "size of the organisation",
+   "valence — the value placed on the reward",
+   "number of subordinates"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 128,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Leadership",
+  "q": "A transformational leader primarily influences followers by:",
+  "options": [
+   "only offering monetary rewards for targets",
+   "inspiring them with a shared vision and encouraging change",
+   "avoiding all communication",
+   "punishing every mistake"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 129,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Leadership",
+  "q": "In Hersey and Blanchard's situational leadership model, the appropriate style depends mainly on:",
+  "options": [
+   "the leader's age",
+   "the size of the office",
+   "the company's share price",
+   "the readiness (maturity) of the followers for the task"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 130,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Organisational Behaviour",
+  "q": "In Tuckman's model of group development, the stage marked by conflict over roles and leadership is:",
+  "options": [
+   "forming",
+   "norming",
+   "performing",
+   "storming"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 131,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Organisational Behaviour",
+  "q": "In the Thomas–Kilmann conflict model, 'collaborating' means:",
+  "options": [
+   "seeking a solution that fully satisfies both parties' concerns",
+   "giving in completely to the other party",
+   "avoiding the issue altogether",
+   "forcing one's own view on the other"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 132,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Communication",
+  "q": "The 'grapevine' in an organisation refers to:",
+  "options": [
+   "the informal communication network among employees",
+   "a formal circular from head office",
+   "a type of video conference",
+   "the annual report"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 133,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Marketing",
+  "q": "In the marketing mix, the four Ps are product, price, place and:",
+  "options": [
+   "promotion",
+   "people",
+   "process",
+   "profit"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 134,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Marketing",
+  "q": "Market segmentation followed by targeting and positioning is collectively known as:",
+  "options": [
+   "SWOT analysis",
+   "ABC analysis",
+   "STP marketing",
+   "PERT analysis"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 135,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Marketing",
+  "q": "In the product life cycle, the maturity stage is typically characterised by:",
+  "options": [
+   "zero sales",
+   "slowing sales growth and intense competition",
+   "rapidly rising sales with few competitors",
+   "product withdrawal"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 136,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Marketing",
+  "q": "Penetration pricing involves:",
+  "options": [
+   "setting a very high price for prestige",
+   "pricing below cost permanently",
+   "matching competitors' prices exactly",
+   "setting a low initial price to gain market share quickly"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 137,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "HRM",
+  "q": "The key difference between recruitment and selection is that recruitment:",
+  "options": [
+   "chooses the final candidate, while selection attracts applicants",
+   "is done only by external agencies",
+   "applies only to senior executives",
+   "attracts a pool of applicants, while selection chooses the most suitable from that pool"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 138,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "HRM",
+  "q": "Kirkpatrick's model evaluates training at the levels of reaction, learning, behaviour and:",
+  "options": [
+   "recruitment",
+   "retirement",
+   "results",
+   "remuneration"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 139,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "HRM",
+  "q": "Job enrichment differs from job enlargement in that enrichment:",
+  "options": [
+   "adds more similar tasks, while enlargement adds autonomy",
+   "reduces the number of tasks",
+   "applies only to factory workers",
+   "adds responsibility and autonomy (vertical loading), while enlargement adds more similar tasks"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 140,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Strategic Management",
+  "q": "In the BCG matrix, a 'question mark' business has:",
+  "options": [
+   "high market growth but low relative market share",
+   "high share in a slow-growing market",
+   "low share in a slow-growing market",
+   "high share in a fast-growing market"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 141,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Strategic Management",
+  "q": "In Porter's five forces, the bargaining power of suppliers is high when:",
+  "options": [
+   "suppliers are few and their input is critical with few substitutes",
+   "many suppliers compete for the same buyers",
+   "buyers can easily switch suppliers",
+   "the input is a standard commodity"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 142,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Strategic Management",
+  "q": "In a SWOT analysis, a new government scheme promoting digital payments is, for a bank, an:",
+  "options": [
+   "opportunity (external factor)",
+   "strength (internal factor)",
+   "weakness (internal factor)",
+   "threat from within the bank"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 143,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Strategic Management",
+  "q": "Ansoff's market penetration strategy means:",
+  "options": [
+   "launching new products in new markets",
+   "selling more of existing products in existing markets",
+   "entering new markets with existing products",
+   "developing new products for existing markets"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 144,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Operations",
+  "q": "Kaizen in total quality management stands for:",
+  "options": [
+   "one-time radical restructuring",
+   "outsourcing quality checks",
+   "continuous incremental improvement involving all employees",
+   "reducing staff numbers"
+  ],
+  "correct": 3
+ },
+ {
+  "src": 145,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Operations",
+  "q": "The DMAIC cycle of Six Sigma stands for Define, Measure, Analyse, Improve and:",
+  "options": [
+   "Control",
+   "Create",
+   "Calculate",
+   "Close"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 146,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Operations",
+  "q": "Just-in-time inventory management aims to:",
+  "options": [
+   "stockpile raw materials for a year",
+   "receive materials only as needed for production, minimising inventory holding",
+   "eliminate quality inspection",
+   "increase warehouse size"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 147,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Operations",
+  "q": "In PERT/CPM, the critical path is:",
+  "options": [
+   "the shortest path through the network",
+   "the path with the most activities regardless of duration",
+   "a path chosen by the project manager arbitrarily",
+   "the longest path through the network, determining minimum project duration"
+  ],
+  "correct": 4
+ },
+ {
+  "src": 148,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Financial Management",
+  "q": "Net Present Value (NPV) of a project is obtained by:",
+  "options": [
+   "discounting future cash flows to present value and subtracting the initial investment",
+   "adding all future cash flows without discounting",
+   "dividing profit by sales",
+   "multiplying cash flows by the interest rate"
+  ],
+  "correct": 1
+ },
+ {
+  "src": 149,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Financial Management",
+  "q": "While appraising a cold-storage project, the credit officer notes that its Internal Rate of Return (IRR) is defined as the discount rate at which:",
+  "options": [
+   "the payback period is shortest",
+   "the net present value becomes zero",
+   "cash inflows are maximum",
+   "the cost of capital is highest"
+  ],
+  "correct": 2
+ },
+ {
+  "src": 150,
+  "subject": "Professional Knowledge (Banking & Management)",
+  "topic": "Financial Management",
+  "q": "Weighted Average Cost of Capital (WACC) is computed by weighting the cost of each source of funds by:",
+  "options": [
+   "the number of shareholders",
+   "its proportion in the firm's capital structure",
+   "the firm's total sales",
+   "the market price of one share"
+  ],
+  "correct": 2
+ }
+]

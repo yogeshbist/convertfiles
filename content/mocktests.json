@@ -11732,5 +11732,167 @@
   ],
   "note_en": "Note: This is a <b>Model Paper 1 (Sample Test)</b> — all 50 questions were written by ConvertFiles on the <b>official Stage-1 Preliminary Test pattern</b> of NPCIL MAPS Kalpakkam Recruitment 2026 (Advt. NPCIL/MAPS/HRM/2026/01, 68 posts): <b>50 MCQs, 60 minutes, 3 marks per correct answer and 1 mark deducted per wrong answer</b> (in this practice test each question carries 1 mark with −1/3, the same ratio). These are <b>NOT</b> NPCIL's actual (previous-year) questions. <b>Caveats:</b> This paper models the Preliminary Test of the largest group — Stipendiary Trainee/Technician Category-II (52 of 68 posts; Nurse/A has the same Preliminary pattern). It does not cover the Category-I ST/SA test, the Assistant Grade-1 (F&amp;A) Preliminary, or any group's Stage-2 Advanced Test, on which merit is based. The real paper is in Tamil, Hindi and English; this model is in English.",
   "note_hi": "Note: Ye ek <b>Model Paper 1 (Sample Test)</b> hai — iske saare 50 sawal ConvertFiles ne NPCIL MAPS Kalpakkam Recruitment 2026 (Advt. NPCIL/MAPS/HRM/2026/01, 68 posts) ke <b>official Stage-1 Preliminary Test pattern</b> par khud banaye hain: <b>50 MCQ, 60 minute, sahi jawab par 3 ank aur galat jawab par 1 ank katauti</b> (is practice test me har sawal 1 ank ka hai aur −1/3 katega, wahi anupaat). Ye NPCIL ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Dhyaan dein:</b> Ye paper sabse bade group — Stipendiary Trainee/Technician Category-II (68 me se 52 posts; Nurse/A ka Preliminary pattern bhi yahi hai) — ka hai. Category-I ST/SA test, Assistant Grade-1 (F&amp;A) Preliminary, aur kisi bhi group ka Stage-2 Advanced Test (jispar merit banti hai) isme shaamil nahi hai. Asal paper Tamil, Hindi aur English me hota hai; ye model English me hai."
+ },
+ {
+  "slug": "kea-pu-lecturer-commerce-model-3",
+  "exam_slug": "kea-pu-lecturer-rpc-2026",
+  "kind": "model",
+  "title_en": "KEA PU Lecturer Commerce Specific Paper-1 — Model Paper 3 (Sample Test)",
+  "title_hi": "KEA PU Lecturer Commerce Specific Paper-1 — मॉडल Paper 3 (Sample Test)",
+  "crumb_en": "KEA PU Lecturer Commerce",
+  "paper_en": "Model paper 3 (sample test) on the official Specific Paper-1 pattern · Commerce Units 1-10, 15 questions each · 150 questions · 150 marks · 180 minutes",
+  "paper_hi": "Official Specific Paper-1 pattern par bana model paper 3 (sample test) · Commerce Units 1-10, har unit 15 sawal · 150 sawal · 150 ank · 180 minute",
+  "minutes": 180,
+  "neg": "0.25",
+  "data": "mock/kea-pu-lecturer-commerce-model-3.json",
+  "sections": [
+   [
+    "Business Environment & Corporate Ethics",
+    15
+   ],
+   [
+    "Accounting Theory",
+    15
+   ],
+   [
+    "Principles of Management",
+    15
+   ],
+   [
+    "Marketing Management",
+    15
+   ],
+   [
+    "Human Resource Management",
+    15
+   ],
+   [
+    "Financial Management",
+    15
+   ],
+   [
+    "Business Mathematics & Statistics",
+    15
+   ],
+   [
+    "Banking & Insurance",
+    15
+   ],
+   [
+    "Auditing",
+    15
+   ],
+   [
+    "Computer Application in Business",
+    15
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper 3 (Sample Test)</b> — all 150 questions were written by ConvertFiles on the <b>official Specific Paper-1 pattern</b> of KEA PU Lecturer Recruitment 2026 (Advt. No. ED/KEA/49/Ne.Vi./2026, RPC cadre): one subject paper of <b>150 MCQs, 150 marks, 3 hours</b>, offline OMR, with <b>0.25 mark deducted</b> for each wrong answer. These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> this model covers only <b>Commerce</b> (the largest subject, 146 of 778 posts) and only <b>Specific Paper-1</b> (syllabus Units 1-10, 15 questions per unit — the unit-wise split is our model division; KEA does not publish a unit weightage). Specific Paper-2 (Units 11-15) and the compulsory qualifying Kannada Language Test (150 marks, minimum 50) are separate papers and are not included; merit is on Paper-1 + Paper-2 together. Other subjects have their own papers.",
+  "note_hi": "Note: Ye ek <b>Model Paper 3 (Sample Test)</b> hai — saare 150 sawal ConvertFiles ne KEA PU Lecturer Recruitment 2026 (Advt. No. ED/KEA/49/Ne.Vi./2026, RPC cadre) ke <b>official Specific Paper-1 pattern</b> par khud banaye hain: ek subject paper, <b>150 MCQ, 150 ank, 3 ghante</b>, offline OMR, har galat jawab par <b>0.25 ank</b> katega. Ye KEA ke asal (previous-year) sawal <b>NAHI</b> hain. <b>Caveats:</b> ye model sirf <b>Commerce</b> (sabse bada subject, 778 me se 146 posts) aur sirf <b>Specific Paper-1</b> (syllabus Units 1-10, har unit 15 sawal — unit-wise bantwara hamara model hai; KEA unit weightage publish nahi karta) ka hai. Specific Paper-2 (Units 11-15) aur compulsory qualifying Kannada Language Test (150 ank, kam se kam 50) alag papers hain, isme shamil nahi; merit Paper-1 + Paper-2 dono par banti hai. Baaki subjects ke papers alag hote hain."
+ },
+ {
+  "slug": "bank-of-maharashtra-generalist-officer-model-4",
+  "exam_slug": "bank-of-maharashtra-generalist-officer-scale2-2026",
+  "kind": "model",
+  "title_en": "Bank of Maharashtra Generalist Officer Scale II — Model Paper 4 (Sample Test)",
+  "title_hi": "Bank of Maharashtra Generalist Officer Scale II — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "Bank of Maharashtra Generalist Officer",
+  "paper_en": "Model paper 4 (sample test) on the official online-test pattern · English Language 20 · Quantitative Aptitude 20 · Reasoning Ability 20 · Professional Knowledge (Banking & Management) 90 · 150 questions · 150 marks · 120 minutes · −0.25 per wrong answer",
+  "paper_hi": "Official online-test pattern par bana model paper (sample test) · English 20 · Quant 20 · Reasoning 20 · Professional Knowledge (Banking & Management) 90 · 150 सवाल · 150 अंक · 120 मिनट · −0.25 प्रति गलत उत्तर",
+  "minutes": 120,
+  "neg": "0.25",
+  "data": "mock/bank-of-maharashtra-generalist-officer-model-4.json",
+  "sections": [
+   [
+    "English Language",
+    20
+   ],
+   [
+    "Quantitative Aptitude",
+    20
+   ],
+   [
+    "Reasoning Ability",
+    20
+   ],
+   [
+    "Professional Knowledge (Banking & Management)",
+    90
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne Bank of Maharashtra Generalist Officer Scale II (Advt. AX1/HRM/Generalist Officer/Phase II/2026-27) ke <b>official pattern</b> ke hisaab se khud banaye hain: English Language 20, Quantitative Aptitude 20, Reasoning Ability 20, Professional Knowledge (Banking & Management) 90 — kul 150 sawal, 150 marks, 120 minute (asal exam me har section ka alag samay hai: 20/20/20/60 minute); galat jawab par us sawal ke marks ka 1/4 (0.25) negative, khaali par koi penalty nahi. Professional Knowledge ke topics (Banking & Management) ka bantwara model ka apna hai. Ye bank ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "bpsc-aedo-model-4",
+  "exam_slug": "bpsc-aedo-2026",
+  "kind": "model",
+  "title_en": "BPSC AEDO Prelims (General Studies) — Model Paper 4 (Sample Test)",
+  "title_hi": "BPSC AEDO Prelims (General Studies) — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "BPSC AEDO Prelims",
+  "paper_en": "Model paper 4 (sample test) on the official Prelims pattern · General Studies (ek hi paper) · 150 questions · 150 marks · 120 minutes · −1/3 per wrong answer · Prelims only",
+  "paper_hi": "Official Prelims pattern par bana model paper (sample test) · General Studies (एक ही paper) · 150 सवाल · 150 अंक · 120 मिनट · −1/3 प्रति गलत उत्तर · सिर्फ़ Prelims",
+  "minutes": 120,
+  "neg": "1/3",
+  "data": "mock/bpsc-aedo-model-4.json",
+  "sections": [
+   [
+    "Ancient History",
+    22
+   ],
+   [
+    "Indian Polity",
+    22
+   ],
+   [
+    "General Science",
+    22
+   ],
+   [
+    "Geography",
+    20
+   ],
+   [
+    "Current Affairs & GK",
+    20
+   ],
+   [
+    "Bihar Special",
+    18
+   ],
+   [
+    "Indian Economy",
+    16
+   ],
+   [
+    "Environment",
+    10
+   ]
+  ],
+  "note_en": "Note: Ye ek <b>Model Paper 4 (Sample Test)</b> hai — iske saare questions ConvertFiles ne BPSC Assistant Education Development Officer (AEDO, Advt. No. 16/2026) ke <b>official Prelims pattern</b> ke hisaab se khud banaye hain: General Studies ka ek hi paper — 150 sawal, 150 ank, 120 minute; galat jawab par 1/3 ank katauti. Ye model <b>sirf Prelims (GS)</b> ka hai — Mains alag hai, wo isme shamil nahi. Paper ke andar ka topic-bantwara (History 22 · Polity 22 · General Science 22 · Geography 20 · Current Affairs & GK 20 · Bihar Special 18 · Economy 16 · Environment 10) <b>model ka apna</b> hai. Ye board ke asal (previous-year) questions <b>NAHI</b> hain. Test sirf practice / preparation ke liye hai; hum ye dawa nahi karte ki yehi questions asal exam me aayenge."
+ },
+ {
+  "slug": "kea-ao-aao-model-4",
+  "exam_slug": "kea-agriculture-officer-assistant-2026",
+  "kind": "model",
+  "title_en": "KEA Agriculture Officer & Assistant Agriculture Officer — Model Paper 4 (Sample Test)",
+  "title_hi": "KEA Agriculture Officer & Assistant Agriculture Officer — मॉडल Paper 4 (Sample Test)",
+  "crumb_en": "KEA AO / AAO",
+  "paper_en": "Model paper (sample test) on the official pattern · Paper-1: General Paper 150 · Paper-2: Specific Paper (Agriculture) 150 · 300 questions · 600 marks · 240 minutes · −0.75 per wrong answer (actual exam)",
+  "paper_hi": "Official pattern par bana model paper (sample test) · Paper-1: General Paper 150 · Paper-2: Specific Paper (Agriculture) 150 · 300 सवाल · 240 मिनट",
+  "minutes": 240,
+  "neg": "0.375",
+  "data": "mock/kea-ao-aao-model-4.json",
+  "sections": [
+   [
+    "Paper-1: General Paper",
+    150
+   ],
+   [
+    "Paper-2: Specific Paper (Agriculture)",
+    150
+   ]
+  ],
+  "note_en": "Note: This is a <b>Model Paper (Sample Test)</b> — all 300 questions were written by ConvertFiles on the <b>official pattern</b> (KEA revised notifications dated 17 December 2026: Paper-1 General Paper 300 marks / 2 hours and Paper-2 Specific Paper 300 marks / 2 hours, offline OMR, −0.75 mark per wrong answer and also for an unattempted question whose fifth option is not shaded, minimum 35% to qualify; Paper-2 syllabus as per KEA Annexure-1 for the 85% B.Sc. (Agriculture) posts). These are <b>NOT</b> KEA's actual (previous-year) questions. <b>Caveats:</b> Paper-2 here is for the <b>85% B.Sc. (Agriculture)</b> posts — the 15% allied-degree posts have a different Paper-2 syllabus (Annexure-2); Paper-1 is common to all. The notification fixes marks and duration but does not print the question count; this model follows the 150 questions per paper (2 marks each) structure of the KEA syllabus cycle, and the subject split inside each paper is our <b>model division</b>. Each question carries <b>2 marks</b> in the actual exam with −0.75 per wrong answer; this practice test scores 1 mark per question with the same negative ratio (−0.375). Questions here are in English. The Compulsory Kannada Language Test (150 marks, minimum 50, qualifying only) is separate and not in this model. Paper-1 and Paper-2 are on 24 January 2027 (RPC) in separate sittings; this practice test combines both.",
+  "note_hi": "Note: Ye <b>Model Paper (Sample Test)</b> hai — iske saare 300 questions ConvertFiles ne <b>official pattern</b> par khud banaye hain (KEA revised notifications 17 December 2026: Paper-1 General Paper 300 ank / 2 ghante aur Paper-2 Specific Paper 300 ank / 2 ghante, offline OMR, galat jawab par −0.75 ank aur bina jawab chhode sawal par bhi −0.75 agar paanchva option shade na kiya ho, minimum 35% zaroori; Paper-2 syllabus KEA Annexure-1 ke hisaab se 85% B.Sc. (Agriculture) posts ke liye). Ye KEA ke asal (previous-year) questions <b>NAHI</b> hain. <b>Dhyaan dein:</b> Paper-2 yahan <b>85% B.Sc. (Agriculture)</b> posts ke liye hai — 15% allied-degree posts ka Paper-2 syllabus alag hai (Annexure-2); Paper-1 sabke liye common hai. Notification ank aur samay pakka karta hai lekin sawal ginati chhapi nahi hai; ye model KEA syllabus cycle ke 150 sawal prati paper (2 ank prati sawal) structure par hai, aur har paper ke andar ka subject bantwara hamara <b>model division</b> hai. Asal exam me har sawal <b>2 ank</b> ka hai, galat par −0.75; is practice test me har sawal 1 ank ka hai aur wahi negative anupaat (−0.375) rakha hai. Sawal yahan English me hain. Compulsory Kannada Language Test (150 ank, minimum 50, sirf qualifying) alag hai aur is model me nahi hai. Paper-1 aur Paper-2 24 January 2027 (RPC) ko alag sittings me hain; ye practice test dono ko ek saath deta hai."
  }
 ]

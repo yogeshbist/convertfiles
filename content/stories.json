@@ -2210,5 +2210,47 @@
   "photo_sub": "(size notice me nahi hai)",
   "sign_big": "NOT STATED",
   "sign_sub": "(size notice me nahi hai)"
+ },
+ {
+  "slug": "goa-home-guard-volunteers-2026",
+  "kicker": "GOA HOME GUARD",
+  "cover_sub": "Home Guard volunteer enrolment",
+  "badge": "HG-ENROL-561/2026",
+  "elig_big": "SSCE 10th Pass",
+  "elig_sub": "(15 saal Goa residence certificate)",
+  "fee_big": "Rs 20 per form",
+  "fee_sub": "(form lete samay, offline)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(size notice me nahi hai)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(size notice me nahi hai)"
+ },
+ {
+  "slug": "aiims-mangalagiri-faculty-2026",
+  "kicker": "AIIMS MANGALAGIRI",
+  "cover_sub": "Faculty bharti, interview se selection",
+  "badge": "Faculty/2026/03",
+  "elig_big": "MD/MS Degree",
+  "elig_sub": "(non-medical ke liye PG + doctorate)",
+  "fee_big": "Rs 3,100 / 2,100",
+  "fee_sub": "(PwBD Rs 100, har post alag)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(size notice me nahi hai)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(size notice me nahi hai)"
+ },
+ {
+  "slug": "icmr-scientist-d-nirbi-2026",
+  "kicker": "ICMR SCIENTIST-D",
+  "cover_sub": "NIRBI Kolkata me Scientist-D bharti",
+  "badge": "Sc-D/02/2026",
+  "elig_big": "Master's / Pharm-D",
+  "elig_sub": "(Biomedical Sciences + 8 saal anubhav)",
+  "fee_big": "Rs 1,500",
+  "fee_sub": "(SC/ST/Mahila/PwD/EWS muft)",
+  "photo_big": "NOT STATED",
+  "photo_sub": "(size notice me nahi hai)",
+  "sign_big": "NOT STATED",
+  "sign_sub": "(size notice me nahi hai)"
  }
 ]
